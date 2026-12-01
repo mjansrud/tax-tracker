@@ -24,13 +24,21 @@
     </div>
   </div>
   <div class="in hero">
-    <h1 id="title">Følg skattepengene, krone for krone</h1>
+    <h1 id="title">Hvor går skatten?</h1>
+    <p id="lead" class="lead">Tallene er hele statsbudsjettet for 2026, slik Stortinget vedtok det. Under kan du følge pengene helt ned til budsjettkapitler, virksomheter og prosjekter. Der revisorer og offentlige dokumenter har funnet noe verdt å se nærmere på, er det merket med en oransje prikk.</p>
     <div class="hundred" id="hundred" aria-label="Av hver hundrelapp staten bruker"></div>
-    <p id="lead">Tallene er hele statsbudsjettet for 2026, slik Stortinget vedtok det. Under kan du følge pengene helt ned til budsjettkapitler, virksomheter og prosjekter. Der revisorer og offentlige dokumenter har funnet noe verdt å se nærmere på, er det merket med en oransje prikk.</p>
   </div>
 </header>
 
 <main>
+  <section class="band stories-band" id="funn" aria-labelledby="funnh">
+    <div class="in">
+      <h2 id="funnh">Visste du at …</h2>
+      <p class="intro">Det viktigste først, hentet fra statsbudsjettet, statsregnskapet, Riksrevisjonen og offentlige kontrakter. Åpne «Slik er tallet beregnet» for å se kilden og regnestykket bak hvert tall.</p>
+      <div class="stories" id="stories"></div>
+    </div>
+  </section>
+
   <section class="work in" aria-label="Pengestrømmen">
     <div class="stagewrap">
       <nav class="crumbs" id="crumbs" aria-label="Hvor du er"></nav>
@@ -41,6 +49,16 @@
       <p class="hint" id="hint">Strømmenes tykkelse viser beløpet. Prikkene viser pengene i bevegelse. Klikk på et navn for å gå videre, eller på et navn til venstre for å se hvor pengene kom fra.</p>
     </div>
     <aside class="panel" id="panel" tabindex="-1" aria-live="polite"></aside>
+  </section>
+
+  <section class="band" id="prosjekter" aria-labelledby="prh">
+    <div class="in">
+      <h2 id="prh">Store prosjekter: hvor mye dyrere ble de?</h2>
+      <p class="intro">Kostnadsrammen er det Stortinget har sagt at et prosjekt maksimalt kan koste. Her er prosjektene der vi har rammen fra minst to tidspunkter. Rammene er ofte oppgitt i ulike prisnivåer, så en del av økningen er vanlig prisstigning. Klikk et prosjekt for å se rammene over tid, kontraktene og hvem som har fått dem.</p>
+      <div class="scroll"><table class="ptable ll" id="ptab"></table></div>
+      <p class="small" id="ptsrc"></p>
+      <div id="prest"></div>
+    </div>
   </section>
 
   <section class="band soft" id="signaler" aria-labelledby="sigh">
@@ -104,7 +122,7 @@
     </div>
   </section>
 
-  <section class="band" aria-labelledby="omh">
+  <section class="band" id="metode" aria-labelledby="omh">
     <div class="in cols">
       <div>
         <h2 id="omh">Slik er tallene laget</h2>
