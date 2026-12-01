@@ -1,0 +1,57 @@
+name: Lederlønn – hent og verifiser
+
+# Bygger data/lederlonn/lederlonn.json, slår opp orgnr/størrelse i Brønnøysundregistrene
+# og sjekker at hvert beløp faktisk står i kildedokumentet. Se docs/lederlonn.md.
+on:
+  pull_request:
+    paths: ['data/lederlonn/**', '.github/workflows/lederlonn.yml']
+  schedule:
+    - cron: '0 5 * * 1'   # mandager 05:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lederlonn-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  bygg:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # På PR: sjekk ut grenen (ikke merge-commit) så resultatet kan committes tilbake.
+          ref: ${{ github.event.pull_request.head.ref || github.ref }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Installer pdftotext
+        run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils
+      - name: Valider (uten nettverk)
+        run: node data/lederlonn/bygg.mjs
+      - name: Berik og verifiser mot kildene
+        run: node data/lederlonn/bygg.mjs --berik --verifiser
+      - name: Last opp kildetekster for kontroll
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lederlonn-kildetekster
+          path: data/lederlonn/.cache/
+          if-no-files-found: ignore
+          retention-days: 14
+      - name: Commit oppdatert datasett
+        # Committer også til PR-grenen når den ligger i dette repoet, så orgnr og kontrollstatus er med før merge.
+        if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/lederlonn/lederlonn.json data/lederlonn/organisasjoner.json data/lederlonn/verifisering.json
+          if git diff --cached --quiet; then
+            echo "Ingen endringer."
+          else
+            git commit -m "data(lederlonn): oppdater fra kilder $(date -u +%F)"
+            git push
+          fi
