@@ -18,14 +18,64 @@ Stabile adresser på nettsiden: `data/innsikt/index.json`, `data/innsikt/<id>.js
 
 ## Funn
 
+- [Forsvarsmateriell slår ut på alle fire varsellampene: konsulentvekst, ett tilbud, lønnsvekst og direkte kjøp](#flere-signaler)
 - [12 regelstyrte ordninger kostet mer enn Stortinget vedtok i desember, hvert eneste år 2021–2025](#overslag-samme-retning)
 - [34,4 mrd. kr av bevilgningene for 2025 ble ikke brukt og er overført til 2026, det høyeste på minst seks år](#ubrukt-overfort)
 - [5 budsjettkapitler brukte minst 10 % mindre enn Stortinget vedtok, fem år på rad](#brukt-mindre-enn-vedtatt)
 - [Nesten hver femte offentlige kontrakt over EØS-terskelen fikk bare ett tilbud](#ett-tilbud)
 - [Offentlige oppdragsgivere varslet 860 kjøp uten konkurranse over EØS-terskelen i 2024–2025](#uten-konkurranse)
 - [I enkelte markeder vinner én leverandør nesten halvparten av de offentlige konkurransene](#dominerende-leverandorer)
-- [Lønnskostnadene i staten har vokst 9 % mer enn lønnsveksten siden 2021, og 55 % av økningen er i forsvarssektoren](#staten-vokser)
+- [Lønnskostnadene i staten har vokst 9 % mer enn lønnsveksten siden 2021, og 58 % av økningen er i forsvarssektoren](#staten-vokser)
 - [Statens konsulentkjøp har falt 5 % i faste kroner siden 2021, mens Forsvarsmateriell har mer enn tredoblet sine](#konsulenter-staten)
+
+<a id="flere-signaler"></a>
+### Forsvarsmateriell slår ut på alle fire varsellampene: konsulentvekst, ett tilbud, lønnsvekst og direkte kjøp
+
+**5 virksomheter med minst to signaler**
+
+Hver analyse for seg viser en liste. Når vi legger dem oppå hverandre, skiller Forsvarsmateriell seg ut: konsulentkjøpene gikk fra 388 mill. kr til 1,3 mrd. kr, 23 av 43 delkontrakter fikk bare ett tilbud, lønnskostnadene økte 20 % ut over lønnsveksten, og virksomheten varslet 12 direkte tildelinger. I alt 5 virksomheter når terskelen i minst to av de fire analysene.
+
+*Hvorfor det betyr noe:* Ett signal kan ha mange forklaringer. Når flere peker på samme virksomhet, er det et naturlig sted for Stortinget, Riksrevisjonen og pressen å stille spørsmål om styring og kapasitet.
+
+**Virksomheter med minst to signaler**
+
+| Virksomhet | Signaler | Konsulentkjøp 2021 til 2025 | Ett tilbud | Lønn ut over lønnsvekst | Direkte tildelinger |
+|---|---|---|---|---|---|
+| Forsvarsmateriell | Konsulentkjøp, Ett tilbud, Lønnsvekst, Direkte tildeling | 388 mill. kr til 1,3 mrd. kr | 23 av 43 | 20 % | 12 |
+| Miljødirektoratet | Ett tilbud, Direkte tildeling | – | 13 av 34 | – | 16 |
+| NTNU | Ett tilbud, Direkte tildeling | – | 24 av 78 | – | 10 |
+| Norges vassdrags- og energidirektorat (NVE) | Konsulentkjøp, Lønnsvekst | 164 mill. kr til 316 mill. kr | – | 27 % | – |
+| Oslo Universitetssykehus HF (hovedenhet) | Ett tilbud, Direkte tildeling | – | 16 av 31 | – | 38 |
+
+**Metode.** Virksomheter markeres når de når en fast terskel i minst to av fire indikatorer: konsulentkjøp økt minst 50 % i faste kroner 2021–2025 (fra minst 50 mill. kr), minst 30 % av delkontraktene med ett tilbud (minst 25 delkontrakter), lønnskostnader økt minst 20 % ut over lønnsveksten (fra minst 200 mill. kr) og minst 10 intensjonskunngjøringer om direkte tildeling. Koblingen er på organisasjonsnummer. Tersklene er satt før vi så resultatet og er like for alle.
+
+**Forbehold.**
+
+- Indikatorene måler ulike ting og er ikke en samlet vurdering av hvor godt virksomheten drives.
+- Mange forsvarsanskaffelser er unntatt EØS-reglene og kunngjøres ikke i TED, så konkurranseindikatorene dekker bare en del av innkjøpene.
+- Helseforetak, universiteter og andre som ikke fører regnskap direkte mot bevilgningen, er bare med i konkurranseindikatorene.
+
+**Mulige legitime forklaringer.**
+
+- Stortinget har vedtatt en rask opptrapping av forsvaret. Forsvarsmateriell skal anskaffe langt mer enn før, i et marked med få leverandører.
+- Spesialisert utstyr og forsvarsmateriell har ofte bare én eller noen få mulige leverandører i verden.
+- Midlertidig innleie av kompetanse kan være nødvendig mens egen organisasjon bygges opp.
+
+**Tips til journalister.**
+
+- Hva er planen for å bygge egen kapasitet i Forsvarsmateriell, og hvor mye av konsulentbruken er knyttet til opptrappingen?
+- Hvilke konkurranser fikk bare ett tilbud, og hvorfor? Filtrer grunnlaget på oppdragsgiverens organisasjonsnummer.
+- Sammenlign med Riksrevisjonens tidligere undersøkelser av materiellinvesteringer i forsvarssektoren.
+
+**Slik etterprøver du.** CSV-en har én rad per virksomhet med minst ett signal og tallene bak. Hvert tall kan følges tilbake til CSV-en for funnet det kommer fra (konsulenter-staten, ett-tilbud, staten-vokser og uten-konkurranse).
+
+**Kilder.**
+
+- [DFØ, statsregnskapet desember 2021: Rådata etter artskonto](https://www.dfo.no/sites/default/files/2022-04/Raadata%20202112%20bevilgningsregnskap.xlsx)
+- [DFØ, statsregnskapet desember 2022: Rådata etter artskonto](https://www.dfo.no/sites/default/files/2023-02/Raadata%20202212%20bevilgningsregnskap.xlsx)
+- … og 5 filer til fra samme kilde (se JSON)
+
+Data: [`data/innsikt/flere-signaler.csv`](../data/innsikt/flere-signaler.csv) · Skript: [`analyse/profiler.py`](../analyse/profiler.py) · Generert 2026-12-01
 
 <a id="overslag-samme-retning"></a>
 ### 12 regelstyrte ordninger kostet mer enn Stortinget vedtok i desember, hvert eneste år 2021–2025
@@ -411,11 +461,11 @@ Av 5572 tildelingskunngjøringer over EØS-terskelen i 2024–2025 har vi sett p
 Data: [`data/innsikt/dominerende-leverandorer.csv`](../data/innsikt/dominerende-leverandorer.csv) · Skript: [`analyse/konkurranse.py`](../analyse/konkurranse.py) · Generert 2026-12-01
 
 <a id="staten-vokser"></a>
-### Lønnskostnadene i staten har vokst 9 % mer enn lønnsveksten siden 2021, og 55 % av økningen er i forsvarssektoren
+### Lønnskostnadene i staten har vokst 9 % mer enn lønnsveksten siden 2021, og 58 % av økningen er i forsvarssektoren
 
 **9 % vekst i lønnsvolum 2021–2025, 8,8 mrd. kr i 2025-kroner**
 
-De 149 statlige virksomhetene som fører regnskap direkte mot statsbudsjettet, betalte 102,6 mrd. kr i lønn i 2025, mot 77,1 mrd. kr i 2021. Den gjennomsnittlige årslønnen i Norge steg 22 % i samme periode. Resten, 8,8 mrd. kr eller 9 %, er vekst i antall årsverk, stillingsnivå eller overtid. Forsvarsdepartementets område står for 4,9 mrd. kr av dette, 55 %. Forsvaret alene økte lønnskostnadene fra 12,2 mrd. kr til 19,1 mrd. kr.
+De 149 statlige virksomhetene som fører regnskap direkte mot statsbudsjettet, betalte 102,6 mrd. kr i lønn i 2025, mot 77,1 mrd. kr i 2021. Den gjennomsnittlige årslønnen i Norge steg 22 % i samme periode. Resten, 8,8 mrd. kr eller 9 %, er vekst i antall årsverk, stillingsnivå eller overtid. Forsvarsdepartementets område står for 5,1 mrd. kr av dette, 58 %. Forsvaret alene økte lønnskostnadene fra 12,2 mrd. kr til 19,1 mrd. kr.
 
 *Hvorfor det betyr noe:* Lønn er den største driftsutgiften i staten. Når veksten er konsentrert, viser det hvor prioriteringene faktisk har slått inn, og hvor det er bygget opp varige kostnader som må finansieres i årene framover.
 
@@ -423,12 +473,12 @@ De 149 statlige virksomhetene som fører regnskap direkte mot statsbudsjettet, b
 
 | Departementsområde | Økning ut over lønnsvekst (2025-kr) | Andel av økningen |
 |---|---|---|
-| Forsvarsdepartementet | 4,9 mrd. kr | 55 % |
+| Forsvarsdepartementet | 5,1 mrd. kr | 58 % |
 | Justis- og beredskapsdepartementet | 1,7 mrd. kr | 19 % |
 | Barne- og familiedepartementet | 398 mill. kr | 4 % |
 | Nærings- og fiskeridepartementet | 339 mill. kr | 4 % |
-| Finansdepartementet | 304 mill. kr | 3 % |
 | Helse- og omsorgsdepartementet | 279 mill. kr | 3 % |
+| Samferdselsdepartementet | 276 mill. kr | 3 % |
 
 **Virksomhetene med størst økning**
 

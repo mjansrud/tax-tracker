@@ -146,7 +146,8 @@ def raadata(fil: str, aar: int):
         k = (org, art, drift)
         x = agg.setdefault(k, [str(r[c['Orgnavn']] or '').strip(), str(r[c['Artskontotekst']] or '').strip(), 0.0])
         x[2] += tall(r[c['Regnskap HIÅ']] or 0)
-        if post < 30:
+        # Kap. 1633 (nettoordning for merverdiavgift) er en teknisk føring og sier ikke hvor virksomheten hører hjemme.
+        if post < 30 and int(tall(r[c['Kap']])) != 1633:
             hk = (int(tall(r[c['Kap']])), str(r[c['Fagdepartement']] or '').strip())
             h = hoved.setdefault(org, {})
             h[hk] = h.get(hk, 0.0) + abs(tall(r[c['Regnskap HIÅ']] or 0))

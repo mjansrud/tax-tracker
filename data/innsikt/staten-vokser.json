@@ -1,20 +1,20 @@
 {
  "id": "staten-vokser",
  "tema": "Statens drift",
- "tittel": "Lønnskostnadene i staten har vokst 9 % mer enn lønnsveksten siden 2021, og 55 % av økningen er i forsvarssektoren",
+ "tittel": "Lønnskostnadene i staten har vokst 9 % mer enn lønnsveksten siden 2021, og 58 % av økningen er i forsvarssektoren",
  "tall": {
   "verdi": 9.4,
   "enhet": "%",
   "tekst": "9 % vekst i lønnsvolum 2021–2025, 8,8 mrd. kr i 2025-kroner"
  },
- "ingress": "De 149 statlige virksomhetene som fører regnskap direkte mot statsbudsjettet, betalte 102,6 mrd. kr i lønn i 2025, mot 77,1 mrd. kr i 2021. Den gjennomsnittlige årslønnen i Norge steg 22 % i samme periode. Resten, 8,8 mrd. kr eller 9 %, er vekst i antall årsverk, stillingsnivå eller overtid. Forsvarsdepartementets område står for 4,9 mrd. kr av dette, 55 %. Forsvaret alene økte lønnskostnadene fra 12,2 mrd. kr til 19,1 mrd. kr.",
+ "ingress": "De 149 statlige virksomhetene som fører regnskap direkte mot statsbudsjettet, betalte 102,6 mrd. kr i lønn i 2025, mot 77,1 mrd. kr i 2021. Den gjennomsnittlige årslønnen i Norge steg 22 % i samme periode. Resten, 8,8 mrd. kr eller 9 %, er vekst i antall årsverk, stillingsnivå eller overtid. Forsvarsdepartementets område står for 5,1 mrd. kr av dette, 58 %. Forsvaret alene økte lønnskostnadene fra 12,2 mrd. kr til 19,1 mrd. kr.",
  "hvorfor_viktig": "Lønn er den største driftsutgiften i staten. Når veksten er konsentrert, viser det hvor prioriteringene faktisk har slått inn, og hvor det er bygget opp varige kostnader som må finansieres i årene framover.",
  "metode": "Lønnskostnader er summen av artskontoene 500–516 (lønn og overtid for faste og midlertidige) per organisasjonsnummer i DFØ sine rådata for bevilgningsregnskapet, alle poster. Arbeidsgiveravgift og pensjon er ikke med. Vi bruker bare virksomheter som har lønnskostnader alle fem årene, og deler veksten på SSBs indeks for gjennomsnittlig årslønn for alle lønnstakere (tabell 09786, +22 % 2021–2025). Departementsområdet er fagdepartementet for kapitlet der virksomheten har mest driftsutgifter. Forsvarets lønn føres under organisasjonsnummeret til Forsvarets regnskapsadministrasjon (kap. 1720 Forsvaret).",
  "tabell": [
   {
    "Departementsområde": "Forsvarsdepartementet",
-   "Økning ut over lønnsvekst (2025-kr)": "4,9 mrd. kr",
-   "Andel av økningen": "55 %"
+   "Økning ut over lønnsvekst (2025-kr)": "5,1 mrd. kr",
+   "Andel av økningen": "58 %"
   },
   {
    "Departementsområde": "Justis- og beredskapsdepartementet",
@@ -32,13 +32,13 @@
    "Andel av økningen": "4 %"
   },
   {
-   "Departementsområde": "Finansdepartementet",
-   "Økning ut over lønnsvekst (2025-kr)": "304 mill. kr",
+   "Departementsområde": "Helse- og omsorgsdepartementet",
+   "Økning ut over lønnsvekst (2025-kr)": "279 mill. kr",
    "Andel av økningen": "3 %"
   },
   {
-   "Departementsområde": "Helse- og omsorgsdepartementet",
-   "Økning ut over lønnsvekst (2025-kr)": "279 mill. kr",
+   "Departementsområde": "Samferdselsdepartementet",
+   "Økning ut over lønnsvekst (2025-kr)": "276 mill. kr",
    "Andel av økningen": "3 %"
   }
  ],

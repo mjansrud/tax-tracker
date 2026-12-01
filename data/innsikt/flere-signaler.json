@@ -1,0 +1,120 @@
+{
+ "id": "flere-signaler",
+ "tema": "Samlet bilde",
+ "tittel": "Forsvarsmateriell slår ut på alle fire varsellampene: konsulentvekst, ett tilbud, lønnsvekst og direkte kjøp",
+ "tall": {
+  "verdi": 4,
+  "enhet": "signaler",
+  "tekst": "5 virksomheter med minst to signaler"
+ },
+ "ingress": "Hver analyse for seg viser en liste. Når vi legger dem oppå hverandre, skiller Forsvarsmateriell seg ut: konsulentkjøpene gikk fra 388 mill. kr til 1,3 mrd. kr, 23 av 43 delkontrakter fikk bare ett tilbud, lønnskostnadene økte 20 % ut over lønnsveksten, og virksomheten varslet 12 direkte tildelinger. I alt 5 virksomheter når terskelen i minst to av de fire analysene.",
+ "hvorfor_viktig": "Ett signal kan ha mange forklaringer. Når flere peker på samme virksomhet, er det et naturlig sted for Stortinget, Riksrevisjonen og pressen å stille spørsmål om styring og kapasitet.",
+ "metode": "Virksomheter markeres når de når en fast terskel i minst to av fire indikatorer: konsulentkjøp økt minst 50 % i faste kroner 2021–2025 (fra minst 50 mill. kr), minst 30 % av delkontraktene med ett tilbud (minst 25 delkontrakter), lønnskostnader økt minst 20 % ut over lønnsveksten (fra minst 200 mill. kr) og minst 10 intensjonskunngjøringer om direkte tildeling. Koblingen er på organisasjonsnummer. Tersklene er satt før vi så resultatet og er like for alle.",
+ "tabell": [
+  {
+   "Virksomhet": "Forsvarsmateriell",
+   "Signaler": "Konsulentkjøp, Ett tilbud, Lønnsvekst, Direkte tildeling",
+   "Konsulentkjøp 2021 til 2025": "388 mill. kr til 1,3 mrd. kr",
+   "Ett tilbud": "23 av 43",
+   "Lønn ut over lønnsvekst": "20 %",
+   "Direkte tildelinger": "12"
+  },
+  {
+   "Virksomhet": "Miljødirektoratet",
+   "Signaler": "Ett tilbud, Direkte tildeling",
+   "Konsulentkjøp 2021 til 2025": "–",
+   "Ett tilbud": "13 av 34",
+   "Lønn ut over lønnsvekst": "–",
+   "Direkte tildelinger": "16"
+  },
+  {
+   "Virksomhet": "NTNU",
+   "Signaler": "Ett tilbud, Direkte tildeling",
+   "Konsulentkjøp 2021 til 2025": "–",
+   "Ett tilbud": "24 av 78",
+   "Lønn ut over lønnsvekst": "–",
+   "Direkte tildelinger": "10"
+  },
+  {
+   "Virksomhet": "Norges vassdrags- og energidirektorat (NVE)",
+   "Signaler": "Konsulentkjøp, Lønnsvekst",
+   "Konsulentkjøp 2021 til 2025": "164 mill. kr til 316 mill. kr",
+   "Ett tilbud": "–",
+   "Lønn ut over lønnsvekst": "27 %",
+   "Direkte tildelinger": "–"
+  },
+  {
+   "Virksomhet": "Oslo Universitetssykehus HF (hovedenhet)",
+   "Signaler": "Ett tilbud, Direkte tildeling",
+   "Konsulentkjøp 2021 til 2025": "–",
+   "Ett tilbud": "16 av 31",
+   "Lønn ut over lønnsvekst": "–",
+   "Direkte tildelinger": "38"
+  }
+ ],
+ "tabell_tittel": "Virksomheter med minst to signaler",
+ "kilder": [
+  {
+   "tittel": "DFØ, statsregnskapet desember 2021: Rådata etter artskonto",
+   "url": "https://www.dfo.no/sites/default/files/2022-04/Raadata%20202112%20bevilgningsregnskap.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2021",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DFØ, statsregnskapet desember 2022: Rådata etter artskonto",
+   "url": "https://www.dfo.no/sites/default/files/2023-02/Raadata%20202212%20bevilgningsregnskap.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2022",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DFØ, statsregnskapet desember 2023: Rådata etter artskonto",
+   "url": "https://www.dfo.no/sites/default/files/2024-05/Raadata_desember%202023%20%28bevilgningsregnskap%29.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2023",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DFØ, statsregnskapet desember 2024: Rådata etter artskonto",
+   "url": "https://www.dfo.no/sites/default/files/2025-03/raadata-desember-2024-bevilgningsregnskap.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2024",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DFØ, statsregnskapet desember 2025: Rådata etter artskonto",
+   "url": "https://www.dfo.no/sites/default/files/2026-02/raadata_des_25.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2025",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "TED (Tenders Electronic Daily), Search API v3",
+   "url": "https://docs.ted.europa.eu/api/latest/search.html"
+  },
+  {
+   "tittel": "SSB tabell 03014 og 09786 (konsumpris- og lønnsindeks)",
+   "url": "https://www.ssb.no/statbank/table/09786"
+  }
+ ],
+ "forbehold": [
+  "Indikatorene måler ulike ting og er ikke en samlet vurdering av hvor godt virksomheten drives.",
+  "Mange forsvarsanskaffelser er unntatt EØS-reglene og kunngjøres ikke i TED, så konkurranseindikatorene dekker bare en del av innkjøpene.",
+  "Helseforetak, universiteter og andre som ikke fører regnskap direkte mot bevilgningen, er bare med i konkurranseindikatorene."
+ ],
+ "legitime_forklaringer": [
+  "Stortinget har vedtatt en rask opptrapping av forsvaret. Forsvarsmateriell skal anskaffe langt mer enn før, i et marked med få leverandører.",
+  "Spesialisert utstyr og forsvarsmateriell har ofte bare én eller noen få mulige leverandører i verden.",
+  "Midlertidig innleie av kompetanse kan være nødvendig mens egen organisasjon bygges opp."
+ ],
+ "vinkler_for_presse": [
+  "Hva er planen for å bygge egen kapasitet i Forsvarsmateriell, og hvor mye av konsulentbruken er knyttet til opptrappingen?",
+  "Hvilke konkurranser fikk bare ett tilbud, og hvorfor? Filtrer grunnlaget på oppdragsgiverens organisasjonsnummer.",
+  "Sammenlign med Riksrevisjonens tidligere undersøkelser av materiellinvesteringer i forsvarssektoren."
+ ],
+ "etterprov": "CSV-en har én rad per virksomhet med minst ett signal og tallene bak. Hvert tall kan følges tilbake til CSV-en for funnet det kommer fra (konsulenter-staten, ett-tilbud, staten-vokser og uten-konkurranse).",
+ "skript": "analyse/profiler.py",
+ "csv": "data/innsikt/flere-signaler.csv",
+ "generert": "2026-12-01"
+}

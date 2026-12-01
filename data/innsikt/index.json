@@ -3,6 +3,20 @@
  "generert": "2026-12-01",
  "funn": [
   {
+   "id": "flere-signaler",
+   "tema": "Samlet bilde",
+   "tittel": "Forsvarsmateriell slår ut på alle fire varsellampene: konsulentvekst, ett tilbud, lønnsvekst og direkte kjøp",
+   "tall": {
+    "verdi": 4,
+    "enhet": "signaler",
+    "tekst": "5 virksomheter med minst to signaler"
+   },
+   "ingress": "Hver analyse for seg viser en liste. Når vi legger dem oppå hverandre, skiller Forsvarsmateriell seg ut: konsulentkjøpene gikk fra 388 mill. kr til 1,3 mrd. kr, 23 av 43 delkontrakter fikk bare ett tilbud, lønnskostnadene økte 20 % ut over lønnsveksten, og virksomheten varslet 12 direkte tildelinger. I alt 5 virksomheter når terskelen i minst to av de fire analysene.",
+   "fil": "data/innsikt/flere-signaler.json",
+   "csv": "data/innsikt/flere-signaler.csv",
+   "skript": "analyse/profiler.py"
+  },
+  {
    "id": "overslag-samme-retning",
    "tema": "Budsjett mot regnskap",
    "tittel": "12 regelstyrte ordninger kostet mer enn Stortinget vedtok i desember, hvert eneste år 2021–2025",
@@ -89,13 +103,13 @@
   {
    "id": "staten-vokser",
    "tema": "Statens drift",
-   "tittel": "Lønnskostnadene i staten har vokst 9 % mer enn lønnsveksten siden 2021, og 55 % av økningen er i forsvarssektoren",
+   "tittel": "Lønnskostnadene i staten har vokst 9 % mer enn lønnsveksten siden 2021, og 58 % av økningen er i forsvarssektoren",
    "tall": {
     "verdi": 9.4,
     "enhet": "%",
     "tekst": "9 % vekst i lønnsvolum 2021–2025, 8,8 mrd. kr i 2025-kroner"
    },
-   "ingress": "De 149 statlige virksomhetene som fører regnskap direkte mot statsbudsjettet, betalte 102,6 mrd. kr i lønn i 2025, mot 77,1 mrd. kr i 2021. Den gjennomsnittlige årslønnen i Norge steg 22 % i samme periode. Resten, 8,8 mrd. kr eller 9 %, er vekst i antall årsverk, stillingsnivå eller overtid. Forsvarsdepartementets område står for 4,9 mrd. kr av dette, 55 %. Forsvaret alene økte lønnskostnadene fra 12,2 mrd. kr til 19,1 mrd. kr.",
+   "ingress": "De 149 statlige virksomhetene som fører regnskap direkte mot statsbudsjettet, betalte 102,6 mrd. kr i lønn i 2025, mot 77,1 mrd. kr i 2021. Den gjennomsnittlige årslønnen i Norge steg 22 % i samme periode. Resten, 8,8 mrd. kr eller 9 %, er vekst i antall årsverk, stillingsnivå eller overtid. Forsvarsdepartementets område står for 5,1 mrd. kr av dette, 58 %. Forsvaret alene økte lønnskostnadene fra 12,2 mrd. kr til 19,1 mrd. kr.",
    "fil": "data/innsikt/staten-vokser.json",
    "csv": "data/innsikt/staten-vokser.csv",
    "skript": "analyse/lonnsvekst.py"
