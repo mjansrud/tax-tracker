@@ -14,7 +14,7 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 
 ## Kvalitet og ytelse
 - [ ] graph.json er stor (2,2 MB rå): del opp (kjerne + lazy-lastede detaljer per område).
-- [ ] Mobil: flyten på 390 px, lange navn, tabeller med mange kolonner.
+- [ ] Mobil: gjennomgått på 390 px (lister med to linjer, støttetabellen uten formålskolonne). Gjenstår: konsulenttabellen og kommunetabellen.
 - [ ] Tilgjengelighet: tastaturnavigasjon i flyten, kontrast i mørk modus.
 - [ ] Kontroll: regnskap mot bevilgning per kapittel, varsle om kapitler som mangler kobling.
 
