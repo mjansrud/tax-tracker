@@ -171,7 +171,7 @@ export function buildStories(c: Ctx): Story[] {
       if (tot > 1e9) out.push({
         id: 'bedriftsstotte', tag: 'Støtte til bedrifter', big: `${mrd(tot / 1e9)} mrd kr`,
         title: `i statsstøtte til bedrifter ble registrert i ${S.aar}`,
-        scale: `${skatt ? `${pct(skatt / tot)} er skattefordeler og avgiftsfritak. ` : ''}Mest fikk ${top.map((t) => `<a href="#o-${esc(t.orgnr)}">${esc(cap(t.navn))}</a> (${fmtKr(t.sum)})`).join(', ')}. Til sammen ${S.tildelinger.toLocaleString('nb-NO')} tildelinger.`,
+        scale: `${skatt ? `${pct(skatt / tot)} er skattefordeler og avgiftsfritak. ` : ''}Mest fikk ${top.map((t) => `<button class="lnk" data-go="org-${esc(t.orgnr)}">${esc(cap(t.navn))}</button> (${fmtKr(t.sum)})`).join(', ')}. Til sammen ${S.tildelinger.toLocaleString('nb-NO')} tildelinger.`,
         why: 'Mye av støtten er vedtatt politikk, som avgiftsfritak for elbiler og støtte til ny klimateknologi. Beløpet er det som er tildelt, ikke nødvendigvis utbetalt samme år.',
         calc: `Summen av alle tildelinger med tildelingsdato i ${S.aar} i Støtteregisteret, fra ${S.givere.length} givere: ${fmtKr(tot)}.${skatt ? `<br>Herav Skatteetaten: ${fmtKr(skatt)}.` : ''}<br>Mottakere er summert per organisasjonsnummer på tvers av givere.`,
         kilder: [G.kilder[S.kilde]].filter(Boolean) as Kilde[], href: '#stotte', goText: 'Se hvem som fikk støtte',

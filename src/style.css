@@ -202,3 +202,4 @@ footer{border-top:1px solid var(--line)}
 code{font-size:.92em;background:var(--soft);padding:1px 5px;border-radius:4px}
 #ptab td.num{white-space:normal;min-width:92px}#ptab td.num>b{white-space:nowrap}
 @media(max-width:600px){#ptab{min-width:640px}}
+.sscale .lnk{font-weight:inherit}
