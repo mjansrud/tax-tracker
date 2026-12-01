@@ -3,7 +3,7 @@
 // (f.eks. nysaldert budsjett), og den nattlige jobben åpner da en PR til gjennomgang.
 // Nye tall tas aldri inn uten at build-graph.ts sine kontrollsummer går gjennom.
 import { createHash } from 'node:crypto';
-import { writeFileSync, readFileSync, existsSync } from 'node:fs';
+import { writeFileSync, readFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT } from './lib.ts';
 
@@ -23,6 +23,8 @@ for (const [id, url] of Object.entries(KILDER)) {
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const buf = Buffer.from(await res.arrayBuffer());
     const sha256 = createHash('sha256').update(buf).digest('hex');
+    mkdirSync(join(ROOT, 'data/raw'), { recursive: true });
+    writeFileSync(join(ROOT, `data/raw/${id}.pdf`), buf);
     const endret = prev[id]?.sha256 && prev[id].sha256 !== sha256;
     status[id] = { url, sha256, bytes: buf.length, sistEndret: endret || !prev[id] ? new Date().toISOString() : prev[id].sistEndret };
     console.log(`${id}: ${endret ? 'ENDRET' : 'uendret'} (${buf.length} bytes)`);

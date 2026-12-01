@@ -93,6 +93,10 @@ svg .grid{stroke:var(--line)}svg .p50{stroke:var(--sky);stroke-width:3;fill:none
 .tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:99px;background:var(--soft);margin:0 6px 4px 0}
 .tag.calc{background:transparent;border:1px dashed var(--mut)}
 
+.pgbar{display:flex;height:14px;border-radius:7px;overflow:hidden;gap:2px;margin:6px 0 4px}
+.pgl .sw{width:10px;height:10px;border-radius:3px;align-self:center;flex:none;padding:0}
+.pgl li{align-items:center}.pgl li span:nth-child(2){white-space:normal;padding:7px 0}
+
 /* Signalkort */
 .sig{border-left:4px solid var(--acc);background:var(--card);border-radius:0 10px 10px 0;padding:14px 16px;margin-top:12px}
 .sig.ukjent{border-left-color:var(--mut)}.sig.lav{border-left-color:var(--sky)}

@@ -70,8 +70,20 @@ const lan = (TOTAL_1000 - INNTEKT_1000) * 1000;
 add({ id: 'inn-lan', type: 'inntektsgruppe', navn: 'Lån og kontantbeholdning', side: 'inn', kilde: 'beregnet', beregnet: true });
 flow('inn-lan', 'statskassen', lan, 'beregnet');
 
-// 3. Utgiftsområder og kapitler
+// 3. Utgiftsområder, kapitler og poster (data/seed/kapitler.csv og poster.csv lages av scripts/parse-saldert.ts)
 const kapitler = readCsv('data/seed/kapitler.csv');
+const poster = readCsv('data/seed/poster.csv');
+const kortnavn = Object.fromEntries(readCsv('data/seed/kortnavn.csv').map((r) => [r.kapittel, r.kortnavn]));
+/** Statsbudsjettets faste inndeling av postnummer: hvem pengene går til. */
+function postgruppe(post: number): string {
+  if (post < 30) return 'drift';
+  if (post < 50) return 'investering';
+  if (post < 60) return 'statlige-fond';
+  if (post < 70) return 'kommuner';
+  if (post < 90) return 'private';
+  return 'utlan';
+}
+const kortPost = (s: string) => s.replace(/,? (kan overføres|kan nyttes|overslagsbevilgning|kan benyttes).*$/i, '').replace(/\s*\.\.\.$/, '').trim();
 let utSum = 0;
 const ikkeForbruk = new Set(['spu', 'statsbankene']);
 const smaa = new Set(['stortinget', 'regjeringen', 'kongehuset', 'hoyesterett']);
@@ -83,62 +95,39 @@ for (const r of readCsv('data/seed/omrader.csv')) {
   const id = 'omrade-' + r.id;
   add({ id, type: 'omrade', navn: r.navn, kort: r.kortnavn, side: 'ut', kilde: 'blaa', ikkeForbruk: ikkeForbruk.has(r.id) || undefined });
   if (smaa.has(r.id)) { flow('omrade-statsstyre', id, kr, 'blaa'); statsstyre += kr; } else flow('statskassen', id, kr, 'blaa');
-  if (r.kapitler) {
-    // «Departement*» betyr at bare noen av kapitlene er hentet; resten vises som en beregnet rest.
-    const delvis = r.kapitler.endsWith('*');
-    const dep = r.kapitler.replace(/\*$/, '');
-    const ks = kapitler.filter((k) => k.departement === dep);
-    if (!ks.length) feil.push(`Ingen kapitler for ${r.kapitler}`);
-    let s = 0;
-    for (const k of ks) {
-      const kkr = num(k.kroner);
-      s += kkr;
-      const kid = 'kap-' + k.kapittel;
-      add({ id: kid, type: 'kapittel', navn: k.navn, kap: Number(k.kapittel), side: 'ut', kilde: 'saldert' });
-      flow(id, kid, kkr, 'saldert');
+  const ks = kapitler.filter((k) => k.departement === r.navn);
+  if (!ks.length) feil.push(`Ingen kapitler for ${r.navn}`);
+  let s = 0;
+  for (const k of ks) {
+    const kkr = num(k.kroner);
+    s += kkr;
+    const kid = 'kap-' + k.kapittel;
+    add({ id: kid, type: 'kapittel', navn: k.navn, kort: kortnavn[k.kapittel], kap: Number(k.kapittel), side: 'ut', kilde: 'saldert' });
+    flow(id, kid, kkr, 'saldert');
+    for (const p of poster.filter((p) => p.kapittel === k.kapittel)) {
+      const pkr = num(p.kroner);
+      const pid = `post-${k.kapittel}-${p.post}`;
+      const g = postgruppe(Number(p.post));
+      add({ id: pid, type: 'post', navn: p.navn, kort: kortPost(p.navn), kap: Number(k.kapittel), post: Number(p.post), postgruppe: g, side: 'ut', kilde: 'saldert',
+        belop: pkr, merknad: pkr < 0 ? 'Negativ post: et fratrekk eller en inntekt som reduserer kapitlets utgifter.' : undefined });
+      if (pkr > 0) flow(kid, pid, pkr, 'saldert');
     }
-    if (delvis) {
-      if (s >= kr) feil.push(`Delvis område ${r.navn} har ingen rest`);
-      const rid = `kap-rest-${r.id}`;
-      add({ id: rid, type: 'kapittel', navn: 'Øvrige kapitler (ikke hentet ennå)', side: 'ut', kilde: 'beregnet', beregnet: true,
-        merknad: 'Områdets totalsum minus kapitlene vi har hentet. Kapittelnivået for resten kommer når pipelinen leser hele saldert budsjett.' });
-      flow(id, rid, kr - s, 'beregnet');
-    } else check(`Kapitler i ${r.navn}`, s, kr);
   }
+  check(`Kapitler i ${r.navn}`, s, kr);
 }
 flow('statskassen', 'omrade-statsstyre', statsstyre, 'blaa');
 check('Sum utgifter', utSum, TOTAL_1000 * 1000);
-
-// 4. Folketrygden etter programkategori
-{
-  const ft = noder['omrade-folketrygden'];
-  const total = 744_973_455 * 1000;
-  let kjent = 0;
-  const rader = readCsv('data/seed/folketrygden.csv');
-  for (const r of rader.filter((r) => r.beregnet !== '1')) {
-    const kr = num(r.belop_mill) * 1e6;
-    kjent += kr;
-    const id = 'ft-' + slug(r.id);
-    add({ id, type: 'programkategori', navn: r.navn, side: 'ut', kilde: r.kilde });
-    flow(ft.id, id, kr, r.kilde);
-  }
-  const rest = rader.find((r) => r.beregnet === '1');
-  if (rest) {
-    if (total - kjent <= 0) feil.push('Folketrygden: negativ rest');
-    add({ id: 'ft-' + slug(rest.id), type: 'programkategori', navn: rest.navn, side: 'ut', kilde: 'beregnet', beregnet: true,
-      merknad: 'Folketrygdens totalsum fra Blå bok minus kategoriene fra Gul bok 2027. Dekker bl.a. foreldrepenger og helsetjenester under folketrygden.' });
-    flow(ft.id, 'ft-' + slug(rest.id), total - kjent, 'beregnet');
-  }
-}
 
 // 5. Mottakere: kapitler som i sin helhet går til én virksomhet eller ett selskap
 for (const r of readCsv('data/seed/mottakere.csv')) {
   const id = 'mottaker-' + slug(r.id);
   add({ id, type: 'mottaker', navn: r.navn, orgType: r.type, side: 'ut', merknad: r.merknad || undefined, kilde: 'saldert' });
   for (const kap of r.kapitler.split(',')) {
-    const k = flyt.find((f) => f.til === 'kap-' + kap.trim());
-    if (!k) { feil.push(`Mottaker ${r.navn}: fant ikke kap. ${kap}`); continue; }
-    flow('kap-' + kap.trim(), id, k.belop, 'saldert');
+    // Pengene går via postene i kapitlet; hver post med positivt beløp går videre til mottakeren.
+    const [k, post] = kap.trim().split(':');
+    const ps = flyt.filter((f) => f.fra === 'kap-' + k && (post ? f.til === `post-${k}-${post}` : f.til.startsWith('post-')));
+    if (!ps.length) { feil.push(`Mottaker ${r.navn}: fant ingen poster i kap. ${kap}`); continue; }
+    for (const p of ps) flow(p.til, id, p.belop, 'saldert');
   }
 }
 

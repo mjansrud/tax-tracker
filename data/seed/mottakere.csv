@@ -6,7 +6,10 @@ investinor;Investinor AS;selskap;952;
 petoro;Petoro AS;selskap;954;Forvalter statens direkte eierandeler (SDØE).
 ife;Institutt for energiteknikk;stiftelse;908;
 forskningsradet;Norges forskningsråd;virksomhet;285,920;Får penger fra flere departementer. Kapitler under departementer vi ikke har lagt inn ennå er ikke med.
-rhf;De regionale helseforetakene (Helse Sør-Øst, Vest, Midt-Norge, Nord);foretak;732;Fordeling mellom de fire foretakene ligger på postnivå og er ikke lagt inn ennå.
+helse-sor-ost;Helse Sør-Øst RHF;foretak;732:72;Basisbevilgningen. Foretakene får i tillegg innsatsstyrt finansiering og andre poster som ikke er fordelt per foretak i budsjettet.
+helse-vest;Helse Vest RHF;foretak;732:73;Basisbevilgningen. Foretakene får i tillegg innsatsstyrt finansiering og andre poster som ikke er fordelt per foretak i budsjettet.
+helse-midt-norge;Helse Midt-Norge RHF;foretak;732:74;Basisbevilgningen. Foretakene får i tillegg innsatsstyrt finansiering og andre poster som ikke er fordelt per foretak i budsjettet.
+helse-nord;Helse Nord RHF;foretak;732:75;Basisbevilgningen. Foretakene får i tillegg innsatsstyrt finansiering og andre poster som ikke er fordelt per foretak i budsjettet.
 nav;Arbeids- og velferdsetaten (Nav);virksomhet;605;Driftsbudsjettet til Nav. Ytelsene Nav betaler ut ligger i folketrygden.
 politiet;Politiet;virksomhet;440;
 kirken;Den norske kirke;trossamfunn;880;

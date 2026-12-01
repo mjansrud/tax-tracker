@@ -7,7 +7,7 @@ Tallene ligger i `data/seed/`, og `scripts/build-graph.ts` kontrollerer alle sum
 |---|---|---|
 | Utgifter per departement/område (26 rader) og inntekter (22 rader) | Stortinget, *Statsbudsjettet 2026* («Blå bok»), del I: https://stortinget.no/globalassets/pdf/budsjettsiden/blaabok_2026.pdf | 1000 kr |
 | Kapittelsummer, 14 departementer (kap. 1–1161) | Stortinget, *Saldert budsjett 2026*: https://www.stortinget.no/globalassets/pdf/budsjettsiden/statsbudsjettet-2026/saldert-budsjett-2026.pdf | kr |
-| Folketrygden per programkategori | Prop. 1 S (2026–2027) Gul bok, kolonne «Saldert budsjett 2026» | mill. kr |
+| Alle utgiftskapitler og -poster (inkl. folketrygden) | Saldert budsjett 2026, lest med `scripts/parse-saldert.ts` | kr |
 
 ## Kontrollsummer (alle stemmer til kronen)
 - Sum av 26 utgiftsrader = 2 965 172 156 (1000 kr) = dokumentets «Sum utgifter».
@@ -16,8 +16,9 @@ Tallene ligger i `data/seed/`, og `scripts/build-graph.ts` kontrollerer alle sum
 - Differansen 95 715 506 (1000 kr) vises som «Lån og kontantbeholdning».
 
 ## Forbehold
-- Tallene ble hentet via et tekstuttrekk av PDF-ene. Uttrekket ble avkortet etter kap. 1315, så kapitler for Klima og miljø, Digitalisering, Finans, Forsvar, Energi, Statsbankene m.fl. mangler ennå. Samferdsel har seks kapitler, og resten vises som «Øvrige kapitler (ikke hentet ennå)».
-- Folketrygdens fordeling kommer fra Gul bok 2027 (et annet dokument). «Foreldrepenger, helsetjenester m.m.» er beregnet som rest (744 973,5 − 664 791,5 mill.).
+- Kapitler og poster leses automatisk fra PDF-en med `scripts/parse-saldert.ts` (365 kapitler og 1 185 poster). Parseren stopper hvis postene i et kapittel ikke summerer til kapittelsummen, eller kapitlene i et område ikke summerer til områdets sum. De manuelt hentede tallene fra første versjon stemte med parseren for alle 254 kapitler.
+- Negative poster (fratrekk, f.eks. sluttoppgjør) vises i panelet, men ikke som strømmer.
+- Hvem som får pengene avledes av postnummeret etter statsbudsjettets faste inndeling: 01–29 drift, 30–49 investeringer, 50–59 andre statlige regnskaper, 60–69 kommuner og fylker, 70–89 private, 90–99 utlån og kapital.
 - Noen kapittelnavn er forkortet eller presisert (f.eks. kap. 43 «Sivilombudet», kap. 44 «EOS-utvalget»).
 - Endringer etter salderingen (revidert nasjonalbudsjett, nysaldering) er ikke med.
 

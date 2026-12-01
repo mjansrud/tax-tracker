@@ -17,9 +17,44 @@ let flow: Flow;
 
 const TYPE: Record<string, string> = {
   statskasse: 'Statens felles konto', inntektsgruppe: 'Inntekter', inntekt: 'Inntektskilde', omrade: 'Område (departement)',
-  kapittel: 'Budsjettkapittel', programkategori: 'Del av folketrygden', mottaker: 'Mottaker', prosjekt: 'Prosjekt', gruppe: 'Samlet gruppe',
+  kapittel: 'Budsjettkapittel', programkategori: 'Del av folketrygden', post: 'Budsjettpost', mottaker: 'Mottaker', prosjekt: 'Prosjekt', gruppe: 'Samlet gruppe',
 };
 const SIGTYPE: Record<string, string> = { revisjon: 'Revisjonsfunn', overskridelse: 'Kostnadsøkning', konsulenter: 'Konsulentbruk', forsinkelse: 'Forsinkelse', konkurranse: 'Konkurranse', kontrakt: 'Endret kontrakt', annet: 'Annet' };
+
+const PG: Record<string, [string, string, string]> = {
+  drift: ['Drift', 'Lønn, husleie og andre kostnader for å drive statlige virksomheter.', '#10223a'],
+  investering: ['Investeringer', 'Bygg, veier, utstyr og annet som varer i mange år.', '#356b9f'],
+  'statlige-fond': ['Til andre statlige regnskaper', 'Overføringer til statlige fond og regnskaper utenfor statskassen.', '#7b8a9c'],
+  kommuner: ['Til kommuner og fylker', 'Overføringer til kommuner og fylkeskommuner.', '#4fb3e8'],
+  private: ['Til bedrifter, organisasjoner og personer', 'Tilskudd og stønader til private, for eksempel pensjoner, trygd, tilskudd til bedrifter og organisasjoner.', '#ff7a1a'],
+  utlan: ['Utlån og kapital', 'Utlån, aksjer og kapitalinnskudd. Pengene kan komme tilbake.', '#b9c6d3'],
+};
+
+/** Summerer postene under en node etter hvem som får pengene (postnummerets gruppe). */
+const pgMemo = new Map<string, Record<string, number>>();
+function byPostgroup(id: string): Record<string, number> {
+  if (pgMemo.has(id)) return pgMemo.get(id)!;
+  const acc: Record<string, number> = {};
+  const n = byId.get(id)!;
+  if (n.type === 'post' && n.postgruppe) acc[n.postgruppe] = value(n);
+  else for (const f of outF.get(id) ?? []) {
+    if (byId.get(f.til)!.type === 'mottaker') continue;
+    const sub = byPostgroup(f.til);
+    const tot = Object.values(sub).reduce((a, b) => a + b, 0) || 1;
+    for (const [k, v] of Object.entries(sub)) acc[k] = (acc[k] ?? 0) + (v / tot) * f.belop;
+  }
+  pgMemo.set(id, acc);
+  return acc;
+}
+function pgBar(id: string) {
+  const g = byPostgroup(id);
+  const tot = Object.values(g).reduce((a, b) => a + b, 0);
+  if (!tot || byId.get(id)!.type === 'post') return '';
+  const rows = Object.entries(g).sort((a, b) => b[1] - a[1]);
+  return `<h3>Hvem får pengene?</h3><div class="pgbar">${rows.map(([k, v]) => `<i style="flex:${v / tot};background:${PG[k][2]}" title="${esc(PG[k][0])}: ${pct(v / tot)}"></i>`).join('')}</div>
+    <ul class="lst pgl">${rows.map(([k, v]) => `<li><span class="sw" style="background:${PG[k][2]}"></span><span style="flex:1;color:inherit" title="${esc(PG[k][1])}">${esc(PG[k][0])}</span><span>${pct(v / tot)}</span></li>`).join('')}</ul>
+    <p class="sub">Inndelingen følger postnummeret i budsjettet, som viser hvem pengene går til.</p>`;
+}
 
 // ---------- Data ----------
 function index(g: Graph) {
@@ -68,7 +103,7 @@ function grouped(center: string, list: Flyt[], dir: 'inn' | 'ut'): Flyt[] {
 
 function vnode(n: RNode): VNode {
   return { id: n.id, label: label(n), value: value(n), clickable: true, flag: deepSignals(n.id).some((s) => s.styrke !== 'ukjent'), calc: n.beregnet,
-    title: n.navn + (n.kap ? ` (kap. ${n.kap})` : '') };
+    title: n.navn + (n.type === 'post' ? ` (kap. ${n.kap}, post ${n.post})` : n.kap ? ` (kap. ${n.kap})` : '') };
 }
 
 function view(id: string): View {
@@ -138,13 +173,14 @@ function panelNode(n: RNode) {
   const below = sigs.filter((s) => !direct.includes(s) && s.styrke !== 'ukjent');
   const rel = G.relasjoner.filter((r) => r.fra === n.id);
   const kilde = n.kilde ? G.kilder[n.kilde] : undefined;
-  const typ = n.type === 'kapittel' && n.kap ? `Budsjettkapittel ${n.kap}` : n.type === 'mottaker' && n.orgType ? `Mottaker · ${n.orgType}` : TYPE[n.type];
+  const typ = n.type === 'post' ? `Post ${n.post} i kapittel ${n.kap} · ${PG[n.postgruppe!]?.[0] ?? ''}` : n.type === 'kapittel' && n.kap ? `Budsjettkapittel ${n.kap}` : n.type === 'mottaker' && n.orgType ? `Mottaker · ${n.orgType}` : TYPE[n.type];
   $('panel').innerHTML = `
     <p class="type">${esc(typ)}${n.beregnet ? ' <span class="tag calc">Beregnet</span>' : ''}</p>
     <h2>${esc(n.navn)}</h2>
     <p class="amount">${fmtKr(value(n))}</p><p class="sub">${share(n)}</p>
     ${yours(n)}
-    ${n.forklaring ? `<p>${esc(n.forklaring)}</p>` : ''}
+    ${n.forklaring ? `<p>${esc(n.forklaring)}</p>` : n.type === 'post' && n.postgruppe ? `<p>${esc(PG[n.postgruppe][1])}</p>` : ''}
+    ${pgBar(n.id)}
     ${n.merknad ? `<p class="sub">${esc(n.merknad)}</p>` : ''}
     ${direct.length ? `<h3>Signaler</h3>${direct.map((s) => sigCard(s)).join('')}` : ''}
     ${below.length ? `<h3>Signaler lenger ned (${below.length})</h3><ul class="lst">${below.slice(0, 6).map((s) => `<li><button data-go="${esc(s.noder[0])}">${esc(s.tittel)}</button><span>${esc(SIGTYPE[s.type] ?? '')}</span></li>`).join('')}${below.length > 6 ? `<li><a href="#signaler" style="padding:9px 0">Se alle ${below.length} signaler</a></li>` : ''}</ul>` : ''}

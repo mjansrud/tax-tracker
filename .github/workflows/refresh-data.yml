@@ -15,6 +15,11 @@ jobs:
         with: { node-version: 22, cache: npm }
       - run: npm ci
       - run: npm run data:fetch
+      - name: Les saldert budsjett på nytt (kapitler og poster)
+        run: |
+          sudo apt-get install -y -q poppler-utils
+          pdftotext -layout data/raw/saldert.pdf data/raw/saldert.txt
+          node scripts/parse-saldert.ts data/raw/saldert.txt
       - run: npm test
       - uses: peter-evans/create-pull-request@v7
         with:

@@ -1,27 +1,27 @@
 id;navn;kortnavn;belop_1000kr;kapitler
 folketrygden;Folketrygden;Folketrygden;744973455;
 spu;Statens pensjonsfond utland;Til oljefondet;521505600;
-kdd;Kommunal- og distriktsdepartementet;Kommuner og distrikter;289204842;Kommunal- og distriktsdepartementet
-helse;Helse- og omsorgsdepartementet;Helse og omsorg;257194822;Helse- og omsorgsdepartementet
+kdd;Kommunal- og distriktsdepartementet;Kommuner og distrikter;289204842;
+helse;Helse- og omsorgsdepartementet;Helse og omsorg;257194822;
 statsbankene;Statsbankene;Statsbankene (utlån);184365931;
 forsvar;Forsvarsdepartementet;Forsvar;179808923;
 finans;Finansdepartementet;Finans og statsgjeld;144842361;
-samferdsel;Samferdselsdepartementet;Samferdsel;102511600;Samferdselsdepartementet*
-kunnskap;Kunnskapsdepartementet;Utdanning og forskning;85732176;Kunnskapsdepartementet
-arbeid;Arbeids- og inkluderingsdepartementet;Arbeid, Nav og integrering;73923276;Arbeids- og inkluderingsdepartementet
-justis;Justis- og beredskapsdepartementet;Justis og beredskap;60667921;Justis- og beredskapsdepartementet
-utenriks;Utenriksdepartementet;Utenriks og bistand;59151247;Utenriksdepartementet
-bfd;Barne- og familiedepartementet;Barn og familie;51292005;Barne- og familiedepartementet
+samferdsel;Samferdselsdepartementet;Samferdsel;102511600;
+kunnskap;Kunnskapsdepartementet;Utdanning og forskning;85732176;
+arbeid;Arbeids- og inkluderingsdepartementet;Arbeid, Nav og integrering;73923276;
+justis;Justis- og beredskapsdepartementet;Justis og beredskap;60667921;
+utenriks;Utenriksdepartementet;Utenriks og bistand;59151247;
+bfd;Barne- og familiedepartementet;Barn og familie;51292005;
 petroleum;Statlig petroleumsvirksomhet;Statens oljevirksomhet (SDØE);36100000;
-landbruk;Landbruks- og matdepartementet;Landbruk og mat;34989688;Landbruks- og matdepartementet
+landbruk;Landbruks- og matdepartementet;Landbruk og mat;34989688;
 klima;Klima- og miljødepartementet;Klima og miljø;27869225;
-kultur;Kultur- og likestillingsdepartementet;Kultur og likestilling;27113255;Kultur- og likestillingsdepartementet
+kultur;Kultur- og likestillingsdepartementet;Kultur og likestilling;27113255;
 dfd;Digitaliserings- og forvaltningsdepartementet;Digitalisering og forvaltning;24936669;
-nfd;Nærings- og fiskeridepartementet;Næring og fiskeri;23227919;Nærings- og fiskeridepartementet
+nfd;Nærings- og fiskeridepartementet;Næring og fiskeri;23227919;
 energi;Energidepartementet;Energi;20147864;
 ymse;Ymse;Ymse;6300000;
 forvaltningsbedrifter;Statens forvaltningsbedrifter;Statens forvaltningsbedrifter;5590563;
-stortinget;Stortinget og eksterne organer;Stortinget, Riksrevisjonen m.m.;2811891;Stortinget og eksterne organer
-regjeringen;Regjeringen;Regjeringen;457832;Regjeringen
-kongehuset;Det kongelige hus;Det kongelige hus;307710;Det kongelige hus
-hoyesterett;Høyesterett;Høyesterett;145381;Høyesterett
+stortinget;Stortinget og eksterne organer;Stortinget, Riksrevisjonen m.m.;2811891;
+regjeringen;Regjeringen;Regjeringen;457832;
+kongehuset;Det kongelige hus;Det kongelige hus;307710;
+hoyesterett;Høyesterett;Høyesterett;145381;

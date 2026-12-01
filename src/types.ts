@@ -2,7 +2,7 @@
 
 export type NodeType =
   | 'statskasse' | 'inntektsgruppe' | 'inntekt' | 'omrade' | 'kapittel'
-  | 'programkategori' | 'mottaker' | 'prosjekt' | 'gruppe';
+  | 'programkategori' | 'post' | 'mottaker' | 'prosjekt' | 'gruppe';
 
 export interface Kilde { tittel: string; url: string; type?: string; hentet?: string }
 
@@ -16,6 +16,9 @@ export interface GNode {
   forklaring?: string;
   kilde?: string;
   kap?: number;
+  post?: number;
+  /** drift, investering, statlige-fond, kommuner, private eller utlan (fra postnummeret) */
+  postgruppe?: string;
   beregnet?: boolean;
   /** Sant for utlån og sparing i oljefondet, som ikke er forbruk. */
   ikkeForbruk?: boolean;

@@ -25,5 +25,8 @@ test('grafen bygges og summene stemmer', () => {
   // Hver node med utgående flyt skal ikke gi bort mer enn den får inn
   const inn: Record<string, number> = {}, out: Record<string, number> = {};
   for (const f of g.flyt) { inn[f.til] = (inn[f.til] ?? 0) + f.belop; out[f.fra] = (out[f.fra] ?? 0) + f.belop; }
-  for (const id of Object.keys(out)) if (inn[id] !== undefined && id !== 'statskassen') assert.ok(out[id] <= inn[id] + 1, `${id} gir mer enn den får`);
+  // Negative poster (fratrekk) er ikke strømmer, så et kapittel kan gi ut mer enn summen sin, men bare med fratrekkene.
+  const neg: Record<string, number> = {};
+  for (const n of Object.values<any>(g.noder)) if (n.type === 'post' && n.belop < 0) neg['kap-' + n.kap] = (neg['kap-' + n.kap] ?? 0) - n.belop;
+  for (const id of Object.keys(out)) if (inn[id] !== undefined && id !== 'statskassen') assert.ok(out[id] <= inn[id] + (neg[id] ?? 0) + 1, `${id} gir mer enn den får`);
 });

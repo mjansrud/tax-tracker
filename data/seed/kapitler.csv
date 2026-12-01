@@ -6,8 +6,8 @@ Regjeringen;21;Statsrådet;185886000
 Regjeringen;24;Regjeringsadvokaten;152289000
 Stortinget og eksterne organer;41;Stortinget;1872444000
 Stortinget og eksterne organer;42;Stortingets ombudsnemnd for Forsvaret;12786000
-Stortinget og eksterne organer;43;Sivilombudet;122747000
-Stortinget og eksterne organer;44;EOS-utvalget;52457000
+Stortinget og eksterne organer;43;Stortingets ombud for kontroll med forvaltningen;122747000
+Stortinget og eksterne organer;44;Stortingets kontrollutvalg for etterretnings-, overvåkings- og sikkerhetstjeneste;52457000
 Stortinget og eksterne organer;45;Norges institusjon for menneskerettigheter;35793000
 Stortinget og eksterne organer;51;Riksrevisjonen;715664000
 Høyesterett;61;Høyesterett;145381000
@@ -19,18 +19,18 @@ Utenriksdepartementet;115;Næringsfremme, kultur og informasjon;75351000
 Utenriksdepartementet;116;Internasjonale organisasjoner;1772894000
 Utenriksdepartementet;117;EØS-finansieringsordningene;1566000000
 Utenriksdepartementet;118;Utenrikspolitiske satsinger;246238000
-Utenriksdepartementet;140;Utenriksdepartementet (bistandsforvaltning);99506000
+Utenriksdepartementet;140;Utenriksdepartementet;99506000
 Utenriksdepartementet;141;Direktoratet for utviklingssamarbeid (Norad);472927000
 Utenriksdepartementet;144;Norsk senter for utvekslingssamarbeid (Norec);315954000
 Utenriksdepartementet;150;Humanitær bistand;5896481000
 Utenriksdepartementet;151;Fred, sikkerhet og globalt samarbeid;1154204000
 Utenriksdepartementet;152;Menneskerettigheter;880993000
 Utenriksdepartementet;159;Regionbevilgninger;18535930000
-Utenriksdepartementet;160;Helse (bistand);3853381000
+Utenriksdepartementet;160;Helse;3853381000
 Utenriksdepartementet;161;Utdanning, forskning og offentlige institusjoner;1524657000
 Utenriksdepartementet;162;Næringsutvikling, matsystemer og fornybar energi;2571860000
 Utenriksdepartementet;163;Klima, miljø og hav;1775911000
-Utenriksdepartementet;164;Likestilling (bistand);1003219000
+Utenriksdepartementet;164;Likestilling;1003219000
 Utenriksdepartementet;165;Norfund;3188152000
 Utenriksdepartementet;170;Sivilt samfunn;2570665000
 Utenriksdepartementet;171;FNs utviklingsarbeid;746200000
@@ -137,7 +137,7 @@ Kommunal- og distriktsdepartementet;595;Statens kartverk;1469864000
 Arbeids- og inkluderingsdepartementet;600;Arbeids- og inkluderingsdepartementet;314202000
 Arbeids- og inkluderingsdepartementet;601;Utredningsvirksomhet, forskning mv.;513051000
 Arbeids- og inkluderingsdepartementet;604;Utviklingstiltak i arbeids- og velferdsforvaltningen;214000000
-Arbeids- og inkluderingsdepartementet;605;Arbeids- og velferdsetaten (Nav);15656968000
+Arbeids- og inkluderingsdepartementet;605;Arbeids- og velferdsetaten;15656968000
 Arbeids- og inkluderingsdepartementet;606;Trygderetten;124638000
 Arbeids- og inkluderingsdepartementet;611;Pensjoner av statskassen;18000000
 Arbeids- og inkluderingsdepartementet;612;Tilskudd til Statens pensjonskasse;14327900000
@@ -165,7 +165,7 @@ Helse- og omsorgsdepartementet;710;Vaksiner mv.;751234000
 Helse- og omsorgsdepartementet;712;Bioteknologirådet;14502000
 Helse- og omsorgsdepartementet;714;Folkehelse;524766000
 Helse- og omsorgsdepartementet;717;Legemiddeltiltak;86279000
-Helse- og omsorgsdepartementet;732;Regionale helseforetak (sykehusene);237429386000
+Helse- og omsorgsdepartementet;732;Regionale helseforetak;237429386000
 Helse- og omsorgsdepartementet;733;Habilitering og rehabilitering;131299000
 Helse- og omsorgsdepartementet;734;Særskilte tilskudd til psykisk helse og rustiltak;785101000
 Helse- og omsorgsdepartementet;737;Historiske pensjonskostnader;81844000
@@ -244,8 +244,8 @@ Landbruks- og matdepartementet;1136;Norsk institutt for bioøkonomi;279378000
 Landbruks- og matdepartementet;1137;Forskning og innovasjon;654510000
 Landbruks- og matdepartementet;1138;Støtte til organisasjoner m.m.;69214000
 Landbruks- og matdepartementet;1139;Genressurser, miljø- og ressursregistreringer;34558000
-Landbruks- og matdepartementet;1140;Høstbare viltressurser - Viltfondet m.m.;85890000
-Landbruks- og matdepartementet;1141;Høstbare viltressurser - jegerprøve m.m.;13565000
+Landbruks- og matdepartementet;1140;Høstbare viltressurser - forvaltning og tilskudd til viltformål (Viltfondet) m.m.;85890000
+Landbruks- og matdepartementet;1141;Høstbare viltressurser - jegerprøve, tilskudd til organisasjoner m.m.;13565000
 Landbruks- og matdepartementet;1142;Landbruksdirektoratet;896948000
 Landbruks- og matdepartementet;1148;Naturskade - erstatninger;173100000
 Landbruks- og matdepartementet;1149;Verdiskapings- og utviklingstiltak i landbruket;168932000
@@ -259,3 +259,108 @@ Samferdselsdepartementet;1310;Flytransport;2498800000
 Samferdselsdepartementet;1313;Luftfartstilsynet;363100000
 Samferdselsdepartementet;1314;Statens havarikommisjon;106400000
 Samferdselsdepartementet;1315;Tilskudd til Avinor AS;1966700000
+Samferdselsdepartementet;1320;Statens vegvesen;43384500000
+Samferdselsdepartementet;1321;Nye Veier AS;6998200000
+Samferdselsdepartementet;1323;Vegtilsynet;22100000
+Samferdselsdepartementet;1330;Særskilte transporttiltak;2498000000
+Samferdselsdepartementet;1332;Transport i byområder mv.;6409000000
+Samferdselsdepartementet;1352;Jernbanedirektoratet;30656700000
+Samferdselsdepartementet;1354;Statens jernbanetilsyn;118200000
+Samferdselsdepartementet;1358;Norske tog AS;4938200000
+Samferdselsdepartementet;1370;Posttjenester;2012000000
+Klima- og miljødepartementet;1400;Klima- og miljødepartementet;661376000
+Klima- og miljødepartementet;1410;Kunnskap om klima og miljø;1445975000
+Klima- og miljødepartementet;1411;Artsdatabanken;90674000
+Klima- og miljødepartementet;1412;Meteorologiformål;621256000
+Klima- og miljødepartementet;1420;Miljødirektoratet;12178735000
+Klima- og miljødepartementet;1422;Miljøvennlig skipsfart;48541000
+Klima- og miljødepartementet;1423;Radioaktiv forurensning i det ytre miljø;58223000
+Klima- og miljødepartementet;1425;Fisketiltak;15908000
+Klima- og miljødepartementet;1428;Enova SF;6604808000
+Klima- og miljødepartementet;1429;Riksantikvaren;769936000
+Klima- og miljødepartementet;1432;Norsk kulturminnefond;142195000
+Klima- og miljødepartementet;1471;Norsk Polarinstitutt;675414000
+Klima- og miljødepartementet;1472;Svalbards miljøvernfond;19307000
+Klima- og miljødepartementet;1473;Kings Bay AS;85118000
+Klima- og miljødepartementet;1474;Fram - Nordområdesenter for klima- og miljøforskning;62105000
+Klima- og miljødepartementet;1481;Klimakvoter;302951000
+Klima- og miljødepartementet;1482;Internasjonale klima- og utviklingstiltak;4086703000
+Digitaliserings- og forvaltningsdepartementet;1500;Digitaliserings- og forvaltningsdepartementet;444059000
+Digitaliserings- og forvaltningsdepartementet;1510;Departementenes sikkerhets- og serviceorganisasjon;929622000
+Digitaliserings- og forvaltningsdepartementet;1511;Prosjekter tilknyttet nytt regjeringskvartal;1049767000
+Digitaliserings- og forvaltningsdepartementet;1512;Diverse fellestjenester;1071369000
+Digitaliserings- og forvaltningsdepartementet;1515;Departementenes digitaliseringsorganisasjon;1191295000
+Digitaliserings- og forvaltningsdepartementet;1520;Statsforvalterne;2661203000
+Digitaliserings- og forvaltningsdepartementet;1530;Byggeprosjekter utenfor husleieordningen;6386613000
+Digitaliserings- og forvaltningsdepartementet;1531;Eiendommer til kongelige formål;89881000
+Digitaliserings- og forvaltningsdepartementet;1533;Eiendommer utenfor husleieordningen;105007000
+Digitaliserings- og forvaltningsdepartementet;1534;Erstatningslokaler for departementene;154050000
+Digitaliserings- og forvaltningsdepartementet;1540;Digitaliseringsdirektoratet;1322498000
+Digitaliserings- og forvaltningsdepartementet;1541;IT- og ekompolitikk;213513000
+Digitaliserings- og forvaltningsdepartementet;1542;Internasjonalt samarbeid;466869000
+Digitaliserings- og forvaltningsdepartementet;1543;Nasjonal kommunikasjonsmyndighet;827151000
+Digitaliserings- og forvaltningsdepartementet;1550;Datatilsynet;91622000
+Digitaliserings- og forvaltningsdepartementet;1551;Personvernnemnda;4150000
+Digitaliserings- og forvaltningsdepartementet;1560;Tariffavtalte avsetninger mv.;311000000
+Digitaliserings- og forvaltningsdepartementet;1565;Boliglånsordningen i Statens pensjonskasse;7262000000
+Digitaliserings- og forvaltningsdepartementet;1566;Yrkesskadeforsikring;95000000
+Digitaliserings- og forvaltningsdepartementet;1567;Gruppelivsforsikring;260000000
+Finansdepartementet;1600;Finansdepartementet;594600000
+Finansdepartementet;1602;Finanstilsynet;668979000
+Finansdepartementet;1605;Direktoratet for forvaltning og økonomistyring;1215657000
+Finansdepartementet;1610;Tolletaten;2531409000
+Finansdepartementet;1618;Skatteetaten;9512581000
+Finansdepartementet;1619;Skatteklagenemnda;88790000
+Finansdepartementet;1620;Statistisk sentralbyrå;1054945000
+Finansdepartementet;1632;Kompensasjon for merverdiavgift;36450000000
+Finansdepartementet;1633;Nettoordning, statlig betalt merverdiavgift;11500000000
+Finansdepartementet;1635;Forskuttering av erstatningskrav;1000000
+Finansdepartementet;1650;Statsgjeld, renter mv.;20081400000
+Finansdepartementet;1651;Statsgjeld, avdrag og innløsning;61143000000
+Forsvarsdepartementet;1700;Forsvarsdepartementet;3197673000
+Forsvarsdepartementet;1710;Forsvarsbygg og nybygg og nyanlegg;14686436000
+Forsvarsdepartementet;1716;Forsvarets forskningsinstitutt;375165000
+Forsvarsdepartementet;1720;Forsvaret;49217279000
+Forsvarsdepartementet;1730;Forsvarshistorisk museum;205452000
+Forsvarsdepartementet;1735;Etterretningstjenesten;4838629000
+Forsvarsdepartementet;1740;Statens graderte plattformtjenester;858139000
+Forsvarsdepartementet;1750;Militær støtte til Ukraina;67206000000
+Forsvarsdepartementet;1760;Forsvarsmateriell og større anskaffelser og vedlikehold;38615492000
+Forsvarsdepartementet;1791;Redningshelikoptertjenesten;608658000
+Energidepartementet;1800;Energidepartementet;367764000
+Energidepartementet;1810;Sokkeldirektoratet;558600000
+Energidepartementet;1820;Norges vassdrags- og energidirektorat;13989200000
+Energidepartementet;1825;Energieffektivisering og -omlegging;1513000000
+Energidepartementet;1850;Klima, industri og teknologi;3304000000
+Energidepartementet;1860;Havindustritilsynet;415300000
+Ymse;2309;Tilfeldige utgifter;6300000000
+Statsbankene;2410;Statens lånekasse for utdanning;68331830000
+Statsbankene;2412;Husbanken;32066510000
+Statsbankene;2421;Innovasjon Norge;68534099000
+Statsbankene;2426;Siva SF;533492000
+Statsbankene;2429;Eksportkredittordningen;14900000000
+Statlig petroleumsvirksomhet;2440;Statens direkte økonomiske engasjement i petroleumsvirksomheten;36100000000
+Statens forvaltningsbedrifter;2445;Statsbygg;5321015000
+Statens forvaltningsbedrifter;2460;Eksportfinansiering Norge;109179000
+Statens forvaltningsbedrifter;2470;Statens pensjonskasse;160369000
+Folketrygden;2530;Foreldrepenger;30787000000
+Folketrygden;2531;Bidragsforskott;735000000
+Folketrygden;2540;Stønad under arbeidsledighet til fiskere og fangstmenn;90000000
+Folketrygden;2541;Dagpenger;16867000000
+Folketrygden;2542;Statsgaranti for lønnskrav ved konkurs mv.;1100000000
+Folketrygden;2620;Stønad til enslig mor eller far;1562000000
+Folketrygden;2650;Sykepenger;74941200000
+Folketrygden;2651;Arbeidsavklaringspenger;56550000000
+Folketrygden;2652;Et enklere Nav - forsøk med aktivitetspenger for unge;7000000
+Folketrygden;2655;Uførhet;140921000000
+Folketrygden;2661;Grunn- og hjelpestønad, hjelpemidler mv.;16822115000
+Folketrygden;2670;Alderdom;352070000000
+Folketrygden;2680;Etterlatte;3581200000
+Folketrygden;2686;Stønad ved gravferd;370000000
+Folketrygden;2711;Spesialisthelsetjeneste mv.;8858140000
+Folketrygden;2751;Legemidler mv.;18231600000
+Folketrygden;2752;Refusjon av egenbetaling;9036000000
+Folketrygden;2755;Helsetjenester i kommunene mv.;11067000000
+Folketrygden;2756;Andre helsetjenester;1099200000
+Folketrygden;2790;Andre helsetiltak;278000000
+Statens pensjonsfond utland;2800;Statens pensjonsfond utland;521505600000

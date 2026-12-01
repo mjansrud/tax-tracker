@@ -34,7 +34,7 @@
   },
   {
     "id": "helseforetak-konsulenter-2023",
-    "noder": ["mottaker-rhf", "kap-732"],
+    "noder": ["kap-732", "mottaker-helse-sor-ost", "mottaker-helse-midt-norge", "mottaker-helse-vest", "mottaker-helse-nord"],
     "type": "konsulenter",
     "styrke": "middels",
     "tittel": "Helseforetakene brukte 1,3 milliarder på konsulenter i 2023",
@@ -45,7 +45,7 @@
   },
   {
     "id": "helseplattformen-2025",
-    "noder": ["mottaker-rhf", "kap-732"],
+    "noder": ["mottaker-helse-midt-norge"],
     "type": "overskridelse",
     "styrke": "hoy",
     "tittel": "Helseplattformen i Midt-Norge: «sterkt kritikkverdig» og dyrere enn planlagt",
