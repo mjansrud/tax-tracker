@@ -450,6 +450,14 @@ def flerspraklig(v, foretrukket=("nor", "nob", "eng")):
 
 
 # ---------------------------------------------------------------- Signaler
+def rens_tittel(t):
+    """Fjerner doble ord som TED-titler ofte har («Contract Contract 3301 …») og ekstra mellomrom."""
+    if not t:
+        return t
+    t = re.sub(r"\s+", " ", t).strip()
+    return re.sub(r"\b(\w+)(\s+\1\b)+", r"\1", t, flags=re.IGNORECASE)
+
+
 def lag_signaler(kontrakter):
     sig = []
     auto = [k for k in kontrakter if k.get("opprinnelse") == "ted"]
@@ -542,7 +550,7 @@ def kjør_prosjekt(reg, datadir, maks=None):
         if filter_ord and not any(o in helhet for o in filter_ord):
             continue
         kid = f"ted-{pub}"
-        doc["kilder"][kid] = {"tittel": f"TED {pub}: {d.get('tittel') or tittel_sok}", "url": d["url"],
+        doc["kilder"][kid] = {"tittel": f"TED {pub}: {rens_tittel(d.get('tittel') or tittel_sok)}", "url": d["url"],
                               "type": "offentlig_primær", "hentet": IDAG}
         vinnere = d["vinnere"] or [{}]
         for i, v in enumerate(vinnere):
@@ -554,7 +562,7 @@ def kjør_prosjekt(reg, datadir, maks=None):
                 ekstra["endrer_kunngjoring"] = d["endrer"]
             nye.append({**ekstra, 
                 "id": f"ted-{pub}" + (f"-{i + 1}" if len(vinnere) > 1 else ""),
-                "navn": d.get("tittel") or tittel_sok,
+                "navn": rens_tittel(d.get("tittel") or tittel_sok),
                 "leverandor": {"orgnr": v["orgnr"]} if v.get("orgnr") else ({"navn": v.get("navn"), "land": v.get("land")} if v.get("navn") else None),
                 **({} if v else {"merknad": "Eldre kunngjøring: leverandøren står bare i kunngjøringsteksten (se lenke)."}),
                 "belop_nok": belop,

@@ -97,6 +97,10 @@ class Tester(unittest.TestCase):
         self.assertTrue(d["endring"])
         self.assertEqual((d["endring_for"], d["endring_etter"]), (100.0, 150.0))
 
+    def test_rens_tittel(self):
+        self.assertEqual(I.rens_tittel("Contract Contract 3301 Fire  Extinguishing - New Aker"), "Contract 3301 Fire Extinguishing - New Aker")
+        self.assertEqual(I.rens_tittel("Bybanen til Åsane"), "Bybanen til Åsane")
+
     def test_signaler(self):
         k = [{"id": "a", "navn": "A", "kilde": "ted-1", "opprinnelse": "ted", "antall_tilbud": 1, "prosedyre": "neg-wo-call",
               "belop_nok": 900, "leverandor": {"orgnr": "1"}},

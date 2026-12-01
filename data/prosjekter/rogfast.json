@@ -258,190 +258,6 @@
  },
  "roller": [
   {
-   "enhet": "996441083",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Bjarte Espevik"
-   }
-  },
-  {
-   "enhet": "996441083",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Petter Aanonsen"
-   }
-  },
-  {
-   "enhet": "996441083",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Bjarte Espevik"
-   }
-  },
-  {
-   "enhet": "996441083",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Thorvald Ydstebø"
-   }
-  },
-  {
-   "enhet": "996441083",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Tore Brekke Ydstebø"
-   }
-  },
-  {
-   "enhet": "996441083",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "982519411",
-    "navn": "REVISJON VEST AS"
-   }
-  },
-  {
-   "enhet": "996441083",
-   "rolle": "Regnskapsfører",
-   "rollekode": "REGN",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "983898033",
-    "navn": "PRO-SJEKT REGNSKAP AS"
-   }
-  },
-  {
-   "enhet": "980332977",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Berger Brehmer Johannessen"
-   }
-  },
-  {
-   "enhet": "980332977",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Rene Fischer"
-   }
-  },
-  {
-   "enhet": "980332977",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Kenneth Jensen"
-   }
-  },
-  {
-   "enhet": "980332977",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Ketil Myklebost"
-   }
-  },
-  {
-   "enhet": "980332977",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Christoph Roger Steiner"
-   }
-  },
-  {
-   "enhet": "980332977",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "987009713",
-    "navn": "PRICEWATERHOUSECOOPERS AS"
-   }
-  },
-  {
-   "enhet": "991356959",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Christian Becker"
-   }
-  },
-  {
-   "enhet": "991356959",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Carl Filip Martin Dahlgren"
-   }
-  },
-  {
-   "enhet": "991356959",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Marianne Kvamstrø Lindahl"
-   }
-  },
-  {
-   "enhet": "991356959",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Linda Maria Årsköld"
-   }
-  },
-  {
-   "enhet": "991356959",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "935416779",
-    "navn": "CEDRA NORGE AS"
-   }
-  },
-  {
    "enhet": "962392687",
    "rolle": "Daglig leder",
    "rollekode": "DAGL",
@@ -580,6 +396,190 @@
    "innehaver": {
     "orgnr": "976389387",
     "navn": "ERNST & YOUNG AS"
+   }
+  },
+  {
+   "enhet": "991356959",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Christian Becker"
+   }
+  },
+  {
+   "enhet": "991356959",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Carl Filip Martin Dahlgren"
+   }
+  },
+  {
+   "enhet": "991356959",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Marianne Kvamstrø Lindahl"
+   }
+  },
+  {
+   "enhet": "991356959",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Linda Maria Årsköld"
+   }
+  },
+  {
+   "enhet": "991356959",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "935416779",
+    "navn": "CEDRA NORGE AS"
+   }
+  },
+  {
+   "enhet": "980332977",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Berger Brehmer Johannessen"
+   }
+  },
+  {
+   "enhet": "980332977",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Rene Fischer"
+   }
+  },
+  {
+   "enhet": "980332977",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Kenneth Jensen"
+   }
+  },
+  {
+   "enhet": "980332977",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Ketil Myklebost"
+   }
+  },
+  {
+   "enhet": "980332977",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Christoph Roger Steiner"
+   }
+  },
+  {
+   "enhet": "980332977",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "987009713",
+    "navn": "PRICEWATERHOUSECOOPERS AS"
+   }
+  },
+  {
+   "enhet": "996441083",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Bjarte Espevik"
+   }
+  },
+  {
+   "enhet": "996441083",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Petter Aanonsen"
+   }
+  },
+  {
+   "enhet": "996441083",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Bjarte Espevik"
+   }
+  },
+  {
+   "enhet": "996441083",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Thorvald Ydstebø"
+   }
+  },
+  {
+   "enhet": "996441083",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Tore Brekke Ydstebø"
+   }
+  },
+  {
+   "enhet": "996441083",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "982519411",
+    "navn": "REVISJON VEST AS"
+   }
+  },
+  {
+   "enhet": "996441083",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "983898033",
+    "navn": "PRO-SJEKT REGNSKAP AS"
    }
   }
  ],
