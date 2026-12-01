@@ -67,6 +67,9 @@ Signaler er nøytrale fakta med kontekst, ikke påstander om sløsing. Hvert sig
 `id, navn, leverandor {orgnr | navn, land}, belop_nok, belop_type, dato, antall_tilbud, prosedyre, kunngjoringstype, endring, kilde, sikkerhet, opprinnelse`.
 `opprinnelse: "ted"` betyr at innhenteren har laget raden og vil erstatte den ved neste kjøring. Rader uten `opprinnelse` er lagt inn for hånd og røres aldri. En manuell rad med `ted: "<publiseringsnummer>"` får TED-data i `ted_data` i stedet for å bli duplisert.
 
+### Felt i rammer
+`dato, type, belop_mrd, prisniva, kilde, merknad`. `hoved: true` markerer rammen som gjelder hele prosjektet nå, og den blir `siste_ramme` i indeksen. `delprosjekt: true` betyr at rammen bare gjelder en delstrekning eller et byggetrinn. Den vises i prosjektet, men blir aldri `siste_ramme`.
+
 ### Felt i signaler
 `type` er en av `rammevekst, prognose_over_styringsramme, forsinkelse, avlyst_konkurranse, revisjonsfunn, konkurranse, lav_konkurranse, direkte_anskaffelse, kontraktsendring, konsentrasjon, endringer_kontraktsvekst, konsulentbruk`. `opprinnelse: "auto"` betyr beregnet av innhenteren.
 

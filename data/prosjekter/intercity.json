@@ -8,7 +8,17 @@
    "departement": "Samferdselsdepartementet",
    "kapittel": 1352
   },
-  "rammer": [],
+  "rammer": [
+   {
+    "dato": "2021-12 (statsbudsjett 2022)",
+    "type": "kostnadsramme delprosjekt Dovrebanen Sørli–Åkersvika",
+    "belop_mrd": 7.609,
+    "prisniva": "ikke oppgitt; Samferdselsdepartementet kan prisjustere i senere år",
+    "kilde": "inns13-2022",
+    "delprosjekt": true,
+    "merknad": "Ramme for én delstrekning, ikke for hele InterCity-programmet"
+   }
+  ],
   "finansiering": [],
   "kontrakter": [],
   "signaler": [],
@@ -561,6 +571,12 @@
   "brreg": {
    "tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)",
    "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "inns13-2022": {
+   "tittel": "Innst. 13 S (2021–2022) Innstilling fra finanskomiteen om nasjonalbudsjettet 2022 og forslaget til statsbudsjett, romertall V (fullmakter for investeringsprosjekter)",
+   "url": "https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2021-2022/inns-202122-013s.pdf",
    "type": "offentlig_primær",
    "hentet": "2026-12-01"
   }

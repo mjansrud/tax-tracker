@@ -52,7 +52,17 @@
     "opprinnelse": "ted"
    }
   ],
-  "signaler": [],
+  "signaler": [
+   {
+    "type": "rammevekst",
+    "tekst": "Juni 2022: Statsbyggs nye kostnadsanalyser tilsa en økning i kostnadsrammen for byggeprosjektet på 837 mill. kr (mot budsjettproposisjonen for 2022). I mars 2022 var anslaget en økning på 549 mill. kr. Brukerutstyret, om lag halvparten av samlet kostnad, var ikke ferdig analysert. Samlet kostnadsramme er ikke lagt inn ennå fordi kilden ikke var tilgjengelig.",
+    "kilder": [
+     "nfd-osc-2022",
+     "spm-71464"
+    ],
+    "sikkerhet": "verifisert"
+   }
+  ],
   "status_innhenting": "skjelett: rammer og kontrakter ikke hentet ennå",
   "byggherre": {
    "orgnr": "971278374",
@@ -174,6 +184,18 @@
   "brreg": {
    "tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)",
    "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "nfd-osc-2022": {
+   "tittel": "Brev fra næringsministeren til Stortinget 6. juni 2022: Ocean Space Centre – informasjon om nye kostnadsanslag (vedlegg til Innst. 450 S (2021–2022))",
+   "url": "https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2021-2022/inns-202122-450s-vedlegg.pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "spm-71464": {
+   "tittel": "Stortinget, skriftlig spørsmål 71464 med svar (2022) om kostnadsøkning i Ocean Space Centre",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=71464",
    "type": "offentlig_primær",
    "hentet": "2026-12-01"
   }

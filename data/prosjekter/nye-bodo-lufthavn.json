@@ -9,8 +9,46 @@
    "kapittel": null,
    "merknad": "Avinor AS er statseid; koblingen til statsbudsjettet er ikke kartlagt ennå"
   },
-  "rammer": [],
-  "finansiering": [],
+  "rammer": [
+   {
+    "dato": "2021-12 (statsbudsjett 2022)",
+    "type": "kostnadsramme",
+    "belop_mrd": 6.293,
+    "prisniva": "ikke oppgitt; Samferdselsdepartementet kan prisjustere i senere år",
+    "kilde": "inns13-2022",
+    "hoved": true
+   }
+  ],
+  "finansiering": [
+   {
+    "kilde_aktor": "Staten (prioritert i NTP 2022–2033, Meld. St. 20 (2020–2021), Innst. 653 S)",
+    "belop_mrd": 3.1,
+    "prisniva": "ikke oppgitt i kilden",
+    "merknad": "Statlig bidrag inkludert statlige følgekostnader",
+    "kilde": "dok15-1066-2022",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "kilde_aktor": "Staten, bevilgning til Avinor 2022 (videre planlegging)",
+    "belop_mrd": 0.2,
+    "kilde": "dok15-1066-2022",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "kilde_aktor": "Avinor AS (eget tak)",
+    "belop_mrd": 1.8,
+    "merknad": "KS2 beregnet Avinors bidrag til 2,2 mrd. kr; Avinor satte selv tak på 1,8 mrd. kr ut fra økonomien",
+    "kilde": "dok15-1066-2022",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "kilde_aktor": "Lokalt bidrag",
+    "belop_mrd": null,
+    "merknad": "Nevnt i kilden, beløp ikke hentet",
+    "kilde": "dok15-1066-2022",
+    "sikkerhet": "ukjent"
+   }
+  ],
   "kontrakter": [],
   "signaler": [],
   "status_innhenting": "skjelett: rammer og kontrakter ikke hentet ennå",
@@ -134,6 +172,18 @@
   "brreg": {
    "tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)",
    "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "dok15-1066-2022": {
+   "tittel": "Stortinget, Dokument nr. 15:1066 (2021–2022): skriftlig spørsmål om ny lufthavn i Bodø, besvart av samferdselsministeren 02.02.2022",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qid=87790",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "inns13-2022": {
+   "tittel": "Innst. 13 S (2021–2022) Innstilling fra finanskomiteen om nasjonalbudsjettet 2022 og forslaget til statsbudsjett, romertall V (fullmakter for investeringsprosjekter)",
+   "url": "https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2021-2022/inns-202122-013s.pdf",
    "type": "offentlig_primær",
    "hentet": "2026-12-01"
   }
