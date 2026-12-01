@@ -151,6 +151,10 @@ for (const r of readCsv('data/seed/mottakere.csv')) {
   }
 }
 
+// 5b. KOSTRA: hva kommunene bruker frie inntekter på (data/seed/kostra.json, scripts/fetch-kostra.ts)
+const kostra = existsSync(join(ROOT, 'data/seed/kostra.json')) ? readJson<any>('data/seed/kostra.json') : null;
+if (kostra) kilder.kostra = { tittel: kostra.kilde.tittel, url: kostra.kilde.url, type: 'offentlig_primær' };
+
 // 6. Signaler (manuelt kuraterte, med kilde)
 const signaler: Signal[] = readJson<any[]>('data/seed/signaler.json').map((s) => ({
   ...s, kilder: [s.kilde],
@@ -246,7 +250,7 @@ if (feil.length) {
 
 const graph: Graph = {
   meta: { aar: AAR, generert: new Date().toISOString(), budsjett: 'Saldert budsjett 2026', total: ut, forbruk, versjon: '0.2' },
-  kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere,
+  kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, kostra,
 };
 mkdirSync(join(ROOT, 'public/data'), { recursive: true });
 writeFileSync(join(ROOT, 'public/data/graph.json'), JSON.stringify(graph));

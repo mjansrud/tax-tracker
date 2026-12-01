@@ -13,3 +13,5 @@ helse-nord;Helse Nord RHF;foretak;732:75;Basisbevilgningen. Foretakene får i ti
 nav;Arbeids- og velferdsetaten (Nav);virksomhet;605;Driftsbudsjettet til Nav. Ytelsene Nav betaler ut ligger i folketrygden.
 politiet;Politiet;virksomhet;440;
 kirken;Den norske kirke;trossamfunn;880;
+kommunene;Kommunene;kommuner;571:60,571:61,571:62,571:64,571:66,571:67;Rammetilskuddet er frie midler. Kommunene bestemmer selv hva pengene brukes til, sammen med skatteinntektene sine.
+fylkeskommunene;Fylkeskommunene;fylkeskommuner;572;Rammetilskuddet er frie midler. Fylkene bruker dem særlig på videregående skole, fylkesveier og kollektivtrafikk.

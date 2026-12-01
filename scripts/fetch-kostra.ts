@@ -1,0 +1,74 @@
+// Henter KOSTRA-tall fra SSB (tabell 12362, kommunekonsern) og lagrer dem i data/seed/kostra.json.
+// Netto driftsutgifter er det kommunene betaler med frie inntekter, altså skatt og rammetilskudd
+// fra staten. Derfor er det dette tallet som viser hva rammetilskuddet faktisk ender opp som.
+// Kjøres av den nattlige jobben; resultatet sjekkes inn slik at bygget ikke trenger nett.
+import { writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { ROOT } from './lib.ts';
+
+const TABELL = '12362';
+const URL = `https://data.ssb.no/api/v0/no/table/${TABELL}`;
+// Tjenesteområder som finansieres av frie inntekter. VAR og næring dekkes i hovedsak av gebyrer og
+// salgsinntekter, og fellesutgifter er negative på grunn av pensjonsføringer, så de er utelatt.
+const OMR = ['FGK9', 'FGK8b', 'FGK7', 'FGK6a', 'FGK12', 'FGK1b', 'FGK2', 'FGK13', 'FGK5', 'FGK17', 'FGK3', 'FGK15', 'FGK1a', 'FGK16'];
+
+async function query(region: string[] | '*', contents: string[], years: string[]) {
+  const body = {
+    query: [
+      { code: 'KOKkommuneregion0000', selection: region === '*' ? { filter: 'all', values: ['*'] } : { filter: 'item', values: region } },
+      { code: 'KOKfunksjon0000', selection: { filter: 'item', values: OMR } },
+      { code: 'KOKart0000', selection: { filter: 'item', values: ['AGD2'] } },
+      { code: 'ContentsCode', selection: { filter: 'item', values: contents } },
+      { code: 'Tid', selection: { filter: 'item', values: years } },
+    ],
+    response: { format: 'json-stat2' },
+  };
+  const res = await fetch(URL, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
+  if (!res.ok) throw new Error(`SSB ${TABELL}: HTTP ${res.status}`);
+  const d: any = await res.json();
+  const dims = d.id.map((i: string) => d.dimension[i].category);
+  const keys: string[][] = dims.map((c: any) => Object.keys(c.index).sort((a, b) => c.index[a] - c.index[b]));
+  const out: { r: string; f: string; c: string; t: string; v: number | null }[] = [];
+  let i = 0;
+  const walk = (lvl: number, acc: string[]) => {
+    if (lvl === keys.length) { out.push({ r: acc[0], f: acc[1], c: acc[3], t: acc[4], v: d.value[i++] }); return; }
+    for (const k of keys[lvl]) walk(lvl + 1, [...acc, k]);
+  };
+  walk(0, []);
+  return { rows: out, labels: dims[0].label as Record<string, string>, funk: dims[1].label as Record<string, string>, updated: d.updated as string };
+}
+
+// Finn siste år med tall
+const meta: any = await (await fetch(URL)).json();
+const years: string[] = meta.variables.find((v: any) => v.code === 'Tid').values;
+const aar = years[years.length - 1], forrige = years[years.length - 2];
+
+const landet = await query(['EAK'], ['KOSbelop0000', 'KOSbelopinnbygge0000'], [forrige, aar]);
+const komm = await query('*', ['KOSbelopinnbygge0000'], [aar]);
+
+const omrader = OMR.map((f) => {
+  const get = (c: string, t: string) => landet.rows.find((r) => r.f === f && r.c === c && r.t === t)?.v ?? null;
+  return { id: f, navn: landet.funk[f].replace(/, kommune$/, ''), netto1000: get('KOSbelop0000', aar), nettoForrige1000: get('KOSbelop0000', forrige), perInnbygger: get('KOSbelopinnbygge0000', aar) };
+});
+
+const kommuner: Record<string, { navn: string; v: (number | null)[] }> = {};
+for (const r of komm.rows) {
+  if (!/^\d{4}$/.test(r.r)) continue;
+  const k = (kommuner[r.r] ??= { navn: komm.labels[r.r].replace(/ \(\d{4}-\d{4}\)$/, ''), v: OMR.map(() => null) });
+  k.v[OMR.indexOf(r.f)] = r.v;
+}
+for (const [k, v] of Object.entries(kommuner)) if (v.v.every((x) => x === null)) delete kommuner[k];
+
+const median = OMR.map((_, i) => {
+  const xs = Object.values(kommuner).map((k) => k.v[i]).filter((x): x is number => x !== null).sort((a, b) => a - b);
+  return xs.length ? xs[Math.floor(xs.length / 2)] : null;
+});
+
+const n = Object.keys(kommuner).length;
+if (n < 300) throw new Error(`Bare ${n} kommuner med tall, forventet over 300`);
+writeFileSync(join(ROOT, 'data/seed/kostra.json'), JSON.stringify({
+  aar: Number(aar), forrige: Number(forrige), oppdatert: landet.updated,
+  kilde: { tittel: `SSB: KOSTRA tabell ${TABELL}, utgifter til tjenesteområdene, kommunekonsern`, url: `https://www.ssb.no/statbank/table/${TABELL}` },
+  omrader, median, kommuner,
+}) + '\n');
+console.log(`kostra.json: ${n} kommuner, ${OMR.length} tjenesteområder, år ${aar}`);

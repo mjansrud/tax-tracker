@@ -8,6 +8,8 @@ Tallene ligger i `data/seed/`, og `scripts/build-graph.ts` kontrollerer alle sum
 | Utgifter per departement/område (26 rader) og inntekter (22 rader) | Stortinget, *Statsbudsjettet 2026* («Blå bok»), del I: https://stortinget.no/globalassets/pdf/budsjettsiden/blaabok_2026.pdf | 1000 kr |
 | Kapittelsummer, 14 departementer (kap. 1–1161) | Stortinget, *Saldert budsjett 2026*: https://www.stortinget.no/globalassets/pdf/budsjettsiden/statsbudsjettet-2026/saldert-budsjett-2026.pdf | kr |
 | Alle utgiftskapitler og -poster (inkl. folketrygden) | Saldert budsjett 2026, lest med `scripts/parse-saldert.ts` | kr |
+| Utvikling 2024 og 2025 per kapittel og post | Stortinget, *Bevilgningsvedtak i saldert budsjett 2024/2025*, samme parser, lagret i `data/seed/historikk/` | kr |
+| Hva kommunene bruker penger på, per kommune og tjeneste | SSB, KOSTRA tabell 12362 (netto driftsutgifter, kommunekonsern), hentet med `scripts/fetch-kostra.ts` til `data/seed/kostra.json` | 1000 kr og kr per innbygger |
 
 ## Kontrollsummer (alle stemmer til kronen)
 - Sum av 26 utgiftsrader = 2 965 172 156 (1000 kr) = dokumentets «Sum utgifter».
@@ -22,11 +24,17 @@ Tallene ligger i `data/seed/`, og `scripts/build-graph.ts` kontrollerer alle sum
 - Noen kapittelnavn er forkortet eller presisert (f.eks. kap. 43 «Sivilombudet», kap. 44 «EOS-utvalget»).
 - Endringer etter salderingen (revidert nasjonalbudsjett, nysaldering) er ikke med.
 
+## KOSTRA
+- Netto driftsutgifter er det kommunene betaler med frie inntekter, altså skatt og rammetilskudd. Derfor brukes netto, ikke brutto.
+- Vann, avløp og renovasjon og næringsforvaltning er utelatt fordi de i hovedsak dekkes av gebyrer og salg. Fellesutgifter er utelatt fordi de er negative på grunn av pensjonsføringer.
+- «Typisk kommune» er medianen av alle kommunene. Mange kommuner er små, så medianen ligger over landssnittet. Begge vises.
+- En kommune markeres oransje på en tjeneste når den bruker minst 50 % mer per innbygger enn medianen. Det er et spørsmål, ikke en dom: små kommuner, spredt bosetting og alderssammensetning gir store forskjeller.
+- Mottakeren «Kommunene» får postene 60–67 i kap. 571. Post 21 er statens egne driftsutgifter og går ikke til kommunene.
+
 ## Neste nivåer
-1. Resten av kapitlene, og postnivå (drift/investering/tilskudd), fra saldert budsjett eller statsbudsjettet.no sine datasett.
-2. Statsregnskapet (DFØ) for faktiske utbetalinger.
-3. KOSTRA (SSB) for hva kommunene bruker rammetilskuddet på.
-4. Doffin/TED for offentlige kontrakter (utlysninger og tildelinger, ikke utbetalinger).
+1. Statsregnskapet (DFØ) for faktiske utbetalinger. statsregnskapet.no har ingen enkel nedlasting, og Gul bok på regjeringen.no er bak en tilgangssperre for automatiske klienter.
+2. KOSTRA for fylkeskommunene (kap. 572).
+3. Doffin/TED for offentlige kontrakter (utlysninger og tildelinger, ikke utbetalinger).
 5. Tilskuddsmottakere der det finnes åpne data (Forskningsrådets prosjektbank, Norads bistandsstatistikk, Landbruksdirektoratet).
 
 ## Signaler

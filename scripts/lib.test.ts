@@ -30,3 +30,12 @@ test('grafen bygges og summene stemmer', () => {
   for (const n of Object.values<any>(g.noder)) if (n.type === 'post' && n.belop < 0) neg['kap-' + n.kap] = (neg['kap-' + n.kap] ?? 0) - n.belop;
   for (const id of Object.keys(out)) if (inn[id] !== undefined && id !== 'statskassen') assert.ok(out[id] <= inn[id] + (neg[id] ?? 0) + 1, `${id} gir mer enn den får`);
 });
+
+test('KOSTRA: kommunene får tall og mottakeren Kommunene får rammetilskuddet', () => {
+  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  assert.ok(g.kostra, 'kostra mangler');
+  assert.ok(Object.keys(g.kostra.kommuner).length > 300);
+  assert.equal(g.kostra.median.length, g.kostra.omrader.length);
+  const inn = g.flyt.filter((f: any) => f.til === 'mottaker-kommunene').reduce((s: number, f: any) => s + f.belop, 0);
+  assert.ok(inn > 200e9, `Kommunene får bare ${inn}`);
+});
