@@ -799,15 +799,15 @@ function llPlot(rows: Leder[]) {
   const X = (a: number) => m.l + (Math.log10(a) - lo) / (hi - lo) * (W - m.l - m.r);
   const Y = (v: number) => H - m.b - v / yMax * (H - m.t - m.b);
   const col = (s?: string) => SEK.find((k) => k[0] === s)?.[2] ?? '#7b8a9c';
-  const xt: string[] = []; for (let e = lo; e <= hi; e++) { const v = 10 ** e; xt.push(`<line x1="${X(v)}" x2="${X(v)}" y1="${m.t}" y2="${H - m.b}" stroke="#e3e8ee"/><text x="${X(v)}" y="${H - m.b + 16}" text-anchor="middle">${v.toLocaleString('nb-NO')}</text>`); }
-  const yt: string[] = []; const step = 4e6; for (let v = 0; v <= yMax; v += step) yt.push(`<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="#e3e8ee"/><text x="${m.l - 6}" y="${Y(v) + 4}" text-anchor="end">${v / 1e6} mill</text>`);
+  const xt: string[] = []; for (let e = lo; e <= hi; e++) { const v = 10 ** e; xt.push(`<line x1="${X(v)}" x2="${X(v)}" y1="${m.t}" y2="${H - m.b}" class="llgrid"/><text x="${X(v)}" y="${H - m.b + 16}" text-anchor="middle">${v.toLocaleString('nb-NO')}</text>`); }
+  const yt: string[] = []; const step = 4e6; for (let v = 0; v <= yMax; v += step) yt.push(`<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}" class="llgrid"/><text x="${m.l - 6}" y="${Y(v) + 4}" text-anchor="end">${v / 1e6} mill</text>`);
   const top = new Set(pts.slice(0, 3));
   const dots = pts.slice().reverse().map((l) => {
     const c = col(l.sektor), cx = X(l.ansatte!), cy = Y(l.total!);
     const tip = `${l.org}${l.navn ? ', ' + l.navn : ''} (${l.aar}${l.helaar === false ? ', ikke helt år' : ''}): ${kr(l.total!)}, ${l.ansatte!.toLocaleString('nb-NO')} ansatte`;
-    return `<g class="lldot"><title>${esc(tip)}</title><circle cx="${cx}" cy="${cy}" r="10" fill="transparent"/><circle cx="${cx}" cy="${cy}" r="5" fill="${l.helaar === false ? '#fff' : c}" stroke="${l.helaar === false ? c : '#fff'}" stroke-width="2"/>${top.has(l) ? `<text x="${cx + 8}" y="${cy + 4}" class="lllab">${esc(l.org)}</text>` : ''}</g>`;
+    return `<g class="lldot"><title>${esc(tip)}</title><circle cx="${cx}" cy="${cy}" r="10" fill="transparent"/><circle cx="${cx}" cy="${cy}" r="5" style="fill:${l.helaar === false ? 'var(--bg)' : c};stroke:${l.helaar === false ? c : 'var(--bg)'}" stroke-width="2"/>${top.has(l) ? `<text x="${cx + 8}" y="${cy + 4}" class="lllab">${esc(l.org)}</text>` : ''}</g>`;
   }).join('');
-  $('llplot').innerHTML = `<div class="lllegend">${SEK.filter((k) => pts.some((p) => p.sektor === k[0])).map(([, t, c]) => `<span><b style="background:${c}"></b>${esc(t)}</span>`).join('')}<span><b style="background:#fff;border:2px solid #7b8a9c"></b>Ikke helt år</span></div>
+  $('llplot').innerHTML = `<div class="lllegend">${SEK.filter((k) => pts.some((p) => p.sektor === k[0])).map(([, t, c]) => `<span><b style="background:${c}"></b>${esc(t)}</span>`).join('')}<span><b style="background:var(--bg);border:2px solid var(--mut)"></b>Ikke helt år</span></div>
     <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Toppledernes samlede godtgjørelse mot antall ansatte i virksomheten" class="llsvg">${xt.join('')}${yt.join('')}${dots}
     <text x="${(W + m.l) / 2}" y="${H - 4}" text-anchor="middle" class="llax">Ansatte i virksomheten (logaritmisk skala)</text></svg>
     <p class="sub">Hver prikk er én toppleder (${pts.length} med kjent antall ansatte). Hold over en prikk for navn og beløp; tabellen under har alle tallene med kilde. Størrelse forklarer bare en del av forskjellene. Ansvar, marked og eierstyring kan gi gode grunner til høyere eller lavere lønn.</p>`;
