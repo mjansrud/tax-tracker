@@ -56,7 +56,7 @@
    },
    {
     "id": "ted-138155-2026",
-    "navn": "Contract Contract 2410 Casting, Masonry and Core Drilling - New Aker",
+    "navn": "Contract 2410 Casting, Masonry and Core Drilling - New Aker",
     "leverandor": {
      "orgnr": "988417319"
     },
@@ -75,7 +75,7 @@
    },
    {
     "id": "ted-170849-2026",
-    "navn": "Contract Contract 3301 Fire Extinguishing - New Aker",
+    "navn": "Contract 3301 Fire Extinguishing - New Aker",
     "leverandor": {
      "orgnr": "912695573"
     },
@@ -94,7 +94,7 @@
    },
    {
     "id": "ted-221988-2026",
-    "navn": "Contract Contract 2414 Locks and fittings - New Aker",
+    "navn": "Contract 2414 Locks and fittings - New Aker",
     "leverandor": {
      "orgnr": "929633504"
     },
@@ -113,7 +113,7 @@
    },
    {
     "id": "ted-226582-2026",
-    "navn": "Contract Contract 6301 Plumbing Post - New Aker",
+    "navn": "Contract 6301 Plumbing Post - New Aker",
     "leverandor": {
      "orgnr": "821876982"
     },
@@ -151,7 +151,7 @@
    },
    {
     "id": "ted-701899-2026",
-    "navn": "Contract Contract 2461 Painting work 1 - New Aker",
+    "navn": "Contract 2461 Painting work 1 - New Aker",
     "leverandor": {
      "orgnr": "960992482"
     },
@@ -191,7 +191,7 @@
    {
     "type": "lav_konkurranse",
     "kontrakt": "ted-170849-2026",
-    "tekst": "«Contract Contract 3301 Fire Extinguishing - New Aker» fikk 2 tilbud.",
+    "tekst": "«Contract 3301 Fire Extinguishing - New Aker» fikk 2 tilbud.",
     "kilder": [
      "ted-170849-2026"
     ],
@@ -201,7 +201,7 @@
    {
     "type": "lav_konkurranse",
     "kontrakt": "ted-221988-2026",
-    "tekst": "«Contract Contract 2414 Locks and fittings - New Aker» fikk 1 tilbud.",
+    "tekst": "«Contract 2414 Locks and fittings - New Aker» fikk 1 tilbud.",
     "kilder": [
      "ted-221988-2026"
     ],
@@ -335,58 +335,140 @@
  },
  "roller": [
   {
-   "enhet": "988417319",
+   "enhet": "912695573",
    "rolle": "Daglig leder",
    "rollekode": "DAGL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Søren Elkiær Christensen"
+    "person": "Gunnar Løken"
    }
   },
   {
-   "enhet": "988417319",
+   "enhet": "912695573",
    "rolle": "Styrets leder",
    "rollekode": "LEDE",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Anders Lennart Johansson"
+    "person": "Erik Samuel Johannes Asarnoj"
    }
   },
   {
-   "enhet": "988417319",
+   "enhet": "912695573",
    "rolle": "Styremedlem",
    "rollekode": "MEDL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Søren Elkiær Christensen"
+    "person": "Gunnar Løken"
    }
   },
   {
-   "enhet": "988417319",
+   "enhet": "912695573",
    "rolle": "Styremedlem",
    "rollekode": "MEDL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Ingrid Helene Tegenkvist"
+    "person": "Tommy Skagestad"
    }
   },
   {
-   "enhet": "988417319",
+   "enhet": "912695573",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Åsa Viktoria Skarbrandt"
+   }
+  },
+  {
+   "enhet": "912695573",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Anna Viktoria Crona"
+   }
+  },
+  {
+   "enhet": "912695573",
    "rolle": "Revisor",
    "rollekode": "REVI",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "orgnr": "987009713",
-    "navn": "PRICEWATERHOUSECOOPERS AS"
+    "orgnr": "915380875",
+    "navn": "REVISJONSFIRMA ELIASSEN AS"
    }
   },
   {
-   "enhet": "988417319",
+   "enhet": "912695573",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "921836929",
+    "navn": "XACT REGNSKAP AS"
+   }
+  },
+  {
+   "enhet": "929633504",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Rutger In 't Hof"
+   }
+  },
+  {
+   "enhet": "929633504",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Stephen Alfred Bewick"
+   }
+  },
+  {
+   "enhet": "929633504",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Karin Wanner"
+   }
+  },
+  {
+   "enhet": "929633504",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Kenth Roland Granljung"
+   }
+  },
+  {
+   "enhet": "929633504",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "976389387",
+    "navn": "ERNST & YOUNG AS"
+   }
+  },
+  {
+   "enhet": "929633504",
    "rolle": "Regnskapsfører",
    "rollekode": "REGN",
    "kilde": "brreg",
@@ -397,14 +479,25 @@
    }
   },
   {
-   "enhet": "988417319",
+   "enhet": "929633504",
    "rolle": "Regnskapsfører",
    "rollekode": "REGN",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "orgnr": "982741076",
-    "navn": "ABACUS ØKONOMITJENESTER AS"
+    "orgnr": "935416779",
+    "navn": "CEDRA NORGE AS"
+   }
+  },
+  {
+   "enhet": "929633504",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "983338917",
+    "navn": "AZETS INSIGHT AS"
    }
   },
   {
@@ -459,6 +552,47 @@
    "innehaver": {
     "orgnr": "922178003",
     "navn": "SWISSLOG HEALTHCARE AG"
+   }
+  },
+  {
+   "enhet": "960992482",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Gisle Grave"
+   }
+  },
+  {
+   "enhet": "960992482",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Jan Roger Strømsrud"
+   }
+  },
+  {
+   "enhet": "960992482",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Martin Björn Bernhard Jacobsson"
+   }
+  },
+  {
+   "enhet": "960992482",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "935416779",
+    "navn": "CEDRA NORGE AS"
    }
   },
   {
@@ -576,181 +710,58 @@
    }
   },
   {
-   "enhet": "912695573",
+   "enhet": "988417319",
    "rolle": "Daglig leder",
    "rollekode": "DAGL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Gunnar Løken"
+    "person": "Søren Elkiær Christensen"
    }
   },
   {
-   "enhet": "912695573",
+   "enhet": "988417319",
    "rolle": "Styrets leder",
    "rollekode": "LEDE",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Erik Samuel Johannes Asarnoj"
+    "person": "Anders Lennart Johansson"
    }
   },
   {
-   "enhet": "912695573",
+   "enhet": "988417319",
    "rolle": "Styremedlem",
    "rollekode": "MEDL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Gunnar Løken"
+    "person": "Søren Elkiær Christensen"
    }
   },
   {
-   "enhet": "912695573",
+   "enhet": "988417319",
    "rolle": "Styremedlem",
    "rollekode": "MEDL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Tommy Skagestad"
+    "person": "Ingrid Helene Tegenkvist"
    }
   },
   {
-   "enhet": "912695573",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Åsa Viktoria Skarbrandt"
-   }
-  },
-  {
-   "enhet": "912695573",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Anna Viktoria Crona"
-   }
-  },
-  {
-   "enhet": "912695573",
+   "enhet": "988417319",
    "rolle": "Revisor",
    "rollekode": "REVI",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "orgnr": "915380875",
-    "navn": "REVISJONSFIRMA ELIASSEN AS"
+    "orgnr": "987009713",
+    "navn": "PRICEWATERHOUSECOOPERS AS"
    }
   },
   {
-   "enhet": "912695573",
-   "rolle": "Regnskapsfører",
-   "rollekode": "REGN",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "921836929",
-    "navn": "XACT REGNSKAP AS"
-   }
-  },
-  {
-   "enhet": "960992482",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Gisle Grave"
-   }
-  },
-  {
-   "enhet": "960992482",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Jan Roger Strømsrud"
-   }
-  },
-  {
-   "enhet": "960992482",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Martin Björn Bernhard Jacobsson"
-   }
-  },
-  {
-   "enhet": "960992482",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "935416779",
-    "navn": "CEDRA NORGE AS"
-   }
-  },
-  {
-   "enhet": "929633504",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Rutger In 't Hof"
-   }
-  },
-  {
-   "enhet": "929633504",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Stephen Alfred Bewick"
-   }
-  },
-  {
-   "enhet": "929633504",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Karin Wanner"
-   }
-  },
-  {
-   "enhet": "929633504",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Kenth Roland Granljung"
-   }
-  },
-  {
-   "enhet": "929633504",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "976389387",
-    "navn": "ERNST & YOUNG AS"
-   }
-  },
-  {
-   "enhet": "929633504",
+   "enhet": "988417319",
    "rolle": "Regnskapsfører",
    "rollekode": "REGN",
    "kilde": "brreg",
@@ -761,25 +772,14 @@
    }
   },
   {
-   "enhet": "929633504",
+   "enhet": "988417319",
    "rolle": "Regnskapsfører",
    "rollekode": "REGN",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "orgnr": "935416779",
-    "navn": "CEDRA NORGE AS"
-   }
-  },
-  {
-   "enhet": "929633504",
-   "rolle": "Regnskapsfører",
-   "rollekode": "REGN",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "983338917",
-    "navn": "AZETS INSIGHT AS"
+    "orgnr": "982741076",
+    "navn": "ABACUS ØKONOMITJENESTER AS"
    }
   }
  ],
@@ -809,25 +809,25 @@
    "hentet": "2026-12-01"
   },
   "ted-138155-2026": {
-   "tittel": "TED 138155-2026: Contract Contract 2410 Casting, Masonry and Core Drilling - New Aker",
+   "tittel": "TED 138155-2026: Contract 2410 Casting, Masonry and Core Drilling - New Aker",
    "url": "https://ted.europa.eu/en/notice/138155-2026/pdf",
    "type": "offentlig_primær",
    "hentet": "2026-12-01"
   },
   "ted-170849-2026": {
-   "tittel": "TED 170849-2026: Contract Contract 3301 Fire Extinguishing - New Aker",
+   "tittel": "TED 170849-2026: Contract 3301 Fire Extinguishing - New Aker",
    "url": "https://ted.europa.eu/en/notice/170849-2026/pdf",
    "type": "offentlig_primær",
    "hentet": "2026-12-01"
   },
   "ted-221988-2026": {
-   "tittel": "TED 221988-2026: Contract Contract 2414 Locks and fittings - New Aker",
+   "tittel": "TED 221988-2026: Contract 2414 Locks and fittings - New Aker",
    "url": "https://ted.europa.eu/en/notice/221988-2026/pdf",
    "type": "offentlig_primær",
    "hentet": "2026-12-01"
   },
   "ted-226582-2026": {
-   "tittel": "TED 226582-2026: Contract Contract 6301 Plumbing Post - New Aker",
+   "tittel": "TED 226582-2026: Contract 6301 Plumbing Post - New Aker",
    "url": "https://ted.europa.eu/en/notice/226582-2026/pdf",
    "type": "offentlig_primær",
    "hentet": "2026-12-01"
@@ -839,7 +839,7 @@
    "hentet": "2026-12-01"
   },
   "ted-701899-2026": {
-   "tittel": "TED 701899-2026: Contract Contract 2461 Painting work 1 - New Aker",
+   "tittel": "TED 701899-2026: Contract 2461 Painting work 1 - New Aker",
    "url": "https://ted.europa.eu/en/notice/701899-2026/pdf",
    "type": "offentlig_primær",
    "hentet": "2026-12-01"

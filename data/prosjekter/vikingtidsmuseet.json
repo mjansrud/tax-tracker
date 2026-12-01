@@ -181,6 +181,142 @@
  },
  "roller": [
   {
+   "enhet": "914601290",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Anders Fredrik Gustafsson"
+   }
+  },
+  {
+   "enhet": "914601290",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Anders Fredrik Gustafsson"
+   }
+  },
+  {
+   "enhet": "914601290",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Alfred Beck"
+   }
+  },
+  {
+   "enhet": "914601290",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "987009713",
+    "navn": "PRICEWATERHOUSECOOPERS AS"
+   }
+  },
+  {
+   "enhet": "914601290",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "983338917",
+    "navn": "AZETS INSIGHT AS"
+   }
+  },
+  {
+   "enhet": "934763505",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Jon Arve Rognerud"
+   }
+  },
+  {
+   "enhet": "934763505",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Ivar Galaaen"
+   }
+  },
+  {
+   "enhet": "934763505",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Christian Roth"
+   }
+  },
+  {
+   "enhet": "934763505",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "987009713",
+    "navn": "PRICEWATERHOUSECOOPERS AS"
+   }
+  },
+  {
+   "enhet": "929067576",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Björn Erik Spångmark"
+   }
+  },
+  {
+   "enhet": "929067576",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "993606650",
+    "navn": "BDO AS"
+   }
+  },
+  {
+   "enhet": "929067576",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "983338917",
+    "navn": "AZETS INSIGHT AS"
+   }
+  },
+  {
+   "enhet": "929067576",
+   "rolle": "Oppl om foretaket i hjemlandet",
+   "rollekode": "HFOR",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "929070968",
+    "navn": "ERCO LIGHTING AB"
+   }
+  },
+  {
    "enhet": "970999507",
    "rolle": "Daglig leder",
    "rollekode": "DAGL",
@@ -269,142 +405,6 @@
    "innehaver": {
     "orgnr": "976389387",
     "navn": "ERNST & YOUNG AS"
-   }
-  },
-  {
-   "enhet": "929067576",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Björn Erik Spångmark"
-   }
-  },
-  {
-   "enhet": "929067576",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "993606650",
-    "navn": "BDO AS"
-   }
-  },
-  {
-   "enhet": "929067576",
-   "rolle": "Regnskapsfører",
-   "rollekode": "REGN",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "983338917",
-    "navn": "AZETS INSIGHT AS"
-   }
-  },
-  {
-   "enhet": "929067576",
-   "rolle": "Oppl om foretaket i hjemlandet",
-   "rollekode": "HFOR",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "929070968",
-    "navn": "ERCO LIGHTING AB"
-   }
-  },
-  {
-   "enhet": "934763505",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Jon Arve Rognerud"
-   }
-  },
-  {
-   "enhet": "934763505",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Ivar Galaaen"
-   }
-  },
-  {
-   "enhet": "934763505",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Christian Roth"
-   }
-  },
-  {
-   "enhet": "934763505",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "987009713",
-    "navn": "PRICEWATERHOUSECOOPERS AS"
-   }
-  },
-  {
-   "enhet": "914601290",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Anders Fredrik Gustafsson"
-   }
-  },
-  {
-   "enhet": "914601290",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Anders Fredrik Gustafsson"
-   }
-  },
-  {
-   "enhet": "914601290",
-   "rolle": "Varamedlem",
-   "rollekode": "VARA",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Alfred Beck"
-   }
-  },
-  {
-   "enhet": "914601290",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "987009713",
-    "navn": "PRICEWATERHOUSECOOPERS AS"
-   }
-  },
-  {
-   "enhet": "914601290",
-   "rolle": "Regnskapsfører",
-   "rollekode": "REGN",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "983338917",
-    "navn": "AZETS INSIGHT AS"
    }
   }
  ],

@@ -159,87 +159,6 @@
  },
  "roller": [
   {
-   "enhet": "975840905",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Marius Barhaugen"
-   }
-  },
-  {
-   "enhet": "975840905",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Haakon Hjalmar Dahl"
-   }
-  },
-  {
-   "enhet": "975840905",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Heidi Anita Olsen"
-   }
-  },
-  {
-   "enhet": "975840905",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Liv Egelund Sohlberg"
-   }
-  },
-  {
-   "enhet": "975840905",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Berit Opøien"
-   }
-  },
-  {
-   "enhet": "975840905",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Marius Barhaugen"
-   }
-  },
-  {
-   "enhet": "975840905",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Johan Sohlberg"
-   }
-  },
-  {
-   "enhet": "975840905",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "935416779",
-    "navn": "CEDRA NORGE AS"
-   }
-  },
-  {
    "enhet": "922397309",
    "rolle": "Daglig leder",
    "rollekode": "DAGL",
@@ -339,6 +258,87 @@
    "innehaver": {
     "orgnr": "930696390",
     "navn": "RAFO REGNSKAP OG RÅDGIVNING AS"
+   }
+  },
+  {
+   "enhet": "975840905",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Marius Barhaugen"
+   }
+  },
+  {
+   "enhet": "975840905",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Haakon Hjalmar Dahl"
+   }
+  },
+  {
+   "enhet": "975840905",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Heidi Anita Olsen"
+   }
+  },
+  {
+   "enhet": "975840905",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Liv Egelund Sohlberg"
+   }
+  },
+  {
+   "enhet": "975840905",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Berit Opøien"
+   }
+  },
+  {
+   "enhet": "975840905",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Marius Barhaugen"
+   }
+  },
+  {
+   "enhet": "975840905",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Johan Sohlberg"
+   }
+  },
+  {
+   "enhet": "975840905",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "935416779",
+    "navn": "CEDRA NORGE AS"
    }
   }
  ],
