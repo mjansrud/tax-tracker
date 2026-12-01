@@ -835,9 +835,12 @@ function dirPanel(id: string) {
 // ---------- Oppstart ----------
 async function main() {
   $('panel').innerHTML = '<p class="sub">Laster budsjettdata …</p>';
-  const res = await fetch(new URL('data/graph.json', document.baseURI));
-  if (!res.ok) throw new Error('Fikk ikke lastet data');
-  index(await res.json());
+  // Kjernen (strømmen) og detaljene (støtte, innkjøp, KOSTRA m.m.) hentes samtidig; strømmen vises så snart kjernen er klar
+  const res = fetch(new URL('data/graph.json', document.baseURI));
+  const det = fetch(new URL('data/detaljer.json', document.baseURI)).then((r) => { if (!r.ok) throw new Error('Fikk ikke lastet detaljene'); return r.json(); });
+  const r = await res;
+  if (!r.ok) throw new Error('Fikk ikke lastet data');
+  index(await r.json());
   flow = new Flow($('flow') as unknown as SVGSVGElement, $('particles') as HTMLCanvasElement, $('stage'), go);
   document.addEventListener('click', (e) => {
     const b = (e.target as Element).closest('[data-go]') as HTMLElement | null;
@@ -852,17 +855,12 @@ async function main() {
     try { localStorage.setItem('skatteflyt:skatt', ti.value); } catch { /* ignorer */ }
     const n = byId.get(current); if (n && n.type !== 'prosjekt') panelNode(n);
   });
-  buildOrgs();
   setupSearch();
   setupSignals();
   hundred();
   setupLeaders();
   setupDirectors();
   setupChanges();
-  setupKommune();
-  setupSpent();
-  setupConsultants();
-  setupStotte();
   setupDekning();
   if (G.kontroll) $("kontroll").textContent = `Ved siste oppdatering (${new Date(G.kontroll.bygget).toLocaleDateString("nb-NO", { day: "numeric", month: "long", year: "numeric" })}) stemte alle ${G.kontroll.antall.toLocaleString("nb-NO")} kontrollsummene til kronen. Blant annet sender hvert ledd i pengestrømmen videre nøyaktig det det får inn.`;
   const used = new Set<string>([...G.flyt.map((f) => f.kilde), ...Object.values(G.noder).map((n) => n.kilde ?? ''), ...Object.keys(G.kilder).filter((k) => /^(regnskap|raadata|saldert20|kostra|stotte|helse|forskning|kultur|ytelser|kjoper-|landbruk|uh|moms|fylker)/.test(k))]);
@@ -871,7 +869,19 @@ async function main() {
   const li = (k: { url: string; tittel: string }) => `<li><a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a></li>`;
   $('sources').innerHTML = other.map(li).join('') + (ted.length ? `<li><details><summary>${ted.length} kunngjøringer fra TED (EUs database for offentlige anskaffelser)</summary><ul>${ted.map(li).join('')}</ul></details></li>` : '');
   $('meta').textContent = `${G.meta.budsjett}. Data bygget ${new Date(G.meta.generert).toLocaleDateString('nb-NO')}. ${Object.keys(G.noder).length} noder og ${G.signaler.length} signaler.`;
-  addEventListener('hashchange', route);
+  const detaljer = det.then((d) => {
+    Object.assign(G, d);
+    buildOrgs();
+    setupKommune();
+    setupSpent();
+    setupConsultants();
+    setupStotte();
+  });
+  addEventListener('hashchange', () => { if (location.hash.startsWith('#o-')) detaljer.then(route); else route(); });
+  if (location.hash.startsWith('#o-')) await detaljer;
   route();
+  await detaljer;
+  // Panelet kan ha detaljer (støtte, innkjøp, kommunetall) som kom etter første visning
+  const n = byId.get(current); if (n && n.type !== 'prosjekt') panelNode(n);
 }
 main().catch((e) => { $('panel').innerHTML = `<p>Noe gikk galt: ${esc(e.message)}. Prøv å laste siden på nytt.</p>`; });

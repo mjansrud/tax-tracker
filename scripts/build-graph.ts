@@ -745,6 +745,13 @@ const graph: Graph = {
   kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, direktorer, kostra, virksomheter, stotte, ytelser, kjopere, landbruk, uh, tilskudd, fylker: fylkeTall, dekning, ufulgt: ufulgt.sort((a, b) => b.belop - a.belop).slice(0, 20), kontroll: { antall: kontroller, bygget: new Date().toISOString().slice(0, 10) },
 };
 mkdirSync(join(ROOT, 'public/data'), { recursive: true });
-writeFileSync(join(ROOT, 'public/data/graph.json'), JSON.stringify(graph));
+// Detaljene som bare trengs i paneler og seksjoner lenger ned lastes etter at strømmen vises (detaljer.json)
+const DETALJER = ['stotte', 'kjopere', 'landbruk', 'kostra', 'virksomheter'] as const;
+const detaljer: Record<string, unknown> = {};
+const kjerne: any = { ...graph };
+for (const k of DETALJER) { detaljer[k] = (graph as any)[k]; kjerne[k] = null; }
+kjerne.meta = { ...graph.meta, detaljer: 'detaljer.json' };
+writeFileSync(join(ROOT, 'public/data/graph.json'), JSON.stringify(kjerne));
+writeFileSync(join(ROOT, 'public/data/detaljer.json'), JSON.stringify(detaljer));
 console.log(`graph.json: ${Object.keys(noder).length} noder, ${flyt.length} flyter, ${signaler.length} signaler, ${Object.keys(prosjekter).length} prosjekter. Alle kontroller OK.`);
 if (existsSync(join(ROOT, 'data/raw'))) console.log('Merk: data/raw finnes, men brukes bare etter at hentede data er kontrollert (se scripts/fetch-all.ts).');

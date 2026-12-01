@@ -65,7 +65,7 @@ export interface Signal {
 }
 
 export interface Graph {
-  meta: { aar: number; generert: string; budsjett: string; total: number; forbruk: number; versjon: string };
+  meta: { aar: number; generert: string; budsjett: string; total: number; forbruk: number; versjon: string; detaljer?: string };
   kilder: Record<string, Kilde>;
   noder: Record<string, GNode>;
   flyt: Flyt[];
