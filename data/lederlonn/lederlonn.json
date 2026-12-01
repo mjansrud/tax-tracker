@@ -3005,8 +3005,7 @@
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
-    "status": "ikke_lest",
-    "feil": "HTTP 415",
+    "status": "funnet_i_kilde",
     "kjort": "2026-12-01"
    },
    "merknad": "Kilde i 1000 kr. Interimleder som faktureres med månedsrate; selskapet dekker også husleie. Fast årslønn ved årsslutt 2 552."
