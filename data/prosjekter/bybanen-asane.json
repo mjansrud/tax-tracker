@@ -8,11 +8,44 @@
    "departement": "Samferdselsdepartementet",
    "kapittel": 1332
   },
-  "rammer": [],
-  "finansiering": [],
+  "rammer": [
+   {
+    "dato": "2024-03-15",
+    "type": "styringsramme P50 (anbefalt i KS2)",
+    "belop_mrd": 18.2,
+    "prisniva": "Q4 2023-kr eks. mva.",
+    "kilde": "ks2-bt5"
+   },
+   {
+    "dato": "2024-03-15",
+    "type": "kostnadsramme P85 minus kuttliste (anbefalt i KS2)",
+    "belop_mrd": 21.4,
+    "prisniva": "Q4 2023-kr eks. mva.",
+    "kilde": "ks2-bt5"
+   }
+  ],
+  "finansiering": [
+   {
+    "kilde_aktor": "Staten (prioritert i NTP 2025–2036)",
+    "andel": 0.7,
+    "belop_mrd": null,
+    "merknad": "Statleg bidrag på 70 % er prioritert, men endeleg prioritering ventar på utgreiing av ny bybanetunnel",
+    "kilde": "vlfk-2024",
+    "sikkerhet": "verifisert"
+   }
+  ],
   "kontrakter": [],
-  "signaler": [],
-  "status_innhenting": "skjelett: rammer og kontrakter ikke hentet ennå",
+  "signaler": [
+   {
+    "type": "forsinkelse",
+    "tekst": "Staten venter med endelig prioritering til lokal utredning av ny bybanetunnel er ferdig. Prosjektet hadde ikke videre finansiering etter 2024 (fylkesdirektørens vurdering, aug. 2024).",
+    "kilder": [
+     "vlfk-2024"
+    ],
+    "sikkerhet": "verifisert"
+   }
+  ],
+  "status_innhenting": "rammer fra KS2 lagt inn for hånd; ingen kontrakter for selve utbyggingen funnet i TED ennå",
   "byggherre": {
    "orgnr": "821311632",
    "kilde": "brreg"
@@ -163,6 +196,18 @@
   "ted-167865-2025": {
    "tittel": "TED 167865-2025: Intention to enter into a service concession for canteen Åsane sixth form college and arts centre with Spekter Pluss AS",
    "url": "https://ted.europa.eu/en/notice/167865-2025/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ks2-bt5": {
+   "tittel": "Ekstern kvalitetssikring KS2 av Bybanen Bergen sentrum–Åsane, BT5 (15.03.2024), utarbeidet for Vestland fylkeskommune",
+   "url": "https://www.vestlandfylke.no/globalassets/uavhengige-pdf-er/nyh.sak-om-bybanen-180324/20240315-ks2-bybanen-bt5-endelig-rapport-ver-1.0.pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "vlfk-2024": {
+   "tittel": "Vestland fylkeskommune, politisk sak «Rammer for vidare arbeid med Bybanen» (fylkestinget 01.10.2024)",
+   "url": "https://vestlandfylke.no/globalassets/politikk/bybanen-090824/vedlegg-2---politisk-sak---rammer-for-vidare-arbeid-med-bybanen.pdf",
    "type": "offentlig_primær",
    "hentet": "2026-12-01"
   }
