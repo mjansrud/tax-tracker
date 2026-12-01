@@ -3,5 +3,6 @@ dist/
 data/raw/
 *.log
 public/data/graph.json
+public/data/detaljer.json
 innhenter/.cache/
 __pycache__/
