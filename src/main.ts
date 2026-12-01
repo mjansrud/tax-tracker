@@ -1,0 +1,307 @@
+import './style.css';
+import type { Graph, GNode, Flyt, Signal } from './types.ts';
+import { Flow, type View, type VLink, type VNode } from './flow.ts';
+import { fmtKr, pct, kr, esc } from './format.ts';
+
+const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
+
+interface RNode extends GNode { synth?: boolean }
+
+let G: Graph;
+const byId = new Map<string, RNode>();
+const outF = new Map<string, Flyt[]>();
+const inF = new Map<string, Flyt[]>();
+const sigBy = new Map<string, Signal[]>();
+let tax = 0;
+let flow: Flow;
+
+const TYPE: Record<string, string> = {
+  statskasse: 'Statens felles konto', inntektsgruppe: 'Inntekter', inntekt: 'Inntektskilde', omrade: 'Område (departement)',
+  kapittel: 'Budsjettkapittel', programkategori: 'Del av folketrygden', mottaker: 'Mottaker', prosjekt: 'Prosjekt', gruppe: 'Samlet gruppe',
+};
+const SIGTYPE: Record<string, string> = { revisjon: 'Revisjonsfunn', overskridelse: 'Kostnadsøkning', konsulenter: 'Konsulentbruk', forsinkelse: 'Forsinkelse', konkurranse: 'Konkurranse', annet: 'Annet' };
+
+// ---------- Data ----------
+function index(g: Graph) {
+  G = g;
+  for (const n of Object.values(g.noder)) byId.set(n.id, n);
+  for (const f of g.flyt) {
+    (outF.get(f.fra) ?? outF.set(f.fra, []).get(f.fra)!).push(f);
+    (inF.get(f.til) ?? inF.set(f.til, []).get(f.til)!).push(f);
+  }
+  for (const a of [outF, inF]) for (const l of a.values()) l.sort((x, y) => y.belop - x.belop);
+  for (const s of g.signaler) for (const n of s.noder) (sigBy.get(n) ?? sigBy.set(n, []).get(n)!).push(s);
+}
+const value = (n: RNode) => n.belop ?? Math.max(sum(inF.get(n.id)), sum(outF.get(n.id)));
+const sum = (l?: Flyt[]) => (l ?? []).reduce((s, f) => s + f.belop, 0);
+const label = (n: RNode) => n.kort ?? n.navn;
+
+/** Signaler på noden og alt som ligger under den i strømmen. */
+const deepMemo = new Map<string, Signal[]>();
+function deepSignals(id: string, seen = new Set<string>()): Signal[] {
+  if (deepMemo.has(id)) return deepMemo.get(id)!;
+  if (seen.has(id)) return [];
+  seen.add(id);
+  const out = new Set<Signal>(sigBy.get(id) ?? []);
+  for (const f of outF.get(id) ?? []) if (f.til !== 'statskassen') deepSignals(f.til, seen).forEach((s) => out.add(s));
+  for (const r of G.relasjoner.filter((r) => r.fra === id)) (sigBy.get(r.til) ?? []).forEach((s) => out.add(s));
+  const res = [...out];
+  deepMemo.set(id, res);
+  return res;
+}
+
+/** Lange lister samles: de 12 største og en «Øvrige»-node man kan klikke seg inn i. */
+function grouped(center: string, list: Flyt[], dir: 'inn' | 'ut'): Flyt[] {
+  if (list.length <= 13) return list;
+  const keep = list.slice(0, 12), rest = list.slice(12);
+  const id = `${center}--ovrige-${dir}`;
+  if (!byId.has(id)) {
+    const total = sum(rest);
+    byId.set(id, { id, type: 'gruppe', navn: `Øvrige (${rest.length})`, side: byId.get(center)!.side, synth: true, ikkeForbruk: byId.get(center)!.ikkeForbruk,
+      forklaring: `De ${rest.length} minste postene, samlet for å gjøre bildet lesbart.` });
+    const link: Flyt = dir === 'ut' ? { fra: center, til: id, belop: total, kilde: rest[0].kilde } : { fra: id, til: center, belop: total, kilde: rest[0].kilde };
+    if (dir === 'ut') { outF.set(id, rest); inF.set(id, [link]); } else { inF.set(id, rest); outF.set(id, [link]); }
+  }
+  const total = sum(rest);
+  return [...keep, dir === 'ut' ? { fra: center, til: id, belop: total, kilde: rest[0].kilde } : { fra: id, til: center, belop: total, kilde: rest[0].kilde }];
+}
+
+function vnode(n: RNode): VNode {
+  return { id: n.id, label: label(n), value: value(n), clickable: true, flag: deepSignals(n.id).some((s) => s.styrke !== 'ukjent'), calc: n.beregnet,
+    title: n.navn + (n.kap ? ` (kap. ${n.kap})` : '') };
+}
+
+function view(id: string): View {
+  const n = byId.get(id)!;
+  const ins = grouped(id, inF.get(id) ?? [], 'inn');
+  const outs = grouped(id, outF.get(id) ?? [], 'ut');
+  return {
+    center: { ...vnode(n), clickable: false },
+    left: ins.map<VLink>((f) => ({ node: vnode(byId.get(f.fra)!), value: f.belop })),
+    right: outs.map<VLink>((f) => ({ node: vnode(byId.get(f.til)!), value: f.belop })),
+  };
+}
+
+/** Sti fra statskassen til noden, for brødsmuler. */
+function trail(id: string): RNode[] {
+  const path: RNode[] = [];
+  let cur: string | undefined = id;
+  const seen = new Set<string>();
+  while (cur && !seen.has(cur)) {
+    seen.add(cur);
+    const n = byId.get(cur)!;
+    path.unshift(n);
+    if (cur === 'statskassen') break;
+    if (n.side === 'inn') cur = outF.get(cur)?.[0]?.til;
+    else cur = inF.get(cur)?.[0]?.fra ?? G.relasjoner.find((r) => r.til === cur)?.fra;
+  }
+  if (path[0]?.id !== 'statskassen') path.unshift(byId.get('statskassen')!);
+  if (byId.get(id)?.side === 'inn') { const s = path.shift()!; path.reverse(); path.unshift(s); path.splice(1, 0); }
+  return path.filter((p, i, a) => a.findIndex((q) => q.id === p.id) === i);
+}
+
+// ---------- Visning ----------
+function share(n: RNode) {
+  const v = value(n);
+  if (n.side === 'inn') return `${pct(v / G.meta.total)} av statens inntekter i ${G.meta.aar}`;
+  return `${pct(v / G.meta.total)} av statens utgifter i ${G.meta.aar}`;
+}
+
+function yours(n: RNode) {
+  if (n.side !== 'ut' || n.type === 'prosjekt') return '';
+  if (n.ikkeForbruk) return `<div class="yours">Ikke forbruk: dette er sparing i oljefondet eller utlån som betales tilbake, så det regnes ikke inn i din skatt.</div>`;
+  if (!tax) return `<div class="yours">Skriv inn skatten din øverst, så ser du hvor mye av den som går hit.</div>`;
+  return `<div class="yours">Av din skatt: <b>${kr((value(n) / G.meta.forbruk) * tax)}</b> i året</div>`;
+}
+
+function sigCard(s: Signal, withGo = false) {
+  const tall = s.tall?.length ? `<dl>${s.tall.map((t) => `<div><dt>${esc(t.etikett)}</dt><dd>${esc(t.verdi)}</dd></div>`).join('')}</dl>` : '';
+  const src = s.kilder.map((k) => `<a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a>`).join(' · ');
+  return `<article class="sig ${s.styrke === 'ukjent' ? 'ukjent' : s.styrke === 'lav' ? 'lav' : ''}">
+    <span class="tag">${esc(SIGTYPE[s.type] ?? s.type)}</span>${s.styrke === 'ukjent' ? '<span class="tag calc">Hull i dataene</span>' : ''}
+    <h4>${esc(s.tittel)}</h4><p>${esc(s.sammendrag)}</p>${tall}
+    ${s.mulige_forklaringer ? `<p class="why"><b>Kan ha en god grunn:</b> ${esc(s.mulige_forklaringer)}</p>` : ''}
+    ${src ? `<p class="s">Kilde: ${src}${s.sikkerhet ? ` · Sikkerhet: ${esc(s.sikkerhet)}` : ''}</p>` : ''}
+    ${withGo ? `<button class="go" data-go="${esc(s.noder[0])}">Vis i flyten ›</button>` : ''}</article>`;
+}
+
+function list(title: string, flows: Flyt[], key: 'fra' | 'til', max = 8) {
+  if (!flows.length) return '';
+  const rows = flows.slice(0, max).map((f) => { const n = byId.get(f[key])!; return `<li><button data-go="${esc(n.id)}">${esc(label(n))}</button><span>${fmtKr(f.belop)}</span></li>`; }).join('');
+  const more = flows.length > max ? `<li><span>og ${flows.length - max} til</span><span></span></li>` : '';
+  return `<h3>${title}</h3><ul class="lst">${rows}${more}</ul>`;
+}
+
+function panelNode(n: RNode) {
+  const sigs = deepSignals(n.id);
+  const direct = sigBy.get(n.id) ?? [];
+  const below = sigs.filter((s) => !direct.includes(s));
+  const rel = G.relasjoner.filter((r) => r.fra === n.id);
+  const kilde = n.kilde ? G.kilder[n.kilde] : undefined;
+  const typ = n.type === 'kapittel' && n.kap ? `Budsjettkapittel ${n.kap}` : n.type === 'mottaker' && n.orgType ? `Mottaker · ${n.orgType}` : TYPE[n.type];
+  $('panel').innerHTML = `
+    <p class="type">${esc(typ)}${n.beregnet ? ' <span class="tag calc">Beregnet</span>' : ''}</p>
+    <h2>${esc(n.navn)}</h2>
+    <p class="amount">${fmtKr(value(n))}</p><p class="sub">${share(n)}</p>
+    ${yours(n)}
+    ${n.forklaring ? `<p>${esc(n.forklaring)}</p>` : ''}
+    ${n.merknad ? `<p class="sub">${esc(n.merknad)}</p>` : ''}
+    ${direct.length ? `<h3>Signaler</h3>${direct.map((s) => sigCard(s)).join('')}` : ''}
+    ${below.length ? `<h3>Signaler lenger ned (${below.length})</h3><ul class="lst">${below.map((s) => `<li><button data-go="${esc(s.noder[0])}">${esc(s.tittel)}</button><span>${esc(SIGTYPE[s.type] ?? '')}</span></li>`).join('')}</ul>` : ''}
+    ${rel.length ? `<h3>Prosjekter med penger herfra</h3><ul class="lst">${rel.map((r) => `<li><button data-go="${esc(r.til)}">${esc(byId.get(r.til)!.navn)}</button><span>flerårig</span></li>`).join('')}</ul><p class="sub">${esc(rel[0].tekst)}</p>` : ''}
+    ${list('Pengene går til', outF.get(n.id) ?? [], 'til')}
+    ${list('Pengene kommer fra', inF.get(n.id) ?? [], 'fra', 5)}
+    ${kilde ? `<p class="src">Kilde: <a href="${esc(kilde.url)}" rel="noopener">${esc(kilde.tittel)}</a></p>` : ''}`;
+}
+
+// ---------- Prosjekt ----------
+function projectStage(p: any) {
+  const svg = $('flow') as unknown as SVGSVGElement;
+  (svg as any).replaceChildren();
+  const stage = $('stage');
+  const W = stage.clientWidth, H = 400;
+  stage.style.height = H + 'px';
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  const r = (p.rammer ?? []).filter((x: any) => x.belop_mrd != null);
+  const dates = [...new Set<string>(r.map((x: any) => x.dato))];
+  const max = Math.max(...r.map((x: any) => x.belop_mrd)) * 1.15;
+  const pad = 40, bw = Math.min(46, (W - pad * 2) / (dates.length * 3));
+  const y = (v: number) => H - 70 - (v / max) * (H - 130);
+  let s = `<text class="big" x="0" y="20">Kostnadsrammer over tid (mrd kr)</text><text class="v" x="0" y="38">Mørk: kostnadsramme (P85). Blå: styringsramme (P50). Prisnivået er ulikt, se under hver stolpe.</text>`;
+  dates.forEach((d, i) => {
+    const cx = pad + ((W - pad * 2) / dates.length) * (i + 0.5);
+    const set = r.filter((x: any) => x.dato === d);
+    set.forEach((x: any, j: number) => {
+      const isP85 = /P85/.test(x.type);
+      const xx = cx + (j - set.length / 2) * (bw + 4);
+      s += `<rect x="${xx}" y="${y(x.belop_mrd)}" width="${bw}" height="${H - 70 - y(x.belop_mrd)}" fill="${isP85 ? 'var(--node)' : 'var(--sky)'}"><title>${esc(x.type)}: ${x.belop_mrd} mrd (${esc(x.prisniva)})</title></rect>
+      <text class="v" x="${xx + bw / 2}" y="${y(x.belop_mrd) - 6}" text-anchor="middle">${String(x.belop_mrd).replace('.', ',')}</text>`;
+    });
+    const pn = set[0]?.prisniva ?? '';
+    s += `<text x="${cx}" y="${H - 48}" text-anchor="middle">${esc(String(d).replace(/\s*\(.*\)/, ''))}</text><text class="v" x="${cx}" y="${H - 30}" text-anchor="middle">${esc(pn.length > 24 && W < 600 ? pn.slice(0, 22) + '…' : pn)}</text>`;
+  });
+  svg.innerHTML = s;
+  const ctx = ($('particles') as HTMLCanvasElement).getContext('2d')!;
+  ctx.clearRect(0, 0, 9999, 9999);
+}
+
+function panelProject(id: string) {
+  const d = G.prosjekter[id], p = d.prosjekt;
+  const K = (k: string) => G.kilder[`${p.id}:${k}`];
+  const link = (k?: string) => { const s = k && K(k); return s ? ` <a class="sure" href="${esc(s.url)}" rel="noopener">kilde</a>` : ''; };
+  const aktor = (l: any) => (l?.orgnr ? d.aktorer?.[l.orgnr]?.navn ?? l.orgnr : l?.navn ?? 'Ikke tildelt');
+  const sure = (s?: string) => (s ? `<div class="sure${/presse|leverandør|ukjent|ikke/.test(s) ? ' warn' : ''}">${esc(s)}</div>` : '');
+  const kon = (p.kontrakter ?? []).map((k: any) => `<tr><td>${esc(k.navn)}<div class="sure">${esc(aktor(k.leverandor))}</div>${sure(k.sikkerhet)}</td><td class="num">${k.belop_nok ? fmtKr(k.belop_nok) : '–'}${link(k.belop_kilde ?? k.kilde)}</td></tr>`).join('');
+  const fin = (p.finansiering ?? []).map((f: any) => `<li><span style="flex:1;padding:9px 0">${esc(f.kilde_aktor)}${sure(f.sikkerhet)}</span><span>${f.belop_mrd != null ? String(f.belop_mrd).replace('.', ',') + ' mrd' : 'ukjent'}</span></li>`).join('');
+  const sigs = sigBy.get(id) ?? [];
+  $('panel').innerHTML = `
+    <p class="type">Prosjekt · ${esc(p.type ?? '')}</p><h2>${esc(p.navn)}</h2>
+    <p class="sub">Byggherre: ${esc(aktor(p.byggherre))}. Planlagt åpning: ${esc(p.status?.planlagt_apning ?? 'ukjent')}.</p>
+    ${p.status?.merknad ? `<p>${esc(p.status.merknad)}</p>` : ''}
+    <p class="sub">Prosjektet går over mange år og finansieres av både staten, kommunen og fylket. Beløpene kan derfor ikke legges sammen med årsbudsjettet.</p>
+    ${sigs.length ? `<h3>Signaler</h3>${sigs.map((s) => sigCard(s)).join('')}` : ''}
+    <h3>Finansiering</h3><ul class="lst">${fin}</ul>
+    <h3>Kontrakter</h3><table class="ptable">${kon}</table>
+    <p class="src">Beløpstyper varierer (kontraktsverdi, anslag, byggevolum). Se «sikkerhet» under hver rad. Datamodell: docs/prosjektmodell.md.</p>`;
+}
+
+// ---------- Ruting ----------
+let current = '';
+function go(id: string) {
+  location.hash = (id.startsWith('prosjekt-') ? 'p-' : 'n-') + id;
+}
+function route() {
+  const h = location.hash.slice(1);
+  let id = h.startsWith('n-') || h.startsWith('p-') ? h.slice(2) : 'statskassen';
+  if (!byId.has(id)) id = 'statskassen';
+  if (id === current) return;
+  current = id;
+  const n = byId.get(id)!;
+  const tr = trail(id);
+  $('crumbs').innerHTML = tr.map((p, i) => `<button data-go="${esc(p.id)}" ${i === tr.length - 1 ? 'aria-current="page"' : ''}>${esc(label(p))}</button>`).join('<i>›</i>');
+  if (n.type === 'prosjekt') {
+    $('hint').textContent = 'Et prosjekt går over flere år. Her ser du hvordan kostnadsrammene har endret seg, og hvem som har fått kontraktene.';
+    projectStage(G.prosjekter[id].prosjekt);
+    panelProject(id);
+  } else {
+    $('hint').textContent = 'Strømmenes tykkelse viser beløpet. Prikkene viser pengene i bevegelse. Klikk på et navn til høyre for å følge pengene videre, eller til venstre for å se hvor de kom fra. Oransje prikk betyr at det finnes et signal.';
+    if (($('flow') as any).querySelector('rect:not(.n)')) ($('flow') as any).replaceChildren();
+    flow.render(view(id));
+    panelNode(n);
+  }
+  document.title = `${n.navn} – Skatteflyt`;
+}
+
+// ---------- Søk ----------
+function setupSearch() {
+  const q = $<HTMLInputElement>('q'), hits = $('hits');
+  const norm = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '');
+  const all = [...byId.values()].filter((n) => !n.synth);
+  let sel = 0, res: RNode[] = [];
+  const show = () => {
+    const t = norm(q.value.trim());
+    if (t.length < 2) { hits.hidden = true; q.setAttribute('aria-expanded', 'false'); return; }
+    res = all.filter((n) => norm(`${n.navn} ${n.kort ?? ''} ${n.kap ? 'kap ' + n.kap : ''}`).includes(t))
+      .sort((a, b) => Number(norm(b.navn).startsWith(t)) - Number(norm(a.navn).startsWith(t)) || value(b) - value(a)).slice(0, 8);
+    sel = 0;
+    hits.innerHTML = res.length ? res.map((n, i) => `<li role="option" id="hit${i}" aria-selected="${i === sel}" data-go="${esc(n.id)}"><span>${esc(n.navn)}</span><small>${esc(n.type === 'kapittel' && n.kap ? 'kap. ' + n.kap : TYPE[n.type])}${n.type !== 'prosjekt' ? ' · ' + fmtKr(value(n)) : ''}</small></li>`).join('') : '<li>Ingen treff. Prøv et annet ord.</li>';
+    hits.hidden = false; q.setAttribute('aria-expanded', 'true');
+  };
+  q.addEventListener('input', show);
+  q.addEventListener('keydown', (e) => {
+    if (hits.hidden) return;
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+      e.preventDefault(); sel = (sel + (e.key === 'ArrowDown' ? 1 : -1) + res.length) % res.length;
+      hits.querySelectorAll('li').forEach((li, i) => li.setAttribute('aria-selected', String(i === sel)));
+      q.setAttribute('aria-activedescendant', 'hit' + sel);
+    } else if (e.key === 'Enter' && res[sel]) { go(res[sel].id); q.value = ''; hits.hidden = true; $('stage').scrollIntoView({ block: 'nearest' }); }
+    else if (e.key === 'Escape') hits.hidden = true;
+  });
+  hits.addEventListener('click', (e) => { const li = (e.target as Element).closest('[data-go]') as HTMLElement | null; if (li) { go(li.dataset.go!); q.value = ''; hits.hidden = true; } });
+  document.addEventListener('click', (e) => { if (!(e.target as Element).closest('.search')) hits.hidden = true; });
+}
+
+// ---------- Signaloversikt ----------
+function setupSignals() {
+  const types = ['alle', ...new Set(G.signaler.filter((s) => s.styrke !== 'ukjent').map((s) => s.type))];
+  let f = 'alle';
+  const draw = () => {
+    $('chips').innerHTML = types.map((t) => `<button data-t="${t}" aria-pressed="${t === f}">${t === 'alle' ? 'Alle' : SIGTYPE[t]}</button>`).join('');
+    const order = { hoy: 0, middels: 1, lav: 2, ukjent: 3 };
+    $('cards').innerHTML = G.signaler.filter((s) => s.styrke !== 'ukjent' && (f === 'alle' || s.type === f))
+      .sort((a, b) => order[a.styrke] - order[b.styrke]).map((s) => sigCard(s, true)).join('');
+  };
+  $('chips').addEventListener('click', (e) => { const b = (e.target as Element).closest('button'); if (b) { f = b.dataset.t!; draw(); } });
+  draw();
+}
+
+// ---------- Oppstart ----------
+async function main() {
+  $('panel').innerHTML = '<p class="sub">Laster budsjettdata …</p>';
+  const res = await fetch(new URL('data/graph.json', document.baseURI));
+  if (!res.ok) throw new Error('Fikk ikke lastet data');
+  index(await res.json());
+  flow = new Flow($('flow') as unknown as SVGSVGElement, $('particles') as HTMLCanvasElement, $('stage'), go);
+  document.addEventListener('click', (e) => {
+    const b = (e.target as Element).closest('[data-go]') as HTMLElement | null;
+    if (b && !b.closest('#hits')) { go(b.dataset.go!); if (b.closest('#cards')) $('crumbs').scrollIntoView({ behavior: 'smooth' }); }
+  });
+  const ti = $<HTMLInputElement>('tax');
+  try { const s = localStorage.getItem('skatteflyt:skatt'); if (s) ti.value = s; } catch { /* privat modus */ }
+  const readTax = () => { tax = Math.max(0, Number(ti.value.replace(/[^\d]/g, '')) || 0); };
+  readTax();
+  ti.addEventListener('input', () => {
+    readTax();
+    try { localStorage.setItem('skatteflyt:skatt', ti.value); } catch { /* ignorer */ }
+    const n = byId.get(current); if (n && n.type !== 'prosjekt') panelNode(n);
+  });
+  setupSearch();
+  setupSignals();
+  const used = new Set<string>([...G.flyt.map((f) => f.kilde), ...Object.values(G.noder).map((n) => n.kilde ?? '')]);
+  $('sources').innerHTML = Object.entries(G.kilder).filter(([k]) => used.has(k)).map(([, k]) => `<li><a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a></li>`).join('')
+    + [...new Map(G.signaler.flatMap((s) => s.kilder).map((k) => [k.url, k])).values()].map((k) => `<li><a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a></li>`).join('');
+  $('meta').textContent = `${G.meta.budsjett}. Data bygget ${new Date(G.meta.generert).toLocaleDateString('nb-NO')}. ${Object.keys(G.noder).length} noder og ${G.signaler.length} signaler.`;
+  addEventListener('hashchange', route);
+  route();
+}
+main().catch((e) => { $('panel').innerHTML = `<p>Noe gikk galt: ${esc(e.message)}. Prøv å laste siden på nytt.</p>`; });

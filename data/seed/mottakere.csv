@@ -1,0 +1,12 @@
+id;navn;type;kapitler;merknad
+avinor;Avinor AS;selskap;1315;Hele kapitlet er tilskudd til selskapet.
+norfund;Norfund;selskap;165;Statens investeringsfond for næringsvirksomhet i utviklingsland.
+store-norske;Store Norske Spitsbergen Kulkompani AS;selskap;951;
+investinor;Investinor AS;selskap;952;
+petoro;Petoro AS;selskap;954;Forvalter statens direkte eierandeler (SDØE).
+ife;Institutt for energiteknikk;stiftelse;908;
+forskningsradet;Norges forskningsråd;virksomhet;285,920;Får penger fra flere departementer. Kapitler under departementer vi ikke har lagt inn ennå er ikke med.
+rhf;De regionale helseforetakene (Helse Sør-Øst, Vest, Midt-Norge, Nord);foretak;732;Fordeling mellom de fire foretakene ligger på postnivå og er ikke lagt inn ennå.
+nav;Arbeids- og velferdsetaten (Nav);virksomhet;605;Driftsbudsjettet til Nav. Ytelsene Nav betaler ut ligger i folketrygden.
+politiet;Politiet;virksomhet;440;
+kirken;Den norske kirke;trossamfunn;880;

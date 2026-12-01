@@ -1,0 +1,595 @@
+{
+ "skjema": "skatteflyt/prosjekt v0.1 (se docs/prosjektmodell.md)",
+ "generert": "2026-12-01",
+ "prosjekt": {
+  "id": "fornebubanen",
+  "navn": "Fornebubanen",
+  "type": "T-bane, 7,7 km tunnel Majorstuen–Fornebu, 6 stasjoner",
+  "byggherre": {
+   "orgnr": "818379862",
+   "kilde": "ted-240034-2021"
+  },
+  "eiere": [
+   {
+    "navn": "Oslo kommune",
+    "orgnr": "974770474"
+   },
+   {
+    "navn": "Akershus fylkeskommune",
+    "orgnr": null,
+    "merknad": "Viken fylkeskommune 2020–2023"
+   }
+  ],
+  "status": {
+   "byggestart": "2020-12",
+   "planlagt_apning": "2029",
+   "merknad": "Fornebu stasjon og base forsinket ca. ett år; vurderes om det meste kan åpne 2029",
+   "kilde": "afk-2025-11-12"
+  },
+  "rammer": [
+   {
+    "dato": "2019",
+    "type": "styringsramme P50",
+    "belop_mrd": 16.2,
+    "prisniva": "2018-kr",
+    "kilde": "kkrev-14-2024"
+   },
+   {
+    "dato": "2019",
+    "type": "kostnadsramme P85",
+    "belop_mrd": 18.5,
+    "prisniva": "2018-kr",
+    "kilde": "kkrev-14-2024"
+   },
+   {
+    "dato": "2022-06",
+    "type": "styringsramme P50",
+    "belop_mrd": 23.3,
+    "prisniva": "2021-kr eks. mva",
+    "kilde": "o3-prosjektark"
+   },
+   {
+    "dato": "2022-06",
+    "type": "kostnadsramme P85",
+    "belop_mrd": 26.4,
+    "prisniva": "2021-kr eks. mva",
+    "kilde": "o3-prosjektark"
+   },
+   {
+    "dato": "2024 (revidert budsjett)",
+    "type": "styringsramme P50",
+    "belop_mrd": 27.5,
+    "prisniva": "løpende kr inkl. lønns- og prisstigning",
+    "kilde": "afk-2025-11-12"
+   },
+   {
+    "dato": "2024 (revidert budsjett)",
+    "type": "kostnadsramme P85",
+    "belop_mrd": 31.2,
+    "prisniva": "løpende kr inkl. lønns- og prisstigning",
+    "kilde": "afk-2025-11-12"
+   },
+   {
+    "dato": "2025-11-12",
+    "type": "prognose",
+    "belop_mrd": null,
+    "merknad": "Prognosen vil overstige styringsrammen (P50); nytt beløp ikke oppgitt. Kostnadsrammen (P85) skal ikke trues.",
+    "kilde": "afk-2025-11-12"
+   }
+  ],
+  "finansiering": [
+   {
+    "kilde_aktor": "Staten (50/50-ordningen, byvekstavtale)",
+    "belop_mrd": 8.1,
+    "prisniva": "2020-kr",
+    "merknad": "Basert på KS2, ekskl. base utover depot og besparelse ved flytting av Skøyen stasjon",
+    "kilde": "o3-prosjektark",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "kilde_aktor": "Staten, årlig bevilgning 2026",
+    "belop_mrd": null,
+    "merknad": "Står i Prop. 1 S (2025–2026) SD, kap. 1332, tabell 4.28 s. 128. Tabellen lot seg ikke trekke ut automatisk ennå.",
+    "kilde": "sd-prop1-2026",
+    "sikkerhet": "ukjent (finnes, ikke hentet)"
+   },
+   {
+    "kilde_aktor": "Oslo kommune og Akershus fylkeskommune (inkl. Oslopakke 3/bompenger)",
+    "belop_mrd": null,
+    "merknad": "Finansieringsvedtak sept. 2019; fordeling ikke oppgitt i kildene som er lest",
+    "kilde": "o3-prosjektark",
+    "sikkerhet": "ukjent (finnes, ikke hentet)"
+   },
+   {
+    "kilde_aktor": "Grunneierbidrag (bl.a. utbyggere på Fornebu)",
+    "belop_mrd": null,
+    "merknad": "Nevnt som finansieringskilde; beløp ikke hentet",
+    "kilde": "oslo-fb",
+    "sikkerhet": "ukjent (finnes, ikke hentet)"
+   }
+  ],
+  "kontrakter": [
+   {
+    "id": "grunnarbeider-fornebu",
+    "navn": "Grunnarbeider Fornebu stasjon og base (ref. 19/10171)",
+    "leverandor": {
+     "orgnr": "943049467"
+    },
+    "belop_nok": 498000000,
+    "belop_type": "kontraktsverdi eks. mva (TED)",
+    "dato": "2020-10-21",
+    "kilde": "ted-240033-2021",
+    "sikkerhet": "verifisert",
+    "antall_tilbud": 3
+   },
+   {
+    "id": "K2A",
+    "navn": "Tunnel og grunnarbeider Lysaker – Fornebu",
+    "leverandor": {
+     "orgnr": "980332977"
+    },
+    "belop_nok": 1200000000,
+    "belop_type": "anslag i leverandørens pressemelding; TED oppgir ingen verdi",
+    "dato": "2021-05-03",
+    "kilde": "ted-240034-2021",
+    "sikkerhet": "verifisert (part og dato) / leverandøroppgitt (beløp)",
+    "antall_tilbud": 3,
+    "belop_kilde": "implenia-k2a"
+   },
+   {
+    "id": "K2D",
+    "navn": "Skøyen – Vækerø (tunnel ca. 1,8 km og stasjon i fjell, rømningstunnel Bestum)",
+    "leverandor": {
+     "navn": "Implenia (enhet ikke bekreftet)"
+    },
+    "belop_nok": 1310000000,
+    "belop_type": "byggevolum oppgitt av leverandør",
+    "dato": "2023-03",
+    "kilde": "implenia-k2d",
+    "sikkerhet": "leverandøroppgitt"
+   },
+   {
+    "id": "majorstuen-skoyen",
+    "navn": "Tunnel Majorstuen/Volvat – Skøyen inkl. tverrslag Madserud",
+    "leverandor": {
+     "navn": "Veidekke (Veidekke Anlegg; juridisk enhet ikke bekreftet)"
+    },
+    "belop_nok": 1400000000,
+    "belop_type": "«nesten 1,4 mrd. kr eks. mva», leverandøroppgitt anslag",
+    "dato": "2023-06-27",
+    "kilde": "veidekke-2023-06-27",
+    "sikkerhet": "leverandøroppgitt"
+   },
+   {
+    "id": "lysaker-stasjon",
+    "navn": "Lysaker T-banestasjon",
+    "leverandor": {
+     "navn": "Veidekke (juridisk enhet ikke bekreftet)"
+    },
+    "belop_nok": 1773000000,
+    "belop_type": "«innstilt til kontrakt på 1,773 milliarder» (presseoverskrift)",
+    "dato": null,
+    "kilde": "at-emne",
+    "sikkerhet": "presse – må verifiseres"
+   },
+   {
+    "id": "K5A",
+    "navn": "Råbygg Fornebu stasjon og base",
+    "leverandor": {
+     "orgnr": "933073319"
+    },
+    "belop_nok": 2247000000,
+    "belop_type": "kontraktssum eks. mva (offentlig notat)",
+    "dato": "2024-01-15",
+    "kilde": "afk-2025-11-12",
+    "sikkerhet": "verifisert",
+    "status": "forsinket ca. ett år"
+   },
+   {
+    "id": "K5B",
+    "navn": "Teknisk installasjon og innredning Fornebu stasjon og base",
+    "leverandor": null,
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": null,
+    "kilde": "afk-2025-11-12",
+    "sikkerhet": "verifisert",
+    "status": "konkurranse avlyst, lyses ut på nytt (nov. 2025)"
+   },
+   {
+    "id": "K6",
+    "navn": "Stasjonene Fornebuporten og Flytårnet",
+    "leverandor": {
+     "orgnr": "990749655"
+    },
+    "belop_nok": 2200000000,
+    "belop_type": "«Hent vant kontrakt til 2,2 milliarder» (presseoverskrift)",
+    "dato": null,
+    "kilde": "at-emne",
+    "sikkerhet": "presse – må verifiseres",
+    "part_kilde": "naboinfo"
+   },
+   {
+    "id": "K10",
+    "navn": "Skøyen T-banestasjon",
+    "leverandor": {
+     "navn": "Skanska (juridisk enhet ikke bekreftet)"
+    },
+    "belop_nok": 1700000000,
+    "belop_type": "«Nkr1.7bn» (presse/leverandør)",
+    "dato": "2025-05-29",
+    "kilde": "skanska-2025-05-29",
+    "sikkerhet": "presse – må verifiseres",
+    "part_kilde": "naboinfo"
+   },
+   {
+    "id": "vækerø-stasjon",
+    "navn": "Vækerø T-banestasjon",
+    "leverandor": {
+     "navn": "Veidekke"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": null,
+    "kilde": "naboinfo",
+    "sikkerhet": "verifisert (part) / ukjent beløp"
+   },
+   {
+    "id": "volvat",
+    "navn": "Volvat / Thaulows vei, erosjonstiltak Frognerelva",
+    "leverandor": {
+     "navn": "NRC Group Norge"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": null,
+    "kilde": "naboinfo",
+    "sikkerhet": "verifisert (part) / ukjent beløp"
+   },
+   {
+    "id": "vennersborgveien",
+    "navn": "Drenering Vennersborgveien",
+    "leverandor": {
+     "navn": "Skaaret Landskap AS"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2026-04",
+    "kilde": "naboinfo",
+    "sikkerhet": "verifisert (part) / ukjent beløp"
+   },
+   {
+    "id": "riving",
+    "navn": "Rivekontrakt",
+    "leverandor": {
+     "navn": "Norsk Saneringsservice"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": null,
+    "kilde": "at-emne",
+    "sikkerhet": "presse – må verifiseres"
+   },
+   {
+    "id": "marthinsen-duvholt",
+    "navn": "Kontrakt (innhold ikke kartlagt)",
+    "leverandor": {
+     "navn": "Marthinsen & Duvholt"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": null,
+    "kilde": "at-emne",
+    "sikkerhet": "presse – må verifiseres"
+   }
+  ],
+  "utbetalinger": {
+   "status": "ikke offentlig per kontrakt",
+   "merknad": "Kommuneregnskapet viser etatens samlede utgifter, ikke utbetaling per kontrakt eller leverandør. Kan kreves innsyn (offentleglova)."
+  },
+  "underleverandorer": {
+   "status": "ikke offentlig samlet",
+   "merknad": "Enkelte underleverandører omtaler selv oppdrag (f.eks. Nordisk Fjellsikring 90 mill.), men det finnes ingen offentlig samlet liste."
+  },
+  "signaler": [
+   {
+    "type": "rammevekst",
+    "tekst": "Kostnadsrammen (P85) har gått fra 18,5 mrd. (2018-kr, 2019) til 26,4 mrd. (2021-kr, 2022) og 31,2 mrd. (løpende kr, 2024). Tallene har ulikt prisnivå og kan ikke trekkes direkte fra hverandre; den reelle økningen må beregnes med indeks.",
+    "kilder": [
+     "kkrev-14-2024",
+     "o3-prosjektark",
+     "afk-2025-11-12"
+    ],
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "prognose_over_styringsramme",
+    "tekst": "Prognosen vil overstige styringsrammen (P50) på 27,5 mrd.; Fornebubanen vil be om å bruke av usikkerhetsavsetningen.",
+    "kilder": [
+     "afk-2025-11-12"
+    ],
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "forsinkelse",
+    "tekst": "Fornebu stasjon og base forsinket ca. ett år; K5A-kontrakten er forsinket.",
+    "kilder": [
+     "afk-2025-11-12"
+    ],
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "avlyst_konkurranse",
+    "tekst": "Konkurransen om K5B (teknisk installasjon) er avlyst og lyses ut på nytt.",
+    "kilder": [
+     "afk-2025-11-12"
+    ],
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "revisjonsfunn",
+    "tekst": "Kommunerevisjonen (rapport 14/2024): god kostnadskontroll i to undersøkte kontrakter, men spredt og inkonsistent veiledning for kontraktsoppfølging, uklart grunnlag for godkjenning av endringer, og ingen felles forståelse av hvordan prognoser beregnes.",
+    "kilder": [
+     "kkrev-14-2024"
+    ],
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "konkurranse",
+    "tekst": "To kontrakter med TED-kunngjøring fikk 3 tilbud hver. Antall tilbud for de øvrige er ikke hentet.",
+    "kilder": [
+     "ted-240033-2021",
+     "ted-240034-2021"
+    ],
+    "sikkerhet": "verifisert (2 av 14)"
+   },
+   {
+    "type": "endringer_kontraktsvekst",
+    "tekst": "Endringsordrer og sluttsum per kontrakt er ikke publisert. Ukjent.",
+    "kilder": [],
+    "sikkerhet": "ikke offentlig"
+   },
+   {
+    "type": "konsulentbruk",
+    "tekst": "Byggherrens kjøp av rådgivning/prosjektledelse er ikke kartlagt ennå (finnes trolig som rammeavtaler på Doffin).",
+    "kilder": [],
+    "sikkerhet": "ukjent (ikke hentet)"
+   }
+  ]
+ },
+ "aktorer": {
+  "974770474": {
+   "navn": "Oslo kommune",
+   "type": "kommune",
+   "kilde": "brreg"
+  },
+  "818379862": {
+   "navn": "OSLO KOMMUNE FORNEBUBANEN",
+   "type": "ORGL (etat)",
+   "overordnet": "974770474",
+   "adresse": "Lysaker torg 45, 1366 Lysaker",
+   "kilde": "brreg"
+  },
+  "980332977": {
+   "navn": "Implenia Norge AS",
+   "type": "AS",
+   "kilde": "ted-240034-2021"
+  },
+  "943049467": {
+   "navn": "Skanska Norge AS",
+   "type": "AS",
+   "kilde": "ted-240033-2021"
+  },
+  "933073319": {
+   "navn": "HAB-DRAGADOS ANS",
+   "type": "ANS",
+   "stiftet": "2024-01-15",
+   "kilde": "brreg"
+  },
+  "985386854": {
+   "navn": "HAB CONSTRUCTION AS",
+   "type": "AS",
+   "kilde": "brreg"
+  },
+  "932945908": {
+   "navn": "DRAGADOS SA NUF",
+   "type": "NUF",
+   "kilde": "brreg"
+  },
+  "990749655": {
+   "navn": "HENT AS",
+   "type": "AS",
+   "kilde": "brreg",
+   "merknad": "Orgnr slått opp på navn; at det er denne enheten som har kontrakten er ikke bekreftet i en tildelingskunngjøring."
+  }
+ },
+ "roller": [
+  {
+   "enhet": "933073319",
+   "rolle": "Deltaker med fullt ansvar (DTSO)",
+   "innehaver": {
+    "orgnr": "985386854"
+   },
+   "kilde": "brreg",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "enhet": "933073319",
+   "rolle": "Deltaker med fullt ansvar (DTSO)",
+   "innehaver": {
+    "orgnr": "932945908"
+   },
+   "kilde": "brreg",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "enhet": "933073319",
+   "rolle": "Styrets leder",
+   "innehaver": {
+    "person": "Federico Conde Del Pozo"
+   },
+   "kilde": "brreg",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "enhet": "933073319",
+   "rolle": "Styremedlem",
+   "innehaver": {
+    "person": "Christian Tanum"
+   },
+   "kilde": "brreg",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "enhet": "933073319",
+   "rolle": "Revisor",
+   "innehaver": {
+    "orgnr": "922829845",
+    "navn": "CROWE PARTNER REVISJON AS"
+   },
+   "kilde": "brreg",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "enhet": "980332977",
+   "rolle": "Daglig leder",
+   "innehaver": {
+    "person": "Berger Brehmer Johannessen"
+   },
+   "kilde": "brreg",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "enhet": "980332977",
+   "rolle": "Styrets leder",
+   "innehaver": {
+    "person": "Rene Fischer"
+   },
+   "kilde": "brreg",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "enhet": "980332977",
+   "rolle": "Styremedlem",
+   "innehaver": {
+    "person": "Kenneth Jensen"
+   },
+   "kilde": "brreg",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "enhet": "980332977",
+   "rolle": "Styremedlem",
+   "innehaver": {
+    "person": "Ketil Myklebost"
+   },
+   "kilde": "brreg",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "enhet": "980332977",
+   "rolle": "Styremedlem",
+   "innehaver": {
+    "person": "Christoph Roger Steiner"
+   },
+   "kilde": "brreg",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "enhet": "980332977",
+   "rolle": "Revisor",
+   "innehaver": {
+    "orgnr": "987009713",
+    "navn": "PRICEWATERHOUSECOOPERS AS"
+   },
+   "kilde": "brreg",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "kilder": {
+  "oslo-fb": {
+   "tittel": "Oslo kommune: Fornebubanen (prosjektside)",
+   "url": "https://www.oslo.kommune.no/slik-bygger-vi-oslo/fornebubanen/",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "kkrev-14-2024": {
+   "tittel": "Kommunerevisjonen Oslo, rapport 14/2024 Kontraktsoppfølging i Fornebubanen",
+   "url": "https://www.oslo.kommune.no/politikk/budsjett-regnskap-og-rapportering/rapporter-fra-kommunerevisjonen/rapport-14-2024-kontraktsoppfolging-i-fornebubanen/",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "afk-2025-11-12": {
+   "tittel": "Akershus fylkeskommune: Fornebubanen – orientering om forsinket fremdrift og økt kostnadsprognose (12.11.2025, ref. 2025/12021-4)",
+   "url": "https://afk.no/_f/p104/i1beb9328-349c-47b0-abcd-9a95dfc9896d/fornebubanen-orientering-om-forsinket-fremdrift-og-okt-kostnadsprognose.pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "o3-prosjektark": {
+   "tittel": "Oslopakke 3 prosjektark: Store kollektivtiltak – Fornebubanen (rev. 12.12.2023)",
+   "url": "https://www.vegvesen.no/globalassets/vegprosjekter/transport-og-samfunn/oslopakke3/prosjektark/store-kollektivtiltak---fornebubanen.pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "naboinfo": {
+   "tittel": "Oslo kommune: Naboinformasjon om Fornebubanen",
+   "url": "https://www.oslo.kommune.no/slik-bygger-vi-oslo/fornebubanen/naboinformasjon-om-fornebubanen/",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-240033-2021": {
+   "tittel": "TED 240033-2021, kontraktstildeling: Ground Work for Fornebu Station and Base",
+   "url": "https://ted.europa.eu/en/notice/240033-2021/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-240034-2021": {
+   "tittel": "TED 240034-2021, kontraktstildeling: Tunnel and Foundation Works Lysaker – Fornebu",
+   "url": "https://ted.europa.eu/en/notice/240034-2021/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "implenia-k2a": {
+   "tittel": "Implenia pressemelding 17.03.2021",
+   "url": "https://implenia.com/en/media/news-article/implenia-wins-major-contract-for-the-lysaker-fornebu-tunnel-construction-in-norway/",
+   "type": "leverandør",
+   "hentet": "2026-12-01"
+  },
+  "implenia-k2d": {
+   "tittel": "Implenia referanse K2D Skøyen – Vækerø",
+   "url": "https://implenia.com/no-no/prosjekter/detail/ref/k2d-skoeyen-vaekeroe",
+   "type": "leverandør",
+   "hentet": "2026-12-01"
+  },
+  "veidekke-2023-06-27": {
+   "tittel": "Veidekke børsmelding 27.06.2023",
+   "url": "https://www.veidekke.com/investor-relations/company-disclosures/veidekke-new-contract-with-fornebubanen-valued-at-more-than-nok-1-billion/",
+   "type": "leverandør",
+   "hentet": "2026-12-01"
+  },
+  "skanska-2025-05-29": {
+   "tittel": "Skanska-kontrakt Skøyen stasjon, omtalt 29.05.2025",
+   "url": "https://finance.yahoo.com/news/skanska-wins-167m-contract-skoyen-165217738.html",
+   "type": "presse",
+   "hentet": "2026-12-01"
+  },
+  "at-emne": {
+   "tittel": "Anlegg & Transport, emneside Fornebubanen (overskrifter)",
+   "url": "https://www.at.no/emne/fornebubanen",
+   "type": "presse",
+   "hentet": "2026-12-01"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)",
+   "url": "https://data.brreg.no/enhetsregisteret/api/",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "sd-prop1-2026": {
+   "tittel": "Prop. 1 S (2025–2026) Samferdselsdepartementet, kap. 1332 og tabell 4.28 Fornebubanen (s. 128)",
+   "url": "https://www.regjeringen.no/contentassets/2eaad89d75a84555b16981e2943b3278/no/pdfs/prp202520260001_sddddpdfs.pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  }
+ }
+}

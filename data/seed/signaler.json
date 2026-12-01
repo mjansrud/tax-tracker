@@ -1,0 +1,57 @@
+[
+  {
+    "id": "nav-forbehold-2024",
+    "noder": ["mottaker-nav", "omrade-arbeid", "omrade-folketrygden"],
+    "type": "revisjon",
+    "styrke": "hoy",
+    "tittel": "Riksrevisjonen kunne ikke bekrefte 475 milliarder i utbetalinger fra Nav",
+    "sammendrag": "Riksrevisjonen ga revisjonsberetning med forbehold for Nav for 2024. Svakheter i internkontrollen i sentrale IT-systemer gjør at utbetalinger av tilskudd og stønader på 475 milliarder kroner ikke kan bekreftes.",
+    "tall": [{"etikett": "Utbetalinger som ikke kan bekreftes", "verdi": "475 mrd kr"}],
+    "mulige_forklaringer": "Et forbehold betyr at revisor ikke har nok sikkerhet for at regnskapet er riktig. Det betyr ikke at pengene er feilutbetalt eller sløst bort.",
+    "kilde": {"tittel": "Riksrevisjonen: Revisjon av statsregnskapet for 2024 (Dokument 1 (2025–2026))", "url": "https://www.riksrevisjonen.no/globalassets/rapporter/no-2025-2026/revisjon-av-statsregnskapet-for-2024.pdf", "dato": "2025"}
+  },
+  {
+    "id": "forsvar-materiell-2024",
+    "noder": ["omrade-forsvar"],
+    "type": "revisjon",
+    "styrke": "hoy",
+    "tittel": "Bare 6 av 38 forsvarsinvesteringer ble levert til forventet tid",
+    "sammendrag": "Riksrevisjonen undersøkte gjennomføringen av materiellinvesteringer i forsvarssektoren og kalte svakhetene «sterkt kritikkverdige», det sterkeste kritikknivået. Ett prosjekt for pansrede kjøretøy hadde vart i 18 år uten å være fullført. Forsinkelser bidrar ifølge Riksrevisjonen til høyere kostnader.",
+    "tall": [{"etikett": "Levert til forventet tid", "verdi": "6 av 38"}, {"etikett": "Kritikknivå", "verdi": "Sterkt kritikkverdig"}],
+    "mulige_forklaringer": "Store forsvarsanskaffelser er komplekse, avhenger av utenlandske leverandører og har vært påvirket av økt etterspørsel etter forsvarsmateriell.",
+    "kilde": {"tittel": "Altinget om Riksrevisjonens rapport «Gjennomføring av materiellinvesteringer i forsvarssektoren»", "url": "https://www.altinget.no/lovebakken/artikkel/riksrevisjonen-retter-sterk-kritikk-mot-forsvaret-et-prosjekt-har-vart-i-18-aar", "dato": "2024-06-20"}
+  },
+  {
+    "id": "konsulenter-staten-2024",
+    "noder": ["omrade-samferdsel", "omrade-forsvar", "mottaker-nav"],
+    "type": "konsulenter",
+    "styrke": "middels",
+    "tittel": "Staten brukte 12,7 milliarder på konsulenter i 2024",
+    "sammendrag": "Statens vegvesen brukte 2,3 milliarder, Forsvarsdepartementet 1,2 milliarder og Nav 1 milliard kroner på konsulenter i 2024. Forsvarssektoren samlet brukte 2,6 milliarder. Nav og Forsvaret økte bruken med henholdsvis 13,5 og 16,7 prosent fra 2023, selv om staten har hatt mål om å redusere konsulentbruken siden 2022.",
+    "tall": [{"etikett": "Staten totalt", "verdi": "12,7 mrd kr"}, {"etikett": "Statens vegvesen", "verdi": "2,3 mrd kr"}, {"etikett": "Forsvarssektoren", "verdi": "2,6 mrd kr"}, {"etikett": "Nav", "verdi": "1 mrd kr"}],
+    "mulige_forklaringer": "Konsulenter kan være riktig valg for midlertidige behov og spesialkompetanse, for eksempel i store investeringsprosjekter. Høy konsulentbruk er et signal å se nærmere på, ikke bevis på sløsing.",
+    "kilde": {"tittel": "TU/NTB: Staten brukte 12,7 milliarder på konsulenter i fjor (tall fra Digitaliserings- og forvaltningsdepartementets svar til Stortinget)", "url": "https://www.tu.no/artikler/staten-brukte-12-7-milliarder-pa-konsulenter-i-fjor/565042", "dato": "2025-11-25"}
+  },
+  {
+    "id": "helseforetak-konsulenter-2023",
+    "noder": ["mottaker-rhf", "kap-732"],
+    "type": "konsulenter",
+    "styrke": "middels",
+    "tittel": "Helseforetakene brukte 1,3 milliarder på konsulenter i 2023",
+    "sammendrag": "Helse Sør-Øst brukte 582 millioner, Helse Midt-Norge 399 millioner, Helse Vest 170 millioner og Helse Nord 142 millioner kroner på konsulenter i 2023, i alt 1 293 millioner.",
+    "tall": [{"etikett": "Helse Sør-Øst", "verdi": "582 mill kr"}, {"etikett": "Helse Midt-Norge", "verdi": "399 mill kr"}, {"etikett": "Helse Vest", "verdi": "170 mill kr"}, {"etikett": "Helse Nord", "verdi": "142 mill kr"}],
+    "mulige_forklaringer": "Foretakene er ulikt store, og store bygge- og IT-prosjekter krever ofte innleid kompetanse. Tallene bør sammenlignes per ansatt eller per budsjettkrone før man trekker konklusjoner.",
+    "kilde": {"tittel": "Digi.no om helseministerens svar til Stortinget om konsulentbruk i helseforetakene", "url": "https://digi.no/nyhetsstudio/49046", "dato": "2024"}
+  },
+  {
+    "id": "helseplattformen-2025",
+    "noder": ["mottaker-rhf", "kap-732"],
+    "type": "overskridelse",
+    "styrke": "hoy",
+    "tittel": "Helseplattformen i Midt-Norge: «sterkt kritikkverdig» og dyrere enn planlagt",
+    "sammendrag": "Riksrevisjonen mente planleggingen, organiseringen og innføringen av Helseplattformen var sterkt kritikkverdig. Samlede kostnader til forberedelse, utvikling og innføring var anslått til om lag 6,7 milliarder kroner. Årlige driftskostnader var i 2019 anslått til om lag 280 millioner. I 2023 betalte helseforetakene i underkant av 500 millioner, og Helse Midt-Norge har antydet om lag 800 millioner per år framover.",
+    "tall": [{"etikett": "Samlet kostnad (anslag)", "verdi": "ca. 6,7 mrd kr"}, {"etikett": "Driftskostnad, anslag 2019", "verdi": "ca. 280 mill kr/år"}, {"etikett": "Antydet framtidig drift", "verdi": "ca. 800 mill kr/år"}],
+    "mulige_forklaringer": "Store IT-innføringer i helsesektoren er krevende. Noe av kostnadsveksten skyldes prisstigning og utvidet omfang. Riksrevisjonen pekte likevel på mangelfullt beslutningsgrunnlag og svak styring.",
+    "kilde": {"tittel": "Stortinget: Innst. 153 S (2024–2025) om Riksrevisjonens undersøkelse av Helseplattformen (Dokument 3:3 (2024–2025))", "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2024-2025/inns-202425-153s/?all=true", "dato": "2025-03-06"}
+  }
+]

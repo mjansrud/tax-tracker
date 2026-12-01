@@ -1,0 +1,22 @@
+id;navn;gruppe;belop_1000kr
+skatt-inntekt-formue;Skatt på formue og inntekt;skatt;514920250
+arbeidsgiveravgift-trygdeavgift;Arbeidsgiveravgift og trygdeavgift;skatt;514200440
+toll;Tollinntekter;skatt;3600000
+mva;Merverdiavgift;skatt;420970000
+alkohol;Avgifter på alkohol;skatt;16300000
+tobakk;Avgifter på tobakk;skatt;7700000
+motorvogn;Avgifter på motorvogner;skatt;18670000
+andre-avgifter;Andre avgifter;skatt;63893554
+renter-forvaltningsbedrifter;Renter av statens forvaltningsbedrifter;annet;2745000
+ovrige-forvaltningsbedrifter;Øvrige inntekter av statens forvaltningsbedrifter;annet;3211400
+renter-statsbanker;Renter fra statsbankene;annet;25480221
+renter-kontanter;Renter av kontantbeholdning og andre fordringer;annet;17778300
+utbytte;Utbytte ekskl. Equinor ASA;annet;28299254
+spn;Overføring fra Statens pensjonsfond Norge;annet;12300000
+departementene;Inntekter under departementene;annet;47069740
+norges-bank;Overføring fra Norges Bank;annet;20100000
+sdoe;Inntekter fra statlig petroleumsvirksomhet (SDØE);petroleum;229100000
+petroleumsskatt;Skatt og avgift på utvinning av petroleum;petroleum;302701000
+equinor;Aksjeutbytte fra Equinor ASA;petroleum;25804600
+tilbakebetalinger;Tilbakebetalinger (lån som betales tilbake);lan;137788957
+spu-uttak;Overføring fra Statens pensjonsfond utland;spu;456823934

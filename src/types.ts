@@ -1,0 +1,57 @@
+// Datamodellen for public/data/graph.json. Delt mellom pipeline og nettapp.
+
+export type NodeType =
+  | 'statskasse' | 'inntektsgruppe' | 'inntekt' | 'omrade' | 'kapittel'
+  | 'programkategori' | 'mottaker' | 'prosjekt' | 'gruppe';
+
+export interface Kilde { tittel: string; url: string; type?: string; hentet?: string }
+
+export interface GNode {
+  id: string;
+  type: NodeType;
+  navn: string;
+  kort?: string;
+  /** Beløp i kroner for budsjettåret. Avledes av flyten om det mangler. */
+  belop?: number;
+  forklaring?: string;
+  kilde?: string;
+  kap?: number;
+  beregnet?: boolean;
+  /** Sant for utlån og sparing i oljefondet, som ikke er forbruk. */
+  ikkeForbruk?: boolean;
+  side?: 'inn' | 'ut' | 'midt';
+  orgType?: string;
+  merknad?: string;
+}
+
+/** Penger som flyter i budsjettåret. Summerbar. */
+export interface Flyt { fra: string; til: string; belop: number; kilde: string }
+
+/** Kobling som ikke er en årlig pengestrøm (f.eks. et flerårig prosjekt). Ikke summerbar. */
+export interface Relasjon { fra: string; til: string; tekst: string; kilde?: string }
+
+export type SignalType =
+  | 'revisjon' | 'overskridelse' | 'konsulenter' | 'forsinkelse' | 'konkurranse' | 'annet';
+
+export interface Signal {
+  id: string;
+  noder: string[];
+  type: SignalType;
+  styrke: 'hoy' | 'middels' | 'lav' | 'ukjent';
+  tittel: string;
+  sammendrag: string;
+  tall?: { etikett: string; verdi: string }[];
+  mulige_forklaringer?: string;
+  kilder: Kilde[];
+  sikkerhet?: string;
+}
+
+export interface Graph {
+  meta: { aar: number; generert: string; budsjett: string; total: number; forbruk: number; versjon: string };
+  kilder: Record<string, Kilde>;
+  noder: Record<string, GNode>;
+  flyt: Flyt[];
+  relasjoner: Relasjon[];
+  signaler: Signal[];
+  prosjekter: Record<string, any>;
+}

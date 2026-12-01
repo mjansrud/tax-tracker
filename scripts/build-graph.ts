@@ -1,0 +1,217 @@
+// Bygger public/data/graph.json fra data/seed, data/prosjekter og eventuelle hentede data i data/raw.
+// Stopper med feil hvis en kontrollsum ikke stemmer: heller ingen oppdatering enn feil tall.
+import { writeFileSync, mkdirSync, existsSync } from 'node:fs';
+import { join } from 'node:path';
+import { ROOT, readCsv, readJson, listJson, slug, num } from './lib.ts';
+import type { Graph, GNode, Flyt, Relasjon, Signal, Kilde, SignalType } from '../src/types.ts';
+
+const AAR = 2026;
+const TOTAL_1000 = 2_965_172_156; // «Sum utgifter», Blå bok 2026, 1000 kr
+const INNTEKT_1000 = 2_869_456_650; // «Sum inntekter», Blå bok 2026, 1000 kr
+
+const kilder: Record<string, Kilde> = {
+  blaa: { tittel: 'Stortinget: Statsbudsjettet 2026 («Blå bok»), oversikt over utgifter og inntekter', url: 'https://stortinget.no/globalassets/pdf/budsjettsiden/blaabok_2026.pdf', type: 'offentlig_primær' },
+  saldert: { tittel: 'Stortinget: Saldert budsjett 2026, kapittelsummer', url: 'https://www.stortinget.no/globalassets/pdf/budsjettsiden/statsbudsjettet-2026/saldert-budsjett-2026.pdf', type: 'offentlig_primær' },
+  gul2027: { tittel: 'Finansdepartementet: Prop. 1 S (2026–2027) Gul bok, kolonnen «Saldert budsjett 2026»', url: 'https://www.regjeringen.no/contentassets/a3f3b731f8fe42408c1eedb031003a98/no/pdfs/prp202620270001guldddpdfs.pdf', type: 'offentlig_primær' },
+  beregnet: { tittel: 'Beregnet av Skatteflyt som differanse mellom totalsum og kjente deler', url: 'https://github.com/mjansrud/skatteflyt/blob/main/docs/datagrunnlag.md', type: 'beregning' },
+};
+
+const noder: Record<string, GNode> = {};
+const flyt: Flyt[] = [];
+const relasjoner: Relasjon[] = [];
+const feil: string[] = [];
+const forkl = readJson<Record<string, string>>('data/seed/forklaringer.json');
+
+const add = (n: GNode) => {
+  if (noder[n.id]) throw new Error(`Duplisert node ${n.id}`);
+  noder[n.id] = { ...n, forklaring: n.forklaring ?? forkl[n.id] };
+  return n.id;
+};
+const flow = (fra: string, til: string, belop: number, kilde: string) => {
+  if (!(belop > 0)) throw new Error(`Ugyldig beløp ${fra}→${til}: ${belop}`);
+  flyt.push({ fra, til, belop: Math.round(belop), kilde });
+};
+const check = (navn: string, a: number, b: number, tol = 0) => {
+  if (Math.abs(a - b) > tol) feil.push(`${navn}: ${a} ≠ ${b} (diff ${a - b})`);
+};
+
+// 1. Statskassen
+add({ id: 'statskassen', type: 'statskasse', navn: 'Statskassen', side: 'midt', kilde: 'blaa' });
+
+// 2. Inntekter, gruppert
+const grupper: Record<string, [string, string]> = {
+  skatt: ['inn-skatter', 'Skatter og avgifter'],
+  petroleum: ['inn-petroleum', 'Olje og gass'],
+  spu: ['inn-spu', 'Uttak fra oljefondet'],
+  annet: ['inn-annet', 'Renter, utbytte og annet'],
+  lan: ['inn-tilbakebetalinger', 'Tilbakebetalte lån'],
+};
+for (const [, [id, navn]] of Object.entries(grupper)) add({ id, type: 'inntektsgruppe', navn, side: 'inn', kilde: 'blaa' });
+let innSum = 0;
+const gruppeSum: Record<string, number> = {};
+for (const r of readCsv('data/seed/inntekter.csv')) {
+  const kr = num(r.belop_1000kr) * 1000;
+  const g = grupper[r.gruppe];
+  if (!g) throw new Error(`Ukjent inntektsgruppe ${r.gruppe}`);
+  innSum += kr;
+  gruppeSum[g[0]] = (gruppeSum[g[0]] ?? 0) + kr;
+  // En gruppe med bare én kilde kobles rett til statskassen.
+}
+for (const r of readCsv('data/seed/inntekter.csv')) {
+  const kr = num(r.belop_1000kr) * 1000;
+  const g = grupper[r.gruppe];
+  const id = 'inntekt-' + slug(r.id);
+  add({ id, type: 'inntekt', navn: r.navn, side: 'inn', kilde: 'blaa' });
+  flow(id, g[0], kr, 'blaa');
+}
+for (const [id, sum] of Object.entries(gruppeSum)) flow(id, 'statskassen', sum, 'blaa');
+check('Sum inntekter', innSum, INNTEKT_1000 * 1000);
+const lan = (TOTAL_1000 - INNTEKT_1000) * 1000;
+add({ id: 'inn-lan', type: 'inntektsgruppe', navn: 'Lån og kontantbeholdning', side: 'inn', kilde: 'beregnet', beregnet: true });
+flow('inn-lan', 'statskassen', lan, 'beregnet');
+
+// 3. Utgiftsområder og kapitler
+const kapitler = readCsv('data/seed/kapitler.csv');
+let utSum = 0;
+const ikkeForbruk = new Set(['spu', 'statsbankene']);
+const smaa = new Set(['stortinget', 'regjeringen', 'kongehuset', 'hoyesterett']);
+add({ id: 'omrade-statsstyre', type: 'omrade', navn: 'Kongehuset, regjeringen, Stortinget og Høyesterett', kort: 'Statsstyre', side: 'ut', kilde: 'blaa', forklaring: 'De øverste statsorganene: Det kongelige hus, regjeringen, Stortinget med Riksrevisjonen og ombudene, og Høyesterett.' });
+let statsstyre = 0;
+for (const r of readCsv('data/seed/omrader.csv')) {
+  const kr = num(r.belop_1000kr) * 1000;
+  utSum += kr;
+  const id = 'omrade-' + r.id;
+  add({ id, type: 'omrade', navn: r.navn, kort: r.kortnavn, side: 'ut', kilde: 'blaa', ikkeForbruk: ikkeForbruk.has(r.id) || undefined });
+  if (smaa.has(r.id)) { flow('omrade-statsstyre', id, kr, 'blaa'); statsstyre += kr; } else flow('statskassen', id, kr, 'blaa');
+  if (r.kapitler) {
+    // «Departement*» betyr at bare noen av kapitlene er hentet; resten vises som en beregnet rest.
+    const delvis = r.kapitler.endsWith('*');
+    const dep = r.kapitler.replace(/\*$/, '');
+    const ks = kapitler.filter((k) => k.departement === dep);
+    if (!ks.length) feil.push(`Ingen kapitler for ${r.kapitler}`);
+    let s = 0;
+    for (const k of ks) {
+      const kkr = num(k.kroner);
+      s += kkr;
+      const kid = 'kap-' + k.kapittel;
+      add({ id: kid, type: 'kapittel', navn: k.navn, kap: Number(k.kapittel), side: 'ut', kilde: 'saldert' });
+      flow(id, kid, kkr, 'saldert');
+    }
+    if (delvis) {
+      if (s >= kr) feil.push(`Delvis område ${r.navn} har ingen rest`);
+      const rid = `kap-rest-${r.id}`;
+      add({ id: rid, type: 'kapittel', navn: 'Øvrige kapitler (ikke hentet ennå)', side: 'ut', kilde: 'beregnet', beregnet: true,
+        merknad: 'Områdets totalsum minus kapitlene vi har hentet. Kapittelnivået for resten kommer når pipelinen leser hele saldert budsjett.' });
+      flow(id, rid, kr - s, 'beregnet');
+    } else check(`Kapitler i ${r.navn}`, s, kr);
+  }
+}
+flow('statskassen', 'omrade-statsstyre', statsstyre, 'blaa');
+check('Sum utgifter', utSum, TOTAL_1000 * 1000);
+
+// 4. Folketrygden etter programkategori
+{
+  const ft = noder['omrade-folketrygden'];
+  const total = 744_973_455 * 1000;
+  let kjent = 0;
+  const rader = readCsv('data/seed/folketrygden.csv');
+  for (const r of rader.filter((r) => r.beregnet !== '1')) {
+    const kr = num(r.belop_mill) * 1e6;
+    kjent += kr;
+    const id = 'ft-' + slug(r.id);
+    add({ id, type: 'programkategori', navn: r.navn, side: 'ut', kilde: r.kilde });
+    flow(ft.id, id, kr, r.kilde);
+  }
+  const rest = rader.find((r) => r.beregnet === '1');
+  if (rest) {
+    if (total - kjent <= 0) feil.push('Folketrygden: negativ rest');
+    add({ id: 'ft-' + slug(rest.id), type: 'programkategori', navn: rest.navn, side: 'ut', kilde: 'beregnet', beregnet: true,
+      merknad: 'Folketrygdens totalsum fra Blå bok minus kategoriene fra Gul bok 2027. Dekker bl.a. foreldrepenger og helsetjenester under folketrygden.' });
+    flow(ft.id, 'ft-' + slug(rest.id), total - kjent, 'beregnet');
+  }
+}
+
+// 5. Mottakere: kapitler som i sin helhet går til én virksomhet eller ett selskap
+for (const r of readCsv('data/seed/mottakere.csv')) {
+  const id = 'mottaker-' + slug(r.id);
+  add({ id, type: 'mottaker', navn: r.navn, orgType: r.type, side: 'ut', merknad: r.merknad || undefined, kilde: 'saldert' });
+  for (const kap of r.kapitler.split(',')) {
+    const k = flyt.find((f) => f.til === 'kap-' + kap.trim());
+    if (!k) { feil.push(`Mottaker ${r.navn}: fant ikke kap. ${kap}`); continue; }
+    flow('kap-' + kap.trim(), id, k.belop, 'saldert');
+  }
+}
+
+// 6. Signaler (manuelt kuraterte, med kilde)
+const signaler: Signal[] = readJson<any[]>('data/seed/signaler.json').map((s) => ({
+  ...s, kilder: [s.kilde],
+}));
+
+// 7. Prosjekter (data/prosjekter/*.json, skjema i docs/prosjektmodell.md)
+const prosjekter: Record<string, any> = {};
+const typeMap: Record<string, SignalType> = {
+  rammevekst: 'overskridelse', prognose_over_styringsramme: 'overskridelse', forsinkelse: 'forsinkelse',
+  avlyst_konkurranse: 'konkurranse', konkurranse: 'konkurranse', revisjonsfunn: 'revisjon', konsulentbruk: 'konsulenter',
+};
+const tittelMap: Record<string, string> = {
+  rammevekst: 'Kostnadsrammen har økt', prognose_over_styringsramme: 'Prognosen er over styringsrammen', forsinkelse: 'Forsinkelse',
+  avlyst_konkurranse: 'Avlyst konkurranse', konkurranse: 'Konkurranse om kontraktene', revisjonsfunn: 'Revisjonsfunn',
+  endringer_kontraktsvekst: 'Endringer og sluttsum er ikke offentlige', konsulentbruk: 'Konsulentbruk ikke kartlagt',
+};
+const PROSJEKT_KOBLING: Record<string, { node: string; tekst: string }> = {
+  fornebubanen: { node: 'omrade-samferdsel', tekst: 'Staten dekker om lag halvparten gjennom byvekstavtalen (50/50-ordningen). Prosjektet er flerårig, så beløpene kan ikke legges sammen med årsbudsjettet.' },
+};
+// index.json (fra innhenteren) sier hvilket budsjettkapittel hvert prosjekt hører til.
+const idx: Record<string, any> = {};
+for (const e of (listJson('data/prosjekter').some((f) => f.endsWith('index.json')) ? readJson<any>('data/prosjekter/index.json').prosjekter : [])) idx[e.id] = e;
+for (const f of listJson('data/prosjekter').filter((f) => !/(index|register)\.json$/.test(f))) {
+  const d = readJson<any>(f);
+  const p = d.prosjekt;
+  const pid = 'prosjekt-' + slug(p.id);
+  for (const [k, v] of Object.entries<any>(d.kilder ?? {})) kilder[`${p.id}:${k}`] = { tittel: v.tittel, url: v.url, type: v.type, hentet: v.hentet };
+  add({ id: pid, type: 'prosjekt', navn: p.navn, side: 'ut', merknad: p.type });
+  prosjekter[pid] = d;
+  const kap = idx[p.id]?.budsjett?.kapittel;
+  const kob = kap && noder['kap-' + kap] ? { node: 'kap-' + kap, tekst: PROSJEKT_KOBLING[p.id]?.tekst ?? 'Flerårig prosjekt som får penger fra dette kapitlet.' } : PROSJEKT_KOBLING[p.id];
+  if (kob) relasjoner.push({ fra: kob.node, til: pid, tekst: kob.tekst });
+  (p.signaler ?? []).forEach((s: any, i: number) => {
+    const ukjent = /ikke offentlig|ukjent/.test(s.sikkerhet ?? '');
+    signaler.push({
+      id: `${p.id}-${i}`, noder: [pid], type: typeMap[s.type] ?? 'annet', styrke: ukjent ? 'ukjent' : s.type === 'konkurranse' ? 'lav' : 'middels',
+      tittel: `${p.navn}: ${tittelMap[s.type] ?? s.type}`, sammendrag: s.tekst, sikkerhet: s.sikkerhet,
+      kilder: (s.kilder ?? []).map((k: string) => kilder[`${p.id}:${k}`]).filter(Boolean),
+    });
+  });
+}
+
+// 8. Kontroller
+for (const s of signaler) {
+  for (const n of s.noder) if (!noder[n]) feil.push(`Signal ${s.id} peker på ukjent node ${n}`);
+  if (s.styrke !== 'ukjent' && !s.kilder.length) feil.push(`Signal ${s.id} mangler kilde`);
+}
+for (const f of flyt) {
+  if (!noder[f.fra] || !noder[f.til]) feil.push(`Flyt mellom ukjente noder ${f.fra}→${f.til}`);
+  if (!kilder[f.kilde]) feil.push(`Flyt ${f.fra}→${f.til} mangler kilde`);
+}
+const ut = flyt.filter((f) => f.fra === 'statskassen').reduce((s, f) => s + f.belop, 0);
+const inn = flyt.filter((f) => f.til === 'statskassen').reduce((s, f) => s + f.belop, 0);
+check('Statskassen inn = ut', inn, ut);
+check('Statskassen ut = sum utgifter', ut, TOTAL_1000 * 1000);
+// Merk alt under oljefondet og statsbankene som ikke-forbruk
+const merk = (id: string) => { noder[id].ikkeForbruk = true; flyt.filter((f) => f.fra === id).forEach((f) => merk(f.til)); };
+['omrade-spu', 'omrade-statsbankene'].forEach(merk);
+const forbruk = ut - flyt.filter((f) => f.fra === 'statskassen' && noder[f.til].ikkeForbruk).reduce((s, f) => s + f.belop, 0);
+
+if (feil.length) {
+  console.error('Kontroll feilet:\n - ' + feil.join('\n - '));
+  process.exit(1);
+}
+
+const graph: Graph = {
+  meta: { aar: AAR, generert: new Date().toISOString(), budsjett: 'Saldert budsjett 2026', total: ut, forbruk, versjon: '0.2' },
+  kilder, noder, flyt, relasjoner, signaler, prosjekter,
+};
+mkdirSync(join(ROOT, 'public/data'), { recursive: true });
+writeFileSync(join(ROOT, 'public/data/graph.json'), JSON.stringify(graph));
+console.log(`graph.json: ${Object.keys(noder).length} noder, ${flyt.length} flyter, ${signaler.length} signaler, ${Object.keys(prosjekter).length} prosjekter. Alle kontroller OK.`);
+if (existsSync(join(ROOT, 'data/raw'))) console.log('Merk: data/raw finnes, men brukes bare etter at hentede data er kontrollert (se scripts/fetch-all.ts).');

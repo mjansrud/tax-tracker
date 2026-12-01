@@ -1,0 +1,29 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
+import { readFileSync } from 'node:fs';
+import { slug, num } from './lib.ts';
+
+test('slug gir trygge id-er', () => {
+  assert.equal(slug('Sykdom, arbeidsavklaring og uføretrygd'), 'sykdom-arbeidsavklaring-og-uforetrygd');
+  assert.equal(slug('Høyesterett'), 'hoyesterett');
+  assert.equal(slug('Kap. 732 – Regionale helseforetak'), 'kap-732-regionale-helseforetak');
+});
+
+test('num tåler mellomrom og komma', () => {
+  assert.equal(num('2 965 172 156'), 2965172156);
+  assert.equal(num('352070,0'), 352070);
+  assert.throws(() => num('abc'));
+});
+
+test('grafen bygges og summene stemmer', () => {
+  execFileSync(process.execPath, ['scripts/build-graph.ts'], { stdio: 'pipe' });
+  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  const ut = g.flyt.filter((f: any) => f.fra === 'statskassen').reduce((s: number, f: any) => s + f.belop, 0);
+  assert.equal(ut, 2_965_172_156_000);
+  for (const s of g.signaler) for (const n of s.noder) assert.ok(g.noder[n], `signal ${s.id} → ${n}`);
+  // Hver node med utgående flyt skal ikke gi bort mer enn den får inn
+  const inn: Record<string, number> = {}, out: Record<string, number> = {};
+  for (const f of g.flyt) { inn[f.til] = (inn[f.til] ?? 0) + f.belop; out[f.fra] = (out[f.fra] ?? 0) + f.belop; }
+  for (const id of Object.keys(out)) if (inn[id] !== undefined && id !== 'statskassen') assert.ok(out[id] <= inn[id] + 1, `${id} gir mer enn den får`);
+});

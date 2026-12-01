@@ -1,0 +1,214 @@
+// Animert flytdiagram: kilder til venstre, valgt node i midten, mottakere til høyre.
+// SVG for former og tekst (D3-overganger), canvas for pengepartiklene.
+import { select, type Selection } from 'd3-selection';
+import 'd3-transition';
+import { easeCubicInOut } from 'd3-ease';
+import { interpolateNumber } from 'd3-interpolate';
+import { fmtKr } from './format.ts';
+
+export interface VNode { id: string; label: string; value: number; clickable: boolean; flag?: boolean; calc?: boolean; title?: string }
+export interface VLink { node: VNode; value: number }
+export interface View { center: VNode; left: VLink[]; right: VLink[] }
+
+type P = [number, number, number, number, number, number]; // x0,a0,b0,x1,a1,b1
+const ribbon = ([x0, a0, b0, x1, a1, b1]: P) => {
+  const m = (x0 + x1) / 2;
+  return `M${x0},${a0}C${m},${a0} ${m},${a1} ${x1},${a1}L${x1},${b1}C${m},${b1} ${m},${b0} ${x0},${b0}Z`;
+};
+const bez = (p0: number, p1: number, p2: number, p3: number, t: number) => {
+  const u = 1 - t;
+  return u * u * u * p0 + 3 * u * u * t * p1 + 3 * u * t * t * p2 + t * t * t * p3;
+};
+const cut = (s: string, px: number) => {
+  const n = Math.max(5, Math.floor(px / 6.9));
+  return s.length > n ? s.slice(0, n - 1) + '…' : s;
+};
+
+interface Lay { id: string; key: string; v: number; side: 'L' | 'R'; x: number; y: number; h: number; slot: number; n: VNode; p: P }
+
+export class Flow {
+  private svg: Selection<SVGSVGElement, unknown, null, undefined>;
+  private ctx: CanvasRenderingContext2D;
+  private parts: { r: number; t: number; u: number; s: number }[] = [];
+  private ribs: { p: P; w: number }[] = [];
+  private raf = 0;
+  private last = 0;
+  private reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  private view?: View;
+  private first = true;
+
+  constructor(svgEl: SVGSVGElement, private canvas: HTMLCanvasElement, private stage: HTMLElement, private go: (id: string) => void) {
+    this.svg = select(svgEl);
+    this.ctx = canvas.getContext('2d')!;
+    const ro = new ResizeObserver(() => { if (this.view) this.render(this.view, false); });
+    ro.observe(stage);
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) this.loop(); });
+    svgEl.addEventListener('click', (e) => {
+      const g = (e.target as Element).closest('g.k') as SVGGElement | null;
+      if (g?.dataset.id) this.go(g.dataset.id);
+    });
+    svgEl.addEventListener('keydown', (e) => {
+      const g = (e.target as Element).closest('g.k') as SVGGElement | null;
+      if (g?.dataset.id && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); this.go(g.dataset.id); }
+    });
+    svgEl.addEventListener('pointerover', (e) => this.hl((e.target as Element).closest('g.k')?.getAttribute('data-key') ?? null));
+    svgEl.addEventListener('pointerleave', () => this.hl(null));
+  }
+
+  private hl(key: string | null) {
+    this.svg.selectAll<SVGPathElement, Lay>('path.rib').classed('hl', (d) => d.key === key);
+  }
+
+  render(view: View, animate = true) {
+    this.view = view;
+    const W = this.stage.clientWidth;
+    const narrow = W < 640;
+    const slot = 38, gap = 4, nw = 10, top = 52;
+    const sumL = view.left.reduce((s, l) => s + l.value, 0);
+    const sumR = view.right.reduce((s, l) => s + l.value, 0);
+    const vmax = Math.max(view.center.value, sumL, sumR, 1);
+    const baseH = Math.max(380, Math.min(640, innerHeight * 0.62));
+    const k = (baseH - top - 20) * 0.82 / vmax;
+    const labL = view.left.length ? (narrow ? W * 0.3 : Math.min(250, W * 0.22)) : 0;
+    const labR = view.right.length ? (narrow ? W * 0.42 : Math.min(300, W * 0.28)) : 0;
+    const xL = labL + (view.left.length ? 0 : 0);
+    const xR = W - labR - nw;
+    const xM = view.left.length && view.right.length ? (xL + nw + xR) / 2 - nw / 2 : view.left.length ? W - Math.max(120, W * 0.25) : Math.max(8, W * 0.06);
+    const stack = (links: VLink[]) => {
+      let y = 0;
+      return links.map((l) => { const h = Math.max(1.2, l.value * k); const s = Math.max(h, slot); const o = { l, h, y, s }; y += s + gap; return o; });
+    };
+    const L = stack(view.left), R = stack(view.right);
+    const colH = (a: { y: number; s: number }[]) => (a.length ? a[a.length - 1].y + a[a.length - 1].s : 0);
+    const mh = Math.max(4, view.center.value * k);
+    const H = Math.max(baseH, top + Math.max(colH(L), colH(R), mh) + 24);
+    this.stage.style.height = H + 'px';
+    const offL = top + Math.max(0, (H - top - colH(L)) / 2 - 10);
+    const offR = top + Math.max(0, (H - top - colH(R)) / 2 - 10);
+    const my = top + Math.max(0, (H - top - mh) / 2 - 10);
+
+    const lays: Lay[] = [];
+    let acc = my;
+    L.forEach(({ l, h, y, s }) => {
+      const yy = offL + y;
+      lays.push({ id: l.node.id, key: 'L' + l.node.id, v: l.value, side: 'L', x: xL, y: yy, h, slot: s, n: l.node, p: [xL + nw, yy, yy + h, xM, acc, acc + h] });
+      acc += h;
+    });
+    acc = my;
+    R.forEach(({ l, h, y, s }) => {
+      const yy = offR + y;
+      lays.push({ id: l.node.id, key: 'R' + l.node.id, v: l.value, side: 'R', x: xR, y: yy, h, slot: s, n: l.node, p: [xM + nw, acc, acc + h, xR, yy, yy + h] });
+      acc += h;
+    });
+
+    const svg = this.svg.attr('viewBox', `0 0 ${W} ${H}`);
+    const dur = animate && !this.reduce && !this.first ? 750 : 0;
+    this.first = false;
+    const t = svg.transition().duration(dur).ease(easeCubicInOut);
+
+    // Bånd
+    const ribs = svg.selectAll<SVGPathElement, Lay>('path.rib').data(lays, (d) => d.key);
+    ribs.exit().transition(t as any).style('opacity', 0).remove();
+    const ribsE = ribs.enter().insert('path', ':first-child').attr('class', (d) => 'rib ' + (d.side === 'L' ? 'ri' : 'r'))
+      .style('opacity', 0).attr('d', (d) => ribbon(d.p)).each(function (d) { (this as any).__p = d.p; });
+    ribsE.append('title');
+    ribsE.merge(ribs).select('title').text((d) => `${d.n.title ?? d.n.label}: ${fmtKr(d.v)}`);
+    ribsE.merge(ribs).transition(t as any).style('opacity', 1).attrTween('d', function (d) {
+      const from: P = (this as any).__p ?? d.p; (this as any).__p = d.p;
+      const ip = from.map((v, i) => interpolateNumber(v, d.p[i]));
+      return (tt: number) => ribbon(ip.map((f) => f(tt)) as P);
+    });
+
+    // Sidenoder
+    const textW = (d: Lay) => (d.side === 'L' ? labL - 14 : labR - 14) - (d.n.flag ? 14 : 0);
+    const nodes = svg.selectAll<SVGGElement, Lay>('g.side').data(lays, (d) => d.key);
+    nodes.exit().transition(t as any).style('opacity', 0).remove();
+    const ne = nodes.enter().append('g').attr('class', 'side').style('opacity', 0)
+      .attr('transform', (d) => `translate(${d.x},${d.y})`);
+    ne.append('rect').attr('class', 'n').attr('width', nw);
+    ne.append('circle').attr('class', 'flag').attr('r', 4);
+    ne.append('text').attr('class', 'nm');
+    ne.append('text').attr('class', 'v');
+    ne.append('title');
+    const nm = ne.merge(nodes);
+    nm.attr('class', (d) => 'side' + (d.n.clickable ? ' k' : ''))
+      .attr('data-id', (d) => (d.n.clickable ? d.n.id : null))
+      .attr('data-key', (d) => d.key)
+      .attr('tabindex', (d) => (d.n.clickable ? 0 : null))
+      .attr('role', (d) => (d.n.clickable ? 'button' : null))
+      .attr('aria-label', (d) => `${d.n.title ?? d.n.label}, ${fmtKr(d.v)}${d.n.flag ? ', har signal' : ''}${d.n.clickable ? '. Åpne' : ''}`);
+    nm.select('title').text((d) => `${d.n.title ?? d.n.label}: ${fmtKr(d.v)}`);
+    nm.select('rect').attr('class', (d) => (d.n.calc ? 'n calc' : 'n')).transition(t as any).attr('height', (d) => d.h).style('opacity', (d) => (d.side === 'L' ? 0.6 : 1));
+    nm.select('circle').style('display', (d) => (d.n.flag ? null : 'none'))
+      .attr('cx', (d) => (d.side === 'R' ? nw + 12 : -12)).attr('cy', (d) => Math.max(d.h, d.slot) / 2 - 6);
+    nm.select('text.nm')
+      .attr('x', (d) => (d.side === 'R' ? nw + 8 + (d.n.flag ? 14 : 0) : -8 - (d.n.flag ? 14 : 0)))
+      .attr('y', (d) => Math.max(d.h, d.slot) / 2 - 2)
+      .attr('text-anchor', (d) => (d.side === 'R' ? 'start' : 'end'))
+      .text((d) => cut(d.n.label + (d.n.clickable ? ' ›' : ''), textW(d)));
+    nm.select('text.v')
+      .attr('x', (d) => (d.side === 'R' ? nw + 8 + (d.n.flag ? 14 : 0) : -8 - (d.n.flag ? 14 : 0)))
+      .attr('y', (d) => Math.max(d.h, d.slot) / 2 + 14)
+      .attr('text-anchor', (d) => (d.side === 'R' ? 'start' : 'end'))
+      .text((d) => fmtKr(d.v) + (d.n.calc && d.side === 'R' ? ' · beregnet' : ''));
+    nm.transition(t as any).style('opacity', 1).attr('transform', (d) => `translate(${d.x},${d.y})`);
+
+    // Midtnode
+    const c = svg.selectAll<SVGGElement, VNode>('g.mid').data([view.center], (d) => d.id);
+    c.exit().remove();
+    const ce = c.enter().append('g').attr('class', 'mid').attr('transform', `translate(${xM},${my})`);
+    ce.append('rect').attr('class', 'n').attr('width', nw);
+    ce.append('text').attr('class', 'big');
+    ce.append('text').attr('class', 'v');
+    const cm = ce.merge(c);
+    const anchor = xM < W * 0.3 ? 'start' : xM > W * 0.7 ? 'end' : 'middle';
+    cm.select('text.big').attr('x', nw / 2).attr('y', 18 - my).attr('text-anchor', anchor).text(cut(view.center.label, Math.min(W * 0.5, 420)));
+    cm.select('text.v').attr('x', nw / 2).attr('y', 34 - my).attr('text-anchor', anchor).text(fmtKr(view.center.value));
+    cm.transition(t as any).attr('transform', `translate(${xM},${my})`);
+    cm.select('rect').transition(t as any).attr('height', mh);
+    cm.raise();
+
+    // Partikler
+    this.ribs = lays.map((d) => ({ p: d.p, w: d.h }));
+    this.sizeCanvas(W, H);
+    this.parts = [];
+    if (!this.reduce) {
+      this.ribs.forEach((r, i) => {
+        const n = Math.max(1, Math.min(34, Math.round(Math.sqrt(r.w) * 3)));
+        for (let j = 0; j < n; j++) this.parts.push({ r: i, t: Math.random(), u: 0.12 + Math.random() * 0.76, s: 0.16 + Math.random() * 0.1 });
+      });
+    }
+    setTimeout(() => this.loop(), dur);
+  }
+
+  private sizeCanvas(W: number, H: number) {
+    const dpr = Math.min(2, devicePixelRatio || 1);
+    this.canvas.width = Math.round(W * dpr); this.canvas.height = Math.round(H * dpr);
+    this.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+
+  private loop() {
+    cancelAnimationFrame(this.raf);
+    this.last = performance.now();
+    const color = getComputedStyle(this.stage).getPropertyValue('--dot').trim() || 'rgba(16,34,58,.5)';
+    const step = (now: number) => {
+      const dt = Math.min(0.05, (now - this.last) / 1000); this.last = now;
+      const { ctx } = this;
+      ctx.clearRect(0, 0, this.canvas.width, this.canvas.height);
+      ctx.fillStyle = color;
+      for (const q of this.parts) {
+        q.t += q.s * dt; if (q.t > 1) q.t -= 1;
+        const r = this.ribs[q.r]; if (!r) continue;
+        const [x0, a0, b0, x1, a1, b1] = r.p; const m = (x0 + x1) / 2;
+        const x = bez(x0, m, m, x1, q.t);
+        const ya = bez(a0, a0, a1, a1, q.t), yb = bez(b0, b0, b1, b1, q.t);
+        const y = ya + (yb - ya) * q.u;
+        ctx.beginPath(); ctx.arc(x, y, r.w > 6 ? 1.8 : 1.3, 0, 6.283); ctx.fill();
+      }
+      if (this.parts.length && !document.hidden) this.raf = requestAnimationFrame(step);
+    };
+    if (this.parts.length) this.raf = requestAnimationFrame(step);
+    else this.ctx.clearRect(0, 0, this.canvas.width, this.canvas.height);
+  }
+}
+

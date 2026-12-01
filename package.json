@@ -1,0 +1,27 @@
+{
+  "name": "skatteflyt",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "description": "Hvor går skatten? Interaktiv, kildebelagt flyt gjennom statsbudsjettet.",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run data:build && tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "data:fetch": "node scripts/fetch-all.ts",
+    "data:build": "node scripts/build-graph.ts",
+    "test": "node --test scripts/*.test.ts"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "devDependencies": {
+    "@types/d3": "7.4.3",
+    "@types/node": "22.18.0",
+    "typescript": "5.9.3",
+    "vite": "8.4.0"
+  },
+  "dependencies": {
+    "d3": "7.9.0"
+  }
+}

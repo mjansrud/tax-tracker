@@ -1,0 +1,343 @@
+{
+ "merknad": "Prosjekter innhenteren følger. 'budsjett' er en indikativ kobling til statsbudsjettets kapittel for visning i flytdiagrammet, ikke et beløp. 'filter_ord' brukes når byggherren har mange prosjekter.",
+ "prosjekter": [
+  {
+   "id": "fornebubanen",
+   "navn": "Fornebubanen",
+   "kategori": "kollektiv",
+   "byggherre": [
+    {
+     "navn": "Oslo kommune Fornebubanen",
+     "orgnr": "818379862"
+    }
+   ],
+   "ted_sok": [
+    "Fornebubanen"
+   ],
+   "budsjett": {
+    "departement": "Samferdselsdepartementet",
+    "kapittel": 1332,
+    "merknad": "Statens andel via byvekstavtalen (50/50-ordningen)"
+   }
+  },
+  {
+   "id": "regjeringskvartalet",
+   "navn": "Nytt regjeringskvartal",
+   "kategori": "bygg",
+   "byggherre": [
+    {
+     "navn": "Statsbygg"
+    }
+   ],
+   "ted_sok": [
+    "Statsbygg"
+   ],
+   "filter_ord": [
+    "regjeringskvartal",
+    "government quarter",
+    "government complex"
+   ],
+   "budsjett": {
+    "departement": "Digitaliserings- og forvaltningsdepartementet",
+    "kapittel": 2445
+   }
+  },
+  {
+   "id": "livsvitenskapsbygget",
+   "navn": "Livsvitenskapsbygget (UiO)",
+   "kategori": "bygg",
+   "byggherre": [
+    {
+     "navn": "Statsbygg"
+    }
+   ],
+   "ted_sok": [
+    "Statsbygg"
+   ],
+   "filter_ord": [
+    "livsvitenskap",
+    "life science"
+   ],
+   "budsjett": {
+    "departement": "Digitaliserings- og forvaltningsdepartementet",
+    "kapittel": 2445
+   }
+  },
+  {
+   "id": "ocean-space-centre",
+   "navn": "Ocean Space Centre",
+   "kategori": "bygg",
+   "byggherre": [
+    {
+     "navn": "Statsbygg"
+    }
+   ],
+   "ted_sok": [
+    "Statsbygg"
+   ],
+   "filter_ord": [
+    "ocean space"
+   ],
+   "budsjett": {
+    "departement": "Digitaliserings- og forvaltningsdepartementet",
+    "kapittel": 2445
+   }
+  },
+  {
+   "id": "vikingtidsmuseet",
+   "navn": "Vikingtidsmuseet",
+   "kategori": "bygg",
+   "byggherre": [
+    {
+     "navn": "Statsbygg"
+    }
+   ],
+   "ted_sok": [
+    "Statsbygg"
+   ],
+   "filter_ord": [
+    "vikingtid",
+    "viking age",
+    "vikingskip"
+   ],
+   "budsjett": {
+    "departement": "Digitaliserings- og forvaltningsdepartementet",
+    "kapittel": 2445
+   }
+  },
+  {
+   "id": "aker-gaustad",
+   "navn": "Nye Oslo universitetssykehus (Aker og Gaustad)",
+   "kategori": "sykehus",
+   "byggherre": [
+    {
+     "navn": "Oslo universitetssykehus HF"
+    },
+    {
+     "navn": "Helse Sør-Øst RHF"
+    }
+   ],
+   "ted_sok": [
+    "Oslo universitetssykehus",
+    "Helse Sør-Øst",
+    "Sykehusbygg"
+   ],
+   "filter_ord": [
+    "aker",
+    "gaustad",
+    "nye ous",
+    "ny ous"
+   ],
+   "budsjett": {
+    "departement": "Helse- og omsorgsdepartementet",
+    "kapittel": 732,
+    "merknad": "Statlig investeringslån til helseforetak"
+   }
+  },
+  {
+   "id": "nye-sus",
+   "navn": "Nye Stavanger universitetssjukehus",
+   "kategori": "sykehus",
+   "byggherre": [
+    {
+     "navn": "Helse Stavanger HF"
+    }
+   ],
+   "ted_sok": [
+    "Helse Stavanger",
+    "Sykehusbygg"
+   ],
+   "filter_ord": [
+    "ullandhaug",
+    "nye sus",
+    "stavanger universitetssjukehus",
+    "sus2023"
+   ],
+   "budsjett": {
+    "departement": "Helse- og omsorgsdepartementet",
+    "kapittel": 732
+   }
+  },
+  {
+   "id": "sykehuset-drammen",
+   "navn": "Nytt sykehus i Drammen",
+   "kategori": "sykehus",
+   "byggherre": [
+    {
+     "navn": "Vestre Viken HF"
+    }
+   ],
+   "ted_sok": [
+    "Vestre Viken",
+    "Sykehusbygg"
+   ],
+   "filter_ord": [
+    "drammen",
+    "brakerøya"
+   ],
+   "budsjett": {
+    "departement": "Helse- og omsorgsdepartementet",
+    "kapittel": 732
+   }
+  },
+  {
+   "id": "hammerfest-sykehus",
+   "navn": "Nye Hammerfest sykehus",
+   "kategori": "sykehus",
+   "byggherre": [
+    {
+     "navn": "Helse Finnmark HF"
+    }
+   ],
+   "ted_sok": [
+    "Helse Finnmark",
+    "Sykehusbygg"
+   ],
+   "filter_ord": [
+    "hammerfest"
+   ],
+   "budsjett": {
+    "departement": "Helse- og omsorgsdepartementet",
+    "kapittel": 732
+   }
+  },
+  {
+   "id": "rogfast",
+   "navn": "E39 Rogfast",
+   "kategori": "veg",
+   "byggherre": [
+    {
+     "navn": "Statens vegvesen"
+    }
+   ],
+   "ted_sok": [
+    "Rogfast"
+   ],
+   "budsjett": {
+    "departement": "Samferdselsdepartementet",
+    "kapittel": 1320
+   }
+  },
+  {
+   "id": "e18-vestkorridoren",
+   "navn": "E18 Vestkorridoren (Lysaker–Ramstadsletta)",
+   "kategori": "veg",
+   "byggherre": [
+    {
+     "navn": "Statens vegvesen"
+    }
+   ],
+   "ted_sok": [
+    "E18 Vestkorridoren",
+    "E18 Lysaker"
+   ],
+   "filter_ord": [
+    "e18",
+    "vestkorridor",
+    "ramstadsletta",
+    "lysaker"
+   ],
+   "budsjett": {
+    "departement": "Samferdselsdepartementet",
+    "kapittel": 1320
+   }
+  },
+  {
+   "id": "intercity",
+   "navn": "InterCity-utbyggingen (Bane NOR)",
+   "kategori": "jernbane",
+   "byggherre": [
+    {
+     "navn": "Bane NOR SF"
+    }
+   ],
+   "ted_sok": [
+    "Bane NOR"
+   ],
+   "filter_ord": [
+    "intercity",
+    "kobbervikdalen",
+    "nykirke",
+    "sandbukta",
+    "venjar",
+    "langset",
+    "hamar",
+    "moss",
+    "drammen"
+   ],
+   "budsjett": {
+    "departement": "Samferdselsdepartementet",
+    "kapittel": 1352
+   }
+  },
+  {
+   "id": "arna-stanghelle",
+   "navn": "Ny E16 og Vossebanen Arna–Stanghelle",
+   "kategori": "jernbane",
+   "byggherre": [
+    {
+     "navn": "Bane NOR SF"
+    },
+    {
+     "navn": "Statens vegvesen"
+    }
+   ],
+   "ted_sok": [
+    "Stanghelle",
+    "Arna-Stanghelle"
+   ],
+   "filter_ord": [
+    "stanghelle",
+    "arna"
+   ],
+   "budsjett": {
+    "departement": "Samferdselsdepartementet",
+    "kapittel": 1352
+   }
+  },
+  {
+   "id": "bybanen-asane",
+   "navn": "Bybanen til Åsane",
+   "kategori": "kollektiv",
+   "byggherre": [
+    {
+     "navn": "Vestland fylkeskommune"
+    }
+   ],
+   "ted_sok": [
+    "Bybanen"
+   ],
+   "filter_ord": [
+    "åsane",
+    "asane",
+    "bybanen"
+   ],
+   "budsjett": {
+    "departement": "Samferdselsdepartementet",
+    "kapittel": 1332
+   }
+  },
+  {
+   "id": "nye-bodo-lufthavn",
+   "navn": "Nye Bodø lufthavn",
+   "kategori": "luftfart",
+   "byggherre": [
+    {
+     "navn": "Avinor AS"
+    }
+   ],
+   "ted_sok": [
+    "Avinor"
+   ],
+   "filter_ord": [
+    "bodø",
+    "bodo"
+   ],
+   "budsjett": {
+    "departement": "Samferdselsdepartementet",
+    "kapittel": null,
+    "merknad": "Avinor AS er statseid; koblingen til statsbudsjettet er ikke kartlagt ennå"
+   }
+  }
+ ]
+}
