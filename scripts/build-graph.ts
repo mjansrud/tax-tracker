@@ -427,7 +427,7 @@ const lesLeverandorer = (mappe: string, kildeId: string, hva: string) => {
   if (!existsSync(join(ROOT, `${mappe}/leverandorer.json`))) return null;
   const d = readJson<any>(`${mappe}/leverandorer.json`);
   kilder[kildeId] = { tittel: `TED: tildelte kontrakter fra ${d.antall_innkjopere} ${hva}, samlet per leverandør`, url: 'https://ted.europa.eu/', data: d.kilder?.['ted-sok']?.url, type: 'offentlig_primær', hentet: d.generert,
-    tabell: 'Kontraktstildelinger over EØS-terskelverdi', beregning: d.merknad };
+    tabell: 'Kontraktstildelinger over EØS-terskelverdi', beregning: String(d.merknad ?? '').replace(/ i samme mappe/, '').replace(/sum_delt_nok er verdien/, 'Beløpet merket «delt» er verdien') };
   return { kilde: kildeId, antall: d.antall_leverandorer, sum: d.sum_alene_nok, andelTopp10: d.andel_topp10, innkjopere: d.antall_innkjopere,
     fra: kjopere.map((k) => k.fra).sort()[0] ?? null,
     topp: d.leverandorer.filter((l: any) => l.sum_alene_nok > 0).map((l: any) => ({ orgnr: /^\d{9}$/.test(l.orgnr ?? '') ? l.orgnr : '', navn: l.navn ?? `Org.nr. ${l.orgnr}`, land: l.land ?? null,
@@ -608,7 +608,7 @@ let tilskudd: any = null;
       // Vises også i Støtte-oversikten, som en giver per post
       stotte ??= { aar: d.aar, kilde: 'tilskudd', tildelinger: 0, givere: [] };
       const forv = [...new Set(p.ordninger.map((o: string) => ordn.get(o)?.forvalter).filter(Boolean))].join(', ');
-      stotte.givere.push({ orgnr: 'tilskudd-' + post, navn: p.ordninger.length === 1 ? ordTxt : `${forv}: ${p.ordninger.length} ordninger`, sum: p.sum, antall: p.antallTildelinger, antallMottakere: p.antallMottakere,
+      stotte.givere.push({ orgnr: 'tilskudd-' + post, navn: p.ordninger.length === 1 ? ordTxt : `${String(noder[id].navn).replace(/,\s*(kan|overslagsbevilgning).*$/i, '').replace(/\s+mv\.$/, '')} (${ordn.get(p.ordninger[0])?.forvalter ?? forv})`, sum: p.sum, antall: p.antallTildelinger, antallMottakere: p.antallMottakere,
         instrument: {}, kilde: 'tilskudd', aar: d.aar, node: id, skatt: false, merknad: `Kap. ${post.replace('.', ', post ')}. Forvaltes av ${forv}. ${ordTxt}.`,
         mottakere: p.topp.map((m: any) => ({ orgnr: m.orgnr, navn: m.navn, sum: m.sum, antall: Object.keys(m.ordninger).length, formaal: Object.keys(m.ordninger).map((o) => ordn.get(o)?.tittel ?? o).join('; '), fylke: m.kommune })),
         resten: { antall: p.rest.antall, sum: p.rest.sum } });
