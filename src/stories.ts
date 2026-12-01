@@ -161,11 +161,13 @@ export function buildStories(c: Ctx): Story[] {
   // 7b. Bedriftsstøtte (Støtteregisteret)
   {
     const S = (G as any).stotte;
-    if (S?.givere?.length) {
-      const tot = S.givere.reduce((a: number, g: any) => a + g.sum, 0);
-      const skatt = S.givere.filter((g: any) => /skatteetaten/i.test(g.navn)).reduce((a: number, g: any) => a + g.sum, 0);
+    // Bare Støtteregisteret (samme år); kulturtilskudd og andre kilder har egne år og mottakertyper.
+    const giv = (S?.givere ?? []).filter((g: any) => (!g.kilde || g.kilde === S.kilde) && (!g.aar || g.aar === S.aar));
+    if (giv.length) {
+      const tot = giv.reduce((a: number, g: any) => a + g.sum, 0);
+      const skatt = giv.filter((g: any) => /skatteetaten/i.test(g.navn)).reduce((a: number, g: any) => a + g.sum, 0);
       const m = new Map<string, { navn: string; sum: number; orgnr: string }>();
-      for (const g of S.givere) for (const r of g.mottakere ?? []) { const x = m.get(r.orgnr) ?? { navn: r.navn, sum: 0, orgnr: r.orgnr }; x.sum += r.sum; m.set(r.orgnr, x); }
+      for (const g of giv) for (const r of g.mottakere ?? []) { const x = m.get(r.orgnr) ?? { navn: r.navn, sum: 0, orgnr: r.orgnr }; x.sum += r.sum; m.set(r.orgnr, x); }
       const top = [...m.values()].sort((a, b) => b.sum - a.sum).slice(0, 3);
       const cap = (t: string) => t.toLowerCase().replace(/(^|\s|-)(\p{L})/gu, (_, a, b) => a + b.toUpperCase()).replace(/\b(As|Asa|Sf|Nuf|Bmw|Ks|Da|Ab)\b/g, (x) => x.toUpperCase());
       if (tot > 1e9) out.push({
@@ -173,7 +175,7 @@ export function buildStories(c: Ctx): Story[] {
         title: `i statsstøtte til bedrifter ble registrert i ${S.aar}`,
         scale: `${skatt ? `${pct(skatt / tot)} er skattefordeler og avgiftsfritak. ` : ''}Mest fikk ${top.map((t) => `<button class="lnk" data-go="org-${esc(t.orgnr)}">${esc(cap(t.navn))}</button> (${fmtKr(t.sum)})`).join(', ')}. Til sammen ${S.tildelinger.toLocaleString('nb-NO')} tildelinger.`,
         why: 'Mye av støtten er vedtatt politikk, som avgiftsfritak for elbiler og støtte til ny klimateknologi. Beløpet er det som er tildelt, ikke nødvendigvis utbetalt samme år.',
-        calc: `Summen av alle tildelinger med tildelingsdato i ${S.aar} i Støtteregisteret, fra ${S.givere.length} givere: ${fmtKr(tot)}.${skatt ? `<br>Herav Skatteetaten: ${fmtKr(skatt)}.` : ''}<br>Mottakere er summert per organisasjonsnummer på tvers av givere.`,
+        calc: `Summen av alle tildelinger med tildelingsdato i ${S.aar} i Støtteregisteret, fra ${giv.length} givere: ${fmtKr(tot)}.${skatt ? `<br>Herav Skatteetaten: ${fmtKr(skatt)}.` : ''}<br>Mottakere er summert per organisasjonsnummer på tvers av givere.`,
         kilder: [G.kilder[S.kilde]].filter(Boolean) as Kilde[], href: '#stotte', goText: 'Se hvem som fikk støtte',
       });
     }
@@ -181,12 +183,12 @@ export function buildStories(c: Ctx): Story[] {
 
   // 8. Lederlønn
   {
-    const ll = (G.lederlonn ?? []).filter((l) => l.total).sort((a, b) => b.total! - a.total!);
+    const ll = (G.lederlonn ?? []).filter((l) => l.total && (!l.sektor || /statlig|helseforetak/.test(l.sektor))).sort((a, b) => b.total! - a.total!);
     if (ll.length > 5) {
       const top = ll[0], over3 = ll.filter((l) => l.total! >= 3e6).length;
       out.push({
         id: 'lederlonn', tag: 'Lederlønn', big: `${nf(top.total! / 1e6)} mill kr`,
-        title: `fikk ${top.rolle.toLowerCase()} i ${top.org} i samlet godtgjørelse i ${top.aar}, mest av lederne i oversikten`,
+        title: `fikk ${top.rolle.toLowerCase()} i ${top.org} i samlet godtgjørelse i ${top.aar}, mest blant statlige selskaper og helseforetak i oversikten`,
         scale: `${over3} av ${ll.length} ledere i statlige selskaper og helseforetak i oversikten fikk over 3 millioner kroner.`,
         why: 'Selskaper i konkurranse begrunner lønnen med markedet. Staten har retningslinjer for lederlønn i selskaper den eier.',
         calc: `Samlet godtgjørelse slik den står i selskapets egen lederlønnsrapport eller årsrapport: lønn, bonus, pensjon og andre ytelser. Rangert blant ${ll.length} registrerte ledere.`,
