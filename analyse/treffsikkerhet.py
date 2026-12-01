@@ -17,6 +17,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from felles import ÅR, dfo_kilder, les, nok, prosent, skriv_funn  # noqa: E402
 
 SKRIPT = 'analyse/treffsikkerhet.py'
+RR_ANALYSE = {'tittel': 'Riksrevisjonen: Økonomiske analyser – Tilleggsbevilgninger og realistisk budsjettering (10.11.2026)',
+              'url': 'https://www.riksrevisjonen.no/rapporter-mappe/no-2026-2027/okonomiske-analyser-tilleggsbevilgninger-og-realistisk-budsjettering/'}
 
 
 def navn(k: str, p: str) -> str:
@@ -104,7 +106,7 @@ def overslag(hist, regn):
                    "altså sannsynligheten for fem like utfall på rad hvis over og under var like sannsynlig."),
         'tabell': tabell, 'tabell_under': tabell_under,
         'tabell_tittel': 'Over vedtatt alle fem år (største)', 'tabell_under_tittel': 'Under vedtatt alle fem år (største)',
-        'kilder': dfo_kilder(('historikk', 'utgifter')),
+        'kilder': dfo_kilder(('historikk', 'utgifter')) + [RR_ANALYSE],
         'forbehold': [
             "Sammenligningen er mot saldert budsjett fra desember. Stortinget justerer de fleste av disse postene i revidert "
             "budsjett og nysalderingen, og en overslagsbevilgning kan lovlig overskrides. Det er altså ikke snakk om brudd på vedtak.",
@@ -231,7 +233,8 @@ def overfort():
         'ingress': (f"Når en bevilgning ikke blir brukt opp, kan resten på mange poster tas med til neste år. Fra {ÅR[-1]} til {siste} ble "
                     f"{nok(serie[siste])} overført på denne måten, {prosent(økning)} mer enn året før. De fem foregående årene lå beløpet mellom "
                     f"{nok(min(tidligere))} og {nok(max(tidligere))}. {nok(serie_f[siste])} av det som ble overført til {siste}, "
-                    f"{prosent(serie_f[siste] / serie[siste])}, er på Forsvarsdepartementets kapitler, mest til materiellinvesteringer."),
+                    f"{prosent(serie_f[siste] / serie[siste])}, er på Forsvarsdepartementets kapitler, mest til materiellinvesteringer. "
+                    f"Riksrevisjonen har pekt på at tilleggsbevilgningene har økt etter 2019, og at store beløp vedtatt sent i året blir overført."),
         'hvorfor_viktig': ("Overførte midler er penger Stortinget har bevilget, men som ennå ikke er omsatt i det de var ment til. En kraftig "
                            "økning tyder på at det er vanskelig å gjennomføre opptrappingen i det tempoet budsjettet forutsetter."),
         'metode': (f"Summen av kolonnen «Overført fra i fjor» over alle utgiftsposter i DFØ sin rapport fra statsregnskapet for hvert år. "
@@ -239,7 +242,7 @@ def overfort():
                    f"Forsvar er kapitlene 1700–1799."),
         'tabell': tabell, 'tabell_tittel': 'Overført fra året før',
         'tabell_under': topp, 'tabell_under_tittel': f'Største overføringer til {siste}',
-        'kilder': dfo_kilder(('utgifter',)) + [{'tittel': f"DFØ, statsregnskapet {siste} (månedsrapport)", 'url': meta26['fil'], 'side': meta26['side'],
+        'kilder': dfo_kilder(('utgifter',)) + [RR_ANALYSE, {'tittel': f"DFØ, statsregnskapet {siste} (månedsrapport)", 'url': meta26['fil'], 'side': meta26['side'],
                                                 'hentet': meta26['hentet'], 'lisens': 'NLOD'}],
         'forbehold': [
             "Overførte midler er ikke spart. De er som regel bundet til kontrakter og prosjekter som er forsinket eller betales senere.",

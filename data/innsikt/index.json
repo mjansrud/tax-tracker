@@ -11,7 +11,7 @@
     "enhet": "signaler",
     "tekst": "5 virksomheter med minst to signaler"
    },
-   "ingress": "Hver analyse for seg viser en liste. Når vi legger dem oppå hverandre, skiller Forsvarsmateriell seg ut: konsulentkjøpene gikk fra 388 mill. kr til 1,3 mrd. kr, 23 av 43 delkontrakter fikk bare ett tilbud, lønnskostnadene økte 20 % ut over lønnsveksten, og virksomheten varslet 12 direkte tildelinger. I alt 5 virksomheter når terskelen i minst to av de fire analysene.",
+   "ingress": "Hver analyse for seg viser en liste. Når vi legger dem oppå hverandre, skiller Forsvarsmateriell seg ut: konsulentkjøpene gikk fra 388 mill. kr til 1,3 mrd. kr, 23 av 43 delkontrakter fikk bare ett tilbud, lønnskostnadene økte 20 % ut over lønnsveksten, og virksomheten varslet 12 direkte tildelinger. I alt 5 virksomheter når terskelen i minst to av de fire analysene. Uavhengig av dette fikk Forsvarsmateriell revisjonsberetning med forbehold fra Riksrevisjonen for 2025, fordi Riksrevisjonen ikke kunne konkludere på at leverandørgjeld (1,4 mrd. kr) og annen kortsiktig gjeld (1,3 mrd. kr) var uten feil.",
    "fil": "data/innsikt/flere-signaler.json",
    "csv": "data/innsikt/flere-signaler.csv",
    "skript": "analyse/profiler.py"
@@ -39,7 +39,7 @@
     "enhet": "kr",
     "tekst": "34,4 mrd. kr overført fra 2025 til 2026"
    },
-   "ingress": "Når en bevilgning ikke blir brukt opp, kan resten på mange poster tas med til neste år. Fra 2025 til 2026 ble 34,4 mrd. kr overført på denne måten, 51 % mer enn året før. De fem foregående årene lå beløpet mellom 20,8 mrd. kr og 26,9 mrd. kr. 12,1 mrd. kr av det som ble overført til 2026, 35 %, er på Forsvarsdepartementets kapitler, mest til materiellinvesteringer.",
+   "ingress": "Når en bevilgning ikke blir brukt opp, kan resten på mange poster tas med til neste år. Fra 2025 til 2026 ble 34,4 mrd. kr overført på denne måten, 51 % mer enn året før. De fem foregående årene lå beløpet mellom 20,8 mrd. kr og 26,9 mrd. kr. 12,1 mrd. kr av det som ble overført til 2026, 35 %, er på Forsvarsdepartementets kapitler, mest til materiellinvesteringer. Riksrevisjonen har pekt på at tilleggsbevilgningene har økt etter 2019, og at store beløp vedtatt sent i året blir overført.",
    "fil": "data/innsikt/ubrukt-overfort.json",
    "csv": "data/innsikt/ubrukt-overfort.csv",
    "skript": "analyse/treffsikkerhet.py"

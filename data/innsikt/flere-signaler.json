@@ -7,7 +7,7 @@
   "enhet": "signaler",
   "tekst": "5 virksomheter med minst to signaler"
  },
- "ingress": "Hver analyse for seg viser en liste. Når vi legger dem oppå hverandre, skiller Forsvarsmateriell seg ut: konsulentkjøpene gikk fra 388 mill. kr til 1,3 mrd. kr, 23 av 43 delkontrakter fikk bare ett tilbud, lønnskostnadene økte 20 % ut over lønnsveksten, og virksomheten varslet 12 direkte tildelinger. I alt 5 virksomheter når terskelen i minst to av de fire analysene.",
+ "ingress": "Hver analyse for seg viser en liste. Når vi legger dem oppå hverandre, skiller Forsvarsmateriell seg ut: konsulentkjøpene gikk fra 388 mill. kr til 1,3 mrd. kr, 23 av 43 delkontrakter fikk bare ett tilbud, lønnskostnadene økte 20 % ut over lønnsveksten, og virksomheten varslet 12 direkte tildelinger. I alt 5 virksomheter når terskelen i minst to av de fire analysene. Uavhengig av dette fikk Forsvarsmateriell revisjonsberetning med forbehold fra Riksrevisjonen for 2025, fordi Riksrevisjonen ikke kunne konkludere på at leverandørgjeld (1,4 mrd. kr) og annen kortsiktig gjeld (1,3 mrd. kr) var uten feil.",
  "hvorfor_viktig": "Ett signal kan ha mange forklaringer. Når flere peker på samme virksomhet, er det et naturlig sted for Stortinget, Riksrevisjonen og pressen å stille spørsmål om styring og kapasitet.",
  "metode": "Virksomheter markeres når de når en fast terskel i minst to av fire indikatorer: konsulentkjøp økt minst 50 % i faste kroner 2021–2025 (fra minst 50 mill. kr), minst 30 % av delkontraktene med ett tilbud (minst 25 delkontrakter), lønnskostnader økt minst 20 % ut over lønnsveksten (fra minst 200 mill. kr) og minst 10 intensjonskunngjøringer om direkte tildeling. Koblingen er på organisasjonsnummer. Tersklene er satt før vi så resultatet og er like for alle.",
  "tabell": [
@@ -96,6 +96,10 @@
   {
    "tittel": "SSB tabell 03014 og 09786 (konsumpris- og lønnsindeks)",
    "url": "https://www.ssb.no/statbank/table/09786"
+  },
+  {
+   "tittel": "Riksrevisjonen: Årlig rapport til Stortinget om regnskapsrevisjon 2025 (Dokument 1, 2026–2027)",
+   "url": "https://www.riksrevisjonen.no/rapporter-mappe/no-2026-2027/arlig-rapport-til-stortinget-om-regnskapsrevisjon-2025/"
   }
  ],
  "forbehold": [

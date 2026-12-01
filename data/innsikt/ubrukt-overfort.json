@@ -7,7 +7,7 @@
   "enhet": "kr",
   "tekst": "34,4 mrd. kr overført fra 2025 til 2026"
  },
- "ingress": "Når en bevilgning ikke blir brukt opp, kan resten på mange poster tas med til neste år. Fra 2025 til 2026 ble 34,4 mrd. kr overført på denne måten, 51 % mer enn året før. De fem foregående årene lå beløpet mellom 20,8 mrd. kr og 26,9 mrd. kr. 12,1 mrd. kr av det som ble overført til 2026, 35 %, er på Forsvarsdepartementets kapitler, mest til materiellinvesteringer.",
+ "ingress": "Når en bevilgning ikke blir brukt opp, kan resten på mange poster tas med til neste år. Fra 2025 til 2026 ble 34,4 mrd. kr overført på denne måten, 51 % mer enn året før. De fem foregående årene lå beløpet mellom 20,8 mrd. kr og 26,9 mrd. kr. 12,1 mrd. kr av det som ble overført til 2026, 35 %, er på Forsvarsdepartementets kapitler, mest til materiellinvesteringer. Riksrevisjonen har pekt på at tilleggsbevilgningene har økt etter 2019, og at store beløp vedtatt sent i året blir overført.",
  "hvorfor_viktig": "Overførte midler er penger Stortinget har bevilget, men som ennå ikke er omsatt i det de var ment til. En kraftig økning tyder på at det er vanskelig å gjennomføre opptrappingen i det tempoet budsjettet forutsetter.",
  "metode": "Summen av kolonnen «Overført fra i fjor» over alle utgiftsposter i DFØ sin rapport fra statsregnskapet for hvert år. For 2026 er tallet hentet fra rapporten for 10. måned (beløpet settes ved årets start og endres ikke). Forsvar er kapitlene 1700–1799.",
  "tabell": [
@@ -113,6 +113,10 @@
    "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2025",
    "hentet": "2026-12-01",
    "lisens": "NLOD"
+  },
+  {
+   "tittel": "Riksrevisjonen: Økonomiske analyser – Tilleggsbevilgninger og realistisk budsjettering (10.11.2026)",
+   "url": "https://www.riksrevisjonen.no/rapporter-mappe/no-2026-2027/okonomiske-analyser-tilleggsbevilgninger-og-realistisk-budsjettering/"
   },
   {
    "tittel": "DFØ, statsregnskapet 2026 (månedsrapport)",

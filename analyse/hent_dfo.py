@@ -100,7 +100,7 @@ def historikk(fil: str, aar: int):
             s = ps.zfill(6)
             cur = {'aar': aar, 'kapittel': int(s[:4]), 'post': int(s[4:]), 'kapittelnavn': str(r[cKn] or '').strip(),
                    'postnavn': str(r[cP + 1] or '').strip(), 'overfort': 0.0, 'saldert': 0.0, 'lonnsoppgjor': 0.0,
-                   'endringer': 0.0, 'antall_endringer': 0, 'overfores': 0.0, 'sum': None}
+                   'endringer': 0.0, 'antall_endringer': 0, 'sene_endringer': 0.0, 'overfores': 0.0, 'sum': None}
             ut.append(cur)
             continue
         t = r[cT]
@@ -117,7 +117,14 @@ def historikk(fil: str, aar: int):
         elif 'overfort fra' in tl: cur['overfort'] += v
         elif 'saldert budsjett' in tl: cur['saldert'] += v
         elif 'lonnsoppg' in tl: cur['lonnsoppgjor'] += v
-        elif tl.startswith('budsjett pr.'): cur['endringer'] += v; cur['antall_endringer'] += 1
+        elif tl.startswith('budsjett pr.'):
+            cur['endringer'] += v
+            cur['antall_endringer'] += 1
+            m = re.match(r'budsjett pr\. (\d{4})\.(\d\d)\.(\d\d)', tl)
+            if not m:
+                raise SystemExit(f'historikk {aar}: endring uten dato «{t}»')
+            if int(m.group(2)) >= 11:  # vedtatt i november eller desember (nysalderingen)
+                cur['sene_endringer'] += v
         else: raise SystemExit(f'historikk {aar}: ukjent linje «{t}»')
     feil = [c for c in ut if c['kapittel'] < 3000 and c['sum'] is not None and
             abs(c['overfort'] + c['saldert'] + c['lonnsoppgjor'] + c['endringer'] + c['overfores'] - c['sum']) > 1]
@@ -177,9 +184,9 @@ def main():
                                           'bevilgning_1000', 'samlet_1000', 'regnskap_1000'], u)
         hi = historikk(last_ned(l['historikk'], f'historikk-{aar}.xlsx'), aar)
         skriv(f'dfo-historikk-{aar}.csv', ['aar', 'kapittel', 'post', 'kapittelnavn', 'postnavn', 'overfort_1000', 'saldert_1000',
-                                           'lonnsoppgjor_1000', 'endringer_1000', 'antall_endringer', 'overfores_1000', 'sum_1000'],
+                                           'lonnsoppgjor_1000', 'endringer_1000', 'antall_endringer', 'sene_endringer_1000', 'overfores_1000', 'sum_1000'],
               [[c['aar'], c['kapittel'], c['post'], c['kapittelnavn'], c['postnavn'], round(c['overfort']), round(c['saldert']),
-                round(c['lonnsoppgjor']), round(c['endringer']), c['antall_endringer'], round(c['overfores']),
+                round(c['lonnsoppgjor']), round(c['endringer']), c['antall_endringer'], round(c['sene_endringer']), round(c['overfores']),
                 round(c['sum'] or 0)] for c in hi])
         ra = raadata(last_ned(l['raadata'], f'raadata-{aar}.xlsx'), aar)
         navn = {r[1]: r[2] for r in ra}

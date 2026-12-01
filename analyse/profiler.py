@@ -70,7 +70,10 @@ def main():
         'ingress': (f"Hver analyse for seg viser en liste. Når vi legger dem oppå hverandre, skiller {t['virksomhet']} seg ut: "
                     f"konsulentkjøpene gikk fra {t['konsulentkjop_2021_2025']}, {t['ett_tilbud']} delkontrakter fikk bare ett tilbud, "
                     f"lønnskostnadene økte {t['lonnsvekst_utover_lonnsvekst']} ut over lønnsveksten, og virksomheten varslet "
-                    f"{t['direkte_tildelinger']} direkte tildelinger. I alt {len(flere)} virksomheter når terskelen i minst to av de fire analysene."),
+                    f"{t['direkte_tildelinger']} direkte tildelinger. I alt {len(flere)} virksomheter når terskelen i minst to av de fire analysene."
+                    + (" Uavhengig av dette fikk Forsvarsmateriell revisjonsberetning med forbehold fra Riksrevisjonen for 2025, fordi "
+                       "Riksrevisjonen ikke kunne konkludere på at leverandørgjeld (1,4 mrd. kr) og annen kortsiktig gjeld (1,3 mrd. kr) "
+                       "var uten feil." if t['orgnr'] == '916075855' else '')),
         'hvorfor_viktig': ("Ett signal kan ha mange forklaringer. Når flere peker på samme virksomhet, er det et naturlig sted for "
                            "Stortinget, Riksrevisjonen og pressen å stille spørsmål om styring og kapasitet."),
         'metode': ("Virksomheter markeres når de når en fast terskel i minst to av fire indikatorer: konsulentkjøp økt minst 50 % i faste "
@@ -83,7 +86,9 @@ def main():
         'tabell_tittel': 'Virksomheter med minst to signaler',
         'kilder': dfo_kilder(('raadata',)) + [
             {'tittel': 'TED (Tenders Electronic Daily), Search API v3', 'url': 'https://docs.ted.europa.eu/api/latest/search.html'},
-            {'tittel': 'SSB tabell 03014 og 09786 (konsumpris- og lønnsindeks)', 'url': 'https://www.ssb.no/statbank/table/09786'}],
+            {'tittel': 'SSB tabell 03014 og 09786 (konsumpris- og lønnsindeks)', 'url': 'https://www.ssb.no/statbank/table/09786'},
+            {'tittel': 'Riksrevisjonen: Årlig rapport til Stortinget om regnskapsrevisjon 2025 (Dokument 1, 2026–2027)',
+             'url': 'https://www.riksrevisjonen.no/rapporter-mappe/no-2026-2027/arlig-rapport-til-stortinget-om-regnskapsrevisjon-2025/'}],
         'forbehold': [
             "Indikatorene måler ulike ting og er ikke en samlet vurdering av hvor godt virksomheten drives.",
             "Mange forsvarsanskaffelser er unntatt EØS-reglene og kunngjøres ikke i TED, så konkurranseindikatorene dekker bare en del av innkjøpene.",

@@ -33,7 +33,7 @@ Stabile adresser på nettsiden: `data/innsikt/index.json`, `data/innsikt/<id>.js
 
 **5 virksomheter med minst to signaler**
 
-Hver analyse for seg viser en liste. Når vi legger dem oppå hverandre, skiller Forsvarsmateriell seg ut: konsulentkjøpene gikk fra 388 mill. kr til 1,3 mrd. kr, 23 av 43 delkontrakter fikk bare ett tilbud, lønnskostnadene økte 20 % ut over lønnsveksten, og virksomheten varslet 12 direkte tildelinger. I alt 5 virksomheter når terskelen i minst to av de fire analysene.
+Hver analyse for seg viser en liste. Når vi legger dem oppå hverandre, skiller Forsvarsmateriell seg ut: konsulentkjøpene gikk fra 388 mill. kr til 1,3 mrd. kr, 23 av 43 delkontrakter fikk bare ett tilbud, lønnskostnadene økte 20 % ut over lønnsveksten, og virksomheten varslet 12 direkte tildelinger. I alt 5 virksomheter når terskelen i minst to av de fire analysene. Uavhengig av dette fikk Forsvarsmateriell revisjonsberetning med forbehold fra Riksrevisjonen for 2025, fordi Riksrevisjonen ikke kunne konkludere på at leverandørgjeld (1,4 mrd. kr) og annen kortsiktig gjeld (1,3 mrd. kr) var uten feil.
 
 *Hvorfor det betyr noe:* Ett signal kan ha mange forklaringer. Når flere peker på samme virksomhet, er det et naturlig sted for Stortinget, Riksrevisjonen og pressen å stille spørsmål om styring og kapasitet.
 
@@ -73,7 +73,7 @@ Hver analyse for seg viser en liste. Når vi legger dem oppå hverandre, skiller
 
 - [DFØ, statsregnskapet desember 2021: Rådata etter artskonto](https://www.dfo.no/sites/default/files/2022-04/Raadata%20202112%20bevilgningsregnskap.xlsx)
 - [DFØ, statsregnskapet desember 2022: Rådata etter artskonto](https://www.dfo.no/sites/default/files/2023-02/Raadata%20202212%20bevilgningsregnskap.xlsx)
-- … og 5 filer til fra samme kilde (se JSON)
+- … og 6 filer til fra samme kilde (se JSON)
 
 Data: [`data/innsikt/flere-signaler.csv`](../data/innsikt/flere-signaler.csv) · Skript: [`analyse/profiler.py`](../analyse/profiler.py) · Grunnlag hentet 2026-12-01
 
@@ -138,7 +138,7 @@ For regelstyrte ordninger som trygd og stønader vedtar Stortinget et anslag (ov
 
 - [DFØ, statsregnskapet desember 2021: Bevilgningshistorikk](https://www.dfo.no/sites/default/files/2022-03/Bevilgningshistorikk%20desember%202021.xlsx)
 - [DFØ, statsregnskapet desember 2021: Utgifter (uformatert)](https://www.dfo.no/sites/default/files/2022-03/Utgifter%20desember%202021%20uredigert.xlsx)
-- … og 8 filer til fra samme kilde (se JSON)
+- … og 9 filer til fra samme kilde (se JSON)
 
 Data: [`data/innsikt/overslag-samme-retning.csv`](../data/innsikt/overslag-samme-retning.csv) · Skript: [`analyse/treffsikkerhet.py`](../analyse/treffsikkerhet.py) · Grunnlag hentet 2026-12-01
 
@@ -147,7 +147,7 @@ Data: [`data/innsikt/overslag-samme-retning.csv`](../data/innsikt/overslag-samme
 
 **34,4 mrd. kr overført fra 2025 til 2026**
 
-Når en bevilgning ikke blir brukt opp, kan resten på mange poster tas med til neste år. Fra 2025 til 2026 ble 34,4 mrd. kr overført på denne måten, 51 % mer enn året før. De fem foregående årene lå beløpet mellom 20,8 mrd. kr og 26,9 mrd. kr. 12,1 mrd. kr av det som ble overført til 2026, 35 %, er på Forsvarsdepartementets kapitler, mest til materiellinvesteringer.
+Når en bevilgning ikke blir brukt opp, kan resten på mange poster tas med til neste år. Fra 2025 til 2026 ble 34,4 mrd. kr overført på denne måten, 51 % mer enn året før. De fem foregående årene lå beløpet mellom 20,8 mrd. kr og 26,9 mrd. kr. 12,1 mrd. kr av det som ble overført til 2026, 35 %, er på Forsvarsdepartementets kapitler, mest til materiellinvesteringer. Riksrevisjonen har pekt på at tilleggsbevilgningene har økt etter 2019, og at store beløp vedtatt sent i året blir overført.
 
 *Hvorfor det betyr noe:* Overførte midler er penger Stortinget har bevilget, men som ennå ikke er omsatt i det de var ment til. En kraftig økning tyder på at det er vanskelig å gjennomføre opptrappingen i det tempoet budsjettet forutsetter.
 
@@ -201,7 +201,7 @@ Når en bevilgning ikke blir brukt opp, kan resten på mange poster tas med til 
 
 - [DFØ, statsregnskapet desember 2021: Utgifter (uformatert)](https://www.dfo.no/sites/default/files/2022-03/Utgifter%20desember%202021%20uredigert.xlsx)
 - [DFØ, statsregnskapet desember 2022: Utgifter (uformatert)](https://www.dfo.no/sites/default/files/2023-02/Utgifter%20desember%202022%20uredigert.xlsx)
-- … og 4 filer til fra samme kilde (se JSON)
+- … og 5 filer til fra samme kilde (se JSON)
 
 Data: [`data/innsikt/ubrukt-overfort.csv`](../data/innsikt/ubrukt-overfort.csv) · Skript: [`analyse/treffsikkerhet.py`](../analyse/treffsikkerhet.py) · Grunnlag hentet 2026-12-01
 
