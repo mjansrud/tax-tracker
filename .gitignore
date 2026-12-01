@@ -2,3 +2,5 @@ node_modules/
 dist/
 data/raw/
 *.log
+innhenter/.cache/
+__pycache__/

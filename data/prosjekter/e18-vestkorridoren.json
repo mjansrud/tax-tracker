@@ -1,0 +1,20 @@
+{
+ "skjema": "skatteflyt/prosjekt v0.2",
+ "prosjekt": {
+  "id": "e18-vestkorridoren",
+  "navn": "E18 Vestkorridoren (Lysaker–Ramstadsletta)",
+  "kategori": "veg",
+  "budsjett": {
+   "departement": "Samferdselsdepartementet",
+   "kapittel": 1320
+  },
+  "rammer": [],
+  "finansiering": [],
+  "kontrakter": [],
+  "signaler": [],
+  "status_innhenting": "skjelett: rammer og kontrakter ikke hentet ennå"
+ },
+ "aktorer": {},
+ "roller": [],
+ "kilder": {}
+}

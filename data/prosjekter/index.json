@@ -1,0 +1,332 @@
+{
+ "generert": "2026-12-01",
+ "prosjekter": [
+  {
+   "id": "fornebubanen",
+   "navn": "Fornebubanen",
+   "kategori": "kollektiv",
+   "budsjett": null,
+   "byggherre": "818379862",
+   "siste_ramme": {
+    "dato": "2024 (revidert budsjett)",
+    "type": "kostnadsramme P85",
+    "belop_mrd": 31.2,
+    "prisniva": "løpende kr inkl. lønns- og prisstigning",
+    "kilde": "afk-2025-11-12"
+   },
+   "kjent_kontraktsverdi_nok": 12328000000,
+   "antall_kontrakter": 14,
+   "antall_kontrakter_med_belop": 8,
+   "antall_leverandorer": 13,
+   "signaler": [
+    "avlyst_konkurranse",
+    "endringer_kontraktsvekst",
+    "forsinkelse",
+    "konkurranse",
+    "konsulentbruk",
+    "prognose_over_styringsramme",
+    "rammevekst",
+    "revisjonsfunn"
+   ],
+   "sist_innhentet": null,
+   "fil": "fornebubanen.json"
+  },
+  {
+   "id": "regjeringskvartalet",
+   "navn": "Nytt regjeringskvartal",
+   "kategori": "bygg",
+   "budsjett": {
+    "departement": "Digitaliserings- og forvaltningsdepartementet",
+    "kapittel": 2445
+   },
+   "byggherre": null,
+   "siste_ramme": {
+    "dato": "2023 (revidert nasjonalbudsjett)",
+    "type": "kostnadsramme byggetrinn 1",
+    "belop_mrd": 23.7,
+    "prisniva": "1.7.2023",
+    "kilde": "rr-rkv-2023",
+    "hoved": true
+   },
+   "kjent_kontraktsverdi_nok": 0,
+   "antall_kontrakter": 0,
+   "antall_kontrakter_med_belop": 0,
+   "antall_leverandorer": 0,
+   "signaler": [
+    "rammevekst",
+    "revisjonsfunn"
+   ],
+   "sist_innhentet": null,
+   "fil": "regjeringskvartalet.json"
+  },
+  {
+   "id": "livsvitenskapsbygget",
+   "navn": "Livsvitenskapsbygget (UiO)",
+   "kategori": "bygg",
+   "budsjett": {
+    "departement": "Digitaliserings- og forvaltningsdepartementet",
+    "kapittel": 2445
+   },
+   "byggherre": null,
+   "siste_ramme": {
+    "dato": "2026-02",
+    "type": "kostnadsramme",
+    "belop_mrd": 13.575,
+    "prisniva": "ikke oppgitt",
+    "kilde": "hso-t3-2025"
+   },
+   "kjent_kontraktsverdi_nok": 0,
+   "antall_kontrakter": 0,
+   "antall_kontrakter_med_belop": 0,
+   "antall_leverandorer": 0,
+   "signaler": [
+    "prognose_over_styringsramme"
+   ],
+   "sist_innhentet": null,
+   "fil": "livsvitenskapsbygget.json"
+  },
+  {
+   "id": "ocean-space-centre",
+   "navn": "Ocean Space Centre",
+   "kategori": "bygg",
+   "budsjett": {
+    "departement": "Digitaliserings- og forvaltningsdepartementet",
+    "kapittel": 2445
+   },
+   "byggherre": null,
+   "siste_ramme": null,
+   "kjent_kontraktsverdi_nok": 0,
+   "antall_kontrakter": 0,
+   "antall_kontrakter_med_belop": 0,
+   "antall_leverandorer": 0,
+   "signaler": [],
+   "sist_innhentet": null,
+   "fil": "ocean-space-centre.json"
+  },
+  {
+   "id": "vikingtidsmuseet",
+   "navn": "Vikingtidsmuseet",
+   "kategori": "bygg",
+   "budsjett": {
+    "departement": "Digitaliserings- og forvaltningsdepartementet",
+    "kapittel": 2445
+   },
+   "byggherre": null,
+   "siste_ramme": null,
+   "kjent_kontraktsverdi_nok": 0,
+   "antall_kontrakter": 0,
+   "antall_kontrakter_med_belop": 0,
+   "antall_leverandorer": 0,
+   "signaler": [],
+   "sist_innhentet": null,
+   "fil": "vikingtidsmuseet.json"
+  },
+  {
+   "id": "aker-gaustad",
+   "navn": "Nye Oslo universitetssykehus (Aker og Gaustad)",
+   "kategori": "sykehus",
+   "budsjett": {
+    "departement": "Helse- og omsorgsdepartementet",
+    "kapittel": 732,
+    "merknad": "Statlig investeringslån til helseforetak"
+   },
+   "byggherre": null,
+   "siste_ramme": {
+    "dato": "2026-02",
+    "type": "styringsramme P50, sum Nye Aker og Nye Rikshospitalet (beregnet)",
+    "belop_mrd": 46.0,
+    "prisniva": "ikke oppgitt",
+    "hoved": true,
+    "kilde": "hso-t3-2025"
+   },
+   "kjent_kontraktsverdi_nok": 0,
+   "antall_kontrakter": 0,
+   "antall_kontrakter_med_belop": 0,
+   "antall_leverandorer": 0,
+   "signaler": [
+    "forsinkelse"
+   ],
+   "sist_innhentet": null,
+   "fil": "aker-gaustad.json"
+  },
+  {
+   "id": "nye-sus",
+   "navn": "Nye Stavanger universitetssjukehus",
+   "kategori": "sykehus",
+   "budsjett": {
+    "departement": "Helse- og omsorgsdepartementet",
+    "kapittel": 732
+   },
+   "byggherre": null,
+   "siste_ramme": null,
+   "kjent_kontraktsverdi_nok": 0,
+   "antall_kontrakter": 0,
+   "antall_kontrakter_med_belop": 0,
+   "antall_leverandorer": 0,
+   "signaler": [],
+   "sist_innhentet": null,
+   "fil": "nye-sus.json"
+  },
+  {
+   "id": "sykehuset-drammen",
+   "navn": "Nytt sykehus i Drammen",
+   "kategori": "sykehus",
+   "budsjett": {
+    "departement": "Helse- og omsorgsdepartementet",
+    "kapittel": 732
+   },
+   "byggherre": null,
+   "siste_ramme": {
+    "dato": "2026-02",
+    "type": "styringsramme P50 (revidert)",
+    "belop_mrd": 15.5,
+    "prisniva": "ikke oppgitt",
+    "kilde": "hso-t3-2025"
+   },
+   "kjent_kontraktsverdi_nok": 0,
+   "antall_kontrakter": 0,
+   "antall_kontrakter_med_belop": 0,
+   "antall_leverandorer": 0,
+   "signaler": [],
+   "sist_innhentet": null,
+   "fil": "sykehuset-drammen.json"
+  },
+  {
+   "id": "hammerfest-sykehus",
+   "navn": "Nye Hammerfest sykehus",
+   "kategori": "sykehus",
+   "budsjett": {
+    "departement": "Helse- og omsorgsdepartementet",
+    "kapittel": 732
+   },
+   "byggherre": null,
+   "siste_ramme": null,
+   "kjent_kontraktsverdi_nok": 0,
+   "antall_kontrakter": 0,
+   "antall_kontrakter_med_belop": 0,
+   "antall_leverandorer": 0,
+   "signaler": [],
+   "sist_innhentet": null,
+   "fil": "hammerfest-sykehus.json"
+  },
+  {
+   "id": "rogfast",
+   "navn": "E39 Rogfast",
+   "kategori": "veg",
+   "budsjett": {
+    "departement": "Samferdselsdepartementet",
+    "kapittel": 1320
+   },
+   "byggherre": null,
+   "siste_ramme": {
+    "dato": "2020-12 (Prop. 54 S 2020–2021)",
+    "type": "kostnadsramme",
+    "belop_mrd": 24.8,
+    "prisniva": "2020-kr",
+    "merknad": "tilsvarende opprinnelig ramme i 2020-kr: 20,828 mrd.",
+    "kilde": "innst-150s-2020"
+   },
+   "kjent_kontraktsverdi_nok": 0,
+   "antall_kontrakter": 0,
+   "antall_kontrakter_med_belop": 0,
+   "antall_leverandorer": 0,
+   "signaler": [
+    "forsinkelse",
+    "rammevekst"
+   ],
+   "sist_innhentet": null,
+   "fil": "rogfast.json"
+  },
+  {
+   "id": "e18-vestkorridoren",
+   "navn": "E18 Vestkorridoren (Lysaker–Ramstadsletta)",
+   "kategori": "veg",
+   "budsjett": {
+    "departement": "Samferdselsdepartementet",
+    "kapittel": 1320
+   },
+   "byggherre": null,
+   "siste_ramme": null,
+   "kjent_kontraktsverdi_nok": 0,
+   "antall_kontrakter": 0,
+   "antall_kontrakter_med_belop": 0,
+   "antall_leverandorer": 0,
+   "signaler": [],
+   "sist_innhentet": null,
+   "fil": "e18-vestkorridoren.json"
+  },
+  {
+   "id": "intercity",
+   "navn": "InterCity-utbyggingen (Bane NOR)",
+   "kategori": "jernbane",
+   "budsjett": {
+    "departement": "Samferdselsdepartementet",
+    "kapittel": 1352
+   },
+   "byggherre": null,
+   "siste_ramme": null,
+   "kjent_kontraktsverdi_nok": 0,
+   "antall_kontrakter": 0,
+   "antall_kontrakter_med_belop": 0,
+   "antall_leverandorer": 0,
+   "signaler": [],
+   "sist_innhentet": null,
+   "fil": "intercity.json"
+  },
+  {
+   "id": "arna-stanghelle",
+   "navn": "Ny E16 og Vossebanen Arna–Stanghelle",
+   "kategori": "jernbane",
+   "budsjett": {
+    "departement": "Samferdselsdepartementet",
+    "kapittel": 1352
+   },
+   "byggherre": null,
+   "siste_ramme": null,
+   "kjent_kontraktsverdi_nok": 0,
+   "antall_kontrakter": 0,
+   "antall_kontrakter_med_belop": 0,
+   "antall_leverandorer": 0,
+   "signaler": [],
+   "sist_innhentet": null,
+   "fil": "arna-stanghelle.json"
+  },
+  {
+   "id": "bybanen-asane",
+   "navn": "Bybanen til Åsane",
+   "kategori": "kollektiv",
+   "budsjett": {
+    "departement": "Samferdselsdepartementet",
+    "kapittel": 1332
+   },
+   "byggherre": null,
+   "siste_ramme": null,
+   "kjent_kontraktsverdi_nok": 0,
+   "antall_kontrakter": 0,
+   "antall_kontrakter_med_belop": 0,
+   "antall_leverandorer": 0,
+   "signaler": [],
+   "sist_innhentet": null,
+   "fil": "bybanen-asane.json"
+  },
+  {
+   "id": "nye-bodo-lufthavn",
+   "navn": "Nye Bodø lufthavn",
+   "kategori": "luftfart",
+   "budsjett": {
+    "departement": "Samferdselsdepartementet",
+    "kapittel": null,
+    "merknad": "Avinor AS er statseid; koblingen til statsbudsjettet er ikke kartlagt ennå"
+   },
+   "byggherre": null,
+   "siste_ramme": null,
+   "kjent_kontraktsverdi_nok": 0,
+   "antall_kontrakter": 0,
+   "antall_kontrakter_med_belop": 0,
+   "antall_leverandorer": 0,
+   "signaler": [],
+   "sist_innhentet": null,
+   "fil": "nye-bodo-lufthavn.json"
+  }
+ ]
+}
