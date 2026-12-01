@@ -10,11 +10,428 @@
   },
   "rammer": [],
   "finansiering": [],
-  "kontrakter": [],
-  "signaler": [],
-  "status_innhenting": "skjelett: rammer og kontrakter ikke hentet ennå"
+  "kontrakter": [
+   {
+    "delt_verdi_nok": 56000000.0,
+    "antall_vinnere": 3,
+    "id": "ted-595774-2025-1",
+    "navn": "1011301 the Viking Age Museum (VTM) Contract K702 The Street Project",
+    "leverandor": {
+     "orgnr": "914601290"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2025-09-11Z",
+    "antall_tilbud": 3,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-595774-2025",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 56000000.0,
+    "antall_vinnere": 3,
+    "id": "ted-595774-2025-2",
+    "navn": "1011301 the Viking Age Museum (VTM) Contract K702 The Street Project",
+    "leverandor": {
+     "orgnr": "970999507"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2025-09-11Z",
+    "antall_tilbud": 3,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-595774-2025",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 56000000.0,
+    "antall_vinnere": 3,
+    "id": "ted-595774-2025-3",
+    "navn": "1011301 the Viking Age Museum (VTM) Contract K702 The Street Project",
+    "leverandor": {
+     "orgnr": "934763505"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2025-09-11Z",
+    "antall_tilbud": 3,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-595774-2025",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-558231-2026",
+    "navn": "1185602 VTM-BUT K906 Exhibition and effect lighting, the Viking Age Museum Phase 1.",
+    "leverandor": {
+     "orgnr": "929067576"
+    },
+    "belop_nok": 12000000.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2026-06-03Z",
+    "antall_tilbud": 2,
+    "prosedyre": "neg-w-call",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-558231-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   }
+  ],
+  "signaler": [
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-558231-2026",
+    "tekst": "«1185602 VTM-BUT K906 Exhibition and effect lighting, the Viking Age Museum Phase 1.» fikk 2 tilbud.",
+    "kilder": [
+     "ted-558231-2026"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   }
+  ],
+  "status_innhenting": "skjelett: rammer og kontrakter ikke hentet ennå",
+  "byggherre": {
+   "orgnr": "971278374",
+   "kilde": "brreg"
+  },
+  "kunngjoringer_uten_detaljer": [
+   {
+    "kunngjoring": "286683-2025",
+    "type": "can-standard",
+    "dato": "2025-05-05",
+    "prosedyre": "open",
+    "url": "https://ted.europa.eu/en/notice/286683-2025/pdf"
+   }
+  ],
+  "sist_innhentet": "2026-12-01"
  },
- "aktorer": {},
- "roller": [],
- "kilder": {}
+ "aktorer": {
+  "971278374": {
+   "navn": "STATSBYGG",
+   "type": "ORGL",
+   "overordnet": "932384469",
+   "stiftet": null,
+   "kommune": "OSLO",
+   "naering": "Kombinerte tjenester tilknyttet eiendomsdrift",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "914601290": {
+   "navn": "NRC NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2014-11-24",
+   "kommune": "BÆRUM",
+   "naering": "Bygging av veier og motorveier",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "970999507": {
+   "navn": "ISACHSEN ANLEGG AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1994-01-02",
+   "kommune": "DRAMMEN",
+   "naering": "Bygging av veier og motorveier",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "934763505": {
+   "navn": "JR ANLEGG AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1983-07-01",
+   "kommune": "OSLO",
+   "naering": "Grunnarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "929067576": {
+   "navn": "ERCO LIGHTING AB NORSK FILIAL NUF",
+   "type": "NUF",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": "OSLO",
+   "naering": "Engroshandel med husholdnings-, kontor- og butikkmøbler, gulvtepper og belysningsutstyr",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "roller": [
+  {
+   "enhet": "970999507",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Espen Vaadal Snipen"
+   }
+  },
+  {
+   "enhet": "970999507",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Lars Hæhre"
+   }
+  },
+  {
+   "enhet": "970999507",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Anna Dalsøren Berg"
+   }
+  },
+  {
+   "enhet": "970999507",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Petter Hast-Buringrud"
+   }
+  },
+  {
+   "enhet": "970999507",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Siw Løvstad-Pettersen"
+   }
+  },
+  {
+   "enhet": "970999507",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Jonas Gunstad"
+   }
+  },
+  {
+   "enhet": "970999507",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Hans Olav Kirkeberg Haugrud"
+   }
+  },
+  {
+   "enhet": "970999507",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Halvard Peter Kvisgaard"
+   }
+  },
+  {
+   "enhet": "970999507",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "976389387",
+    "navn": "ERNST & YOUNG AS"
+   }
+  },
+  {
+   "enhet": "929067576",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Björn Erik Spångmark"
+   }
+  },
+  {
+   "enhet": "929067576",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "993606650",
+    "navn": "BDO AS"
+   }
+  },
+  {
+   "enhet": "929067576",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "983338917",
+    "navn": "AZETS INSIGHT AS"
+   }
+  },
+  {
+   "enhet": "929067576",
+   "rolle": "Oppl om foretaket i hjemlandet",
+   "rollekode": "HFOR",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "929070968",
+    "navn": "ERCO LIGHTING AB"
+   }
+  },
+  {
+   "enhet": "934763505",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Jon Arve Rognerud"
+   }
+  },
+  {
+   "enhet": "934763505",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Ivar Galaaen"
+   }
+  },
+  {
+   "enhet": "934763505",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Christian Roth"
+   }
+  },
+  {
+   "enhet": "934763505",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "987009713",
+    "navn": "PRICEWATERHOUSECOOPERS AS"
+   }
+  },
+  {
+   "enhet": "914601290",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Anders Fredrik Gustafsson"
+   }
+  },
+  {
+   "enhet": "914601290",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Anders Fredrik Gustafsson"
+   }
+  },
+  {
+   "enhet": "914601290",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Alfred Beck"
+   }
+  },
+  {
+   "enhet": "914601290",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "987009713",
+    "navn": "PRICEWATERHOUSECOOPERS AS"
+   }
+  },
+  {
+   "enhet": "914601290",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "983338917",
+    "navn": "AZETS INSIGHT AS"
+   }
+  }
+ ],
+ "kilder": {
+  "ted-595774-2025": {
+   "tittel": "TED 595774-2025: 1011301 the Viking Age Museum (VTM) Contract K702 The Street Project",
+   "url": "https://ted.europa.eu/en/notice/595774-2025/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-558231-2026": {
+   "tittel": "TED 558231-2026: 1185602 VTM-BUT K906 Exhibition and effect lighting, the Viking Age Museum Phase 1.",
+   "url": "https://ted.europa.eu/en/notice/558231-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-sok": {
+   "tittel": "TED søk: buyer-name ~ (\"Statsbygg\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  }
+ }
 }

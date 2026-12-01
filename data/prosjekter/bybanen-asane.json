@@ -12,9 +12,159 @@
   "finansiering": [],
   "kontrakter": [],
   "signaler": [],
-  "status_innhenting": "skjelett: rammer og kontrakter ikke hentet ennå"
+  "status_innhenting": "skjelett: rammer og kontrakter ikke hentet ennå",
+  "byggherre": {
+   "orgnr": "821311632",
+   "kilde": "brreg"
+  },
+  "kunngjoringer_uten_detaljer": [],
+  "sist_innhentet": "2026-12-01"
  },
- "aktorer": {},
+ "aktorer": {
+  "821311632": {
+   "navn": "VESTLAND FYLKESKOMMUNE",
+   "type": "FYLK",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": "BERGEN",
+   "naering": "Generell offentlig administrasjon",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "957213219": {
+   "navn": "SARTOR & DRANGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1990-04-19",
+   "kommune": "ØYGARDEN",
+   "naering": "Grunnarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "925264342": {
+   "navn": "LØVAAS MASKIN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1978-12-05",
+   "kommune": "BERGEN",
+   "naering": "Grunnarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "940564999": {
+   "navn": "FYLLINGEN MASKIN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1977-07-14",
+   "kommune": "BERGEN",
+   "naering": "Grunnarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "976098412": {
+   "navn": "BMO ENTREPRENØR AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1996-02-05",
+   "kommune": "KONGSBERG",
+   "naering": "Bygging av broer og tunneler",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "986297359": {
+   "navn": "BRAND FACTORY NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2003-11-21",
+   "kommune": "OSLO",
+   "naering": "Grafisk design og visuell kommunikasjonsdesign",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "929114779": {
+   "navn": "WALLØE & NILSEN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1980-01-11",
+   "kommune": "BERGEN",
+   "naering": "Reparasjon og vedlikehold av møbler og boliginnredning",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "898551342": {
+   "navn": "DAHLRAIL AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2012-05-07",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med maskiner og utstyr ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
  "roller": [],
- "kilder": {}
+ "kilder": {
+  "ted-135111-2025": {
+   "tittel": "TED 135111-2025: Framework agreement - Contact wire and components for trolley bus and Bybanen light rail, assembly and engineering services.",
+   "url": "https://ted.europa.eu/en/notice/135111-2025/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-207612-2025": {
+   "tittel": "TED 207612-2025: Framework agreement for contractor services for Bybanen AS",
+   "url": "https://ted.europa.eu/en/notice/207612-2025/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-450234-2025": {
+   "tittel": "TED 450234-2025: Framework agreement for contractor services for Bybanen AS",
+   "url": "https://ted.europa.eu/en/notice/450234-2025/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-568417-2025": {
+   "tittel": "TED 568417-2025: Framework agreement for contractor services for Bybanen AS",
+   "url": "https://ted.europa.eu/en/notice/568417-2025/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-779631-2025": {
+   "tittel": "TED 779631-2025: Foliation of vehicles for Bybanen AS",
+   "url": "https://ted.europa.eu/en/notice/779631-2025/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-823261-2025": {
+   "tittel": "TED 823261-2025: Replacement of seat covers for Bybanen AS",
+   "url": "https://ted.europa.eu/en/notice/823261-2025/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-sok": {
+   "tittel": "TED søk: buyer-name ~ (\"Bybanen\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101 | buyer-name ~ (\"Vestland fylkeskommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-167865-2025": {
+   "tittel": "TED 167865-2025: Intention to enter into a service concession for canteen Åsane sixth form college and arts centre with Spekter Pluss AS",
+   "url": "https://ted.europa.eu/en/notice/167865-2025/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  }
+ }
 }

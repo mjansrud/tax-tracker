@@ -10,11 +10,172 @@
   },
   "rammer": [],
   "finansiering": [],
-  "kontrakter": [],
+  "kontrakter": [
+   {
+    "delt_verdi_nok": 91300000.0,
+    "antall_vinnere": 2,
+    "id": "ted-48967-2024-1",
+    "navn": "Ocean Space Centre K663-01 Wave absorption system (OB)",
+    "leverandor": {
+     "orgnr": "887062552"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2023-12-22+01:00",
+    "antall_tilbud": null,
+    "prosedyre": "neg-w-call",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-48967-2024",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 91300000.0,
+    "antall_vinnere": 2,
+    "id": "ted-48967-2024-2",
+    "navn": "Ocean Space Centre K663-01 Wave absorption system (OB)",
+    "leverandor": null,
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2023-12-22+01:00",
+    "antall_tilbud": null,
+    "prosedyre": "neg-w-call",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-48967-2024",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   }
+  ],
   "signaler": [],
-  "status_innhenting": "skjelett: rammer og kontrakter ikke hentet ennå"
+  "status_innhenting": "skjelett: rammer og kontrakter ikke hentet ennå",
+  "byggherre": {
+   "orgnr": "971278374",
+   "kilde": "brreg"
+  },
+  "kunngjoringer_uten_detaljer": [],
+  "sist_innhentet": "2026-12-01"
  },
- "aktorer": {},
- "roller": [],
- "kilder": {}
+ "aktorer": {
+  "971278374": {
+   "navn": "STATSBYGG",
+   "type": "ORGL",
+   "overordnet": "932384469",
+   "stiftet": null,
+   "kommune": "OSLO",
+   "naering": "Kombinerte tjenester tilknyttet eiendomsdrift",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "887062552": {
+   "navn": "AXTECH AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2004-07-01",
+   "kommune": "MOLDE",
+   "naering": "Andre tjenester tilknyttet utvinning av råolje og naturgass",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "roller": [
+  {
+   "enhet": "887062552",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Richard Myhre"
+   }
+  },
+  {
+   "enhet": "887062552",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Iver Kristian Arnesen"
+   }
+  },
+  {
+   "enhet": "887062552",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Kjell Ødegård"
+   }
+  },
+  {
+   "enhet": "887062552",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Veronika Male"
+   }
+  },
+  {
+   "enhet": "887062552",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Anne-Mathilde Wicken"
+   }
+  },
+  {
+   "enhet": "887062552",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Erik Kros"
+   }
+  },
+  {
+   "enhet": "887062552",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "993606650",
+    "navn": "BDO AS"
+   }
+  }
+ ],
+ "kilder": {
+  "ted-48967-2024": {
+   "tittel": "TED 48967-2024: Ocean Space Centre K663-01 Wave absorption system (OB)",
+   "url": "https://ted.europa.eu/en/notice/48967-2024/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-sok": {
+   "tittel": "TED søk: buyer-name ~ (\"Statsbygg\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  }
+ }
 }
