@@ -3,8 +3,8 @@
  "generert": "2026-12-01",
  "valuta": "NOK (hele kroner; kilder i 1000 kr er multiplisert opp)",
  "antall": {
-  "registreringer": 74,
-  "organisasjoner": 28
+  "registreringer": 79,
+  "organisasjoner": 30
  },
  "kilder": [
   {
@@ -159,6 +159,46 @@
    "url": "https://mantena.no/wp-content/uploads/2026/06/Lederlonnsrapport-Mantena-2025_final.pdf",
    "type": "primær",
    "enhet": "1000 kr"
+  },
+  {
+   "id": "fin-ar-2024",
+   "utgiver": "Finnmarkssykehuset HF",
+   "tittel": "Styresak 24-2025 Årsregnskap 2024 med noter og styrets beretning, vedlegg 3 Rapport om ytelser til ledende personer, tabell 2",
+   "url": "https://www.finnmarkssykehuset.no/4959ab/siteassets/dokumenter-til-sider-i-sidetre/styremoter/2025/mars/sak-24-2025-arsregnskap-finnmarkssykehuset-hf-2024-med-noter-og-styrets-beretning.pdf",
+   "type": "primær",
+   "enhet": "1000 kr"
+  },
+  {
+   "id": "siva-ggr-2025",
+   "utgiver": "Siva – Selskapet for Industrivekst SF",
+   "tittel": "Godtgjørelsesrapport ledende personer 2025",
+   "url": "https://siva.no/wp-content/uploads/2026/03/godtgjorelsesrapport-ledende-personer-2025-signert-komplett.pdf",
+   "type": "primær",
+   "enhet": "kr"
+  },
+  {
+   "id": "investinor-ggr-2025",
+   "utgiver": "Investinor AS",
+   "tittel": "Rapport om lønn og annen godtgjørelse til ledende personer 2025, tabell 1",
+   "url": "https://investinor.no/wp-content/uploads/Rapport-om-lonn-og-godtgjorelse-2025.pdf",
+   "type": "primær",
+   "enhet": "1000 kr"
+  },
+  {
+   "id": "statkraft-ar-2025",
+   "utgiver": "Statkraft SF",
+   "tittel": "Årsrapport 2025, note 38 Ytelser til ledende ansatte og styret",
+   "url": "https://www.statkraft.no/globalassets/0/.com/6-investor-relations/reports-and-presentations/2025/q4/arsrapport-2025-statkraft-sf.pdf",
+   "type": "primær",
+   "enhet": "kr"
+  },
+  {
+   "id": "norfund-ar-2025",
+   "utgiver": "Norfund",
+   "tittel": "Årsrapport 2025, note om godtgjørelse til ledergruppen",
+   "url": "https://www.norfund.no/wp-content/uploads/2026/06/Norfund-arsrapport-2025.pdf",
+   "type": "primær",
+   "enhet": "kr"
   }
  ],
  "registreringer": [
@@ -556,7 +596,7 @@
     "status": "funnet_i_kilde",
     "kjort": "2026-12-01"
    },
-   "merknad": null
+   "merknad": "Avvik: Investinors egen rapport (2025) viser for adm.dir. Sten-Roger Karlsen (fra 29.4.2024) fastlønn 1 872 og variabel 57 (1000 kr) i 2024; fastlønn her kan omfatte konstituert leder før april. Ikke avklart."
   },
   {
    "id": "nfd-2023-investinor",
@@ -1034,17 +1074,17 @@
    "eier": "Staten v/Nærings- og fiskeridepartementet",
    "rolle": "Administrerende direktør",
    "rolle_niva": "toppleder",
-   "navn": null,
+   "navn": "Jan Morten Ertsaas",
    "aar": 2024,
    "periode_merknad": null,
    "helaar": true,
    "belop_kr": {
     "fast_lonn": 2043000,
     "variabel_lonn": 0,
-    "pensjon": null,
-    "andre_ytelser": null,
-    "total_godtgjorelse": null,
-    "total_type": null,
+    "pensjon": 239000,
+    "andre_ytelser": 22000,
+    "total_godtgjorelse": 2304000,
+    "total_type": "beregnet",
     "fast_pluss_variabel": 2043000
    },
    "org_storrelse": {
@@ -1052,15 +1092,15 @@
     "driftsinntekter": 561279000,
     "regnskapsaar": "2025"
    },
-   "kilde_id": "dagsavisen-2025-10-15",
-   "kilde_url": "https://www.dagsavisen.no/nyheter/statens-aksjeselskaper-disse-topplederne-tjente-mest/10007859",
-   "kildetype": "sekundær",
-   "kontroll": "sekundærkilde",
+   "kilde_id": "siva-ggr-2025",
+   "kilde_url": "https://siva.no/wp-content/uploads/2026/03/godtgjorelsesrapport-ledende-personer-2025-signert-komplett.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
     "kjort": "2026-12-01"
    },
-   "merknad": null
+   "merknad": "Fastlønn stemmer med Dagsavisen/Prop. 1 S. Sivas rapport har ingen kolonne for variabel lønn; 0 er hentet fra Prop. 1 S via Dagsavisen."
   },
   {
    "id": "nfd-2023-siva",
@@ -2825,6 +2865,186 @@
     "kjort": "2026-12-01"
    },
    "merknad": "Kilde i 1000 kr. Interimleder som faktureres med månedsrate; selskapet dekker også husleie. Fast årslønn ved årsslutt 2 552."
+  },
+  {
+   "id": "fin-2024-ad",
+   "sektor": "helseforetak",
+   "organisasjon": "Finnmarkssykehuset HF",
+   "orgnr": "983974880",
+   "eier": "Helse Nord RHF",
+   "rolle": "Administrerende direktør",
+   "rolle_niva": "toppleder",
+   "navn": "Ole Hope",
+   "aar": 2024,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 1931000,
+    "variabel_lonn": 0,
+    "pensjon": 361000,
+    "andre_ytelser": 336000,
+    "total_godtgjorelse": 2628000,
+    "total_type": "oppgitt",
+    "fast_pluss_variabel": 1931000
+   },
+   "org_storrelse": {
+    "antall_ansatte": 2790,
+    "driftsinntekter": 3470483000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "fin-ar-2024",
+   "kilde_url": "https://www.finnmarkssykehuset.no/4959ab/siteassets/dokumenter-til-sider-i-sidetre/styremoter/2025/mars/sak-24-2025-arsregnskap-finnmarkssykehuset-hf-2024-med-noter-og-styrets-beretning.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Kilde i 1000 kr. Tiltrådte 1.11.2023."
+  },
+  {
+   "id": "siva-2025-ad",
+   "sektor": "statlig_selskap",
+   "organisasjon": "Siva – Selskapet for Industrivekst SF",
+   "orgnr": "966703032",
+   "eier": "Staten v/Nærings- og fiskeridepartementet",
+   "rolle": "Administrerende direktør",
+   "rolle_niva": "toppleder",
+   "navn": "Jan Morten Ertsaas",
+   "aar": 2025,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 2142000,
+    "variabel_lonn": null,
+    "pensjon": 170000,
+    "andre_ytelser": 20000,
+    "total_godtgjorelse": null,
+    "total_type": null,
+    "fast_pluss_variabel": 2142000
+   },
+   "org_storrelse": {
+    "antall_ansatte": 41,
+    "driftsinntekter": 561279000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "siva-ggr-2025",
+   "kilde_url": "https://siva.no/wp-content/uploads/2026/03/godtgjorelsesrapport-ledende-personer-2025-signert-komplett.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Rapporten har ingen kolonne for variabel lønn."
+  },
+  {
+   "id": "investinor-2025-ad",
+   "sektor": "statlig_selskap",
+   "organisasjon": "Investinor AS",
+   "orgnr": "992447141",
+   "eier": "Staten v/Nærings- og fiskeridepartementet",
+   "rolle": "Administrerende direktør",
+   "rolle_niva": "toppleder",
+   "navn": "Sten-Roger Karlsen",
+   "aar": 2025,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 3211000,
+    "variabel_lonn": 308000,
+    "pensjon": 158000,
+    "andre_ytelser": 16000,
+    "total_godtgjorelse": 3692000,
+    "total_type": "oppgitt",
+    "fast_pluss_variabel": 3519000
+   },
+   "org_storrelse": {
+    "antall_ansatte": 31,
+    "driftsinntekter": 398159000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "investinor-ggr-2025",
+   "kilde_url": "https://investinor.no/wp-content/uploads/Rapport-om-lonn-og-godtgjorelse-2025.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Kilde i 1000 kr. Variabel = ettårig variabel godtgjørelse. Avtalt årslønn per 31.12.2025: 3 347."
+  },
+  {
+   "id": "statkraft-2025-ks",
+   "sektor": "statlig_selskap",
+   "organisasjon": "Statkraft SF",
+   "orgnr": "962986277",
+   "eier": "Staten v/Nærings- og fiskeridepartementet",
+   "rolle": "Konsernsjef",
+   "rolle_niva": "toppleder",
+   "navn": "Birgitte Ringstad Vartdal",
+   "aar": 2025,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 7661620,
+    "variabel_lonn": 988000,
+    "pensjon": 200477,
+    "andre_ytelser": 272243,
+    "total_godtgjorelse": 9122340,
+    "total_type": "beregnet",
+    "fast_pluss_variabel": 8649620
+   },
+   "org_storrelse": {
+    "antall_ansatte": null,
+    "driftsinntekter": 47228000000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "statkraft-ar-2025",
+   "kilde_url": "https://www.statkraft.no/globalassets/0/.com/6-investor-relations/reports-and-presentations/2025/q4/arsrapport-2025-statkraft-sf.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_men_spredt",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Note 38. Pensjon er kostnadsført pensjon (egen tabell). Kildens sum uten pensjon: 8 921 863."
+  },
+  {
+   "id": "norfund-2025-ad",
+   "sektor": "statlig_selskap",
+   "organisasjon": "Norfund",
+   "orgnr": "879554802",
+   "eier": "Staten v/Utenriksdepartementet",
+   "rolle": "Administrerende direktør",
+   "rolle_niva": "toppleder",
+   "navn": "Jan Tellef Thorleifsson",
+   "aar": 2025,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 3473706,
+    "variabel_lonn": 0,
+    "pensjon": 250175,
+    "andre_ytelser": 23947,
+    "total_godtgjorelse": 3747828,
+    "total_type": "oppgitt",
+    "fast_pluss_variabel": 3473706
+   },
+   "org_storrelse": {
+    "antall_ansatte": 136,
+    "driftsinntekter": 2252603000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "norfund-ar-2025",
+   "kilde_url": "https://www.norfund.no/wp-content/uploads/2026/06/Norfund-arsrapport-2025.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Andre ytelser = forsikring og naturalytelser. 2024: lønn 3 299 051 / total 3 561 425."
   }
  ],
  "aggregater": [
