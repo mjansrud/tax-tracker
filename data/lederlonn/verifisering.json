@@ -292,7 +292,8 @@
   "kjort": "2026-12-01"
  },
  "mantena-2025-ad": {
-  "status": "funnet_i_kilde",
+  "status": "ikke_lest",
+  "feil": "HTTP 415",
   "kjort": "2026-12-01"
  },
  "fin-2024-ad": {
