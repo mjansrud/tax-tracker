@@ -618,7 +618,7 @@
    "navn": "Hire of cyline trawlers for survey of fishing grounds in 2025",
    "dato": "2025-04-04",
    "leverandor": "968495917",
-   "belop_nok": 0.0,
+   "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
    "antall_tilbud": 1,

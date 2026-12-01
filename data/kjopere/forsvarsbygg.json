@@ -10,7 +10,7 @@
  "periode_fra": "2023-11",
  "sist_innhentet": "2026-12-01",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 12261894166.65,
+ "sum_kjent_kontraktsverdi_nok": 12261837197.65,
  "antall_kunngjoringer": 160,
  "leverandorer": [
   {
@@ -262,7 +262,7 @@
    "orgnr": "957076386",
    "navn": "ENTREPRENØR HARALD NILSEN AS",
    "land": "NOR",
-   "sum_alene_nok": 75845516.0,
+   "sum_alene_nok": 75845515.0,
    "antall_kontrakter": 2,
    "antall_delte": 0,
    "sum_delt_nok": 0,
@@ -1195,19 +1195,6 @@
    "andel_av_sum_alene": 0.0
   },
   {
-   "orgnr": "995640791",
-   "navn": "STORDALEN ENTREPRENØR AS",
-   "land": "NOR",
-   "sum_alene_nok": 56968.0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0
-  },
-  {
    "orgnr": "920465536",
    "navn": "LAJE AS",
    "land": "NOR",
@@ -1534,6 +1521,19 @@
    "sum_delt_nok": 512404000.0,
    "ett_tilbud": 2,
    "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "995640791",
+   "navn": "STORDALEN ENTREPRENØR AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
    "andel_av_sum_alene": 0.0
   },
   {
@@ -3131,12 +3131,13 @@
    "navn": "R01583 Winter maintenance at Heistadmoen",
    "dato": "2024-07-01",
    "leverandor": "995640791",
-   "belop_nok": 56968.0,
+   "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 56968.0
   },
   {
    "kunngjoring": "505869-2024",
@@ -4211,7 +4212,7 @@
    "navn": "R01767 - Winter maintenance, Northern Region - Harstad",
    "dato": "2025-06-11",
    "leverandor": "913815130",
-   "belop_nok": 0.0,
+   "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
    "antall_tilbud": 1,
@@ -4715,12 +4716,13 @@
    "navn": "Competition - Contract C05582 Main contract building (part 1 of the two stage process) - 101133-P2078 Magerøya",
    "dato": "2025-10-21",
    "leverandor": "957076386",
-   "belop_nok": 1.0,
+   "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
    "antall_tilbud": 2,
    "prosedyre": "neg-w-call",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 1.0
   },
   {
    "kunngjoring": "852645-2025",

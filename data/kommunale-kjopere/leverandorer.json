@@ -4,7 +4,7 @@
  "merknad": "Tildelt kontraktsverdi fra TED-kunngjøringer (over EØS-terskelverdi) siden november 2023, samlet på tvers av innkjøperne i samme mappe. Felles anskaffelser er telt én gang. sum_delt_nok er verdien av rammeavtaler leverandøren deler med andre, og kan ikke fordeles. Ikke utbetalte beløp.",
  "antall_innkjopere": 26,
  "antall_leverandorer": 1922,
- "sum_alene_nok": 67111932273.72,
+ "sum_alene_nok": 67111819654.72,
  "andel_topp10": 0.4836,
  "leverandorer": [
   {
@@ -147,7 +147,7 @@
    "navn": "HENT AS",
    "land": "NOR",
    "sum_alene_nok": 3555044937.9,
-   "sum_delt_nok": 2705755498.0,
+   "sum_delt_nok": 2705755497.0,
    "antall_kontrakter": 14,
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
@@ -5273,7 +5273,7 @@
    "orgnr": "933287335",
    "navn": "VISMA FLYT AS",
    "land": "NOR",
-   "sum_alene_nok": 43000600.0,
+   "sum_alene_nok": 43000000.0,
    "sum_delt_nok": 2600000.0,
    "antall_kontrakter": 4,
    "ett_tilbud": 1,
@@ -5294,16 +5294,16 @@
      "antall_kontrakter": 1
     },
     {
-     "id": "trondelag-fk",
-     "navn": "Trøndelag fylkeskommune",
-     "fylkesnummer": "5000",
-     "sum_alene_nok": 600.0,
-     "antall_kontrakter": 1
-    },
-    {
      "id": "tromso",
      "navn": "Tromsø kommune",
      "kommunenummer": "5501",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "trondelag-fk",
+     "navn": "Trøndelag fylkeskommune",
+     "fylkesnummer": "5000",
      "sum_alene_nok": 0,
      "antall_kontrakter": 1
     }
@@ -7504,7 +7504,7 @@
    "navn": "HRP AS",
    "land": "NOR",
    "sum_alene_nok": 19000000.0,
-   "sum_delt_nok": 2459484300.0,
+   "sum_delt_nok": 2459471850.0,
    "antall_kontrakter": 32,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
@@ -9603,7 +9603,7 @@
    "navn": "P MEIDELL AS",
    "land": "NOR",
    "sum_alene_nok": 11750000.0,
-   "sum_delt_nok": 13000014.0,
+   "sum_delt_nok": 13000000.0,
    "antall_kontrakter": 3,
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
@@ -9657,28 +9657,6 @@
    "kommune": "ULLENSAKER"
   },
   {
-   "orgnr": "984993226",
-   "navn": "BERTEL O. STEEN LØRENSKOG AS",
-   "land": "NOR",
-   "sum_alene_nok": 11004669.0,
-   "sum_delt_nok": 0,
-   "antall_kontrakter": 9,
-   "ett_tilbud": 3,
-   "uten_konkurranse": 0,
-   "kjopere": [
-    {
-     "id": "oslo",
-     "navn": "Oslo kommune",
-     "kommunenummer": "0301",
-     "sum_alene_nok": 11004669.0,
-     "antall_kontrakter": 9
-    }
-   ],
-   "antall_kjopere": 1,
-   "organisasjonsform": "AS",
-   "kommune": "LØRENSKOG"
-  },
-  {
    "orgnr": "913106164",
    "navn": "CG GLASS&FASADE AS",
    "land": "NOR",
@@ -9721,6 +9699,28 @@
    "antall_kjopere": 1,
    "organisasjonsform": "AS",
    "kommune": "ASKER"
+  },
+  {
+   "orgnr": "984993226",
+   "navn": "BERTEL O. STEEN LØRENSKOG AS",
+   "land": "NOR",
+   "sum_alene_nok": 10906654.0,
+   "sum_delt_nok": 0,
+   "antall_kontrakter": 9,
+   "ett_tilbud": 3,
+   "uten_konkurranse": 0,
+   "kjopere": [
+    {
+     "id": "oslo",
+     "navn": "Oslo kommune",
+     "kommunenummer": "0301",
+     "sum_alene_nok": 10906654.0,
+     "antall_kontrakter": 9
+    }
+   ],
+   "antall_kjopere": 1,
+   "organisasjonsform": "AS",
+   "kommune": "LØRENSKOG"
   },
   {
    "orgnr": "889734132",

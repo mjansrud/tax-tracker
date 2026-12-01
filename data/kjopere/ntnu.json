@@ -10,7 +10,7 @@
  "periode_fra": "2023-11",
  "sist_innhentet": "2026-12-01",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 1704949853.0,
+ "sum_kjent_kontraktsverdi_nok": 1704949851.0,
  "antall_kunngjoringer": 118,
  "leverandorer": [
   {
@@ -838,7 +838,7 @@
    "sum_alene_nok": 0,
    "antall_kontrakter": 3,
    "antall_delte": 3,
-   "sum_delt_nok": 17800001.0,
+   "sum_delt_nok": 17800000.0,
    "ett_tilbud": 2,
    "uten_konkurranse": 0,
    "andel_av_sum_alene": 0.0
@@ -1945,7 +1945,7 @@
    "sum_alene_nok": 0,
    "antall_kontrakter": 3,
    "antall_delte": 3,
-   "sum_delt_nok": 6000001.0,
+   "sum_delt_nok": 6000000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -3052,7 +3052,7 @@
    "sum_alene_nok": 0,
    "antall_kontrakter": 1,
    "antall_delte": 1,
-   "sum_delt_nok": 1.0,
+   "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -3065,7 +3065,7 @@
    "sum_alene_nok": 0,
    "antall_kontrakter": 1,
    "antall_delte": 1,
-   "sum_delt_nok": 1.0,
+   "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -6671,11 +6671,12 @@
    "dato": "2026-03-26",
    "leverandor": "918390944",
    "belop_nok": null,
-   "delt_verdi_nok": 1.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 3,
    "antall_tilbud": 3,
    "prosedyre": "neg-w-call",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 1.0
   },
   {
    "kunngjoring": "287315-2026",
@@ -6683,11 +6684,12 @@
    "dato": "2026-03-26",
    "leverandor": "917518238",
    "belop_nok": null,
-   "delt_verdi_nok": 1.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 3,
    "antall_tilbud": 3,
    "prosedyre": "neg-w-call",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 1.0
   },
   {
    "kunngjoring": "287315-2026",
@@ -6695,11 +6697,12 @@
    "dato": "2026-03-26",
    "leverandor": "979443471",
    "belop_nok": null,
-   "delt_verdi_nok": 1.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 3,
    "antall_tilbud": 3,
    "prosedyre": "neg-w-call",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 1.0
   },
   {
    "kunngjoring": "342309-2026",
@@ -7175,11 +7178,12 @@
    "dato": "2026-10-05",
    "leverandor": "EBSCO INTERNATIONAL, INC. SWEDEN FILIAL",
    "belop_nok": null,
-   "delt_verdi_nok": 1.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 2,
    "antall_tilbud": 2,
    "prosedyre": "open",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 1.0
   },
   {
    "kunngjoring": "796192-2026",

@@ -10,7 +10,7 @@
  "periode_fra": "2023-11",
  "sist_innhentet": "2026-12-01",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 15286075201.0,
+ "sum_kjent_kontraktsverdi_nok": 15286075200.0,
  "antall_kunngjoringer": 67,
  "leverandorer": [
   {
@@ -520,19 +520,6 @@
    "andel_av_sum_alene": 0.0001
   },
   {
-   "orgnr": "996756246",
-   "navn": "BOUVET NORGE AS",
-   "land": "NOR",
-   "sum_alene_nok": 1.0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0
-  },
-  {
    "orgnr": null,
    "navn": "Mediq Norge AS",
    "land": null,
@@ -860,6 +847,19 @@
    "antall_kontrakter": 1,
    "antall_delte": 1,
    "sum_delt_nok": 1161500000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "996756246",
+   "navn": "BOUVET NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -2013,12 +2013,13 @@
    "navn": "Dynamic Purchasing System - Consultancy services in the discipline project management and support.",
    "dato": "2025-11-06",
    "leverandor": "996756246",
-   "belop_nok": 1.0,
+   "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
    "antall_tilbud": 10,
    "prosedyre": "restricted",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 1.0
   },
   {
    "kunngjoring": "829513-2025",

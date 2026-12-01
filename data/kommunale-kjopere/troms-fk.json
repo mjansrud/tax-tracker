@@ -10,7 +10,7 @@
  "periode_fra": "2023-11",
  "sist_innhentet": "2026-12-01",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 2142245754.0,
+ "sum_kjent_kontraktsverdi_nok": 2142245753.0,
  "antall_kunngjoringer": 35,
  "leverandorer": [
   {
@@ -409,7 +409,7 @@
    "sum_alene_nok": 0,
    "antall_kontrakter": 2,
    "antall_delte": 2,
-   "sum_delt_nok": 23200001.0,
+   "sum_delt_nok": 23200000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -422,7 +422,7 @@
    "sum_alene_nok": 0,
    "antall_kontrakter": 1,
    "antall_delte": 1,
-   "sum_delt_nok": 1.0,
+   "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -435,7 +435,7 @@
    "sum_alene_nok": 0,
    "antall_kontrakter": 1,
    "antall_delte": 1,
-   "sum_delt_nok": 1.0,
+   "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -714,11 +714,12 @@
    "dato": "2024-07-10",
    "leverandor": "976515528",
    "belop_nok": null,
-   "delt_verdi_nok": 1.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 3,
    "antall_tilbud": 3,
    "prosedyre": "open",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 1.0
   },
   {
    "kunngjoring": "412302-2024",
@@ -726,11 +727,12 @@
    "dato": "2024-07-10",
    "leverandor": "976122844",
    "belop_nok": null,
-   "delt_verdi_nok": 1.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 3,
    "antall_tilbud": 3,
    "prosedyre": "open",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 1.0
   },
   {
    "kunngjoring": "412302-2024",
@@ -738,11 +740,12 @@
    "dato": "2024-07-10",
    "leverandor": "992653167",
    "belop_nok": null,
-   "delt_verdi_nok": 1.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 3,
    "antall_tilbud": 3,
    "prosedyre": "open",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 1.0
   },
   {
    "kunngjoring": "476646-2024",
@@ -1062,7 +1065,7 @@
    "dato": "2025-11-04",
    "leverandor": "979139268",
    "belop_nok": null,
-   "delt_verdi_nok": 0.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 2,
    "antall_tilbud": 2,
    "prosedyre": "open",
@@ -1074,7 +1077,7 @@
    "dato": "2025-11-04",
    "leverandor": "985592144",
    "belop_nok": null,
-   "delt_verdi_nok": 0.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 2,
    "antall_tilbud": 2,
    "prosedyre": "open",

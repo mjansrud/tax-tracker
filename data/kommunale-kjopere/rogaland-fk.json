@@ -10,7 +10,7 @@
  "periode_fra": "2023-11",
  "sist_innhentet": "2026-12-01",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 6024317195.0,
+ "sum_kjent_kontraktsverdi_nok": 6024297181.0,
  "antall_kunngjoringer": 88,
  "leverandorer": [
   {
@@ -1799,7 +1799,7 @@
    "sum_alene_nok": 0,
    "antall_kontrakter": 2,
    "antall_delte": 2,
-   "sum_delt_nok": 33020000.0,
+   "sum_delt_nok": 33000000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -1812,7 +1812,7 @@
    "sum_alene_nok": 0,
    "antall_kontrakter": 2,
    "antall_delte": 2,
-   "sum_delt_nok": 25020000.0,
+   "sum_delt_nok": 25000000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -1825,7 +1825,7 @@
    "sum_alene_nok": 0,
    "antall_kontrakter": 1,
    "antall_delte": 1,
-   "sum_delt_nok": 20000.0,
+   "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -2617,7 +2617,7 @@
    "sum_alene_nok": 0,
    "antall_kontrakter": 2,
    "antall_delte": 2,
-   "sum_delt_nok": 1000014.0,
+   "sum_delt_nok": 1000000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -2630,7 +2630,7 @@
    "sum_alene_nok": 0,
    "antall_kontrakter": 1,
    "antall_delte": 1,
-   "sum_delt_nok": 14.0,
+   "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -2643,7 +2643,7 @@
    "sum_alene_nok": 0,
    "antall_kontrakter": 1,
    "antall_delte": 1,
-   "sum_delt_nok": 14.0,
+   "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -2656,7 +2656,7 @@
    "sum_alene_nok": 0,
    "antall_kontrakter": 1,
    "antall_delte": 1,
-   "sum_delt_nok": 14.0,
+   "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -2669,7 +2669,7 @@
    "sum_alene_nok": 0,
    "antall_kontrakter": 1,
    "antall_delte": 1,
-   "sum_delt_nok": 14.0,
+   "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -5472,11 +5472,12 @@
    "dato": "2025-07-07",
    "leverandor": "988964190",
    "belop_nok": null,
-   "delt_verdi_nok": 20000.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 3,
    "antall_tilbud": 3,
    "prosedyre": "open",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 20000.0
   },
   {
    "kunngjoring": "460703-2025",
@@ -5484,11 +5485,12 @@
    "dato": "2025-07-07",
    "leverandor": "979729332",
    "belop_nok": null,
-   "delt_verdi_nok": 20000.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 3,
    "antall_tilbud": 3,
    "prosedyre": "open",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 20000.0
   },
   {
    "kunngjoring": "460703-2025",
@@ -5496,11 +5498,12 @@
    "dato": "2025-07-07",
    "leverandor": "917074275",
    "belop_nok": null,
-   "delt_verdi_nok": 20000.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 3,
    "antall_tilbud": 3,
    "prosedyre": "open",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 20000.0
   },
   {
    "kunngjoring": "461689-2025",
@@ -7008,11 +7011,12 @@
    "dato": "2025-07-07",
    "leverandor": "959090750",
    "belop_nok": null,
-   "delt_verdi_nok": 14.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 5,
    "antall_tilbud": 3,
    "prosedyre": "open",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 14.0
   },
   {
    "kunngjoring": "341963-2026",
@@ -7020,11 +7024,12 @@
    "dato": "2025-07-07",
    "leverandor": "814236692",
    "belop_nok": null,
-   "delt_verdi_nok": 14.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 5,
    "antall_tilbud": 3,
    "prosedyre": "open",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 14.0
   },
   {
    "kunngjoring": "341963-2026",
@@ -7032,11 +7037,12 @@
    "dato": "2025-07-07",
    "leverandor": "962029418",
    "belop_nok": null,
-   "delt_verdi_nok": 14.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 5,
    "antall_tilbud": 3,
    "prosedyre": "open",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 14.0
   },
   {
    "kunngjoring": "341963-2026",
@@ -7044,11 +7050,12 @@
    "dato": "2025-07-07",
    "leverandor": "961456118",
    "belop_nok": null,
-   "delt_verdi_nok": 14.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 5,
    "antall_tilbud": 3,
    "prosedyre": "open",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 14.0
   },
   {
    "kunngjoring": "341963-2026",
@@ -7056,11 +7063,12 @@
    "dato": "2025-07-07",
    "leverandor": "918011625",
    "belop_nok": null,
-   "delt_verdi_nok": 14.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 5,
    "antall_tilbud": 3,
    "prosedyre": "open",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 14.0
   },
   {
    "kunngjoring": "357932-2026",

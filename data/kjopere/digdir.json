@@ -10,7 +10,7 @@
  "periode_fra": "2023-11",
  "sist_innhentet": "2026-12-01",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 811051670.0,
+ "sum_kjent_kontraktsverdi_nok": 810998000.0,
  "antall_kunngjoringer": 117,
  "leverandorer": [
   {
@@ -98,7 +98,7 @@
    "sum_alene_nok": 11850000.0,
    "antall_kontrakter": 4,
    "antall_delte": 1,
-   "sum_delt_nok": 9870.0,
+   "sum_delt_nok": 0,
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -176,7 +176,7 @@
    "sum_alene_nok": 10140000.0,
    "antall_kontrakter": 4,
    "antall_delte": 2,
-   "sum_delt_nok": 9908580.0,
+   "sum_delt_nok": 9900000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -254,7 +254,7 @@
    "sum_alene_nok": 9600000.0,
    "antall_kontrakter": 4,
    "antall_delte": 2,
-   "sum_delt_nok": 9909870.0,
+   "sum_delt_nok": 9900000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -417,12 +417,12 @@
    "andel_av_sum_alene": 0.0074
   },
   {
-   "orgnr": "914757274",
-   "navn": "SCELTO AS",
+   "orgnr": "925915602",
+   "navn": "ARE ALMAAS AS",
    "land": "NOR",
-   "sum_alene_nok": 5204940.0,
+   "sum_alene_nok": 5200000.0,
    "antall_kontrakter": 2,
-   "antall_delte": 0,
+   "antall_delte": 1,
    "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
@@ -430,13 +430,13 @@
    "andel_av_sum_alene": 0.0073
   },
   {
-   "orgnr": "925915602",
-   "navn": "ARE ALMAAS AS",
+   "orgnr": "914757274",
+   "navn": "SCELTO AS",
    "land": "NOR",
    "sum_alene_nok": 5200000.0,
    "antall_kontrakter": 2,
-   "antall_delte": 1,
-   "sum_delt_nok": 8580.0,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -488,7 +488,7 @@
    "sum_alene_nok": 5000000.0,
    "antall_kontrakter": 2,
    "antall_delte": 1,
-   "sum_delt_nok": 10000.0,
+   "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -823,7 +823,7 @@
    "orgnr": "927035979",
    "navn": "VARIANT OSLO AS",
    "land": "NOR",
-   "sum_alene_nok": 494940.0,
+   "sum_alene_nok": 490000.0,
    "antall_kontrakter": 2,
    "antall_delte": 0,
    "sum_delt_nok": 0,
@@ -836,36 +836,10 @@
    "orgnr": "923930299",
    "navn": "WITTED MEGACORP AS",
    "land": "NOR",
-   "sum_alene_nok": 5400.0,
+   "sum_alene_nok": 0,
    "antall_kontrakter": 4,
    "antall_delte": 3,
    "sum_delt_nok": 34570000.0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0
-  },
-  {
-   "orgnr": "991319158",
-   "navn": "IVER ACCELERATE PREPARE AS",
-   "land": "NOR",
-   "sum_alene_nok": 5000.0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0
-  },
-  {
-   "orgnr": "822704042",
-   "navn": "ALV AS",
-   "land": "NOR",
-   "sum_alene_nok": 4940.0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -878,7 +852,33 @@
    "sum_alene_nok": 0,
    "antall_kontrakter": 1,
    "antall_delte": 1,
-   "sum_delt_nok": 10000.0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "822704042",
+   "navn": "ALV AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "991319158",
+   "navn": "IVER ACCELERATE PREPARE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -1119,12 +1119,13 @@
    "navn": "Signing of contract - Senior DevOps frontend developer Team Apps Altinn",
    "dato": "2024-03-01",
    "leverandor": "923930299",
-   "belop_nok": 5400.0,
+   "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
    "antall_tilbud": null,
    "prosedyre": "restricted",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 5400.0
   },
   {
    "kunngjoring": "130157-2024",
@@ -1132,11 +1133,12 @@
    "dato": "2024-03-04",
    "leverandor": "981874714",
    "belop_nok": null,
-   "delt_verdi_nok": 10000.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 2,
    "antall_tilbud": null,
    "prosedyre": "restricted",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 10000.0
   },
   {
    "kunngjoring": "130157-2024",
@@ -1144,11 +1146,12 @@
    "dato": "2024-03-04",
    "leverandor": "991952802",
    "belop_nok": null,
-   "delt_verdi_nok": 10000.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 2,
    "antall_tilbud": null,
    "prosedyre": "restricted",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 10000.0
   },
   {
    "kunngjoring": "130482-2024",
@@ -1156,11 +1159,12 @@
    "dato": "2024-03-04",
    "leverandor": "997725646",
    "belop_nok": null,
-   "delt_verdi_nok": 8580.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 2,
    "antall_tilbud": null,
    "prosedyre": "restricted",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 8580.0
   },
   {
    "kunngjoring": "130482-2024",
@@ -1168,23 +1172,25 @@
    "dato": "2024-03-04",
    "leverandor": "925915602",
    "belop_nok": null,
-   "delt_verdi_nok": 8580.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 2,
    "antall_tilbud": null,
    "prosedyre": "restricted",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 8580.0
   },
   {
    "kunngjoring": "131568-2024",
    "navn": "Contract award - Fullstack NodeJS/React developer with UU competence - DPS",
    "dato": "2024-03-04",
    "leverandor": "914757274",
-   "belop_nok": 4940.0,
+   "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
    "antall_tilbud": null,
    "prosedyre": "restricted",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 4940.0
   },
   {
    "kunngjoring": "131737-2024",
@@ -1203,36 +1209,39 @@
    "navn": "Contract award - Fullstack NodeJS/React developer with Azure competency",
    "dato": "2024-03-04",
    "leverandor": "822704042",
-   "belop_nok": 4940.0,
+   "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
    "antall_tilbud": null,
    "prosedyre": "restricted",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 4940.0
   },
   {
    "kunngjoring": "167147-2024",
    "navn": "Contract award - Security resource, the Directorate of Digitalisation.",
    "dato": "2024-03-20",
    "leverandor": "991319158",
-   "belop_nok": 5000.0,
+   "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
    "antall_tilbud": null,
    "prosedyre": "restricted",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 5000.0
   },
   {
    "kunngjoring": "172023-2024",
    "navn": "Contract award - Senior DevOps full-stack developer - to Team Notification and Communication.",
    "dato": "2024-03-21",
    "leverandor": "927035979",
-   "belop_nok": 4940.0,
+   "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
    "antall_tilbud": null,
    "prosedyre": "restricted",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 4940.0
   },
   {
    "kunngjoring": "210972-2024",
@@ -1240,11 +1249,12 @@
    "dato": "2024-04-10",
    "leverandor": "914951852",
    "belop_nok": null,
-   "delt_verdi_nok": 9870.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 2,
    "antall_tilbud": 16,
    "prosedyre": "restricted",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 9870.0
   },
   {
    "kunngjoring": "210972-2024",
@@ -1252,11 +1262,12 @@
    "dato": "2024-04-10",
    "leverandor": "999536999",
    "belop_nok": null,
-   "delt_verdi_nok": 9870.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 2,
    "antall_tilbud": 16,
    "prosedyre": "restricted",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 9870.0
   },
   {
    "kunngjoring": "339385-2024",

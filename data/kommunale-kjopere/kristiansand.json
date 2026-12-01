@@ -1916,7 +1916,7 @@
    "navn": "New roundabout county road 401 Høvågveien x county road 494 Dwarfnesnesveien in Agder",
    "dato": "2024-03-04",
    "leverandor": "979389523",
-   "belop_nok": 0.0,
+   "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
    "antall_tilbud": null,

@@ -338,9 +338,7 @@
    "antall_kontrakter": 8,
    "antall_kontrakter_med_belop": 2,
    "antall_leverandorer": 7,
-   "signaler": [
-    "lav_konkurranse"
-   ],
+   "signaler": [],
    "sist_innhentet": "2026-12-01",
    "fil": "arna-stanghelle.json"
   },

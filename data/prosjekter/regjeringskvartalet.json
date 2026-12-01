@@ -195,7 +195,7 @@
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Patrick Stormo Hjerpseth"
+    "person": "Endre Heggen Skogen"
    }
   },
   {
@@ -215,17 +215,7 @@
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Endre Heggen Skogen"
-   }
-  },
-  {
-   "enhet": "922397309",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Øystein Waage"
+    "person": "Patrick Stormo Hjerpseth"
    }
   },
   {
@@ -240,13 +230,12 @@
   },
   {
    "enhet": "922397309",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "orgnr": "922829845",
-    "navn": "CROWE PARTNER REVISJON AS"
+    "person": "Øystein Waage"
    }
   },
   {
@@ -258,6 +247,17 @@
    "innehaver": {
     "orgnr": "930696390",
     "navn": "RAFO REGNSKAP OG RÅDGIVNING AS"
+   }
+  },
+  {
+   "enhet": "922397309",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "922829845",
+    "navn": "CROWE PARTNER REVISJON AS"
    }
   },
   {
@@ -287,7 +287,27 @@
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
+    "person": "Berit Opøien"
+   }
+  },
+  {
+   "enhet": "975840905",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
     "person": "Heidi Anita Olsen"
+   }
+  },
+  {
+   "enhet": "975840905",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Johan Sohlberg"
    }
   },
   {
@@ -307,27 +327,7 @@
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Berit Opøien"
-   }
-  },
-  {
-   "enhet": "975840905",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
     "person": "Marius Barhaugen"
-   }
-  },
-  {
-   "enhet": "975840905",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Johan Sohlberg"
    }
   },
   {

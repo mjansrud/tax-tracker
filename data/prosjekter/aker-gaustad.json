@@ -335,6 +335,60 @@
  },
  "roller": [
   {
+   "enhet": "821876982",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Frank Reidar Daltveit"
+   }
+  },
+  {
+   "enhet": "821876982",
+   "rolle": "Oppl om foretaket i hjemlandet",
+   "rollekode": "HFOR",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "922178003",
+    "navn": "SWISSLOG HEALTHCARE AG"
+   }
+  },
+  {
+   "enhet": "821876982",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "958466013",
+    "navn": "ACCOUNTOR VAT-SERVICE AS"
+   }
+  },
+  {
+   "enhet": "821876982",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "994021389",
+    "navn": "MOORE CONSULTING AS"
+   }
+  },
+  {
+   "enhet": "821876982",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "834836912",
+    "navn": "TELL NORGE AS"
+   }
+  },
+  {
    "enhet": "912695573",
    "rolle": "Daglig leder",
    "rollekode": "DAGL",
@@ -352,6 +406,16 @@
    "sikkerhet": "verifisert",
    "innehaver": {
     "person": "Erik Samuel Johannes Asarnoj"
+   }
+  },
+  {
+   "enhet": "912695573",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Anna Viktoria Crona"
    }
   },
   {
@@ -386,12 +450,13 @@
   },
   {
    "enhet": "912695573",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Anna Viktoria Crona"
+    "orgnr": "921836929",
+    "navn": "XACT REGNSKAP AS"
    }
   },
   {
@@ -406,14 +471,65 @@
    }
   },
   {
-   "enhet": "912695573",
+   "enhet": "922693471",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Kristoffer Cæsar Krogsrud"
+   }
+  },
+  {
+   "enhet": "922693471",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Ole-Kristian Bjørnstad"
+   }
+  },
+  {
+   "enhet": "922693471",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Kristoffer Cæsar Krogsrud"
+   }
+  },
+  {
+   "enhet": "922693471",
    "rolle": "Regnskapsfører",
    "rollekode": "REGN",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "orgnr": "921836929",
-    "navn": "XACT REGNSKAP AS"
+    "orgnr": "994511076",
+    "navn": "SANDUM INVEST & REGNSKAP AS"
+   }
+  },
+  {
+   "enhet": "922693471",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "917835810",
+    "navn": "INSIGNIS AS"
+   }
+  },
+  {
+   "enhet": "922693471",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Gøran Hågensen"
    }
   },
   {
@@ -458,17 +574,6 @@
   },
   {
    "enhet": "929633504",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "976389387",
-    "navn": "ERNST & YOUNG AS"
-   }
-  },
-  {
-   "enhet": "929633504",
    "rolle": "Regnskapsfører",
    "rollekode": "REGN",
    "kilde": "brreg",
@@ -485,8 +590,8 @@
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "orgnr": "935416779",
-    "navn": "CEDRA NORGE AS"
+    "orgnr": "983338917",
+    "navn": "AZETS INSIGHT AS"
    }
   },
   {
@@ -496,62 +601,19 @@
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "orgnr": "983338917",
-    "navn": "AZETS INSIGHT AS"
+    "orgnr": "935416779",
+    "navn": "CEDRA NORGE AS"
    }
   },
   {
-   "enhet": "821876982",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Frank Reidar Daltveit"
-   }
-  },
-  {
-   "enhet": "821876982",
+   "enhet": "929633504",
    "rolle": "Revisor",
    "rollekode": "REVI",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "orgnr": "834836912",
-    "navn": "TELL NORGE AS"
-   }
-  },
-  {
-   "enhet": "821876982",
-   "rolle": "Regnskapsfører",
-   "rollekode": "REGN",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "958466013",
-    "navn": "ACCOUNTOR VAT-SERVICE AS"
-   }
-  },
-  {
-   "enhet": "821876982",
-   "rolle": "Regnskapsfører",
-   "rollekode": "REGN",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "994021389",
-    "navn": "MOORE CONSULTING AS"
-   }
-  },
-  {
-   "enhet": "821876982",
-   "rolle": "Oppl om foretaket i hjemlandet",
-   "rollekode": "HFOR",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "922178003",
-    "navn": "SWISSLOG HEALTHCARE AG"
+    "orgnr": "976389387",
+    "navn": "ERNST & YOUNG AS"
    }
   },
   {
@@ -596,68 +658,6 @@
    }
   },
   {
-   "enhet": "922693471",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Kristoffer Cæsar Krogsrud"
-   }
-  },
-  {
-   "enhet": "922693471",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Ole-Kristian Bjørnstad"
-   }
-  },
-  {
-   "enhet": "922693471",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Kristoffer Cæsar Krogsrud"
-   }
-  },
-  {
-   "enhet": "922693471",
-   "rolle": "Varamedlem",
-   "rollekode": "VARA",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Gøran Hågensen"
-   }
-  },
-  {
-   "enhet": "922693471",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "917835810",
-    "navn": "INSIGNIS AS"
-   }
-  },
-  {
-   "enhet": "922693471",
-   "rolle": "Regnskapsfører",
-   "rollekode": "REGN",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "994511076",
-    "navn": "SANDUM INVEST & REGNSKAP AS"
-   }
-  },
-  {
    "enhet": "982368634",
    "rolle": "Daglig leder",
    "rollekode": "DAGL",
@@ -689,17 +689,6 @@
   },
   {
    "enhet": "982368634",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "937363850",
-    "navn": "GRANT THORNTON NORWAY AS"
-   }
-  },
-  {
-   "enhet": "982368634",
    "rolle": "Regnskapsfører",
    "rollekode": "REGN",
    "kilde": "brreg",
@@ -707,6 +696,17 @@
    "innehaver": {
     "orgnr": "993800139",
     "navn": "ECIT SERVICES AS"
+   }
+  },
+  {
+   "enhet": "982368634",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "937363850",
+    "navn": "GRANT THORNTON NORWAY AS"
    }
   },
   {
@@ -736,7 +736,7 @@
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Søren Elkiær Christensen"
+    "person": "Ingrid Helene Tegenkvist"
    }
   },
   {
@@ -746,18 +746,18 @@
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Ingrid Helene Tegenkvist"
+    "person": "Søren Elkiær Christensen"
    }
   },
   {
    "enhet": "988417319",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "orgnr": "987009713",
-    "navn": "PRICEWATERHOUSECOOPERS AS"
+    "orgnr": "982741076",
+    "navn": "ABACUS ØKONOMITJENESTER AS"
    }
   },
   {
@@ -773,13 +773,13 @@
   },
   {
    "enhet": "988417319",
-   "rolle": "Regnskapsfører",
-   "rollekode": "REGN",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "orgnr": "982741076",
-    "navn": "ABACUS ØKONOMITJENESTER AS"
+    "orgnr": "987009713",
+    "navn": "PRICEWATERHOUSECOOPERS AS"
    }
   }
  ],

@@ -10,7 +10,7 @@
  "periode_fra": "2023-11",
  "sist_innhentet": "2026-12-01",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 4029541898.0,
+ "sum_kjent_kontraktsverdi_nok": 4029467838.0,
  "antall_kunngjoringer": 47,
  "leverandorer": [
   {
@@ -313,19 +313,6 @@
    "andel_av_sum_alene": 0.0003
   },
   {
-   "orgnr": "950637323",
-   "navn": "OLYMPUS NORGE AS",
-   "land": "NOR",
-   "sum_alene_nok": 74060.0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0
-  },
-  {
    "orgnr": "918342524",
    "navn": "TK TRAFIKKSKOLE AS",
    "land": "NOR",
@@ -501,6 +488,19 @@
    "antall_kontrakter": 1,
    "antall_delte": 1,
    "sum_delt_nok": 60000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "950637323",
+   "navn": "OLYMPUS NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -1105,12 +1105,13 @@
    "navn": "Endoscopies for decoscopic loptics",
    "dato": "2024-03-20",
    "leverandor": "950637323",
-   "belop_nok": 74060.0,
+   "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 74060.0
   },
   {
    "kunngjoring": "172349-2024",

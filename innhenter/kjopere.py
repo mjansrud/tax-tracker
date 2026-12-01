@@ -89,6 +89,8 @@ def kjor(reg):
                    "delt_verdi_nok": d.get("verdi") if flere else None,
                    "antall_vinnere": len(d["vinnere"]), "antall_tilbud": d.get("antall_tilbud"),
                    "prosedyre": d.get("prosedyre"), "type": n.get("notice-type")}
+            if d.get("verdi_ikke_total"):
+                rad["oppgitt_verdi_ikke_total_nok"] = d["verdi_ikke_total"]
             kontrakter.append(rad)
             L = leverandorer.setdefault(nokkel, {"orgnr": v.get("orgnr"), "navn": v.get("navn"), "land": v.get("land"),
                                                  "sum_alene_nok": 0, "antall_kontrakter": 0, "antall_delte": 0,

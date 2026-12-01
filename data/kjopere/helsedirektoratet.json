@@ -10,7 +10,7 @@
  "periode_fra": "2023-11",
  "sist_innhentet": "2026-12-01",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 730853001.0,
+ "sum_kjent_kontraktsverdi_nok": 730853000.0,
  "antall_kunngjoringer": 12,
  "leverandorer": [
   {
@@ -147,7 +147,7 @@
    "orgnr": null,
    "navn": "Seqirus UK Lmited",
    "land": "GBR",
-   "sum_alene_nok": 1.0,
+   "sum_alene_nok": 0,
    "antall_kontrakter": 1,
    "antall_delte": 0,
    "sum_delt_nok": 0,
@@ -224,12 +224,13 @@
    "navn": "Enhanced quadrivalent vaccine against seasonal flu for the 2024-2025 season.",
    "dato": "2024-08-21",
    "leverandor": "SEQIRUS UK LMITED",
-   "belop_nok": 1.0,
+   "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
    "antall_tilbud": 1,
    "prosedyre": "oth-single",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 1.0
   },
   {
    "kunngjoring": "576120-2024",

@@ -4,7 +4,7 @@
  "merknad": "Tildelt kontraktsverdi fra TED-kunngjøringer (over EØS-terskelverdi) siden november 2023, samlet på tvers av innkjøperne i samme mappe. Felles anskaffelser er telt én gang. sum_delt_nok er verdien av rammeavtaler leverandøren deler med andre, og kan ikke fordeles. Ikke utbetalte beløp.",
  "antall_innkjopere": 50,
  "antall_leverandorer": 2927,
- "sum_alene_nok": 141007466141.49,
+ "sum_alene_nok": 141007309746.49,
  "andel_topp10": 0.4066,
  "leverandorer": [
   {
@@ -386,7 +386,7 @@
    "navn": "ATEA AS",
    "land": "NOR",
    "sum_alene_nok": 3188158060.0,
-   "sum_delt_nok": 5847500001.0,
+   "sum_delt_nok": 5847500000.0,
    "antall_kontrakter": 24,
    "ett_tilbud": 7,
    "uten_konkurranse": 0,
@@ -535,7 +535,7 @@
    "navn": "NORCONSULT NORGE AS",
    "land": "NOR",
    "sum_alene_nok": 2593275000.0,
-   "sum_delt_nok": 11065733308.0,
+   "sum_delt_nok": 11065721308.0,
    "antall_kontrakter": 52,
    "ett_tilbud": 2,
    "uten_konkurranse": 1,
@@ -2837,7 +2837,7 @@
    "navn": "AVARN SECURITY AS",
    "land": "NOR",
    "sum_alene_nok": 302950000.0,
-   "sum_delt_nok": 303837054.0,
+   "sum_delt_nok": 303837000.0,
    "antall_kontrakter": 13,
    "ett_tilbud": 2,
    "uten_konkurranse": 0,
@@ -2929,7 +2929,7 @@
    "navn": "AFRY NORWAY ADVISORY AS",
    "land": "NOR",
    "sum_alene_nok": 271750000.0,
-   "sum_delt_nok": 3394661199.0,
+   "sum_delt_nok": 3394649199.0,
    "antall_kontrakter": 33,
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
@@ -5660,7 +5660,7 @@
    "navn": "MATRIKS AS",
    "land": "NOR",
    "sum_alene_nok": 127081234.0,
-   "sum_delt_nok": 42982055.0,
+   "sum_delt_nok": 42981055.0,
    "antall_kontrakter": 28,
    "ett_tilbud": 3,
    "uten_konkurranse": 0,
@@ -6634,7 +6634,7 @@
    "navn": "QIAGEN NORGE, FILIAL AV QIAGEN AB, SVERIGE NUF",
    "land": "NOR",
    "sum_alene_nok": 100429343.0,
-   "sum_delt_nok": 56999999.0,
+   "sum_delt_nok": 57000000.0,
    "antall_kontrakter": 5,
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
@@ -6664,35 +6664,6 @@
    "antall_kjopere": 3,
    "organisasjonsform": "NUF",
    "kommune": null
-  },
-  {
-   "orgnr": "980363198",
-   "navn": "KINLY AS",
-   "land": "NOR",
-   "sum_alene_nok": 100000000.0,
-   "sum_delt_nok": 1.0,
-   "antall_kontrakter": 2,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "kjopere": [
-    {
-     "id": "statens-vegvesen",
-     "navn": "Statens vegvesen",
-     "kapittel": 1320,
-     "sum_alene_nok": 100000000.0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "uib",
-     "navn": "Universitetet i Bergen",
-     "kapittel": 260,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 1
-    }
-   ],
-   "antall_kjopere": 2,
-   "organisasjonsform": "AS",
-   "kommune": "SOLA"
   },
   {
    "orgnr": null,
@@ -6744,6 +6715,35 @@
    "antall_kjopere": 1,
    "organisasjonsform": "AS",
    "kommune": "ÅMOT"
+  },
+  {
+   "orgnr": "980363198",
+   "navn": "KINLY AS",
+   "land": "NOR",
+   "sum_alene_nok": 100000000.0,
+   "sum_delt_nok": 0,
+   "antall_kontrakter": 2,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "kjopere": [
+    {
+     "id": "statens-vegvesen",
+     "navn": "Statens vegvesen",
+     "kapittel": 1320,
+     "sum_alene_nok": 100000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "uib",
+     "navn": "Universitetet i Bergen",
+     "kapittel": 260,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    }
+   ],
+   "antall_kjopere": 2,
+   "organisasjonsform": "AS",
+   "kommune": "SOLA"
   },
   {
    "orgnr": "934863909",
@@ -7417,7 +7417,7 @@
    "orgnr": "957076386",
    "navn": "ENTREPRENØR HARALD NILSEN AS",
    "land": "NOR",
-   "sum_alene_nok": 75845516.0,
+   "sum_alene_nok": 75845515.0,
    "sum_delt_nok": 0,
    "antall_kontrakter": 2,
    "ett_tilbud": 0,
@@ -7427,7 +7427,7 @@
      "id": "forsvarsbygg",
      "navn": "Forsvarsbygg",
      "kapittel": 1710,
-     "sum_alene_nok": 75845516.0,
+     "sum_alene_nok": 75845515.0,
      "antall_kontrakter": 2
     }
    ],
@@ -9116,7 +9116,7 @@
    "orgnr": "987582561",
    "navn": "BRAVIDA NORGE AS",
    "land": "NOR",
-   "sum_alene_nok": 50925116.0,
+   "sum_alene_nok": 50925000.0,
    "sum_delt_nok": 1930070000.0,
    "antall_kontrakter": 31,
    "ett_tilbud": 1,
@@ -9158,18 +9158,18 @@
      "antall_kontrakter": 4
     },
     {
-     "id": "helse-sor-ost",
-     "navn": "Helse Sør-Øst RHF",
-     "kapittel": 732,
-     "sum_alene_nok": 116.0,
-     "antall_kontrakter": 1
-    },
-    {
      "id": "bane-nor",
      "navn": "Bane NOR",
      "kapittel": 1352,
      "sum_alene_nok": 0,
      "antall_kontrakter": 2
+    },
+    {
+     "id": "helse-sor-ost",
+     "navn": "Helse Sør-Øst RHF",
+     "kapittel": 732,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
     },
     {
      "id": "inn",
@@ -9362,7 +9362,7 @@
    "navn": "RAMBØLL NORGE AS",
    "land": "NOR",
    "sum_alene_nok": 49867877.0,
-   "sum_delt_nok": 9424083308.0,
+   "sum_delt_nok": 9424071308.0,
    "antall_kontrakter": 21,
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
@@ -10125,7 +10125,7 @@
    "navn": "CAVERION NORGE AS",
    "land": "NOR",
    "sum_alene_nok": 44729079.17,
-   "sum_delt_nok": 1560637001.0,
+   "sum_delt_nok": 1560637000.0,
    "antall_kontrakter": 31,
    "ett_tilbud": 3,
    "uten_konkurranse": 0,
