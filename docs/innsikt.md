@@ -27,6 +27,7 @@ Stabile adresser på nettsiden: `data/innsikt/index.json`, `data/innsikt/<id>.js
 - [I enkelte markeder vinner én leverandør nesten halvparten av de offentlige konkurransene](#dominerende-leverandorer)
 - [Lønnskostnadene i staten har vokst 9 % mer enn lønnsveksten siden 2021, og 58 % av økningen er i forsvarssektoren](#staten-vokser)
 - [Statens konsulentkjøp har falt 5 % i faste kroner siden 2021, mens Forsvarsmateriell har mer enn tredoblet sine](#konsulenter-staten)
+- [Riksrevisjonen godkjente ikke 9 statlige årsregnskap uten forbehold for 2025, mot 1 for 2019. 4 av dem er under Forsvarsdepartementet](#riksrevisjonen-forbehold)
 
 <a id="flere-signaler"></a>
 ### Forsvarsmateriell når terskelen i alle fire indikatorene: konsulentvekst, ett tilbud, lønnsvekst og direkte kjøp
@@ -585,3 +586,69 @@ Statlige virksomheter i bevilgningsregnskapet kjøpte konsulenttjenester for 12,
 - … og 4 filer til fra samme kilde (se JSON)
 
 Data: [`data/innsikt/konsulenter-staten.csv`](../data/innsikt/konsulenter-staten.csv) · Skript: [`analyse/konsulenter.py`](../analyse/konsulenter.py) · Grunnlag hentet 2026-12-01
+
+<a id="riksrevisjonen-forbehold"></a>
+### Riksrevisjonen godkjente ikke 9 statlige årsregnskap uten forbehold for 2025, mot 1 for 2019. 4 av dem er under Forsvarsdepartementet
+
+**9 av 233 årsregnskap for 2025**
+
+Riksrevisjonen reviderer hvert år rundt 230–236 årsregnskap i staten. Nesten alle er uten vesentlige feil. Men antallet som får revisjonsberetning med forbehold, eller der Riksrevisjonen ikke kan uttale seg i det hele tatt, har økt: fra 1 for både 2019 og 2020 til 10 for 2024 og 9 for 2025. I snitt var det 2,3 i året for 2019–2021 og 8,7 for 2023–2025. Forsvaret har fått forbehold for 6 av de 7 regnskapsårene. For 2025 gjelder 4 av 9 saker Forsvarsdepartementets område: Forsvaret, Forsvarsbygg, Forsvarsmateriell og Forsvarets forskningsinstitutt. 3 virksomheter har fått merknad tre år på rad: Forsvaret, Forsvarsbygg og Havforskningsinstituttet.
+
+*Hvorfor det betyr noe:* Regnskapene er grunnlaget for at Stortinget kan kontrollere at pengene brukes slik det er vedtatt. Når samme virksomhet får forbehold flere år på rad, kan det tyde på at problemene ikke er løst. For 2025 skriver Riksrevisjonen også at det er usikkerhet om vesentlige beløp i statsregnskapet, knyttet til Nav, Forsvarsbygg og Skatteetaten.
+
+**Årsregnskap med forbehold eller uten konklusjon per år**
+
+| Regnskapsår | Reviderte årsregnskap | Med forbehold eller uten konklusjon | Andel | Herav Forsvarsdepartementets område |
+|---|---|---|---|---|
+| 2019 | 230 | 1 | 0,4 % | 1 |
+| 2020 | 233 | 1 | 0,4 % | 1 |
+| 2021 | 235 | 5 | 2,1 % | 1 |
+| 2022 | 236 | 5 | 2,1 % | 0 |
+| 2023 | 235 | 7 | 3,0 % | 2 |
+| 2024 | 230 | 10 | 4,3 % | 2 |
+| 2025 | 233 | 9 | 3,9 % | 4 |
+
+**Virksomheter som har fått forbehold to år eller mer**
+
+| Virksomhet | Departement | Antall år | År |
+|---|---|---|---|
+| Forsvaret | Forsvarsdepartementet | 6 | 2019, 2020, 2021, 2023, 2024, 2025 |
+| Folkehelseinstituttet | Helse- og omsorgsdepartementet | 3 | 2022, 2024, 2025 |
+| Forsvarsbygg | Forsvarsdepartementet | 3 | 2023, 2024, 2025 |
+| Havforskningsinstituttet | Nærings- og fiskeridepartementet | 3 | 2023, 2024, 2025 |
+| Arbeids- og velferdsetaten (Nav) | Arbeids- og inkluderingsdepartementet | 2 | 2024, 2025 |
+| Kriminalomsorgsdirektoratet | Justis- og beredskapsdepartementet | 2 | 2023, 2024 |
+| Statens vegvesen | Samferdselsdepartementet | 2 | 2021, 2024 |
+
+**Metode.** For 2019–2023 har vi talt virksomhetene som er navngitt i kapitlet om finansiell revisjon i hvert års Dokument 1, og kontrollert mot Riksrevisjonens tabell over årsregnskap med vesentlige feil og mangler (tabell 11 i Dokument 1 (2024–2025)). I tillegg teller vi forbeholdet om Forsvarets regnskap for 2021, som Riksrevisjonen tok fordi revisjonen ikke kunne gjennomføres fullt ut under pandemien. For 2024 og 2025 bruker vi listene i de årlige rapportene. Både «revisjonsberetning med forbehold» og «kan ikke uttale oss» er talt med. Hver rad i grunnlaget har kilde og kapittel.
+
+**Forbehold.**
+
+- Et forbehold gjelder bestemte poster i regnskapet, ikke hele regnskapet. Det betyr ikke at penger er borte eller misbrukt.
+- Tallene er hentet for hånd fra rapporter med ulikt format. Tabell 11 i Dokument 1 (2024–2025) har en summerad for 2022 som viser 5, mens departementstallene i samme tabell summerer til 6. Vi har talt virksomhetene som er navngitt i Dokument 1 (2023–2024), som er 5.
+- Vi har ikke undersøkt om Riksrevisjonens revisjonsmetode er endret i perioden. Legger revisjonen mer vekt på for eksempel kontroll av IT-systemer enn før, kan noe av økningen skyldes strengere revisjon og ikke dårligere regnskap.
+- Antallet er lite, så ett eller to regnskap fra eller til gir store prosentvise utslag.
+
+**Mulige legitime forklaringer.**
+
+- Forsvarssektoren har fått mye større budsjetter og flere store anskaffelser på kort tid, noe som gir mer press på økonomifunksjonen.
+- Omorganiseringer og nye IT-systemer (for eksempel nye lager- og økonomisystemer) gir ofte feil i overgangsåret.
+- Pandemien gjorde det umulig å revidere graderte opplysninger i Forsvaret fullt ut i 2020 og 2021.
+- Flere forbehold gjelder statlige regnskapsstandarder (periodisering, varelager, avsetninger) som ikke påvirker hva som er brukt av bevilgningen.
+
+**Tips til journalister.**
+
+- Forsvaret har fått forbehold nesten hvert år siden 2019. Hva har departementet gjort, og hva sier de om når det blir løst?
+- Fire av ni saker for 2025 er under Forsvarsdepartementet samtidig som forsvarsbudsjettet vokser kraftig. Har økonomistyringen holdt tritt?
+- Nav og Skatteetaten: Riksrevisjonen kan ikke bekrefte store utbetalinger og innbetalinger på grunn av svak kontroll i IT-systemene. Hvem har ansvaret?
+- Forsvarsbygg og Havforskningsinstituttet har fått forbehold tre år på rad, Folkehelseinstituttet tre av de fire siste årene. Hva er gjort?
+
+**Slik etterprøver du.** CSV-en har én rad per årsregnskap med kilde og kapittel. Åpne Dokument 1 for året (lenkene under) og les kapitlet om finansiell revisjon, eller sidene om regnskapsrevisjon 2024 og 2025 på riksrevisjonen.no.
+
+**Kilder.**
+
+- [Riksrevisjonen: Dokument 1 (2020–2021), revisjonen av 2019](https://stortinget.no/globalassets/pdf/dokumentserien/2020-2021/dok1-202021.pdf)
+- [Riksrevisjonen: Dokument 1 (2021–2022), revisjonen av 2020](https://stortinget.no/globalassets/pdf/dokumentserien/2021-2022/dok1-202122.pdf)
+- … og 5 filer til fra samme kilde (se JSON)
+
+Data: [`data/innsikt/riksrevisjonen-forbehold.csv`](../data/innsikt/riksrevisjonen-forbehold.csv) · Skript: [`analyse/riksrevisjonen.py`](../analyse/riksrevisjonen.py) · Grunnlag hentet 2026-12-01

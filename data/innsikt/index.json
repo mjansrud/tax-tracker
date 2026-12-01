@@ -127,6 +127,20 @@
    "fil": "data/innsikt/konsulenter-staten.json",
    "csv": "data/innsikt/konsulenter-staten.csv",
    "skript": "analyse/konsulenter.py"
+  },
+  {
+   "id": "riksrevisjonen-forbehold",
+   "tema": "Kontroll",
+   "tittel": "Riksrevisjonen godkjente ikke 9 statlige årsregnskap uten forbehold for 2025, mot 1 for 2019. 4 av dem er under Forsvarsdepartementet",
+   "tall": {
+    "verdi": 9,
+    "enhet": "årsregnskap",
+    "tekst": "9 av 233 årsregnskap for 2025"
+   },
+   "ingress": "Riksrevisjonen reviderer hvert år rundt 230–236 årsregnskap i staten. Nesten alle er uten vesentlige feil. Men antallet som får revisjonsberetning med forbehold, eller der Riksrevisjonen ikke kan uttale seg i det hele tatt, har økt: fra 1 for både 2019 og 2020 til 10 for 2024 og 9 for 2025. I snitt var det 2,3 i året for 2019–2021 og 8,7 for 2023–2025. Forsvaret har fått forbehold for 6 av de 7 regnskapsårene. For 2025 gjelder 4 av 9 saker Forsvarsdepartementets område: Forsvaret, Forsvarsbygg, Forsvarsmateriell og Forsvarets forskningsinstitutt. 3 virksomheter har fått merknad tre år på rad: Forsvaret, Forsvarsbygg og Havforskningsinstituttet.",
+   "fil": "data/innsikt/riksrevisjonen-forbehold.json",
+   "csv": "data/innsikt/riksrevisjonen-forbehold.csv",
+   "skript": "analyse/riksrevisjonen.py"
   }
  ]
 }
