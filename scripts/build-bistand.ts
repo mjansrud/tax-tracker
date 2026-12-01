@@ -11,6 +11,7 @@ const feil: string[] = [];
 
 /** Norads publiserte totaltall for norsk bistand, brukt som kontrollsum. */
 const KONTROLL: Record<number, { mrd: number; kilde: { tittel: string; url: string } }> = {
+  2024: { mrd: 55.7, kilde: { tittel: 'Norad: Key aid figures for 2025 (økning på 3,2 mrd fra 2024 til 58,9 mrd)', url: 'https://www.norad.no/contentassets/3fbc924b363643fa9ddc184b62f2f6d4/key_aid_figures_2025.pdf' } },
   2025: { mrd: 58.9, kilde: { tittel: 'Norad: Key aid figures for 2025 («58.9 billion kroner in Norwegian aid»)', url: 'https://www.norad.no/contentassets/3fbc924b363643fa9ddc184b62f2f6d4/key_aid_figures_2025.pdf' } },
 };
 
@@ -205,14 +206,42 @@ const KILDER: Record<string, { tittel: string; url: string; hentet?: string; typ
   ...(k ? { kontroll: { ...k.kilde, type: 'offentlig_primær' } } : {}),
 };
 
+// ---------- Kompakt lagring: gjentatte tekster i én strengtabell ----------
+const strenger: string[] = [];
+const sIdx = new Map<string, number>();
+const S = (x: string) => { if (!sIdx.has(x)) sIdx.set(x, strenger.push(x) - 1); return sIdx.get(x)!; };
+const AFELT = ['nr', 'tittel', 'p', 'g', 'kap', 'post', 'kr', 'land', 'region', 'omrade', 'sektor', 'type', 'forvalter'];
+const avtalerKompakt = liste.map((a) => [a.nr, a.tittel, a.p, a.g, a.kap, a.post, a.kr, a.land.map(([l, k]) => [S(l), k]), S(a.region), S(a.omrade), S(a.sektor), S(a.type), S(a.forvalter)]);
+
+// ---------- Tidligere år (data/seed/bistand/historikk.json) ----------
+const histFil = `${DIR}/historikk.json`;
+const historikk = existsSync(join(ROOT, histFil)) ? (() => {
+  const h = readJson<any>(histFil);
+  const aar = Object.keys(h.aar).map(Number).sort();
+  const rader: number[][] = [];
+  for (const [i, y] of aar.entries()) for (const r of h.aar[y]) {
+    rader.push([i, nr(r[0]), nr(r[1]), S(String(r[2]).trim()), S(no(r[3])), S(no(r[4])), S(no(r[5])), r[6]]);
+  }
+  for (const y of aar) {
+    const sum = h.aar[y].reduce((t: number, r: any[]) => t + r[6], 0);
+    if (KONTROLL[y] && Math.abs(sum / 1e9 - KONTROLL[y].mrd) > 0.05) feil.push(`Historikk ${y}: ${(sum / 1e9).toFixed(2)} mrd, Norad oppgir ${KONTROLL[y].mrd}`);
+  }
+  return { aar, felt: ['aar', 'kap', 'post', 'partner', 'gruppe', 'land', 'omrade', 'kr'], rader };
+})() : null;
+if (feil.length) { console.error('Kontroll feilet (bistand):\n - ' + feil.join('\n - ')); process.exit(1); }
+
 const ut = {
   meta: { aar: AAR, total: Math.round(total), usdnok: Math.round(kurs * 1000) / 1000, avtaler: liste.length, partnere: partnere.length, generert: new Date().toISOString() },
   kilder: KILDER,
   kapitler,
   partnere,
-  avtaler: liste,
-  beskrivelse: raw.beskrivelse,
-  detaljer: Object.fromEntries(Object.entries(kobling).map(([n, b]) => [n, { ...det[b], ramme: b !== n ? b : undefined }])),
+  avtaler: avtalerKompakt,
+  afelt: AFELT,
+  strenger,
+  historikk,
+  // Avtaledetaljer lagres én gang per (ramme)avtale; kobling sier hvilken rammeavtale et underavtalenummer hører til.
+  detaljer: Object.fromEntries(Object.entries<any>(det).map(([k, d]) => [k, { type: d.type, fra: d.fra, til: d.til, avtalt: d.avtalt, totalt: d.totalt, underavtaler: d.underavtaler, aar: d.aar }])),
+  kobling: Object.fromEntries(Object.entries(kobling).filter(([n, b]) => n !== b)),
   ocha: Object.fromEntries(Object.entries<any>(ocha).map(([id, f]) => [id, { ...f, avtaler: fondTilAvtaler[id] ?? [] }])),
   iati: { perPartner: iatiPerPartner, perAvtale: iatiPerAvtale },
   norfund,
@@ -220,4 +249,6 @@ const ut = {
 };
 mkdirSync(join(ROOT, 'public/data'), { recursive: true });
 writeFileSync(join(ROOT, 'public/data/bistand.json'), JSON.stringify(ut));
+// Beskrivelsene er store og trengs bare på avtalesidene, så de lastes for seg.
+writeFileSync(join(ROOT, 'public/data/bistand-tekst.json'), JSON.stringify(raw.beskrivelse));
 console.log(`bistand.json: ${liste.length} avtaler, ${partnere.length} partnere, ${(total / 1e9).toFixed(2)} mrd kr i ${AAR}. ${Object.keys(ocha).length} OCHA-fond, ${iati.length} IATI-aktiviteter. Kontroller OK.`);

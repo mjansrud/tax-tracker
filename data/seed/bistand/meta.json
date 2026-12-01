@@ -23,5 +23,15 @@
     "url": "https://www.norfund.no/investment-overview/",
     "fil": "https://www.norfund.no/wp-content/uploads/2026/10/Norfunds-Investment-Overview-30.09.26.xlsx",
     "hentet": "2026-12-01"
+  },
+  "historikk": {
+    "url": "https://resultater.norad.no/detaljert-data",
+    "hentet": "2026-12-01",
+    "aar": [
+      2021,
+      2022,
+      2023,
+      2024
+    ]
   }
 }

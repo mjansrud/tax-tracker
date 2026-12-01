@@ -19,11 +19,12 @@ export interface Bistand {
   kapitler: Record<string, { navn: string; poster: Record<string, string> }>;
   partnere: { navn: string; gruppe: string }[];
   avtaler: Avtale[];
-  beskrivelse: Record<string, string>;
   detaljer: Record<string, Detalj>;
   ocha: Record<string, Fond>;
   iati: { perPartner: Record<string, Iati[]>; perAvtale: Record<string, Iati[]> };
   norfund: Norfund | null;
+  strenger: string[];
+  historikk: { aar: number[]; rader: number[][] } | null;
   signaler: Sig[];
 }
 
@@ -38,11 +39,22 @@ export interface Ctx {
 }
 
 let B: Bistand | null = null;
+let tekster: Promise<Record<string, string>> | null = null;
+const beskrivelser = () => (tekster ??= fetch(new URL('data/bistand-tekst.json', document.baseURI)).then((r) => (r.ok ? r.json() : {})).catch(() => ({})) as Promise<Record<string, string>>);
 let laster: Promise<Bistand> | null = null;
 export function load(): Promise<Bistand> {
   if (B) return Promise.resolve(B);
   laster ??= fetch(new URL('data/bistand.json', document.baseURI)).then((r) => { if (!r.ok) throw new Error('Fikk ikke lastet bistandsdata'); return r.json(); })
-    .then((d: Bistand) => (B = d));
+    .then((d: any) => {
+      // Avtalene er lagret som rader med en strengtabell for å holde filen liten.
+      const st: string[] = d.strenger;
+      d.avtaler = d.avtaler.map((r: any[]) => ({ nr: r[0], tittel: r[1], p: r[2], g: r[3], kap: r[4], post: r[5], kr: r[6],
+        land: r[7].map(([l, k]: [number, number]) => [st[l], k]), region: st[r[8]], omrade: st[r[9]], sektor: st[r[10]], type: st[r[11]], forvalter: st[r[12]] }));
+      const k: Record<string, string> = d.kobling ?? {}, rå = d.detaljer;
+      d.detaljer = {};
+      for (const a of d.avtaler) { const base = k[a.nr] ?? a.nr; if (rå[base]) d.detaljer[a.nr] = { ...rå[base], ramme: base !== a.nr ? base : undefined }; }
+      return (B = d as Bistand);
+    });
   return laster;
 }
 
@@ -223,6 +235,29 @@ function budsjettLenke(b: Bistand, s: State, ctx: Ctx) {
   return `<p class="sub">Budsjettet for ${b.meta.aar + 1}: <a href="#n-${esc(id)}">${esc(n.navn)}, ${fmtKr(ctx.value(id))}</a>.</p>`;
 }
 
+/** Utbetalt per år for samme utvalg (Norads tall for tidligere år). Ikke for filtre som tidligere år mangler. */
+function utvikling(b: Bistand, s: State, total: number) {
+  const h = b.historikk;
+  if (!h || s.a || s.gj || s.ty || s.ledd || s.neg || s.over) return '';
+  const st = b.strenger;
+  const sum = h.aar.map(() => 0);
+  for (const r of h.rader) {
+    if (s.k && r[1] !== s.k) continue;
+    if (s.po != null && r[2] !== s.po) continue;
+    if (s.p && slug(st[r[3]]) !== s.p) continue;
+    if (s.gr && slug(st[r[4]]) !== s.gr) continue;
+    if (s.l && slug(st[r[5]]) !== s.l) continue;
+    if (s.om && slug(st[r[6]]) !== s.om) continue;
+    sum[r[0]] += r[7];
+  }
+  const aar = [...h.aar, b.meta.aar], v = [...sum, total];
+  const max = Math.max(1, ...v.map(Math.abs));
+  const forrige = v[v.length - 2];
+  const endring = forrige > 0 ? total / forrige - 1 : null;
+  return `<h3>Utvikling</h3><div class="hist">${aar.map((y, i) => `<div><i style="height:${Math.max(2, (Math.max(0, v[i]) / max) * 54)}px"></i><span>${fmtKr(v[i])}</span><b>${y}</b></div>`).join('')}</div>
+    <p class="sub">Utbetalt per år, i løpende kroner.${endring !== null ? ` ${endring >= 0 ? 'Økt' : 'Redusert'} med ${pct(Math.abs(endring))} fra ${b.meta.aar - 1}.` : ''}${s.k ? ' Kapitler og poster blir noen ganger omorganisert, så et hopp kan skyldes at pengene er flyttet.' : ''}</p>`;
+}
+
 function panelOversikt(b: Bistand, s: State, as: Avtale[], d: Dim, gs: Grp[], total: number, ctx: Ctx) {
   const t = tittelFor(b, s);
   const np = new Set(as.map((a) => a.p)).size;
@@ -236,6 +271,7 @@ function panelOversikt(b: Bistand, s: State, as: Avtale[], d: Dim, gs: Grp[], to
     <p class="sub">${t.length ? `${pct(total / b.meta.total)} av norsk bistand i ${b.meta.aar}. ` : ''}${as.length.toLocaleString('nb-NO')} ${as.length === 1 ? 'avtale' : 'avtaler'}${np > 1 ? ` med ${np.toLocaleString('nb-NO')} partnere` : ''}.</p>
     ${!t.length ? `<p>Dette er alle utbetalinger av norsk bistand i ${b.meta.aar}, avtale for avtale, slik Norad publiserer dem. Klikk deg ned fra budsjettkapittel og post til organisasjonen som fikk pengene, landet og selve avtalen. Der det finnes offentlige data om neste ledd, viser vi hvem som fikk pengene videre.</p>` : ''}
     ${budsjettLenke(b, s, ctx)}
+    ${utvikling(b, s, total)}
     ${s.k ? (() => { const h = ctx.signaler(s.po != null ? `post-${s.k}-${s.po}` : `kap-${s.k}`); return h ? `<h3>Signaler</h3>${h}` : ''; })() : ''}
     ${partner ? partnerInfo(b, partner, as, s) : ''}
     <h3>Del opp etter</h3><div class="chips bchips">${chips}</div>
@@ -357,7 +393,7 @@ function avtalePanel(b: Bistand, a: Avtale[], s: State, ctx: Ctx) {
   ctx.panel.innerHTML = `<p class="type">Avtale ${esc(x.nr)}${d.type ? ` · ${esc(d.type)}` : ''}</p>
     <h2>${esc(x.tittel)}</h2>
     <p class="amount">${fmtKr(tot)}</p><p class="sub">Utbetalt i ${b.meta.aar}${x.land.length ? ` · ${x.land.map(([l]) => esc(l)).slice(0, 4).join(', ')}${x.land.length > 4 ? ` og ${x.land.length - 4} til` : ''}` : ''}</p>
-    ${b.beskrivelse[x.nr] ? `<p>${esc(b.beskrivelse[x.nr])}</p>` : ''}
+    <p id="bbeskr" class="sub">Laster beskrivelse …</p>
     <h3>Hvem får pengene?</h3><ol class="chain">${ledd.join('')}</ol>
     ${fondHtml}
     ${!fond && iati.length ? iatiListe(b, iati, iati[0].rapportor) : ''}
@@ -376,6 +412,7 @@ function avtalePanel(b: Bistand, a: Avtale[], s: State, ctx: Ctx) {
     ${x.land.length > 1 ? `<h3>Land</h3><ul class="lst">${x.land.map(([l, k]) => `<li><a href="#${esc(hash({ l: slug(l) }))}" style="flex:1;padding:9px 0">${esc(l)}</a><span>${fmtKr(k)}</span></li>`).join('')}</ul>` : ''}
     <p class="src">Se avtalen hos Norad: <a href="${esc(nrUrl)}" rel="noopener">${esc(d.ramme ?? x.nr)}</a></p>
     ${kilder(b, ['norad', 'avtaler'])}`;
+  beskrivelser().then((t) => { const el = ctx.panel.querySelector('#bbeskr'); if (!el) return; if (t[x.nr]) { el.textContent = t[x.nr]; el.className = ''; } else el.remove(); });
   void s;
 }
 

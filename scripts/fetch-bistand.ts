@@ -177,6 +177,26 @@ if (skal('iati')) {
   meta.iati = { url: 'https://d-portal.org/', hentet: idag };
 }
 
+// ---------- 1c. Tidligere år: utbetalinger per kapittel, post, partner og land (for utvikling over tid) ----------
+if (skal('historikk')) {
+  const ut: Record<string, (string | number)[][]> = {};
+  for (let y = aar - 4; y < aar; y++) {
+    const url = `${API}/microdata?from_year=${y}&to_year=${y}&main_region_code=&country_iso_code=&agreement_partner_group_sid=&target_area_code=&chapter_code=&format=csv&language=no`;
+    const buf = Buffer.from(await (await get(url)).arrayBuffer());
+    const rows = objects(parseCsv((buf[1] === 0 ? buf.toString('utf16le') : buf.toString('utf8')).replace(/^\uFEFF/, '')));
+    const agg = new Map<string, (string | number)[]>();
+    for (const r of rows) {
+      const k = [r.budget_post_chapter, r.budget_post_post, r.agreement_partner, r.group_of_agreement_partner, r.recipient_country, r.target_area].join('|');
+      const e = agg.get(k) ?? [r.budget_post_chapter, r.budget_post_post, r.agreement_partner, r.group_of_agreement_partner, r.recipient_country, r.target_area, 0];
+      (e[6] as number) += Number(r.disbursements_1000_nok || 0); agg.set(k, e);
+    }
+    ut[y] = [...agg.values()].map((e) => [...e.slice(0, 6), Math.round((e[6] as number) * 1000)]);
+    console.log(`Norad ${y}: ${rows.length} rader, ${(rows.reduce((t, r) => t + Number(r.disbursements_1000_nok || 0), 0) / 1e6).toFixed(2)} mrd kr`);
+  }
+  writeFileSync(join(DIR, 'historikk.json'), JSON.stringify({ felt: ['kapittel', 'post', 'partner', 'gruppe', 'land', 'omrade', 'kr'], aar: ut }));
+  meta.historikk = { url: 'https://resultater.norad.no/detaljert-data', hentet: idag, aar: Object.keys(ut).map(Number) };
+}
+
 // ---------- 5. Norfund: investeringsoversikten (statens kapital videre til selskaper og fond) ----------
 if (skal('norfund')) {
   const side = 'https://www.norfund.no/investment-overview/';

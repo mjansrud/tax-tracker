@@ -10,16 +10,19 @@ Bistandsdelen (`#b`) lar deg følge norsk bistand fra budsjettkapittel og post, 
 | Avtaledetaljer | Norads avtale-API (samme portal) | Avtaletype, periode, avtalt beløp, utbetalt og planlagt per år |
 | FNs humanitære landfond | UN OCHA Country-Based Pooled Funds ([cbpf.data.unocha.org](https://cbpf.data.unocha.org/)) | Norges innbetaling per fond, fondets tildelinger per organisasjon, fondets egne driftskostnader |
 | Neste ledd hos FN og Verdensbanken | IATI-data via [d-portal.org](https://d-portal.org/) | Aktiviteter der Norge står som giver, med gjennomførende organisasjoner og mottakerland |
+| Tidligere år | Samme Norad-uttrekk for de fire foregående årene, summert per kapittel, post, partner, land og formål | Utvikling over tid for hvert utvalg |
+| Norfund | [Investment overview](https://www.norfund.no/investment-overview/) (regneark) | Nye investeringer siste år og hele porteføljen, med land og sektor |
 | Signaler | Riksrevisjonen (Dokument 3:4 og 3:12 (2025–2026)) | Se `data/seed/bistand/signaler.json` |
 
 `npm run data:fetch` kjører `scripts/fetch-bistand.ts`, som lagrer alt i `data/seed/bistand/`. Enkeltdeler kan hentes med f.eks. `node scripts/fetch-bistand.ts ocha iati`. Avtaledetaljene tar om lag 20 minutter, fordi Norads API svarer på én avtale om gangen.
 
-`npm run data:build` kjører `scripts/build-bistand.ts`, som skriver `public/data/bistand.json`. Filen lastes først når noen åpner en bistandsside.
+`npm run data:build` kjører `scripts/build-bistand.ts`, som skriver `public/data/bistand.json` (om lag 0,4 MB komprimert) og `public/data/bistand-tekst.json` med avtalebeskrivelsene. Filene lastes først når noen åpner en bistandsside eller begynner å søke. Avtalene lagres som rader med en strengtabell, og avtaledetaljer én gang per rammeavtale.
 
 ## Kontroller
 
 - Summen av alle avtalelinjer må stemme med Norads publiserte totaltall (58,9 mrd kr for 2025, *Key aid figures 2025*) innenfor 0,05 mrd. Ellers stopper bygget. Legg inn nytt år i `KONTROLL` i `build-bistand.ts` når Norad publiserer nøkkeltallene.
 - Avtalene etter sammenslåing må summere til samme beløp som radene.
+- 2024 kontrolleres mot samme kilde (58,9 mrd er 3,2 mrd mer enn 2024, altså 55,7 mrd). Tidligere år har ingen kontrollsum ennå.
 - Et OCHA-fond kobles bare til en Norad-avtale når Norges innbetaling ifølge OCHA og utbetalingen ifølge Norad stemmer innenfor 1 %. Alle 16 fond i 2025 stemmer. Regionale fond (Vest- og Sentral-Afrika) kobles samlet, fordi Norad har én regional avtale for flere landfond.
 
 ## Hvorfor bistand ikke ligger i flyten for 2026

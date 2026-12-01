@@ -6,3 +6,4 @@ public/data/graph.json
 innhenter/.cache/
 __pycache__/
 public/data/bistand.json
+public/data/bistand-tekst.json
