@@ -398,5 +398,93 @@
  "storenorske-2025-ad": {
   "status": "funnet_i_kilde",
   "kjort": "2026-12-01"
+ },
+ "oslo-hafslund-2024": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "oslo-hafslund-2023": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "oslo-opf-2024": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "oslo-opf-2023": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "oslo-fjellinjen-2024": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "oslo-haveiendom-2024": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "oslo-obr-2024": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "oslo-filmfond-2024": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "oslo-konserthus-2024": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "oslo-nyeteater-2024": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "oslo-opt-2024": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "oslo-spir-2024": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "oslo-ruter-2024": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "lyse-2025-ks1": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "lyse-2025-ks2": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "eidsiva-2025-ks": {
+  "status": "funnet_men_spredt",
+  "kjort": "2026-12-01"
+ },
+ "eidsiva-2024-ks": {
+  "status": "funnet_men_spredt",
+  "kjort": "2026-12-01"
+ },
+ "hso-2023-ad": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "hso-2022-ad": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "hb-2023-ad": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "hb-2022-ad": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "hmr-2022-ad": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
  }
 }
