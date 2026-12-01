@@ -130,8 +130,9 @@ def raadata(fil: str, aar: int):
     rader = les_xlsx(fil)
     h = next(i for i, r in enumerate(rader[:12]) if 'Artskonto' in r and 'Orgnr' in r)
     kol = [str(x or '').strip() for x in rader[h]]
-    c = {n: kol.index(n) for n in ('Kap', 'Post', 'Artskonto', 'Artskontotekst', 'Orgnr', 'Orgnavn', 'Regnskap HIÅ')}
+    c = {n: kol.index(n) for n in ('Kap', 'Post', 'Artskonto', 'Artskontotekst', 'Orgnr', 'Orgnavn', 'Regnskap HIÅ', 'Fagdepartement')}
     agg: dict = {}
+    hoved: dict = {}
     for r in rader[h + 1:]:
         r = r + [None] * (len(kol) - len(r))
         org = r[c['Orgnr']]
@@ -145,7 +146,15 @@ def raadata(fil: str, aar: int):
         k = (org, art, drift)
         x = agg.setdefault(k, [str(r[c['Orgnavn']] or '').strip(), str(r[c['Artskontotekst']] or '').strip(), 0.0])
         x[2] += tall(r[c['Regnskap HIÅ']] or 0)
+        if post < 30:
+            hk = (int(tall(r[c['Kap']])), str(r[c['Fagdepartement']] or '').strip())
+            h = hoved.setdefault(org, {})
+            h[hk] = h.get(hk, 0.0) + abs(tall(r[c['Regnskap HIÅ']] or 0))
+    VIRK[aar] = {o: max(h.items(), key=lambda kv: kv[1])[0] for o, h in hoved.items()}
     return [[aar, o, v[0].replace(';', ','), a, v[1].replace(';', ','), d, round(v[2])] for (o, a, d), v in sorted(agg.items())]
+
+
+VIRK: dict = {}
 
 
 def skriv(navn: str, hode: list, rader: list):
@@ -172,6 +181,9 @@ def main():
                 round(c['lonnsoppgjor']), round(c['endringer']), c['antall_endringer'], round(c['overfores']),
                 round(c['sum'] or 0)] for c in hi])
         ra = raadata(last_ned(l['raadata'], f'raadata-{aar}.xlsx'), aar)
+        navn = {r[1]: r[2] for r in ra}
+        skriv(f'dfo-virksomheter-{aar}.csv', ['aar', 'orgnr', 'virksomhet', 'hovedkapittel', 'fagdepartement'],
+              [[aar, o, navn.get(o, ''), k, d.replace(';', ',')] for o, (k, d) in sorted(VIRK[aar].items())])
         skriv(f'dfo-artskonto-{aar}.csv', ['aar', 'orgnr', 'virksomhet', 'artskonto', 'artskontotekst', 'postgruppe', 'kroner'], ra)
         meta[str(aar)] = {**l, 'hentet': date.today().isoformat(), 'poster': len(u), 'historikkposter': len(hi), 'artskontorader': len(ra)}
         print(f'{aar}: {len(u)} poster, {len(hi)} historikkposter, {len(ra)} artskontorader')

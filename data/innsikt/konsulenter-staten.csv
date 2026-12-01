@@ -161,16 +161,16 @@ orgnr;virksomhet;med_alle_ar;konsulent_2021_kr;konsulent_2022_kr;konsulent_2023_
 971527072;Generaladvokatembetet;False;100924;398541;122733;194808;0;5236271;5531476;6696157;3421278;0;-100.0;-119701;
 974760967;Statens pensjonskasse forsikring;False;9950150;7296933;9344822;9349263;0;0;0;0;0;0;-100.0;-11801341;
 820327462;Senter mot marin forsøpling;False;0;3219318;5012156;0;0;0;10600331;12616665;0;0;;0;
-921455143;Skatteetaten innkrevingsregnskapet for oppdrag og særavgifter;True;0;0;0;0;0;0;0;0;0;0;;0;
-921455313;Skatteetaten inntektsregnskapet for skatt og folketrygd;True;0;0;0;0;0;0;0;0;0;0;;0;
-921455267;Skatteetaten merverdiavgiftsregnskapet;True;0;0;0;0;0;0;0;0;0;0;;0;
 980977269;Statens direkte økonomiske engasjement SDØE;True;0;0;0;0;0;0;0;0;0;0;;0;
-921455437;Skatteetaten petroleumsskatteregnskapet;True;0;0;0;0;0;0;0;0;0;0;;0;
-998639492;Eksportfinansiering Norge lån;True;0;0;0;0;0;0;0;0;0;0;;0;
-040;Kasseforsterkning;True;0;0;0;0;0;0;0;0;0;0;;0;
-921455054;Skatteetaten innkrevingsregnskapet for bidrag og tilbakebetaling;True;0;0;0;0;0;0;0;0;0;0;;0;
+921455267;Skatteetaten merverdiavgiftsregnskapet;True;0;0;0;0;0;0;0;0;0;0;;0;
 974625652;FIN statsgjeldsforvaltning;True;0;0;0;0;0;0;0;0;0;0;;0;
-011;Manuelle bilag;True;0;0;0;0;0;0;0;0;0;0;;0;
-991753486;Svalbards miljøvernfond;True;0;0;0;0;0;0;0;0;0;0;;0;
 986399445;Innovasjon Norge;True;0;0;0;0;0;0;0;0;0;0;;0;
 918929673;Sivil klareringsmyndighet;True;0;0;0;0;0;24771707;28650771;34625350;38402977;44195896;;0;0.0
+998639492;Eksportfinansiering Norge lån;True;0;0;0;0;0;0;0;0;0;0;;0;
+011;Manuelle bilag;True;0;0;0;0;0;0;0;0;0;0;;0;
+921455437;Skatteetaten petroleumsskatteregnskapet;True;0;0;0;0;0;0;0;0;0;0;;0;
+991753486;Svalbards miljøvernfond;True;0;0;0;0;0;0;0;0;0;0;;0;
+921455054;Skatteetaten innkrevingsregnskapet for bidrag og tilbakebetaling;True;0;0;0;0;0;0;0;0;0;0;;0;
+921455313;Skatteetaten inntektsregnskapet for skatt og folketrygd;True;0;0;0;0;0;0;0;0;0;0;;0;
+921455143;Skatteetaten innkrevingsregnskapet for oppdrag og særavgifter;True;0;0;0;0;0;0;0;0;0;0;;0;
+040;Kasseforsterkning;True;0;0;0;0;0;0;0;0;0;0;;0;

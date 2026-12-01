@@ -1,0 +1,182 @@
+{
+ "id": "staten-vokser",
+ "tema": "Statens drift",
+ "tittel": "Lønnskostnadene i staten har vokst 9 % mer enn lønnsveksten siden 2021, og 55 % av økningen er i forsvarssektoren",
+ "tall": {
+  "verdi": 9.4,
+  "enhet": "%",
+  "tekst": "9 % vekst i lønnsvolum 2021–2025, 8,8 mrd. kr i 2025-kroner"
+ },
+ "ingress": "De 149 statlige virksomhetene som fører regnskap direkte mot statsbudsjettet, betalte 102,6 mrd. kr i lønn i 2025, mot 77,1 mrd. kr i 2021. Den gjennomsnittlige årslønnen i Norge steg 22 % i samme periode. Resten, 8,8 mrd. kr eller 9 %, er vekst i antall årsverk, stillingsnivå eller overtid. Forsvarsdepartementets område står for 4,9 mrd. kr av dette, 55 %. Forsvaret alene økte lønnskostnadene fra 12,2 mrd. kr til 19,1 mrd. kr.",
+ "hvorfor_viktig": "Lønn er den største driftsutgiften i staten. Når veksten er konsentrert, viser det hvor prioriteringene faktisk har slått inn, og hvor det er bygget opp varige kostnader som må finansieres i årene framover.",
+ "metode": "Lønnskostnader er summen av artskontoene 500–516 (lønn og overtid for faste og midlertidige) per organisasjonsnummer i DFØ sine rådata for bevilgningsregnskapet, alle poster. Arbeidsgiveravgift og pensjon er ikke med. Vi bruker bare virksomheter som har lønnskostnader alle fem årene, og deler veksten på SSBs indeks for gjennomsnittlig årslønn for alle lønnstakere (tabell 09786, +22 % 2021–2025). Departementsområdet er fagdepartementet for kapitlet der virksomheten har mest driftsutgifter. Forsvarets lønn føres under organisasjonsnummeret til Forsvarets regnskapsadministrasjon (kap. 1720 Forsvaret).",
+ "tabell": [
+  {
+   "Departementsområde": "Forsvarsdepartementet",
+   "Økning ut over lønnsvekst (2025-kr)": "4,9 mrd. kr",
+   "Andel av økningen": "55 %"
+  },
+  {
+   "Departementsområde": "Justis- og beredskapsdepartementet",
+   "Økning ut over lønnsvekst (2025-kr)": "1,7 mrd. kr",
+   "Andel av økningen": "19 %"
+  },
+  {
+   "Departementsområde": "Barne- og familiedepartementet",
+   "Økning ut over lønnsvekst (2025-kr)": "398 mill. kr",
+   "Andel av økningen": "4 %"
+  },
+  {
+   "Departementsområde": "Nærings- og fiskeridepartementet",
+   "Økning ut over lønnsvekst (2025-kr)": "339 mill. kr",
+   "Andel av økningen": "4 %"
+  },
+  {
+   "Departementsområde": "Finansdepartementet",
+   "Økning ut over lønnsvekst (2025-kr)": "304 mill. kr",
+   "Andel av økningen": "3 %"
+  },
+  {
+   "Departementsområde": "Helse- og omsorgsdepartementet",
+   "Økning ut over lønnsvekst (2025-kr)": "279 mill. kr",
+   "Andel av økningen": "3 %"
+  }
+ ],
+ "tabell_tittel": "Hvor veksten kom (departementsområde)",
+ "tabell_under": [
+  {
+   "Virksomhet": "Forsvaret (ført under Forsvarets regnskapsadministrasjon)",
+   "Lønn 2021": "12,2 mrd. kr",
+   "Lønn 2025": "19,1 mrd. kr",
+   "Vekst ut over lønnsvekst": "30 %"
+  },
+  {
+   "Virksomhet": "Politi- og lensmannsetaten",
+   "Lønn 2021": "12,6 mrd. kr",
+   "Lønn 2025": "16,4 mrd. kr",
+   "Vekst ut over lønnsvekst": "7 %"
+  },
+  {
+   "Virksomhet": "Forsvarsbygg",
+   "Lønn 2021": "1,0 mrd. kr",
+   "Lønn 2025": "1,8 mrd. kr",
+   "Vekst ut over lønnsvekst": "43 %"
+  },
+  {
+   "Virksomhet": "Barne-, ungdoms- og familiedirektoratet",
+   "Lønn 2021": "2,9 mrd. kr",
+   "Lønn 2025": "3,9 mrd. kr",
+   "Vekst ut over lønnsvekst": "11 %"
+  },
+  {
+   "Virksomhet": "Statens vegvesen",
+   "Lønn 2021": "3,4 mrd. kr",
+   "Lønn 2025": "4,4 mrd. kr",
+   "Vekst ut over lønnsvekst": "7 %"
+  },
+  {
+   "Virksomhet": "Forsvarsmateriell",
+   "Lønn 2021": "1,0 mrd. kr",
+   "Lønn 2025": "1,5 mrd. kr",
+   "Vekst ut over lønnsvekst": "20 %"
+  },
+  {
+   "Virksomhet": "Politiets sikkerhetstjeneste",
+   "Lønn 2021": "548 mill. kr",
+   "Lønn 2025": "916 mill. kr",
+   "Vekst ut over lønnsvekst": "38 %"
+  },
+  {
+   "Virksomhet": "Direktoratet for høyere utdanning og kompetanse",
+   "Lønn 2021": "130 mill. kr",
+   "Lønn 2025": "402 mill. kr",
+   "Vekst ut over lønnsvekst": "154 %"
+  }
+ ],
+ "tabell_under_tittel": "Virksomhetene med størst økning",
+ "serie": {
+  "aar": [
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "lonn_kr": [
+   77098465790,
+   81607348089,
+   86506716578,
+   92752497767,
+   102557354785
+  ],
+  "lonnsindeks": [
+   141.0,
+   147.1,
+   154.7,
+   163.4,
+   171.4
+  ]
+ },
+ "kilder": [
+  {
+   "tittel": "DFØ, statsregnskapet desember 2021: Rådata etter artskonto",
+   "url": "https://www.dfo.no/sites/default/files/2022-04/Raadata%20202112%20bevilgningsregnskap.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2021",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DFØ, statsregnskapet desember 2022: Rådata etter artskonto",
+   "url": "https://www.dfo.no/sites/default/files/2023-02/Raadata%20202212%20bevilgningsregnskap.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2022",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DFØ, statsregnskapet desember 2023: Rådata etter artskonto",
+   "url": "https://www.dfo.no/sites/default/files/2024-05/Raadata_desember%202023%20%28bevilgningsregnskap%29.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2023",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DFØ, statsregnskapet desember 2024: Rådata etter artskonto",
+   "url": "https://www.dfo.no/sites/default/files/2025-03/raadata-desember-2024-bevilgningsregnskap.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2024",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DFØ, statsregnskapet desember 2025: Rådata etter artskonto",
+   "url": "https://www.dfo.no/sites/default/files/2026-02/raadata_des_25.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2025",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "SSB tabell 09786: Årslønn, indeks",
+   "url": "https://www.ssb.no/statbank/table/09786",
+   "lisens": "CC BY 4.0"
+  }
+ ],
+ "forbehold": [
+  "Lønnsveksten i staten kan avvike fra gjennomsnittet for alle lønnstakere. Er statens lønnsvekst lavere, er volumveksten større enn vist, og motsatt.",
+  "Universiteter, høyskoler og andre nettobudsjetterte virksomheter er ikke med, heller ikke helseforetakene.",
+  "Omorganiseringer flytter lønn mellom virksomheter. Virksomheter som ble opprettet eller lagt ned i perioden er ikke med (for eksempel Departementenes digitaliseringsorganisasjon fra 2025).",
+  "Lønnskostnader er ikke det samme som antall ansatte. Høyere stillingsnivå og mer overtid gir også økning."
+ ],
+ "legitime_forklaringer": [
+  "Stortinget har vedtatt en kraftig opptrapping av forsvaret etter 2022, med flere vernepliktige og ansatte.",
+  "Nye oppgaver og regelverk (for eksempel sanksjoner, beredskap og digital sikkerhet) krever flere ansatte.",
+  "Innhenting av ansatte som tidligere ble leid inn som konsulenter, gir høyere lønn, men lavere konsulentkjøp."
+ ],
+ "vinkler_for_presse": [
+  "Hvor mange flere årsverk har Forsvaret fått, og hvor stor del er vernepliktige?",
+  "Hvilke sivile virksomheter vokser raskest, og hva er begrunnelsen i tildelingsbrevene?",
+  "Se veksten i sammenheng med regjeringens mål om avbyråkratisering og effektivisering."
+ ],
+ "etterprov": "CSV-en har lønn per virksomhet og år. Kontroller i DFØ sin rådatafil ved å filtrere på organisasjonsnummer og artskonto 500–516. Lønnsindeksen finnes i data/innsikt/grunnlag/ssb-lonn.csv.",
+ "skript": "analyse/lonnsvekst.py",
+ "csv": "data/innsikt/staten-vokser.csv",
+ "generert": "2026-12-01"
+}

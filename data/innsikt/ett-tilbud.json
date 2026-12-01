@@ -162,6 +162,7 @@
    "Andel": "24 %"
   }
  ],
+ "tabell_marked_tittel": "Markeder med høyest andel (minst 50 delkontrakter)",
  "kilder": [
   {
    "tittel": "TED (Tenders Electronic Daily), Search API v3: norske tildelingskunngjøringer",

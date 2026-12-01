@@ -22,6 +22,7 @@ Stabile adresser på nettsiden: `data/innsikt/index.json`, `data/innsikt/<id>.js
 - [5 budsjettkapitler brukte minst 10 % mindre enn Stortinget vedtok, fem år på rad](#brukt-mindre-enn-vedtatt)
 - [Nesten hver femte offentlige kontrakt over EØS-terskelen fikk bare ett tilbud](#ett-tilbud)
 - [Offentlige oppdragsgivere varslet 860 kjøp uten konkurranse over EØS-terskelen i 2024–2025](#uten-konkurranse)
+- [Lønnskostnadene i staten har vokst 9 % mer enn lønnsveksten siden 2021, og 55 % av økningen er i forsvarssektoren](#staten-vokser)
 - [Statens konsulentkjøp har falt 5 % i faste kroner siden 2021, mens Forsvarsmateriell har mer enn tredoblet sine](#konsulenter-staten)
 
 <a id="overslag-samme-retning"></a>
@@ -171,6 +172,8 @@ I 2024 og 2025 ble 5795 delkontrakter over EØS-terskelverdiene tildelt etter ko
 | Lillestrøm Kommune | 75 | 23 | 31 % |
 | Departementenes sikkerhets- og serviceorganisasjon | 33 | 9 | 27 % |
 
+**Markeder med høyest andel (minst 50 delkontrakter)**
+
 | Marked (CPV) | Delkontrakter | Med ett tilbud | Andel |
 |---|---|---|---|
 | Laboratorie- og måleutstyr (38) | 136 | 45 | 33 % |
@@ -275,6 +278,70 @@ Når en offentlig oppdragsgiver vil kjøpe noe over EØS-terskelen uten konkurra
 - [Enhetsregisteret (Brønnøysundregistrene): organisasjonsform og sektor for oppdragsgiverne](https://data.brreg.no/enhetsregisteret/api/docs/index.html)
 
 Data: [`data/innsikt/uten-konkurranse.csv`](../data/innsikt/uten-konkurranse.csv) · Skript: [`analyse/konkurranse.py`](../analyse/konkurranse.py) · Generert 2026-12-01
+
+<a id="staten-vokser"></a>
+### Lønnskostnadene i staten har vokst 9 % mer enn lønnsveksten siden 2021, og 55 % av økningen er i forsvarssektoren
+
+**9 % vekst i lønnsvolum 2021–2025, 8,8 mrd. kr i 2025-kroner**
+
+De 149 statlige virksomhetene som fører regnskap direkte mot statsbudsjettet, betalte 102,6 mrd. kr i lønn i 2025, mot 77,1 mrd. kr i 2021. Den gjennomsnittlige årslønnen i Norge steg 22 % i samme periode. Resten, 8,8 mrd. kr eller 9 %, er vekst i antall årsverk, stillingsnivå eller overtid. Forsvarsdepartementets område står for 4,9 mrd. kr av dette, 55 %. Forsvaret alene økte lønnskostnadene fra 12,2 mrd. kr til 19,1 mrd. kr.
+
+*Hvorfor det betyr noe:* Lønn er den største driftsutgiften i staten. Når veksten er konsentrert, viser det hvor prioriteringene faktisk har slått inn, og hvor det er bygget opp varige kostnader som må finansieres i årene framover.
+
+**Hvor veksten kom (departementsområde)**
+
+| Departementsområde | Økning ut over lønnsvekst (2025-kr) | Andel av økningen |
+|---|---|---|
+| Forsvarsdepartementet | 4,9 mrd. kr | 55 % |
+| Justis- og beredskapsdepartementet | 1,7 mrd. kr | 19 % |
+| Barne- og familiedepartementet | 398 mill. kr | 4 % |
+| Nærings- og fiskeridepartementet | 339 mill. kr | 4 % |
+| Finansdepartementet | 304 mill. kr | 3 % |
+| Helse- og omsorgsdepartementet | 279 mill. kr | 3 % |
+
+**Virksomhetene med størst økning**
+
+| Virksomhet | Lønn 2021 | Lønn 2025 | Vekst ut over lønnsvekst |
+|---|---|---|---|
+| Forsvaret (ført under Forsvarets regnskapsadministrasjon) | 12,2 mrd. kr | 19,1 mrd. kr | 30 % |
+| Politi- og lensmannsetaten | 12,6 mrd. kr | 16,4 mrd. kr | 7 % |
+| Forsvarsbygg | 1,0 mrd. kr | 1,8 mrd. kr | 43 % |
+| Barne-, ungdoms- og familiedirektoratet | 2,9 mrd. kr | 3,9 mrd. kr | 11 % |
+| Statens vegvesen | 3,4 mrd. kr | 4,4 mrd. kr | 7 % |
+| Forsvarsmateriell | 1,0 mrd. kr | 1,5 mrd. kr | 20 % |
+| Politiets sikkerhetstjeneste | 548 mill. kr | 916 mill. kr | 38 % |
+| Direktoratet for høyere utdanning og kompetanse | 130 mill. kr | 402 mill. kr | 154 % |
+
+**Metode.** Lønnskostnader er summen av artskontoene 500–516 (lønn og overtid for faste og midlertidige) per organisasjonsnummer i DFØ sine rådata for bevilgningsregnskapet, alle poster. Arbeidsgiveravgift og pensjon er ikke med. Vi bruker bare virksomheter som har lønnskostnader alle fem årene, og deler veksten på SSBs indeks for gjennomsnittlig årslønn for alle lønnstakere (tabell 09786, +22 % 2021–2025). Departementsområdet er fagdepartementet for kapitlet der virksomheten har mest driftsutgifter. Forsvarets lønn føres under organisasjonsnummeret til Forsvarets regnskapsadministrasjon (kap. 1720 Forsvaret).
+
+**Forbehold.**
+
+- Lønnsveksten i staten kan avvike fra gjennomsnittet for alle lønnstakere. Er statens lønnsvekst lavere, er volumveksten større enn vist, og motsatt.
+- Universiteter, høyskoler og andre nettobudsjetterte virksomheter er ikke med, heller ikke helseforetakene.
+- Omorganiseringer flytter lønn mellom virksomheter. Virksomheter som ble opprettet eller lagt ned i perioden er ikke med (for eksempel Departementenes digitaliseringsorganisasjon fra 2025).
+- Lønnskostnader er ikke det samme som antall ansatte. Høyere stillingsnivå og mer overtid gir også økning.
+
+**Mulige legitime forklaringer.**
+
+- Stortinget har vedtatt en kraftig opptrapping av forsvaret etter 2022, med flere vernepliktige og ansatte.
+- Nye oppgaver og regelverk (for eksempel sanksjoner, beredskap og digital sikkerhet) krever flere ansatte.
+- Innhenting av ansatte som tidligere ble leid inn som konsulenter, gir høyere lønn, men lavere konsulentkjøp.
+
+**Tips til journalister.**
+
+- Hvor mange flere årsverk har Forsvaret fått, og hvor stor del er vernepliktige?
+- Hvilke sivile virksomheter vokser raskest, og hva er begrunnelsen i tildelingsbrevene?
+- Se veksten i sammenheng med regjeringens mål om avbyråkratisering og effektivisering.
+
+**Slik etterprøver du.** CSV-en har lønn per virksomhet og år. Kontroller i DFØ sin rådatafil ved å filtrere på organisasjonsnummer og artskonto 500–516. Lønnsindeksen finnes i data/innsikt/grunnlag/ssb-lonn.csv.
+
+**Kilder.**
+
+- [DFØ, statsregnskapet desember 2021: Rådata etter artskonto](https://www.dfo.no/sites/default/files/2022-04/Raadata%20202112%20bevilgningsregnskap.xlsx)
+- [DFØ, statsregnskapet desember 2022: Rådata etter artskonto](https://www.dfo.no/sites/default/files/2023-02/Raadata%20202212%20bevilgningsregnskap.xlsx)
+- … og 4 filer til fra samme kilde (se JSON)
+
+Data: [`data/innsikt/staten-vokser.csv`](../data/innsikt/staten-vokser.csv) · Skript: [`analyse/lonnsvekst.py`](../analyse/lonnsvekst.py) · Generert 2026-12-01
 
 <a id="konsulenter-staten"></a>
 ### Statens konsulentkjøp har falt 5 % i faste kroner siden 2021, mens Forsvarsmateriell har mer enn tredoblet sine

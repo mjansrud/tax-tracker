@@ -120,7 +120,7 @@ def ett_tilbud(lots, kunngj):
                    "bestemt fra organisasjonsform og sektorkode i Enhetsregisteret. Listen over oppdragsgivere viser bare de med minst 25 delkontrakter."),
         'tabell': tabell, 'tabell_tittel': 'Per sektor',
         'tabell_under': tabell_k, 'tabell_under_tittel': 'Oppdragsgivere med høyest andel (minst 25 delkontrakter)',
-        'tabell_marked': tabell_m,
+        'tabell_marked': tabell_m, 'tabell_marked_tittel': 'Markeder med høyest andel (minst 50 delkontrakter)',
         'kilder': [TED, BRREG],
         'forbehold': [
             "Bare kontrakter over EØS-terskelverdiene kunngjøres i TED. Mindre anskaffelser (bare i Doffin) er ikke med.",

@@ -13,14 +13,14 @@ from pathlib import Path
 
 HER = Path(__file__).resolve().parent
 UT = HER.parent / 'data/innsikt'
-ANALYSER = ['treffsikkerhet.py', 'konsulenter.py', 'konkurranse.py']
+ANALYSER = ['treffsikkerhet.py', 'konsulenter.py', 'konkurranse.py', 'lonnsvekst.py']
 
 sys.path.insert(0, str(HER))
 for a in ANALYSER:
     runpy.run_path(str(HER / a), run_name='__main__')
 
 # Rekkefølgen her er rekkefølgen funnene vises i (viktigst først).
-REKKEFØLGE = ['overslag-samme-retning', 'brukt-mindre-enn-vedtatt', 'ett-tilbud', 'uten-konkurranse', 'konsulenter-staten']
+REKKEFØLGE = ['overslag-samme-retning', 'brukt-mindre-enn-vedtatt', 'ett-tilbud', 'uten-konkurranse', 'staten-vokser', 'konsulenter-staten']
 funn = {p.stem: json.loads(p.read_text()) for p in UT.glob('*.json') if p.stem != 'index'}
 ukjent = sorted(set(funn) - set(REKKEFØLGE))
 if ukjent:
@@ -76,7 +76,7 @@ for i in index['funn']:
     md += [f'<a id="{f["id"]}"></a>', f'### {f["tittel"]}', '', f'**{f["tall"]["tekst"]}**', '', f['ingress'], '']
     if f.get('hvorfor_viktig'):
         md += [f'*Hvorfor det betyr noe:* {f["hvorfor_viktig"]}', '']
-    for nøkkel, tittel in (('tabell', 'tabell_tittel'), ('tabell_under', 'tabell_under_tittel'), ('tabell_marked', None)):
+    for nøkkel, tittel in (('tabell', 'tabell_tittel'), ('tabell_under', 'tabell_under_tittel'), ('tabell_marked', 'tabell_marked_tittel')):
         if f.get(nøkkel):
             if tittel and f.get(tittel):
                 md += [f'**{f[tittel]}**', '']
