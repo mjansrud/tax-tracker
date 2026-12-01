@@ -70,9 +70,9 @@ def main():
     opp = sorted(store, key=lambda r: -r['endring_faste_kr'])[:8]
     ned = sorted(store, key=lambda r: r['endring_faste_kr'])[:5]
     topp = opp[0]
-    andre_tot = {å: sum(andre[o][å] for o in andre) for å in ÅR}
+    andre_tot = {å: sum(andre[o][å] for o in sorted(alle) if o in andre) for å in ÅR}  # samme virksomheter som konsulentveksten
     andre_real = andre_tot[ÅR[-1]] / (andre_tot[ÅR[0]] * fast[ÅR[0]]) - 1
-    andre_drivere = sorted(andre, key=lambda o: (-(andre[o][ÅR[-1]] - andre[o][ÅR[0]] * fast[ÅR[0]]), o))[:3]
+    andre_drivere = sorted((o for o in andre if o in alle), key=lambda o: (-(andre[o][ÅR[-1]] - andre[o][ÅR[0]] * fast[ÅR[0]]), o))[:3]
     ikt_andel = typ['ikt'][ÅR[-1]] / tot[ÅR[-1]]
     tab = lambda r: {'Virksomhet': r['virksomhet'], '2021': nok(r['konsulent_2021_kr']), '2025': nok(r['konsulent_2025_kr']),
                      'Endring i faste kroner': prosent(r['realvekst_pst'] / 100), 'Konsulenter i % av lønn, 2025': prosent((r['konsulent_andel_av_lonn_2025_pst'] or 0) / 100)}
@@ -87,8 +87,8 @@ def main():
                     f"men prisene steg {prosent(fast[ÅR[0]] - 1)}, så i faste kroner er det en endring på {prosent(real)}. Lønnskostnadene i de samme "
                     f"virksomhetene økte {prosent(lonn_vekst)} i samme periode. Bak gjennomsnittet skjuler det seg store forskjeller: "
                     f"{topp['virksomhet']} kjøpte for {nok(topp['konsulent_2025_kr'])} i 2025 mot {nok(topp['konsulent_2021_kr'])} i 2021. "
-                    f"{prosent(ikt_andel)} av alle konsulentkjøp i 2025 var IKT-utvikling. Andre kjøpte tjenester, som ikke regnes som "
-                    f"konsulenter, økte samtidig {prosent(andre_real)} i faste kroner, til {nok(andre_tot[ÅR[-1]])}."),
+                    f"{prosent(ikt_andel)} av alle konsulentkjøp i 2025 var IKT-utvikling. I de samme virksomhetene økte kjøp av andre tjenester, som ikke regnes som "
+                    f"konsulenter, {prosent(andre_real)} i faste kroner, til {nok(andre_tot[ÅR[-1]])}."),
         'hvorfor_viktig': ("Konsulentbruk er et av de mest omtalte effektiviseringsspørsmålene i staten. Totalen alene skjuler at "
                            "noen få virksomheter står for mye av veksten."),
         'metode': ("Summen av artskontoene 670–673 per organisasjonsnummer i DFØ sine rådata for bevilgningsregnskapet, desember "
@@ -106,8 +106,8 @@ def main():
         'forbehold': [
             "Bare virksomheter som fører regnskap direkte mot bevilgningen (bruttobudsjetterte) er med. Universiteter, "
             "høyskoler og andre nettobudsjetterte virksomheter, helseforetak og statlige selskaper er ikke med.",
-            "Hvordan kjøp føres (konsulent eller annen fremmed tjeneste, art 675–679) varierer mellom virksomheter. Kjøp av "
-            f"andre fremmede tjenester økte fra {nok(andre_tot[ÅR[0]])} i 2021 til {nok(andre_tot[ÅR[-1]])} i 2025 "
+            "Hvordan kjøp føres (konsulent eller annen fremmed tjeneste, art 675–679) varierer mellom virksomheter. I de samme "
+            f"virksomhetene økte kjøp av andre fremmede tjenester fra {nok(andre_tot[ÅR[0]])} i 2021 til {nok(andre_tot[ÅR[-1]])} i 2025 "
             f"({prosent(andre_real)} i faste kroner). Mest økte {', '.join(navn[o] for o in andre_drivere[:-1])} og "
             f"{navn[andre_drivere[-1]]}. Dette er i hovedsak tjenester kjøpt inn til selve driften, ikke rådgivning, men det viser "
             "at fallet i konsulentkjøp ikke betyr at staten kjøper mindre tjenester utenfra.",
