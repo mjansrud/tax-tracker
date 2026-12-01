@@ -294,5 +294,25 @@
  "mantena-2025-ad": {
   "status": "funnet_i_kilde",
   "kjort": "2026-12-01"
+ },
+ "fin-2024-ad": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "siva-2025-ad": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "investinor-2025-ad": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "statkraft-2025-ks": {
+  "status": "funnet_men_spredt",
+  "kjort": "2026-12-01"
+ },
+ "norfund-2025-ad": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
  }
 }

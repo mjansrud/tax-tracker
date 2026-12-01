@@ -26,6 +26,8 @@ export interface GNode {
   /** Kommune/fylkeskommune: faktiske tall fra siste KOSTRA-år (kroner) */
   /** Driftsutgifter (post 01–29) per år og utgiftstype, fra DFØ rådata (kroner) */
   arter?: Record<string, Record<string, number>>;
+  /** Helseforetak: regnskap per år (SSB 14022-koder, kroner) og kostnader per tjenesteområde */
+  helse?: { orgnr: string; aar: Record<string, Record<string, number>>; tjenester: Record<string, number> };
   kommune?: { kode: string; ramme: number; skatt: number | null; innbyggere: number | null };
   /** Sant for utlån og sparing i oljefondet, som ikke er forbruk. */
   ikkeForbruk?: boolean;
@@ -75,6 +77,7 @@ export interface Graph {
   kostra: Kostra | null;
   direktorer: Direktorer[];
   virksomheter: Virksomhet[];
+  stotte: Stotte | null;
 }
 
 export interface Leder { org: string; orgnr?: string; sektor?: string; rolle: string; navn: string; aar: number; helaar?: boolean;
@@ -92,3 +95,8 @@ export interface Direktorer { virksomhet: string; omrade?: string; tidspunkt?: s
 
 export interface Virksomhet { orgnr: string; navn: string; node: string | null;
   aar: Record<string, { drift: number; lonn: number; konsulenter: number; ikt: number; vikarer: number }> }
+
+export interface StotteGiver { orgnr: string; navn: string; sum: number; antall: number; antallMottakere: number; instrument: Record<string, number>;
+  mottakere: { orgnr: string; navn: string; sum: number; antall: number; formaal: string | null }[]; resten: { antall: number; sum: number };
+  node: string | null; merknad: string | null; skatt: boolean }
+export interface Stotte { aar: number; kilde: string; tildelinger: number; givere: StotteGiver[] }
