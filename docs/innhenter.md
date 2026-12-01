@@ -29,3 +29,13 @@ Rammer, finansiering og revisjonsfunn ligger i prosjektfilene og legges inn for 
 - For store byggherrer (Statsbygg, Statens vegvesen, Bane NOR, helseforetak) filtreres treff på prosjektord i tittelen. Kontrakter med generiske titler kan derfor bli oversett.
 - Kontrakter under EØS-terskelen og rammeavtaler med avrop vises ikke før Doffin er koblet på.
 - Aksjonærer og utbetalinger per leverandør er ikke åpne data.
+
+## Hvem får pengene: tildelinger per innkjøper
+`innhenter/kjopere.py` henter alle tildelinger i TED fra og med november 2023 (eForms) for de statlige innkjøperne i `data/kjopere/register.json`. Resultatet grupperes per leverandør med organisasjonsnummer. Hver innkjøper er koblet til budsjettkapitlet som finansierer den.
+
+- `data/kjopere/<id>.json`: `leverandorer[]` (sum alene, sum i delte rammeavtaler, antall kontrakter, antall med ett tilbud, antall uten konkurranse), `kontrakter[]`, `signaler[]`, `aktorer`, `kilder`.
+- `data/kjopere/index.json`: oppsummering med de 10 største leverandørene per innkjøper.
+- Beløpene er **tildelt kontraktsverdi** fra kunngjøringen. For rammeavtaler er det ofte maksimal verdi. Det er ikke utbetalinger. Kontrakter under EØS-terskelen (bare i Doffin) er ikke med.
+- Samme tildeling som er kunngjort flere ganger (rettelser) telles én gang. «0 tilbud» behandles som ikke oppgitt.
+
+Kjøring: `python3 -I innhenter/kjopere.py` eller `--kjoper statens-vegvesen`. Test: `python3 -I innhenter/tests/test_kjopere.py`.
