@@ -375,6 +375,30 @@ if (existsSync(join(ROOT, 'data/kjopere/index.json'))) {
   }
 }
 
+// 5i. Jordbruket: produksjons- og avløsertilskudd per foretak (Landbruksdirektoratet), fylke → foretak
+let landbruk: any = null;
+{
+  const f = listJson('data/seed').filter((x) => /landbruk-\d{4}\.json$/.test(x)).sort().pop();
+  if (f && noder['post-1150-74']) {
+    const d = readJson<any>(f);
+    kilder.landbruk = { tittel: d.kilde.tittel, url: d.kilde.url, data: d.kilde.data, type: 'offentlig_primær', hentet: d.hentet,
+      tabell: `Ett beløp per foretak: sum_produksjons_og_avloesertilskudd (${d.antall.toLocaleString('nb-NO')} foretak)`, beregning: 'Summert per fylke (to første sifre i kommunenummeret). Utbetalte søknader har godkjente verdier, søknader under behandling har omsøkte verdier.' };
+    kilder['landbruk-fordeling'] = { tittel: `Beregnet: Direkte tilskudd i ${AAR} fordelt etter foretakenes andel i søknadsår ${d.aar}`, url: d.kilde.url, type: 'beregning',
+      beregning: `Beløp = post 1150.74 i saldert budsjett ${AAR} × foretakets (eller fylkets) andel av produksjons- og avløsertilskuddet i ${d.aar}. Panelet viser de faktiske beløpene fra ${d.aar}. Posten dekker også andre direkte tilskudd enn disse.` };
+    const fy = (k: string) => String(kostra?.fylker?.[k + '00']?.navn ?? (k === '03' ? 'Oslo' : k)).split(' - ')[0].replace(/ fylkeskommune$/, '').replace(/^Oslo kommune$/, 'Oslo');
+    const fylker = Object.entries<any>(d.fylker).filter(([, v]) => v.sum > 0);
+    fordel('post-1150-74', fylker.map(([k, v]) => [`landbruk-${k}`, `Jordbruksforetak i ${fy(k)}`, v.sum, { orgType: 'jordbruk', kort: fy(k) }]), 'jordbruk', 'landbruk-fordeling', 'landbruk');
+    for (const [k, v] of fylker) {
+      const liste: [string, string, number, any][] = v.topp.map((t: any) => [`landbruk-${t.orgnr}`, titleCaseNo(t.navn.toUpperCase()), t.sum, { orgType: 'jordbruksforetak', orgnr: t.orgnr }]);
+      const rest = v.sum - v.topp.reduce((s: number, t: any) => s + t.sum, 0);
+      if (rest > 0) liste.push([`landbruk-${k}-andre`, `Andre foretak i ${fy(k)} (${(v.antall - v.topp.length).toLocaleString('nb-NO')})`, rest, { orgType: 'jordbruksforetak' }]);
+      fordel(`landbruk-${k}`, liste, 'jordbruksforetak', 'landbruk-fordeling', 'landbruk');
+    }
+    landbruk = { aar: d.aar, kilde: 'landbruk', total: d.total, antall: d.antall, median: d.median, p90: d.p90, topp10andel: d.topp10andel, ordninger: d.ordninger,
+      fylker: Object.fromEntries(fylker.map(([k, v]) => [`landbruk-${k}`, { navn: fy(k), sum: v.sum, antall: v.antall, topp: v.topp }])), topp: d.topp.slice(0, 25), kommuner: d.kommuner };
+  }
+}
+
 // 5c. Støtteregisteret: hvem fikk støtte fra Enova, Innovasjon Norge osv. (data/seed/stotte-YYYY.json)
 let stotte: any = null;
 {
@@ -514,7 +538,7 @@ if (feil.length) {
 
 const graph: Graph = {
   meta: { aar: AAR, generert: new Date().toISOString(), budsjett: 'Saldert budsjett 2026', total: ut, forbruk, versjon: '0.2' },
-  kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, direktorer, kostra, virksomheter, stotte, ytelser, kjopere,
+  kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, direktorer, kostra, virksomheter, stotte, ytelser, kjopere, landbruk,
 };
 mkdirSync(join(ROOT, 'public/data'), { recursive: true });
 writeFileSync(join(ROOT, 'public/data/graph.json'), JSON.stringify(graph));

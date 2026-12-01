@@ -120,3 +120,13 @@ test('Innkjøpere: hver innkjøper er koblet til en node og har navngitte levera
   }
   assert.equal(g.kjopere.find((k: any) => k.id === 'statens-vegvesen').node, 'kap-1320');
 });
+
+test('Jordbruk: direkte tilskudd følges til fylke og navngitte foretak, og summen stemmer', () => {
+  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  const sum = (fra: string) => g.flyt.filter((f: any) => f.fra === fra).reduce((s: number, f: any) => s + f.belop, 0);
+  const inn = (til: string) => g.flyt.filter((f: any) => f.til === til).reduce((s: number, f: any) => s + f.belop, 0);
+  assert.equal(sum('post-1150-74'), inn('post-1150-74'));
+  assert.equal(sum('landbruk-34'), inn('landbruk-34'));
+  assert.ok(g.landbruk.antall > 30000);
+  assert.ok(g.flyt.some((f: any) => f.fra === 'landbruk-34' && g.noder[f.til].orgnr));
+});

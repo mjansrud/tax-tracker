@@ -81,6 +81,7 @@ export interface Graph {
   stotte: Stotte | null;
   ytelser?: Ytelser | null;
   kjopere?: Kjoper[];
+  landbruk?: Landbruk | null;
 }
 
 export interface Leder { org: string; orgnr?: string; sektor?: string; rolle: string; navn: string; aar: number; helaar?: boolean;
@@ -108,3 +109,6 @@ export interface Ytelser { aar: number; kilde: string; befolkning: number | null
 export interface Kjoper { id: string; navn: string; node: string | null; kilde: string; fra: string; sum: number; kunngjoringer: number; leverandorer: number; merknad: string | null;
   signaler: { type: string; tekst: string }[];
   topp: { orgnr: string; navn: string; land: string | null; sum: number; antall: number; delt: number; ettTilbud: number; utenKonk: number }[] }
+export interface Foretak { orgnr: string; navn: string; kommune: string; sum: number }
+export interface Landbruk { aar: number; kilde: string; total: number; antall: number; median: number; p90: number; topp10andel: number; ordninger: Record<string, number>;
+  fylker: Record<string, { navn: string; sum: number; antall: number; topp: Foretak[] }>; topp: Foretak[]; kommuner: Record<string, { sum: number; antall: number }> }
