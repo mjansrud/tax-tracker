@@ -110,6 +110,14 @@ class Tester(unittest.TestCase):
         typer = sorted(s["type"] for s in I.lag_signaler(k))
         self.assertEqual(typer, ["direkte_anskaffelse", "konsentrasjon", "kontraktsendring", "lav_konkurranse"])
 
+    def test_delprosjekt_er_ikke_siste_ramme(self):
+        doc = {"prosjekt": {"id": "x", "navn": "X", "rammer": [
+            {"type": "kostnadsramme", "belop_mrd": 10},
+            {"type": "kostnadsramme delstrekning", "belop_mrd": 3, "delprosjekt": True}]}}
+        self.assertEqual(I.oppsummer(doc)["siste_ramme"]["belop_mrd"], 10)
+        doc["prosjekt"]["rammer"].pop(0)
+        self.assertIsNone(I.oppsummer(doc)["siste_ramme"])
+
     def test_roller_uten_fodselsdato(self):
         orig = I.hent_json
         I.hent_json = lambda url, **kw: (200, ROLLER)

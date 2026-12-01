@@ -633,7 +633,8 @@ def kjør_prosjekt(reg, datadir, maks=None):
 
 def oppsummer(doc):
     P = doc["prosjekt"]
-    rammer = [r for r in P.get("rammer", []) if r.get("belop_mrd")]
+    # Rammer for en delstrekning (delprosjekt: true) er ikke rammen for hele prosjektet.
+    rammer = [r for r in P.get("rammer", []) if r.get("belop_mrd") and not r.get("delprosjekt")]
     siste = (next((r for r in rammer if r.get("hoved")), None)
              or next((r for r in reversed(rammer) if "kostnadsramme" in (r.get("type") or "")), None)
              or next((r for r in reversed(rammer) if "styringsramme" in (r.get("type") or "")), None)
