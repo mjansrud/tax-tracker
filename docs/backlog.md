@@ -21,6 +21,11 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 - [ ] Kontroll: varsle når regnskapet avviker kraftig fra bevilgningen (alle kapitler har regnskapskobling i dag).
 
 ## Ferdig
+- [x] Lederlønn mot størrelse: spredningsplott med ansatte (log) mot samlet godtgjørelse, per sektor, delår markert
+- [x] Tilskudd.no: tilskudd til frivillige og ideelle organisasjoner fra 47 poster, ned til organisasjon med org.nr. (momskompensasjon, tros- og livssynssamfunn, partistøtte, rusfeltet m.fl.)
+- [x] Persontog (kap. 1352.70) til Vy, SJ, Go-Ahead og SJ AB etter faktisk vederlag (Jernbanedirektoratets årsrapport)
+- [x] Byvekstavtalene (kap. 1332.66) til de tolv byområdene (Statens vegvesens årsrapport)
+- [x] Lån og avdrag (post 90–99) skilt ut som egen kategori i «Hvor langt kan pengene følges?»
 - [x] Fylkeskommunene: netto driftsutgifter per tjenesteområde mot typisk fylkeskommune (KOSTRA 12163)
 - [x] Momskompensasjon (kap. 1632.61) fordelt på kommunene og fylkeskommunene etter KOSTRA art 729
 - [x] Innsatsstyrt finansiering og momskompensasjon i helse fordelt på RHF-ene (beregnet etter SSB 14022), og videre til helseforetakene
@@ -47,6 +52,8 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 - [x] Prosjekter med TED-kontrakter, antall tilbud og prosedyre.
 
 ## Notater
+- Forsvarsmateriell (kap. 1760.45, 34 mrd.): årsrapporten nevner bare at F-35, missiler, ubåter og maritime helikoptre er 42 % av investeringene, og at 7,5 mrd. gikk til 295 norske leverandører. Ingen fordeling per leverandør, så posten står som ikke fulgt.
+- Årsrapportene fra statlige virksomheter (kudos.dfo.no, eller virksomhetenes egne sider) har ofte tabeller per mottaker i den postvise omtalen. Jernbanedirektoratet og Statens vegvesen er brukt; flere kan følge samme mønster.
 - Integreringstilskudd per kommune (kap. 671.60): IMDi publiserer bare i PDF-rapporter, og SSB har ikke flyktninger per kommune med botid. Utsatt.
 - Pristilskudd i jordbruket (kap. 1150.73): Landbruksdirektoratet har data per jordbruksforetak for 2024 på GitHub, men filnavnet er ukjent og GitHub-sidene er sperret herfra. Industriforetak 2025 finnes (raw.githubusercontent.com/.../pristilskudd/industriforetak2025/dataset.csv).
 - DBH: dbh-data.dataporten-api.no virker uten nøkkel, dbh.hkdir.no/api krever innlogging. Tabelloversikt: /Tabeller/bulk-csv?rptNr=001.

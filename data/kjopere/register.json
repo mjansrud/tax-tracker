@@ -287,6 +287,283 @@
     "departement": "Statsbankene",
     "kapittel": 2410
    }
+  },
+  {
+   "id": "digdir",
+   "navn": "Digitaliseringsdirektoratet",
+   "ted_sok": [
+    "Digitaliseringsdirektoratet"
+   ],
+   "budsjett": {
+    "departement": "Digitaliserings- og forvaltningsdepartementet",
+    "kapittel": 1540
+   }
+  },
+  {
+   "id": "jernbanedirektoratet",
+   "navn": "Jernbanedirektoratet",
+   "ted_sok": [
+    "Jernbanedirektoratet"
+   ],
+   "budsjett": {
+    "departement": "Samferdselsdepartementet",
+    "kapittel": 1352
+   }
+  },
+  {
+   "id": "miljodirektoratet",
+   "navn": "Miljødirektoratet",
+   "ted_sok": [
+    "Miljødirektoratet"
+   ],
+   "budsjett": {
+    "departement": "Klima- og miljødepartementet",
+    "kapittel": 1420
+   }
+  },
+  {
+   "id": "mattilsynet",
+   "navn": "Mattilsynet",
+   "ted_sok": [
+    "Mattilsynet"
+   ],
+   "budsjett": {
+    "departement": "Landbruks- og matdepartementet",
+    "kapittel": 1115
+   }
+  },
+  {
+   "id": "tolletaten",
+   "navn": "Tolletaten",
+   "ted_sok": [
+    "Tolletaten"
+   ],
+   "budsjett": {
+    "departement": "Finansdepartementet",
+    "kapittel": 1610
+   }
+  },
+  {
+   "id": "ssb",
+   "navn": "Statistisk sentralbyrå",
+   "ted_sok": [
+    "Statistisk sentralbyrå"
+   ],
+   "budsjett": {
+    "departement": "Finansdepartementet",
+    "kapittel": 1620
+   }
+  },
+  {
+   "id": "kartverket",
+   "navn": "Statens kartverk",
+   "ted_sok": [
+    "Statens kartverk"
+   ],
+   "budsjett": {
+    "departement": "Kommunal- og distriktsdepartementet",
+    "kapittel": 595
+   }
+  },
+  {
+   "id": "havforskningsinstituttet",
+   "navn": "Havforskningsinstituttet",
+   "ted_sok": [
+    "Havforskningsinstituttet"
+   ],
+   "budsjett": {
+    "departement": "Nærings- og fiskeridepartementet",
+    "kapittel": 923
+   }
+  },
+  {
+   "id": "fiskeridirektoratet",
+   "navn": "Fiskeridirektoratet",
+   "ted_sok": [
+    "Fiskeridirektoratet"
+   ],
+   "budsjett": {
+    "departement": "Nærings- og fiskeridepartementet",
+    "kapittel": 917
+   }
+  },
+  {
+   "id": "arbeidstilsynet",
+   "navn": "Arbeidstilsynet",
+   "ted_sok": [
+    "Arbeidstilsynet"
+   ],
+   "budsjett": {
+    "departement": "Arbeids- og inkluderingsdepartementet",
+    "kapittel": 640
+   }
+  },
+  {
+   "id": "utenriksdepartementet",
+   "navn": "Utenriksdepartementet",
+   "ted_sok": [
+    "Utenriksdepartementet"
+   ],
+   "budsjett": {
+    "departement": "Utenriksdepartementet",
+    "kapittel": 100
+   }
+  },
+  {
+   "id": "spk",
+   "navn": "Statens pensjonskasse",
+   "ted_sok": [
+    "Statens pensjonskasse"
+   ],
+   "budsjett": {
+    "departement": "Statens forvaltningsbedrifter",
+    "kapittel": 2470
+   }
+  },
+  {
+   "id": "helse-sor-ost",
+   "navn": "Helse Sør-Øst RHF",
+   "ted_sok": [
+    "Helse Sør-Øst"
+   ],
+   "budsjett": {
+    "departement": "Helse- og omsorgsdepartementet",
+    "kapittel": 732
+   }
+  },
+  {
+   "id": "helse-vest",
+   "navn": "Helse Vest RHF",
+   "ted_sok": [
+    "Helse Vest RHF"
+   ],
+   "budsjett": {
+    "departement": "Helse- og omsorgsdepartementet",
+    "kapittel": 732
+   }
+  },
+  {
+   "id": "helse-nord",
+   "navn": "Helse Nord RHF",
+   "ted_sok": [
+    "Helse Nord RHF"
+   ],
+   "budsjett": {
+    "departement": "Helse- og omsorgsdepartementet",
+    "kapittel": 732
+   }
+  },
+  {
+   "id": "helse-midt-norge",
+   "navn": "Helse Midt-Norge RHF",
+   "ted_sok": [
+    "Helse Midt-Norge"
+   ],
+   "budsjett": {
+    "departement": "Helse- og omsorgsdepartementet",
+    "kapittel": 732
+   }
+  },
+  {
+   "id": "oslomet",
+   "navn": "OsloMet – storbyuniversitetet",
+   "ted_sok": [
+    "OsloMet"
+   ],
+   "budsjett": {
+    "departement": "Kunnskapsdepartementet",
+    "kapittel": 260
+   }
+  },
+  {
+   "id": "nmbu",
+   "navn": "Norges miljø- og biovitenskapelige universitet",
+   "ted_sok": [
+    "Norges miljø- og biovitenskapelige universitet",
+    "NMBU"
+   ],
+   "budsjett": {
+    "departement": "Kunnskapsdepartementet",
+    "kapittel": 260
+   }
+  },
+  {
+   "id": "nhh",
+   "navn": "Norges Handelshøyskole",
+   "ted_sok": [
+    "Norges Handelshøyskole"
+   ],
+   "budsjett": {
+    "departement": "Kunnskapsdepartementet",
+    "kapittel": 260
+   }
+  },
+  {
+   "id": "uis",
+   "navn": "Universitetet i Stavanger",
+   "ted_sok": [
+    "Universitetet i Stavanger"
+   ],
+   "budsjett": {
+    "departement": "Kunnskapsdepartementet",
+    "kapittel": 260
+   }
+  },
+  {
+   "id": "uia",
+   "navn": "Universitetet i Agder",
+   "ted_sok": [
+    "Universitetet i Agder"
+   ],
+   "budsjett": {
+    "departement": "Kunnskapsdepartementet",
+    "kapittel": 260
+   }
+  },
+  {
+   "id": "usn",
+   "navn": "Universitetet i Sørøst-Norge",
+   "ted_sok": [
+    "Universitetet i Sørøst-Norge"
+   ],
+   "budsjett": {
+    "departement": "Kunnskapsdepartementet",
+    "kapittel": 260
+   }
+  },
+  {
+   "id": "hvl",
+   "navn": "Høgskulen på Vestlandet",
+   "ted_sok": [
+    "Høgskulen på Vestlandet"
+   ],
+   "budsjett": {
+    "departement": "Kunnskapsdepartementet",
+    "kapittel": 260
+   }
+  },
+  {
+   "id": "nord",
+   "navn": "Nord universitet",
+   "ted_sok": [
+    "Nord universitet"
+   ],
+   "budsjett": {
+    "departement": "Kunnskapsdepartementet",
+    "kapittel": 260
+   }
+  },
+  {
+   "id": "inn",
+   "navn": "Universitetet i Innlandet",
+   "ted_sok": [
+    "Universitetet i Innlandet",
+    "Høgskolen i Innlandet"
+   ],
+   "budsjett": {
+    "departement": "Kunnskapsdepartementet",
+    "kapittel": 260
+   }
   }
  ]
 }

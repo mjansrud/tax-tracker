@@ -1,0 +1,332 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "mattilsynet",
+ "navn": "Mattilsynet",
+ "orgnr": null,
+ "budsjett": {
+  "departement": "Landbruks- og matdepartementet",
+  "kapittel": 1115
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-01",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 72800000.0,
+ "antall_kunngjoringer": 6,
+ "leverandorer": [
+  {
+   "orgnr": "976239997",
+   "navn": "ATEA AS",
+   "land": "NOR",
+   "sum_alene_nok": 58400000.0,
+   "antall_kontrakter": 2,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.9511
+  },
+  {
+   "orgnr": "980211282",
+   "navn": "DELOITTE AS",
+   "land": "NOR",
+   "sum_alene_nok": 3000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0489
+  },
+  {
+   "orgnr": "919565217",
+   "navn": "Mercuri Urval A/S",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 1400000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "979663811",
+   "navn": "CAPUS AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 1400000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": null,
+   "navn": "Maaelu Teadmuskeskus/Centre of Estonian Rural Research and Knowledge (METK)",
+   "land": "EST",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 6000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "988983837",
+   "navn": "NIBIO - NORSK INSTITUTT FOR BIOØKONOMI",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 6000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "ORGL",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "911587300",
+   "navn": "GITTE & THOMAS AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 4000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": null,
+   "navn": "Gitte & Thomas AS",
+   "land": null,
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 4000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "545007-2024",
+   "navn": "Framework agreement consultancy services, performance management",
+   "dato": "2024-09-11",
+   "leverandor": "980211282",
+   "belop_nok": 3000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "595403-2024",
+   "navn": "Framework agreement recruitment assistance",
+   "dato": "2024-09-24",
+   "leverandor": "919565217",
+   "belop_nok": null,
+   "delt_verdi_nok": 1400000.0,
+   "antall_vinnere": 2,
+   "antall_tilbud": 13,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "595403-2024",
+   "navn": "Framework agreement recruitment assistance",
+   "dato": "2024-09-24",
+   "leverandor": "979663811",
+   "belop_nok": null,
+   "delt_verdi_nok": 1400000.0,
+   "antall_vinnere": 2,
+   "antall_tilbud": 13,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "778804-2024",
+   "navn": "Framework agreement for VMware licences",
+   "dato": "2024-12-09",
+   "leverandor": "976239997",
+   "belop_nok": 3400000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "244135-2026",
+   "navn": "Laboratory Analyses of Norwegian Certified Seed Potatoes for Virus and Ring Rot (Clavibacter sepedonicus)",
+   "dato": "2026-04-07",
+   "leverandor": "MAAELU TEADMUSKESKUS/CENTRE OF ESTONIAN RURAL RESEARCH AND KNOWLEDGE (METK)",
+   "belop_nok": null,
+   "delt_verdi_nok": 6000000.0,
+   "antall_vinnere": 2,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "244135-2026",
+   "navn": "Laboratory Analyses of Norwegian Certified Seed Potatoes for Virus and Ring Rot (Clavibacter sepedonicus)",
+   "dato": "2026-04-07",
+   "leverandor": "988983837",
+   "belop_nok": null,
+   "delt_verdi_nok": 6000000.0,
+   "antall_vinnere": 2,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "831340-2026",
+   "navn": "Framework agreement for the development of the Top Management Group",
+   "dato": "2026-11-13",
+   "leverandor": "911587300",
+   "belop_nok": null,
+   "delt_verdi_nok": 4000000.0,
+   "antall_vinnere": 2,
+   "antall_tilbud": 7,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "831340-2026",
+   "navn": "Framework agreement for the development of the Top Management Group",
+   "dato": "2026-11-13",
+   "leverandor": "GITTE & THOMAS AS",
+   "belop_nok": null,
+   "delt_verdi_nok": 4000000.0,
+   "antall_vinnere": 2,
+   "antall_tilbud": 7,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "835120-2026",
+   "navn": "Licence partner (LSP) for Microsoft - qualification",
+   "dato": "2026-11-17",
+   "leverandor": "976239997",
+   "belop_nok": 55000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "1 av 9 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.111,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "konsentrasjon",
+   "tekst": "ATEA AS har 95% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "980211282": {
+   "navn": "DELOITTE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1998-10-01",
+   "kommune": "OSLO",
+   "naering": "Revisjon",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "919565217": {
+   "navn": "Mercuri Urval A/S",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1977-07-01",
+   "kommune": "OSLO",
+   "naering": "Rekruttering og formidling av arbeidskraft",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "979663811": {
+   "navn": "CAPUS AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1998-02-10",
+   "kommune": "OSLO",
+   "naering": "Rekruttering og formidling av arbeidskraft",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "976239997": {
+   "navn": "ATEA AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1996-02-16",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med informasjons- og kommunikasjonsteknologiutstyr",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "988983837": {
+   "navn": "NIBIO - NORSK INSTITUTT FOR BIOØKONOMI",
+   "type": "ORGL",
+   "overordnet": "972417874",
+   "stiftet": null,
+   "kommune": "ÅS",
+   "naering": "Forskning og eksperimentell utvikling innenfor naturvitenskap og teknikk",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "911587300": {
+   "navn": "GITTE & THOMAS AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": null,
+   "naering": null,
+   "konkurs": null,
+   "under_avvikling": null,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Mattilsynet\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  }
+ }
+}

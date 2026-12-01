@@ -20,6 +20,9 @@ Tallene ligger i `data/seed/`, og `scripts/build-graph.ts` kontrollerer alle sum
 | Universiteter og høyskoler: bevilgning fra KD per institusjon | DBH (HK-dir) tabell 700, saldobalanse, hentet med `scripts/fetch-uh.ts` til `data/seed/uh-YYYY.json` | kr |
 | Hva fylkeskommunene bruker pengene på | SSB KOSTRA 12163, hentet med `scripts/fetch-fylker.ts` til `data/seed/fylker.json` | kr per innbygger |
 | Momskompensasjon per kommune og fylkeskommune | SSB KOSTRA 12367, 12368, 13552 og 13548 (art 729), hentet med `scripts/fetch-moms.ts` til `data/seed/moms.json` | kr |
+| Tilskudd til frivillige og ideelle organisasjoner, per ordning, budsjettpost og organisasjon | Tilskudd.no (Lotteri- og stiftelsestilsynet): Excel-nedlasting av alle tildelinger i budsjettåret, og kap./post fra hver ordnings side. Hentet med `scripts/fetch-tilskudd.ts` til `data/seed/tilskudd-YYYY.json` | kr |
+| Togoperatørene: vederlag per trafikkavtale (kap. 1352.70) | Jernbanedirektoratets årsrapport 2025, tabell 17 (s. 68), skrevet av til `data/seed/persontog-2025.json` | 1000 kr |
+| Byvekst- og belønningsavtalene (kap. 1332.66) per byområde | Statens vegvesens årsrapport 2025, vedlegg 3 (tabell 3–23), skrevet av til `data/seed/byomrader-2025.json` | mill. kr |
 | Hva kommunene bruker penger på, per kommune og tjeneste | SSB, KOSTRA tabell 12362 (netto driftsutgifter, kommunekonsern), hentet med `scripts/fetch-kostra.ts` til `data/seed/kostra.json` | 1000 kr og kr per innbygger |
 
 ## Kontrollsummer (alle stemmer til kronen)
@@ -32,10 +35,11 @@ Tallene ligger i `data/seed/`, og `scripts/build-graph.ts` kontrollerer alle sum
 ## Hvor langt kan pengene følges?
 Hvert sted strømmen slutter, klassifiseres i build-graph.ts (`dekning`):
 - **Navngitt mottaker**: en mottakernode med navn (virksomhet, kommune, helseforetak, selskap, organisasjon, jordbruksforetak).
-- **Samlet gruppe**: «andre», «enkeltpersoner», «ikke fordelt» og mottakere av typen gruppe (for eksempel långivere til staten).
+- **Samlet gruppe**: «andre», «enkeltpersoner» og mottakere av typen gruppe (for eksempel lønnsmottakere i en samlet ordning).
+- **Lån og avdrag**: poster 90–99 (utlån, avdrag på statsgjelden, kapitalinnskudd). Dette er lånetransaksjoner som staten får tilbake eller finansierer med nye lån, og de skilles ut slik budsjettet selv gjør med «utgifter utenom lånetransaksjoner».
 - **Personer gjennom trygd**: poster under folketrygden og under kapitlene som har tall for antall mottakere (SSB 07778).
 - **Statens egen drift**: driftsposter (01–29), som vises med artskonto per virksomhet.
-- **Ikke fulgt ennå**: alt annet. De største postene her vises på siden og er arbeidslisten for neste kilder.
+- **Ikke fulgt ennå**: alt annet, også «ikke fordelt»-restene der en kilde dekker bare en del av en post. De største postene her vises på siden og er arbeidslisten for neste kilder.
 Oljefondet og statsbankenes utlån holdes utenfor. Klassifiseringen summerer til utgiftene, og det er en egen kontroll.
 
 ## Forbehold
@@ -92,6 +96,17 @@ Oljefondet og statsbankenes utlån holdes utenfor. Klassifiseringen summerer til
 - DBH-tabell 700 har saldobalansen til de statlige institusjonene. Konto 3900, 3901, 3902 og 3905 er inntekt fra bevilgning fra Kunnskapsdepartementet. Videreformidling (3903, 3908) er holdt utenfor.
 - Post 260.50 fordeles på universitetene og høyskolene etter denne andelen, merket «beregnet». Direktorater i samme tabell (HK-dir, Sikt, NOKUT og andre) er holdt utenfor.
 - Den faktiske fordelingen står i Prop. 1 S og tildelingsbrevene, men regjeringen.no stenger for automatiske kall.
+
+## Tilskudd.no
+- Lotteri- og stiftelsestilsynet samler statlige tilskuddsordninger til frivillige og ideelle organisasjoner på tilskudd.no, med tildelinger per organisasjon (org.nr.) og hvilket kapittel og hvilken post ordningen finansieres fra.
+- Vi bruker bare ordninger som finansieres fra én post i statsbudsjettet. Spillemidler (Norsk Tipping) går ikke gjennom statsbudsjettet og er utelatt, det samme er ordninger med flere poster.
+- Organisasjonens beløp = postens beløp i år × organisasjonens tildeling i fjor / det største av postens beløp og summen av tildelingene. Dekker tildelingene bare en del av posten, står resten som «ikke fordelt». Poster der tildelingene er over 30 % større enn posten, er utelatt fordi ordningen trolig har byttet post.
+- De 60 største mottakerne per post vises med navn. Resten er samlet i «andre organisasjoner». Momskompensasjonen (kap. 315.70) går til nær 25 000 organisasjoner, så det meste ligger i den samlede gruppen.
+- Nettstedet svarer av og til med en tom side; hentingen prøver igjen, men noen få ordninger kan mangle i en kjøring. Hvilke som ikke ble plassert, står i `ikkePlassert` i datafilen.
+
+## Togoperatørene og byområdene
+- Kap. 1352.70 fordeles på Vygruppen (Østlandet 1 og 2), SJ Norge, Go-Ahead Norge, Vy Tog og SJ AB etter faktisk utbetalt vederlag i 2025. Summen i tabellen stemmer med regnskapet for posten (5 157 mill. kr).
+- Kap. 1332.66 fordeles på de tolv byområdene etter det de faktisk fikk i 2025 (belønningsmidler, bedre kollektivtilbud, tilskudd til byvekstavtaler, reduserte billettpriser og bompenger, og mindre investeringstiltak). Pengene går til fylkeskommunene og kommunene i hver avtale.
 
 ## Momskompensasjon
 - Kommunene og fylkeskommunene får tilbake merverdiavgift gjennom kap. 1632 post 61. KOSTRA art 729 viser hvor mye hver mottaker fikk i drift (tabell 12367 og 12368) og investering (13552 og 13548).

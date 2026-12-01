@@ -164,3 +164,22 @@ test('Momskompensasjon: post 1632.61 fordelt på kommunene og fylkeskommunene, o
   assert.ok(ut.length > 300);
   assert.ok(ut.every((f: any) => /^(kommune|fylke)-/.test(f.til)));
 });
+
+test('Persontog: vederlaget i årsrapporten summerer til regnskapet for post 1352.70', () => {
+  const d = JSON.parse(readFileSync('data/seed/persontog-2025.json', 'utf8'));
+  const sum = d.avtaler.reduce((s: number, a: any) => s + a.utbetalt, 0);
+  assert.ok(Math.abs(sum - d.total) <= 2, `${sum} vs ${d.total}`); // tabellen er avrundet til hele tusen
+  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  const ut = g.flyt.filter((f: any) => f.fra === 'post-1352-70');
+  assert.ok(ut.some((f: any) => f.til === 'tog-984661177'), 'Vygruppen mangler');
+});
+
+test('Tilskudd.no og byområdene: postene fordeles uten at kroner forsvinner', () => {
+  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  const sum = (fn: (f: any) => boolean) => g.flyt.filter(fn).reduce((s: number, f: any) => s + f.belop, 0);
+  for (const p of [...(g.tilskudd?.poster ?? []).map((x: any) => x.node), 'post-1332-66']) {
+    assert.equal(sum((f) => f.fra === p), sum((f) => f.til === p), p);
+  }
+  assert.ok((g.tilskudd?.poster ?? []).length >= 20);
+  assert.ok(g.dekning.lan > 0, 'lånetransaksjoner skal skilles ut');
+});
