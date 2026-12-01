@@ -4,6 +4,9 @@ import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 import { slug, num } from './lib.ts';
 
+// Grafen er delt i kjerne (graph.json) og detaljer (detaljer.json); testene ser på begge slått sammen
+const lesGraf = () => ({ ...JSON.parse(readFileSync('public/data/graph.json', 'utf8')), ...JSON.parse(readFileSync('public/data/detaljer.json', 'utf8')) });
+
 test('slug gir trygge id-er', () => {
   assert.equal(slug('Sykdom, arbeidsavklaring og uføretrygd'), 'sykdom-arbeidsavklaring-og-uforetrygd');
   assert.equal(slug('Høyesterett'), 'hoyesterett');
@@ -18,7 +21,7 @@ test('num tåler mellomrom og komma', () => {
 
 test('grafen bygges og summene stemmer', () => {
   execFileSync(process.execPath, ['scripts/build-graph.ts'], { stdio: 'pipe' });
-  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  const g = lesGraf();
   const ut = g.flyt.filter((f: any) => f.fra === 'statskassen').reduce((s: number, f: any) => s + f.belop, 0);
   assert.equal(ut, 2_965_172_156_000);
   for (const s of g.signaler) for (const n of s.noder) assert.ok(g.noder[n], `signal ${s.id} → ${n}`);
@@ -32,7 +35,7 @@ test('grafen bygges og summene stemmer', () => {
 });
 
 test('KOSTRA: kommunene får tall og mottakeren Kommunene får rammetilskuddet', () => {
-  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  const g = lesGraf();
   assert.ok(g.kostra, 'kostra mangler');
   assert.ok(Object.keys(g.kostra.kommuner).length > 300);
   assert.equal(g.kostra.median.length, g.kostra.omrader.length);
@@ -41,7 +44,7 @@ test('KOSTRA: kommunene får tall og mottakeren Kommunene får rammetilskuddet',
 });
 
 test('Statsregnskapet: kapitlene har regnskap, og summen for fjoråret er rimelig', () => {
-  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  const g = lesGraf();
   const y = String(g.meta.aar - 1);
   const kap = Object.values<any>(g.noder).filter((n) => n.type === 'kapittel');
   const med = kap.filter((n) => n.regnskap?.[y]);
@@ -52,7 +55,7 @@ test('Statsregnskapet: kapitlene har regnskap, og summen for fjoråret er rimeli
 });
 
 test('Rammetilskuddet kan følges helt ned til hver kommune, og summen stemmer', () => {
-  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  const g = lesGraf();
   const inn = g.flyt.filter((f: any) => f.til === 'mottaker-kommunene').reduce((s: number, f: any) => s + f.belop, 0);
   const ut = g.flyt.filter((f: any) => f.fra === 'mottaker-kommunene');
   assert.ok(ut.length > 300, `bare ${ut.length} kommuner`);
@@ -61,7 +64,7 @@ test('Rammetilskuddet kan følges helt ned til hver kommune, og summen stemmer',
 });
 
 test('Støtteregisteret: Enova har navngitte mottakere og summen stemmer', () => {
-  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  const g = lesGraf();
   const e = g.stotte?.givere.find((x: any) => x.navn === 'ENOVA SF');
   assert.ok(e, 'Enova mangler');
   assert.equal(e.node, 'kap-1428');
@@ -71,7 +74,7 @@ test('Støtteregisteret: Enova har navngitte mottakere og summen stemmer', () =>
 });
 
 test('Helseforetakene: hvert RHF fordeles på sine foretak, og summen stemmer', () => {
-  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  const g = lesGraf();
   for (const rhf of ['helse-sor-ost', 'helse-vest', 'helse-midt-norge', 'helse-nord']) {
     const id = 'mottaker-' + rhf;
     const inn = g.flyt.filter((f: any) => f.til === id).reduce((s: number, f: any) => s + f.belop, 0);
@@ -83,7 +86,7 @@ test('Helseforetakene: hvert RHF fordeles på sine foretak, og summen stemmer', 
 });
 
 test('Forskningsrådet: pengene kan følges til navngitte institusjoner, og summen stemmer', () => {
-  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  const g = lesGraf();
   const sum = (fra: string) => g.flyt.filter((f: any) => f.fra === fra).reduce((s: number, f: any) => s + f.belop, 0);
   const inn = (til: string) => g.flyt.filter((f: any) => f.til === til).reduce((s: number, f: any) => s + f.belop, 0);
   assert.equal(sum('mottaker-forskningsradet'), inn('mottaker-forskningsradet'));
@@ -92,7 +95,7 @@ test('Forskningsrådet: pengene kan følges til navngitte institusjoner, og summ
 });
 
 test('Kulturrådet: Norsk kulturfond følges til navngitte mottakere med faktiske vedtak', () => {
-  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  const g = lesGraf();
   const ut = g.flyt.filter((f: any) => f.fra === 'post-320-55');
   const inn = g.flyt.filter((f: any) => f.til === 'post-320-55').reduce((s: number, f: any) => s + f.belop, 0);
   assert.equal(ut.reduce((s: number, f: any) => s + f.belop, 0), inn);
@@ -103,7 +106,7 @@ test('Kulturrådet: Norsk kulturfond følges til navngitte mottakere med faktisk
 });
 
 test('Ytelser: antall mottakere per trygd er koblet til riktig kapittel', () => {
-  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  const g = lesGraf();
   const ap = g.ytelser.rader.find((r: any) => r.navn === 'Alderspensjon');
   assert.equal(ap.node, 'kap-2670');
   assert.ok(ap.personer > 900000 && ap.sum / ap.personer > 200000);
@@ -111,7 +114,7 @@ test('Ytelser: antall mottakere per trygd er koblet til riktig kapittel', () => 
 });
 
 test('Innkjøpere: hver innkjøper er koblet til en node og har navngitte leverandører med kilde', () => {
-  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  const g = lesGraf();
   assert.ok(g.kjopere.length >= 10);
   for (const k of g.kjopere) {
     assert.ok(k.node && g.noder[k.node], `${k.id} mangler node`);
@@ -122,7 +125,7 @@ test('Innkjøpere: hver innkjøper er koblet til en node og har navngitte levera
 });
 
 test('Jordbruk: direkte tilskudd følges til fylke og navngitte foretak, og summen stemmer', () => {
-  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  const g = lesGraf();
   const sum = (fra: string) => g.flyt.filter((f: any) => f.fra === fra).reduce((s: number, f: any) => s + f.belop, 0);
   const inn = (til: string) => g.flyt.filter((f: any) => f.til === til).reduce((s: number, f: any) => s + f.belop, 0);
   assert.equal(sum('post-1150-74'), inn('post-1150-74'));
@@ -132,7 +135,7 @@ test('Jordbruk: direkte tilskudd følges til fylke og navngitte foretak, og summ
 });
 
 test('Kontroll: hvert ledd sender videre det det får inn, og antallet kontroller eksporteres', () => {
-  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  const g = lesGraf();
   assert.ok(g.kontroll.antall > 300);
   const inn = new Map<string, number>(), ut = new Map<string, number>();
   for (const f of g.flyt) { inn.set(f.til, (inn.get(f.til) ?? 0) + f.belop); ut.set(f.fra, (ut.get(f.fra) ?? 0) + f.belop); }
@@ -141,7 +144,7 @@ test('Kontroll: hvert ledd sender videre det det får inn, og antallet kontrolle
 });
 
 test('Dekning: utgiftene er klassifisert etter hvor langt de kan følges, og summen stemmer', () => {
-  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  const g = lesGraf();
   const sum = Object.values<number>(g.dekning).reduce((a, b) => a + b, 0);
   const ut = g.flyt.filter((f: any) => f.fra === 'statskassen').reduce((s: number, f: any) => s + f.belop, 0);
   assert.equal(sum, ut);
@@ -150,14 +153,14 @@ test('Dekning: utgiftene er klassifisert etter hvor langt de kan følges, og sum
 });
 
 test('Alle navn som vises er tekst (ingen null fra kildene)', () => {
-  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  const g = lesGraf();
   for (const k of g.kjopere ?? []) for (const l of k.topp) assert.equal(typeof l.navn, 'string', `${k.id} ${l.orgnr}`);
   for (const gi of g.stotte?.givere ?? []) for (const m of gi.mottakere) assert.equal(typeof m.navn, 'string', `${gi.navn} ${m.orgnr}`);
   for (const n of Object.values<any>(g.noder)) assert.equal(typeof n.navn, 'string', n.id);
 });
 
 test('Momskompensasjon: post 1632.61 fordelt på kommunene og fylkeskommunene, og summen stemmer', () => {
-  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  const g = lesGraf();
   const ut = g.flyt.filter((f: any) => f.fra === 'post-1632-61');
   const inn = g.flyt.filter((f: any) => f.til === 'post-1632-61').reduce((s: number, f: any) => s + f.belop, 0);
   assert.equal(ut.reduce((s: number, f: any) => s + f.belop, 0), inn);
@@ -169,13 +172,13 @@ test('Persontog: vederlaget i årsrapporten summerer til regnskapet for post 135
   const d = JSON.parse(readFileSync('data/seed/persontog-2025.json', 'utf8'));
   const sum = d.avtaler.reduce((s: number, a: any) => s + a.utbetalt, 0);
   assert.ok(Math.abs(sum - d.total) <= 2, `${sum} vs ${d.total}`); // tabellen er avrundet til hele tusen
-  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  const g = lesGraf();
   const ut = g.flyt.filter((f: any) => f.fra === 'post-1352-70');
   assert.ok(ut.some((f: any) => f.til === 'tog-984661177'), 'Vygruppen mangler');
 });
 
 test('Tilskudd.no og byområdene: postene fordeles uten at kroner forsvinner', () => {
-  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  const g = lesGraf();
   const sum = (fn: (f: any) => boolean) => g.flyt.filter(fn).reduce((s: number, f: any) => s + f.belop, 0);
   for (const p of [...(g.tilskudd?.poster ?? []).map((x: any) => x.node), 'post-1332-66']) {
     assert.equal(sum((f) => f.fra === p), sum((f) => f.til === p), p);

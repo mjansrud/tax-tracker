@@ -419,6 +419,18 @@ if (existsSync(join(ROOT, 'data/kjopere/index.json'))) {
       topp: d.leverandorer.slice(0, 25).map((l: any) => ({ orgnr: /^\d{9}$/.test(l.orgnr ?? '') ? l.orgnr : '', navn: l.navn ?? d.aktorer?.[l.orgnr]?.navn ?? `Org.nr. ${l.orgnr}`, land: l.land, sum: l.sum_alene_nok, antall: l.antall_kontrakter, delt: l.sum_delt_nok, ettTilbud: l.ett_tilbud, utenKonk: l.uten_konkurranse })) });
   }
 }
+// På tvers av innkjøperne: de største leverandørene, med felles anskaffelser telt én gang (data/kjopere/leverandorer.json)
+let leverandorer: any = null;
+if (existsSync(join(ROOT, 'data/kjopere/leverandorer.json'))) {
+  const d = readJson<any>('data/kjopere/leverandorer.json');
+  kilder.leverandorer = { tittel: `TED: tildelte kontrakter fra ${d.antall_innkjopere} statlige innkjøpere, samlet per leverandør`, url: 'https://ted.europa.eu/', data: d.kilder?.['ted-sok']?.url, type: 'offentlig_primær', hentet: d.generert,
+    tabell: 'Kontraktstildelinger over EØS-terskelverdi', beregning: d.merknad };
+  leverandorer = { kilde: 'leverandorer', antall: d.antall_leverandorer, sum: d.sum_alene_nok, andelTopp10: d.andel_topp10, innkjopere: d.antall_innkjopere,
+    fra: kjopere.map((k) => k.fra).sort()[0] ?? null,
+    topp: d.leverandorer.filter((l: any) => l.sum_alene_nok > 0).map((l: any) => ({ orgnr: /^\d{9}$/.test(l.orgnr ?? '') ? l.orgnr : '', navn: l.navn ?? `Org.nr. ${l.orgnr}`, land: l.land ?? null,
+      sum: l.sum_alene_nok, delt: l.sum_delt_nok ?? 0, antall: l.antall_kontrakter, ettTilbud: l.ett_tilbud ?? 0, utenKonk: l.uten_konkurranse ?? 0, status: l.status_brreg ?? null,
+      kjopere: (l.kjopere ?? []).map((k: any) => ({ id: k.id, navn: k.navn, sum: k.sum_alene_nok, antall: k.antall_kontrakter, node: kjopere.find((x) => x.id === k.id)?.node ?? null })) })) };
+}
 
 // 5i. Jordbruket: produksjons- og avløsertilskudd per foretak (Landbruksdirektoratet), fylke → foretak
 let landbruk: any = null;
@@ -742,9 +754,16 @@ if (feil.length) {
 
 const graph: Graph = {
   meta: { aar: AAR, generert: new Date().toISOString(), budsjett: 'Saldert budsjett 2026', total: ut, forbruk, versjon: '0.2' },
-  kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, direktorer, kostra, virksomheter, stotte, ytelser, kjopere, landbruk, uh, tilskudd, fylker: fylkeTall, dekning, ufulgt: ufulgt.sort((a, b) => b.belop - a.belop).slice(0, 20), kontroll: { antall: kontroller, bygget: new Date().toISOString().slice(0, 10) },
+  kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, direktorer, kostra, virksomheter, stotte, ytelser, kjopere, leverandorer, landbruk, uh, tilskudd, fylker: fylkeTall, dekning, ufulgt: ufulgt.sort((a, b) => b.belop - a.belop).slice(0, 20), kontroll: { antall: kontroller, bygget: new Date().toISOString().slice(0, 10) },
 };
 mkdirSync(join(ROOT, 'public/data'), { recursive: true });
-writeFileSync(join(ROOT, 'public/data/graph.json'), JSON.stringify(graph));
+// Detaljene som bare trengs i paneler og seksjoner lenger ned lastes etter at strømmen vises (detaljer.json)
+const DETALJER = ['stotte', 'kjopere', 'leverandorer', 'landbruk', 'kostra', 'virksomheter'] as const;
+const detaljer: Record<string, unknown> = {};
+const kjerne: any = { ...graph };
+for (const k of DETALJER) { detaljer[k] = (graph as any)[k]; kjerne[k] = null; }
+kjerne.meta = { ...graph.meta, detaljer: 'detaljer.json' };
+writeFileSync(join(ROOT, 'public/data/graph.json'), JSON.stringify(kjerne));
+writeFileSync(join(ROOT, 'public/data/detaljer.json'), JSON.stringify(detaljer));
 console.log(`graph.json: ${Object.keys(noder).length} noder, ${flyt.length} flyter, ${signaler.length} signaler, ${Object.keys(prosjekter).length} prosjekter. Alle kontroller OK.`);
 if (existsSync(join(ROOT, 'data/raw'))) console.log('Merk: data/raw finnes, men brukes bare etter at hentede data er kontrollert (se scripts/fetch-all.ts).');
