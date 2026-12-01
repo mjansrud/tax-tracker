@@ -46,6 +46,13 @@
     "prisniva": "ikke oppgitt",
     "merknad": "byggetrinn 1–3, 22. juli-senteret, Ring 1, STI og energiløsning",
     "kilde": "rr-rkv-2023"
+   },
+   {
+    "dato": "2025-12 (statsbudsjett 2026)",
+    "type": "kostnadsramme byggetrinn 2, del I",
+    "belop_mrd": 8.6098,
+    "prisniva": "1.7.2026",
+    "kilde": "inns16-2026"
    }
   ],
   "finansiering": [],
@@ -363,6 +370,12 @@
   "brreg": {
    "tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)",
    "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "inns16-2026": {
+   "tittel": "Innst. 16 S (2025–2026), vedtak VII: kostnadsrammer for igangsatte byggeprosjekter under kap. 2445 Statsbygg",
+   "url": "https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2025-2026/inns-202526-016s.pdf",
    "type": "offentlig_primær",
    "hentet": "2026-12-01"
   }

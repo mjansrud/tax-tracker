@@ -292,7 +292,9 @@
    "kategori": "jernbane",
    "budsjett": {
     "departement": "Samferdselsdepartementet",
-    "kapittel": 1352
+    "kapittel": 1320,
+    "post": 32,
+    "merknad": "Egen budsjettpost: Fellesprosjektet Vossebanen/E16 Arna–Stanghelle"
    },
    "byggherre": "917082308",
    "siste_ramme": null,
@@ -315,12 +317,20 @@
     "kapittel": 1332
    },
    "byggherre": "821311632",
-   "siste_ramme": null,
+   "siste_ramme": {
+    "dato": "2024-03-15",
+    "type": "kostnadsramme P85 minus kuttliste (anbefalt i KS2)",
+    "belop_mrd": 21.4,
+    "prisniva": "Q4 2023-kr eks. mva.",
+    "kilde": "ks2-bt5"
+   },
    "kjent_kontraktsverdi_nok": 0,
    "antall_kontrakter": 0,
    "antall_kontrakter_med_belop": 0,
    "antall_leverandorer": 0,
-   "signaler": [],
+   "signaler": [
+    "forsinkelse"
+   ],
    "sist_innhentet": "2026-12-01",
    "fil": "bybanen-asane.json"
   },
