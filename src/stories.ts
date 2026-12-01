@@ -120,7 +120,7 @@ export function buildStories(c: Ctx): Story[] {
       if (t > 1e9) out.push({
         id: 'konsulenter', tag: 'Konsulenter', big: `${mrd(t / 1e9)} mrd kr`,
         title: `brukte statlige virksomheter på konsulenter i ${y}`,
-        scale: `${cmp ? `Det er ${nf(t / cmp.v)} ganger hele budsjettet til ${cmp.nm} i ${G.meta.aar}. ` : ''}${t0 ? `Bruken ${t > t0 ? 'økte' : 'falt'} med ${pct(Math.abs(t / t0 - 1))} fra ${y0}. ` : ''}Størst var ${esc(top.navn)} med ${fmtKr(top.aar[y].konsulenter)}.`,
+        scale: `${cmp ? `Det er ${nf(t / cmp.v)} ganger hele budsjettet til ${cmp.nm} i ${G.meta.aar}. ` : ''}${t0 ? `Bruken ${t > t0 ? 'økte' : 'falt'} med ${pct(Math.abs(t / t0 - 1))} fra ${y0}${y0 && kpi(y) && kpi(y0) ? `, eller ${pct(Math.abs(t / (t0 * kpi(y) / kpi(y0)) - 1))} justert for prisstigning` : ''}. ` : ''}Størst var ${esc(top.navn)} med ${fmtKr(top.aar[y].konsulenter)}.`,
         why: 'Konsulenter kan være riktig for midlertidige behov og spesialkompetanse, for eksempel i store utbygginger. Høy bruk er et spørsmål å stille, ikke bevis på sløsing.',
         calc: `Summen av artskontoen for kjøp av konsulenttjenester i statsregnskapet for ${G.virksomheter.length} statlige virksomheter i ${y}: ${fmtKr(t)}.${t0 ? ` Samme sum i ${y0}: ${fmtKr(t0)}.` : ''}${cmp ? `<br>Sammenligning: ${fmtKr(t)} ÷ ${fmtKr(cmp.v)} (${cmp.nm}, saldert budsjett ${G.meta.aar}).` : ''}`,
         kilder: [G.kilder[`raadata${y}`]].filter(Boolean) as Kilde[], go: top.node ?? undefined, goText: `Se ${top.navn}`,

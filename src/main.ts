@@ -2,6 +2,7 @@ import './style.css';
 import type { Graph, GNode, Flyt, Signal } from './types.ts';
 import { Flow, type View, type VLink, type VNode } from './flow.ts';
 import { fmtKr, pct, kr, esc } from './format.ts';
+import { setupInnsikt } from './innsikt.ts';
 import { buildStories, storyCard, setupShare, perCapTxt, projectGrowth, population, KPI_KILDE } from './stories.ts';
 
 const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
@@ -823,6 +824,7 @@ async function main() {
   });
   buildOrgs();
   setupStories();
+  setupInnsikt();
   setupSearch();
   setupProjects();
   setupShare();
