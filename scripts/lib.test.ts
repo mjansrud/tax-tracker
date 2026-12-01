@@ -130,3 +130,12 @@ test('Jordbruk: direkte tilskudd følges til fylke og navngitte foretak, og summ
   assert.ok(g.landbruk.antall > 30000);
   assert.ok(g.flyt.some((f: any) => f.fra === 'landbruk-34' && g.noder[f.til].orgnr));
 });
+
+test('Kontroll: hvert ledd sender videre det det får inn, og antallet kontroller eksporteres', () => {
+  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  assert.ok(g.kontroll.antall > 300);
+  const inn = new Map<string, number>(), ut = new Map<string, number>();
+  for (const f of g.flyt) { inn.set(f.til, (inn.get(f.til) ?? 0) + f.belop); ut.set(f.fra, (ut.get(f.fra) ?? 0) + f.belop); }
+  const neg = (id: string) => Object.values<any>(g.noder).filter((n) => n.type === 'post' && `kap-${n.kap}` === id && n.belop < 0).reduce((s, n) => s + n.belop, 0);
+  for (const [id, u] of ut) if (id !== 'statskassen' && inn.has(id)) assert.equal(inn.get(id), u + neg(id), id);
+});

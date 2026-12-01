@@ -16,9 +16,10 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 - [ ] graph.json er stor (2,2 MB rå): del opp (kjerne + lazy-lastede detaljer per område).
 - [ ] Mobil: gjennomgått på 390 px (lister med to linjer, støttetabellen uten formålskolonne). Gjenstår: konsulenttabellen og kommunetabellen.
 - [ ] Tilgjengelighet: tastaturnavigasjon i flyten, kontrast i mørk modus.
-- [ ] Kontroll: regnskap mot bevilgning per kapittel, varsle om kapitler som mangler kobling.
+- [ ] Kontroll: varsle når regnskapet avviker kraftig fra bevilgningen (alle kapitler har regnskapskobling i dag).
 
 ## Ferdig
+- [x] Inn = ut-kontroll for hvert ledd i strømmen (550 kontroller), vist på siden; negative poster forklart i kapittelpanelet
 - [x] Jordbruket: direkte tilskudd ned til fylke og de største foretakene (Landbruksdirektoratet), med median og konsentrasjon
 - [x] Største leverandører per statlig innkjøper (TED) i kapittelpanelet og på selskapssidene
 - [x] Hvor mange som får alderspensjon, uføretrygd, AAP, sykepenger, dagpenger, barnetrygd m.fl., og snittet per person (SSB 07778)

@@ -20,6 +20,7 @@ Tallene ligger i `data/seed/`, og `scripts/build-graph.ts` kontrollerer alle sum
 | Hva kommunene bruker penger på, per kommune og tjeneste | SSB, KOSTRA tabell 12362 (netto driftsutgifter, kommunekonsern), hentet med `scripts/fetch-kostra.ts` til `data/seed/kostra.json` | 1000 kr og kr per innbygger |
 
 ## Kontrollsummer (alle stemmer til kronen)
+- Hvert ledd i pengestrømmen som sender penger videre, sender nøyaktig det det får inn. Negative poster (for eksempel driftsresultat i forvaltningsbedriftene) trekkes fra kapitlet og forklares i panelet. Antallet kontroller vises på siden under «Slik er tallene laget».
 - Sum av 26 utgiftsrader = 2 965 172 156 (1000 kr) = dokumentets «Sum utgifter».
 - Sum av 22 inntektsrader = 2 869 456 650 (1000 kr) = dokumentets «Sum inntekter».
 - For hvert av de 14 departementene med kapitler: sum kapitler = departementets «Sum …».

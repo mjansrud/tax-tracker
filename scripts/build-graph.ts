@@ -31,7 +31,9 @@ const flow = (fra: string, til: string, belop: number, kilde: string) => {
   if (!(belop > 0)) throw new Error(`Ugyldig beløp ${fra}→${til}: ${belop}`);
   flyt.push({ fra, til, belop: Math.round(belop), kilde });
 };
+let kontroller = 0;
 const check = (navn: string, a: number, b: number, tol = 0) => {
+  kontroller++;
   if (Math.abs(a - b) > tol) feil.push(`${navn}: ${a} ≠ ${b} (diff ${a - b})`);
 };
 
@@ -526,6 +528,15 @@ const ut = flyt.filter((f) => f.fra === 'statskassen').reduce((s, f) => s + f.be
 const inn = flyt.filter((f) => f.til === 'statskassen').reduce((s, f) => s + f.belop, 0);
 check('Statskassen inn = ut', inn, ut);
 check('Statskassen ut = sum utgifter', ut, TOTAL_1000 * 1000);
+// Hver node som sender penger videre, sender nøyaktig det den får inn (ingen kroner forsvinner eller dukker opp)
+{
+  const innTil = new Map<string, number>(), utFra = new Map<string, number>();
+  for (const f of flyt) { innTil.set(f.til, (innTil.get(f.til) ?? 0) + f.belop); utFra.set(f.fra, (utFra.get(f.fra) ?? 0) + f.belop); }
+  // Negative poster (f.eks. driftsresultat i forvaltningsbedrifter) trekkes fra kapitlet, men vises ikke som strøm
+  const neg = new Map<string, number>();
+  for (const n of Object.values(noder)) if (n.type === 'post' && (n as any).belop < 0) neg.set(`kap-${n.kap}`, (neg.get(`kap-${n.kap}`) ?? 0) + (n as any).belop);
+  for (const [id, u] of utFra) if (id !== 'statskassen' && innTil.has(id)) check(`Inn = ut for ${id}`, innTil.get(id)!, u + (neg.get(id) ?? 0));
+}
 // Merk alt under oljefondet og statsbankene som ikke-forbruk
 const merk = (id: string) => { noder[id].ikkeForbruk = true; flyt.filter((f) => f.fra === id).forEach((f) => merk(f.til)); };
 ['omrade-spu', 'omrade-statsbankene'].forEach(merk);
@@ -538,7 +549,7 @@ if (feil.length) {
 
 const graph: Graph = {
   meta: { aar: AAR, generert: new Date().toISOString(), budsjett: 'Saldert budsjett 2026', total: ut, forbruk, versjon: '0.2' },
-  kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, direktorer, kostra, virksomheter, stotte, ytelser, kjopere, landbruk,
+  kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, direktorer, kostra, virksomheter, stotte, ytelser, kjopere, landbruk, kontroll: { antall: kontroller, bygget: new Date().toISOString().slice(0, 10) },
 };
 mkdirSync(join(ROOT, 'public/data'), { recursive: true });
 writeFileSync(join(ROOT, 'public/data/graph.json'), JSON.stringify(graph));

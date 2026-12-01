@@ -215,6 +215,7 @@ function panelNode(n: RNode) {
     ${virkPanel(n.id)}
     ${dirPanel(n.id)}
     ${list('Pengene går til', outF.get(n.id) ?? [], 'til')}
+    ${n.type === 'kapittel' ? (() => { const neg = G.noder ? Object.values(G.noder).filter((p: any) => p.type === 'post' && p.kap === n.kap && p.belop < 0) : []; return neg.length ? `<p class="sub">Kapitlet har også ${neg.length === 1 ? 'en negativ post' : 'negative poster'}: ${neg.map((p: any) => `${esc(p.navn)} (post ${p.post}, ${fmtKr(p.belop)})`).join(', ')}. Den trekkes fra, så postene over summerer til mer enn kapitlet.</p>` : ''; })() : ''}
     ${list('Pengene kommer fra', inF.get(n.id) ?? [], 'fra', 5)}
     ${kilde ? `<p class="src">Kilde: <a href="${esc(kilde.url)}" rel="noopener">${esc(kilde.tittel)}</a></p>` : ''}`;
 }
@@ -791,6 +792,7 @@ async function main() {
   setupSpent();
   setupConsultants();
   setupStotte();
+  if (G.kontroll) $("kontroll").textContent = `Ved siste oppdatering (${new Date(G.kontroll.bygget).toLocaleDateString("nb-NO", { day: "numeric", month: "long", year: "numeric" })}) stemte alle ${G.kontroll.antall.toLocaleString("nb-NO")} kontrollsummene til kronen. Blant annet sender hvert ledd i pengestrømmen videre nøyaktig det det får inn.`;
   const used = new Set<string>([...G.flyt.map((f) => f.kilde), ...Object.values(G.noder).map((n) => n.kilde ?? ''), ...Object.keys(G.kilder).filter((k) => /^(regnskap|raadata|saldert20|kostra|stotte|helse|forskning|kultur|ytelser|kjoper-|landbruk)/.test(k))]);
   const srcs = [...Object.entries(G.kilder).filter(([k]) => used.has(k)).map(([, k]) => k), ...new Map(G.signaler.flatMap((s) => s.kilder).map((k) => [k.url, k])).values()];
   const ted = srcs.filter((k) => /ted\.europa\.eu/.test(k.url)), other = srcs.filter((k) => !ted.includes(k));
