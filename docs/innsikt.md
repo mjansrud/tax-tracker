@@ -83,7 +83,7 @@ Data: [`data/innsikt/flere-signaler.csv`](../data/innsikt/flere-signaler.csv) ·
 
 **12 av 87 ordninger over vedtatt alle fem år, 10 under alle fem år**
 
-For regelstyrte ordninger som trygd og stønader vedtar Stortinget et anslag (overslagsbevilgning). Av 87 slike poster som fantes alle fem årene, endte 12 over anslaget hvert år og 10 under hvert år. Hvis bommene var tilfeldige, ville vi ventet rundt 5 i hver gruppe. Størst er arbeidsavklaringspenger: 12,7 mrd. kr mer enn vedtatt over fem år. Til sammen ble de 12 ordningene 25,5 mrd. kr dyrere enn vedtatt, mens de 10 som alltid lå under brukte 1,2 mrd. kr mindre. For alle de 12 ordningene la Stortinget til minst halvparten av merbehovet underveis i året, i revidert budsjett eller nysalderingen.
+For regelstyrte ordninger som trygd og stønader vedtar Stortinget et anslag (overslagsbevilgning). Av 87 slike poster som fantes alle fem årene, endte 12 over anslaget hvert år og 10 under hvert år. Hvis bommene var tilfeldige, ville vi ventet rundt 3 i hver gruppe. Størst er arbeidsavklaringspenger: 12,7 mrd. kr mer enn vedtatt over fem år. Til sammen ble de 12 ordningene 25,5 mrd. kr dyrere enn vedtatt, mens de 10 som alltid lå under brukte 1,2 mrd. kr mindre. For alle de 12 ordningene la Stortinget til minst halvparten av merbehovet underveis i året, i revidert budsjett eller nysalderingen.
 
 *Hvorfor det betyr noe:* Når et anslag bommer i samme retning år etter år, er det et tegn på at forutsetningene bak det kan ha en skjevhet. Det påvirker hvor mye handlingsrom Stortinget tror det har når budsjettet vedtas.
 
@@ -113,7 +113,7 @@ For regelstyrte ordninger som trygd og stønader vedtar Stortinget et anslag (ov
 | Kulturdirektoratet og Kulturrådet m.m.: Garantiinntekter og langvarige stipend | 320.73 | 21 mill. kr | −3,2 % til −0,5 % |
 | Samliv og konfliktløsning: Refusjon av utgifter til DNA-analyser | 841.23 | 6 mill. kr | −42 % til −11 % |
 
-**Metode.** Saldert budsjett per post er hentet fra DFØ sin bevilgningshistorikk (linjen «Saldert budsjett»). Regnskapet er kolonnen «Regnskap HIÅ» i DFØ sin desemberrapport for samme år. Vi tar med alle utgiftsposter med «overslagsbevilgning» i navnet som fantes med positivt saldert beløp i alle årene 2021–2025, og teller hvor mange år regnskapet var over og under. Beløp er løpende kroner. «Forventet ved tilfeldighet» er antall poster × 2/32, altså sannsynligheten for fem like utfall på rad hvis over og under var like sannsynlig.
+**Metode.** Saldert budsjett per post er hentet fra DFØ sin bevilgningshistorikk (linjen «Saldert budsjett»). Regnskapet er kolonnen «Regnskap HIÅ» i DFØ sin desemberrapport for samme år. Vi tar med alle utgiftsposter med «overslagsbevilgning» i navnet som fantes med positivt saldert beløp i alle årene 2021–2025, og teller hvor mange år regnskapet var over og under. Beløp er løpende kroner. «Forventet ved tilfeldighet» er antall poster × 1/32 i hver gruppe, altså sannsynligheten for fem over (eller fem under) på rad hvis over og under var like sannsynlig.
 
 **Forbehold.**
 
@@ -258,7 +258,7 @@ Data: [`data/innsikt/brukt-mindre-enn-vedtatt.csv`](../data/innsikt/brukt-mindre
 
 **1067 av 5795 delkontrakter i 2024–2025 fikk ett tilbud**
 
-I 2024 og 2025 ble 5795 delkontrakter over EØS-terskelverdiene tildelt etter konkurranse og kunngjort i TED. I 1067 av dem (18 %) kom det bare ett tilbud. Da har oppdragsgiveren ingen å sammenligne prisen med. Andelen varierer fra 14 % til 27 % mellom sektorene, og er høyest i markeder som laboratorie- og måleutstyr og programvare.
+I 2024 og 2025 ble 5795 delkontrakter over EØS-terskelverdiene tildelt etter konkurranse og kunngjort i TED. I 1067 av dem (18 %) kom det bare ett tilbud. Da har oppdragsgiveren ingen å sammenligne prisen med. Andelen varierer fra 14 % til 29 % mellom sektorene, og er høyest i markeder som laboratorie- og måleutstyr og programvare.
 
 *Hvorfor det betyr noe:* Ett tilbud er en av EUs standardindikatorer for svak konkurranse (Single Market Scoreboard). Forskning viser at kontrakter med én tilbyder i snitt blir dyrere. Indikatoren sier hvor det er verdt å se nærmere på hvordan konkurransen er lagt opp.
 
@@ -266,11 +266,11 @@ I 2024 og 2025 ble 5795 delkontrakter over EØS-terskelverdiene tildelt etter ko
 
 | Sektor | Delkontrakter | Med ett tilbud | Andel |
 |---|---|---|---|
-| Helseforetak | 442 | 119 | 27 % |
-| Kommuner | 1719 | 340 | 20 % |
-| Staten | 2201 | 383 | 17 % |
-| Selskaper og andre | 612 | 105 | 17 % |
-| Kommunale foretak og samarbeid | 580 | 87 | 15 % |
+| Helseforetak | 473 | 136 | 29 % |
+| Kommuner | 1723 | 340 | 20 % |
+| Staten | 2207 | 384 | 17 % |
+| Selskaper og andre | 570 | 87 | 15 % |
+| Kommunale foretak og samarbeid | 581 | 87 | 15 % |
 | Fylkeskommuner | 241 | 33 | 14 % |
 
 **Oppdragsgivere med høyest andel (minst 25 delkontrakter)**
@@ -278,7 +278,6 @@ I 2024 og 2025 ble 5795 delkontrakter over EØS-terskelverdiene tildelt etter ko
 | Oppdragsgiver | Delkontrakter | Med ett tilbud | Andel |
 |---|---|---|---|
 | FORSVARSMATERIELL | 43 | 23 | 54 % |
-| Amgros I/S | 32 | 17 | 53 % |
 | Oslo Universitetssykehus HF (hovedenhet) | 31 | 16 | 52 % |
 | Miljødirektoratet | 34 | 13 | 38 % |
 | Politiets fellestjenester | 120 | 45 | 38 % |
@@ -286,7 +285,8 @@ I 2024 og 2025 ble 5795 delkontrakter over EØS-terskelverdiene tildelt etter ko
 | Oslo kommune v/ Utdanningsetaten | 25 | 8 | 32 % |
 | NTNU | 78 | 24 | 31 % |
 | Lillestrøm Kommune | 75 | 23 | 31 % |
-| Departementenes sikkerhets- og serviceorganisasjon | 33 | 9 | 27 % |
+| SYKEHUSINNKJØP HF | 363 | 99 | 27 % |
+| UiT Norges arktiske universitet | 30 | 8 | 27 % |
 
 **Markeder med høyest andel (minst 50 delkontrakter)**
 
@@ -307,6 +307,7 @@ I 2024 og 2025 ble 5795 delkontrakter over EØS-terskelverdiene tildelt etter ko
 
 - Bare kontrakter over EØS-terskelverdiene kunngjøres i TED. Mindre anskaffelser (bare i Doffin) er ikke med.
 - Rammeavtaler med flere delkontrakter kan gi mange delkontrakter fra én konkurranse.
+- Når flere oppdragsgivere kjøper sammen, teller vi den første norske oppdragsgiveren med organisasjonsnummer. Nordiske fellesanskaffelser av legemidler, der danske Amgros står oppført først, teller derfor hos Sykehusinnkjøp.
 - Feltene fylles ut av oppdragsgiveren selv. Kunngjøringer der antall tilbud mangler eller ikke kan kobles til delkontraktene, er utelatt (2900 av 7524 kunngjøringer bidrar ikke til tellingen, medregnet direkte anskaffelser).
 
 **Mulige legitime forklaringer.**
@@ -335,7 +336,7 @@ Data: [`data/innsikt/ett-tilbud.csv`](../data/innsikt/ett-tilbud.csv) · Skript:
 
 **860 intensjonskunngjøringer om direkte tildeling, 2024–2025**
 
-Når en offentlig oppdragsgiver vil kjøpe noe over EØS-terskelen uten konkurranse, kan den varsle det i en intensjonskunngjøring. I 2024 og 2025 kom det 860 slike fra norske oppdragsgivere. SYKEHUSINNKJØP HF står alene for 227, de fleste innen medisinsk utstyr og legemidler. Resten av helseforetakene har 84. De største oppgitte verdiene er Nye Veier (6,3 mrd. kr, bygg og anlegg), Nye Veier (4,0 mrd. kr, bygg og anlegg), VOIS - Vestfold Offentlige Innkjøpssamarbeid (550 mill. kr, helse- og sosialtjenester).
+Når en offentlig oppdragsgiver vil kjøpe noe over EØS-terskelen uten konkurranse, kan den varsle det i en intensjonskunngjøring. I 2024 og 2025 kom det 860 slike fra norske oppdragsgivere. SYKEHUSINNKJØP HF står alene for 229, de fleste innen medisinsk utstyr og legemidler. Resten av helseforetakene har 83. De største oppgitte verdiene er Nye Veier (6,3 mrd. kr, bygg og anlegg), Nye Veier (4,0 mrd. kr, bygg og anlegg), VOIS - Vestfold Offentlige Innkjøpssamarbeid (550 mill. kr, helse- og sosialtjenester).
 
 *Hvorfor det betyr noe:* Direkte anskaffelser er lovlige i bestemte tilfeller (enerett, patent, hastesituasjoner), men de gir ingen priskonkurranse. Det er derfor nyttig å vite hvem som bruker unntaket, og til hva.
 
@@ -343,7 +344,7 @@ Når en offentlig oppdragsgiver vil kjøpe noe over EØS-terskelen uten konkurra
 
 | Oppdragsgiver | Direkte tildelinger |
 |---|---|
-| SYKEHUSINNKJØP HF | 227 |
+| SYKEHUSINNKJØP HF | 229 |
 | Oslo Universitetssykehus HF (hovedenhet) | 38 |
 | Sykehusbygg HF | 29 |
 | Stiftelsen Grid-Arendal | 18 |
@@ -358,8 +359,8 @@ Når en offentlig oppdragsgiver vil kjøpe noe over EØS-terskelen uten konkurra
 
 | Sektor | Direkte tildelinger | Andel av sektorens kunngjøringer |
 |---|---|---|
-| Helseforetak | 310 | 39 % |
-| Staten | 212 | 8 % |
+| Helseforetak | 312 | 39 % |
+| Staten | 210 | 8 % |
 | Kommuner | 207 | 10 % |
 | Selskaper og andre | 72 | 8 % |
 | Kommunale foretak og samarbeid | 35 | 5 % |

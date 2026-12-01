@@ -25,7 +25,7 @@
     "enhet": "ordninger",
     "tekst": "12 av 87 ordninger over vedtatt alle fem år, 10 under alle fem år"
    },
-   "ingress": "For regelstyrte ordninger som trygd og stønader vedtar Stortinget et anslag (overslagsbevilgning). Av 87 slike poster som fantes alle fem årene, endte 12 over anslaget hvert år og 10 under hvert år. Hvis bommene var tilfeldige, ville vi ventet rundt 5 i hver gruppe. Størst er arbeidsavklaringspenger: 12,7 mrd. kr mer enn vedtatt over fem år. Til sammen ble de 12 ordningene 25,5 mrd. kr dyrere enn vedtatt, mens de 10 som alltid lå under brukte 1,2 mrd. kr mindre. For alle de 12 ordningene la Stortinget til minst halvparten av merbehovet underveis i året, i revidert budsjett eller nysalderingen.",
+   "ingress": "For regelstyrte ordninger som trygd og stønader vedtar Stortinget et anslag (overslagsbevilgning). Av 87 slike poster som fantes alle fem årene, endte 12 over anslaget hvert år og 10 under hvert år. Hvis bommene var tilfeldige, ville vi ventet rundt 3 i hver gruppe. Størst er arbeidsavklaringspenger: 12,7 mrd. kr mer enn vedtatt over fem år. Til sammen ble de 12 ordningene 25,5 mrd. kr dyrere enn vedtatt, mens de 10 som alltid lå under brukte 1,2 mrd. kr mindre. For alle de 12 ordningene la Stortinget til minst halvparten av merbehovet underveis i året, i revidert budsjett eller nysalderingen.",
    "fil": "data/innsikt/overslag-samme-retning.json",
    "csv": "data/innsikt/overslag-samme-retning.csv",
    "skript": "analyse/treffsikkerhet.py"
@@ -67,7 +67,7 @@
     "enhet": "%",
     "tekst": "1067 av 5795 delkontrakter i 2024–2025 fikk ett tilbud"
    },
-   "ingress": "I 2024 og 2025 ble 5795 delkontrakter over EØS-terskelverdiene tildelt etter konkurranse og kunngjort i TED. I 1067 av dem (18 %) kom det bare ett tilbud. Da har oppdragsgiveren ingen å sammenligne prisen med. Andelen varierer fra 14 % til 27 % mellom sektorene, og er høyest i markeder som laboratorie- og måleutstyr og programvare.",
+   "ingress": "I 2024 og 2025 ble 5795 delkontrakter over EØS-terskelverdiene tildelt etter konkurranse og kunngjort i TED. I 1067 av dem (18 %) kom det bare ett tilbud. Da har oppdragsgiveren ingen å sammenligne prisen med. Andelen varierer fra 14 % til 29 % mellom sektorene, og er høyest i markeder som laboratorie- og måleutstyr og programvare.",
    "fil": "data/innsikt/ett-tilbud.json",
    "csv": "data/innsikt/ett-tilbud.csv",
    "skript": "analyse/konkurranse.py"
@@ -81,7 +81,7 @@
     "enhet": "kunngjøringer",
     "tekst": "860 intensjonskunngjøringer om direkte tildeling, 2024–2025"
    },
-   "ingress": "Når en offentlig oppdragsgiver vil kjøpe noe over EØS-terskelen uten konkurranse, kan den varsle det i en intensjonskunngjøring. I 2024 og 2025 kom det 860 slike fra norske oppdragsgivere. SYKEHUSINNKJØP HF står alene for 227, de fleste innen medisinsk utstyr og legemidler. Resten av helseforetakene har 84. De største oppgitte verdiene er Nye Veier (6,3 mrd. kr, bygg og anlegg), Nye Veier (4,0 mrd. kr, bygg og anlegg), VOIS - Vestfold Offentlige Innkjøpssamarbeid (550 mill. kr, helse- og sosialtjenester).",
+   "ingress": "Når en offentlig oppdragsgiver vil kjøpe noe over EØS-terskelen uten konkurranse, kan den varsle det i en intensjonskunngjøring. I 2024 og 2025 kom det 860 slike fra norske oppdragsgivere. SYKEHUSINNKJØP HF står alene for 229, de fleste innen medisinsk utstyr og legemidler. Resten av helseforetakene har 83. De største oppgitte verdiene er Nye Veier (6,3 mrd. kr, bygg og anlegg), Nye Veier (4,0 mrd. kr, bygg og anlegg), VOIS - Vestfold Offentlige Innkjøpssamarbeid (550 mill. kr, helse- og sosialtjenester).",
    "fil": "data/innsikt/uten-konkurranse.json",
    "csv": "data/innsikt/uten-konkurranse.csv",
    "skript": "analyse/konkurranse.py"

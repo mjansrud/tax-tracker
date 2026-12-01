@@ -7,13 +7,13 @@
   "enhet": "kunngjøringer",
   "tekst": "860 intensjonskunngjøringer om direkte tildeling, 2024–2025"
  },
- "ingress": "Når en offentlig oppdragsgiver vil kjøpe noe over EØS-terskelen uten konkurranse, kan den varsle det i en intensjonskunngjøring. I 2024 og 2025 kom det 860 slike fra norske oppdragsgivere. SYKEHUSINNKJØP HF står alene for 227, de fleste innen medisinsk utstyr og legemidler. Resten av helseforetakene har 84. De største oppgitte verdiene er Nye Veier (6,3 mrd. kr, bygg og anlegg), Nye Veier (4,0 mrd. kr, bygg og anlegg), VOIS - Vestfold Offentlige Innkjøpssamarbeid (550 mill. kr, helse- og sosialtjenester).",
+ "ingress": "Når en offentlig oppdragsgiver vil kjøpe noe over EØS-terskelen uten konkurranse, kan den varsle det i en intensjonskunngjøring. I 2024 og 2025 kom det 860 slike fra norske oppdragsgivere. SYKEHUSINNKJØP HF står alene for 229, de fleste innen medisinsk utstyr og legemidler. Resten av helseforetakene har 83. De største oppgitte verdiene er Nye Veier (6,3 mrd. kr, bygg og anlegg), Nye Veier (4,0 mrd. kr, bygg og anlegg), VOIS - Vestfold Offentlige Innkjøpssamarbeid (550 mill. kr, helse- og sosialtjenester).",
  "hvorfor_viktig": "Direkte anskaffelser er lovlige i bestemte tilfeller (enerett, patent, hastesituasjoner), men de gir ingen priskonkurranse. Det er derfor nyttig å vite hvem som bruker unntaket, og til hva.",
  "metode": "Intensjonskunngjøringer (VEAT) i TED med prosedyretype «negotiated without prior call for competition» (neg-wo-call), publisert 2024–2025 med norsk oppdragsgiver. Tildelingskunngjøringer med samme prosedyre er med i CSV-en (kolonnen type), men telles ikke, fordi de ofte gjelder samme kjøp som en VEAT. Sektor fra Enhetsregisteret. Andelen per sektor er VEAT delt på alle tildelings- og intensjonskunngjøringer fra sektoren.",
  "tabell": [
   {
    "Oppdragsgiver": "SYKEHUSINNKJØP HF",
-   "Direkte tildelinger": 227
+   "Direkte tildelinger": 229
   },
   {
    "Oppdragsgiver": "Oslo Universitetssykehus HF (hovedenhet)",
@@ -56,12 +56,12 @@
  "tabell_under": [
   {
    "Sektor": "Helseforetak",
-   "Direkte tildelinger": 310,
+   "Direkte tildelinger": 312,
    "Andel av sektorens kunngjøringer": "39 %"
   },
   {
    "Sektor": "Staten",
-   "Direkte tildelinger": 212,
+   "Direkte tildelinger": 210,
    "Andel av sektorens kunngjøringer": "8 %"
   },
   {

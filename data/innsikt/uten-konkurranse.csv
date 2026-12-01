@@ -35,7 +35,7 @@ publikasjon;dato;type;oppdragsgiver;orgnr;sektor;cpv;marked;verdi_kr;vinnere;len
 45464-2024;2024-01-23;veat;Nore og Uvdal kommune;964950946;Kommuner;71000000;Arkitekt- og ingeniørtjenester;;;https://ted.europa.eu/no/notice/-/detail/45464-2024
 45500-2024;2024-01-23;veat;SYKEHUSINNKJØP HF;916879067;Helseforetak;33100000;Medisinsk utstyr og legemidler;;;https://ted.europa.eu/no/notice/-/detail/45500-2024
 45999-2024;2024-01-23;veat;Oslo Universitetssykehus HF (hovedenhet);993467049;Helseforetak;33000000;Medisinsk utstyr og legemidler;;;https://ted.europa.eu/no/notice/-/detail/45999-2024
-46433-2024;2024-01-23;veat;SYKEHUSINNKJØP HF;;Helseforetak;60140000;Transporttjenester;5500000;;https://ted.europa.eu/no/notice/-/detail/46433-2024
+46433-2024;2024-01-23;veat;SYKEHUSINNKJØP HF;916879067;Helseforetak;60140000;Transporttjenester;5500000;;https://ted.europa.eu/no/notice/-/detail/46433-2024
 48577-2024;2024-01-24;veat;Gamvik kommune;934266811;Kommuner;79400000;Forretningstjenester og rådgivning;;;https://ted.europa.eu/no/notice/-/detail/48577-2024
 55135-2024;2024-01-26;veat;Karmøy Kommune;940791901;Kommuner;72512000;IT-tjenester;24200000;;https://ted.europa.eu/no/notice/-/detail/55135-2024
 59166-2024;2024-01-29;veat;Oslo Universitetssykehus HF (hovedenhet);993467049;Helseforetak;33171000;Medisinsk utstyr og legemidler;;;https://ted.europa.eu/no/notice/-/detail/59166-2024
@@ -434,7 +434,7 @@ publikasjon;dato;type;oppdragsgiver;orgnr;sektor;cpv;marked;verdi_kr;vinnere;len
 670848-2024;2024-11-05;veat;Attvin AS;922025096;Selskaper og andre;34144510;Kjøretøy og transportutstyr;11680000;;https://ted.europa.eu/no/notice/-/detail/670848-2024
 676421-2024;2024-11-06;veat;SYKEHUSINNKJØP HF;916879067;Helseforetak;38000000;Laboratorie- og måleutstyr;;;https://ted.europa.eu/no/notice/-/detail/676421-2024
 677063-2024;2024-11-06;veat;SYKEHUSINNKJØP HF;916879067;Helseforetak;33696500;Medisinsk utstyr og legemidler;;;https://ted.europa.eu/no/notice/-/detail/677063-2024
-677653-2024;2024-11-07;veat;SYKEHUSINNKJØP HF;;Helseforetak;38000000;Laboratorie- og måleutstyr;;;https://ted.europa.eu/no/notice/-/detail/677653-2024
+677653-2024;2024-11-07;veat;SYKEHUSINNKJØP HF;916879067;Helseforetak;38000000;Laboratorie- og måleutstyr;;;https://ted.europa.eu/no/notice/-/detail/677653-2024
 680050-2024;2024-11-07;veat;SYKEHUSINNKJØP HF;916879067;Helseforetak;33790000;Medisinsk utstyr og legemidler;;;https://ted.europa.eu/no/notice/-/detail/680050-2024
 681008-2024;2024-11-08;veat;SYKEHUSINNKJØP HF;916879067;Helseforetak;33100000;Medisinsk utstyr og legemidler;;;https://ted.europa.eu/no/notice/-/detail/681008-2024
 681461-2024;2024-11-08;veat;SYKEHUSINNKJØP HF;916879067;Helseforetak;33192230;Medisinsk utstyr og legemidler;;;https://ted.europa.eu/no/notice/-/detail/681461-2024
@@ -526,7 +526,7 @@ publikasjon;dato;type;oppdragsgiver;orgnr;sektor;cpv;marked;verdi_kr;vinnere;len
 778930-2024;2024-12-19;veat;SYKEHUSINNKJØP HF;916879067;Helseforetak;33140000;Medisinsk utstyr og legemidler;20000000;;https://ted.europa.eu/no/notice/-/detail/778930-2024
 779474-2024;2024-12-19;veat;Gjerstad municipality;964964998;Kommuner;43250000;Gruve- og anleggsmaskiner;650000;;https://ted.europa.eu/no/notice/-/detail/779474-2024
 780996-2024;2024-12-19;veat;Horten kommune;964951284;Kommuner;79220000;Forretningstjenester og rådgivning;;;https://ted.europa.eu/no/notice/-/detail/780996-2024
-781907-2024;2024-12-19;veat;SYKEHUSINNKJØP HF;916879067;Staten;22200000;Trykksaker;;;https://ted.europa.eu/no/notice/-/detail/781907-2024
+781907-2024;2024-12-19;veat;SYKEHUSINNKJØP HF;916879067;Helseforetak;22200000;Trykksaker;;;https://ted.europa.eu/no/notice/-/detail/781907-2024
 782585-2024;2024-12-20;veat;Havforskningsinstituttet;971349077;Staten;90711500;Avløp, avfall, renhold og miljø;;;https://ted.europa.eu/no/notice/-/detail/782585-2024
 783402-2024;2024-12-20;veat;SYKEHUSINNKJØP HF;916879067;Helseforetak;33000000;Medisinsk utstyr og legemidler;;;https://ted.europa.eu/no/notice/-/detail/783402-2024
 785618-2024;2024-12-20;veat;SYKEHUSINNKJØP HF;916879067;Helseforetak;33111500;Medisinsk utstyr og legemidler;1900000;;https://ted.europa.eu/no/notice/-/detail/785618-2024
@@ -631,7 +631,7 @@ publikasjon;dato;type;oppdragsgiver;orgnr;sektor;cpv;marked;verdi_kr;vinnere;len
 174296-2025;2025-03-18;veat;Søndre Helgeland Miljøverk IKS (SHMIL);975824845;Kommunale foretak og samarbeid;72260000;IT-tjenester;;;https://ted.europa.eu/no/notice/-/detail/174296-2025
 174300-2025;2025-03-18;veat;KS Digitale fellestjenester;931796003;Selskaper og andre;72000000;IT-tjenester;;;https://ted.europa.eu/no/notice/-/detail/174300-2025
 177049-2025;2025-03-19;veat;KS Digitale fellestjenester;931796003;Selskaper og andre;72000000;IT-tjenester;;;https://ted.europa.eu/no/notice/-/detail/177049-2025
-178188-2025;2025-03-19;veat;Hadeland og Ringerike Avfallsselskap AS;;Selskaper og andre;72591000;IT-tjenester;3550000;;https://ted.europa.eu/no/notice/-/detail/178188-2025
+178188-2025;2025-03-19;veat;Hadeland og Ringerike Avfallsselskap AS;966494816;Selskaper og andre;72591000;IT-tjenester;3550000;;https://ted.europa.eu/no/notice/-/detail/178188-2025
 178781-2025;2025-03-19;veat;Sykehuset Innlandet HF;983971709;Helseforetak;33124200;Medisinsk utstyr og legemidler;6500000;;https://ted.europa.eu/no/notice/-/detail/178781-2025
 179668-2025;2025-03-20;veat;DRAMMEN KOMMUNE;921234554;Kommuner;72100000;IT-tjenester;;;https://ted.europa.eu/no/notice/-/detail/179668-2025
 182161-2025;2025-03-20;veat;KS Digitale fellestjenester;931796003;Selskaper og andre;72000000;IT-tjenester;;;https://ted.europa.eu/no/notice/-/detail/182161-2025
@@ -865,7 +865,7 @@ publikasjon;dato;type;oppdragsgiver;orgnr;sektor;cpv;marked;verdi_kr;vinnere;len
 728822-2025;2025-11-04;veat;SYKEHUSINNKJØP HF;916879067;Helseforetak;33140000;Medisinsk utstyr og legemidler;;;https://ted.europa.eu/no/notice/-/detail/728822-2025
 729265-2025;2025-11-04;veat;Forsvarsbygg;975950662;Staten;71313100;Arkitekt- og ingeniørtjenester;;;https://ted.europa.eu/no/notice/-/detail/729265-2025
 730577-2025;2025-11-05;veat;Søndre Land Kommune;961381630;Kommuner;48000000;Programvare;;;https://ted.europa.eu/no/notice/-/detail/730577-2025
-730849-2025;2025-11-05;veat;Oslo Universitetssykehus HF (hovedenhet);993467049;Staten;33151000;Medisinsk utstyr og legemidler;;;https://ted.europa.eu/no/notice/-/detail/730849-2025
+730849-2025;2025-11-05;veat;Oslo Universitetssykehus HF (hovedenhet);993467049;Helseforetak;33151000;Medisinsk utstyr og legemidler;;;https://ted.europa.eu/no/notice/-/detail/730849-2025
 731079-2025;2025-11-05;veat;Oslo Universitetssykehus HF (hovedenhet);993467049;Helseforetak;33100000;Medisinsk utstyr og legemidler;;;https://ted.europa.eu/no/notice/-/detail/731079-2025
 734702-2025;2025-11-06;veat;Horisont Miljøpark IKS;966144297;Kommunale foretak og samarbeid;90510000;Avløp, avfall, renhold og miljø;12000000;;https://ted.europa.eu/no/notice/-/detail/734702-2025
 739169-2025;2025-11-07;veat;Oslo Universitetssykehus HF (hovedenhet);993467049;Helseforetak;38000000;Laboratorie- og måleutstyr;;;https://ted.europa.eu/no/notice/-/detail/739169-2025

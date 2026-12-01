@@ -75,7 +75,7 @@ def overslag(hist, regn):
     sum_under = sum(r['sum_avvik_kr'] for r in alltid_under)
     topp = alltid_over[0]
     justert = sum(1 for r in alltid_over if r['sum_endret_i_lopet_av_aret_kr'] > 0.5 * r['sum_avvik_kr'])
-    forventet = len(rader) * 2 / 2 ** len(ÅR)
+    forventet = len(rader) / 2 ** len(ÅR)  # per gruppe: alltid over, eller alltid under
     tabell = [{'Ordning': navn(r['kapittelnavn'], r['postnavn']),
                'Kap./post': f"{r['kapittel']}.{r['post']:02d}", 'Mer enn vedtatt, 2021–2025': nok(r['sum_avvik_kr']),
                'Avvik per år': f"{pst(r['minste_avvik_pst'])} til {pst(r['storste_avvik_pst'])}"}
@@ -102,8 +102,8 @@ def overslag(hist, regn):
         'metode': ("Saldert budsjett per post er hentet fra DFØ sin bevilgningshistorikk (linjen «Saldert budsjett»). Regnskapet "
                    "er kolonnen «Regnskap HIÅ» i DFØ sin desemberrapport for samme år. Vi tar med alle utgiftsposter med "
                    "«overslagsbevilgning» i navnet som fantes med positivt saldert beløp i alle årene 2021–2025, og teller hvor mange "
-                   "år regnskapet var over og under. Beløp er løpende kroner. «Forventet ved tilfeldighet» er antall poster × 2/32, "
-                   "altså sannsynligheten for fem like utfall på rad hvis over og under var like sannsynlig."),
+                   "år regnskapet var over og under. Beløp er løpende kroner. «Forventet ved tilfeldighet» er antall poster × 1/32 i hver "
+                   "gruppe, altså sannsynligheten for fem over (eller fem under) på rad hvis over og under var like sannsynlig."),
         'tabell': tabell, 'tabell_under': tabell_under,
         'tabell_tittel': 'Over vedtatt alle fem år (største)', 'tabell_under_tittel': 'Under vedtatt alle fem år (største)',
         'kilder': dfo_kilder(('historikk', 'utgifter')) + [RR_ANALYSE],

@@ -55,14 +55,37 @@ def sektor(b: dict | None, navn: str) -> str:
     return 'Selskaper og andre'
 
 
+def orgnr(felt: str) -> str:
+    """Første gyldige organisasjonsnummer (9 sifre) i feltet. TED har av og til navnet i stedet for nummeret."""
+    for x in felt.split('|'):
+        x = x.replace(' ', '')
+        if len(x) == 9 and x.isdigit():
+            return x
+    return ''
+
+
 def last():
     brreg = {r['orgnr']: r for r in les('brreg-oppdragsgivere.csv')}
     lots, kunngj = [], []
+    rå = {å: les(f'ted-tildelinger-{å}.csv') for å in ÅRENE}
+    # Kunngjøringer uten orgnr knyttes til det orgnr som brukes i minst 90 % av kunngjøringene med nøyaktig samme navn
+    navn_org = defaultdict(Counter)
     for å in ÅRENE:
-        for r in les(f'ted-tildelinger-{å}.csv'):
-            org = r['oppdragsgiver_orgnr'].split('|')[0].replace(' ', '')
+        for r in rå[å]:
+            org = orgnr(r['oppdragsgiver_orgnr'])
+            if org:
+                navn_org[r['oppdragsgiver'].strip().lower()][org] += 1
+    for å in ÅRENE:
+        for r in rå[å]:
+            org = orgnr(r['oppdragsgiver_orgnr'])
+            kandidater = navn_org.get(r['oppdragsgiver'].strip().lower())
+            if not org and kandidater:
+                beste, antall = min(kandidater.items(), key=lambda x: (-x[1], x[0]))
+                if antall >= 0.9 * sum(kandidater.values()):
+                    org = beste
             b = brreg.get(org)
-            r['sektor'] = sektor(b, r['oppdragsgiver'])
+            # Sektor settes ut fra Brønnøysund-navnet når vi har det, så samme oppdragsgiver alltid får samme sektor
+            r['sektor'] = sektor(b, b['navn'] if b else r['oppdragsgiver'])
             r['nøkkel'] = org or r['oppdragsgiver']
             r['aar'] = å
             kunngj.append(r)
@@ -125,6 +148,7 @@ def ett_tilbud(lots, kunngj):
         'forbehold': [
             "Bare kontrakter over EØS-terskelverdiene kunngjøres i TED. Mindre anskaffelser (bare i Doffin) er ikke med.",
             "Rammeavtaler med flere delkontrakter kan gi mange delkontrakter fra én konkurranse.",
+            "Når flere oppdragsgivere kjøper sammen, teller vi den første norske oppdragsgiveren med organisasjonsnummer. Nordiske fellesanskaffelser av legemidler, der danske Amgros står oppført først, teller derfor hos Sykehusinnkjøp.",
             f"Feltene fylles ut av oppdragsgiveren selv. Kunngjøringer der antall tilbud mangler eller ikke kan kobles til delkontraktene, er utelatt "
             f"({len(kunngj) - len({id(r) for r, _ in lots})} av {len(kunngj)} kunngjøringer bidrar ikke til tellingen, medregnet direkte anskaffelser).",
         ],
