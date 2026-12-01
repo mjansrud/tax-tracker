@@ -7,7 +7,7 @@ import KPI from '../data/seed/kpi.json';
 export interface Ctx { G: Graph; byId: Map<string, GNode>; value: (n: GNode) => number; label: (n: GNode) => string }
 
 export interface Story {
-  id: string; tag: string; big: string; title: string; scale?: string; why?: string;
+  id: string; tag: string; big: string; title: string; scale?: string; why?: string; whyLabel?: string;
   /** Utregningen i klartekst (HTML). */
   calc: string;
   kilder: Kilde[];
@@ -53,7 +53,7 @@ export function buildStories(c: Ctx): Story[] {
       id: 'per-innbygger', tag: 'Skala', big: kr(Math.round(per / 1000) * 1000),
       title: `bruker staten per innbygger i ${G.meta.aar}`,
       scale: `Det er rundt ${kr(Math.round(per / 12 / 100) * 100)} i måneden for hver person i Norge, fra nyfødte til pensjonister. Kommunenes egne skatteinntekter kommer i tillegg.`,
-      why: 'Mer enn halvparten er overføringer som pensjon, trygd og penger til kommunene, ikke statens egen drift.',
+      whyLabel: 'Verdt å vite', why: 'Mer enn halvparten er overføringer som pensjon, trygd og penger til kommunene, ikke statens egen drift.',
       calc: `Statens utgifter i saldert budsjett ${G.meta.aar}, uten innskudd i oljefondet og utlån: <b>${fmtKr(G.meta.forbruk)}</b> kr.<br>Delt på ${popTxt}.<br>= ${kr(per)} per innbygger, avrundet til nærmeste tusen.`,
       kilder: [saldert, pop.kilde].filter(Boolean) as Kilde[], go: 'statskassen', goText: 'Se hvor pengene går',
     });
@@ -212,7 +212,7 @@ export function storyCard(s: Story) {
     <p class="sbig">${esc(s.big)}</p>
     <h3>${s.title}</h3>
     ${s.scale ? `<p class="sscale">${s.scale}</p>` : ''}
-    ${s.why ? `<p class="swhy"><b>Kan ha en god grunn:</b> ${esc(s.why)}</p>` : ''}
+    ${s.why ? `<p class="swhy"><b>${esc(s.whyLabel ?? 'Kan ha en god grunn')}:</b> ${esc(s.why)}</p>` : ''}
     <details class="calc"><summary>Slik er tallet beregnet</summary><p>${s.calc}</p>${src ? `<p class="ssrc">Kilde: ${src}</p>` : ''}</details>
     <div class="sfoot">${go}<button class="share" data-share="s-${esc(s.id)}" aria-label="Del denne historien">Del</button></div>
   </article>`;
