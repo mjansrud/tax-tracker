@@ -64,11 +64,49 @@ const median = OMR.map((_, i) => {
   return xs.length ? xs[Math.floor(xs.length / 2)] : null;
 });
 
+// Hvem får pengene: rammetilskudd og skatt per kommune (13553) og fylkeskommune (13549), og folketall (07459)
+async function stat(tabell: string, query: any[]) {
+  const res = await fetch(`https://data.ssb.no/api/v0/no/table/${tabell}`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ query, response: { format: 'json-stat2' } }) });
+  if (!res.ok) throw new Error(`SSB ${tabell}: HTTP ${res.status}`);
+  const d: any = await res.json();
+  const dims = d.id.map((i: string) => d.dimension[i].category);
+  const keys: string[][] = dims.map((c: any) => Object.keys(c.index).sort((a, b) => c.index[a] - c.index[b]));
+  const out: { k: string[]; v: number | null }[] = [];
+  let i = 0;
+  const walk = (l: number, acc: string[]) => { if (l === keys.length) { out.push({ k: acc, v: d.value[i++] }); return; } for (const k of keys[l]) walk(l + 1, [...acc, k]); };
+  walk(0, []);
+  return { out, ids: d.id as string[], labels: Object.fromEntries(d.id.map((id: string, j: number) => [id, dims[j].label])) as Record<string, Record<string, string>>, tid: keys[keys.length - 1][0] };
+}
+const fin = await stat('13553', [
+  { code: 'KOKkommuneregion0000', selection: { filter: 'all', values: ['*'] } },
+  { code: 'KOKartkap0000', selection: { filter: 'item', values: ['A800', 'AG12'] } },
+  { code: 'ContentsCode', selection: { filter: 'item', values: ['KOSbelop0000'] } },
+  { code: 'Tid', selection: { filter: 'item', values: [aar] } }]);
+const ri = fin.ids.indexOf('KOKkommuneregion0000'), ai = fin.ids.indexOf('KOKartkap0000');
+for (const r of fin.out) {
+  const k = kommuner[r.k[ri]]; if (!k || r.v === null) continue;
+  if (r.k[ai] === 'A800') (k as any).ramme1000 = r.v; else (k as any).skatt1000 = r.v;
+}
+const bef = await stat('07459', [
+  { code: 'Region', selection: { filter: 'all', values: ['*'] } },
+  { code: 'ContentsCode', selection: { filter: 'item', values: ['Personer1'] } },
+  { code: 'Tid', selection: { filter: 'top', values: ['1'] } }]);
+const bi = bef.ids.indexOf('Region');
+for (const r of bef.out) { const k = kommuner[r.k[bi]]; if (k && r.v !== null) (k as any).innbyggere = r.v; }
+const ff = await stat('13549', [
+  { code: 'KOKfylkesregion0000', selection: { filter: 'all', values: ['*'] } },
+  { code: 'KOKartkap0000', selection: { filter: 'item', values: ['A800'] } },
+  { code: 'ContentsCode', selection: { filter: 'item', values: ['KOSbelop0000'] } },
+  { code: 'Tid', selection: { filter: 'item', values: [aar] } }]);
+const fylker: Record<string, { navn: string; ramme1000: number }> = {};
+const fi = ff.ids.indexOf('KOKfylkesregion0000');
+for (const r of ff.out) if (/^\d{4}$/.test(r.k[fi]) && r.v) fylker[r.k[fi]] = { navn: ff.labels.KOKfylkesregion0000[r.k[fi]].replace(/ \(\d{4}-\d{4}\)$/, ''), ramme1000: r.v };
+
 const n = Object.keys(kommuner).length;
 if (n < 300) throw new Error(`Bare ${n} kommuner med tall, forventet over 300`);
 writeFileSync(join(ROOT, 'data/seed/kostra.json'), JSON.stringify({
   aar: Number(aar), forrige: Number(forrige), oppdatert: landet.updated,
   kilde: { tittel: `SSB: KOSTRA tabell ${TABELL}, utgifter til tjenesteområdene, kommunekonsern`, url: `https://www.ssb.no/statbank/table/${TABELL}` },
-  omrader, median, kommuner,
+  omrader, median, kommuner, fylker, befolkningAar: Number(bef.tid),
 }) + '\n');
-console.log(`kostra.json: ${n} kommuner, ${OMR.length} tjenesteområder, år ${aar}`);
+console.log(`kostra.json: ${n} kommuner, ${Object.keys(fylker).length} fylkeskommuner, ${OMR.length} tjenesteområder, år ${aar}`);

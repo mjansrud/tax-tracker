@@ -165,6 +165,31 @@ for (const m of regnMeta) {
   if (treff < 800) feil.push(`Statsregnskap ${m.aar}: bare ${treff} poster koblet`);
 }
 
+// 4c. Rådata fra statsregnskapet: lønn og konsulentkjøp per statlig virksomhet (data/seed/regnskap/virksomheter-*.csv)
+const virksomheter: any[] = [];
+{
+  const metaF = 'data/seed/regnskap/raadata-meta.json';
+  const rm: any[] = existsSync(join(ROOT, metaF)) ? readJson<any[]>(metaF) : [];
+  const byOrg = new Map<string, any>();
+  const navnTil = new Map<string, string>();
+  for (const n of Object.values(noder)) if (n.type === 'kapittel' || n.type === 'mottaker') navnTil.set(slug(n.navn), navnTil.get(slug(n.navn)) ?? n.id);
+  const NETTO = new Set(['1632', '1633']); // nettoordning for merverdiavgift: ikke virksomhetens eget kapittel
+  for (const m of rm) {
+    const f = `data/seed/regnskap/virksomheter-${m.aar}.csv`;
+    if (!existsSync(join(ROOT, f))) continue;
+    kilder[`raadata${m.aar}`] = { tittel: `DFØ: Rådata fra statsregnskapet ${m.aar}, etter artskonto`, url: m.fil, type: 'offentlig_primær', hentet: m.hentet };
+    for (const r of readCsv(f)) {
+      const v = byOrg.get(r.orgnr) ?? { orgnr: r.orgnr, navn: r.navn, node: null as string | null, aar: {} as Record<string, any> };
+      byOrg.set(r.orgnr, v);
+      v.navn = r.navn;
+      const kons = num(r.konsulent_okonomi_juss) + num(r.konsulent_ikt) + num(r.konsulent_organisasjon_kommunikasjon) + num(r.konsulent_andre);
+      v.aar[m.aar] = { drift: num(r.drift), lonn: num(r.lonn), konsulenter: kons, ikt: num(r.konsulent_ikt), vikarer: num(r.vikarer) };
+      if (!v.node) v.node = navnTil.get(slug(r.navn)) ?? (!NETTO.has(r.hovedkapittel) && noder['kap-' + r.hovedkapittel] ? 'kap-' + r.hovedkapittel : null);
+    }
+  }
+  for (const v of byOrg.values()) if (Object.values<any>(v.aar).some((a) => a.lonn > 0 || a.konsulenter > 0)) virksomheter.push(v);
+}
+
 // 5. Mottakere: kapitler som i sin helhet går til én virksomhet eller ett selskap
 for (const r of readCsv('data/seed/mottakere.csv')) {
   const id = 'mottaker-' + slug(r.id);
@@ -181,6 +206,28 @@ for (const r of readCsv('data/seed/mottakere.csv')) {
 // 5b. KOSTRA: hva kommunene bruker frie inntekter på (data/seed/kostra.json, scripts/fetch-kostra.ts)
 const kostra = existsSync(join(ROOT, 'data/seed/kostra.json')) ? readJson<any>('data/seed/kostra.json') : null;
 if (kostra) kilder.kostra = { tittel: kostra.kilde.tittel, url: kostra.kilde.url, type: 'offentlig_primær' };
+// Hvem får rammetilskuddet: årets beløp fordeles på kommunene og fylkeskommunene etter andelen hver fikk i
+// siste regnskapsår (KOSTRA). Fordelingen er beregnet, så nodene merkes med det; panelet viser de faktiske tallene.
+if (kostra) {
+  kilder['kostra-fordeling'] = { tittel: `Beregnet: årets rammetilskudd fordelt etter hver mottakers andel i ${kostra.aar} (SSB KOSTRA 13553 og 13549)`, url: 'https://www.ssb.no/statbank/table/13553', type: 'beregning' };
+  const fordel = (fra: string, liste: [string, string, number, any][], type: string) => {
+    const tot = flyt.filter((f) => f.til === fra).reduce((s, f) => s + f.belop, 0);
+    const sum = liste.reduce((s, x) => s + x[2], 0);
+    if (!tot || !sum) return;
+    let rest = tot;
+    liste.sort((a, b) => b[2] - a[2]).forEach(([id, navn, v, ekstra], i) => {
+      const b = i === liste.length - 1 ? rest : Math.round(tot * v / sum);
+      rest -= b;
+      add({ id, type: 'mottaker', navn, orgType: type, side: 'ut', kilde: 'kostra', beregnet: true, ...ekstra });
+      flow(fra, id, b, 'kostra-fordeling');
+    });
+    check(`Fordeling fra ${fra}`, flyt.filter((f) => f.fra === fra).reduce((s, f) => s + f.belop, 0), tot);
+  };
+  fordel('mottaker-kommunene', Object.entries<any>(kostra.kommuner).filter(([, k]) => k.ramme1000 > 0)
+    .map(([kode, k]) => [`kommune-${kode}`, k.navn.replace(/^Oslo - Oslove$/, 'Oslo'), k.ramme1000, { kommune: { kode, ramme: k.ramme1000 * 1000, skatt: (k.skatt1000 ?? 0) * 1000, innbyggere: k.innbyggere ?? null } }]), 'kommune');
+  fordel('mottaker-fylkeskommunene', Object.entries<any>(kostra.fylker ?? {}).filter(([kode]) => kode !== '0300')
+    .map(([kode, f]) => [`fylke-${kode}`, f.navn, f.ramme1000, { kommune: { kode, ramme: f.ramme1000 * 1000, skatt: null, innbyggere: null } }]), 'fylkeskommune');
+}
 
 // 6. Signaler (manuelt kuraterte, med kilde)
 const signaler: Signal[] = readJson<any[]>('data/seed/signaler.json').map((s) => ({
@@ -286,7 +333,7 @@ if (feil.length) {
 
 const graph: Graph = {
   meta: { aar: AAR, generert: new Date().toISOString(), budsjett: 'Saldert budsjett 2026', total: ut, forbruk, versjon: '0.2' },
-  kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, direktorer, kostra,
+  kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, direktorer, kostra, virksomheter,
 };
 mkdirSync(join(ROOT, 'public/data'), { recursive: true });
 writeFileSync(join(ROOT, 'public/data/graph.json'), JSON.stringify(graph));

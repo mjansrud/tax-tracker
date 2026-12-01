@@ -20,6 +20,8 @@ export interface GNode {
   /** drift, investering, statlige-fond, kommuner, private eller utlan (fra postnummeret) */
   postgruppe?: string;
   beregnet?: boolean;
+  /** Kommune/fylkeskommune: faktiske tall fra siste KOSTRA-år (kroner) */
+  kommune?: { kode: string; ramme: number; skatt: number | null; innbyggere: number | null };
   /** Sant for utlån og sparing i oljefondet, som ikke er forbruk. */
   ikkeForbruk?: boolean;
   side?: 'inn' | 'ut' | 'midt';
@@ -67,6 +69,7 @@ export interface Graph {
   ledere: Record<string, number[]>;
   kostra: Kostra | null;
   direktorer: Direktorer[];
+  virksomheter: Virksomhet[];
 }
 
 export interface Leder { org: string; orgnr?: string; sektor?: string; rolle: string; navn: string; aar: number; helaar?: boolean;
@@ -81,3 +84,6 @@ export interface Kostra {
 
 export interface Direktorer { virksomhet: string; omrade?: string; tidspunkt?: string; antall: number; lonn: number | null; snitt: number | null;
   ansatte: number | null; andel: number | null; merknad: string | null; kilde: string; node: string | null }
+
+export interface Virksomhet { orgnr: string; navn: string; node: string | null;
+  aar: Record<string, { drift: number; lonn: number; konsulenter: number; ikt: number; vikarer: number }> }

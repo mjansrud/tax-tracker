@@ -204,6 +204,8 @@ function panelNode(n: RNode) {
     ${rel.length ? `<h3>Prosjekter med penger herfra</h3><ul class="lst">${rel.map((r) => `<li><button data-go="${esc(r.til)}">${esc(byId.get(r.til)!.navn)}</button><span>flerårig</span></li>`).join('')}</ul><p class="sub">${esc(rel[0].tekst)}</p>` : ''}
     ${(G.ledere?.[n.id] ?? []).length ? `<h3>Lederlønn</h3><ul class="lst">${G.ledere[n.id].map((i) => G.lederlonn[i]).sort((a, b) => (b.total ?? 0) - (a.total ?? 0)).map((l) => `<li><span style="flex:1;color:inherit;white-space:normal">${esc(l.rolle)}, ${esc(l.navn)} (${l.aar})</span><span>${l.total ? `<a href="${esc(l.kilde)}" rel="noopener">${fmtKr(l.total)}</a>` : '–'}</span></li>`).join('')}</ul>` : ''}
     ${n.id === 'mottaker-kommunene' ? kostraPanel() : ''}
+    ${kommunePanel(n)}
+    ${virkPanel(n.id)}
     ${dirPanel(n.id)}
     ${list('Pengene går til', outF.get(n.id) ?? [], 'til')}
     ${list('Pengene kommer fra', inF.get(n.id) ?? [], 'fra', 5)}
@@ -378,6 +380,43 @@ function setupSpent() {
   $('spentsrc').innerHTML = `Til sammen brukte disse kapitlene ${fmtKr(tot.regn)} i ${y}, mot ${fmtKr(tot.sal)} i saldert budsjett. Kilde: ${k ? `<a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a>` : 'DFØ'} og Stortingets saldert budsjett ${y}. Kapitler som har byttet navn er utelatt.`;
 }
 
+// ---------- Lønn og konsulenter per virksomhet (DFØ rådata) ----------
+const lastY = () => { const ys = new Set<string>(); (G.virksomheter ?? []).forEach((v) => Object.keys(v.aar).forEach((y) => ys.add(y))); return [...ys].sort(); };
+function virkPanel(id: string) {
+  const vs = (G.virksomheter ?? []).filter((v) => v.node === id);
+  const ys = lastY(); const y = ys[ys.length - 1], p = ys[ys.length - 2];
+  const rows = vs.filter((v) => v.aar[y]).map((v) => {
+    const a = v.aar[y], b = p ? v.aar[p] : undefined;
+    const ch = b && b.konsulenter > 0 ? a.konsulenter / b.konsulenter - 1 : null;
+    return `<li><span style="flex:1;color:inherit;white-space:normal">${vs.length > 1 ? `<b>${esc(v.navn)}</b><br>` : ''}Lønn ${fmtKr(a.lonn)}. Konsulenter ${fmtKr(a.konsulenter)}${a.lonn > 0 ? `, ${Math.round(a.konsulenter / a.lonn * 100)} kr per 100 kr i lønn` : ''}.${ch !== null && Math.abs(ch) > 0.05 ? ` ${ch > 0 ? 'Opp' : 'Ned'} ${pct(Math.abs(ch))} fra ${p}.` : ''}</span></li>`;
+  }).join('');
+  if (!rows) return '';
+  const k = G.kilder[`raadata${y}`];
+  return `<h3>Lønn og konsulenter (${y})</h3><ul class="lst">${rows}</ul><p class="sub">Fra statsregnskapets artskontoer. <a href="#konsulenter">Sammenlign med andre</a>${k ? ` · <a href="${esc(k.url)}" rel="noopener">Kilde</a>` : ''}</p>`;
+}
+function setupConsultants() {
+  const ys = lastY(); const y = ys[ys.length - 1], p = ys[ys.length - 2];
+  const rows = (G.virksomheter ?? []).filter((v) => v.aar[y]?.konsulenter > 0).sort((a, b) => b.aar[y].konsulenter - a.aar[y].konsulenter);
+  if (!rows.length) { $('konsulenter').hidden = true; return; }
+  const tot = rows.reduce((s, v) => s + v.aar[y].konsulenter, 0), totP = p ? rows.reduce((s, v) => s + (v.aar[p]?.konsulenter ?? 0), 0) : 0;
+  $('konsh').textContent = `Hvem kjøper mest konsulenter? (${y})`;
+  let all = false;
+  const draw = () => {
+    const show = all ? rows : rows.slice(0, 12);
+    $('kontab').innerHTML = `<thead><tr><th>Virksomhet</th><th class="num">Konsulenter</th><th class="num">Endring fra ${p}</th><th class="num">Per 100 kr lønn</th><th class="num">Herav IKT</th></tr></thead><tbody>${show.map((v) => {
+      const a = v.aar[y], b = v.aar[p];
+      const ch = b && b.konsulenter > 0 ? a.konsulenter / b.konsulenter - 1 : null;
+      const per = a.lonn > 0 ? a.konsulenter / a.lonn * 100 : null;
+      return `<tr><td>${v.node ? `<a href="#n-${esc(v.node)}">${esc(v.navn)}</a>` : esc(v.navn)}</td><td class="num">${fmtKr(a.konsulenter)}</td><td class="num">${ch === null ? '–' : `${ch >= 0 ? '+' : '−'}${pct(Math.abs(ch))}`}</td><td class="num${per !== null && per >= 50 ? ' hot' : ''}">${per === null ? '–' : `${Math.round(per)} kr`}</td><td class="num">${a.konsulenter > 0 ? pct(a.ikt / a.konsulenter) : '–'}</td></tr>`;
+    }).join('')}</tbody>`;
+    const b = $('konmore'); b.hidden = rows.length <= 12; b.textContent = all ? 'Vis færre' : `Vis alle ${rows.length}`;
+  };
+  $('konmore').addEventListener('click', () => { all = !all; draw(); });
+  draw();
+  const k = G.kilder[`raadata${y}`];
+  $('konsrc').innerHTML = `Til sammen ${fmtKr(tot)} i ${y}${totP ? `, mot ${fmtKr(totP)} i ${p}` : ''}. Konsulenter er artskontoene 670–673 (økonomi og juss, IKT, organisasjon og kommunikasjon, og andre). Lønn er artskontoene 500–519. Kilde: ${k ? `<a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a>` : 'DFØ'}. Bare virksomheter som fører regnskap i statsregnskapet er med, ikke helseforetak og statsaksjeselskaper.`;
+}
+
 // ---------- Hundrelappen ----------
 function hundred() {
   const flows = (outF.get('statskassen') ?? []).filter((f) => !byId.get(f.til)!.ikkeForbruk);
@@ -413,6 +452,41 @@ function kostraPanel() {
     <ul class="lst">${K.omrader.slice(0, 8).map((o) => `<li><span style="flex:1;color:inherit">${esc(o.navn)}</span><span>${fmtKr((o.netto1000 ?? 0) * 1000)} · ${pct((o.netto1000 ?? 0) / tot)}</span></li>`).join('')}</ul>
     <p class="sub">Netto driftsutgifter i alle kommuner, altså det som betales med skatt og rammetilskudd. <a href="#kommune">Se tallene for din kommune</a>. Kilde: <a href="${esc(K.kilde.url)}" rel="noopener">${esc(K.kilde.tittel)}</a></p>`;
 }
+function kommuneHtml(kode: string, panel = false) {
+  const K = G.kostra!; const k = K.kommuner[kode];
+  if (!k) return '';
+    const totals = Object.values(K.kommuner).map((x) => x.v.reduce<number>((s, y) => s + (y ?? 0), 0)).sort((a, b) => a - b);
+  const sumK = k.v.reduce<number>((s, x) => s + (x ?? 0), 0), sumM = totals[Math.floor(totals.length / 2)];
+  const sumL = K.omrader.reduce((s, o) => s + (o.perInnbygger ?? 0), 0);
+  const rows = K.omrader.map((o, i) => {
+    const v = k.v[i], m = K.median[i];
+    if (v === null || m === null || m <= 0) return '';
+    const hi = v >= m * 1.5;
+    if (panel) return `<tr><td>${esc(o.navn)}</td><td class="num${hi ? ' hot' : ''}"><b>${nok(v)}</b></td><td class="num">${nok(m)}</td></tr>`;
+    return `<tr><td>${esc(o.navn)}</td><td class="num"><b>${nok(v)}</b></td><td class="num">${o.perInnbygger !== null ? nok(o.perInnbygger) : '–'}</td><td class="num">${nok(m)}</td><td class="kbar"><div class="kb" title="${Math.round(v / m * 100)} % av typisk kommune"><i class="${hi ? 'hi' : ''}" style="width:${Math.min(100, Math.max(v, 0) / m * 50).toFixed(1)}%"></i><b style="left:50%"></b></div></td></tr>`;
+  }).join('');
+  if (panel) return `<h3>Hva kommunen bruker per innbygger (${K.aar})</h3>
+    <table class="ktab"><thead><tr><th>Tjeneste</th><th class="num">Kommunen</th><th class="num">Typisk</th></tr></thead><tbody>${rows}</tbody></table>
+    <p class="sub">Til sammen ${nok(sumK)} per innbygger, mot ${nok(sumM)} i en typisk kommune. Oransje betyr minst 50 % over typisk kommune. Små kommuner, spredt bosetting og alderssammensetning gir store forskjeller, så høye tall er et spørsmål, ikke en dom. <a href="#kommune">Sammenlign</a></p>`;
+  return `<h3>${esc(k.navn)} <span class="sub">(kommunenr. ${kode})</span></h3>
+    <p>Netto driftsutgifter per innbygger i ${K.aar}: <b>${nok(sumK)}</b>. Snittet for hele landet er ${nok(sumL)}, og den typiske kommunen bruker ${nok(sumM)}.</p>
+    <div class="scroll"><table class="ktab"><thead><tr><th>Tjeneste, kr per innbygger</th><th class="num">${esc(k.navn)}</th><th class="num">Snitt i landet</th><th class="num">Typisk kommune</th><th class="kbar"></th></tr></thead><tbody>${rows}</tbody></table></div>
+    <p class="kleg"><span><i></i>Kommunen</span><span><i class="hi"></i>Minst 50 % over typisk kommune</span><span><i class="m"></i>Typisk kommune (median). Stolpen er full ved dobbelt så mye.</span></p>
+    <p class="sub"><b>Kan ha en god grunn:</b> Små kommuner har høyere faste kostnader per innbygger, og spredt bosetting, mange eldre eller mange barn gir høyere utgifter på enkelte tjenester. Kommunene får derfor ulikt rammetilskudd per innbygger. Høye tall er et spørsmål å stille, ikke bevis på sløsing.</p>`;
+}
+
+function kommunePanel(n: RNode) {
+  const k = n.kommune; if (!k || !G.kostra) return '';
+  const y = G.kostra.aar;
+  const per = (v: number | null) => (v && k.innbyggere ? ` (${nok(v / k.innbyggere)} per innbygger)` : '');
+  return `<h3>Faktiske tall for ${y}</h3><ul class="lst">
+    <li><span style="flex:1;color:inherit">Rammetilskudd fra staten</span><span>${fmtKr(k.ramme)}</span></li>
+    ${k.skatt ? `<li><span style="flex:1;color:inherit">Skatt på inntekt og formue</span><span>${fmtKr(k.skatt)}</span></li>` : ''}
+    ${k.innbyggere ? `<li><span style="flex:1;color:inherit">Innbyggere</span><span>${k.innbyggere.toLocaleString('nb-NO')}</span></li>` : ''}</ul>
+    <p class="sub">Rammetilskudd${per(k.ramme)}. Beløpet øverst er ${G.meta.aar}-budsjettet fordelt etter kommunens andel i ${y}, så det er et anslag. Tallene i denne lista er fra kommuneregnskapet.</p>
+    ${n.type === 'mottaker' && n.id.startsWith('kommune-') ? kommuneHtml(k.kode, true) : ''}`;
+}
+
 function setupKommune() {
   const K = G.kostra; if (!K) { $('kommune').hidden = true; return; }
   const list = Object.entries(K.kommuner).sort((a, b) => a[1].navn.localeCompare(b[1].navn, 'nb'));
@@ -424,20 +498,7 @@ function setupKommune() {
     if (!hit) { $('kout').innerHTML = q.value.trim() ? '<p class="sub">Fant ingen kommune med det navnet.</p>' : ''; return; }
     const [kode, k] = hit;
     try { localStorage.setItem('skatteflyt:kommune', k.navn); } catch { /* ignorer */ }
-    const totals = Object.values(K.kommuner).map((x) => x.v.reduce<number>((s, y) => s + (y ?? 0), 0)).sort((a, b) => a - b);
-    const sumK = k.v.reduce<number>((s, x) => s + (x ?? 0), 0), sumM = totals[Math.floor(totals.length / 2)];
-    const sumL = K.omrader.reduce((s, o) => s + (o.perInnbygger ?? 0), 0);
-    const rows = K.omrader.map((o, i) => {
-      const v = k.v[i], m = K.median[i];
-      if (v === null || m === null || m <= 0) return '';
-      const hi = v >= m * 1.5;
-      return `<tr><td>${esc(o.navn)}</td><td class="num"><b>${nok(v)}</b></td><td class="num">${o.perInnbygger !== null ? nok(o.perInnbygger) : '–'}</td><td class="num">${nok(m)}</td><td class="kbar"><div class="kb" title="${Math.round(v / m * 100)} % av typisk kommune"><i class="${hi ? 'hi' : ''}" style="width:${Math.min(100, Math.max(v, 0) / m * 50).toFixed(1)}%"></i><b style="left:50%"></b></div></td></tr>`;
-    }).join('');
-    $('kout').innerHTML = `<h3>${esc(k.navn)} <span class="sub">(kommunenr. ${kode})</span></h3>
-      <p>Netto driftsutgifter per innbygger i ${K.aar}: <b>${nok(sumK)}</b>. Snittet for hele landet er ${nok(sumL)}, og den typiske kommunen bruker ${nok(sumM)}.</p>
-      <div class="scroll"><table class="ktab"><thead><tr><th>Tjeneste, kr per innbygger</th><th class="num">${esc(k.navn)}</th><th class="num">Snitt i landet</th><th class="num">Typisk kommune</th><th class="kbar"></th></tr></thead><tbody>${rows}</tbody></table></div>
-      <p class="kleg"><span><i></i>Kommunen</span><span><i class="hi"></i>Minst 50 % over typisk kommune</span><span><i class="m"></i>Typisk kommune (median). Stolpen er full ved dobbelt så mye.</span></p>
-      <p class="sub"><b>Kan ha en god grunn:</b> Små kommuner har høyere faste kostnader per innbygger, og spredt bosetting, mange eldre eller mange barn gir høyere utgifter på enkelte tjenester. Kommunene får derfor ulikt rammetilskudd per innbygger. Høye tall er et spørsmål å stille, ikke bevis på sløsing.</p>`;
+    $('kout').innerHTML = kommuneHtml(kode) + (byId.has(`kommune-${kode}`) ? `<p><a href="#n-kommune-${kode}" data-go="kommune-${kode}">Se ${esc(k.navn)} i pengestrømmen</a></p>` : '');
   };
   q.addEventListener('input', draw);
   let start = 'Oslo - Oslove';
@@ -512,7 +573,8 @@ async function main() {
   setupChanges();
   setupKommune();
   setupSpent();
-  const used = new Set<string>([...G.flyt.map((f) => f.kilde), ...Object.values(G.noder).map((n) => n.kilde ?? ''), ...Object.keys(G.kilder).filter((k) => /^(regnskap|saldert20|kostra)/.test(k))]);
+  setupConsultants();
+  const used = new Set<string>([...G.flyt.map((f) => f.kilde), ...Object.values(G.noder).map((n) => n.kilde ?? ''), ...Object.keys(G.kilder).filter((k) => /^(regnskap|raadata|saldert20|kostra)/.test(k))]);
   const srcs = [...Object.entries(G.kilder).filter(([k]) => used.has(k)).map(([, k]) => k), ...new Map(G.signaler.flatMap((s) => s.kilder).map((k) => [k.url, k])).values()];
   const ted = srcs.filter((k) => /ted\.europa\.eu/.test(k.url)), other = srcs.filter((k) => !ted.includes(k));
   const li = (k: { url: string; tittel: string }) => `<li><a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a></li>`;

@@ -50,3 +50,12 @@ test('Statsregnskapet: kapitlene har regnskap, og summen for fjoråret er rimeli
   assert.ok(sum > 2.5e12 && sum < 4e12, `regnskap ${y} er ${sum}`);
   assert.ok(g.kilder[`regnskap${y}`]?.url, 'kilde mangler');
 });
+
+test('Rammetilskuddet kan følges helt ned til hver kommune, og summen stemmer', () => {
+  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  const inn = g.flyt.filter((f: any) => f.til === 'mottaker-kommunene').reduce((s: number, f: any) => s + f.belop, 0);
+  const ut = g.flyt.filter((f: any) => f.fra === 'mottaker-kommunene');
+  assert.ok(ut.length > 300, `bare ${ut.length} kommuner`);
+  assert.equal(ut.reduce((s: number, f: any) => s + f.belop, 0), inn);
+  assert.ok(g.noder['kommune-4601']?.kommune?.innbyggere > 0);
+});

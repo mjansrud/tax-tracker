@@ -162,3 +162,5 @@ footer{border-top:1px solid var(--line)}
 .sb b{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--node)}
 .spent .sub{margin-top:6px}
 .sec3{font:600 22px/1.2 Outfit,sans-serif;margin:48px 0 8px}
+.ptable td.hot{color:var(--acc);font-weight:600}
+.ktab td.hot,.ktab td.hot b{color:var(--acc)}
