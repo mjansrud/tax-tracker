@@ -32,11 +32,19 @@ node data/lederlonn/bygg.mjs --verifiser  # + laster ned hver kilde og sjekker a
 ## Automatisk kjøring
 `.github/workflows/lederlonn.yml` kjører ved pull requests som endrer `data/lederlonn/`, hver mandag og ved manuell start. Jobben validerer, beriker fra Brreg, verifiserer mot kildene og skriver et sammendrag med rader som må sjekkes. På `main` committer den oppdatert `lederlonn.json` og `organisasjoner.json`. Kildetekstene lastes opp som artefakt, så avvik kan kontrolleres for hånd.
 
-## Kilder brukt i versjon 0.1
-- **Statlige selskaper:** selskapenes egne lederlønnsrapporter/godtgjørelsesrapporter (Petoro, Nye Veier, Statnett, Posten Bring) for 2025. For 15 selskaper under Nærings- og fiskeridepartementet (2023 og 2024) er tallene foreløpig hentet fra Dagsavisen 15.10.2025, som gjengir departementets Prop. 1 S (2025–2026). Disse har bare fastlønn og bonus, ikke pensjon.
-- **Helseforetak:** styresaker og godtgjørelsesrapporter fra Oslo universitetssykehus (hele ledergruppen, 2025), Sørlandet sykehus og Sykehuset Telemark (2024), Helse Midt-Norge RHF (ledergruppe 2024, to adm. direktører i løpet av året) og Helse Nord RHF (avtalt årslønn 2023).
+## Kilder brukt (versjon 0.2)
+- **Statlige selskaper:** selskapenes egne lederlønnsrapporter: Petoro, Nye Veier, Statnett, Posten Bring, Norsk helsenett, AS Vinmonopolet, Gassco og Mantena (2025). For 15 selskaper under Nærings- og fiskeridepartementet (2023 og 2024) er tallene hentet fra Dagsavisen 15.10.2025, som gjengir departementets Prop. 1 S (2025–2026). De har bare fastlønn og bonus, ikke pensjon.
+- **Helseforetak:** godtgjørelsesrapporter og styresaker fra Oslo universitetssykehus (hele ledergruppen, 2025), Sørlandet sykehus (2024 og 2025), Sykehuset Telemark og Sykehuspartner (2024), Helse Midt-Norge RHF (ledergruppen 2024) og Helse Nord RHF (ledergruppen 2024).
 - **Kommunale selskaper:** Sporveien AS (Oslo kommune), 2025.
-- **Statlige etater (aggregat):** Samferdselsdepartementets svar til Stortinget (Dok. 15:358, 2025–2026) med antall ansatte med «direktør» i tittelen og samlet bruttolønn per etat.
+- **Aggregater per virksomhet (`aggregater`):** svar fra statsrådene til Stortinget. Helse- og omsorgsministeren (Dok. 15:121, 2025–2026) oppgir for HOD, ni underliggende etater og alle 37 helseforetak: antall med «direktør» i tittelen, deres samlede lønn og godtgjørelse (inkl. pensjonsopptjening, pendlerbolig og -reiser), totalt antall ansatte og totale lønnskostnader. Samferdselsministeren (Dok. 15:358) oppgir det samme for samferdselsetatene, uten totaltall.
+
+## Etatsledere: hvorfor de mangler
+Lønnen til lederne av direktorater, tilsyn og etater blir ikke publisert noe sted vi har funnet:
+- Årsrapportene og årsregnskapene oppgir den ikke (sjekket: DFØ, NOKUT, Valgdirektoratet, Miljødirektoratet, Sivilombudet, NIM, Domstoladministrasjonen). Statlige virksomheter har ikke noe krav om dette, slik regnskapsloven § 7-31 gir for selskaper.
+- Departementene publiserer bare samlede tall (prosentvis lønnsvekst per virksomhet i statens lederlønnssystem, Dok. 15:3224 2024–2025).
+- Skattelistene viser all inntekt og formue, ikke lønn. De krever innlogging, og den som blir søkt opp, ser hvem som har søkt. De brukes ikke her.
+
+Det som finnes, er samlet direktørlønn per etat (se aggregater). Lønnen til hver enkelt leder kan bare fås med innsynskrav (se [innsynskrav-lederlonn.md](innsynskrav-lederlonn.md)).
 
 ## Forbehold
 - **Pensjon er ikke sammenlignbar på tvers.** Noen oppgir årets pensjonsopptjening, andre kostnadsført pensjon eller innbetaling. Sammenlign helst `fast_lonn` + `variabel_lonn`.
@@ -50,6 +58,6 @@ node data/lederlonn/bygg.mjs --verifiser  # + laster ned hver kilde og sjekker a
 1. **Etatsledere (direktorater, tilsyn, etater) mangler individuelle tall.** Lønnen for ledere i statens lederlønnssystem publiseres ikke samlet, og årsregnskapene (f.eks. DFØ 2024) oppgir den ikke. Lønnsopplysninger for statsansatte er i utgangspunktet offentlige. Et utkast til innsynskrav ligger i [innsynskrav-lederlonn.md](innsynskrav-lederlonn.md).
 2. **Prop. 1 S (2026–2027), kapittelet «Omtale av ledernes ansettelsesvilkår i heleide statlige foretak»** finnes for hvert departement og dekker alle heleide selskaper (Avinor, Bane NOR, Vy, NRK, Norsk Tipping, Statkraft, RHF-ene m.fl.) med full godtgjørelse. regjeringen.no blokkerte automatisk henting herfra; neste versjon bør lese disse kapitlene direkte og erstatte Dagsavisen-radene.
 3. **Statens eierrapport 2025**, vedlegg «Godtgjørelse til administrerende direktør 2025» (s. 146), dekker også delvis statseide selskaper. PDF-en er for stor til uttrekk med verktøyene som ble brukt; må hentes med `pdftotext` lokalt.
-4. **Øvrige helseforetak:** alle HF publiserer en årlig godtgjørelsesrapport som styresak. 4 av ca. 25 foretak er med.
+4. **Øvrige helseforetak:** alle HF publiserer en årlig godtgjørelsesrapport, ifølge helse- og omsorgsministeren (Dok. 15:199, 2025–2026). 6 av 37 foretak er med med navn og lønn; alle 37 er med i aggregatene. Mange av rapportene ligger bare som vedlegg til styresaker og er vanskelige å finne. Årsberetningene (f.eks. Sykehuset Østfold, Vestre Viken) har ikke lønnstallene.
 5. **Kommunale og fylkeskommunale selskaper:** daglig leders lønn står i note til årsregnskapet (regnskapsloven § 7-31). Regnskapsregisterets åpne API har ikke notene; må hentes fra selskapenes årsrapporter (Ruter, Lyse, Hafslund, Eviny, Oslobygg m.fl.).
-6. Første kjøring i GitHub Actions (1.12.2026): alle 24 virksomheter fikk orgnr ved eksakt navnetreff i Enhetsregisteret, og 57 av 66 rader ble funnet i kilden. regjeringen.no svarer 403 til automatiske klienter, så Dagsavisen-radene er bekreftet mot artikkelen, men ikke maskinelt mot Prop. 1 S. Statnett, Sørlandet sykehus og Helse Nord ga 404 fra Actions, og de radene er lest for hånd. Merk at antall ansatte for RHF-ene gjelder bare det regionale foretaket, ikke helseforetakene under det.
+6. Status 1.12.2026: alle 28 virksomheter har orgnr fra eksakt navnetreff i Enhetsregisteret (AS Vinmonopolet lagt inn manuelt, 817209882). Alle 74 rader ble funnet i kildedokumentet sitt ved maskinell kontroll. regjeringen.no svarer 403 til automatiske klienter, så Dagsavisen-radene er bekreftet mot artikkelen, men ikke maskinelt mot Prop. 1 S. Antall ansatte for RHF-ene gjelder bare det regionale foretaket, ikke helseforetakene under det.
