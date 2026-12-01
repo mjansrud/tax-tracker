@@ -842,13 +842,13 @@ function llPlot(rows: Leder[]) {
   const top = new Set(pts.slice(0, 3));
   const dots = pts.slice().reverse().map((l) => {
     const c = col(l.sektor), cx = X(l.ansatte!), cy = Y(l.total!);
-    const tip = `${l.org}${l.navn ? ', ' + l.navn : ''} (${l.aar}${l.helaar === false ? ', ikke helt år' : ''}): ${kr(l.total!)}, ${l.ansatte!.toLocaleString('nb-NO')} ansatte`;
+    const tip = `${l.org}${l.navn ? ', ' + l.navn : ''} (${l.aar}${l.helaar === false ? ', ikke helt år' : ''}): ${kr(l.total!)}, ${l.ansatte!.toLocaleString('nb-NO')} ansatte i den juridiske enheten`;
     return `<g class="lldot"><title>${esc(tip)}</title><circle cx="${cx}" cy="${cy}" r="10" fill="transparent"/><circle cx="${cx}" cy="${cy}" r="5" style="fill:${l.helaar === false ? 'var(--bg)' : c};stroke:${l.helaar === false ? c : 'var(--bg)'}" stroke-width="2"/>${top.has(l) ? `<text x="${cx + 8}" y="${cy + 4}" class="lllab">${esc(l.org)}</text>` : ''}</g>`;
   }).join('');
   $('llplot').innerHTML = `<div class="lllegend">${SEK.filter((k) => pts.some((p) => p.sektor === k[0])).map(([, t, c]) => `<span><b style="background:${c}"></b>${esc(t)}</span>`).join('')}<span><b style="background:var(--bg);border:2px solid var(--mut)"></b>Ikke helt år</span></div>
-    <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Toppledernes samlede godtgjørelse mot antall ansatte i virksomheten" class="llsvg">${xt.join('')}${yt.join('')}${dots}
-    <text x="${(W + m.l) / 2}" y="${H - 4}" text-anchor="middle" class="llax">Ansatte i virksomheten (logaritmisk skala)</text></svg>
-    <p class="sub">Hver prikk er én toppleder (${pts.length} med kjent antall ansatte). Hold over en prikk for navn og beløp; tabellen under har alle tallene med kilde. Størrelse forklarer bare en del av forskjellene. Ansvar, marked og eierstyring kan gi gode grunner til høyere eller lavere lønn.</p>`;
+    <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Toppledernes samlede godtgjørelse mot antall ansatte i den juridiske enheten" class="llsvg">${xt.join('')}${yt.join('')}${dots}
+    <text x="${(W + m.l) / 2}" y="${H - 4}" text-anchor="middle" class="llax">Ansatte i den juridiske enheten (logaritmisk skala)</text></svg>
+    <p class="sub">Hver prikk er én toppleder (${pts.length} med kjent antall ansatte). Antall ansatte er fra Enhetsregisteret og gjelder den juridiske enheten. For konsern er det bare morselskapet, så Hafslund, Lyse, Eidsiva og Vy har langt flere ansatte i konsernet enn det som vises. Hold over en prikk for navn og beløp; tabellen under har alle tallene med kilde. Størrelse forklarer bare en del av forskjellene. Ansvar, marked og eierstyring kan gi gode grunner til høyere eller lavere lønn.</p>`;
 }
 
 // ---------- Største leverandører på tvers av innkjøperne ----------
