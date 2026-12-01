@@ -33,6 +33,8 @@ export interface Ctx {
   /** Node i 2026-grafen (for lenker tilbake til budsjettet), om den finnes. */
   node: (id: string) => { id: string; navn: string; belop?: number } | undefined;
   value: (id: string) => number;
+  /** Ferdige signalkort fra 2026-grafen for en node (Riksrevisjonen m.m.). */
+  signaler: (id: string) => string;
 }
 
 let B: Bistand | null = null;
@@ -234,6 +236,7 @@ function panelOversikt(b: Bistand, s: State, as: Avtale[], d: Dim, gs: Grp[], to
     <p class="sub">${t.length ? `${pct(total / b.meta.total)} av norsk bistand i ${b.meta.aar}. ` : ''}${as.length.toLocaleString('nb-NO')} ${as.length === 1 ? 'avtale' : 'avtaler'}${np > 1 ? ` med ${np.toLocaleString('nb-NO')} partnere` : ''}.</p>
     ${!t.length ? `<p>Dette er alle utbetalinger av norsk bistand i ${b.meta.aar}, avtale for avtale, slik Norad publiserer dem. Klikk deg ned fra budsjettkapittel og post til organisasjonen som fikk pengene, landet og selve avtalen. Der det finnes offentlige data om neste ledd, viser vi hvem som fikk pengene videre.</p>` : ''}
     ${budsjettLenke(b, s, ctx)}
+    ${s.k ? (() => { const h = ctx.signaler(s.po != null ? `post-${s.k}-${s.po}` : `kap-${s.k}`); return h ? `<h3>Signaler</h3>${h}` : ''; })() : ''}
     ${partner ? partnerInfo(b, partner, as, s) : ''}
     <h3>Del opp etter</h3><div class="chips bchips">${chips}</div>
     ${gruppeListe(gs, s, total)}
@@ -376,6 +379,25 @@ function avtalePanel(b: Bistand, a: Avtale[], s: State, ctx: Ctx) {
   void s;
 }
 
+// ---------- Søk ----------
+/** Treff blant avtalepartnere, gjennomførere og land. Tom liste før dataene er lastet. */
+export function sok(t: string, norm: (s: string) => string): { navn: string; hva: string; kr: number; hash: string }[] {
+  if (!B) return [];
+  const b = B;
+  const p = new Map<number, number>(), g = new Map<number, number>(), l = new Map<string, number>();
+  for (const a of b.avtaler) {
+    p.set(a.p, (p.get(a.p) ?? 0) + a.kr);
+    if (a.g >= 0) g.set(a.g, (g.get(a.g) ?? 0) + a.kr);
+    for (const [x, k] of a.land) l.set(x, (l.get(x) ?? 0) + k);
+  }
+  const ut: { navn: string; hva: string; kr: number; hash: string; start: boolean }[] = [];
+  const m = (s: string) => norm(s).includes(t);
+  for (const [i, kr] of p) if (m(b.partnere[i].navn)) ut.push({ navn: b.partnere[i].navn, hva: 'bistandspartner', kr, hash: hash({ p: slug(b.partnere[i].navn) }), start: norm(b.partnere[i].navn).startsWith(t) });
+  for (const [i, kr] of g) if (!p.has(i) && m(b.partnere[i].navn)) ut.push({ navn: b.partnere[i].navn, hva: 'gjennomfører bistand', kr, hash: hash({ gj: slug(b.partnere[i].navn) }), start: norm(b.partnere[i].navn).startsWith(t) });
+  for (const [x, kr] of l) if (m(x)) ut.push({ navn: `Bistand til ${x}`, hva: 'land', kr, hash: hash({ l: slug(x) }), start: norm(x).startsWith(t) });
+  return ut.sort((a, b) => Number(b.start) - Number(a.start) || b.kr - a.kr).slice(0, 6);
+}
+
 // ---------- Inngang ----------
 export async function route(h: string, ctx: Ctx) {
   bind(ctx.crumbs); bind(ctx.panel);
@@ -385,6 +407,9 @@ export async function route(h: string, ctx: Ctx) {
   ctx.crumbs.innerHTML = crumbs(b, s);
   ctx.hint.textContent = `Bistand som faktisk ble utbetalt i ${b.meta.aar}, avtale for avtale. Klikk til høyre for å gå et ledd videre, til venstre for å gå tilbake. Stiplet betyr beregnet eller at sporet slutter.`;
   const as = utvalg(b, s);
+  // Lenker fra lenger ned på siden (f.eks. bistandsbåndet) skal vise flyten.
+  const r = ctx.crumbs.getBoundingClientRect();
+  if (r.top < 0 || r.top > innerHeight * 0.6) ctx.crumbs.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   if (s.a && as.length) { avtalePanel(b, as, s, ctx); document.title = `${as[0].tittel} – Skatteflyt`; return; }
   const total = as.reduce((t, a) => t + beløp(a, s), 0);
   const d = nesteDim(b, s, as);

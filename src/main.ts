@@ -362,7 +362,8 @@ function route() {
     if (current === 'b:' + h) return;
     current = 'b:' + h;
     bistand.route(h, { flow, panel: $('panel'), crumbs: $('crumbs'), hint: $('hint'), svg: $('flow') as unknown as SVGSVGElement,
-      node: (id) => byId.get(id), value: (id) => (byId.has(id) ? value(byId.get(id)!) : 0) })
+      node: (id) => byId.get(id), value: (id) => (byId.has(id) ? value(byId.get(id)!) : 0),
+      signaler: (id) => (sigBy.get(id) ?? []).map((s) => sigCard(s)).join('') })
       .catch((e) => { $('panel').innerHTML = `<p>Noe gikk galt: ${esc(e.message)}.</p>`; });
     return;
   }
@@ -401,12 +402,16 @@ function setupSearch() {
     const orgHits = [...orgs.values()].filter((o) => norm(o.navn).includes(t) || o.orgnr === t)
       .map((o) => ({ id: 'org-' + o.orgnr, navn: o.navn, type: 'org', sum: o.stotte.reduce((s, x) => s + x.sum, 0) + o.kontrakter.reduce((s, x) => s + (x.belop ?? 0), 0) } as any))
       .sort((a, b) => Number(norm(b.navn).startsWith(t)) - Number(norm(a.navn).startsWith(t)) || b.sum - a.sum);
-    res = [...nodeHits.slice(0, orgHits.length ? 6 : 8), ...orgHits.slice(0, 8 - Math.min(6, nodeHits.length))].slice(0, 8);
+    const bHits = bistand.sok(t, norm).map((h) => ({ id: '#' + h.hash, navn: h.navn, type: 'bistand', sum: h.kr, hva: h.hva } as any));
+    res = [...nodeHits.slice(0, orgHits.length || bHits.length ? 5 : 8), ...orgHits.slice(0, 3), ...bHits.slice(0, 3)];
+    res = [...res, ...nodeHits.slice(5), ...orgHits.slice(3), ...bHits.slice(3)].filter((x, i, a) => a.indexOf(x) === i).slice(0, 8);
     sel = 0;
-    hits.innerHTML = res.length ? res.map((n, i) => `<li role="option" id="hit${i}" aria-selected="${i === sel}" data-go="${esc(n.id)}"><span>${esc(n.navn)}</span><small>${(n as any).type === 'org' ? `selskap · ${fmtKr((n as any).sum)}` : esc(n.type === 'kapittel' && n.kap ? 'kap. ' + n.kap : TYPE[n.type])}${(n as any).type !== 'org' && n.type !== 'prosjekt' ? ' · ' + fmtKr(value(n)) : ''}</small></li>`).join('') : '<li>Ingen treff. Prøv et annet ord.</li>';
+    hits.innerHTML = res.length ? res.map((n, i) => `<li role="option" id="hit${i}" aria-selected="${i === sel}" data-go="${esc(n.id)}"><span>${esc(n.navn)}</span><small>${(n as any).type === 'bistand' ? `${esc((n as any).hva)} · ${fmtKr((n as any).sum)}` : (n as any).type === 'org' ? `selskap · ${fmtKr((n as any).sum)}` : esc(n.type === 'kapittel' && n.kap ? 'kap. ' + n.kap : TYPE[n.type])}${(n as any).type !== 'org' && (n as any).type !== 'bistand' && n.type !== 'prosjekt' ? ' · ' + fmtKr(value(n)) : ''}</small></li>`).join('') : '<li>Ingen treff. Prøv et annet ord.</li>';
     hits.hidden = false; q.setAttribute('aria-expanded', 'true');
   };
   q.addEventListener('input', show);
+  // Bistandsdata lastes først når noen begynner å søke, så partnere og land også gir treff.
+  q.addEventListener('focus', () => { bistand.load().then(() => { if (q.value.trim().length >= 2) show(); }).catch(() => {}); }, { once: true });
   q.addEventListener('keydown', (e) => {
     if (hits.hidden) return;
     if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
