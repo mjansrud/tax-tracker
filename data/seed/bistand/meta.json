@@ -1,0 +1,22 @@
+{
+  "aar": 2025,
+  "norad": {
+    "url": "https://resultater.norad.no/detaljert-data",
+    "api": "https://apim-br-online-prod.azure-api.net/resultatportal-prod-api-dotnet/microdata?from_year=2025&to_year=2025&main_region_code=&country_iso_code=&agreement_partner_group_sid=&target_area_code=&chapter_code=&format=csv&language=no",
+    "hentet": "2026-12-01",
+    "rader": 3640
+  },
+  "avtaler": {
+    "url": "https://resultater.norad.no/",
+    "hentet": "2026-12-01"
+  },
+  "ocha": {
+    "url": "https://cbpf.data.unocha.org/",
+    "api": "https://cbpfapi.unocha.org/vo2/odata",
+    "hentet": "2026-12-01"
+  },
+  "iati": {
+    "url": "https://d-portal.org/",
+    "hentet": "2026-12-01"
+  }
+}

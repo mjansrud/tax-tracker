@@ -2,6 +2,7 @@ import './style.css';
 import type { Graph, GNode, Flyt, Signal } from './types.ts';
 import { Flow, type View, type VLink, type VNode } from './flow.ts';
 import { fmtKr, pct, kr, esc } from './format.ts';
+import * as bistand from './bistand.ts';
 
 const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
 
@@ -182,6 +183,14 @@ function list(title: string, flows: Flyt[], key: 'fra' | 'til', max = 8) {
   return `<h3>${title}</h3><ul class="lst">${rows}${more}</ul>`;
 }
 
+/** Bistandskapitler: lenke ned til avtalene og hvem som fikk pengene (src/bistand.ts). */
+function bistandLenke(n: RNode) {
+  const ud = n.type === 'omrade' && n.navn === 'Utenriksdepartementet';
+  if (!ud && !((n.type === 'kapittel' || n.type === 'post') && bistand.erBistand(n.kap))) return '';
+  const h = ud ? 'b' : bistand.hashFor(n.kap!, n.type === 'post' ? n.post : undefined);
+  return `<p class="blink"><a href="#${h}">Hvem fikk pengene? Se avtalene, organisasjonene og landene i ${G.meta.aar - 1} ›</a></p>`;
+}
+
 function panelNode(n: RNode) {
   const sigs = deepSignals(n.id);
   const direct = sigBy.get(n.id) ?? [];
@@ -195,6 +204,7 @@ function panelNode(n: RNode) {
     <p class="amount">${fmtKr(value(n))}</p><p class="sub">${share(n)}</p>
     ${yours(n)}
     ${n.forklaring ? `<p>${esc(n.forklaring)}</p>` : n.type === 'post' && n.postgruppe ? `<p>${esc(PG[n.postgruppe][1])}</p>` : ''}
+    ${bistandLenke(n)}
     ${history(n)}
     ${spent(n)}
     ${helsePanel(n)}
@@ -281,6 +291,7 @@ function panelProject(id: string) {
 // ---------- Ruting ----------
 let current = '';
 function go(id: string) {
+  if (id.startsWith('#')) { location.hash = id.slice(1); return; }
   location.hash = id.startsWith('org-') ? 'o-' + id.slice(4) : (id.startsWith('prosjekt-') ? 'p-' : 'n-') + id;
 }
 
@@ -330,6 +341,14 @@ function orgRoute(orgnr: string) {
 }
 function route() {
   const h = location.hash.slice(1);
+  if (h === 'b' || h.startsWith('b/')) {
+    if (current === 'b:' + h) return;
+    current = 'b:' + h;
+    bistand.route(h, { flow, panel: $('panel'), crumbs: $('crumbs'), hint: $('hint'), svg: $('flow') as unknown as SVGSVGElement,
+      node: (id) => byId.get(id), value: (id) => (byId.has(id) ? value(byId.get(id)!) : 0) })
+      .catch((e) => { $('panel').innerHTML = `<p>Noe gikk galt: ${esc(e.message)}.</p>`; });
+    return;
+  }
   if (h.startsWith('o-')) { if (current !== 'org-' + h.slice(2)) orgRoute(h.slice(2)); return; }
   let id = h.startsWith('n-') || h.startsWith('p-') ? h.slice(2) : 'statskassen';
   if (!byId.has(id)) id = 'statskassen';
