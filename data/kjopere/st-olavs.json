@@ -1,0 +1,128 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "st-olavs",
+ "navn": "St. Olavs hospital",
+ "orgnr": null,
+ "budsjett": {
+  "departement": "Helse- og omsorgsdepartementet",
+  "kapittel": 732
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-01",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 1680000000.0,
+ "antall_kunngjoringer": 2,
+ "leverandorer": [
+  {
+   "orgnr": "911274426",
+   "navn": "NCC NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 1500000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.8929
+  },
+  {
+   "orgnr": "962392687",
+   "navn": "NORCONSULT NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 180000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.1071
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "382521-2026",
+   "navn": "Procurement of an IPL contractor for the project Senter for psykisk helse Øya - SPH, on behalf of St.Olavs Hospital HF and NTNU",
+   "dato": "2026-06-02",
+   "leverandor": "911274426",
+   "belop_nok": 1500000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_tilbud": 7,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "383777-2026",
+   "navn": "Procurement of an IPL consultant group for the project Senter for psykisk helse Øya - SPH, on behalf of St.Olavs Hospital and NTNU",
+   "dato": "2026-06-02",
+   "leverandor": "962392687",
+   "belop_nok": 180000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "0 av 2 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.0,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "konsentrasjon",
+   "tekst": "NCC NORGE AS har 89% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "911274426": {
+   "navn": "NCC NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1953-04-15",
+   "kommune": "OSLO",
+   "naering": "Bygging av veier og motorveier",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "962392687": {
+   "navn": "NORCONSULT NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1991-11-13",
+   "kommune": "BÆRUM",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"St. Olavs hospital\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101 | buyer-name ~ (\"St. Olavs Hospital\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  }
+ }
+}

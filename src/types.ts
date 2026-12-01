@@ -13,6 +13,7 @@ export interface GNode {
   id: string;
   type: NodeType;
   navn: string;
+  orgnr?: string;
   kort?: string;
   /** Beløp i kroner for budsjettåret. Avledes av flyten om det mangler. */
   belop?: number;
@@ -78,6 +79,12 @@ export interface Graph {
   direktorer: Direktorer[];
   virksomheter: Virksomhet[];
   stotte: Stotte | null;
+  ytelser?: Ytelser | null;
+  kjopere?: Kjoper[];
+  landbruk?: Landbruk | null;
+  kontroll?: { antall: number; bygget: string };
+  dekning?: Record<string, number>;
+  ufulgt?: { id: string; belop: number }[];
 }
 
 export interface Leder { org: string; orgnr?: string; sektor?: string; rolle: string; navn: string; aar: number; helaar?: boolean;
@@ -97,6 +104,14 @@ export interface Virksomhet { orgnr: string; navn: string; node: string | null;
   aar: Record<string, { drift: number; lonn: number; konsulenter: number; ikt: number; vikarer: number }> }
 
 export interface StotteGiver { orgnr: string; navn: string; sum: number; antall: number; antallMottakere: number; instrument: Record<string, number>;
-  mottakere: { orgnr: string; navn: string; sum: number; antall: number; formaal: string | null }[]; resten: { antall: number; sum: number };
-  node: string | null; merknad: string | null; skatt: boolean }
+  mottakere: { orgnr: string; navn: string; sum: number; antall: number; formaal: string | null; person?: boolean; fylke?: string }[]; resten: { antall: number; sum: number };
+  node: string | null; merknad: string | null; skatt: boolean; kilde?: string; aar?: number }
 export interface Stotte { aar: number; kilde: string; tildelinger: number; givere: StotteGiver[] }
+export interface Ytelse { kode: string; navn: string; node: string | null; personer: number; sum: number; forrige: { personer: number; sum: number } | null; merknad: string | null }
+export interface Ytelser { aar: number; kilde: string; befolkning: number | null; rader: Ytelse[] }
+export interface Kjoper { id: string; navn: string; node: string | null; kilde: string; fra: string; sum: number; kunngjoringer: number; leverandorer: number; merknad: string | null;
+  signaler: { type: string; tekst: string }[];
+  topp: { orgnr: string; navn: string; land: string | null; sum: number; antall: number; delt: number; ettTilbud: number; utenKonk: number }[] }
+export interface Foretak { orgnr: string; navn: string; kommune: string; sum: number }
+export interface Landbruk { aar: number; kilde: string; total: number; antall: number; median: number; p90: number; topp10andel: number; ordninger: Record<string, number>;
+  fylker: Record<string, { navn: string; sum: number; antall: number; topp: Foretak[] }>; topp: Foretak[]; kommuner: Record<string, { sum: number; antall: number }> }

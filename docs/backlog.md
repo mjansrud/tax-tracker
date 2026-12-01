@@ -5,20 +5,27 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 ## Pågår
 
 ## Neste
-- [ ] Tilskudd (post 70–89) til navngitte mottakere: Kulturrådet, Landbruksdirektoratet, Norad (bistandstråden). Én kilde om gangen, med kontrollsum mot posten.
+- [ ] De største postene som ikke er fulgt til mottaker (vises under «Hvor langt kan pengene følges?»): universiteter og høyskoler (kap. 260.50, tildeling per institusjon står i Prop. 1 S, men regjeringen.no er sperret for automatiske kall), innsatsstyrt finansiering per RHF, momskompensasjon per kommune, integreringstilskudd per kommune.
+- [ ] Tilskudd (post 70–89) til navngitte mottakere: pristilskudd i jordbruket (post 1150.73), Norad (bistandstråden). Kulturrådet og direkte tilskudd i jordbruket er ferdig. Én kilde om gangen, med kontrollsum mot posten.
 - [ ] Bistand (kap. 150–172) ned til organisasjon og land (egen tråd, Norads statistikk).
-- [ ] Folketrygden: antall mottakere og snittutbetaling per ordning (Nav-statistikk).
-- [ ] Statens kjøp fra leverandører: Doffin/TED-kontrakter koblet til kapitlet som betaler.
+- [ ] Folketrygden: foreldrepenger og fordeling på alder og kommune (antall og snitt for de store ytelsene er ferdig, fra SSB 07778).
+- [ ] Statens kjøp fra leverandører: flere innkjøpere og Doffin under EØS-terskelen.
 - [ ] Kommune: vis utvikling over flere år i KOSTRA og rammetilskudd per innbygger mot landet.
 - [ ] Fylkeskommunene: KOSTRA-tjenester (videregående, fylkesvei, kollektiv).
 
 ## Kvalitet og ytelse
-- [ ] graph.json er stor: del opp (kjerne + lazy-lastede detaljer per område).
-- [ ] Mobil: flyten på 390 px, lange navn, tabeller med mange kolonner.
+- [ ] graph.json er stor (2,2 MB rå): del opp (kjerne + lazy-lastede detaljer per område).
+- [ ] Mobil: gjennomgått på 390 px (lister med to linjer, støttetabellen uten formålskolonne). Gjenstår: konsulenttabellen og kommunetabellen.
 - [ ] Tilgjengelighet: tastaturnavigasjon i flyten, kontrast i mørk modus.
-- [ ] Kontroll: regnskap mot bevilgning per kapittel, varsle om kapitler som mangler kobling.
+- [ ] Kontroll: varsle når regnskapet avviker kraftig fra bevilgningen (alle kapitler har regnskapskobling i dag).
 
 ## Ferdig
+- [x] «Hvor langt kan pengene følges?»: hele forbruket klassifisert, med de største postene som mangler mottaker. NRK, Bane NOR og långivere til staten lagt til som mottakere.
+- [x] Inn = ut-kontroll for hvert ledd i strømmen (550 kontroller), vist på siden; negative poster forklart i kapittelpanelet
+- [x] Jordbruket: direkte tilskudd ned til fylke og de største foretakene (Landbruksdirektoratet), med median og konsentrasjon
+- [x] Største leverandører per statlig innkjøper (TED) i kapittelpanelet og på selskapssidene
+- [x] Hvor mange som får alderspensjon, uføretrygd, AAP, sykepenger, dagpenger, barnetrygd m.fl., og snittet per person (SSB 07778)
+- [x] Kulturrådet (Norsk kulturfond) og Fond for lyd og bilde ned til hver mottaker, med faktiske vedtak fra Kulturdirektoratets vedtaksliste
 - [x] Forskningsrådet → sektor → institusjon (Prosjektbanken), med egen drift skilt ut.
 - [x] Selskapssider (#o-orgnr): søk etter selskap, se støtte og kontrakter med strøm fra giverne.
 - [x] Helseforetak under hvert RHF, med regnskap etter kostnadstype og tjeneste (SSB 14022).
@@ -34,4 +41,3 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 
 ## Notater
 - Nav sine statistikkfiler (mottakere per ordning) er Excel med varierende oppsett per ordning. Antall mottakere og snittutbetaling for folketrygden krever en egen parser per fil; utsatt.
-- data/kjopere/ (fra prosjekt-tråden): største leverandører per statlig innkjøper fra TED. Skal kobles inn i kapittelpanelet og selskapssidene når det er på main.

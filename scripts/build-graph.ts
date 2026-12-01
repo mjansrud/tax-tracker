@@ -31,7 +31,9 @@ const flow = (fra: string, til: string, belop: number, kilde: string) => {
   if (!(belop > 0)) throw new Error(`Ugyldig beløp ${fra}→${til}: ${belop}`);
   flyt.push({ fra, til, belop: Math.round(belop), kilde });
 };
+let kontroller = 0;
 const check = (navn: string, a: number, b: number, tol = 0) => {
+  kontroller++;
   if (Math.abs(a - b) > tol) feil.push(`${navn}: ${a} ≠ ${b} (diff ${a - b})`);
 };
 
@@ -295,6 +297,110 @@ if (existsSync(join(ROOT, 'data/seed/helse.json'))) {
   }
 }
 
+// 5f. Kulturrådet og Fond for lyd og bilde: hvem fikk tilskuddene (Kulturdirektoratets vedtaksliste)
+// Beløpene er faktiske innvilgede vedtak med bevilgningsår lik budsjettåret, ikke en beregnet fordeling.
+let kultur: any = null;
+{
+  const f = listJson('data/seed').filter((x) => /kultur-\d{4}\.json$/.test(x)).sort().pop();
+  if (f) {
+    kultur = readJson<any>(f);
+    kilder.kultur = { tittel: kultur.kilde.tittel, url: kultur.kilde.url, data: kultur.kilde.data, type: 'offentlig_primær', hentet: kultur.hentet,
+      tabell: `Innvilgede vedtak med bevilgningsår ${kultur.aar}, verditype Beløp og Innkjøp (${kultur.vedtak.toLocaleString('nb-NO')} vedtak)`,
+      beregning: 'Summert per mottaker (org.nr., ellers navn og fylke). Stipendår og andre verdityper som ikke er kroner er utelatt. Vedtak fattes gjennom året, så summen vokser til året er omme.' };
+    const POST: Record<string, string> = { 'Kulturrådet': 'post-320-55', 'Fond for lyd og bilde': 'post-320-51' };
+    for (const [navn, k] of Object.entries<any>(kultur.kilder)) {
+      const post = POST[navn]; if (!post || !noder[post]) continue;
+      const inn = flyt.filter((x) => x.til === post).reduce((s, x) => s + x.belop, 0);
+      if (k.sum > inn) { feil.push(`Kultur ${navn}: vedtakene (${k.sum}) er større enn posten (${inn})`); continue; }
+      const p = slug(navn);
+      const org = k.topp.filter((m: any) => !m.person).slice(0, 40);
+      for (const m of org) {
+        let id = `kultur-${m.orgnr ?? slug(m.navn)}`; if (noder[id]) id += '-' + p;
+        add({ id, type: 'mottaker', navn: titleCaseNo(m.navn.toUpperCase()), orgType: 'kulturmottaker', side: 'ut', kilde: 'kultur', orgnr: m.orgnr ?? undefined });
+        flow(post, id, m.sum, 'kultur');
+      }
+      const vist = org.reduce((s: number, m: any) => s + m.sum, 0);
+      if (k.personer.sum > 0) { add({ id: `kultur-${p}-personer`, type: 'mottaker', navn: `Enkeltpersoner (${k.personer.mottakere.toLocaleString('nb-NO')})`, orgType: 'kulturmottaker', side: 'ut', kilde: 'kultur' }); flow(post, `kultur-${p}-personer`, k.personer.sum, 'kultur'); }
+      const andre = k.sum - vist - k.personer.sum;
+      if (andre > 0) { add({ id: `kultur-${p}-andre`, type: 'mottaker', navn: `Andre organisasjoner (${(k.mottakere - k.personer.mottakere - org.length).toLocaleString('nb-NO')})`, orgType: 'kulturmottaker', side: 'ut', kilde: 'kultur' }); flow(post, `kultur-${p}-andre`, andre, 'kultur'); }
+      if (inn - k.sum > 0) { add({ id: `kultur-${p}-ufordelt`, type: 'mottaker', navn: 'Ikke fordelt i vedtakene (ennå)', orgType: 'drift', side: 'ut', kilde: 'kultur',
+        forklaring: `Forskjellen mellom bevilgningen og summen av innvilgede vedtak med bevilgningsår ${kultur.aar}. Det kan være vedtak som ikke er fattet ennå, administrasjon som dekkes av posten, eller midler som overføres.` }); flow(post, `kultur-${p}-ufordelt`, inn - k.sum, 'kultur'); }
+      check(`Kultur ${navn}`, flyt.filter((x) => x.fra === post).reduce((s, x) => s + x.belop, 0), inn);
+      k.node = post;
+    }
+  }
+}
+
+// 5g. Trygd og stønader: hvor mange personer som får hver ytelse, og hvor mye i snitt (SSB 07778)
+let ytelser: any = null;
+if (existsSync(join(ROOT, 'data/seed/ytelser.json'))) {
+  const d = readJson<any>('data/seed/ytelser.json');
+  kilder.ytelser = { tittel: d.kilde.tittel, url: d.kilde.url, data: d.kilde.data, type: 'offentlig_primær', hentet: d.hentet,
+    tabell: `Tabell 07778, begge kjønn, år ${d.sist}: «Millionar kroner for busette personar» og «Busette personar med beløp»`, beregning: 'Snitt = sum / antall personer med beløp. Gjelder bosatte personer, så ytelser til personer bosatt i utlandet er ikke med.' };
+  const Y: [string, string, string, string][] = [
+    ['12', 'Alderspensjon', 'kap-2670', ''],
+    ['13', 'Uføretrygd', 'kap-2655', ''],
+    ['13B', 'Arbeidsavklaringspenger', 'kap-2651', ''],
+    ['17', 'Sykepenger', 'kap-2650', 'Tallet fra SSB tar med sykepenger arbeidsgiveren betaler de første 16 dagene. Budsjettet har bare det folketrygden betaler.'],
+    ['16', 'Dagpenger', 'kap-2541', ''],
+    ['20', 'Barnetrygd', 'kap-845', 'Utbetales til en av foreldrene, så antallet er mottakere, ikke barn.'],
+    ['22', 'Studiestipend', 'kap-2410', 'Med lån som er gjort om til stipend.'],
+    ['24', 'Grunn- og hjelpestønad', 'kap-2661', ''],
+    ['21', 'Bostøtte', 'post-581-70', ''],
+    ['25', 'Kontantstøtte', 'kap-844', ''],
+    ['23', 'Sosialhjelp', 'mottaker-kommunene', 'Sosialhjelp betales av kommunene, ikke over statsbudsjettet.'],
+  ];
+  const s = d.sist, f = String(Number(s) - 1);
+  ytelser = { aar: Number(s), kilde: 'ytelser', befolkning: d.ytelser['32']?.aar[s]?.personer ?? null, rader: Y.filter(([k]) => d.ytelser[k]?.aar[s]).map(([k, navn, node, merknad]) => {
+    const a = d.ytelser[k].aar[s], p = d.ytelser[k].aar[f];
+    if (!noder[node]) feil.push(`Ytelse ${navn}: fant ikke noden ${node}`);
+    return { kode: k, navn, node: noder[node] ? node : null, personer: a.personer, sum: a.sum, forrige: p ? { personer: p.personer, sum: p.sum } : null, merknad: merknad || null };
+  }) };
+}
+
+// 5h. Statlige innkjøpere: største leverandører etter tildelt kontraktsverdi i TED (data/kjopere/, fra innhenteren)
+const kjopere: any[] = [];
+if (existsSync(join(ROOT, 'data/kjopere/index.json'))) {
+  const NODE: Record<string, string> = { 'oslo-universitetssykehus': 'hf-993467049', 'st-olavs': 'hf-883974832' };
+  for (const k of readJson<any>('data/kjopere/index.json').kjopere) {
+    const f = `data/kjopere/${k.id}.json`; if (!existsSync(join(ROOT, f))) continue;
+    const d = readJson<any>(f);
+    const node = [NODE[d.id], `kap-${d.budsjett?.kapittel}`].find((x) => x && noder[x]) ?? null;
+    if (!node) feil.push(`Innkjøper ${d.id}: fant ikke noden for kapittel ${d.budsjett?.kapittel}`);
+    const kid = `kjoper-${d.id}`;
+    const ted = d.kilder?.['ted-sok'];
+    kilder[kid] = { tittel: `TED: kontrakter tildelt av ${d.navn} siden ${d.periode_fra}`, url: 'https://ted.europa.eu/', data: ted?.url, type: 'offentlig_primær', hentet: d.sist_innhentet,
+      tabell: ted?.tittel, beregning: 'Summert per leverandør. Kontrakter delt mellom flere vinnere er holdt utenfor «alene»-summen. Tildelt kontraktsverdi, ikke utbetalinger. Rammeavtaler oppgis ofte med maksimal verdi.' };
+    kjopere.push({ id: d.id, navn: d.navn, node, kilde: kid, fra: d.periode_fra, sum: d.sum_kjent_kontraktsverdi_nok, kunngjoringer: d.antall_kunngjoringer,
+      leverandorer: d.leverandorer.length, merknad: d.budsjett?.merknad ?? null, signaler: (d.signaler ?? []).map((s: any) => ({ type: s.type, tekst: s.tekst })),
+      topp: d.leverandorer.slice(0, 25).map((l: any) => ({ orgnr: /^\d{9}$/.test(l.orgnr ?? '') ? l.orgnr : '', navn: l.navn, land: l.land, sum: l.sum_alene_nok, antall: l.antall_kontrakter, delt: l.sum_delt_nok, ettTilbud: l.ett_tilbud, utenKonk: l.uten_konkurranse })) });
+  }
+}
+
+// 5i. Jordbruket: produksjons- og avløsertilskudd per foretak (Landbruksdirektoratet), fylke → foretak
+let landbruk: any = null;
+{
+  const f = listJson('data/seed').filter((x) => /landbruk-\d{4}\.json$/.test(x)).sort().pop();
+  if (f && noder['post-1150-74']) {
+    const d = readJson<any>(f);
+    kilder.landbruk = { tittel: d.kilde.tittel, url: d.kilde.url, data: d.kilde.data, type: 'offentlig_primær', hentet: d.hentet,
+      tabell: `Ett beløp per foretak: sum_produksjons_og_avloesertilskudd (${d.antall.toLocaleString('nb-NO')} foretak)`, beregning: 'Summert per fylke (to første sifre i kommunenummeret). Utbetalte søknader har godkjente verdier, søknader under behandling har omsøkte verdier.' };
+    kilder['landbruk-fordeling'] = { tittel: `Beregnet: Direkte tilskudd i ${AAR} fordelt etter foretakenes andel i søknadsår ${d.aar}`, url: d.kilde.url, type: 'beregning',
+      beregning: `Beløp = post 1150.74 i saldert budsjett ${AAR} × foretakets (eller fylkets) andel av produksjons- og avløsertilskuddet i ${d.aar}. Panelet viser de faktiske beløpene fra ${d.aar}. Posten dekker også andre direkte tilskudd enn disse.` };
+    const fy = (k: string) => String(kostra?.fylker?.[k + '00']?.navn ?? (k === '03' ? 'Oslo' : k)).split(' - ')[0].replace(/ fylkeskommune$/, '').replace(/^Oslo kommune$/, 'Oslo');
+    const fylker = Object.entries<any>(d.fylker).filter(([, v]) => v.sum > 0);
+    fordel('post-1150-74', fylker.map(([k, v]) => [`landbruk-${k}`, `Jordbruksforetak i ${fy(k)}`, v.sum, { orgType: 'jordbruk', kort: fy(k) }]), 'jordbruk', 'landbruk-fordeling', 'landbruk');
+    for (const [k, v] of fylker) {
+      const liste: [string, string, number, any][] = v.topp.map((t: any) => [`landbruk-${t.orgnr}`, titleCaseNo(t.navn.toUpperCase()), t.sum, { orgType: 'jordbruksforetak', orgnr: t.orgnr }]);
+      const rest = v.sum - v.topp.reduce((s: number, t: any) => s + t.sum, 0);
+      if (rest > 0) liste.push([`landbruk-${k}-andre`, `Andre foretak i ${fy(k)} (${(v.antall - v.topp.length).toLocaleString('nb-NO')})`, rest, { orgType: 'jordbruksforetak' }]);
+      fordel(`landbruk-${k}`, liste, 'jordbruksforetak', 'landbruk-fordeling', 'landbruk');
+    }
+    landbruk = { aar: d.aar, kilde: 'landbruk', total: d.total, antall: d.antall, median: d.median, p90: d.p90, topp10andel: d.topp10andel, ordninger: d.ordninger,
+      fylker: Object.fromEntries(fylker.map(([k, v]) => [`landbruk-${k}`, { navn: fy(k), sum: v.sum, antall: v.antall, topp: v.topp }])), topp: d.topp.slice(0, 25), kommuner: d.kommuner };
+  }
+}
+
 // 5c. Støtteregisteret: hvem fikk støtte fra Enova, Innovasjon Norge osv. (data/seed/stotte-YYYY.json)
 let stotte: any = null;
 {
@@ -310,6 +416,23 @@ let stotte: any = null;
       if (m?.node && !node) feil.push(`Støttegiver ${g.navn}: fant ikke noden ${m.node}`);
       return { ...g, node, merknad: m?.merknad || null, skatt: g.navn === 'SKATTEETATEN' };
     }) };
+  }
+  // Kulturtilskuddene vises sammen med Støtteregisteret, som egne givere med egen kilde
+  if (kultur) {
+    stotte ??= { aar: kultur.aar, kilde: 'kultur', tildelinger: 0, givere: [] };
+    const MERK: Record<string, string> = {
+      'Kulturrådet': 'Norsk kulturfond (kap. 320 post 55). Innkjøpsordningene for litteratur er med, og gir store beløp til forlagene.',
+      'Fond for lyd og bilde': 'Kap. 320 post 51.',
+      'Statens kunstnerstipend': 'Bare stipend gitt som beløp. Arbeidsstipend og garantiinntekter gis i stipendår og er ikke med her (kap. 320 post 72 og 73).',
+      'Kulturdirektoratet': 'Ordninger Kulturdirektoratet forvalter direkte, blant annet for nasjonale minoriteter og amatørteater.',
+      'Spillemidler': 'Spillemidler fra Norsk Tipping. Pengene går ikke gjennom statsbudsjettet.',
+    };
+    const kap: Record<string, string> = { 'Statens kunstnerstipend': 'post-320-72', 'Kulturdirektoratet': 'kap-320' };
+    for (const [navn, k] of Object.entries<any>(kultur.kilder)) stotte.givere.push({
+      orgnr: 'kultur-' + slug(navn), navn, sum: k.sum, antall: k.antall, antallMottakere: k.mottakere, instrument: {}, kilde: 'kultur', aar: kultur.aar,
+      mottakere: k.topp.map((m: any) => ({ orgnr: m.orgnr ?? '', navn: m.navn, sum: m.sum, antall: m.antall, formaal: kultur.ordninger[m.ordning] ?? m.ordning, person: m.person, fylke: m.fylke })),
+      resten: k.resten, node: k.node ?? (noder[kap[navn]] ? kap[navn] : null), merknad: MERK[navn] ?? null, skatt: false,
+    });
   }
 }
 
@@ -405,10 +528,44 @@ const ut = flyt.filter((f) => f.fra === 'statskassen').reduce((s, f) => s + f.be
 const inn = flyt.filter((f) => f.til === 'statskassen').reduce((s, f) => s + f.belop, 0);
 check('Statskassen inn = ut', inn, ut);
 check('Statskassen ut = sum utgifter', ut, TOTAL_1000 * 1000);
+// Hver node som sender penger videre, sender nøyaktig det den får inn (ingen kroner forsvinner eller dukker opp)
+{
+  const innTil = new Map<string, number>(), utFra = new Map<string, number>();
+  for (const f of flyt) { innTil.set(f.til, (innTil.get(f.til) ?? 0) + f.belop); utFra.set(f.fra, (utFra.get(f.fra) ?? 0) + f.belop); }
+  // Negative poster (f.eks. driftsresultat i forvaltningsbedrifter) trekkes fra kapitlet, men vises ikke som strøm
+  const neg = new Map<string, number>();
+  for (const n of Object.values(noder)) if (n.type === 'post' && (n as any).belop < 0) neg.set(`kap-${n.kap}`, (neg.get(`kap-${n.kap}`) ?? 0) + (n as any).belop);
+  for (const [id, u] of utFra) if (id !== 'statskassen' && innTil.has(id)) check(`Inn = ut for ${id}`, innTil.get(id)!, u + (neg.get(id) ?? 0));
+}
 // Merk alt under oljefondet og statsbankene som ikke-forbruk
 const merk = (id: string) => { noder[id].ikkeForbruk = true; flyt.filter((f) => f.fra === id).forEach((f) => merk(f.til)); };
 ['omrade-spu', 'omrade-statsbankene'].forEach(merk);
 const forbruk = ut - flyt.filter((f) => f.fra === 'statskassen' && noder[f.til].ikkeForbruk).reduce((s, f) => s + f.belop, 0);
+
+// Hvor langt kan pengene følges? Hvert blad i strømmen klassifiseres etter hvor konkret mottakeren er.
+const dekning: Record<string, number> = { navngitt: 0, gruppe: 0, personer: 0, drift: 0, ikkeFordelt: 0, ikkeForbruk: 0 };
+const ufulgt: { id: string; belop: number }[] = [];
+{
+  const harUt = new Set(flyt.map((f) => f.fra));
+  const forelder = new Map<string, string>(); for (const f of flyt) if (!forelder.has(f.til)) forelder.set(f.til, f.fra);
+  const under = (id: string, rot: string) => { for (let x: string | undefined = id; x; x = forelder.get(x)) if (x === rot) return true; return false; };
+  const trygd = new Set<string>((ytelser?.rader ?? []).map((r: any) => r.node).filter(Boolean));
+  const iTrygd = (id: string) => { for (let x: string | undefined = id; x; x = forelder.get(x)) if (trygd.has(x)) return true; return under(id, 'omrade-folketrygden'); };
+  for (const f of flyt) {
+    if (harUt.has(f.til)) continue;
+    const n = noder[f.til];
+    const k = n.ikkeForbruk ? 'ikkeForbruk'
+      : n.type === 'mottaker' ? (/-andre$|-personer$|-ufordelt$|^forsk-drift$/.test(n.id) || n.orgType === 'gruppe' ? 'gruppe' : 'navngitt')
+      : n.type === 'post' && n.postgruppe === 'drift' ? 'drift'
+      : iTrygd(n.id) ? 'personer' : 'ikkeFordelt';
+    dekning[k] += f.belop;
+    if (k === 'ikkeFordelt') ufulgt.push({ id: f.til, belop: f.belop });
+  }
+  // Negative poster trekkes fra kapitlene, så bladene summerer til utgiftene pluss disse fradragene
+  const negSum = Object.values(noder).filter((n) => n.type === 'post' && (n.belop ?? 0) < 0).reduce((a, n) => a + (n.belop ?? 0), 0);
+  dekning.negativePoster = negSum;
+  check('Dekning summerer til utgiftene', Object.values(dekning).reduce((a, b) => a + b, 0), ut);
+}
 
 if (feil.length) {
   console.error('Kontroll feilet:\n - ' + feil.join('\n - '));
@@ -417,7 +574,7 @@ if (feil.length) {
 
 const graph: Graph = {
   meta: { aar: AAR, generert: new Date().toISOString(), budsjett: 'Saldert budsjett 2026', total: ut, forbruk, versjon: '0.2' },
-  kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, direktorer, kostra, virksomheter, stotte,
+  kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, direktorer, kostra, virksomheter, stotte, ytelser, kjopere, landbruk, dekning, ufulgt: ufulgt.sort((a, b) => b.belop - a.belop).slice(0, 20), kontroll: { antall: kontroller, bygget: new Date().toISOString().slice(0, 10) },
 };
 mkdirSync(join(ROOT, 'public/data'), { recursive: true });
 writeFileSync(join(ROOT, 'public/data/graph.json'), JSON.stringify(graph));
