@@ -198,6 +198,7 @@ function panelNode(n: RNode) {
     ${history(n)}
     ${spent(n)}
     ${pgBar(n.id)}
+    ${arterPanel(n)}
     ${n.merknad ? `<p class="sub">${esc(n.merknad)}</p>` : ''}
     ${direct.length ? `<h3>Signaler</h3>${direct.map((s) => sigCard(s)).join('')}` : ''}
     ${below.length ? `<h3>Signaler lenger ned (${below.length})</h3><ul class="lst">${below.slice(0, 6).map((s) => `<li><button data-go="${esc(s.noder[0])}">${esc(s.tittel)}</button><span>${esc(SIGTYPE[s.type] ?? '')}</span></li>`).join('')}${below.length > 6 ? `<li><a href="#signaler" style="padding:9px 0">Se alle ${below.length} signaler</a></li>` : ''}</ul>` : ''}
@@ -415,6 +416,30 @@ function setupConsultants() {
   draw();
   const k = G.kilder[`raadata${y}`];
   $('konsrc').innerHTML = `Til sammen ${fmtKr(tot)} i ${y}${totP ? `, mot ${fmtKr(totP)} i ${p}` : ''}. Konsulenter er artskontoene 670–673 (økonomi og juss, IKT, organisasjon og kommunikasjon, og andre). Lønn er artskontoene 500–519. Kilde: ${k ? `<a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a>` : 'DFØ'}. Bare virksomheter som fører regnskap i statsregnskapet er med, ikke helseforetak og statsaksjeselskaper.`;
+}
+
+// ---------- Hva driftspengene går til (DFØ rådata, artskonto) ----------
+const ART: Record<string, [string, string]> = {
+  lonn: ['Lønn og pensjon', '#10223a'], tjenester: ['Kjøpte tjenester', '#356b9f'],
+  konsulenter: ['Konsulenter', '#ff7a1a'], lokaler: ['Husleie og lokaler', '#5b9ccc'], utstyr: ['Utstyr, varer og IKT', '#8fb8da'],
+  reiser: ['Reiser og bil', '#b9cfe3'], annet: ['Annet', '#7b8a9c'],
+};
+function arterPanel(n: RNode) {
+  const kap = n.type === 'post' && Number(n.post) < 30 ? byId.get(`kap-${n.kap}`) : n.type === 'kapittel' ? n : undefined;
+  const A = kap?.arter; if (!A) return '';
+  const ys = Object.keys(A).sort(); const y = ys[ys.length - 1], p = ys[ys.length - 2];
+  const a = A[y], b = p ? A[p] : undefined;
+  const rows = Object.keys(ART).filter((k) => (a[k] ?? 0) > 0).sort((x, z) => a[z] - a[x]);
+  const tot = rows.reduce((s, k) => s + a[k], 0);
+  if (tot <= 0) return '';
+  const k = G.kilder[`raadata${y}`];
+  return `<h3>Hva driftspengene gikk til (${y})</h3>
+    <div class="pgbar">${rows.map((r) => `<i style="flex:${(a[r] / tot * 100).toFixed(2)};background:${ART[r][1]}" title="${esc(ART[r][0])}"></i>`).join('')}</div>
+    <ul class="lst pgl">${rows.map((r) => {
+      const ch = b?.[r] ? a[r] / b[r] - 1 : null;
+      return `<li><span style="flex:1;color:inherit;white-space:normal"><i style="display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px;background:${ART[r][1]}"></i>${esc(ART[r][0])}</span><span>${fmtKr(a[r])}${ch !== null && Math.abs(ch) >= 0.1 ? ` · ${ch > 0 ? '+' : '−'}${pct(Math.abs(ch))}` : ''}</span></li>`;
+    }).join('')}</ul>
+    <p class="sub">${n.type === 'post' ? `Gjelder hele kapittel ${n.kap} sine driftsposter. ` : ''}Fra statsregnskapets artskontoer for post 01–29, uten egne inntekter. Endring er fra ${p ?? 'året før'}.${k ? ` <a href="${esc(k.url)}" rel="noopener">Kilde</a>` : ''}${k?.data ? ` · <a href="${esc(k.data)}" rel="noopener">Rådata</a>` : ''}</p>`;
 }
 
 // ---------- Hundrelappen ----------

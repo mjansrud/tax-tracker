@@ -74,6 +74,24 @@ async function raadata(aar: number) {
   const c = (n: string) => { const i = h.indexOf(n); if (i < 0) throw new Error(`Mangler kolonnen «${n}»`); return i; };
   const [cKap, cPost, cArt, cOrg, cNavn, cBel] = ['Kap', 'Post', 'Artskonto', 'Orgnr', 'Orgnavn', 'Regnskap HIÅ'].map(c);
   const v = new Map<string, any>();
+  // Hva driftspengene går til, per kapittel (post 01–29), gruppert etter artskonto
+  const gruppe = (art: string) => {
+    const a2 = art.slice(0, 2), n = Number(art);
+    if (n >= 670 && n <= 673) return 'konsulenter';
+    if (/^5\d$/.test(a2)) return 'lonn';
+    if ((n >= 674 && n <= 679) || a2 === '43' || a2 === '45') return 'tjenester';
+    if (a2 === '63' || a2 === '66') return 'lokaler';
+    if (['40', '14', '64', '65', '68', '69', '10', '11', '12'].includes(a2)) return 'utstyr';
+    if (a2 === '70' || a2 === '71') return 'reiser';
+    if (/^[3]/.test(a2) || /^2/.test(a2) || ['13', '15', '17', '19', '80', '82', '84', '88'].includes(a2)) return null;
+    return 'annet';
+  };
+  const arter = new Map<string, number>();
+  for (const r of rows.slice(head + 1)) {
+    const post0 = Number(r[cPost]);
+    if (post0 < 30) { const g = gruppe(String(r[cArt] ?? '')); if (g) { const key = `${Number(r[cKap])};${g}`; arter.set(key, (arter.get(key) ?? 0) + Number(r[cBel] ?? 0)); } }
+  }
+  writeFileSync(join(ROOT, `data/seed/regnskap/arter-${aar}.csv`), ['kapittel;gruppe;belop', ...[...arter].filter(([, b]) => Math.abs(b) >= 1000).map(([k, b]) => `${k};${Math.round(b)}`)].join('\n') + '\n');
   for (const r of rows.slice(head + 1)) {
     const org = String(r[cOrg] ?? ''); if (!org) continue;
     const art = String(r[cArt] ?? ''), b = Number(r[cBel] ?? 0), kap = Number(r[cKap]), post = Number(r[cPost]);

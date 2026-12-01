@@ -4,7 +4,10 @@ export type NodeType =
   | 'statskasse' | 'inntektsgruppe' | 'inntekt' | 'omrade' | 'kapittel'
   | 'programkategori' | 'post' | 'mottaker' | 'prosjekt' | 'gruppe';
 
-export interface Kilde { tittel: string; url: string; type?: string; hentet?: string }
+export interface Kilde { tittel: string; url: string; type?: string; hentet?: string;
+  /** Lenke direkte til rådatafilen (Excel/CSV/PDF), når den finnes */ data?: string;
+  /** Side, tabell eller kolonner i kilden */ tabell?: string; side?: string;
+  /** Hvordan tallet er regnet ut fra kilden */ beregning?: string }
 
 export interface GNode {
   id: string;
@@ -21,6 +24,8 @@ export interface GNode {
   postgruppe?: string;
   beregnet?: boolean;
   /** Kommune/fylkeskommune: faktiske tall fra siste KOSTRA-år (kroner) */
+  /** Driftsutgifter (post 01–29) per år og utgiftstype, fra DFØ rådata (kroner) */
+  arter?: Record<string, Record<string, number>>;
   kommune?: { kode: string; ramme: number; skatt: number | null; innbyggere: number | null };
   /** Sant for utlån og sparing i oljefondet, som ikke er forbruk. */
   ikkeForbruk?: boolean;
