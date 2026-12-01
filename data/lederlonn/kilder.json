@@ -319,5 +319,21 @@
     "url": "https://helse-mr.no/49f18d/siteassets/documents/om-oss/rapport_om_godtgjorelse_til_ledende_personer.pdf",
     "type": "primær",
     "enhet": "1000 kr"
+  },
+  {
+    "id": "hafslund-ar-2024",
+    "utgiver": "Hafslund AS",
+    "tittel": "Annual report 2024, note 7.1 Remuneration to senior executives (børsmelding)",
+    "url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/04/03/642976_Annual%20report%202024%20-%20Hafslund.pdf",
+    "type": "primær",
+    "enhet": "kr"
+  },
+  {
+    "id": "bir-regnskap-2025",
+    "utgiver": "BIR AS",
+    "tittel": "Regnskap 2025, note 5 Ytelser til ledende personer",
+    "url": "https://bir.no/media/13497/regnskap-2025_sider.pdf",
+    "type": "primær",
+    "enhet": "1000 kr"
   }
 ]

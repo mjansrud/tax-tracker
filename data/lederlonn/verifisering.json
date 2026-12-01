@@ -486,5 +486,17 @@
  "hmr-2022-ad": {
   "status": "funnet_i_kilde",
   "kjort": "2026-12-01"
+ },
+ "hafslund-2024-kraft": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "hafslund-2024-cfo": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "bir-2025-ks": {
+  "status": "funnet_uten_navn",
+  "kjort": "2026-12-01"
  }
 }

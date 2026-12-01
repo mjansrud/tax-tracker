@@ -509,6 +509,23 @@
   },
   "hentet": "2026-12-01"
  },
+ "983495400": {
+  "organisasjon": "BIR AS",
+  "orgnr": "983495400",
+  "navn_brreg": "BIR AS",
+  "organisasjonsform": "AS",
+  "antall_ansatte": 53,
+  "ansatte_registrert": "2026-11-10",
+  "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/983495400",
+  "regnskap": {
+   "periode_til": "2025-12-31",
+   "driftsinntekter": 1464060000,
+   "driftskostnader": 1281852000,
+   "valuta": "NOK",
+   "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/983495400"
+  },
+  "hentet": "2026-12-01"
+ },
  "983609155": {
   "organisasjon": "Enova SF",
   "orgnr": "983609155",
