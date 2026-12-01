@@ -891,7 +891,9 @@ document.addEventListener('toggle', (e) => { const d = e.target as HTMLElement; 
 function setupToc() {
   const links = [...document.querySelectorAll<HTMLAnchorElement>('.toc a')];
   const sync = () => links.forEach((a) => { const t = document.getElementById(a.hash.slice(1)); a.parentElement!.hidden = !t || t.hidden; });
-  sync(); setTimeout(sync, 1500);
+  sync();
+  const mo = new MutationObserver(sync);
+  links.forEach((a) => { const t = document.getElementById(a.hash.slice(1)); if (t) mo.observe(t, { attributes: true, attributeFilter: ['hidden'] }); });
   const io = new IntersectionObserver((es) => {
     for (const e of es) if (e.isIntersecting) {
       links.forEach((a) => a.toggleAttribute('aria-current', a.hash === '#' + e.target.id));
