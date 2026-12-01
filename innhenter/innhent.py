@@ -203,7 +203,7 @@ def fra_sokefelt(n):
     valuta = (liste(n.get("total-value-cur")) or [None])[0]
     verdi = tall(str(n.get("total-value"))) if n.get("total-value") is not None else tall(n.get("result-value-notice"))
     koder, verdier = liste(n.get("received-submissions-type-code")), liste(n.get("received-submissions-type-val"))
-    tilbud = [int(tall(v)) for k, v in zip(koder, verdier) if k in ("tenders", "t-esubm") and tall(v) is not None]
+    tilbud = [int(tall(v)) for k, v in zip(koder, verdier) if k in ("tenders", "t-esubm") and tall(v)]  # 0 = ikke oppgitt
     if not vinnere and verdi is None:
         return None
     return {"skjema": "ted-api", "tittel": flerspraklig(n.get("title-proc")) or flerspraklig(n.get("notice-title")),

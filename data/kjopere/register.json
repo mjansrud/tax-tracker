@@ -1,0 +1,178 @@
+{
+ "merknad": "Statlige innkjøpere som følges. budsjett.kapittel er kapitlet som finansierer innkjøperen helt eller delvis; for helseforetak og Bane NOR går pengene via et mellomledd (RHF-ene, Jernbanedirektoratet). Helseforetak som kjøper via Sykehusinnkjøp eller Sykehusbygg, og som ikke ga treff i TED under eget navn, er tatt ut (Helse Bergen, UNN, Ahus, Helse Stavanger).",
+ "kjopere": [
+  {
+   "id": "statens-vegvesen",
+   "navn": "Statens vegvesen",
+   "ted_sok": [
+    "Statens vegvesen"
+   ],
+   "budsjett": {
+    "departement": "Samferdselsdepartementet",
+    "kapittel": 1320
+   }
+  },
+  {
+   "id": "nye-veier",
+   "navn": "Nye Veier",
+   "ted_sok": [
+    "Nye Veier"
+   ],
+   "budsjett": {
+    "departement": "Samferdselsdepartementet",
+    "kapittel": 1321,
+    "merknad": "Tilskudd til Nye Veier AS; selskapet kjøper inn selv"
+   }
+  },
+  {
+   "id": "bane-nor",
+   "navn": "Bane NOR",
+   "ted_sok": [
+    "Bane NOR"
+   ],
+   "budsjett": {
+    "departement": "Samferdselsdepartementet",
+    "kapittel": 1352,
+    "merknad": "Jernbanedirektoratet kjøper infrastrukturtjenester av Bane NOR SF"
+   }
+  },
+  {
+   "id": "statsbygg",
+   "navn": "Statsbygg",
+   "ted_sok": [
+    "Statsbygg"
+   ],
+   "budsjett": {
+    "departement": "Digitaliserings- og forvaltningsdepartementet",
+    "kapittel": 2445
+   }
+  },
+  {
+   "id": "forsvarsmateriell",
+   "navn": "Forsvarsmateriell",
+   "ted_sok": [
+    "Forsvarsmateriell"
+   ],
+   "budsjett": {
+    "departement": "Forsvarsdepartementet",
+    "kapittel": 1760
+   }
+  },
+  {
+   "id": "forsvarsbygg",
+   "navn": "Forsvarsbygg",
+   "ted_sok": [
+    "Forsvarsbygg"
+   ],
+   "budsjett": {
+    "departement": "Forsvarsdepartementet",
+    "kapittel": 1710
+   }
+  },
+  {
+   "id": "forsvaret",
+   "navn": "Forsvaret",
+   "ted_sok": [
+    "Forsvarets logistikkorganisasjon",
+    "Forsvaret"
+   ],
+   "budsjett": {
+    "departement": "Forsvarsdepartementet",
+    "kapittel": 1720
+   }
+  },
+  {
+   "id": "nav",
+   "navn": "Arbeids- og velferdsetaten",
+   "ted_sok": [
+    "Arbeids- og velferdsetaten",
+    "NAV"
+   ],
+   "budsjett": {
+    "departement": "Arbeids- og inkluderingsdepartementet",
+    "kapittel": 605
+   }
+  },
+  {
+   "id": "politiet",
+   "navn": "Politiets fellestjenester",
+   "ted_sok": [
+    "Politiets fellestjenester",
+    "Politidirektoratet"
+   ],
+   "budsjett": {
+    "departement": "Justis- og beredskapsdepartementet",
+    "kapittel": 440
+   }
+  },
+  {
+   "id": "skatteetaten",
+   "navn": "Skatteetaten",
+   "ted_sok": [
+    "Skatteetaten"
+   ],
+   "budsjett": {
+    "departement": "Finansdepartementet",
+    "kapittel": 1618
+   }
+  },
+  {
+   "id": "dfo",
+   "navn": "Direktoratet for forvaltning og økonomistyring",
+   "ted_sok": [
+    "Direktoratet for forvaltning og økonomistyring",
+    "DFØ"
+   ],
+   "budsjett": {
+    "departement": "Finansdepartementet",
+    "kapittel": 1605
+   }
+  },
+  {
+   "id": "sykehusinnkjop",
+   "navn": "Sykehusinnkjøp",
+   "ted_sok": [
+    "Sykehusinnkjøp"
+   ],
+   "budsjett": {
+    "departement": "Helse- og omsorgsdepartementet",
+    "kapittel": 732,
+    "merknad": "Felles innkjøp for de regionale helseforetakene"
+   }
+  },
+  {
+   "id": "sykehusbygg",
+   "navn": "Sykehusbygg",
+   "ted_sok": [
+    "Sykehusbygg"
+   ],
+   "budsjett": {
+    "departement": "Helse- og omsorgsdepartementet",
+    "kapittel": 732
+   }
+  },
+  {
+   "id": "oslo-universitetssykehus",
+   "navn": "Oslo universitetssykehus",
+   "ted_sok": [
+    "Oslo universitetssykehus"
+   ],
+   "budsjett": {
+    "departement": "Helse- og omsorgsdepartementet",
+    "kapittel": 732
+   }
+  },
+  {
+   "id": "st-olavs",
+   "navn": "St. Olavs hospital",
+   "ted_sok": [
+    "St. Olavs hospital",
+    "St. Olavs Hospital"
+   ],
+   "budsjett": {
+    "departement": "Helse- og omsorgsdepartementet",
+    "kapittel": 732
+   }
+  }
+ ]
+}
