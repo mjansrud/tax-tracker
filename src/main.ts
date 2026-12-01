@@ -699,6 +699,8 @@ function kommunePanel(n: RNode) {
     <li><span style="flex:1;color:inherit">Rammetilskudd fra staten</span><span>${fmtKr(k.ramme)}</span></li>
     ${k.skatt ? `<li><span style="flex:1;color:inherit">Skatt på inntekt og formue</span><span>${fmtKr(k.skatt)}</span></li>` : ''}
     ${k.innbyggere ? `<li><span style="flex:1;color:inherit">Innbyggere</span><span>${k.innbyggere.toLocaleString('nb-NO')}</span></li>` : ''}</ul>
+    ${(() => { const L = G.landbruk, l = L?.kommuner[k.kode]; if (!L || !l) return ''; const fy = `landbruk-${k.kode.slice(0, 2)}`;
+      return `<p class="sub">I tillegg fikk ${l.antall.toLocaleString('nb-NO')} jordbruksforetak i kommunen ${fmtKr(l.sum)} i produksjons- og avløsertilskudd fra staten (søknadsår ${L.aar}, <a href="${esc(G.kilder[L.kilde]?.url ?? '')}" rel="noopener">Landbruksdirektoratet</a>).${byId.has(fy) ? ` <a href="#n-${fy}">Se foretakene i fylket</a>.` : ''}</p>`; })()}
     <p class="sub">Rammetilskudd${per(k.ramme)}. Beløpet øverst er ${G.meta.aar}-budsjettet fordelt etter kommunens andel i ${y}, så det er et anslag. Tallene i denne lista er fra kommuneregnskapet.</p>
     ${n.type === 'mottaker' && n.id.startsWith('kommune-') ? kommuneHtml(k.kode, true) : ''}`;
 }
