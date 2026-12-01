@@ -1,0 +1,287 @@
+{
+ "petoro-2025-ad": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "nyeveier-2025-ad": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "statnett-2025-ks": {
+  "status": "ikke_lest",
+  "feil": "HTTP 404",
+  "kjort": "2026-12-01"
+ },
+ "posten-2025-ks": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "nfd-2024-argentum": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "nfd-2023-argentum": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "nfd-2024-baneservice": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "nfd-2023-baneservice": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "nfd-2024-fhf": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "nfd-2023-fhf": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "nfd-2024-investinor": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "nfd-2023-investinor": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "nfd-2024-innovasjonnorge": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "nfd-2023-innovasjonnorge": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "nfd-2024-mantena": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "nfd-2023-mantena": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "nfd-2024-mesta": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "nfd-2023-mesta": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "nfd-2024-sjomatradet": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "nfd-2023-sjomatradet": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "nfd-2024-nysno": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "nfd-2023-nysno": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "nfd-2024-posten": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "nfd-2023-posten": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "nfd-2024-siva": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "nfd-2023-siva": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "nfd-2024-spacenorway": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "nfd-2023-spacenorway": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "nfd-2024-statkraft": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "nfd-2023-statkraft": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "nfd-2024-snsk": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "nfd-2023-snsk": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "nfd-2024-allstad": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "sporveien-2025-ks": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "ous-2025-ad": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "ous-2025-viseadm": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "ous-2025-forskdir": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "ous-2025-lieng": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "ous-2025-virksomhetsstyring": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "ous-2025-utvikling": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "ous-2025-tonseth": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "ous-2025-bjorstad": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "ous-2025-duetonnessen": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "ous-2025-ssmeland": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "ous-2025-skraastad": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "ous-2025-teigstad": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "ous-2025-bendz": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "ous-2025-matussek": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "ous-2025-hogetveit": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "ous-2025-ruud": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "ous-2025-ringen": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "ous-2025-medhus": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "ous-2025-figved": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "ous-2025-olsen": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "ous-2025-nyberg": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "ous-2025-ugreninov": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "sshf-2024-ad": {
+  "status": "ikke_lest",
+  "feil": "HTTP 404",
+  "kjort": "2026-12-01"
+ },
+ "sthf-2024-ad": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "hmn-2024-ad-frich": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "hmn-2024-ad-slordahl": {
+  "status": "avvik",
+  "mangler": [
+   "andre_ytelser"
+  ],
+  "kjort": "2026-12-01"
+ },
+ "hmn-2024-konst-ad": {
+  "status": "avvik",
+  "mangler": [
+   "andre_ytelser"
+  ],
+  "kjort": "2026-12-01"
+ },
+ "hmn-2024-okonomi": {
+  "status": "avvik",
+  "mangler": [
+   "andre_ytelser"
+  ],
+  "kjort": "2026-12-01"
+ },
+ "hmn-2024-org": {
+  "status": "avvik",
+  "mangler": [
+   "andre_ytelser"
+  ],
+  "kjort": "2026-12-01"
+ },
+ "hmn-2024-komm": {
+  "status": "avvik",
+  "mangler": [
+   "andre_ytelser"
+  ],
+  "kjort": "2026-12-01"
+ },
+ "hmn-2024-eier": {
+  "status": "avvik",
+  "mangler": [
+   "andre_ytelser"
+  ],
+  "kjort": "2026-12-01"
+ },
+ "hn-2023-ad": {
+  "status": "ikke_lest",
+  "feil": "HTTP 404",
+  "kjort": "2026-12-01"
+ }
+}

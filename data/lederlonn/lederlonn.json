@@ -145,7 +145,8 @@
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": "Kilde i 1000 kr. Variabel = kontantgodtgjørelse (9 % av fastlønn). 2024: fastlønn 5 282 / variabel 390 / total 6 080 (1000 kr)."
   },
@@ -180,7 +181,8 @@
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": "Kilde i 1000 kr. Ingen incentivordninger."
   },
@@ -216,7 +218,8 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "ikke_lest",
-    "feil": "HTTP 404"
+    "feil": "HTTP 404",
+    "kjort": "2026-12-01"
    },
    "merknad": "Kilde i 1000 kr. 100 % fast godtgjørelse. Konsernsjef fra 1.6.2024."
   },
@@ -251,7 +254,8 @@
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": "Kilde i 1000 kr. Fast_lonn er utbetalt grunnlønn inkl. feriepenger; avtalt grunnlønn er 6 865. Ingen bonusordning."
   },
@@ -286,7 +290,8 @@
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": "Kun fastlønn og bonus oppgitt."
   },
@@ -321,7 +326,8 @@
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -356,7 +362,8 @@
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -391,7 +398,8 @@
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -426,7 +434,8 @@
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -461,7 +470,8 @@
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -496,7 +506,8 @@
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -531,7 +542,8 @@
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -566,7 +578,8 @@
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -601,7 +614,8 @@
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -636,7 +650,8 @@
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": "Nedgang fra 2023 kan skyldes lederbytte; ikke kontrollert."
   },
@@ -671,7 +686,8 @@
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -706,7 +722,8 @@
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -741,7 +758,8 @@
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -776,7 +794,8 @@
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -811,7 +830,8 @@
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -846,7 +866,8 @@
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -881,7 +902,8 @@
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -916,7 +938,8 @@
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -951,7 +974,8 @@
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -986,7 +1010,8 @@
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -1021,7 +1046,8 @@
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -1056,7 +1082,8 @@
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -1091,7 +1118,8 @@
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -1126,7 +1154,8 @@
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -1161,7 +1190,8 @@
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -1196,7 +1226,8 @@
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -1231,7 +1262,8 @@
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -1266,7 +1298,8 @@
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -1301,7 +1334,8 @@
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": "Fast_lonn er utbetalt bruttolønn og inkluderer kompensasjon for pensjonsendring 133 292; årslønn ved årsslutt er 3 090 575. Pensjon = innbetaling inkl. AFP. Ingen bonusordninger."
   },
@@ -1336,7 +1370,8 @@
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -1371,7 +1406,8 @@
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -1406,7 +1442,8 @@
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -1441,7 +1478,8 @@
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -1476,7 +1514,8 @@
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -1511,7 +1550,8 @@
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -1546,7 +1586,8 @@
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": "Variabel lønn kan omfatte klinisk merarbeid; ikke spesifisert i uttrekket."
   },
@@ -1581,7 +1622,8 @@
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -1616,7 +1658,8 @@
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -1651,7 +1694,8 @@
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -1686,7 +1730,8 @@
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -1721,7 +1766,8 @@
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -1756,7 +1802,8 @@
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -1791,7 +1838,8 @@
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -1826,7 +1874,8 @@
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -1861,7 +1910,8 @@
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -1896,7 +1946,8 @@
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -1931,7 +1982,8 @@
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -1966,7 +2018,8 @@
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -2001,7 +2054,8 @@
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -2036,7 +2090,8 @@
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -2071,7 +2126,8 @@
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -2107,7 +2163,8 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "ikke_lest",
-    "feil": "HTTP 404"
+    "feil": "HTTP 404",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -2142,7 +2199,8 @@
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": null
   },
@@ -2177,7 +2235,8 @@
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
-    "status": "funnet_i_kilde"
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
    },
    "merknad": "Kilde i 1000 kr."
   },
@@ -2215,7 +2274,8 @@
     "status": "avvik",
     "mangler": [
      "andre_ytelser"
-    ]
+    ],
+    "kjort": "2026-12-01"
    },
    "merknad": "Kilde i 1000 kr."
   },
@@ -2253,7 +2313,8 @@
     "status": "avvik",
     "mangler": [
      "andre_ytelser"
-    ]
+    ],
+    "kjort": "2026-12-01"
    },
    "merknad": "Kilde i 1000 kr."
   },
@@ -2291,7 +2352,8 @@
     "status": "avvik",
     "mangler": [
      "andre_ytelser"
-    ]
+    ],
+    "kjort": "2026-12-01"
    },
    "merknad": "Kilde i 1000 kr."
   },
@@ -2329,7 +2391,8 @@
     "status": "avvik",
     "mangler": [
      "andre_ytelser"
-    ]
+    ],
+    "kjort": "2026-12-01"
    },
    "merknad": "Kilde i 1000 kr."
   },
@@ -2367,7 +2430,8 @@
     "status": "avvik",
     "mangler": [
      "andre_ytelser"
-    ]
+    ],
+    "kjort": "2026-12-01"
    },
    "merknad": "Kilde i 1000 kr."
   },
@@ -2405,7 +2469,8 @@
     "status": "avvik",
     "mangler": [
      "andre_ytelser"
-    ]
+    ],
+    "kjort": "2026-12-01"
    },
    "merknad": "Kilde i 1000 kr."
   },
@@ -2441,7 +2506,8 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "ikke_lest",
-    "feil": "HTTP 404"
+    "feil": "HTTP 404",
+    "kjort": "2026-12-01"
    },
    "merknad": "Kun årslønn; pensjon og andre ytelser ikke oppgitt i kilden."
   }

@@ -8,6 +8,7 @@ Datasettet viser hva toppledere (og der det finnes, hele ledergruppen) i statlig
 | `registreringer.csv` | Kuratert grunnlag: én rad per person per år. Beløp i hele kroner. Redigeres for hånd. |
 | `kilder.json` | Alle kilder med utgiver, tittel, URL, type (primær/sekundær) og enheten kilden oppgir beløp i. |
 | `aggregater.csv` | Tall som bare finnes samlet per virksomhet (f.eks. antall «direktører» og samlet lønn per etat). |
+| `verifisering.json` | Resultat av siste `--verifiser` per rad (beholdes ved vanlige bygg). |
 | `organisasjoner.json` | Orgnr, antall ansatte og driftsinntekter fra Brønnøysundregistrene (fylles av `--berik`). |
 | `bygg.mjs` | Validerer, beriker og skriver `lederlonn.json`. |
 | `lederlonn.json` | Ferdig datasett for nettsiden. Ikke rediger for hånd. |
@@ -25,7 +26,7 @@ node data/lederlonn/bygg.mjs --verifiser  # + laster ned hver kilde og sjekker a
 - `belop_kr`: `fast_lonn`, `variabel_lonn` (bonus), `pensjon` (pensjonsopptjening/-kostnad slik kilden oppgir), `andre_ytelser`, `total_godtgjorelse` (`total_type` = `oppgitt` fra kilden eller `beregnet` som sum), og `fast_pluss_variabel` (eneste tall som finnes for alle rader).
 - `org_storrelse`: antall ansatte (Enhetsregisteret/Aa-registeret) og driftsinntekter (siste årsregnskap i Regnskapsregisteret). Brukes til sammenligninger som lønn i forhold til størrelse.
 - `kontroll`: `primærkilde lest` (tallet er lest i virksomhetens egen rapport) eller `sekundærkilde` (gjengitt av media fra en offisiell kilde).
-- `verifisering` (fylles av `--verifiser`): `funnet_i_kilde` betyr at alle beløpene står i kildeteksten innenfor ca. 1 500 tegn fra personens etternavn eller virksomhetens navn. `funnet_men_spredt` og `funnet_uten_navn` betyr at tallene finnes, men ikke samlet ved navnet, og må sjekkes manuelt. `avvik` lister beløp som ikke ble funnet.
+- `verifisering` (fylles av `--verifiser`): `funnet_i_kilde` betyr at alle beløpene står i kildeteksten innenfor ca. 1 500 tegn fra personens etternavn eller virksomhetens navn. `funnet_men_spredt` og `funnet_uten_navn` betyr at tallene finnes, men ikke samlet ved navnet, og må sjekkes manuelt. `avvik` lister beløp som ikke ble funnet. Beløp under tre sifre i kildens enhet (f.eks. 4 i en tabell i 1000 kr) sjekkes ikke, fordi de gir for mange tilfeldige treff. `ikke_lest` betyr at kilden ikke kunne lastes ned (f.eks. HTTP 404 eller 403). Da står tallet slik det ble lest for hånd.
 - For sekundærkilder slår skriptet også opp den offisielle kilden de siterer (`primaerkilde_url` i `kilder.json`). Står tallene der, blir `kilde_url` byttet til primærkilden, `kildetype` blir `primær (bekreftet maskinelt)`, og medieartikkelen beholdes i `sekundaerkilde_url`.
 
 ## Automatisk kjøring
@@ -51,4 +52,4 @@ node data/lederlonn/bygg.mjs --verifiser  # + laster ned hver kilde og sjekker a
 3. **Statens eierrapport 2025**, vedlegg «Godtgjørelse til administrerende direktør 2025» (s. 146), dekker også delvis statseide selskaper. PDF-en er for stor til uttrekk med verktøyene som ble brukt; må hentes med `pdftotext` lokalt.
 4. **Øvrige helseforetak:** alle HF publiserer en årlig godtgjørelsesrapport som styresak. 4 av ca. 25 foretak er med.
 5. **Kommunale og fylkeskommunale selskaper:** daglig leders lønn står i note til årsregnskapet (regnskapsloven § 7-31). Regnskapsregisterets åpne API har ikke notene; må hentes fra selskapenes årsrapporter (Ruter, Lyse, Hafslund, Eviny, Oslobygg m.fl.).
-6. `--berik` og `--verifiser` er ikke kjørt mot de ekte kildene ennå, fordi data.brreg.no og kildesidene ikke var tilgjengelige fra byggemiljøet. Første kjøring i GitHub Actions gjør det. `--berik` slår opp orgnr på eksakt navn og skriver hva den fant; kontroller treffene.
+6. Første kjøring i GitHub Actions (1.12.2026): alle 24 virksomheter fikk orgnr ved eksakt navnetreff i Enhetsregisteret, og 57 av 66 rader ble funnet i kilden. regjeringen.no svarer 403 til automatiske klienter, så Dagsavisen-radene er bekreftet mot artikkelen, men ikke maskinelt mot Prop. 1 S. Statnett, Sørlandet sykehus og Helse Nord ga 404 fra Actions, og de radene er lest for hånd. Merk at antall ansatte for RHF-ene gjelder bare det regionale foretaket, ikke helseforetakene under det.

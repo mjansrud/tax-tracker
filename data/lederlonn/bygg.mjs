@@ -188,7 +188,9 @@ if (BERIK) {
 }
 
 // Kildeverifisering
-const verifisering = {};
+// Resultatet av siste --verifiser lagres i verifisering.json, så vanlige bygg (og npm test) beholder det.
+const verFil = join(DIR, 'verifisering.json');
+const verifisering = existsSync(verFil) ? JSON.parse(await readFile(verFil, 'utf8')) : {};
 
 // Finner beløpene nær organisasjonens eller personens navn i kildeteksten, så et tilfeldig likt tall
 // et annet sted i et stort dokument ikke gir falskt treff.
@@ -200,7 +202,8 @@ function ankre(r) {
   return a.map(x => x.toLowerCase());
 }
 function sjekkRad(tekst, r, enheter) {
-  const felter = BELOP.filter(f => tall(r[f]));
+  // Beløp som blir kortere enn tre sifre i kildens enhet (f.eks. 4 i 1000 kr) er for tvetydige til å søke etter og hoppes over.
+  const felter = BELOP.filter(f => tall(r[f]) && enheter.some(e => belopVarianter(tall(r[f]), e).length));
   const finnes = (vindu, f) => enheter.some(e => belopVarianter(tall(r[f]), e).some(s => vindu.includes(s)));
   const lav = tekst.toLowerCase();
   let ankerFunnet = false;
@@ -222,11 +225,11 @@ if (VERIFISER) {
     if (!rader.length) continue;
     try {
       const tekst = (await kildetekst(k)).replace(/\s+/g, ' ');
-      for (const r of rader) verifisering[r.id] = sjekkRad(tekst, r, [k.enhet]);
+      for (const r of rader) verifisering[r.id] = { ...sjekkRad(tekst, r, [k.enhet]), kjort: new Date().toISOString().slice(0, 10) };
       console.log(`  ${k.id}: ${rader.filter(r => verifisering[r.id].status === 'funnet_i_kilde').length}/${rader.length} rader funnet`);
     } catch (e) {
       console.warn(`  ${k.id}: kunne ikke lese (${e.message})`);
-      for (const r of rader) verifisering[r.id] = { status: 'ikke_lest', feil: e.message };
+      for (const r of rader) verifisering[r.id] = { status: 'ikke_lest', feil: e.message, kjort: new Date().toISOString().slice(0, 10) };
     }
     // Sekundærkilder: prøv å bekrefte tallene i den offisielle kilden de siterer.
     if (k.primaerkilde_url) {
@@ -244,6 +247,13 @@ if (VERIFISER) {
       }
     }
   }
+}
+
+if (VERIFISER) {
+  const dato = new Date().toISOString().slice(0, 10);
+  for (const id of Object.keys(verifisering)) if (!reg.some(r => r.id === id)) delete verifisering[id];
+  for (const r of reg) if (verifisering[r.id]) verifisering[r.id].kjort ??= dato;
+  await writeFile(verFil, JSON.stringify(verifisering, null, 1) + '\n');
 }
 
 // Bygg utdata
