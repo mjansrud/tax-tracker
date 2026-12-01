@@ -5,7 +5,7 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 ## Pågår
 
 ## Neste
-- [ ] Tilskudd (post 70–89) til navngitte mottakere: Forskningsrådets prosjektbank, Kulturrådet, Innovasjon Norge, Enova, Landbruksdirektoratet. Én kilde om gangen, med kontrollsum mot posten.
+- [ ] Tilskudd (post 70–89) til navngitte mottakere: Kulturrådet, Landbruksdirektoratet, Norad (bistandstråden). Én kilde om gangen, med kontrollsum mot posten.
 - [ ] Bistand (kap. 150–172) ned til organisasjon og land (egen tråd, Norads statistikk).
 - [ ] Folketrygden: antall mottakere og snittutbetaling per ordning (Nav-statistikk).
 - [ ] Statens kjøp fra leverandører: Doffin/TED-kontrakter koblet til kapitlet som betaler.
@@ -19,6 +19,7 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 - [ ] Kontroll: regnskap mot bevilgning per kapittel, varsle om kapitler som mangler kobling.
 
 ## Ferdig
+- [x] Forskningsrådet → sektor → institusjon (Prosjektbanken), med egen drift skilt ut.
 - [x] Selskapssider (#o-orgnr): søk etter selskap, se støtte og kontrakter med strøm fra giverne.
 - [x] Helseforetak under hvert RHF, med regnskap etter kostnadstype og tjeneste (SSB 14022).
 - [x] Støtteregisteret: navngitte selskaper som fikk støtte, per giver (Enova, Innovasjon Norge, Forskningsrådet m.fl.).
