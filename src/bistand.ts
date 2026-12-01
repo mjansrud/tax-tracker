@@ -357,6 +357,7 @@ const norgesDel = (f: Fond, usd: number) => (f.norge_nok * usd) / (f.tildelt_usd
 function sporSlutt(b: Bistand, a: Avtale, harNeste: boolean, fond = false): string {
   const P = b.partnere[a.p];
   if (P.navn === 'Norfund') return 'Norfund publiserer hver investering med beløp, men ikke hvilken del av statens kapital som gikk til hvilken investering. Selskapene og fondene Norfund investerer i, rapporterer til Norfund.';
+  if (/^MPTF/.test(P.navn)) return 'Dette er et FN-fellesfond forvaltet av MPTF-kontoret. Fondet overfører pengene videre til FN-organisasjoner, og overføringene vises per fond på mptf.undp.org. Dataene finnes ikke i et format vi har kunnet koble automatisk ennå.';
   if (fond) return 'OCHA publiserer hvilke organisasjoner og prosjekter fondet finansierte. Prosjektrapportene, og eventuelle underpartnere hos hver organisasjon, er ikke åpne data.';
   if (harNeste) return 'Lenger enn dette finnes det ikke offentlige data på avtalenivå.';
   if (/Kjernestøtte/.test(a.type)) return `Dette er kjernestøtte. Pengene går inn i ${P.navn} sitt felles budsjett sammen med andre lands bidrag, og kan ikke følges videre krone for krone. Organisasjonens egne årsrapporter og revisjon viser hva fellesbudsjettet går til.`;
