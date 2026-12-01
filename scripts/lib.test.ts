@@ -109,3 +109,14 @@ test('Ytelser: antall mottakere per trygd er koblet til riktig kapittel', () => 
   assert.ok(ap.personer > 900000 && ap.sum / ap.personer > 200000);
   assert.ok(g.ytelser.rader.every((r: any) => r.node && g.noder[r.node]));
 });
+
+test('Innkjøpere: hver innkjøper er koblet til en node og har navngitte leverandører med kilde', () => {
+  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  assert.ok(g.kjopere.length >= 10);
+  for (const k of g.kjopere) {
+    assert.ok(k.node && g.noder[k.node], `${k.id} mangler node`);
+    assert.ok(g.kilder[k.kilde], `${k.id} mangler kilde`);
+    assert.ok(k.topp.length > 0);
+  }
+  assert.equal(g.kjopere.find((k: any) => k.id === 'statens-vegvesen').node, 'kap-1320');
+});

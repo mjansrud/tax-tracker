@@ -15,6 +15,7 @@ Tallene ligger i `data/seed/`, og `scripts/build-graph.ts` kontrollerer alle sum
 | Hvem som fikk Forskningsrådets midler (sektor og institusjon) | Forskningsrådets Prosjektbanken (REST-tjenesten bak nettsiden), hentet med `scripts/fetch-forskning.ts` til `data/seed/forskning-YYYY.json` | kr |
 | Hvem som fikk tilskudd fra Kulturrådet (Norsk kulturfond), Fond for lyd og bilde, Statens kunstnerstipend og Kulturdirektoratet | Kulturdirektoratets vedtaksliste (kulturdirektoratet.no/vedtak, «Last ned vedtakene som CSV»), hentet med `scripts/fetch-kultur.ts` til `data/seed/kultur-YYYY.json` | kr |
 | Hvor mange som får hver trygd og stønad, og snittet per person | SSB 07778 (inntektsregnskap for personer), hentet med `scripts/fetch-ytelser.ts` til `data/seed/ytelser.json` | personer, kr |
+| Største leverandører per statlig innkjøper | Kontraktskunngjøringer i TED, samlet i `data/kjopere/` av innhenteren (se innhenter.md) | kr (kontraktsverdi) |
 | Hva kommunene bruker penger på, per kommune og tjeneste | SSB, KOSTRA tabell 12362 (netto driftsutgifter, kommunekonsern), hentet med `scripts/fetch-kostra.ts` til `data/seed/kostra.json` | 1000 kr og kr per innbygger |
 
 ## Kontrollsummer (alle stemmer til kronen)
@@ -60,6 +61,11 @@ Tallene ligger i `data/seed/`, og `scripts/build-graph.ts` kontrollerer alle sum
 - Tallene gjelder bosatte personer, så pensjon til personer bosatt i utlandet er ikke med. Én person kan få flere ytelser.
 - Sykepenger hos SSB tar med det arbeidsgiveren betaler de første 16 dagene, mens budsjettet bare har folketrygdens del.
 - Foreldrepenger finnes ikke i tabellen og mangler foreløpig.
+
+## Statlige innkjøpere
+- `data/kjopere/` har tildelte kontrakter fra TED for 15 store statlige innkjøpere siden november 2023, summert per leverandør med org.nr. fra Enhetsregisteret.
+- Hver innkjøper kobles til budsjettkapitlet som finansierer den (`budsjett.kapittel`), eller til helseforetaket når det finnes som egen node. Panelet viser de største leverandørene og signalene om konkurranse.
+- Beløpene er tildelt kontraktsverdi, ofte maksimal ramme for rammeavtaler, og over flere år. De er ikke utbetalinger og legges ikke inn i pengestrømmen, men vises i panelet og på selskapssidene.
 
 ## Støtteregisteret
 - Alle tildelinger med tildelingsdato i fjoråret hentes (rundt 6 000) og summeres per giver og mottaker (org.nr.). De 150 største mottakerne per giver lagres med navn; resten summeres.
