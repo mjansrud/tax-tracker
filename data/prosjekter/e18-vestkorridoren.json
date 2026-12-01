@@ -8,7 +8,38 @@
    "departement": "Samferdselsdepartementet",
    "kapittel": 1320
   },
-  "rammer": [],
+  "rammer": [
+   {
+    "dato": "2020 (Prop. 38 S 2019–2020)",
+    "type": "styringsramme (foreslått av Statens vegvesen)",
+    "belop_mrd": 14.8,
+    "prisniva": "2019-kr",
+    "kilde": "innst-393s-2020"
+   },
+   {
+    "dato": "2020 (Prop. 38 S 2019–2020)",
+    "type": "kostnadsramme (foreslått av Statens vegvesen)",
+    "belop_mrd": 16.6,
+    "prisniva": "2019-kr",
+    "kilde": "innst-393s-2020"
+   },
+   {
+    "dato": "2020 (Prop. 38 S 2019–2020)",
+    "type": "styringsramme (lagt til grunn av departementet)",
+    "belop_mrd": 16.3,
+    "prisniva": "2019-kr",
+    "kilde": "innst-393s-2020"
+   },
+   {
+    "dato": "2020 (Innst. 393 S 2019–2020)",
+    "type": "kostnadsramme (vedtatt)",
+    "belop_mrd": 17.4,
+    "prisniva": "2019-kr",
+    "hoved": true,
+    "merknad": "Stortinget la til grunn statlig fullfinansiering; proposisjonen hadde statlig andel på 34 %",
+    "kilde": "innst-393s-2020"
+   }
+  ],
   "finansiering": [],
   "kontrakter": [
    {
@@ -32,8 +63,17 @@
     "opprinnelse": "ted"
    }
   ],
-  "signaler": [],
-  "status_innhenting": "skjelett: rammer og kontrakter ikke hentet ennå",
+  "signaler": [
+   {
+    "type": "rammevekst",
+    "tekst": "Kostnadsrammen ble satt til 17,4 mrd. 2019-kr, mot 16,6 mrd. som Statens vegvesen foreslo. Den eksterne kvalitetssikreren anbefalte det høyere tallet.",
+    "kilder": [
+     "innst-393s-2020"
+    ],
+    "sikkerhet": "verifisert"
+   }
+  ],
+  "status_innhenting": "vedtatt ramme lagt inn for hånd; senere endringer ikke hentet",
   "byggherre": {
    "orgnr": "971032081",
    "kilde": "brreg"
@@ -71,6 +111,12 @@
   "ted-304361-2024": {
    "tittel": "TED 304361-2024: E18 Vestkorridoren - E105 Gjønnes tunnel",
    "url": "https://ted.europa.eu/en/notice/304361-2024/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "innst-393s-2020": {
+   "tittel": "Innst. 393 S (2019–2020) om utbygging og finansiering av E18 Lysaker–Ramstadsletta (Prop. 38 S)",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2019-2020/inns-201920-393s/?all=true",
    "type": "offentlig_primær",
    "hentet": "2026-12-01"
   }
