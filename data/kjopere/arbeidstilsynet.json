@@ -1,0 +1,200 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "arbeidstilsynet",
+ "navn": "Arbeidstilsynet",
+ "orgnr": null,
+ "budsjett": {
+  "departement": "Arbeids- og inkluderingsdepartementet",
+  "kapittel": 640
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-01",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 263655000.0,
+ "antall_kunngjoringer": 4,
+ "leverandorer": [
+  {
+   "orgnr": "981931114",
+   "navn": "TIETO CARD SERVICES AS",
+   "land": "NOR",
+   "sum_alene_nok": 250000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.9482
+  },
+  {
+   "orgnr": "981038223",
+   "navn": "AUTOPLAN AS",
+   "land": "NOR",
+   "sum_alene_nok": 6155000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0233
+  },
+  {
+   "orgnr": "912056880",
+   "navn": "KPMG LAW ADVOKATFIRMA AS",
+   "land": "NOR",
+   "sum_alene_nok": 5000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.019
+  },
+  {
+   "orgnr": "924496150",
+   "navn": "WJ BUSINESS PARTNER AS",
+   "land": "NOR",
+   "sum_alene_nok": 2500000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0095
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "767608-2024",
+   "navn": "Framework agreement for leasing vehicles for delivery to the Norwegian Labour Inspection Authority.",
+   "dato": "2024-12-16",
+   "leverandor": "981038223",
+   "belop_nok": 6155000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "375270-2025",
+   "navn": "Framework agreement for legal assistance",
+   "dato": "2025-04-30",
+   "leverandor": "912056880",
+   "belop_nok": 5000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_tilbud": null,
+   "prosedyre": "open",
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "255406-2026",
+   "navn": "Service concession - HSE card",
+   "dato": "2026-03-31",
+   "leverandor": "981931114",
+   "belop_nok": 250000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "384729-2026",
+   "navn": "Framework agreement for leasing drink vending machines, service and the accompanying consumables (1).",
+   "dato": "2026-02-11",
+   "leverandor": "924496150",
+   "belop_nok": 2500000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "0 av 3 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.0,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "konsentrasjon",
+   "tekst": "TIETO CARD SERVICES AS har 95% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "981038223": {
+   "navn": "AUTOPLAN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1999-08-30",
+   "kommune": "LØTEN",
+   "naering": "Utleie og leasing av biler og andre lette motorvogner",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "912056880": {
+   "navn": "KPMG LAW ADVOKATFIRMA AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2013-05-15",
+   "kommune": "OSLO",
+   "naering": "Juridisk tjenesteyting",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "981931114": {
+   "navn": "TIETO CARD SERVICES AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2000-03-27",
+   "kommune": "RANA",
+   "naering": "Konsulentvirksomhet tilknyttet informasjonsteknologi og forvaltning og drift av it-systemer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "924496150": {
+   "navn": "WJ BUSINESS PARTNER AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": null,
+   "naering": null,
+   "konkurs": null,
+   "under_avvikling": null,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Arbeidstilsynet\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  }
+ }
+}

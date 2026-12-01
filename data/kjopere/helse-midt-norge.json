@@ -1,0 +1,524 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "helse-midt-norge",
+ "navn": "Helse Midt-Norge RHF",
+ "orgnr": null,
+ "budsjett": {
+  "departement": "Helse- og omsorgsdepartementet",
+  "kapittel": 732
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-01",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 1475762000.0,
+ "antall_kunngjoringer": 9,
+ "leverandorer": [
+  {
+   "orgnr": "943545634",
+   "navn": "ALERIS HELSE AS",
+   "land": "NOR",
+   "sum_alene_nok": 650000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.6821
+  },
+  {
+   "orgnr": "978655521",
+   "navn": "CABONLINE NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 200000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.2099
+  },
+  {
+   "orgnr": "986193472",
+   "navn": "NORDVEST TAXI AS",
+   "land": "NOR",
+   "sum_alene_nok": 70000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0735
+  },
+  {
+   "orgnr": "967332550",
+   "navn": "TRØNDER TAXI AS",
+   "land": "NOR",
+   "sum_alene_nok": 17900000.0,
+   "antall_kontrakter": 3,
+   "antall_delte": 1,
+   "sum_delt_nok": 35600000.0,
+   "ett_tilbud": 3,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0188
+  },
+  {
+   "orgnr": "918041958",
+   "navn": "EVIDIA NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 15000000.0,
+   "antall_kontrakter": 2,
+   "antall_delte": 1,
+   "sum_delt_nok": 485000000.0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0157
+  },
+  {
+   "orgnr": "811025542",
+   "navn": "CHEMI TEKNIK AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 2262000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "860964732",
+   "navn": "VWR INTERNATIONAL AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 2262000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "921745761",
+   "navn": "NAMDAL TAXI AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 35600000.0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "934390156",
+   "navn": "DISTRIKTS TAXI AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 35600000.0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": null,
+   "navn": "Trønder Taxi AS",
+   "land": null,
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 4,
+   "antall_delte": 4,
+   "sum_delt_nok": 142400000.0,
+   "ett_tilbud": 4,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": null,
+   "navn": "Namdal Taxi AS",
+   "land": null,
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 35600000.0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": null,
+   "navn": "Evidia Norge AS",
+   "land": null,
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 485000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "690864-2024",
+   "navn": "Patient journeys to St.Olavs Hospital HF, Trondheim and Malvik municipalities.",
+   "dato": "2024-11-13",
+   "leverandor": "978655521",
+   "belop_nok": 200000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "704368-2024",
+   "navn": "Ethanol products to the laboratories in the health companies in Helse Midt-Norway",
+   "dato": "2024-11-19",
+   "leverandor": "811025542",
+   "belop_nok": null,
+   "delt_verdi_nok": 2262000.0,
+   "antall_vinnere": 2,
+   "antall_tilbud": 5,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "704368-2024",
+   "navn": "Ethanol products to the laboratories in the health companies in Helse Midt-Norway",
+   "dato": "2024-11-19",
+   "leverandor": "860964732",
+   "belop_nok": null,
+   "delt_verdi_nok": 2262000.0,
+   "antall_vinnere": 2,
+   "antall_tilbud": 5,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "769709-2024",
+   "navn": "Patient transport services St.Olavs Hospital HF, Day vehicles.",
+   "dato": "2024-12-16",
+   "leverandor": "967332550",
+   "belop_nok": 11000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "103272-2025",
+   "navn": "Surgical and medical specialist health services to Helse Midt-Norway RHF",
+   "dato": "2025-02-17",
+   "leverandor": "943545634",
+   "belop_nok": 650000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_tilbud": 6,
+   "prosedyre": null,
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "104436-2025",
+   "navn": "Breast diagnostics for Helse Midt-Norway RHF",
+   "dato": "2025-02-17",
+   "leverandor": "918041958",
+   "belop_nok": 15000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": null,
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "104859-2025",
+   "navn": "Patient journeys To Nord-Trøndelag Regional Health Authority",
+   "dato": "2025-02-17",
+   "leverandor": "967332550",
+   "belop_nok": null,
+   "delt_verdi_nok": 35600000.0,
+   "antall_vinnere": 8,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "104859-2025",
+   "navn": "Patient journeys To Nord-Trøndelag Regional Health Authority",
+   "dato": "2025-02-17",
+   "leverandor": "921745761",
+   "belop_nok": null,
+   "delt_verdi_nok": 35600000.0,
+   "antall_vinnere": 8,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "104859-2025",
+   "navn": "Patient journeys To Nord-Trøndelag Regional Health Authority",
+   "dato": "2025-02-17",
+   "leverandor": "934390156",
+   "belop_nok": null,
+   "delt_verdi_nok": 35600000.0,
+   "antall_vinnere": 8,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "104859-2025",
+   "navn": "Patient journeys To Nord-Trøndelag Regional Health Authority",
+   "dato": "2025-02-17",
+   "leverandor": "TRØNDER TAXI AS",
+   "belop_nok": null,
+   "delt_verdi_nok": 35600000.0,
+   "antall_vinnere": 8,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "104859-2025",
+   "navn": "Patient journeys To Nord-Trøndelag Regional Health Authority",
+   "dato": "2025-02-17",
+   "leverandor": "TRØNDER TAXI AS",
+   "belop_nok": null,
+   "delt_verdi_nok": 35600000.0,
+   "antall_vinnere": 8,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "104859-2025",
+   "navn": "Patient journeys To Nord-Trøndelag Regional Health Authority",
+   "dato": "2025-02-17",
+   "leverandor": "NAMDAL TAXI AS",
+   "belop_nok": null,
+   "delt_verdi_nok": 35600000.0,
+   "antall_vinnere": 8,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "104859-2025",
+   "navn": "Patient journeys To Nord-Trøndelag Regional Health Authority",
+   "dato": "2025-02-17",
+   "leverandor": "TRØNDER TAXI AS",
+   "belop_nok": null,
+   "delt_verdi_nok": 35600000.0,
+   "antall_vinnere": 8,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "104859-2025",
+   "navn": "Patient journeys To Nord-Trøndelag Regional Health Authority",
+   "dato": "2025-02-17",
+   "leverandor": "TRØNDER TAXI AS",
+   "belop_nok": null,
+   "delt_verdi_nok": 35600000.0,
+   "antall_vinnere": 8,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "743711-2025",
+   "navn": "Patient journeys in Helse Nord Trøndelag HF, Leka municipality",
+   "dato": "2025-08-05",
+   "leverandor": "967332550",
+   "belop_nok": 6900000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "66600-2026",
+   "navn": "Radiological services, Helse Midt-Norway RHF",
+   "dato": "2025-11-28",
+   "leverandor": "918041958",
+   "belop_nok": null,
+   "delt_verdi_nok": 485000000.0,
+   "antall_vinnere": 2,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "66600-2026",
+   "navn": "Radiological services, Helse Midt-Norway RHF",
+   "dato": "2025-11-28",
+   "leverandor": "EVIDIA NORGE AS",
+   "belop_nok": null,
+   "delt_verdi_nok": 485000000.0,
+   "antall_vinnere": 2,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "595014-2026",
+   "navn": "Patient journeys Nordre Sunnmøre to Helse Møre og Romsdal",
+   "dato": "2026-08-27",
+   "leverandor": "986193472",
+   "belop_nok": 70000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "13 av 18 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.722,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "konsentrasjon",
+   "tekst": "ALERIS HELSE AS har 68% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "978655521": {
+   "navn": "CABONLINE NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1997-06-16",
+   "kommune": "OSLO",
+   "naering": "Formidlingstjenester tilknyttet passasjertransport",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "811025542": {
+   "navn": "CHEMI TEKNIK AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1974-03-06",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med kjemiske produkter",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "860964732": {
+   "navn": "VWR INTERNATIONAL AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1991-03-08",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med apotekvarer og medisinske varer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "967332550": {
+   "navn": "TRØNDER TAXI AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1993-08-12",
+   "kommune": "TRONDHEIM",
+   "naering": "Formidlingstjenester tilknyttet passasjertransport",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "943545634": {
+   "navn": "ALERIS HELSE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1987-06-22",
+   "kommune": "OSLO",
+   "naering": "Somatiske sykehustjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "918041958": {
+   "navn": "EVIDIA NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1977-05-02",
+   "kommune": "OSLO",
+   "naering": "Medisinske laboratorietjenester og bildediagnostikk",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "921745761": {
+   "navn": "NAMDAL TAXI AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": null,
+   "naering": null,
+   "konkurs": null,
+   "under_avvikling": null,
+   "kilde": "brreg"
+  },
+  "934390156": {
+   "navn": "DISTRIKTS TAXI AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2024-10-01",
+   "kommune": "BINDAL",
+   "naering": "Passasjertransport på forespørsel utført av fører med kjøretøy",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "986193472": {
+   "navn": "NORDVEST TAXI AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2003-10-24",
+   "kommune": "ÅLESUND",
+   "naering": "Drift av gods- og transportsentraler",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Helse Midt-Norge\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  }
+ }
+}
