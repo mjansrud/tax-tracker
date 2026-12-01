@@ -18,7 +18,7 @@ Stabile adresser på nettsiden: `data/innsikt/index.json`, `data/innsikt/<id>.js
 
 ## Funn
 
-- [Forsvarsmateriell slår ut på alle fire varsellampene: konsulentvekst, ett tilbud, lønnsvekst og direkte kjøp](#flere-signaler)
+- [Forsvarsmateriell når terskelen i alle fire indikatorene: konsulentvekst, ett tilbud, lønnsvekst og direkte kjøp](#flere-signaler)
 - [12 regelstyrte ordninger kostet mer enn Stortinget vedtok i desember, hvert eneste år 2021–2025](#overslag-samme-retning)
 - [34,4 mrd. kr av bevilgningene for 2025 ble ikke brukt og er overført til 2026, det høyeste på minst seks år](#ubrukt-overfort)
 - [5 budsjettkapitler brukte minst 10 % mindre enn Stortinget vedtok, fem år på rad](#brukt-mindre-enn-vedtatt)
@@ -29,7 +29,7 @@ Stabile adresser på nettsiden: `data/innsikt/index.json`, `data/innsikt/<id>.js
 - [Statens konsulentkjøp har falt 5 % i faste kroner siden 2021, mens Forsvarsmateriell har mer enn tredoblet sine](#konsulenter-staten)
 
 <a id="flere-signaler"></a>
-### Forsvarsmateriell slår ut på alle fire varsellampene: konsulentvekst, ett tilbud, lønnsvekst og direkte kjøp
+### Forsvarsmateriell når terskelen i alle fire indikatorene: konsulentvekst, ett tilbud, lønnsvekst og direkte kjøp
 
 **5 virksomheter med minst to signaler**
 

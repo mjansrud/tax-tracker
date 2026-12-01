@@ -64,8 +64,8 @@ def main():
     skriv_funn({
         'id': 'flere-signaler',
         'tema': 'Samlet bilde',
-        'tittel': (f"{t['virksomhet']} slår ut på alle fire varsellampene: konsulentvekst, ett tilbud, lønnsvekst og direkte kjøp"
-                   if t['antall_signaler'] == 4 else f"{t['virksomhet']} slår ut på {t['antall_signaler']} av fire varsellamper"),
+        'tittel': (f"{t['virksomhet']} når terskelen i alle fire indikatorene: konsulentvekst, ett tilbud, lønnsvekst og direkte kjøp"
+                   if t['antall_signaler'] == 4 else f"{t['virksomhet']} når terskelen i {t["antall_signaler"]} av fire indikatorer"),
         'tall': {'verdi': t['antall_signaler'], 'enhet': 'signaler', 'tekst': f"{len(flere)} virksomheter med minst to signaler"},
         'ingress': (f"Hver analyse for seg viser en liste. Når vi legger dem oppå hverandre, skiller {t['virksomhet']} seg ut: "
                     f"konsulentkjøpene gikk fra {t['konsulentkjop_2021_2025']}, {t['ett_tilbud']} delkontrakter fikk bare ett tilbud, "
