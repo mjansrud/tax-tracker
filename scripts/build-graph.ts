@@ -257,7 +257,22 @@ if (existsSync(join(ROOT, 'data/seed/helse.json'))) {
   kilder['helse-fordeling'] = { tittel: `Beregnet: RHF-ets bevilgning ${AAR} fordelt etter hvert foretaks driftskostnader i ${h.aar} (SSB 14022)`, url: h.kilde.url, type: 'beregning',
     beregning: `Beløp = det RHF-et får i saldert budsjett ${AAR} × foretakets totale driftskostnader i ${h.aar} / summen for alle foretak i regionen. Foretakene har også andre inntekter, og kjøper tjenester av hverandre, så dette er en fordeling, ikke en utbetaling.` };
   const rader = readCsv('data/seed/helseforetak.csv');
-  for (const rhf of ['helse-sor-ost', 'helse-vest', 'helse-midt-norge', 'helse-nord']) {
+  // Innsatsstyrt finansiering (732.76) og momskompensasjon (732.80) er ikke fordelt per RHF i budsjettet.
+  // Vi fordeler dem etter regionens somatikk-kostnader (ISF betaler for sykehusbehandling) og totale driftskostnader.
+  kilder['helse-rhf-fordeling'] = { tittel: `Beregnet: innsatsstyrt finansiering og momskompensasjon ${AAR} fordelt på RHF-ene (SSB 14022, ${h.aar})`, url: h.kilde.url, type: 'beregning',
+    beregning: `ISF (post 732.76) fordeles etter regionens kostnader til somatikk i ${h.aar}. Momskompensasjon (post 732.80) fordeles etter regionens totale driftskostnader. Den faktiske ISF-utbetalingen følger aktiviteten (DRG-poeng) og avregnes i etterkant.` };
+  const RHF = ['helse-sor-ost', 'helse-vest', 'helse-midt-norge', 'helse-nord'];
+  const regionSum = (rhf: string, f: (x: any) => number) => rader.filter((r) => r.rhf === rhf).reduce((a, r) => a + (h.foretak[r.orgnr] ? f(h.foretak[r.orgnr]) : 0), 0);
+  for (const [post, mal] of [['post-732-76', (x: any) => x.tjenester?.SOM ?? 0], ['post-732-80', (x: any) => x.aar?.[h.aar]?.K00 ?? 0]] as [string, (x: any) => number][]) {
+    if (!noder[post] || flyt.some((f) => f.fra === post)) continue;
+    const tot = flyt.filter((f) => f.til === post).reduce((a, f) => a + f.belop, 0);
+    const v = RHF.map((r) => regionSum(r, mal)); const sum = v.reduce((a, b) => a + b, 0);
+    if (!sum || !tot) continue;
+    const b = v.map((x) => Math.floor(tot * x / sum)); b[v.indexOf(Math.max(...v))] += tot - b.reduce((a, x) => a + x, 0);
+    RHF.forEach((r, i) => { if (b[i] > 0 && noder['mottaker-' + r]) flow(post, 'mottaker-' + r, b[i], 'helse-rhf-fordeling'); });
+    check(`Fordeling fra ${post}`, flyt.filter((f) => f.fra === post).reduce((a, f) => a + f.belop, 0), tot);
+  }
+  for (const rhf of RHF) {
     const fra = 'mottaker-' + rhf;
     if (!noder[fra]) { feil.push(`Fant ikke ${fra}`); continue; }
     const liste = rader.filter((r) => r.rhf === rhf).map((r) => {

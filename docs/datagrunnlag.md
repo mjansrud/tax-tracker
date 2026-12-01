@@ -55,6 +55,8 @@ Oljefondet og statsbankenes utlån holdes utenfor. Klassifiseringen summerer til
 - Foretakene kjøper tjenester av hverandre (f.eks. IKT fra Sykehuspartner), så summen av driftskostnadene er høyere enn regionens netto kostnader. Andelene er likevel den beste åpne indikatoren på hvor pengene ender.
 - Private ideelle sykehus med driftsavtale (Lovisenberg, Diakonhjemmet, Haraldsplass m.fl.) er med under sitt RHF. Felleseide foretak (Sykehusinnkjøp, Luftambulansetjenesten, Pasientreiser, Sykehusbygg) er ikke fordelt.
 
+- Innsatsstyrt finansiering (post 732.76) og momskompensasjon (post 732.80) fordeles på RHF-ene etter regionens kostnader til somatikk og totale driftskostnader (SSB 14022), merket «beregnet». Derfra følger de basisbevilgningen ned til helseforetakene.
+
 ## Forskningsrådet
 - Prosjektbanken gir bevilget beløp per år fordelt på sektor, type institusjon og institusjon. Vi henter fjoråret og kontrollerer at sektorene summerer til totalen.
 - Forskningsrådets driftsposter går til noden «Forskningsrådets egen drift». Resten fordeles på sektorene og institusjonene etter andelene i Prosjektbanken, og er merket «beregnet».
