@@ -238,45 +238,27 @@
   "kjort": "2026-12-01"
  },
  "hmn-2024-ad-slordahl": {
-  "status": "avvik",
-  "mangler": [
-   "andre_ytelser"
-  ],
+  "status": "funnet_i_kilde",
   "kjort": "2026-12-01"
  },
  "hmn-2024-konst-ad": {
-  "status": "avvik",
-  "mangler": [
-   "andre_ytelser"
-  ],
+  "status": "funnet_i_kilde",
   "kjort": "2026-12-01"
  },
  "hmn-2024-okonomi": {
-  "status": "avvik",
-  "mangler": [
-   "andre_ytelser"
-  ],
+  "status": "funnet_i_kilde",
   "kjort": "2026-12-01"
  },
  "hmn-2024-org": {
-  "status": "avvik",
-  "mangler": [
-   "andre_ytelser"
-  ],
+  "status": "funnet_i_kilde",
   "kjort": "2026-12-01"
  },
  "hmn-2024-komm": {
-  "status": "avvik",
-  "mangler": [
-   "andre_ytelser"
-  ],
+  "status": "funnet_i_kilde",
   "kjort": "2026-12-01"
  },
  "hmn-2024-eier": {
-  "status": "avvik",
-  "mangler": [
-   "andre_ytelser"
-  ],
+  "status": "funnet_i_kilde",
   "kjort": "2026-12-01"
  },
  "hn-2023-ad": {

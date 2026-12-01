@@ -2271,10 +2271,7 @@
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
-    "status": "avvik",
-    "mangler": [
-     "andre_ytelser"
-    ],
+    "status": "funnet_i_kilde",
     "kjort": "2026-12-01"
    },
    "merknad": "Kilde i 1000 kr."
@@ -2310,10 +2307,7 @@
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
-    "status": "avvik",
-    "mangler": [
-     "andre_ytelser"
-    ],
+    "status": "funnet_i_kilde",
     "kjort": "2026-12-01"
    },
    "merknad": "Kilde i 1000 kr."
@@ -2349,10 +2343,7 @@
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
-    "status": "avvik",
-    "mangler": [
-     "andre_ytelser"
-    ],
+    "status": "funnet_i_kilde",
     "kjort": "2026-12-01"
    },
    "merknad": "Kilde i 1000 kr."
@@ -2388,10 +2379,7 @@
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
-    "status": "avvik",
-    "mangler": [
-     "andre_ytelser"
-    ],
+    "status": "funnet_i_kilde",
     "kjort": "2026-12-01"
    },
    "merknad": "Kilde i 1000 kr."
@@ -2427,10 +2415,7 @@
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
-    "status": "avvik",
-    "mangler": [
-     "andre_ytelser"
-    ],
+    "status": "funnet_i_kilde",
     "kjort": "2026-12-01"
    },
    "merknad": "Kilde i 1000 kr."
@@ -2466,10 +2451,7 @@
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
-    "status": "avvik",
-    "mangler": [
-     "andre_ytelser"
-    ],
+    "status": "funnet_i_kilde",
     "kjort": "2026-12-01"
    },
    "merknad": "Kilde i 1000 kr."
