@@ -3,13 +3,13 @@ avinor;Avinor AS;selskap;1315;Hele kapitlet er tilskudd til selskapet.
 norfund;Norfund;selskap;165;Statens investeringsfond for næringsvirksomhet i utviklingsland.
 store-norske;Store Norske Spitsbergen Kulkompani AS;selskap;951;
 investinor;Investinor AS;selskap;952;
-petoro;Petoro AS;selskap;954;Forvalter statens direkte eierandeler (SDØE).
+petoro;Petoro AS;selskap;954,2440:30;Forvalter statens direkte eierandeler i olje- og gassfelt (SDØE). Kapittel 954 er driften av selskapet. Post 2440.30 er statens andel av investeringene i feltene, som går til feltene sammen med de andre eierne.
 ife;Institutt for energiteknikk;stiftelse;908;
 forskningsradet;Norges forskningsråd;virksomhet;285,920;Får penger fra flere departementer. Kapitler under departementer vi ikke har lagt inn ennå er ikke med.
-helse-sor-ost;Helse Sør-Øst RHF;foretak;732:72;Basisbevilgningen. Foretakene får i tillegg innsatsstyrt finansiering og andre poster som ikke er fordelt per foretak i budsjettet.
-helse-vest;Helse Vest RHF;foretak;732:73;Basisbevilgningen. Foretakene får i tillegg innsatsstyrt finansiering og andre poster som ikke er fordelt per foretak i budsjettet.
-helse-midt-norge;Helse Midt-Norge RHF;foretak;732:74;Basisbevilgningen. Foretakene får i tillegg innsatsstyrt finansiering og andre poster som ikke er fordelt per foretak i budsjettet.
-helse-nord;Helse Nord RHF;foretak;732:75;Basisbevilgningen. Foretakene får i tillegg innsatsstyrt finansiering og andre poster som ikke er fordelt per foretak i budsjettet.
+helse-sor-ost;Helse Sør-Øst RHF;foretak;732:72;Basisbevilgningen står per RHF i budsjettet. Innsatsstyrt finansiering og momskompensasjon er fordelt på RHF-ene etter regionens kostnader (beregnet). Andre poster i kapittel 732 er ikke fordelt.
+helse-vest;Helse Vest RHF;foretak;732:73;Basisbevilgningen står per RHF i budsjettet. Innsatsstyrt finansiering og momskompensasjon er fordelt på RHF-ene etter regionens kostnader (beregnet). Andre poster i kapittel 732 er ikke fordelt.
+helse-midt-norge;Helse Midt-Norge RHF;foretak;732:74;Basisbevilgningen står per RHF i budsjettet. Innsatsstyrt finansiering og momskompensasjon er fordelt på RHF-ene etter regionens kostnader (beregnet). Andre poster i kapittel 732 er ikke fordelt.
+helse-nord;Helse Nord RHF;foretak;732:75;Basisbevilgningen står per RHF i budsjettet. Innsatsstyrt finansiering og momskompensasjon er fordelt på RHF-ene etter regionens kostnader (beregnet). Andre poster i kapittel 732 er ikke fordelt.
 nav;Arbeids- og velferdsetaten (Nav);virksomhet;605;Driftsbudsjettet til Nav. Ytelsene Nav betaler ut ligger i folketrygden.
 politiet;Politiet;virksomhet;440;
 kirken;Den norske kirke;trossamfunn;880;
@@ -18,3 +18,10 @@ fylkeskommunene;Fylkeskommunene;fylkeskommuner;572;Rammetilskuddet er frie midle
 nrk;Norsk rikskringkasting AS (NRK);selskap;335:79;Statens tilskudd til NRK etter at lisensen ble avviklet. Posten går i sin helhet til selskapet.
 bane-nor;Bane NOR SF;selskap;1352:71,1352:72,1352:73;Jernbanedirektoratet kjøper drift, vedlikehold, fornying og investeringer i jernbanenettet av Bane NOR. Postene går i sin helhet til foretaket.
 statsgjeld;Långivere til staten (eiere av statsobligasjoner og statskassevekslere);gruppe;1650:89,1651:98;Renter og avdrag på statens innenlandske gjeld. Hvem som eier statsobligasjonene, er ikke offentlig per eier.
+nye-veier;Nye Veier AS;selskap;1321:70;Statens tilskudd til det statlige veiselskapet. Nye Veier kjøper selv inn bygging og drift.
+enova;Enova SF (Klima- og energifondet);selskap;1428:50;Overføring til fondet som Enova forvalter. Hvem Enova gir støtte til, står i Støtteregisteret.
+ukraina-militaer;Ukraina (militær støtte);stat;1750:79;Tilskudd til militær støtte for Ukraina gjennom Nansen-programmet. Mye går via fond og innkjøpsordninger med allierte.
+afp;Pensjonister med avtalefestet pensjon (AFP) i privat sektor;gruppe;666:70;Statens tilskudd til AFP-ordningen i privat sektor. Utbetales av Fellesordningen for AFP.
+norgespris;Husholdninger med Norgespris på strøm;gruppe;1820:77;Staten dekker forskjellen mellom markedsprisen og fastprisen for husholdninger som har valgt Norgespris. Beløpet følger strømprisen.
+ressurskrevende;Kommuner med ressurskrevende tjenester;gruppe;575:60;Toppfinansiering til kommunene for tjenester til personer med svært store hjelpebehov. Fordelingen per kommune er ikke hentet ennå.
+co2-kompensasjon;Industribedrifter med CO2-kompensasjon;gruppe;1420:74;Kompensasjon for høyere strømpris på grunn av kvoteprisen, til kraftkrevende industri. Miljødirektoratet publiserer hvem som får.

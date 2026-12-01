@@ -155,3 +155,12 @@ test('Alle navn som vises er tekst (ingen null fra kildene)', () => {
   for (const gi of g.stotte?.givere ?? []) for (const m of gi.mottakere) assert.equal(typeof m.navn, 'string', `${gi.navn} ${m.orgnr}`);
   for (const n of Object.values<any>(g.noder)) assert.equal(typeof n.navn, 'string', n.id);
 });
+
+test('Momskompensasjon: post 1632.61 fordelt på kommunene og fylkeskommunene, og summen stemmer', () => {
+  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  const ut = g.flyt.filter((f: any) => f.fra === 'post-1632-61');
+  const inn = g.flyt.filter((f: any) => f.til === 'post-1632-61').reduce((s: number, f: any) => s + f.belop, 0);
+  assert.equal(ut.reduce((s: number, f: any) => s + f.belop, 0), inn);
+  assert.ok(ut.length > 300);
+  assert.ok(ut.every((f: any) => /^(kommune|fylke)-/.test(f.til)));
+});

@@ -249,6 +249,34 @@ if (kostra) {
     .map(([kode, f]) => [`fylke-${kode}`, f.navn, f.ramme1000, { kommune: { kode, ramme: f.ramme1000 * 1000, skatt: null, innbyggere: null } }]), 'fylkeskommune', 'kostra-fordeling', 'kostra');
 }
 
+// 5k. Momskompensasjon (kap. 1632 post 61) fordelt på kommunene og fylkeskommunene etter KOSTRA art 729
+if (existsSync(join(ROOT, 'data/seed/moms.json')) && noder['post-1632-61'] && !flyt.some((f) => f.fra === 'post-1632-61')) {
+  const d = readJson<any>('data/seed/moms.json');
+  kilder.moms = { tittel: d.kilde.tittel, url: d.kilde.url, data: d.kilde.data, type: 'offentlig_primær', hentet: d.hentet, tabell: d.tabeller,
+    beregning: 'Drift summert over enkeltfunksjoner (tre siffer), pluss investering, per kommune og fylkeskommune.' };
+  kilder['moms-fordeling'] = { tittel: `Beregnet: momskompensasjonen ${AAR} fordelt etter hver mottakers kompensasjon i ${d.aar} (SSB KOSTRA)`, url: d.kilde.url, type: 'beregning',
+    beregning: `Beløp = post 1632.61 i saldert budsjett ${AAR} × mottakerens momskompensasjon i ${d.aar} / summen for alle. Posten dekker også noen private og ideelle virksomheter som får kompensasjon gjennom egne ordninger.` };
+  const liste: [string, number][] = [];
+  for (const [kode, v] of Object.entries<any>(d.mottakere)) {
+    const id = kode === '0300' ? 'kommune-0301' : noder[`kommune-${kode}`] ? `kommune-${kode}` : noder[`fylke-${kode}`] ? `fylke-${kode}` : null;
+    if (id) liste.push([id, v.drift + v.investering]);
+  }
+  const tot = flyt.filter((f) => f.til === 'post-1632-61').reduce((a, f) => a + f.belop, 0);
+  const samlet = new Map<string, number>(); for (const [id, v] of liste) if (v > 0) samlet.set(id, (samlet.get(id) ?? 0) + v);
+  const l = [...samlet].sort((a, b) => b[1] - a[1]); const sum = l.reduce((a, [, v]) => a + v, 0);
+  const b = l.map(([, v]) => Math.floor(tot * v / sum)); b[0] += tot - b.reduce((a, x) => a + x, 0);
+  l.forEach(([id], i) => { if (b[i] > 0) flow('post-1632-61', id, b[i], 'moms-fordeling'); });
+  check('Fordeling fra post-1632-61', flyt.filter((f) => f.fra === 'post-1632-61').reduce((a, f) => a + f.belop, 0), tot);
+}
+
+// 5l. Fylkeskommunene: netto driftsutgifter per tjenesteområde (SSB KOSTRA 12163)
+let fylkeTall: any = null;
+if (existsSync(join(ROOT, 'data/seed/fylker.json'))) {
+  const d = readJson<any>('data/seed/fylker.json');
+  kilder.fylker = { tittel: d.kilde.tittel, url: d.kilde.url, data: d.kilde.data, type: 'offentlig_primær', hentet: d.hentet, tabell: 'Art AGD2 (netto driftsutgifter), beløp og kroner per innbygger' };
+  fylkeTall = { aar: d.aar, kilde: 'fylker', omrader: d.omrader, fylker: Object.fromEntries(Object.entries<any>(d.fylker).filter(([k]) => k !== '0300' && noder[`fylke-${k}`]).map(([k, f]) => [`fylke-${k}`, f])) };
+}
+
 // 5d. Helseforetak: RHF-enes penger fordelt på helseforetakene etter driftskostnader (SSB 14022)
 if (existsSync(join(ROOT, 'data/seed/helse.json'))) {
   const h = readJson<any>('data/seed/helse.json');
@@ -257,7 +285,22 @@ if (existsSync(join(ROOT, 'data/seed/helse.json'))) {
   kilder['helse-fordeling'] = { tittel: `Beregnet: RHF-ets bevilgning ${AAR} fordelt etter hvert foretaks driftskostnader i ${h.aar} (SSB 14022)`, url: h.kilde.url, type: 'beregning',
     beregning: `Beløp = det RHF-et får i saldert budsjett ${AAR} × foretakets totale driftskostnader i ${h.aar} / summen for alle foretak i regionen. Foretakene har også andre inntekter, og kjøper tjenester av hverandre, så dette er en fordeling, ikke en utbetaling.` };
   const rader = readCsv('data/seed/helseforetak.csv');
-  for (const rhf of ['helse-sor-ost', 'helse-vest', 'helse-midt-norge', 'helse-nord']) {
+  // Innsatsstyrt finansiering (732.76) og momskompensasjon (732.80) er ikke fordelt per RHF i budsjettet.
+  // Vi fordeler dem etter regionens somatikk-kostnader (ISF betaler for sykehusbehandling) og totale driftskostnader.
+  kilder['helse-rhf-fordeling'] = { tittel: `Beregnet: innsatsstyrt finansiering og momskompensasjon ${AAR} fordelt på RHF-ene (SSB 14022, ${h.aar})`, url: h.kilde.url, type: 'beregning',
+    beregning: `ISF (post 732.76) fordeles etter regionens kostnader til somatikk i ${h.aar}. Momskompensasjon (post 732.80) fordeles etter regionens totale driftskostnader. Den faktiske ISF-utbetalingen følger aktiviteten (DRG-poeng) og avregnes i etterkant.` };
+  const RHF = ['helse-sor-ost', 'helse-vest', 'helse-midt-norge', 'helse-nord'];
+  const regionSum = (rhf: string, f: (x: any) => number) => rader.filter((r) => r.rhf === rhf).reduce((a, r) => a + (h.foretak[r.orgnr] ? f(h.foretak[r.orgnr]) : 0), 0);
+  for (const [post, mal] of [['post-732-76', (x: any) => x.tjenester?.SOM ?? 0], ['post-732-80', (x: any) => x.aar?.[h.aar]?.K00 ?? 0]] as [string, (x: any) => number][]) {
+    if (!noder[post] || flyt.some((f) => f.fra === post)) continue;
+    const tot = flyt.filter((f) => f.til === post).reduce((a, f) => a + f.belop, 0);
+    const v = RHF.map((r) => regionSum(r, mal)); const sum = v.reduce((a, b) => a + b, 0);
+    if (!sum || !tot) continue;
+    const b = v.map((x) => Math.floor(tot * x / sum)); b[v.indexOf(Math.max(...v))] += tot - b.reduce((a, x) => a + x, 0);
+    RHF.forEach((r, i) => { if (b[i] > 0 && noder['mottaker-' + r]) flow(post, 'mottaker-' + r, b[i], 'helse-rhf-fordeling'); });
+    check(`Fordeling fra ${post}`, flyt.filter((f) => f.fra === post).reduce((a, f) => a + f.belop, 0), tot);
+  }
+  for (const rhf of RHF) {
     const fra = 'mottaker-' + rhf;
     if (!noder[fra]) { feil.push(`Fant ikke ${fra}`); continue; }
     const liste = rader.filter((r) => r.rhf === rhf).map((r) => {
@@ -594,7 +637,7 @@ if (feil.length) {
 
 const graph: Graph = {
   meta: { aar: AAR, generert: new Date().toISOString(), budsjett: 'Saldert budsjett 2026', total: ut, forbruk, versjon: '0.2' },
-  kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, direktorer, kostra, virksomheter, stotte, ytelser, kjopere, landbruk, uh, dekning, ufulgt: ufulgt.sort((a, b) => b.belop - a.belop).slice(0, 20), kontroll: { antall: kontroller, bygget: new Date().toISOString().slice(0, 10) },
+  kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, direktorer, kostra, virksomheter, stotte, ytelser, kjopere, landbruk, uh, fylker: fylkeTall, dekning, ufulgt: ufulgt.sort((a, b) => b.belop - a.belop).slice(0, 20), kontroll: { antall: kontroller, bygget: new Date().toISOString().slice(0, 10) },
 };
 mkdirSync(join(ROOT, 'public/data'), { recursive: true });
 writeFileSync(join(ROOT, 'public/data/graph.json'), JSON.stringify(graph));
