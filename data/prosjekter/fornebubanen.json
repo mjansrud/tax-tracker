@@ -1,5 +1,5 @@
 {
- "skjema": "skatteflyt/prosjekt v0.1 (se docs/prosjektmodell.md)",
+ "skjema": "skatteflyt/prosjekt v0.2",
  "generert": "2026-12-01",
  "prosjekt": {
   "id": "fornebubanen",
@@ -120,7 +120,8 @@
     "dato": "2020-10-21",
     "kilde": "ted-240033-2021",
     "sikkerhet": "verifisert",
-    "antall_tilbud": 3
+    "antall_tilbud": 3,
+    "ted": "240033-2021"
    },
    {
     "id": "K2A",
@@ -134,7 +135,8 @@
     "kilde": "ted-240034-2021",
     "sikkerhet": "verifisert (part og dato) / leverandøroppgitt (beløp)",
     "antall_tilbud": 3,
-    "belop_kilde": "implenia-k2a"
+    "belop_kilde": "implenia-k2a",
+    "ted": "240034-2021"
    },
    {
     "id": "K2D",
@@ -355,7 +357,8 @@
     "kilder": [],
     "sikkerhet": "ukjent (ikke hentet)"
    }
-  ]
+  ],
+  "kategori": "kollektiv"
  },
  "aktorer": {
   "974770474": {

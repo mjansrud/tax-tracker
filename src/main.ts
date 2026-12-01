@@ -168,11 +168,11 @@ function projectStage(p: any) {
     stage.style.height = '120px';
     return;
   }
-  const dates = [...new Set<string>(r.map((x: any) => x.dato))];
+  const dates = [...new Set<string>(r.map((x: any) => x.dato))].sort((a, b) => String(a).localeCompare(String(b)));
   const max = Math.max(...r.map((x: any) => x.belop_mrd)) * 1.15;
   const pad = 40, bw = Math.min(46, (W - pad * 2) / (dates.length * 3));
   const y = (v: number) => H - 70 - (v / max) * (H - 130);
-  let s = `<text class="big" x="0" y="20">Kostnadsrammer over tid (mrd kr)</text><text class="v" x="0" y="38">Mørk: kostnadsramme (P85). Blå: styringsramme (P50). Prisnivået er ulikt, se under hver stolpe.</text>`;
+  let s = `<text class="big" x="0" y="20">Kostnadsrammer over tid (mrd kr)</text><text class="v" x="0" y="38">${W < 520 ? 'Mørk: kostnadsramme. Blå: styringsramme.' : 'Mørk: kostnadsramme (P85). Blå: styringsramme (P50). Prisnivået er ulikt, se under hver stolpe.'}</text>`;
   dates.forEach((d, i) => {
     const cx = pad + ((W - pad * 2) / dates.length) * (i + 0.5);
     const set = r.filter((x: any) => x.dato === d);
@@ -182,8 +182,10 @@ function projectStage(p: any) {
       s += `<rect x="${xx}" y="${y(x.belop_mrd)}" width="${bw}" height="${H - 70 - y(x.belop_mrd)}" fill="${isP85 ? 'var(--node)' : 'var(--sky)'}"><title>${esc(x.type)}: ${x.belop_mrd} mrd (${esc(x.prisniva)})</title></rect>
       <text class="v" x="${xx + bw / 2}" y="${y(x.belop_mrd) - 6}" text-anchor="middle">${String(x.belop_mrd).replace('.', ',')}</text>`;
     });
-    const pn = set[0]?.prisniva ?? '';
-    s += `<text x="${cx}" y="${H - 48}" text-anchor="middle">${esc(String(d).replace(/\s*\(.*\)/, ''))}</text><text class="v" x="${cx}" y="${H - 30}" text-anchor="middle">${esc(pn.length > 24 && W < 600 ? pn.slice(0, 22) + '…' : pn)}</text>`;
+    const slotW = (W - pad * 2) / dates.length;
+    const raw = String(set[0]?.prisniva ?? '');
+    const pn = raw.length * 6.2 > slotW - 8 ? raw.slice(0, Math.max(4, Math.floor((slotW - 8) / 6.2) - 1)) + '…' : raw;
+    s += `<text x="${cx}" y="${H - 48}" text-anchor="middle">${esc(String(d).replace(/\s*\(.*\)/, ''))}</text><text class="v" x="${cx}" y="${H - 30}" text-anchor="middle">${esc(pn)}<title>${esc(raw)}</title></text>`;
   });
   svg.innerHTML = s;
   const ctx = ($('particles') as HTMLCanvasElement).getContext('2d')!;
@@ -194,7 +196,7 @@ function panelProject(id: string) {
   const d = G.prosjekter[id], p = d.prosjekt;
   const K = (k: string) => G.kilder[`${p.id}:${k}`];
   const link = (k?: string) => { const s = k && K(k); return s ? ` <a class="sure" href="${esc(s.url)}" rel="noopener">kilde</a>` : ''; };
-  const aktor = (l: any) => (l?.orgnr ? d.aktorer?.[l.orgnr]?.navn ?? l.orgnr : l?.navn ?? 'Ikke tildelt');
+  const aktor = (l: any) => (l?.orgnr ? d.aktorer?.[l.orgnr]?.navn ?? l.orgnr : l?.navn ?? 'ikke kjent');
   const sure = (s?: string) => (s ? `<div class="sure${/presse|leverandør|ukjent|ikke/.test(s) ? ' warn' : ''}">${esc(s)}</div>` : '');
   const kon = (p.kontrakter ?? []).map((k: any) => `<tr><td>${esc(k.navn)}<div class="sure">${esc(aktor(k.leverandor))}</div>${sure(k.sikkerhet)}</td><td class="num">${k.belop_nok ? fmtKr(k.belop_nok) : '–'}${link(k.belop_kilde ?? k.kilde)}</td></tr>`).join('');
   const fin = (p.finansiering ?? []).map((f: any) => `<li><span style="flex:1;padding:9px 0">${esc(f.kilde_aktor)}${sure(f.sikkerhet)}</span><span>${f.belop_mrd != null ? String(f.belop_mrd).replace('.', ',') + ' mrd' : 'ukjent'}</span></li>`).join('');
@@ -203,10 +205,10 @@ function panelProject(id: string) {
     <p class="type">Prosjekt · ${esc(p.type ?? '')}</p><h2>${esc(p.navn)}</h2>
     <p class="sub">Byggherre: ${esc(aktor(p.byggherre))}. Planlagt åpning: ${esc(p.status?.planlagt_apning ?? 'ukjent')}.</p>
     ${p.status?.merknad ? `<p>${esc(p.status.merknad)}</p>` : ''}
-    <p class="sub">Prosjektet går over mange år og finansieres av både staten, kommunen og fylket. Beløpene kan derfor ikke legges sammen med årsbudsjettet.</p>
+    <p class="sub">Prosjektet går over flere år, og beløpene gjelder hele prosjektet. De kan derfor ikke legges sammen med årets budsjett.</p>
     ${sigs.length ? `<h3>Signaler</h3>${sigs.map((s) => sigCard(s)).join('')}` : ''}
-    <h3>Finansiering</h3><ul class="lst">${fin}</ul>
-    <h3>Kontrakter</h3><table class="ptable">${kon}</table>
+    ${fin ? `<h3>Finansiering</h3><ul class="lst">${fin}</ul>` : ''}
+    ${kon ? `<h3>Kontrakter</h3><table class="ptable">${kon}</table>` : '<p class="sub">Kontrakter er ikke hentet ennå.</p>'}
     <p class="src">Beløpstyper varierer (kontraktsverdi, anslag, byggevolum). Se «sikkerhet» under hver rad. Datamodell: docs/prosjektmodell.md.</p>`;
 }
 

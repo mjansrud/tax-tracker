@@ -1,0 +1,83 @@
+{
+ "skjema": "skatteflyt/prosjekt v0.2",
+ "prosjekt": {
+  "id": "regjeringskvartalet",
+  "navn": "Nytt regjeringskvartal",
+  "kategori": "bygg",
+  "budsjett": {
+   "departement": "Digitaliserings- og forvaltningsdepartementet",
+   "kapittel": 2445
+  },
+  "rammer": [
+   {
+    "dato": "2020-12",
+    "type": "kostnadsramme byggetrinn 1",
+    "belop_mrd": 20.5,
+    "prisniva": "oppgitt både som 1.7.2020 og 1.7.2021 i rapporten",
+    "kilde": "rr-rkv-2023"
+   },
+   {
+    "dato": "2022-06",
+    "type": "kostnadsramme byggetrinn 1",
+    "belop_mrd": 21.9,
+    "prisniva": "1.7.2022",
+    "merknad": "inkl. 497 mill. ordinær indeksregulering og 503 mill. for ekstraordinær prisvekst",
+    "kilde": "rr-rkv-2023"
+   },
+   {
+    "dato": "2022-10",
+    "type": "kostnadsramme byggetrinn 1",
+    "belop_mrd": 22.6,
+    "prisniva": "1.7.2023 (indeksregulert)",
+    "kilde": "rr-rkv-2023"
+   },
+   {
+    "dato": "2023 (revidert nasjonalbudsjett)",
+    "type": "kostnadsramme byggetrinn 1",
+    "belop_mrd": 23.7,
+    "prisniva": "1.7.2023",
+    "kilde": "rr-rkv-2023",
+    "hoved": true
+   },
+   {
+    "dato": "2022-07",
+    "type": "anslag hele utbyggingen P85",
+    "belop_mrd": 40.0,
+    "prisniva": "ikke oppgitt",
+    "merknad": "byggetrinn 1–3, 22. juli-senteret, Ring 1, STI og energiløsning",
+    "kilde": "rr-rkv-2023"
+   }
+  ],
+  "finansiering": [],
+  "kontrakter": [],
+  "signaler": [
+   {
+    "type": "revisjonsfunn",
+    "tekst": "Riksrevisjonen (2023): usikkert om byggetrinn 1 kan fullføres innenfor kostnadsrammen. Byggetrinn 1 bygges med mindre omfang enn Stortinget la til grunn, og tiltak er flyttet til senere byggetrinn uten vurdering av samlet kostnad (Statsbygg anslo ca. 2,4 mrd. i økte kostnader senere). Departementet hadde ikke informert Stortinget om alle vesentlige avvik fra forprosjektet.",
+    "kilder": [
+     "rr-rkv-2023"
+    ],
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "rammevekst",
+    "tekst": "Kostnadsrammen for byggetrinn 1 har gått fra 20,5 til 23,7 mrd. kr (ulike prisnivåer, delvis indeksregulering).",
+    "kilder": [
+     "rr-rkv-2023"
+    ],
+    "sikkerhet": "verifisert"
+   }
+  ],
+  "status_innhenting": "rammer og revisjonsfunn lagt inn for hånd; kontrakter hentes av innhenteren"
+ },
+ "aktorer": {},
+ "roller": [],
+ "kilder": {
+  "rr-rkv-2023": {
+   "tittel": "Riksrevisjonen: Rapport for 2022 om gjennomføringen av byggetrinn 1 Nytt regjeringskvartal, Administrativ rapport 1 (2022–2023), 20.06.2023",
+   "url": "https://www.riksrevisjonen.no/globalassets/rapporter/NO-2022-2023/gjennomforingen-av-byggetrinn-1-nytt-regjeringskvartal.pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  }
+ }
+}

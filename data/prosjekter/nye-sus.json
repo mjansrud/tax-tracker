@@ -1,0 +1,20 @@
+{
+ "skjema": "skatteflyt/prosjekt v0.2",
+ "prosjekt": {
+  "id": "nye-sus",
+  "navn": "Nye Stavanger universitetssjukehus",
+  "kategori": "sykehus",
+  "budsjett": {
+   "departement": "Helse- og omsorgsdepartementet",
+   "kapittel": 732
+  },
+  "rammer": [],
+  "finansiering": [],
+  "kontrakter": [],
+  "signaler": [],
+  "status_innhenting": "skjelett: rammer og kontrakter ikke hentet ennå"
+ },
+ "aktorer": {},
+ "roller": [],
+ "kilder": {}
+}

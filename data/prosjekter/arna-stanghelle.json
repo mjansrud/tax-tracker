@@ -1,0 +1,20 @@
+{
+ "skjema": "skatteflyt/prosjekt v0.2",
+ "prosjekt": {
+  "id": "arna-stanghelle",
+  "navn": "Ny E16 og Vossebanen Arna–Stanghelle",
+  "kategori": "jernbane",
+  "budsjett": {
+   "departement": "Samferdselsdepartementet",
+   "kapittel": 1352
+  },
+  "rammer": [],
+  "finansiering": [],
+  "kontrakter": [],
+  "signaler": [],
+  "status_innhenting": "skjelett: rammer og kontrakter ikke hentet ennå"
+ },
+ "aktorer": {},
+ "roller": [],
+ "kilder": {}
+}
