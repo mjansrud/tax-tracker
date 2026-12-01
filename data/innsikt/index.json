@@ -17,6 +17,20 @@
    "skript": "analyse/treffsikkerhet.py"
   },
   {
+   "id": "ubrukt-overfort",
+   "tema": "Budsjett mot regnskap",
+   "tittel": "34,4 mrd. kr av bevilgningene for 2025 ble ikke brukt og er overført til 2026, det høyeste på minst seks år",
+   "tall": {
+    "verdi": 34439179000,
+    "enhet": "kr",
+    "tekst": "34,4 mrd. kr overført fra 2025 til 2026"
+   },
+   "ingress": "Når en bevilgning ikke blir brukt opp, kan resten på mange poster tas med til neste år. Fra 2025 til 2026 ble 34,4 mrd. kr overført på denne måten, 51 % mer enn året før. De fem foregående årene lå beløpet mellom 20,8 mrd. kr og 26,9 mrd. kr. 12,1 mrd. kr av det som ble overført til 2026, 35 %, er på Forsvarsdepartementets kapitler, mest til materiellinvesteringer.",
+   "fil": "data/innsikt/ubrukt-overfort.json",
+   "csv": "data/innsikt/ubrukt-overfort.csv",
+   "skript": "analyse/treffsikkerhet.py"
+  },
+  {
    "id": "brukt-mindre-enn-vedtatt",
    "tema": "Budsjett mot regnskap",
    "tittel": "5 budsjettkapitler brukte minst 10 % mindre enn Stortinget vedtok, fem år på rad",

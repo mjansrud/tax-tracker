@@ -19,6 +19,7 @@ Stabile adresser på nettsiden: `data/innsikt/index.json`, `data/innsikt/<id>.js
 ## Funn
 
 - [12 regelstyrte ordninger kostet mer enn Stortinget vedtok i desember, hvert eneste år 2021–2025](#overslag-samme-retning)
+- [34,4 mrd. kr av bevilgningene for 2025 ble ikke brukt og er overført til 2026, det høyeste på minst seks år](#ubrukt-overfort)
 - [5 budsjettkapitler brukte minst 10 % mindre enn Stortinget vedtok, fem år på rad](#brukt-mindre-enn-vedtatt)
 - [Nesten hver femte offentlige kontrakt over EØS-terskelen fikk bare ett tilbud](#ett-tilbud)
 - [Offentlige oppdragsgivere varslet 860 kjøp uten konkurranse over EØS-terskelen i 2024–2025](#uten-konkurranse)
@@ -89,6 +90,69 @@ For regelstyrte ordninger som trygd og stønader vedtar Stortinget et anslag (ov
 - … og 8 filer til fra samme kilde (se JSON)
 
 Data: [`data/innsikt/overslag-samme-retning.csv`](../data/innsikt/overslag-samme-retning.csv) · Skript: [`analyse/treffsikkerhet.py`](../analyse/treffsikkerhet.py) · Generert 2026-12-01
+
+<a id="ubrukt-overfort"></a>
+### 34,4 mrd. kr av bevilgningene for 2025 ble ikke brukt og er overført til 2026, det høyeste på minst seks år
+
+**34,4 mrd. kr overført fra 2025 til 2026**
+
+Når en bevilgning ikke blir brukt opp, kan resten på mange poster tas med til neste år. Fra 2025 til 2026 ble 34,4 mrd. kr overført på denne måten, 51 % mer enn året før. De fem foregående årene lå beløpet mellom 20,8 mrd. kr og 26,9 mrd. kr. 12,1 mrd. kr av det som ble overført til 2026, 35 %, er på Forsvarsdepartementets kapitler, mest til materiellinvesteringer.
+
+*Hvorfor det betyr noe:* Overførte midler er penger Stortinget har bevilget, men som ennå ikke er omsatt i det de var ment til. En kraftig økning tyder på at det er vanskelig å gjennomføre opptrappingen i det tempoet budsjettet forutsetter.
+
+**Overført fra året før**
+
+| Overført til | Totalt | Forsvarsdepartementets kapitler |
+|---|---|---|
+| 2021 | 25,9 mrd. kr | 2,6 mrd. kr |
+| 2022 | 26,9 mrd. kr | 1,4 mrd. kr |
+| 2023 | 21,6 mrd. kr | 3,1 mrd. kr |
+| 2024 | 20,8 mrd. kr | 2,9 mrd. kr |
+| 2025 | 22,8 mrd. kr | 4,2 mrd. kr |
+| 2026 | 34,4 mrd. kr | 12,1 mrd. kr |
+
+**Største overføringer til 2026**
+
+| Post | Overført |
+|---|---|
+| 1760.45 Forsvarsmateriell og større anskaffelser og vedlikehold: Større utstyrsanskaffelser og vedlikehold | 3,6 mrd. kr |
+| 1750.21 Militær støtte til Ukraina: Spesielle driftsutgifter | 3,4 mrd. kr |
+| 1720.01 Forsvaret: Driftsutgifter | 1,6 mrd. kr |
+| 916.30 Kystverket: Nyanlegg og større vedlikehold | 1,3 mrd. kr |
+| 1750.79 Militær støtte til Ukraina: Tilskudd til militær støtte for Ukraina | 1,0 mrd. kr |
+| 1710.01 Forsvarsbygg og nybygg og nyanlegg: Driftsutgifter | 928 mill. kr |
+| 1420.32 Miljødirektoratet: Statlige erverv | 903 mill. kr |
+| 1760.48 Forsvarsmateriell og større anskaffelser og vedlikehold: Fellesfinansierte investeringer | 796 mill. kr |
+
+**Metode.** Summen av kolonnen «Overført fra i fjor» over alle utgiftsposter i DFØ sin rapport fra statsregnskapet for hvert år. For 2026 er tallet hentet fra rapporten for 10. måned (beløpet settes ved årets start og endres ikke). Forsvar er kapitlene 1700–1799.
+
+**Forbehold.**
+
+- Overførte midler er ikke spart. De er som regel bundet til kontrakter og prosjekter som er forsinket eller betales senere.
+- Driftsposter kan overføre inntil 5 % uten særskilt vedtak, så noe overføring er normalt og ønsket for å unngå «desemberhandel».
+- 2025 var et år med store tilleggsbevilgninger gjennom året, særlig til forsvar og Ukraina, som gir mindre tid til å bruke pengene.
+
+**Mulige legitime forklaringer.**
+
+- Store forsvarskjøp betales etter leveranse. Forsinket levering hos leverandøren flytter betalingen til neste år.
+- Bevilgninger gitt sent på året (nysalderingen i november/desember) rekker ikke å bli brukt samme år.
+- Det er bedre å overføre enn å bruke pengene raskt på noe annet.
+
+**Tips til journalister.**
+
+- Hvilke forsvarsanskaffelser er forsinket, og hva betyr det for opptrappingsplanen?
+- Hvor mye av økningen gjelder penger bevilget i nysalderingen sent i året?
+- Sammenlign overføringene med departementenes egne forklaringer i statsregnskapet (Meld. St. 3).
+
+**Slik etterprøver du.** CSV-en har hver post med overført beløp til 2026. Åpne DFØ sin månedsrapport for 2026 (lenke under kilder) og summer kolonnen «Overført fra i fjor».
+
+**Kilder.**
+
+- [DFØ, statsregnskapet desember 2021: Utgifter (uformatert)](https://www.dfo.no/sites/default/files/2022-03/Utgifter%20desember%202021%20uredigert.xlsx)
+- [DFØ, statsregnskapet desember 2022: Utgifter (uformatert)](https://www.dfo.no/sites/default/files/2023-02/Utgifter%20desember%202022%20uredigert.xlsx)
+- … og 4 filer til fra samme kilde (se JSON)
+
+Data: [`data/innsikt/ubrukt-overfort.csv`](../data/innsikt/ubrukt-overfort.csv) · Skript: [`analyse/treffsikkerhet.py`](../analyse/treffsikkerhet.py) · Generert 2026-12-01
 
 <a id="brukt-mindre-enn-vedtatt"></a>
 ### 5 budsjettkapitler brukte minst 10 % mindre enn Stortinget vedtok, fem år på rad

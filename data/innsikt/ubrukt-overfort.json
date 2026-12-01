@@ -1,0 +1,154 @@
+{
+ "id": "ubrukt-overfort",
+ "tema": "Budsjett mot regnskap",
+ "tittel": "34,4 mrd. kr av bevilgningene for 2025 ble ikke brukt og er overført til 2026, det høyeste på minst seks år",
+ "tall": {
+  "verdi": 34439179000,
+  "enhet": "kr",
+  "tekst": "34,4 mrd. kr overført fra 2025 til 2026"
+ },
+ "ingress": "Når en bevilgning ikke blir brukt opp, kan resten på mange poster tas med til neste år. Fra 2025 til 2026 ble 34,4 mrd. kr overført på denne måten, 51 % mer enn året før. De fem foregående årene lå beløpet mellom 20,8 mrd. kr og 26,9 mrd. kr. 12,1 mrd. kr av det som ble overført til 2026, 35 %, er på Forsvarsdepartementets kapitler, mest til materiellinvesteringer.",
+ "hvorfor_viktig": "Overførte midler er penger Stortinget har bevilget, men som ennå ikke er omsatt i det de var ment til. En kraftig økning tyder på at det er vanskelig å gjennomføre opptrappingen i det tempoet budsjettet forutsetter.",
+ "metode": "Summen av kolonnen «Overført fra i fjor» over alle utgiftsposter i DFØ sin rapport fra statsregnskapet for hvert år. For 2026 er tallet hentet fra rapporten for 10. måned (beløpet settes ved årets start og endres ikke). Forsvar er kapitlene 1700–1799.",
+ "tabell": [
+  {
+   "Overført til": "2021",
+   "Totalt": "25,9 mrd. kr",
+   "Forsvarsdepartementets kapitler": "2,6 mrd. kr"
+  },
+  {
+   "Overført til": "2022",
+   "Totalt": "26,9 mrd. kr",
+   "Forsvarsdepartementets kapitler": "1,4 mrd. kr"
+  },
+  {
+   "Overført til": "2023",
+   "Totalt": "21,6 mrd. kr",
+   "Forsvarsdepartementets kapitler": "3,1 mrd. kr"
+  },
+  {
+   "Overført til": "2024",
+   "Totalt": "20,8 mrd. kr",
+   "Forsvarsdepartementets kapitler": "2,9 mrd. kr"
+  },
+  {
+   "Overført til": "2025",
+   "Totalt": "22,8 mrd. kr",
+   "Forsvarsdepartementets kapitler": "4,2 mrd. kr"
+  },
+  {
+   "Overført til": "2026",
+   "Totalt": "34,4 mrd. kr",
+   "Forsvarsdepartementets kapitler": "12,1 mrd. kr"
+  }
+ ],
+ "tabell_tittel": "Overført fra året før",
+ "tabell_under": [
+  {
+   "Post": "1760.45 Forsvarsmateriell og større anskaffelser og vedlikehold: Større utstyrsanskaffelser og vedlikehold",
+   "Overført": "3,6 mrd. kr"
+  },
+  {
+   "Post": "1750.21 Militær støtte til Ukraina: Spesielle driftsutgifter",
+   "Overført": "3,4 mrd. kr"
+  },
+  {
+   "Post": "1720.01 Forsvaret: Driftsutgifter",
+   "Overført": "1,6 mrd. kr"
+  },
+  {
+   "Post": "916.30 Kystverket: Nyanlegg og større vedlikehold",
+   "Overført": "1,3 mrd. kr"
+  },
+  {
+   "Post": "1750.79 Militær støtte til Ukraina: Tilskudd til militær støtte for Ukraina",
+   "Overført": "1,0 mrd. kr"
+  },
+  {
+   "Post": "1710.01 Forsvarsbygg og nybygg og nyanlegg: Driftsutgifter",
+   "Overført": "928 mill. kr"
+  },
+  {
+   "Post": "1420.32 Miljødirektoratet: Statlige erverv",
+   "Overført": "903 mill. kr"
+  },
+  {
+   "Post": "1760.48 Forsvarsmateriell og større anskaffelser og vedlikehold: Fellesfinansierte investeringer",
+   "Overført": "796 mill. kr"
+  }
+ ],
+ "tabell_under_tittel": "Største overføringer til 2026",
+ "kilder": [
+  {
+   "tittel": "DFØ, statsregnskapet desember 2021: Utgifter (uformatert)",
+   "url": "https://www.dfo.no/sites/default/files/2022-03/Utgifter%20desember%202021%20uredigert.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2021",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DFØ, statsregnskapet desember 2022: Utgifter (uformatert)",
+   "url": "https://www.dfo.no/sites/default/files/2023-02/Utgifter%20desember%202022%20uredigert.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2022",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DFØ, statsregnskapet desember 2023: Utgifter (uformatert)",
+   "url": "https://www.dfo.no/sites/default/files/2024-05/Utgifter_til_staten_desember_2023_%28uformatert%29.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2023",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DFØ, statsregnskapet desember 2024: Utgifter (uformatert)",
+   "url": "https://www.dfo.no/sites/default/files/2025-03/utgifter_til_staten_2024-uformatert.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2024",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DFØ, statsregnskapet desember 2025: Utgifter (uformatert)",
+   "url": "https://www.dfo.no/sites/default/files/2026-02/utgifter_til_staten_desember_2025-uformatert.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2025",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DFØ, statsregnskapet 2026 (månedsrapport)",
+   "url": "https://www.dfo.no/sites/default/files/2026-11/utgifter-oktober-2026-uformatert.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-oktober-2026",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  }
+ ],
+ "forbehold": [
+  "Overførte midler er ikke spart. De er som regel bundet til kontrakter og prosjekter som er forsinket eller betales senere.",
+  "Driftsposter kan overføre inntil 5 % uten særskilt vedtak, så noe overføring er normalt og ønsket for å unngå «desemberhandel».",
+  "2025 var et år med store tilleggsbevilgninger gjennom året, særlig til forsvar og Ukraina, som gir mindre tid til å bruke pengene."
+ ],
+ "legitime_forklaringer": [
+  "Store forsvarskjøp betales etter leveranse. Forsinket levering hos leverandøren flytter betalingen til neste år.",
+  "Bevilgninger gitt sent på året (nysalderingen i november/desember) rekker ikke å bli brukt samme år.",
+  "Det er bedre å overføre enn å bruke pengene raskt på noe annet."
+ ],
+ "vinkler_for_presse": [
+  "Hvilke forsvarsanskaffelser er forsinket, og hva betyr det for opptrappingsplanen?",
+  "Hvor mye av økningen gjelder penger bevilget i nysalderingen sent i året?",
+  "Sammenlign overføringene med departementenes egne forklaringer i statsregnskapet (Meld. St. 3)."
+ ],
+ "etterprov": "CSV-en har hver post med overført beløp til 2026. Åpne DFØ sin månedsrapport for 2026 (lenke under kilder) og summer kolonnen «Overført fra i fjor».",
+ "skript": "analyse/treffsikkerhet.py",
+ "lenker": {
+  "kapitler": [
+   916,
+   1420,
+   1710,
+   1720,
+   1750,
+   1760
+  ]
+ },
+ "csv": "data/innsikt/ubrukt-overfort.csv",
+ "generert": "2026-12-01"
+}

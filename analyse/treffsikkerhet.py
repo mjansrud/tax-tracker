@@ -202,7 +202,69 @@ def brukt_mindre(hist, regn):
     }, rader)
 
 
+def overfort():
+    """Penger som ble stående ubrukt og ble overført til neste år, fra kolonnen «Overført fra i fjor»."""
+    import json
+    from felles import ROT
+    filer = {å: les(f'dfo-utgifter-{å}.csv') for å in ÅR}
+    seed = ROT / 'data/seed/regnskap/utgifter-2026.csv'
+    import csv
+    with open(seed, encoding='utf8') as f:
+        filer[ÅR[-1] + 1] = list(csv.DictReader(f, delimiter=';'))
+    meta26 = next(m for m in json.loads((ROT / 'data/seed/regnskap/meta.json').read_text()) if m['aar'] == ÅR[-1] + 1)
+    forsvar = lambda r: 1700 <= int(r['kapittel']) < 1800
+    serie = {å: sum(float(r['overfort_1000']) for r in rr) * 1000 for å, rr in filer.items()}
+    serie_f = {å: sum(float(r['overfort_1000']) for r in rr if forsvar(r)) * 1000 for å, rr in filer.items()}
+    siste = ÅR[-1] + 1
+    rader = sorted([{'aar_overfort_til': siste, 'kapittel': int(r['kapittel']), 'post': int(r['post']), 'kapittelnavn': r['kapittelnavn'],
+                     'postnavn': r['postnavn'], 'overfort_kr': round(float(r['overfort_1000']) * 1000)}
+                    for r in filer[siste] if float(r['overfort_1000']) != 0], key=lambda r: -r['overfort_kr'])
+    tidligere = [serie[å] for å in ÅR]
+    tabell = [{'Overført til': str(å), 'Totalt': nok(serie[å]), 'Forsvarsdepartementets kapitler': nok(serie_f[å])} for å in sorted(serie)]
+    topp = [{'Post': f"{r['kapittel']}.{r['post']:02d} {r['kapittelnavn']}: {r['postnavn'].split(',')[0]}", 'Overført': nok(r['overfort_kr'])} for r in rader[:8]]
+    økning = serie[siste] / serie[ÅR[-1]] - 1
+    skriv_funn({
+        'id': 'ubrukt-overfort',
+        'tema': 'Budsjett mot regnskap',
+        'tittel': f"{nok(serie[siste])} av bevilgningene for {ÅR[-1]} ble ikke brukt og er overført til {siste}, det høyeste på minst seks år",
+        'tall': {'verdi': round(serie[siste]), 'enhet': 'kr', 'tekst': f"{nok(serie[siste])} overført fra {ÅR[-1]} til {siste}"},
+        'ingress': (f"Når en bevilgning ikke blir brukt opp, kan resten på mange poster tas med til neste år. Fra {ÅR[-1]} til {siste} ble "
+                    f"{nok(serie[siste])} overført på denne måten, {prosent(økning)} mer enn året før. De fem foregående årene lå beløpet mellom "
+                    f"{nok(min(tidligere))} og {nok(max(tidligere))}. {nok(serie_f[siste])} av det som ble overført til {siste}, "
+                    f"{prosent(serie_f[siste] / serie[siste])}, er på Forsvarsdepartementets kapitler, mest til materiellinvesteringer."),
+        'hvorfor_viktig': ("Overførte midler er penger Stortinget har bevilget, men som ennå ikke er omsatt i det de var ment til. En kraftig "
+                           "økning tyder på at det er vanskelig å gjennomføre opptrappingen i det tempoet budsjettet forutsetter."),
+        'metode': (f"Summen av kolonnen «Overført fra i fjor» over alle utgiftsposter i DFØ sin rapport fra statsregnskapet for hvert år. "
+                   f"For {siste} er tallet hentet fra rapporten for {meta26['mnd']}. måned (beløpet settes ved årets start og endres ikke). "
+                   f"Forsvar er kapitlene 1700–1799."),
+        'tabell': tabell, 'tabell_tittel': 'Overført fra året før',
+        'tabell_under': topp, 'tabell_under_tittel': f'Største overføringer til {siste}',
+        'kilder': dfo_kilder(('utgifter',)) + [{'tittel': f"DFØ, statsregnskapet {siste} (månedsrapport)", 'url': meta26['fil'], 'side': meta26['side'],
+                                                'hentet': meta26['hentet'], 'lisens': 'NLOD'}],
+        'forbehold': [
+            "Overførte midler er ikke spart. De er som regel bundet til kontrakter og prosjekter som er forsinket eller betales senere.",
+            "Driftsposter kan overføre inntil 5 % uten særskilt vedtak, så noe overføring er normalt og ønsket for å unngå «desemberhandel».",
+            f"{ÅR[-1]} var et år med store tilleggsbevilgninger gjennom året, særlig til forsvar og Ukraina, som gir mindre tid til å bruke pengene.",
+        ],
+        'legitime_forklaringer': [
+            "Store forsvarskjøp betales etter leveranse. Forsinket levering hos leverandøren flytter betalingen til neste år.",
+            "Bevilgninger gitt sent på året (nysalderingen i november/desember) rekker ikke å bli brukt samme år.",
+            "Det er bedre å overføre enn å bruke pengene raskt på noe annet.",
+        ],
+        'vinkler_for_presse': [
+            "Hvilke forsvarsanskaffelser er forsinket, og hva betyr det for opptrappingsplanen?",
+            "Hvor mye av økningen gjelder penger bevilget i nysalderingen sent i året?",
+            "Sammenlign overføringene med departementenes egne forklaringer i statsregnskapet (Meld. St. 3).",
+        ],
+        'etterprov': (f"CSV-en har hver post med overført beløp til {siste}. Åpne DFØ sin månedsrapport for {siste} (lenke under kilder) "
+                      f"og summer kolonnen «Overført fra i fjor»."),
+        'skript': SKRIPT,
+        'lenker': {'kapitler': sorted({r['kapittel'] for r in rader[:8]})},
+    }, rader)
+
+
 if __name__ == '__main__':
+    overfort()
     h, r = last()
     overslag(h, r)
     brukt_mindre(h, r)
