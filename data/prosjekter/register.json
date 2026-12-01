@@ -305,7 +305,9 @@
    ],
    "budsjett": {
     "departement": "Samferdselsdepartementet",
-    "kapittel": 1352
+    "kapittel": 1320,
+    "post": 32,
+    "merknad": "Egen budsjettpost: Fellesprosjektet Vossebanen/E16 Arna–Stanghelle"
    }
   },
   {
