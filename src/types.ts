@@ -31,7 +31,7 @@ export interface Flyt { fra: string; til: string; belop: number; kilde: string }
 export interface Relasjon { fra: string; til: string; tekst: string; kilde?: string }
 
 export type SignalType =
-  | 'revisjon' | 'overskridelse' | 'konsulenter' | 'forsinkelse' | 'konkurranse' | 'annet';
+  | 'revisjon' | 'overskridelse' | 'konsulenter' | 'forsinkelse' | 'konkurranse' | 'kontrakt' | 'annet';
 
 export interface Signal {
   id: string;

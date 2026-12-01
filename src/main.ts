@@ -19,7 +19,7 @@ const TYPE: Record<string, string> = {
   statskasse: 'Statens felles konto', inntektsgruppe: 'Inntekter', inntekt: 'Inntektskilde', omrade: 'Område (departement)',
   kapittel: 'Budsjettkapittel', programkategori: 'Del av folketrygden', mottaker: 'Mottaker', prosjekt: 'Prosjekt', gruppe: 'Samlet gruppe',
 };
-const SIGTYPE: Record<string, string> = { revisjon: 'Revisjonsfunn', overskridelse: 'Kostnadsøkning', konsulenter: 'Konsulentbruk', forsinkelse: 'Forsinkelse', konkurranse: 'Konkurranse', annet: 'Annet' };
+const SIGTYPE: Record<string, string> = { revisjon: 'Revisjonsfunn', overskridelse: 'Kostnadsøkning', konsulenter: 'Konsulentbruk', forsinkelse: 'Forsinkelse', konkurranse: 'Konkurranse', kontrakt: 'Endret kontrakt', annet: 'Annet' };
 
 // ---------- Data ----------
 function index(g: Graph) {
@@ -163,6 +163,11 @@ function projectStage(p: any) {
   stage.style.height = H + 'px';
   svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
   const r = (p.rammer ?? []).filter((x: any) => x.belop_mrd != null);
+  if (!r.length) {
+    svg.innerHTML = `<text class="big" x="0" y="24">${esc(p.navn)}</text><text class="v" x="0" y="48">Kostnadsrammer er ikke hentet for dette prosjektet ennå. De legges inn av den ukentlige innhentingen.</text>`;
+    stage.style.height = '120px';
+    return;
+  }
   const dates = [...new Set<string>(r.map((x: any) => x.dato))];
   const max = Math.max(...r.map((x: any) => x.belop_mrd)) * 1.15;
   const pad = 40, bw = Math.min(46, (W - pad * 2) / (dates.length * 3));

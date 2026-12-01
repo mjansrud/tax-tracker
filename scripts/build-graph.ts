@@ -152,11 +152,13 @@ const prosjekter: Record<string, any> = {};
 const typeMap: Record<string, SignalType> = {
   rammevekst: 'overskridelse', prognose_over_styringsramme: 'overskridelse', forsinkelse: 'forsinkelse',
   avlyst_konkurranse: 'konkurranse', konkurranse: 'konkurranse', revisjonsfunn: 'revisjon', konsulentbruk: 'konsulenter',
+  lav_konkurranse: 'konkurranse', direkte_anskaffelse: 'konkurranse', konsentrasjon: 'konkurranse', kontraktsendring: 'kontrakt',
 };
 const tittelMap: Record<string, string> = {
   rammevekst: 'Kostnadsrammen har økt', prognose_over_styringsramme: 'Prognosen er over styringsrammen', forsinkelse: 'Forsinkelse',
   avlyst_konkurranse: 'Avlyst konkurranse', konkurranse: 'Konkurranse om kontraktene', revisjonsfunn: 'Revisjonsfunn',
   endringer_kontraktsvekst: 'Endringer og sluttsum er ikke offentlige', konsulentbruk: 'Konsulentbruk ikke kartlagt',
+  lav_konkurranse: 'Svak konkurranse', direkte_anskaffelse: 'Direkte anskaffelse uten konkurranse', konsentrasjon: 'Samme leverandør på mange kontrakter', kontraktsendring: 'Endret kontrakt',
 };
 const PROSJEKT_KOBLING: Record<string, { node: string; tekst: string }> = {
   fornebubanen: { node: 'omrade-samferdsel', tekst: 'Staten dekker om lag halvparten gjennom byvekstavtalen (50/50-ordningen). Prosjektet er flerårig, så beløpene kan ikke legges sammen med årsbudsjettet.' },
@@ -171,8 +173,11 @@ for (const f of listJson('data/prosjekter').filter((f) => !/(index|register)\.js
   for (const [k, v] of Object.entries<any>(d.kilder ?? {})) kilder[`${p.id}:${k}`] = { tittel: v.tittel, url: v.url, type: v.type, hentet: v.hentet };
   add({ id: pid, type: 'prosjekt', navn: p.navn, side: 'ut', merknad: p.type });
   prosjekter[pid] = d;
-  const kap = idx[p.id]?.budsjett?.kapittel;
-  const kob = kap && noder['kap-' + kap] ? { node: 'kap-' + kap, tekst: PROSJEKT_KOBLING[p.id]?.tekst ?? 'Flerårig prosjekt som får penger fra dette kapitlet.' } : PROSJEKT_KOBLING[p.id];
+  const b = idx[p.id]?.budsjett;
+  const omr = b?.departement && Object.values(noder).find((n) => n.type === 'omrade' && n.navn === b.departement);
+  const kob = b?.kapittel && noder['kap-' + b.kapittel]
+    ? { node: 'kap-' + b.kapittel, tekst: PROSJEKT_KOBLING[p.id]?.tekst ?? 'Flerårig prosjekt som får penger fra dette kapitlet.' }
+    : PROSJEKT_KOBLING[p.id] ?? (omr ? { node: omr.id, tekst: `Flerårig prosjekt under ${b.departement}${b.kapittel ? ` (kap. ${b.kapittel}, som ikke er lagt inn i flyten ennå)` : ''}.${b.merknad ? ' ' + b.merknad + '.' : ''}` } : undefined);
   if (kob) relasjoner.push({ fra: kob.node, til: pid, tekst: kob.tekst });
   (p.signaler ?? []).forEach((s: any, i: number) => {
     const ukjent = /ikke offentlig|ukjent/.test(s.sikkerhet ?? '');
