@@ -3,8 +3,8 @@
  "generert": "2026-12-01",
  "valuta": "NOK (hele kroner; kilder i 1000 kr er multiplisert opp)",
  "antall": {
-  "registreringer": 117,
-  "organisasjoner": 50
+  "registreringer": 122,
+  "organisasjoner": 53
  },
  "kilder": [
   {
@@ -301,6 +301,30 @@
    "utgiver": "Eidsiva Energi AS",
    "tittel": "Årsrapport 2025, noter: Konsernledelsen 2025 og 2024",
    "url": "https://www.eidsiva.no/siteassets/filer-og-pdf/finansiell-informasjon/rapporter-og-presentasjoner/arsrapporter/arsrapport-2025.pdf",
+   "type": "primær",
+   "enhet": "1000 kr"
+  },
+  {
+   "id": "hso-llr-2023",
+   "utgiver": "Helse Sør-Øst RHF",
+   "tittel": "Lederlønnsrapport Helse Sør-Øst RHF 2023 (vedlegg til styresak 034-2024)",
+   "url": "https://www.helse-sorost.no/497f8d/siteassets/documents/styret/styremoter/2024/0426/034-2024-vedlegg-lederlonnsrapport-hso-rhf-2023.pdf",
+   "type": "primær",
+   "enhet": "kr"
+  },
+  {
+   "id": "hb-ggr-2023",
+   "utgiver": "Helse Bergen HF",
+   "tittel": "Rapport om godtgjersle til leiande tilsette 2023, tabell 2",
+   "url": "https://haukeland.no/496bb3/contentassets/53a3fba82b024cf1b45bd324ed6fa012/rapport_om_godtgjerlse_til_leiande_tilsette_2023.pdf",
+   "type": "primær",
+   "enhet": "1000 kr"
+  },
+  {
+   "id": "hmr-ggr-2022",
+   "utgiver": "Helse Møre og Romsdal HF",
+   "tittel": "Rapport om godtgjørelse til ledende personer (2021–2022)",
+   "url": "https://helse-mr.no/49f18d/siteassets/documents/om-oss/rapport_om_godtgjorelse_til_ledende_personer.pdf",
    "type": "primær",
    "enhet": "1000 kr"
   }
@@ -4513,6 +4537,186 @@
     "kjort": "2026-12-01"
    },
    "merknad": "Kilde i 1000 kr (sammenligningstabell 2024). Andre ytelser = bil 246 + annet 13. Ikke full feriepengeutbetaling i 2024 (ansatt sept. 2023)."
+  },
+  {
+   "id": "hso-2023-ad",
+   "sektor": "helseforetak",
+   "organisasjon": "Helse Sør-Øst RHF",
+   "orgnr": "991324968",
+   "eier": "Staten v/Helse- og omsorgsdepartementet",
+   "rolle": "Administrerende direktør",
+   "rolle_niva": "toppleder",
+   "navn": "Terje Rootwelt",
+   "aar": 2023,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 2690461,
+    "variabel_lonn": 0,
+    "pensjon": 386708,
+    "andre_ytelser": 3341,
+    "total_godtgjorelse": 3080510,
+    "total_type": "oppgitt",
+    "fast_pluss_variabel": 2690461
+   },
+   "org_storrelse": {
+    "antall_ansatte": 190,
+    "driftsinntekter": 129434612000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "hso-llr-2023",
+   "kilde_url": "https://www.helse-sorost.no/497f8d/siteassets/documents/styret/styremoter/2024/0426/034-2024-vedlegg-lederlonnsrapport-hso-rhf-2023.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Tabell 2. Fast lønn er opptjent lønn; kilden opplyser at mindre ferieuttak enn normert gir høyere tall enn reell årslønn."
+  },
+  {
+   "id": "hso-2022-ad",
+   "sektor": "helseforetak",
+   "organisasjon": "Helse Sør-Øst RHF",
+   "orgnr": "991324968",
+   "eier": "Staten v/Helse- og omsorgsdepartementet",
+   "rolle": "Administrerende direktør",
+   "rolle_niva": "toppleder",
+   "navn": "Terje Rootwelt",
+   "aar": 2022,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 2711491,
+    "variabel_lonn": 0,
+    "pensjon": 469227,
+    "andre_ytelser": 1452,
+    "total_godtgjorelse": 3182170,
+    "total_type": "oppgitt",
+    "fast_pluss_variabel": 2711491
+   },
+   "org_storrelse": {
+    "antall_ansatte": 190,
+    "driftsinntekter": 129434612000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "hso-llr-2023",
+   "kilde_url": "https://www.helse-sorost.no/497f8d/siteassets/documents/styret/styremoter/2024/0426/034-2024-vedlegg-lederlonnsrapport-hso-rhf-2023.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Tabell 2. Fastsatt årslønn 2022: 2 562 000; høyere utbetalt pga. mindre ferieuttak (fotnote 1)."
+  },
+  {
+   "id": "hb-2023-ad",
+   "sektor": "helseforetak",
+   "organisasjon": "Helse Bergen HF",
+   "orgnr": "983974724",
+   "eier": "Helse Vest RHF",
+   "rolle": "Administrerende direktør",
+   "rolle_niva": "toppleder",
+   "navn": "Eivind Hansen",
+   "aar": 2023,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 2159000,
+    "variabel_lonn": 0,
+    "pensjon": 294000,
+    "andre_ytelser": 6000,
+    "total_godtgjorelse": 2459000,
+    "total_type": "oppgitt",
+    "fast_pluss_variabel": 2159000
+   },
+   "org_storrelse": {
+    "antall_ansatte": 14709,
+    "driftsinntekter": 19055531000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "hb-ggr-2023",
+   "kilde_url": "https://haukeland.no/496bb3/contentassets/53a3fba82b024cf1b45bd324ed6fa012/rapport_om_godtgjerlse_til_leiande_tilsette_2023.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Kilde i 1000 kr. Pensjon = pensjonsopptening."
+  },
+  {
+   "id": "hb-2022-ad",
+   "sektor": "helseforetak",
+   "organisasjon": "Helse Bergen HF",
+   "orgnr": "983974724",
+   "eier": "Helse Vest RHF",
+   "rolle": "Administrerende direktør",
+   "rolle_niva": "toppleder",
+   "navn": "Eivind Hansen",
+   "aar": 2022,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 2094000,
+    "variabel_lonn": 0,
+    "pensjon": 318000,
+    "andre_ytelser": 5000,
+    "total_godtgjorelse": 2418000,
+    "total_type": "oppgitt",
+    "fast_pluss_variabel": 2094000
+   },
+   "org_storrelse": {
+    "antall_ansatte": 14709,
+    "driftsinntekter": 19055531000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "hb-ggr-2023",
+   "kilde_url": "https://haukeland.no/496bb3/contentassets/53a3fba82b024cf1b45bd324ed6fa012/rapport_om_godtgjerlse_til_leiande_tilsette_2023.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Kilde i 1000 kr."
+  },
+  {
+   "id": "hmr-2022-ad",
+   "sektor": "helseforetak",
+   "organisasjon": "Helse Møre og Romsdal HF",
+   "orgnr": "997005562",
+   "eier": "Helse Midt-Norge RHF",
+   "rolle": "Administrerende direktør",
+   "rolle_niva": "toppleder",
+   "navn": "Øyvind Bakke",
+   "aar": 2022,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 1968000,
+    "variabel_lonn": 0,
+    "pensjon": 379000,
+    "andre_ytelser": 199000,
+    "total_godtgjorelse": 2545000,
+    "total_type": "oppgitt",
+    "fast_pluss_variabel": 1968000
+   },
+   "org_storrelse": {
+    "antall_ansatte": 7421,
+    "driftsinntekter": 9705852055,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "hmr-ggr-2022",
+   "kilde_url": "https://helse-mr.no/49f18d/siteassets/documents/om-oss/rapport_om_godtgjorelse_til_ledende_personer.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Kilde i 1000 kr. Nyeste rapport som var tilgjengelig herfra."
   }
  ],
  "aggregater": [

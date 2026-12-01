@@ -560,6 +560,23 @@
   },
   "hentet": "2026-12-01"
  },
+ "983974724": {
+  "organisasjon": "Helse Bergen HF",
+  "orgnr": "983974724",
+  "navn_brreg": "HELSE BERGEN HF",
+  "organisasjonsform": "SÆR",
+  "antall_ansatte": 14709,
+  "ansatte_registrert": "2026-11-10",
+  "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/983974724",
+  "regnskap": {
+   "periode_til": "2025-12-31",
+   "driftsinntekter": 19055531000,
+   "driftskostnader": 18857458000,
+   "valuta": "NOK",
+   "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/983974724"
+  },
+  "hentet": "2026-12-01"
+ },
  "983974880": {
   "organisasjon": "Finnmarkssykehuset HF",
   "orgnr": "983974880",
@@ -741,6 +758,23 @@
   },
   "hentet": "2026-12-01"
  },
+ "991324968": {
+  "organisasjon": "Helse Sør-Øst RHF",
+  "orgnr": "991324968",
+  "navn_brreg": "HELSE SØR-ØST RHF",
+  "organisasjonsform": "SÆR",
+  "antall_ansatte": 190,
+  "ansatte_registrert": "2026-11-10",
+  "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/991324968",
+  "regnskap": {
+   "periode_til": "2025-12-31",
+   "driftsinntekter": 129434612000,
+   "driftskostnader": 126043442000,
+   "valuta": "NOK",
+   "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/991324968"
+  },
+  "hentet": "2026-12-01"
+ },
  "991609407": {
   "organisasjon": "Ruter AS",
   "orgnr": "991609407",
@@ -823,6 +857,23 @@
    "driftskostnader": 2126792529,
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/994598759"
+  },
+  "hentet": "2026-12-01"
+ },
+ "997005562": {
+  "organisasjon": "Helse Møre og Romsdal HF",
+  "orgnr": "997005562",
+  "navn_brreg": "HELSE MØRE OG ROMSDAL HF",
+  "organisasjonsform": "SÆR",
+  "antall_ansatte": 7421,
+  "ansatte_registrert": "2026-11-10",
+  "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/997005562",
+  "regnskap": {
+   "periode_til": "2025-12-31",
+   "driftsinntekter": 9705852055,
+   "driftskostnader": 10027376814,
+   "valuta": "NOK",
+   "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/997005562"
   },
   "hentet": "2026-12-01"
  }
