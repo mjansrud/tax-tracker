@@ -655,12 +655,12 @@ function setupProjects() {
   const one = (id: string) => (G.prosjekter[id].prosjekt.kontrakter ?? []).filter((k: any) => k.antall_tilbud === 1).length;
   const nsig = (id: string) => (sigBy.get(id) ?? []).filter((s) => s.type !== 'konkurranse' && s.styrke !== 'ukjent').length;
   const nf = (x: number) => x.toLocaleString('nb-NO', { maximumFractionDigits: 1 });
-  $('ptab').innerHTML = `<thead><tr><th>Prosjekt</th><th class="num">Første ramme</th><th class="num">Siste ramme</th><th class="num">Endring i kroner</th><th class="num">Prisjustert (KPI)</th><th class="num">Signaler</th></tr></thead><tbody>${gr.map((g) => `<tr>
+  $('ptab').innerHTML = `<thead><tr><th>Prosjekt</th><th class="num">Endring i kroner</th><th class="num">Prisjustert (KPI)</th><th class="num">Første ramme</th><th class="num">Siste ramme</th><th class="num">Signaler</th></tr></thead><tbody>${gr.map((g) => `<tr>
     <td><button class="lnk" data-go="${esc(g.id)}">${esc(g.navn)}</button></td>
-    <td class="num">${nf(g.first.belop_mrd)} mrd<div class="sure">${esc(String(g.first.dato).replace(/\s*\(.*\)/, ''))}, ${esc(g.first.prisniva)}</div></td>
-    <td class="num">${nf(g.last.belop_mrd)} mrd<div class="sure">${esc(String(g.last.dato).replace(/\s*\(.*\)/, ''))}, ${esc(g.last.prisniva)}</div></td>
     <td class="num"><b>+${pct(g.last.belop_mrd / g.first.belop_mrd - 1)}</b><div class="sure">+${nf(g.last.belop_mrd - g.first.belop_mrd)} mrd</div></td>
     <td class="num">${g.firstReal ? `${g.lastNominal ? 'under ' : 'ca. '}+${pct(g.last.belop_mrd / g.firstReal - 1)}<div class="sure">første ramme = ${nf(g.firstReal)} mrd i ${g.realTo}-kr</div>` : '–'}</td>
+    <td class="num">${nf(g.first.belop_mrd)} mrd<div class="sure">${esc(String(g.first.dato).replace(/\s*\(.*\)/, ''))}, ${esc(g.first.prisniva)}</div></td>
+    <td class="num">${nf(g.last.belop_mrd)} mrd<div class="sure">${esc(String(g.last.dato).replace(/\s*\(.*\)/, ''))}, ${esc(g.last.prisniva)}</div></td>
     <td class="num">${nsig(g.id) || '–'}${one(g.id) ? `<div class="sure warn">${one(g.id)} med ett tilbud</div>` : ''}</td></tr>`).join('')}</tbody>`;
   $('ptsrc').innerHTML = `Prisjustering: første ramme × KPI for prisnivået til siste ramme ÷ KPI for første rammes prisnivå. Når siste ramme er i løpende kroner (med forventet prisvekst til prosjektet er ferdig), regnes det om til ${G.meta.aar - 1}-kroner, og den reelle økningen er da trolig mindre enn tallet. KPI fra <a href="${esc(KPI_KILDE.url)}" rel="noopener">${esc(KPI_KILDE.tittel)}</a>. Byggekostnadene har i noen år steget mer enn KPI.`;
   const rest = all.filter(([id]) => !gr.some((g) => g.id === id)).sort((a, b) => a[1].prosjekt.navn.localeCompare(b[1].prosjekt.navn, 'nb'));
