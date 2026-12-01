@@ -16,6 +16,23 @@
   },
   "hentet": "2026-12-01"
  },
+ "879554802": {
+  "organisasjon": "Norfund",
+  "orgnr": "879554802",
+  "navn_brreg": "NORFUND",
+  "organisasjonsform": "SÆR",
+  "antall_ansatte": 136,
+  "ansatte_registrert": "2026-11-10",
+  "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/879554802",
+  "regnskap": {
+   "periode_til": "2025-12-31",
+   "driftsinntekter": 2252603000,
+   "driftskostnader": 3621079000,
+   "valuta": "NOK",
+   "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/879554802"
+  },
+  "hentet": "2026-12-01"
+ },
  "883658752": {
   "organisasjon": "Helse Nord RHF",
   "orgnr": "883658752",
@@ -285,6 +302,23 @@
    "driftskostnader": 125439000,
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/983790739"
+  },
+  "hentet": "2026-12-01"
+ },
+ "983974880": {
+  "organisasjon": "Finnmarkssykehuset HF",
+  "orgnr": "983974880",
+  "navn_brreg": "FINNMARKSSYKEHUSET HF",
+  "organisasjonsform": "SÆR",
+  "antall_ansatte": 2790,
+  "ansatte_registrert": "2026-11-10",
+  "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/983974880",
+  "regnskap": {
+   "periode_til": "2025-12-31",
+   "driftsinntekter": 3470483000,
+   "driftskostnader": 3287361000,
+   "valuta": "NOK",
+   "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/983974880"
   },
   "hentet": "2026-12-01"
  },
