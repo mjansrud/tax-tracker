@@ -3,7 +3,7 @@
  "generert": "2026-12-01",
  "valuta": "NOK (hele kroner; kilder i 1000 kr er multiplisert opp)",
  "antall": {
-  "registreringer": 98,
+  "registreringer": 100,
   "organisasjoner": 37
  },
  "kilder": [
@@ -263,6 +263,22 @@
    "url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_28807.pdf",
    "type": "primær",
    "enhet": "kr"
+  },
+  {
+   "id": "argentum-ar-2025",
+   "utgiver": "Argentum Fondsinvesteringer AS",
+   "tittel": "Årsrapport 2025 (kopi i Sikts Forvaltningsdatabase)",
+   "url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_28803.pdf",
+   "type": "primær",
+   "enhet": "1000 kr"
+  },
+  {
+   "id": "storenorske-ar-2025",
+   "utgiver": "Store Norske Spitsbergen Kulkompani AS",
+   "tittel": "Årsrapport 2025 (kopi i Sikts Forvaltningsdatabase)",
+   "url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_52912.pdf",
+   "type": "primær",
+   "enhet": "kr"
   }
  ],
  "registreringer": [
@@ -425,10 +441,10 @@
    "belop_kr": {
     "fast_lonn": 5376000,
     "variabel_lonn": 1301000,
-    "pensjon": null,
-    "andre_ytelser": null,
-    "total_godtgjorelse": null,
-    "total_type": null,
+    "pensjon": 211000,
+    "andre_ytelser": 14000,
+    "total_godtgjorelse": 6902000,
+    "total_type": "beregnet",
     "fast_pluss_variabel": 6677000
    },
    "org_storrelse": {
@@ -436,15 +452,15 @@
     "driftsinntekter": 1192440000,
     "regnskapsaar": "2025"
    },
-   "kilde_id": "dagsavisen-2025-10-15",
-   "kilde_url": "https://www.dagsavisen.no/nyheter/statens-aksjeselskaper-disse-topplederne-tjente-mest/10007859",
-   "kildetype": "sekundær",
-   "kontroll": "sekundærkilde",
+   "kilde_id": "argentum-ar-2025",
+   "kilde_url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_28803.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
     "kjort": "2026-12-01"
    },
-   "merknad": "Kun fastlønn og bonus oppgitt."
+   "merknad": "Kilde i 1000 kr (sammenligningstall i årsrapport 2025). Samme fastlønn og bonus som Prop. 1 S via Dagsavisen. Kildens totale godtgjørelser uten pensjon: 6 690."
   },
   {
    "id": "nfd-2023-argentum",
@@ -3793,6 +3809,78 @@
     "kjort": "2026-12-01"
    },
    "merknad": "Note 6 oppgir kun stilling; navnet er fra styrets signatur i samme rapport. Pensjon = innbetalt pensjonsordning."
+  },
+  {
+   "id": "argentum-2025-ad",
+   "sektor": "statlig_selskap",
+   "organisasjon": "Argentum Fondsinvesteringer AS",
+   "orgnr": "983790739",
+   "eier": "Staten v/Nærings- og fiskeridepartementet",
+   "rolle": "Administrerende direktør",
+   "rolle_niva": "toppleder",
+   "navn": "Espen Langeland",
+   "aar": 2025,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 5528000,
+    "variabel_lonn": 1359000,
+    "pensjon": 221000,
+    "andre_ytelser": 15000,
+    "total_godtgjorelse": 7123000,
+    "total_type": "beregnet",
+    "fast_pluss_variabel": 6887000
+   },
+   "org_storrelse": {
+    "antall_ansatte": null,
+    "driftsinntekter": 1192440000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "argentum-ar-2025",
+   "kilde_url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_28803.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Kilde i 1000 kr (konserntall). Kildens totale godtgjørelser uten pensjon: 6 902. Halvparten dekkes av datterselskapet Argentum Asset Management."
+  },
+  {
+   "id": "storenorske-2025-ad",
+   "sektor": "statlig_selskap",
+   "organisasjon": "Store Norske Spitsbergen Kulkompani AS",
+   "orgnr": "916300395",
+   "eier": "Staten v/Nærings- og fiskeridepartementet",
+   "rolle": "Administrerende direktør",
+   "rolle_niva": "toppleder",
+   "navn": "Rune Midtgaard",
+   "aar": 2025,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 2256000,
+    "variabel_lonn": 0,
+    "pensjon": 243000,
+    "andre_ytelser": 179000,
+    "total_godtgjorelse": 2678000,
+    "total_type": "beregnet",
+    "fast_pluss_variabel": 2256000
+   },
+   "org_storrelse": {
+    "antall_ansatte": 7,
+    "driftsinntekter": 322052000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "storenorske-ar-2025",
+   "kilde_url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_52912.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Pensjon inkl. risikodekning. Andre ytelser = naturalytelser inkl. forsikring."
   }
  ],
  "aggregater": [
