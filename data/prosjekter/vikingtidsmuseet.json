@@ -8,7 +8,23 @@
    "departement": "Digitaliserings- og forvaltningsdepartementet",
    "kapittel": 2445
   },
-  "rammer": [],
+  "rammer": [
+   {
+    "dato": "før 2022-06",
+    "type": "kostnadsramme (tidligere vedtatt)",
+    "belop_mrd": 2.4,
+    "prisniva": "ikke oppgitt",
+    "kilde": "kud-2022-06-22"
+   },
+   {
+    "dato": "2022-06-22",
+    "type": "anslått kostnadsramme (foreslått økt med 700 mill.)",
+    "belop_mrd": 3.1,
+    "prisniva": "ikke oppgitt",
+    "hoved": true,
+    "kilde": "kud-2022-06-22"
+   }
+  ],
   "finansiering": [],
   "kontrakter": [
    {
@@ -104,9 +120,17 @@
     ],
     "opprinnelse": "auto",
     "sikkerhet": "verifisert"
+   },
+   {
+    "type": "rammevekst",
+    "tekst": "Regjeringen foreslo i 2022 å øke kostnadsrammen fra 2,4 til 3,1 mrd. kr (+29 %, prisnivå ikke oppgitt). Samtidig ble noen kvaliteter og funksjoner i museet og utendørs redusert. Forventet ferdig 2026.",
+    "kilder": [
+     "kud-2022-06-22"
+    ],
+    "sikkerhet": "verifisert"
    }
   ],
-  "status_innhenting": "skjelett: rammer og kontrakter ikke hentet ennå",
+  "status_innhenting": "ramme fra regjeringens pressemelding 2022; senere vedtak ikke hentet",
   "byggherre": {
    "orgnr": "971278374",
    "kilde": "brreg"
@@ -430,6 +454,12 @@
   "brreg": {
    "tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)",
    "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "kud-2022-06-22": {
+   "tittel": "Regjeringen.no: Gir klarsignal til å starte grunnarbeidet til det nye Vikingtidsmuseet (22.06.2022)",
+   "url": "https://www.regjeringen.no/no/aktuelt/gir-klarsignal-til-a-starte-grunnarbeidet-til-det-nye-vikingtidsmuseet/id2920504/",
    "type": "offentlig_primær",
    "hentet": "2026-12-01"
   }
