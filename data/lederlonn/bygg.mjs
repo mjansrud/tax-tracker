@@ -140,7 +140,7 @@ async function kildetekst(kilde) {
   await mkdir(CACHE, { recursive: true });
   const fil = join(CACHE, `${kilde.id}.txt`);
   if (existsSync(fil)) return readFile(fil, 'utf8');
-  const res = await fetch(kilde.url, { headers: { 'User-Agent': 'skatteflyt-datasett/0.1' } });
+  const res = await fetch(kilde.url, { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; skatteflyt-datasett/0.1; +https://github.com/mjansrud/tax-tracker)', Accept: 'application/pdf,text/html;q=0.9,*/*;q=0.8' } });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const buf = Buffer.from(await res.arrayBuffer());
   let tekst;
@@ -296,7 +296,21 @@ const ut = {
   antall: { registreringer: registreringer.length, organisasjoner: new Set(registreringer.map(r => r.organisasjon)).size },
   kilder: kilderListe,
   registreringer,
-  aggregater: agg.map(a => ({ ...a, ansatte_med_direktor_i_tittel: tall(a.ansatte_med_direktor_i_tittel), regnskapsfort_bruttolonn: tall(a.regnskapsfort_bruttolonn), betalt_til_spk: tall(a.betalt_til_spk), snitt_bruttolonn_per_direktor: Math.round(tall(a.regnskapsfort_bruttolonn) / tall(a.ansatte_med_direktor_i_tittel)) })),
+  aggregater: agg.map(a => {
+    const n = tall(a.ansatte_med_direktor_i_tittel), lonn = tall(a.regnskapsfort_bruttolonn);
+    return {
+      ...a,
+      ansatte_med_direktor_i_tittel: n,
+      regnskapsfort_bruttolonn: lonn,
+      betalt_til_spk: tall(a.betalt_til_spk),
+      totalt_ansatte: tall(a.totalt_ansatte),
+      totale_lonnskostnader: tall(a.totale_lonnskostnader),
+      snitt_per_direktor: n && lonn ? Math.round(lonn / n) : null,
+      direktorandel_av_lonnskostnader: lonn && tall(a.totale_lonnskostnader) ? Math.round((lonn / tall(a.totale_lonnskostnader)) * 10000) / 10000 : null,
+      kilde_url: kilder.get(a.kilde_id)?.url ?? null,
+      merknad: a.merknad || null,
+    };
+  }),
 };
 await writeFile(join(DIR, 'lederlonn.json'), JSON.stringify(ut, null, 1) + '\n');
 console.log(`Skrev lederlonn.json: ${ut.antall.registreringer} registreringer, ${ut.antall.organisasjoner} organisasjoner, ${advarsler.length} advarsler.`);

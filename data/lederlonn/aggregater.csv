@@ -1,8 +1,55 @@
-id,omrade,virksomhet,tidspunkt,ansatte_med_direktor_i_tittel,regnskapsfort_bruttolonn,betalt_til_spk,kilde_id,merknad
-sd-dep,Samferdsel,Samferdselsdepartementet,2024-12-31,40,40179000,5296000,dok15-358-2025-26,Eksklusive overtid og konstitueringstillegg
-sd-svv,Samferdsel,Statens vegvesen,2024-12-31,92,114808000,12629000,dok15-358-2025-26,
-sd-jdir,Samferdsel,Jernbanedirektoratet og Norsk jernbanemuseum,2024-12-31,11,15648000,1659000,dok15-358-2025-26,
-sd-lt,Samferdsel,Luftfartstilsynet,2024-12-31,6,8455000,851000,dok15-358-2025-26,
-sd-sjt,Samferdsel,Statens jernbanetilsyn,2024-12-31,6,7712000,840000,dok15-358-2025-26,
-sd-havk,Samferdsel,Statens havarikommisjon,2024-12-31,5,7902000,1122000,dok15-358-2025-26,
-sd-vt,Samferdsel,Vegtilsynet,2024-12-31,1,1054000,99000,dok15-358-2025-26,
+id,omrade,virksomhet,tidspunkt,ansatte_med_direktor_i_tittel,regnskapsfort_bruttolonn,betalt_til_spk,totalt_ansatte,totale_lonnskostnader,kilde_id,merknad
+sd-dep,Samferdsel,Samferdselsdepartementet,2024-12-31,40,40179000,5296000,,,dok15-358-2025-26,Eksklusive overtid og konstitueringstillegg
+sd-svv,Samferdsel,Statens vegvesen,2024-12-31,92,114808000,12629000,,,dok15-358-2025-26,
+sd-jdir,Samferdsel,Jernbanedirektoratet og Norsk jernbanemuseum,2024-12-31,11,15648000,1659000,,,dok15-358-2025-26,
+sd-lt,Samferdsel,Luftfartstilsynet,2024-12-31,6,8455000,851000,,,dok15-358-2025-26,
+sd-sjt,Samferdsel,Statens jernbanetilsyn,2024-12-31,6,7712000,840000,,,dok15-358-2025-26,
+sd-havk,Samferdsel,Statens havarikommisjon,2024-12-31,5,7902000,1122000,,,dok15-358-2025-26,
+sd-vt,Samferdsel,Vegtilsynet,2024-12-31,1,1054000,99000,,,dok15-358-2025-26,
+hod-helse-og-omsorgsdepartementet,Helse,Helse- og omsorgsdepartementet,svar 2025-10-28 (år ikke oppgitt),58,76958870,,228,275517443,dok15-121-2025-26,
+hod-direktoratet-for-stralevern-og-atomsikkerhet,Helse,Direktoratet for strålevern og atomsikkerhet,svar 2025-10-28 (år ikke oppgitt),20,24800000,,167,140669662,dok15-121-2025-26,Kilden oppgir lønnsutgiften avrundet i mill. kroner.
+hod-statens-helsetilsyn,Helse,Statens helsetilsyn,svar 2025-10-28 (år ikke oppgitt),22,32600000,,114,112116936,dok15-121-2025-26,Kilden oppgir lønnsutgiften avrundet i mill. kroner.
+hod-folkehelseinstituttet,Helse,Folkehelseinstituttet,svar 2025-10-28 (år ikke oppgitt),100,138400000,,1298,1004771664,dok15-121-2025-26,Kilden oppgir lønnsutgiften avrundet i mill. kroner.
+hod-direktoratet-for-medisinske-produkter,Helse,Direktoratet for medisinske produkter,svar 2025-10-28 (år ikke oppgitt),7,10800000,,395,290475458,dok15-121-2025-26,Kilden oppgir lønnsutgiften avrundet i mill. kroner.
+hod-norsk-pasientskadeerstatning,Helse,Norsk pasientskadeerstatning,svar 2025-10-28 (år ikke oppgitt),7,10800000,,170,119500000,dok15-121-2025-26,Kilden oppgir lønnsutgiften avrundet i mill. kroner.
+hod-nasjonalt-klageorgan-for-helsetjenesten,Helse,Nasjonalt klageorgan for helsetjenesten,svar 2025-10-28 (år ikke oppgitt),10,15500000,,160,114479011,dok15-121-2025-26,Kilden oppgir lønnsutgiften avrundet i mill. kroner.
+hod-helsedirektoratet,Helse,Helsedirektoratet,svar 2025-10-28 (år ikke oppgitt),65,108300000,,845,769370810,dok15-121-2025-26,Kilden oppgir lønnsutgiften avrundet i mill. kroner.
+hod-statens-undersokelseskommisjon-for-helse-og-omsorgstjenesten,Helse,Statens undersøkelseskommisjon for helse- og omsorgstjenesten,svar 2025-10-28 (år ikke oppgitt),5,8650000,,28,25939664,dok15-121-2025-26,Kilden oppgir lønnsutgiften avrundet i mill. kroner.
+hod-bioteknologiradet,Helse,Bioteknologirådet,svar 2025-10-28 (år ikke oppgitt),1,1800000,,8,6798900,dok15-121-2025-26,Kilden oppgir lønnsutgiften avrundet i mill. kroner.
+hod-helse-forde-hf,Helse,Helse Førde HF,svar 2025-10-28 (år ikke oppgitt),9,24823482,,3199,2560028341,dok15-121-2025-26,
+hod-helse-bergen-hf,Helse,Helse Bergen HF,svar 2025-10-28 (år ikke oppgitt),52,66322714,,14026,11498564887,dok15-121-2025-26,
+hod-helse-fonna-hf,Helse,Helse Fonna HF,svar 2025-10-28 (år ikke oppgitt),10,20929708,,4291,3259695415,dok15-121-2025-26,
+hod-helse-stavanger-hf,Helse,Helse Stavanger HF,svar 2025-10-28 (år ikke oppgitt),15,28569793,,8726,6738182817,dok15-121-2025-26,
+hod-sjukehusapoteka-vest-hf,Helse,Sjukehusapoteka Vest HF,svar 2025-10-28 (år ikke oppgitt),5,9230298,,349,251957989,dok15-121-2025-26,
+hod-helse-vest-ikt-as,Helse,Helse Vest IKT AS,svar 2025-10-28 (år ikke oppgitt),1,2465948,,780,732921801,dok15-121-2025-26,
+hod-helse-vest-rhf,Helse,Helse Vest RHF,svar 2025-10-28 (år ikke oppgitt),10,17282000,,84,96966471,dok15-121-2025-26,
+hod-helse-sor-ost-rhf,Helse,Helse Sør-Øst RHF,svar 2025-10-28 (år ikke oppgitt),25,60578547,,192,286276923,dok15-121-2025-26,
+hod-oslo-universitetssykehus-hf,Helse,Oslo universitetssykehus HF,svar 2025-10-28 (år ikke oppgitt),10,26736879,,20419,16428886597,dok15-121-2025-26,
+hod-akershus-universitetssykehus-hf,Helse,Akershus universitetssykehus HF,svar 2025-10-28 (år ikke oppgitt),25,62965787,,8608,8977079862,dok15-121-2025-26,
+hod-sykehuset-telemark-hf,Helse,Sykehuset Telemark HF,svar 2025-10-28 (år ikke oppgitt),6,13425744,,3330,3299087000,dok15-121-2025-26,
+hod-sykehuset-ostfold-hf,Helse,Sykehuset Østfold HF,svar 2025-10-28 (år ikke oppgitt),8,15984630,,7335,5572676000,dok15-121-2025-26,
+hod-sykehuset-innlandet-hf,Helse,Sykehuset Innlandet HF,svar 2025-10-28 (år ikke oppgitt),20,37169877,,8118,6870441000,dok15-121-2025-26,
+hod-sykehuset-vestfold-hf,Helse,Sykehuset Vestfold HF,svar 2025-10-28 (år ikke oppgitt),7,16846783,,5649,4790588611,dok15-121-2025-26,
+hod-sorlandet-sykehus-hf,Helse,Sørlandet sykehus HF,svar 2025-10-28 (år ikke oppgitt),12,26422193,,6406,5839859076,dok15-121-2025-26,
+hod-vestre-viken-hf,Helse,Vestre Viken HF,svar 2025-10-28 (år ikke oppgitt),18,42254801,,9873,8578493162,dok15-121-2025-26,
+hod-sunnaas-sykehus-hf,Helse,Sunnaas sykehus HF,svar 2025-10-28 (år ikke oppgitt),7,15586872,,800,529683779,dok15-121-2025-26,
+hod-sykehusapotekene-hf,Helse,Sykehusapotekene HF,svar 2025-10-28 (år ikke oppgitt),10,22243146,,1115,788433477,dok15-121-2025-26,
+hod-sykehuspartner-hf,Helse,Sykehuspartner HF,svar 2025-10-28 (år ikke oppgitt),9,22061000,,2018,2108073000,dok15-121-2025-26,
+hod-finnmarkssykehuset-hf,Helse,Finnmarkssykehuset HF,svar 2025-10-28 (år ikke oppgitt),2.1,4524364,,1837,229217728,dok15-121-2025-26,Helse Nord-foretakene oppgir årsverk (desimaltall) og lønnskostnader som ser ut til å avvike i omfang fra de andre regionene; gjengitt som i kilden.
+hod-universitetssykehuset-nord-norge-hf,Helse,Universitetssykehuset Nord-Norge HF,svar 2025-10-28 (år ikke oppgitt),1.9,5091930,,7198.1,1274427979,dok15-121-2025-26,Helse Nord-foretakene oppgir årsverk (desimaltall) og lønnskostnader som ser ut til å avvike i omfang fra de andre regionene; gjengitt som i kilden.
+hod-nordlandssykehuset-hf,Helse,Nordlandssykehuset HF,svar 2025-10-28 (år ikke oppgitt),3.8,8621678,,4039.2,696360315,dok15-121-2025-26,Helse Nord-foretakene oppgir årsverk (desimaltall) og lønnskostnader som ser ut til å avvike i omfang fra de andre regionene; gjengitt som i kilden.
+hod-helgelandssykehuset-hf,Helse,Helgelandssykehuset HF,svar 2025-10-28 (år ikke oppgitt),3.9,8252288,,1824.8,283457003,dok15-121-2025-26,Helse Nord-foretakene oppgir årsverk (desimaltall) og lønnskostnader som ser ut til å avvike i omfang fra de andre regionene; gjengitt som i kilden.
+hod-sykehusapoteket-hf,Helse,Sykehusapoteket HF,svar 2025-10-28 (år ikke oppgitt),1,2310550,,169.8,28381876,dok15-121-2025-26,
+hod-helse-nord-ikt-hf,Helse,Helse Nord IKT HF,svar 2025-10-28 (år ikke oppgitt),2.6,5353309,,496.2,88972500,dok15-121-2025-26,Helse Nord-foretakene oppgir årsverk (desimaltall) og lønnskostnader som ser ut til å avvike i omfang fra de andre regionene; gjengitt som i kilden.
+hod-helse-nord-rhf,Helse,Helse Nord RHF,svar 2025-10-28 (år ikke oppgitt),11.2,24841060,,122.7,30467596,dok15-121-2025-26,Helse Nord-foretakene oppgir årsverk (desimaltall) og lønnskostnader som ser ut til å avvike i omfang fra de andre regionene; gjengitt som i kilden.
+hod-helse-more-og-romsdal-hf,Helse,Helse Møre og Romsdal HF,svar 2025-10-28 (år ikke oppgitt),7,16727073,,6127,5827474000,dok15-121-2025-26,
+hod-hemit-hf,Helse,Hemit HF,svar 2025-10-28 (år ikke oppgitt),4,8741704,,460,463563000,dok15-121-2025-26,
+hod-sykehusapotekene-midt-norge-hf,Helse,Sykehusapotekene Midt-Norge HF,svar 2025-10-28 (år ikke oppgitt),5,8755082,,308,693194240,dok15-121-2025-26,
+hod-st-olavs-hospital-hf,Helse,St. Olavs hospital HF,svar 2025-10-28 (år ikke oppgitt),7,19332428,,11717,10384345360,dok15-121-2025-26,
+hod-helse-nord-trondelag-hf,Helse,Helse Nord-Trøndelag HF,svar 2025-10-28 (år ikke oppgitt),6,13280280,,2890,3242057077,dok15-121-2025-26,
+hod-helse-midt-norge-rhf,Helse,Helse Midt-Norge RHF,svar 2025-10-28 (år ikke oppgitt),9.7,22373768,,86.9,118486397,dok15-121-2025-26,Helse Nord-foretakene oppgir årsverk (desimaltall) og lønnskostnader som ser ut til å avvike i omfang fra de andre regionene; gjengitt som i kilden.
+hod-sykehusbygg-hf,Helse,Sykehusbygg HF,svar 2025-10-28 (år ikke oppgitt),6,13798396,,186,285611218,dok15-121-2025-26,
+hod-luftambulansetjenesten-hf,Helse,Luftambulansetjenesten HF,svar 2025-10-28 (år ikke oppgitt),1,2258956,,28.7,33223399,dok15-121-2025-26,
+hod-pasientreiser-hf,Helse,Pasientreiser HF,svar 2025-10-28 (år ikke oppgitt),3,5552233,,125,104096165,dok15-121-2025-26,
+hod-helsetjenestens-driftsorganisasjon-for-nodnett-hf,Helse,Helsetjenestens driftsorganisasjon for nødnett HF,svar 2025-10-28 (år ikke oppgitt),1,1984397,,186,91812668,dok15-121-2025-26,
+hod-sykehusinnkjop-hf,Helse,Sykehusinnkjøp HF,svar 2025-10-28 (år ikke oppgitt),11,21203206,,364,399061846,dok15-121-2025-26,

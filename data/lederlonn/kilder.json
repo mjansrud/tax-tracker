@@ -1,15 +1,155 @@
 [
-  {"id":"petoro-llr-2025","utgiver":"Petoro AS","tittel":"Lederlønnsrapport 2025","url":"https://petoro.no/wp-content/uploads/Petoro-Lederlonnsrapport2025.pdf","type":"primær","enhet":"1000 kr"},
-  {"id":"nyeveier-llr-2025","utgiver":"Nye Veier AS","tittel":"Lederlønnsrapport 2025, tabell 2","url":"https://www.nyeveier.no/media/dowp03kv/lederloennsrapport-2025_til-publisering.pdf","type":"primær","enhet":"1000 kr"},
-  {"id":"statnett-ggr-2025","utgiver":"Statnett SF","tittel":"Godtgjørelsesrapport 2025 (styrevedtatt), tabell 2","url":"https://www.statnett.no/globalassets/om-statnett/styre-og-ledelse/godtgjorelsesrapport-2025-styrevedtatt.pdf","type":"primær","enhet":"1000 kr"},
-  {"id":"posten-llr-2025","utgiver":"Posten Bring AS","tittel":"Lederlønnsrapport 2025","url":"https://www.postenbring.no/finansiell-informasjon/rapporter/_/attachment/inline/7d80ff6b-9b8f-4bc9-a44f-28d2099ee23e:bb8824665d3b18447810657fcc8851ffb36d51a7/Lederl%C3%B8nnsrapport%202025.pdf","type":"primær","enhet":"1000 kr"},
-  {"id":"sporveien-llr-2025","utgiver":"Sporveien AS","tittel":"Lederlønnsrapport Sporveien 2025","url":"https://www.sporveien.no/globalassets/03_vedlegg/lederlonnsrapport-sporveien-2025.pdf","type":"primær","enhet":"kr"},
-  {"id":"ous-lonnsrapport-2025","utgiver":"Oslo universitetssykehus HF","tittel":"Styresak 2026-018-04: Lønnsrapport 2025 for ledende ansatte, tabell 2","url":"https://www.oslo-universitetssykehus.no/495183/contentassets/ee0d4a5350ce4c7b891a83ada70650ce/styresaker/styremoter-2026/26.-mars-2026/styresak-2026-018-04-lonnsrapport-2025-for-ledende-ansatte.pdf","type":"primær","enhet":"kr"},
-  {"id":"sshf-llr-2024","utgiver":"Sørlandet sykehus HF","tittel":"Styresak 015-2025 vedlegg 1: Lederlønnsrapport 2024","url":"https://www.sshf.no/4a828f/contentassets/76d79c5b87f449de8c239e3f0bf12588/015-2025-vedl-1-lederlonnsrapport-2024.pdf","type":"primær","enhet":"kr"},
-  {"id":"sthf-ggr-2024","utgiver":"Sykehuset Telemark HF","tittel":"Godtgjørelsesrapport 2024, tabell 2","url":"https://www.sthf.no/4968fc/siteassets/dokumenter-felles/rapporter-og-planverk/godtgjorelsesrapport-2024--sykehuset-telemark-hf.pdf","type":"primær","enhet":"kr"},
-  {"id":"hmn-ggr-2024","utgiver":"Helse Midt-Norge RHF","tittel":"Lederlønnserklæring og godtgjørelsesrapport 2024, tabell 2","url":"https://www.helse-midt.no/4a8852/siteassets/documents/2025/lederlonnserklaring-godtgjorelsesrapport---2024.pdf","type":"primær","enhet":"1000 kr"},
-  {"id":"hn-styresak-130-2024","utgiver":"Helse Nord RHF","tittel":"Styresak 130-2024 Lønnsjustering 2024 – adm. direktør (ny lønn er sladdet)","url":"https://helse-nord.no/4aa62d/siteassets/dokumenter-og-blokker/styret/styremoter/styremoter-2024/20241030/styresak-1302024-lonnsjustering-2024---adm.-direktor.pdf","type":"primær","enhet":"kr"},
-  {"id":"dagsavisen-2025-10-15","utgiver":"Dagsavisen (sekundærkilde)","tittel":"Statens aksjeselskaper: disse topplederne tjente mest (15.10.2025, oppdatert 21.10.2025). Tallene er hentet fra Nærings- og fiskeridepartementets Prop. 1 S (2025–2026).","url":"https://www.dagsavisen.no/nyheter/statens-aksjeselskaper-disse-topplederne-tjente-mest/10007859","type":"sekundær","primaerkilde_url":"https://www.regjeringen.no/contentassets/8d1562c4434244af8a15bb4553fd67cf/no/opri/prp202520260001nfddddopri.pdf","enhet":"kr"},
-  {"id":"dok15-358-2025-26","utgiver":"Samferdselsdepartementet / Stortinget","tittel":"Dokument 15:358 (2025–2026), svar fra samferdselsministeren 11.11.2025: ansatte med «direktør» i tittel per etat, per 31.12.2024","url":"https://www.stortinget.no/globalassets/pdf/dokumentserien/2025-2026/dok15-202526-0358-vedlegg.pdf","type":"primær","enhet":"kr"},
-  {"id":"dok15-346-2025-26","utgiver":"Digitaliserings- og forvaltningsdepartementet / Stortinget","tittel":"Dokument 15:346 (2025–2026), svar 13.11.2025: 4 268 ansatte med «direktør»-stillingskode i staten","url":"https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=112214","type":"primær","enhet":"antall"}
+  {
+    "id": "petoro-llr-2025",
+    "utgiver": "Petoro AS",
+    "tittel": "Lederlønnsrapport 2025",
+    "url": "https://petoro.no/wp-content/uploads/Petoro-Lederlonnsrapport2025.pdf",
+    "type": "primær",
+    "enhet": "1000 kr"
+  },
+  {
+    "id": "nyeveier-llr-2025",
+    "utgiver": "Nye Veier AS",
+    "tittel": "Lederlønnsrapport 2025, tabell 2",
+    "url": "https://www.nyeveier.no/media/dowp03kv/lederloennsrapport-2025_til-publisering.pdf",
+    "type": "primær",
+    "enhet": "1000 kr"
+  },
+  {
+    "id": "statnett-ggr-2025",
+    "utgiver": "Statnett SF",
+    "tittel": "Godtgjørelsesrapport 2025 (styrevedtatt), tabell 2",
+    "url": "https://www.statnett.no/globalassets/om-statnett/styre-og-ledelse/godtgjorelsesrapporter/godtgjorelsesrapport-2025-styrevedtatt.pdf",
+    "type": "primær",
+    "enhet": "1000 kr"
+  },
+  {
+    "id": "posten-llr-2025",
+    "utgiver": "Posten Bring AS",
+    "tittel": "Lederlønnsrapport 2025",
+    "url": "https://www.postenbring.no/finansiell-informasjon/rapporter/_/attachment/inline/7d80ff6b-9b8f-4bc9-a44f-28d2099ee23e:bb8824665d3b18447810657fcc8851ffb36d51a7/Lederl%C3%B8nnsrapport%202025.pdf",
+    "type": "primær",
+    "enhet": "1000 kr"
+  },
+  {
+    "id": "sporveien-llr-2025",
+    "utgiver": "Sporveien AS",
+    "tittel": "Lederlønnsrapport Sporveien 2025",
+    "url": "https://www.sporveien.no/globalassets/03_vedlegg/lederlonnsrapport-sporveien-2025.pdf",
+    "type": "primær",
+    "enhet": "kr"
+  },
+  {
+    "id": "ous-lonnsrapport-2025",
+    "utgiver": "Oslo universitetssykehus HF",
+    "tittel": "Styresak 2026-018-04: Lønnsrapport 2025 for ledende ansatte, tabell 2",
+    "url": "https://www.oslo-universitetssykehus.no/495183/contentassets/ee0d4a5350ce4c7b891a83ada70650ce/styresaker/styremoter-2026/26.-mars-2026/styresak-2026-018-04-lonnsrapport-2025-for-ledende-ansatte.pdf",
+    "type": "primær",
+    "enhet": "kr"
+  },
+  {
+    "id": "sthf-ggr-2024",
+    "utgiver": "Sykehuset Telemark HF",
+    "tittel": "Godtgjørelsesrapport 2024, tabell 2",
+    "url": "https://www.sthf.no/4968fc/siteassets/dokumenter-felles/rapporter-og-planverk/godtgjorelsesrapport-2024--sykehuset-telemark-hf.pdf",
+    "type": "primær",
+    "enhet": "kr"
+  },
+  {
+    "id": "hmn-ggr-2024",
+    "utgiver": "Helse Midt-Norge RHF",
+    "tittel": "Lederlønnserklæring og godtgjørelsesrapport 2024, tabell 2",
+    "url": "https://www.helse-midt.no/4a8852/siteassets/documents/2025/lederlonnserklaring-godtgjorelsesrapport---2024.pdf",
+    "type": "primær",
+    "enhet": "1000 kr"
+  },
+  {
+    "id": "dagsavisen-2025-10-15",
+    "utgiver": "Dagsavisen (sekundærkilde)",
+    "tittel": "Statens aksjeselskaper: disse topplederne tjente mest (15.10.2025, oppdatert 21.10.2025). Tallene er hentet fra Nærings- og fiskeridepartementets Prop. 1 S (2025–2026).",
+    "url": "https://www.dagsavisen.no/nyheter/statens-aksjeselskaper-disse-topplederne-tjente-mest/10007859",
+    "type": "sekundær",
+    "primaerkilde_url": "https://www.regjeringen.no/contentassets/8d1562c4434244af8a15bb4553fd67cf/no/opri/prp202520260001nfddddopri.pdf",
+    "enhet": "kr"
+  },
+  {
+    "id": "dok15-358-2025-26",
+    "utgiver": "Samferdselsdepartementet / Stortinget",
+    "tittel": "Dokument 15:358 (2025–2026), svar fra samferdselsministeren 11.11.2025: ansatte med «direktør» i tittel per etat, per 31.12.2024",
+    "url": "https://www.stortinget.no/globalassets/pdf/dokumentserien/2025-2026/dok15-202526-0358-vedlegg.pdf",
+    "type": "primær",
+    "enhet": "kr"
+  },
+  {
+    "id": "dok15-346-2025-26",
+    "utgiver": "Digitaliserings- og forvaltningsdepartementet / Stortinget",
+    "tittel": "Dokument 15:346 (2025–2026), svar 13.11.2025: 4 268 ansatte med «direktør»-stillingskode i staten",
+    "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Sporsmal/Skriftlige-sporsmal-og-svar/Skriftlig-sporsmal/?qnid=112214",
+    "type": "primær",
+    "enhet": "antall"
+  },
+  {
+    "id": "dok15-121-2025-26",
+    "utgiver": "Helse- og omsorgsdepartementet / Stortinget",
+    "tittel": "Dokument 15:121 (2025–2026), svar fra helse- og omsorgsministeren 28.10.2025: ansatte med «direktør» i tittelen, samlet lønn og godtgjørelse (inkl. pendlerbolig, pendlerreiser og pensjonsopptjening), totalt antall ansatte og lønnskostnader per virksomhet. Året er ikke oppgitt i tabellen; trolig 2024.",
+    "url": "https://www.stortinget.no/globalassets/pdf/dokumentserien/2025-2026/dok15-202526-0121-vedlegg.pdf",
+    "type": "primær",
+    "enhet": "kr"
+  },
+  {
+    "id": "sshf-llr-2025",
+    "utgiver": "Sørlandet sykehus HF",
+    "tittel": "Lederlønnsrapport Sørlandet sykehus HF 2025, tabell 2",
+    "url": "https://www.sshf.no/49df7b/contentassets/76d79c5b87f449de8c239e3f0bf12588/lederlonnsrapport-sorlandet-sykehus-hf-2025.pdf",
+    "type": "primær",
+    "enhet": "kr"
+  },
+  {
+    "id": "hn-styresak-30-2025",
+    "utgiver": "Helse Nord RHF",
+    "tittel": "Styresak 30-2025 Årsoppgjør 2024 og rapport om godtgjørelser til ledende ansatte, tabell 2",
+    "url": "https://www.helse-nord.no/4950ba/siteassets/dokumenter-og-blokker/4-om-oss/styret/styremoter/styremoter-2025/20250326/styresak-30-2025-arsoppgjor-2024-og-rapport-om-godtgjorelser-til-ledende-ansatte.pdf",
+    "type": "primær",
+    "enhet": "1000 kr"
+  },
+  {
+    "id": "spt-llr-2024",
+    "utgiver": "Sykehuspartner HF",
+    "tittel": "Styresak 012-2025 vedlegg 3: Lederlønnsrapport 2024",
+    "url": "https://www.sykehuspartner.no/49410d/siteassets/documents/styremoter/2025/19.03.2025/styresak-012-2025-3-sykehuspartner-lederlonnsrapport-2024.pdf",
+    "type": "primær",
+    "enhet": "kr"
+  },
+  {
+    "id": "nhn-ggr-2025",
+    "utgiver": "Norsk helsenett SF",
+    "tittel": "Rapport om lønn og annen godtgjørelse til ledende personer i Norsk helsenett SF 2025, tabell 1",
+    "url": "https://www.nhn.no/om-oss/sentrale-dokumenter/Rapport%20om%20l%C3%B8nn%20og%20annen%20godtgj%C3%B8relse%20til%20ledende%20personer%20i%20Norsk%20helsenett%20SF%202025.pdf",
+    "type": "primær",
+    "enhet": "kr"
+  },
+  {
+    "id": "vinmonopolet-llr-2025",
+    "utgiver": "AS Vinmonopolet",
+    "tittel": "Lederlønnsrapport for AS Vinmonopolet 2025",
+    "url": "https://cdn.sanity.io/files/iv1p66d7/production/b87c4e40efdddba2d7c5959ef6c701770cf7312c.pdf",
+    "type": "primær",
+    "enhet": "1000 kr"
+  },
+  {
+    "id": "gassco-llr-2025",
+    "utgiver": "Gassco AS",
+    "tittel": "Lederlønnsrapport 2025",
+    "url": "https://gassco.eu/wp-content/uploads/2026/04/Lederlonnsrapport-Gassco.pdf",
+    "type": "primær",
+    "enhet": "1000 kr"
+  },
+  {
+    "id": "mantena-llr-2025",
+    "utgiver": "Mantena AS",
+    "tittel": "Lønn og godtgjørelse for ledende ansatte og styremedlemmer 2025",
+    "url": "https://mantena.no/wp-content/uploads/2026/06/Lederlonnsrapport-Mantena-2025_final.pdf",
+    "type": "primær",
+    "enhet": "1000 kr"
+  }
 ]

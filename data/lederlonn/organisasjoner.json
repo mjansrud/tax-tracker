@@ -1,4 +1,21 @@
 {
+ "817209882": {
+  "organisasjon": "AS Vinmonopolet",
+  "orgnr": "817209882",
+  "navn_brreg": "Aktieselskapet Vinmonopolet",
+  "organisasjonsform": "AS",
+  "antall_ansatte": 2976,
+  "ansatte_registrert": "2026-11-10",
+  "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/817209882",
+  "regnskap": {
+   "periode_til": "2025-12-31",
+   "driftsinntekter": 18707000000,
+   "driftskostnader": 19028000000,
+   "valuta": "NOK",
+   "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/817209882"
+  },
+  "hentet": "2026-12-01"
+ },
  "883658752": {
   "organisasjon": "Helse Nord RHF",
   "orgnr": "883658752",
@@ -13,6 +30,23 @@
    "driftskostnader": 27269155000,
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/883658752"
+  },
+  "hentet": "2026-12-01"
+ },
+ "914637651": {
+  "organisasjon": "Sykehuspartner HF",
+  "orgnr": "914637651",
+  "navn_brreg": "SYKEHUSPARTNER HF",
+  "organisasjonsform": "SÆR",
+  "antall_ansatte": 2056,
+  "ansatte_registrert": "2026-11-10",
+  "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/914637651",
+  "regnskap": {
+   "periode_til": "2025-12-31",
+   "driftsinntekter": 7054135000,
+   "driftskostnader": 6646473000,
+   "valuta": "NOK",
+   "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/914637651"
   },
   "hentet": "2026-12-01"
  },
@@ -200,6 +234,23 @@
    "driftskostnader": 362536000,
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/983382355"
+  },
+  "hentet": "2026-12-01"
+ },
+ "983452841": {
+  "organisasjon": "Gassco AS",
+  "orgnr": "983452841",
+  "navn_brreg": "GASSCO AS",
+  "organisasjonsform": "AS",
+  "antall_ansatte": 255,
+  "ansatte_registrert": "2026-11-10",
+  "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/983452841",
+  "regnskap": {
+   "periode_til": "2025-12-31",
+   "driftsinntekter": null,
+   "driftskostnader": null,
+   "valuta": "NOK",
+   "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/983452841"
   },
   "hentet": "2026-12-01"
  },
@@ -398,6 +449,23 @@
    "driftskostnader": 34705197000,
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/993467049"
+  },
+  "hentet": "2026-12-01"
+ },
+ "994598759": {
+  "organisasjon": "Norsk helsenett SF",
+  "orgnr": "994598759",
+  "navn_brreg": "NORSK HELSENETT SF",
+  "organisasjonsform": "SF",
+  "antall_ansatte": 1014,
+  "ansatte_registrert": "2026-11-10",
+  "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/994598759",
+  "regnskap": {
+   "periode_til": "2025-12-31",
+   "driftsinntekter": 2195934829,
+   "driftskostnader": 2126792529,
+   "valuta": "NOK",
+   "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/994598759"
   },
   "hentet": "2026-12-01"
  }
