@@ -10,11 +10,927 @@
   },
   "rammer": [],
   "finansiering": [],
-  "kontrakter": [],
-  "signaler": [],
-  "status_innhenting": "skjelett: rammer og kontrakter ikke hentet ennå"
+  "kontrakter": [
+   {
+    "id": "ted-76191-2025",
+    "navn": "Framework agreement for consultancy and engineering design services for the Joint Project Arna-Stanghelle.",
+    "leverandor": null,
+    "merknad": "Eldre kunngjøring: leverandøren står bare i kunngjøringsteksten (se lenke).",
+    "belop_nok": 2200000000.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2025-02-04",
+    "antall_tilbud": 0,
+    "prosedyre": "comp-tend",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-76191-2025",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 0.0,
+    "antall_vinnere": 6,
+    "id": "ted-716025-2025-1",
+    "navn": "Barracks for the joint project Arna - Stanghelle",
+    "leverandor": {
+     "orgnr": "977085551"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2025-10-02Z",
+    "antall_tilbud": 6,
+    "prosedyre": "neg-w-call",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-716025-2025",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 0.0,
+    "antall_vinnere": 6,
+    "id": "ted-716025-2025-2",
+    "navn": "Barracks for the joint project Arna - Stanghelle",
+    "leverandor": {
+     "orgnr": "941809219"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2025-10-02Z",
+    "antall_tilbud": 6,
+    "prosedyre": "neg-w-call",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-716025-2025",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 0.0,
+    "antall_vinnere": 6,
+    "id": "ted-716025-2025-3",
+    "navn": "Barracks for the joint project Arna - Stanghelle",
+    "leverandor": {
+     "orgnr": "985729220"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2025-10-02Z",
+    "antall_tilbud": 6,
+    "prosedyre": "neg-w-call",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-716025-2025",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 0.0,
+    "antall_vinnere": 6,
+    "id": "ted-716025-2025-4",
+    "navn": "Barracks for the joint project Arna - Stanghelle",
+    "leverandor": {
+     "orgnr": "960418034"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2025-10-02Z",
+    "antall_tilbud": 6,
+    "prosedyre": "neg-w-call",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-716025-2025",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 0.0,
+    "antall_vinnere": 6,
+    "id": "ted-716025-2025-5",
+    "navn": "Barracks for the joint project Arna - Stanghelle",
+    "leverandor": {
+     "orgnr": "920954278"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2025-10-02Z",
+    "antall_tilbud": 6,
+    "prosedyre": "neg-w-call",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-716025-2025",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 0.0,
+    "antall_vinnere": 6,
+    "id": "ted-716025-2025-6",
+    "navn": "Barracks for the joint project Arna - Stanghelle",
+    "leverandor": {
+     "orgnr": "985500231"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2025-10-02Z",
+    "antall_tilbud": 6,
+    "prosedyre": "neg-w-call",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-716025-2025",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-176327-2026",
+    "navn": "Framework agreement for consultancy and engineering design services for the Joint Project Arna - Stanghelle - second notice.",
+    "leverandor": {
+     "orgnr": "962392687"
+    },
+    "belop_nok": 2200000000.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2026-03-03Z",
+    "antall_tilbud": 3,
+    "prosedyre": "neg-w-call",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-176327-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   }
+  ],
+  "signaler": [
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-76191-2025",
+    "tekst": "«Framework agreement for consultancy and engineering design services for the Joint Project Arna-Stanghelle.» fikk 0 tilbud.",
+    "kilder": [
+     "ted-76191-2025"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   }
+  ],
+  "status_innhenting": "skjelett: rammer og kontrakter ikke hentet ennå",
+  "byggherre": {
+   "orgnr": "917082308",
+   "kilde": "brreg"
+  },
+  "byggherre_alle": [
+   "917082308",
+   "971032081"
+  ],
+  "kunngjoringer_uten_detaljer": [
+   {
+    "kunngjoring": "247803-2025",
+    "type": "can-standard",
+    "dato": "2025-04-16",
+    "prosedyre": "neg-w-call",
+    "url": "https://ted.europa.eu/en/notice/247803-2025/pdf"
+   }
+  ],
+  "sist_innhentet": "2026-12-01"
  },
- "aktorer": {},
- "roller": [],
- "kilder": {}
+ "aktorer": {
+  "917082308": {
+   "navn": "BANE NOR SF",
+   "type": "SF",
+   "overordnet": null,
+   "stiftet": "2016-02-05",
+   "kommune": "OSLO",
+   "naering": "Bygging av jernbaner og undergrunnsbaner",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "971032081": {
+   "navn": "STATENS VEGVESEN",
+   "type": "ORGL",
+   "overordnet": "972417904",
+   "stiftet": null,
+   "kommune": "OSLO",
+   "naering": "Offentlig administrasjon tilknyttet næringsvirksomhet og arbeidsmarked",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "977085551": {
+   "navn": "SKANSKA HUSFABRIKKEN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1996-12-19",
+   "kommune": "STEINKJER",
+   "naering": "Produksjon av andre bygningsartikler",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "941809219": {
+   "navn": "MOELVEN BYGGMODUL AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1987-01-02",
+   "kommune": "RINGSAKER",
+   "naering": "Produksjon av andre bygningsartikler",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "985729220": {
+   "navn": "ALGECO NORWAY AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2003-05-14",
+   "kommune": "STAVANGER",
+   "naering": "Oppføring av bygninger",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "960418034": {
+   "navn": "DJØNNE MODUL AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1991-03-25",
+   "kommune": "BERGEN",
+   "naering": "Produksjon av andre bygningsartikler",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "920954278": {
+   "navn": "ADAPTEO AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2018-05-09",
+   "kommune": "ØVRE EIKER",
+   "naering": "Utleie og leasing av bygge- og anleggsmaskiner og -utstyr",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "985500231": {
+   "navn": "AMFI OG TRIBUNE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2003-02-19",
+   "kommune": "GRIMSTAD",
+   "naering": "Industri-, produkt- og motedesignvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "962392687": {
+   "navn": "NORCONSULT NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1991-11-13",
+   "kommune": "BÆRUM",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "roller": [
+  {
+   "enhet": "985500231",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Jan Erik Groos"
+   }
+  },
+  {
+   "enhet": "985500231",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Tom Albrigtsen"
+   }
+  },
+  {
+   "enhet": "985500231",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Jan Erik Groos"
+   }
+  },
+  {
+   "enhet": "985500231",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Tom Albrigtsen"
+   }
+  },
+  {
+   "enhet": "985500231",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "875962752",
+    "navn": "KJELL JOHANSEN REVISJON ANS"
+   }
+  },
+  {
+   "enhet": "960418034",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Robert Birkeland Djønne"
+   }
+  },
+  {
+   "enhet": "960418034",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "John Djønne"
+   }
+  },
+  {
+   "enhet": "960418034",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Robert Birkeland Djønne"
+   }
+  },
+  {
+   "enhet": "960418034",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "935416779",
+    "navn": "CEDRA NORGE AS"
+   }
+  },
+  {
+   "enhet": "960418034",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "999054463",
+    "navn": "PARADIS REGNSKAP AS"
+   }
+  },
+  {
+   "enhet": "985729220",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Steinar Aasland"
+   }
+  },
+  {
+   "enhet": "985729220",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Steinar Aasland"
+   }
+  },
+  {
+   "enhet": "985729220",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Ian Michael Ratcliffe"
+   }
+  },
+  {
+   "enhet": "985729220",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Elisha Siobhan Mc Auliffe Murphy"
+   }
+  },
+  {
+   "enhet": "985729220",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Mette Ferkingstad"
+   }
+  },
+  {
+   "enhet": "985729220",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Simon Ruud"
+   }
+  },
+  {
+   "enhet": "985729220",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "976389387",
+    "navn": "ERNST & YOUNG AS"
+   }
+  },
+  {
+   "enhet": "985729220",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "962066321",
+    "navn": "PWC TAX SERVICES AS"
+   }
+  },
+  {
+   "enhet": "920954278",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Odd Gunnholt Sund"
+   }
+  },
+  {
+   "enhet": "920954278",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Teemu Arvo Sakari Saarela"
+   }
+  },
+  {
+   "enhet": "920954278",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "John Ola Skogö"
+   }
+  },
+  {
+   "enhet": "920954278",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Johanna Marianne Lundberg"
+   }
+  },
+  {
+   "enhet": "920954278",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "935416779",
+    "navn": "CEDRA NORGE AS"
+   }
+  },
+  {
+   "enhet": "920954278",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "923792457",
+    "navn": "ASPIA NORGE AS"
+   }
+  },
+  {
+   "enhet": "920954278",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "992886625",
+    "navn": "COMPLÉR ACCOUNTING AS"
+   }
+  },
+  {
+   "enhet": "977085551",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Henning Hamland"
+   }
+  },
+  {
+   "enhet": "977085551",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Cathrine Bjaarstad"
+   }
+  },
+  {
+   "enhet": "977085551",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Einar Solheim"
+   }
+  },
+  {
+   "enhet": "977085551",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Mads Noem Borgan"
+   }
+  },
+  {
+   "enhet": "977085551",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Stian Taraldsen"
+   }
+  },
+  {
+   "enhet": "977085551",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Stein Ivar Hellestad"
+   }
+  },
+  {
+   "enhet": "977085551",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Einar Magne Engelin Bolås"
+   }
+  },
+  {
+   "enhet": "977085551",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Kristoffer Haug Johnsen"
+   }
+  },
+  {
+   "enhet": "977085551",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Ella Iren Smevik-Slapgård"
+   }
+  },
+  {
+   "enhet": "977085551",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "John Christian Hansen"
+   }
+  },
+  {
+   "enhet": "977085551",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "976389387",
+    "navn": "ERNST & YOUNG AS"
+   }
+  },
+  {
+   "enhet": "962392687",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Bård Sverre Hernes"
+   }
+  },
+  {
+   "enhet": "962392687",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Egil Olav Hogna"
+   }
+  },
+  {
+   "enhet": "962392687",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Anne Jenny Bergseth"
+   }
+  },
+  {
+   "enhet": "962392687",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Sverre Åvangen Hødnebø"
+   }
+  },
+  {
+   "enhet": "962392687",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Sylvia Teige"
+   }
+  },
+  {
+   "enhet": "962392687",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Maria Luisa Ruiz Retamar"
+   }
+  },
+  {
+   "enhet": "962392687",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Oskar Hove Zimmer"
+   }
+  },
+  {
+   "enhet": "962392687",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Helge Hesjedal Wiberg"
+   }
+  },
+  {
+   "enhet": "962392687",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Sigrid Bergseng Lakså"
+   }
+  },
+  {
+   "enhet": "962392687",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Tone Bueng Skaldebø"
+   }
+  },
+  {
+   "enhet": "962392687",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Vebjørn Hagerupsen Joakimsen"
+   }
+  },
+  {
+   "enhet": "962392687",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Vebjørn Fjeld Engh"
+   }
+  },
+  {
+   "enhet": "962392687",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Marie Caroline Solberg-Johansen"
+   }
+  },
+  {
+   "enhet": "962392687",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "976389387",
+    "navn": "ERNST & YOUNG AS"
+   }
+  },
+  {
+   "enhet": "941809219",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Trond Skjellerud"
+   }
+  },
+  {
+   "enhet": "941809219",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Vera Therese Flatebø"
+   }
+  },
+  {
+   "enhet": "941809219",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Trond Sønes"
+   }
+  },
+  {
+   "enhet": "941809219",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Yngve Andreassen"
+   }
+  },
+  {
+   "enhet": "941809219",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Lars Ivar Pedersen"
+   }
+  },
+  {
+   "enhet": "941809219",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Bente Skogstad Grønland"
+   }
+  },
+  {
+   "enhet": "941809219",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Trond Bjørtomt"
+   }
+  },
+  {
+   "enhet": "941809219",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "935174627",
+    "navn": "KPMG AS"
+   }
+  }
+ ],
+ "kilder": {
+  "ted-76191-2025": {
+   "tittel": "TED 76191-2025: Framework agreement for consultancy and engineering design services for the Joint Project Arna-Stanghelle.",
+   "url": "https://ted.europa.eu/en/notice/76191-2025/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-716025-2025": {
+   "tittel": "TED 716025-2025: Barracks for the joint project Arna - Stanghelle",
+   "url": "https://ted.europa.eu/en/notice/716025-2025/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-176327-2026": {
+   "tittel": "TED 176327-2026: Framework agreement for consultancy and engineering design services for the Joint Project Arna - Stanghelle - second notice.",
+   "url": "https://ted.europa.eu/en/notice/176327-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-sok": {
+   "tittel": "TED søk: FT ~ (\"Stanghelle\") AND buyer-country IN (NOR) AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101 | FT ~ (\"Arna-Stanghelle\") AND buyer-country IN (NOR) AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  }
+ }
 }

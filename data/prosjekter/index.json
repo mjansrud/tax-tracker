@@ -5,7 +5,11 @@
    "id": "fornebubanen",
    "navn": "Fornebubanen",
    "kategori": "kollektiv",
-   "budsjett": null,
+   "budsjett": {
+    "departement": "Samferdselsdepartementet",
+    "kapittel": 1332,
+    "merknad": "Statens andel via byvekstavtalen (50/50-ordningen)"
+   },
    "byggherre": "818379862",
    "siste_ramme": {
     "dato": "2024 (revidert budsjett)",
@@ -14,12 +18,13 @@
     "prisniva": "løpende kr inkl. lønns- og prisstigning",
     "kilde": "afk-2025-11-12"
    },
-   "kjent_kontraktsverdi_nok": 12328000000,
-   "antall_kontrakter": 14,
-   "antall_kontrakter_med_belop": 8,
-   "antall_leverandorer": 13,
+   "kjent_kontraktsverdi_nok": 16140000200.0,
+   "antall_kontrakter": 28,
+   "antall_kontrakter_med_belop": 22,
+   "antall_leverandorer": 16,
    "signaler": [
     "avlyst_konkurranse",
+    "direkte_anskaffelse",
     "endringer_kontraktsvekst",
     "forsinkelse",
     "konkurranse",
@@ -28,7 +33,7 @@
     "rammevekst",
     "revisjonsfunn"
    ],
-   "sist_innhentet": null,
+   "sist_innhentet": "2026-12-01",
    "fil": "fornebubanen.json"
   },
   {
@@ -39,7 +44,7 @@
     "departement": "Digitaliserings- og forvaltningsdepartementet",
     "kapittel": 2445
    },
-   "byggherre": null,
+   "byggherre": "971278374",
    "siste_ramme": {
     "dato": "2023 (revidert nasjonalbudsjett)",
     "type": "kostnadsramme byggetrinn 1",
@@ -48,15 +53,15 @@
     "kilde": "rr-rkv-2023",
     "hoved": true
    },
-   "kjent_kontraktsverdi_nok": 0,
-   "antall_kontrakter": 0,
-   "antall_kontrakter_med_belop": 0,
-   "antall_leverandorer": 0,
+   "kjent_kontraktsverdi_nok": 12000000.0,
+   "antall_kontrakter": 2,
+   "antall_kontrakter_med_belop": 2,
+   "antall_leverandorer": 2,
    "signaler": [
     "rammevekst",
     "revisjonsfunn"
    ],
-   "sist_innhentet": null,
+   "sist_innhentet": "2026-12-01",
    "fil": "regjeringskvartalet.json"
   },
   {
@@ -67,7 +72,7 @@
     "departement": "Digitaliserings- og forvaltningsdepartementet",
     "kapittel": 2445
    },
-   "byggherre": null,
+   "byggherre": "971278374",
    "siste_ramme": {
     "dato": "2026-02",
     "type": "kostnadsramme",
@@ -75,14 +80,15 @@
     "prisniva": "ikke oppgitt",
     "kilde": "hso-t3-2025"
    },
-   "kjent_kontraktsverdi_nok": 0,
-   "antall_kontrakter": 0,
-   "antall_kontrakter_med_belop": 0,
-   "antall_leverandorer": 0,
+   "kjent_kontraktsverdi_nok": 377446552.0,
+   "antall_kontrakter": 93,
+   "antall_kontrakter_med_belop": 91,
+   "antall_leverandorer": 60,
    "signaler": [
+    "lav_konkurranse",
     "prognose_over_styringsramme"
    ],
-   "sist_innhentet": null,
+   "sist_innhentet": "2026-12-01",
    "fil": "livsvitenskapsbygget.json"
   },
   {
@@ -93,14 +99,14 @@
     "departement": "Digitaliserings- og forvaltningsdepartementet",
     "kapittel": 2445
    },
-   "byggherre": null,
+   "byggherre": "971278374",
    "siste_ramme": null,
-   "kjent_kontraktsverdi_nok": 0,
-   "antall_kontrakter": 0,
-   "antall_kontrakter_med_belop": 0,
-   "antall_leverandorer": 0,
+   "kjent_kontraktsverdi_nok": 91300000.0,
+   "antall_kontrakter": 2,
+   "antall_kontrakter_med_belop": 2,
+   "antall_leverandorer": 1,
    "signaler": [],
-   "sist_innhentet": null,
+   "sist_innhentet": "2026-12-01",
    "fil": "ocean-space-centre.json"
   },
   {
@@ -111,14 +117,16 @@
     "departement": "Digitaliserings- og forvaltningsdepartementet",
     "kapittel": 2445
    },
-   "byggherre": null,
+   "byggherre": "971278374",
    "siste_ramme": null,
-   "kjent_kontraktsverdi_nok": 0,
-   "antall_kontrakter": 0,
-   "antall_kontrakter_med_belop": 0,
-   "antall_leverandorer": 0,
-   "signaler": [],
-   "sist_innhentet": null,
+   "kjent_kontraktsverdi_nok": 68000000.0,
+   "antall_kontrakter": 4,
+   "antall_kontrakter_med_belop": 4,
+   "antall_leverandorer": 4,
+   "signaler": [
+    "lav_konkurranse"
+   ],
+   "sist_innhentet": "2026-12-01",
    "fil": "vikingtidsmuseet.json"
   },
   {
@@ -130,7 +138,7 @@
     "kapittel": 732,
     "merknad": "Statlig investeringslån til helseforetak"
    },
-   "byggherre": null,
+   "byggherre": "993467049",
    "siste_ramme": {
     "dato": "2026-02",
     "type": "styringsramme P50, sum Nye Aker og Nye Rikshospitalet (beregnet)",
@@ -139,14 +147,15 @@
     "hoved": true,
     "kilde": "hso-t3-2025"
    },
-   "kjent_kontraktsverdi_nok": 0,
-   "antall_kontrakter": 0,
-   "antall_kontrakter_med_belop": 0,
-   "antall_leverandorer": 0,
+   "kjent_kontraktsverdi_nok": 679463573.0,
+   "antall_kontrakter": 7,
+   "antall_kontrakter_med_belop": 7,
+   "antall_leverandorer": 7,
    "signaler": [
-    "forsinkelse"
+    "forsinkelse",
+    "lav_konkurranse"
    ],
-   "sist_innhentet": null,
+   "sist_innhentet": "2026-12-01",
    "fil": "aker-gaustad.json"
   },
   {
@@ -157,14 +166,16 @@
     "departement": "Helse- og omsorgsdepartementet",
     "kapittel": 732
    },
-   "byggherre": null,
+   "byggherre": "983974678",
    "siste_ramme": null,
-   "kjent_kontraktsverdi_nok": 0,
-   "antall_kontrakter": 0,
-   "antall_kontrakter_med_belop": 0,
+   "kjent_kontraktsverdi_nok": 3000000.0,
+   "antall_kontrakter": 1,
+   "antall_kontrakter_med_belop": 1,
    "antall_leverandorer": 0,
-   "signaler": [],
-   "sist_innhentet": null,
+   "signaler": [
+    "direkte_anskaffelse"
+   ],
+   "sist_innhentet": "2026-12-01",
    "fil": "nye-sus.json"
   },
   {
@@ -175,7 +186,7 @@
     "departement": "Helse- og omsorgsdepartementet",
     "kapittel": 732
    },
-   "byggherre": null,
+   "byggherre": "894166762",
    "siste_ramme": {
     "dato": "2026-02",
     "type": "styringsramme P50 (revidert)",
@@ -188,7 +199,7 @@
    "antall_kontrakter_med_belop": 0,
    "antall_leverandorer": 0,
    "signaler": [],
-   "sist_innhentet": null,
+   "sist_innhentet": "2026-12-01",
    "fil": "sykehuset-drammen.json"
   },
   {
@@ -199,14 +210,14 @@
     "departement": "Helse- og omsorgsdepartementet",
     "kapittel": 732
    },
-   "byggherre": null,
+   "byggherre": "983974880",
    "siste_ramme": null,
    "kjent_kontraktsverdi_nok": 0,
    "antall_kontrakter": 0,
    "antall_kontrakter_med_belop": 0,
    "antall_leverandorer": 0,
    "signaler": [],
-   "sist_innhentet": null,
+   "sist_innhentet": "2026-12-01",
    "fil": "hammerfest-sykehus.json"
   },
   {
@@ -217,7 +228,7 @@
     "departement": "Samferdselsdepartementet",
     "kapittel": 1320
    },
-   "byggherre": null,
+   "byggherre": "971032081",
    "siste_ramme": {
     "dato": "2020-12 (Prop. 54 S 2020–2021)",
     "type": "kostnadsramme",
@@ -226,15 +237,17 @@
     "merknad": "tilsvarende opprinnelig ramme i 2020-kr: 20,828 mrd.",
     "kilde": "innst-150s-2020"
    },
-   "kjent_kontraktsverdi_nok": 0,
-   "antall_kontrakter": 0,
-   "antall_kontrakter_med_belop": 0,
-   "antall_leverandorer": 0,
+   "kjent_kontraktsverdi_nok": 6247580149.0,
+   "antall_kontrakter": 5,
+   "antall_kontrakter_med_belop": 5,
+   "antall_leverandorer": 5,
    "signaler": [
     "forsinkelse",
+    "konsentrasjon",
+    "lav_konkurranse",
     "rammevekst"
    ],
-   "sist_innhentet": null,
+   "sist_innhentet": "2026-12-01",
    "fil": "rogfast.json"
   },
   {
@@ -245,14 +258,14 @@
     "departement": "Samferdselsdepartementet",
     "kapittel": 1320
    },
-   "byggherre": null,
+   "byggherre": "971032081",
    "siste_ramme": null,
-   "kjent_kontraktsverdi_nok": 0,
-   "antall_kontrakter": 0,
-   "antall_kontrakter_med_belop": 0,
-   "antall_leverandorer": 0,
+   "kjent_kontraktsverdi_nok": 1744440959.0,
+   "antall_kontrakter": 1,
+   "antall_kontrakter_med_belop": 1,
+   "antall_leverandorer": 1,
    "signaler": [],
-   "sist_innhentet": null,
+   "sist_innhentet": "2026-12-01",
    "fil": "e18-vestkorridoren.json"
   },
   {
@@ -263,14 +276,14 @@
     "departement": "Samferdselsdepartementet",
     "kapittel": 1352
    },
-   "byggherre": null,
+   "byggherre": "917082308",
    "siste_ramme": null,
    "kjent_kontraktsverdi_nok": 0,
    "antall_kontrakter": 0,
    "antall_kontrakter_med_belop": 0,
    "antall_leverandorer": 0,
    "signaler": [],
-   "sist_innhentet": null,
+   "sist_innhentet": "2026-12-01",
    "fil": "intercity.json"
   },
   {
@@ -281,14 +294,16 @@
     "departement": "Samferdselsdepartementet",
     "kapittel": 1352
    },
-   "byggherre": null,
+   "byggherre": "917082308",
    "siste_ramme": null,
-   "kjent_kontraktsverdi_nok": 0,
-   "antall_kontrakter": 0,
-   "antall_kontrakter_med_belop": 0,
-   "antall_leverandorer": 0,
-   "signaler": [],
-   "sist_innhentet": null,
+   "kjent_kontraktsverdi_nok": 4400000000.0,
+   "antall_kontrakter": 8,
+   "antall_kontrakter_med_belop": 2,
+   "antall_leverandorer": 7,
+   "signaler": [
+    "lav_konkurranse"
+   ],
+   "sist_innhentet": "2026-12-01",
    "fil": "arna-stanghelle.json"
   },
   {
@@ -299,14 +314,14 @@
     "departement": "Samferdselsdepartementet",
     "kapittel": 1332
    },
-   "byggherre": null,
+   "byggherre": "821311632",
    "siste_ramme": null,
    "kjent_kontraktsverdi_nok": 0,
    "antall_kontrakter": 0,
    "antall_kontrakter_med_belop": 0,
    "antall_leverandorer": 0,
    "signaler": [],
-   "sist_innhentet": null,
+   "sist_innhentet": "2026-12-01",
    "fil": "bybanen-asane.json"
   },
   {
@@ -318,14 +333,14 @@
     "kapittel": null,
     "merknad": "Avinor AS er statseid; koblingen til statsbudsjettet er ikke kartlagt ennå"
    },
-   "byggherre": null,
+   "byggherre": "985198292",
    "siste_ramme": null,
    "kjent_kontraktsverdi_nok": 0,
    "antall_kontrakter": 0,
    "antall_kontrakter_med_belop": 0,
    "antall_leverandorer": 0,
    "signaler": [],
-   "sist_innhentet": null,
+   "sist_innhentet": "2026-12-01",
    "fil": "nye-bodo-lufthavn.json"
   }
  ]

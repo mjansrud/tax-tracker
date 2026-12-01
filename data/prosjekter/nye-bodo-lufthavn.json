@@ -13,9 +13,129 @@
   "finansiering": [],
   "kontrakter": [],
   "signaler": [],
-  "status_innhenting": "skjelett: rammer og kontrakter ikke hentet ennå"
+  "status_innhenting": "skjelett: rammer og kontrakter ikke hentet ennå",
+  "byggherre": {
+   "orgnr": "985198292",
+   "kilde": "brreg"
+  },
+  "kunngjoringer_uten_detaljer": [],
+  "sist_innhentet": "2026-12-01"
  },
- "aktorer": {},
+ "aktorer": {
+  "985198292": {
+   "navn": "AVINOR AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2002-12-12",
+   "kommune": "OSLO",
+   "naering": "Andre tjenester tilknyttet lufttransport",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "983415660": {
+   "navn": "REITAN CONVENIENCE NORWAY AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2001-05-28",
+   "kommune": "OSLO",
+   "naering": "Leasing av immateriell eiendom og lignende produkter, unntatt opphavsrettsbeskyttede verker",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "837657652": {
+   "navn": "SELECT SERVICE PARTNER AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1985-10-01",
+   "kommune": "ULLENSAKER",
+   "naering": "Drift av restauranter",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "914791723": {
+   "navn": "ISS FACILITY SERVICES AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1952-10-09",
+   "kommune": "OSLO",
+   "naering": "Rengjøring av bygninger",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "984684037": {
+   "navn": "TOMA FACILITY NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": null,
+   "naering": null,
+   "konkurs": null,
+   "under_avvikling": null,
+   "kilde": "brreg"
+  },
+  "952507729": {
+   "navn": "COMPASS GROUP NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1989-06-29",
+   "kommune": "OSLO",
+   "naering": "Kantinedrift og annen cateringvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "820608372": {
+   "navn": "RENEX SERVICEPARTNER AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2018-02-06",
+   "kommune": "ÅLESUND",
+   "naering": "Rengjøring av bygninger",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "834327082": {
+   "navn": "INSIDER FACILITY SOLUTIONS AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1983-11-01",
+   "kommune": "BÆRUM",
+   "naering": "Rengjøring av bygninger",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
  "roller": [],
- "kilder": {}
+ "kilder": {
+  "ted-713485-2024": {
+   "tittel": "TED 713485-2024: Bodø Airport: Rental of premises for commercial activities within food & beverage and kiosks",
+   "url": "https://ted.europa.eu/en/notice/713485-2024/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-829445-2025": {
+   "tittel": "TED 829445-2025: Avinor AS - K-192868 - Canteen services at Avinor AS Oslo Airport Gardermoen, Avinor Flysikring AS Oslo control centre Røyken and Avinor Flysikring AS Bodø Airport.",
+   "url": "https://ted.europa.eu/en/notice/829445-2025/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-sok": {
+   "tittel": "TED søk: buyer-name ~ (\"Avinor\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  }
+ }
 }

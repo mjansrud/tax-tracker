@@ -119,14 +119,17 @@
    ],
    "ted_sok": [
     "Oslo universitetssykehus",
-    "Helse Sør-Øst",
     "Sykehusbygg"
    ],
    "filter_ord": [
-    "aker",
+    "nye aker",
+    "new aker",
     "gaustad",
-    "nye ous",
-    "ny ous"
+    "nye rikshospitalet",
+    "new rikshospitalet",
+    "nytt klinikkbygg",
+    "new aker",
+    "- new aker"
    ],
    "budsjett": {
     "departement": "Helse- og omsorgsdepartementet",
@@ -148,10 +151,14 @@
     "Sykehusbygg"
    ],
    "filter_ord": [
+    "sus2023",
+    "sus 2023",
     "ullandhaug",
     "nye sus",
-    "stavanger universitetssjukehus",
-    "sus2023"
+    "new sus",
+    "new stavanger university hospital",
+    "nye stavanger universitetssjukehus",
+    "nye stavanger university hospital"
    ],
    "budsjett": {
     "departement": "Helse- og omsorgsdepartementet",
@@ -172,8 +179,13 @@
     "Sykehusbygg"
    ],
    "filter_ord": [
-    "drammen",
-    "brakerøya"
+    "nytt sykehus drammen",
+    "nytt sykehus i drammen",
+    "new drammen hospital",
+    "new hospital in drammen",
+    "brakerøya",
+    "new hospital drammen",
+    "nytt sykehus drammen"
    ],
    "budsjett": {
     "departement": "Helse- og omsorgsdepartementet",
@@ -186,11 +198,11 @@
    "kategori": "sykehus",
    "byggherre": [
     {
-     "navn": "Helse Finnmark HF"
+     "navn": "Finnmarkssykehuset HF"
     }
    ],
    "ted_sok": [
-    "Helse Finnmark",
+    "Finnmarkssykehuset",
     "Sykehusbygg"
    ],
    "filter_ord": [
@@ -216,7 +228,10 @@
    "budsjett": {
     "departement": "Samferdselsdepartementet",
     "kapittel": 1320
-   }
+   },
+   "filter_ord": [
+    "rogfast"
+   ]
   },
   {
    "id": "e18-vestkorridoren",
@@ -229,13 +244,12 @@
    ],
    "ted_sok": [
     "E18 Vestkorridoren",
-    "E18 Lysaker"
+    "Ramstadsletta"
    ],
    "filter_ord": [
-    "e18",
-    "vestkorridor",
+    "vestkorridoren",
     "ramstadsletta",
-    "lysaker"
+    "e18 lysaker"
    ],
    "budsjett": {
     "departement": "Samferdselsdepartementet",
@@ -256,14 +270,14 @@
    ],
    "filter_ord": [
     "intercity",
+    "inter city",
     "kobbervikdalen",
     "nykirke",
     "sandbukta",
     "venjar",
     "langset",
-    "hamar",
-    "moss",
-    "drammen"
+    "moss stasjon",
+    "moss station"
    ],
    "budsjett": {
     "departement": "Samferdselsdepartementet",
@@ -287,8 +301,7 @@
     "Arna-Stanghelle"
    ],
    "filter_ord": [
-    "stanghelle",
-    "arna"
+    "stanghelle"
    ],
    "budsjett": {
     "departement": "Samferdselsdepartementet",
@@ -305,12 +318,17 @@
     }
    ],
    "ted_sok": [
-    "Bybanen"
+    "Bybanen",
+    "Vestland fylkeskommune"
    ],
    "filter_ord": [
-    "åsane",
-    "asane",
-    "bybanen"
+    "bybanen til åsane",
+    "bybanen åsane",
+    "bybane til åsane",
+    "light rail to åsane",
+    "light rail åsane",
+    "bybanen sentrum–åsane",
+    "bybanen sentrum-åsane"
    ],
    "budsjett": {
     "departement": "Samferdselsdepartementet",
@@ -330,8 +348,13 @@
     "Avinor"
    ],
    "filter_ord": [
-    "bodø",
-    "bodo"
+    "ny lufthavn bodø",
+    "nye bodø lufthavn",
+    "ny bodø lufthavn",
+    "new bodø airport",
+    "new airport in bodø",
+    "new airport bodø",
+    "ny lufthavn i bodø"
    ],
    "budsjett": {
     "departement": "Samferdselsdepartementet",

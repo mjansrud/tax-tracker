@@ -49,7 +49,46 @@
    }
   ],
   "finansiering": [],
-  "kontrakter": [],
+  "kontrakter": [
+   {
+    "id": "ted-76228-2024",
+    "navn": "Project 1004910 The New Government Quarter - H176 ITB- and test responsible",
+    "leverandor": {
+     "orgnr": "922397309"
+    },
+    "belop_nok": 9000000.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2024-02-06",
+    "antall_tilbud": null,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-76228-2024",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-348802-2024",
+    "navn": "Project New Government Block - BUT category 4 - K853 - Procurement of signs and foliation for the new Government Quarter.",
+    "leverandor": {
+     "orgnr": "975840905"
+    },
+    "belop_nok": 3000000.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2024-06-13",
+    "antall_tilbud": 7,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-348802-2024",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   }
+  ],
   "signaler": [
    {
     "type": "revisjonsfunn",
@@ -68,14 +107,262 @@
     "sikkerhet": "verifisert"
    }
   ],
-  "status_innhenting": "rammer og revisjonsfunn lagt inn for hånd; kontrakter hentes av innhenteren"
+  "status_innhenting": "rammer og revisjonsfunn lagt inn for hånd; kontrakter hentes av innhenteren",
+  "byggherre": {
+   "orgnr": "971278374",
+   "kilde": "brreg"
+  },
+  "kunngjoringer_uten_detaljer": [],
+  "sist_innhentet": "2026-12-01"
  },
- "aktorer": {},
- "roller": [],
+ "aktorer": {
+  "971278374": {
+   "navn": "STATSBYGG",
+   "type": "ORGL",
+   "overordnet": "932384469",
+   "stiftet": null,
+   "kommune": "OSLO",
+   "naering": "Kombinerte tjenester tilknyttet eiendomsdrift",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "922397309": {
+   "navn": "PROGIT CONSULTING AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2019-02-01",
+   "kommune": "OSLO",
+   "naering": "Konsulentvirksomhet tilknyttet informasjonsteknologi og forvaltning og drift av it-systemer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "975840905": {
+   "navn": "EUROSIGN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1995-10-16",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med maskiner og utstyr ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "roller": [
+  {
+   "enhet": "975840905",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Marius Barhaugen"
+   }
+  },
+  {
+   "enhet": "975840905",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Haakon Hjalmar Dahl"
+   }
+  },
+  {
+   "enhet": "975840905",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Heidi Anita Olsen"
+   }
+  },
+  {
+   "enhet": "975840905",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Liv Egelund Sohlberg"
+   }
+  },
+  {
+   "enhet": "975840905",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Berit Opøien"
+   }
+  },
+  {
+   "enhet": "975840905",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Marius Barhaugen"
+   }
+  },
+  {
+   "enhet": "975840905",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Johan Sohlberg"
+   }
+  },
+  {
+   "enhet": "975840905",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "935416779",
+    "navn": "CEDRA NORGE AS"
+   }
+  },
+  {
+   "enhet": "922397309",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Morten Sollid Bujordet"
+   }
+  },
+  {
+   "enhet": "922397309",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Ole Andreas Hansen"
+   }
+  },
+  {
+   "enhet": "922397309",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Abrha Kiros Abrha"
+   }
+  },
+  {
+   "enhet": "922397309",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Patrick Stormo Hjerpseth"
+   }
+  },
+  {
+   "enhet": "922397309",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Ole Martin Skaug"
+   }
+  },
+  {
+   "enhet": "922397309",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Endre Heggen Skogen"
+   }
+  },
+  {
+   "enhet": "922397309",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Øystein Waage"
+   }
+  },
+  {
+   "enhet": "922397309",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Tore Nylund Hågensen"
+   }
+  },
+  {
+   "enhet": "922397309",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "922829845",
+    "navn": "CROWE PARTNER REVISJON AS"
+   }
+  },
+  {
+   "enhet": "922397309",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "930696390",
+    "navn": "RAFO REGNSKAP OG RÅDGIVNING AS"
+   }
+  }
+ ],
  "kilder": {
   "rr-rkv-2023": {
    "tittel": "Riksrevisjonen: Rapport for 2022 om gjennomføringen av byggetrinn 1 Nytt regjeringskvartal, Administrativ rapport 1 (2022–2023), 20.06.2023",
    "url": "https://www.riksrevisjonen.no/globalassets/rapporter/NO-2022-2023/gjennomforingen-av-byggetrinn-1-nytt-regjeringskvartal.pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-76228-2024": {
+   "tittel": "TED 76228-2024: Project 1004910 The New Government Quarter - H176 ITB- and test responsible",
+   "url": "https://ted.europa.eu/en/notice/76228-2024/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-348802-2024": {
+   "tittel": "TED 348802-2024: Project New Government Block - BUT category 4 - K853 - Procurement of signs and foliation for the new Government Quarter.",
+   "url": "https://ted.europa.eu/en/notice/348802-2024/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-sok": {
+   "tittel": "TED søk: buyer-name ~ (\"Statsbygg\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
    "hentet": "2026-12-01"
   }

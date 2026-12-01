@@ -12,9 +12,40 @@
   "finansiering": [],
   "kontrakter": [],
   "signaler": [],
-  "status_innhenting": "skjelett: rammer og kontrakter ikke hentet ennå"
+  "status_innhenting": "skjelett: rammer og kontrakter ikke hentet ennå",
+  "kunngjoringer_uten_detaljer": [],
+  "sist_innhentet": "2026-12-01",
+  "byggherre": {
+   "orgnr": "983974880",
+   "kilde": "brreg"
+  }
  },
- "aktorer": {},
+ "aktorer": {
+  "983974880": {
+   "navn": "FINNMARKSSYKEHUSET HF",
+   "type": "SÆR",
+   "overordnet": null,
+   "stiftet": "2001-12-18",
+   "kommune": "HAMMERFEST",
+   "naering": "Somatiske sykehustjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
  "roller": [],
- "kilder": {}
+ "kilder": {
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-sok": {
+   "tittel": "TED søk: FT ~ (\"Finnmarkssykehuset\") AND buyer-country IN (NOR) AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101 | buyer-name ~ (\"Sykehusbygg\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  }
+ }
 }

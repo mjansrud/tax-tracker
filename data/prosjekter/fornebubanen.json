@@ -7,7 +7,7 @@
   "type": "T-bane, 7,7 km tunnel Majorstuen–Fornebu, 6 stasjoner",
   "byggherre": {
    "orgnr": "818379862",
-   "kilde": "ted-240034-2021"
+   "kilde": "brreg"
   },
   "eiere": [
    {
@@ -121,7 +121,12 @@
     "kilde": "ted-240033-2021",
     "sikkerhet": "verifisert",
     "antall_tilbud": 3,
-    "ted": "240033-2021"
+    "ted": "240033-2021",
+    "ted_data": {
+     "belop_nok": 498000000.0,
+     "prosedyre": "4",
+     "dato": "2021-05-12"
+    }
    },
    {
     "id": "K2A",
@@ -188,17 +193,6 @@
     "status": "forsinket ca. ett år"
    },
    {
-    "id": "K5B",
-    "navn": "Teknisk installasjon og innredning Fornebu stasjon og base",
-    "leverandor": null,
-    "belop_nok": null,
-    "belop_type": null,
-    "dato": null,
-    "kilde": "afk-2025-11-12",
-    "sikkerhet": "verifisert",
-    "status": "konkurranse avlyst, lyses ut på nytt (nov. 2025)"
-   },
-   {
     "id": "K6",
     "navn": "Stasjonene Fornebuporten og Flytårnet",
     "leverandor": {
@@ -215,14 +209,22 @@
     "id": "K10",
     "navn": "Skøyen T-banestasjon",
     "leverandor": {
-     "navn": "Skanska (juridisk enhet ikke bekreftet)"
+     "orgnr": "943049467"
     },
-    "belop_nok": 1700000000,
-    "belop_type": "«Nkr1.7bn» (presse/leverandør)",
-    "dato": "2025-05-29",
-    "kilde": "skanska-2025-05-29",
-    "sikkerhet": "presse – må verifiseres",
-    "part_kilde": "naboinfo"
+    "belop_nok": 1700957590,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2025-05-27",
+    "kilde": "ted-363338-2025",
+    "sikkerhet": "verifisert",
+    "part_kilde": "ted-363338-2025",
+    "antall_tilbud": 5,
+    "ted": "363338-2025",
+    "ted_data": {
+     "belop_nok": 1700957590.0,
+     "antall_tilbud": 5,
+     "prosedyre": "neg-w-call",
+     "dato": "2025-05-27Z"
+    }
    },
    {
     "id": "vækerø-stasjon",
@@ -283,6 +285,289 @@
     "dato": null,
     "kilde": "at-emne",
     "sikkerhet": "presse – må verifiseres"
+   },
+   {
+    "id": "ted-141472-2018",
+    "navn": "Norway-Oslo: Engineering services",
+    "leverandor": null,
+    "merknad": "Eldre kunngjøring: leverandøren står bare i kunngjøringsteksten (se lenke).",
+    "belop_nok": 693862500.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2018-03-30",
+    "antall_tilbud": null,
+    "prosedyre": "4",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-141472-2018",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-201091-2018",
+    "navn": "Norway-Oslo: Ground investigation services",
+    "leverandor": null,
+    "merknad": "Eldre kunngjøring: leverandøren står bare i kunngjøringsteksten (se lenke).",
+    "belop_nok": 17057810.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2018-05-09",
+    "antall_tilbud": null,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-201091-2018",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-473889-2018",
+    "navn": "Norway-Oslo: Real estate services",
+    "leverandor": null,
+    "merknad": "Eldre kunngjøring: leverandøren står bare i kunngjøringsteksten (se lenke).",
+    "belop_nok": 16000000.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2018-10-26",
+    "antall_tilbud": null,
+    "prosedyre": "neg-w-call",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-473889-2018",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-209243-2020",
+    "navn": "Norway-Oslo: Architectural, construction, engineering and inspection services",
+    "leverandor": null,
+    "merknad": "Eldre kunngjøring: leverandøren står bare i kunngjøringsteksten (se lenke).",
+    "belop_nok": 61000000.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2020-05-05",
+    "antall_tilbud": null,
+    "prosedyre": "4",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-209243-2020",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-265462-2021",
+    "navn": "Norway-Oslo: Construction work",
+    "leverandor": null,
+    "merknad": "Eldre kunngjøring: leverandøren står bare i kunngjøringsteksten (se lenke).",
+    "belop_nok": 146000000.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2021-05-26",
+    "antall_tilbud": null,
+    "prosedyre": "4",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-265462-2021",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-472341-2021",
+    "navn": "Norway-Lysaker: Consultative engineering and construction services",
+    "leverandor": null,
+    "merknad": "Eldre kunngjøring: leverandøren står bare i kunngjøringsteksten (se lenke).",
+    "belop_nok": 19200000.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2021-09-17",
+    "antall_tilbud": null,
+    "prosedyre": "4",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-472341-2021",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-91690-2022",
+    "navn": "Norway-Lysaker: Bridge",
+    "leverandor": null,
+    "merknad": "Eldre kunngjøring: leverandøren står bare i kunngjøringsteksten (se lenke).",
+    "belop_nok": 9074880.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2022-02-18",
+    "antall_tilbud": null,
+    "prosedyre": "neg-wo-call",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-91690-2022",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-15271-2023",
+    "navn": "Norway-Lysaker: Software supply services",
+    "leverandor": null,
+    "merknad": "Eldre kunngjøring: leverandøren står bare i kunngjøringsteksten (se lenke).",
+    "belop_nok": 600000.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2023-01-10",
+    "antall_tilbud": null,
+    "prosedyre": "V",
+    "kunngjoringstype": "veat",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-15271-2023",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-97494-2024",
+    "navn": "Subject responsible constructions",
+    "leverandor": {
+     "orgnr": "881894742"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2024-02-15",
+    "antall_tilbud": null,
+    "prosedyre": "neg-w-call",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-97494-2024",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-225413-2024",
+    "navn": "Introduction Majorstuen (K1A)",
+    "leverandor": {
+     "orgnr": "914601290"
+    },
+    "belop_nok": 282000000.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2024-04-17",
+    "antall_tilbud": 6,
+    "prosedyre": "neg-w-call",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-225413-2024",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-225544-2024",
+    "navn": "Framework, Fornebu station and base (K5A) (new)",
+    "leverandor": {
+     "orgnr": "933073319"
+    },
+    "belop_nok": 224800000.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2024-04-17",
+    "antall_tilbud": 3,
+    "prosedyre": "neg-w-call",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-225544-2024",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 27000000.0,
+    "antall_vinnere": 3,
+    "id": "ted-409968-2024-1",
+    "navn": "Responsible and consultants within SHE and climate and environment.",
+    "leverandor": {
+     "orgnr": "881894742"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2024-07-09",
+    "antall_tilbud": 7,
+    "prosedyre": "neg-w-call",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-409968-2024",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 27000000.0,
+    "antall_vinnere": 3,
+    "id": "ted-409968-2024-2",
+    "navn": "Responsible and consultants within SHE and climate and environment.",
+    "leverandor": {
+     "orgnr": "883889762"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2024-07-09",
+    "antall_tilbud": 7,
+    "prosedyre": "neg-w-call",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-409968-2024",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 27000000.0,
+    "antall_vinnere": 3,
+    "id": "ted-409968-2024-3",
+    "navn": "Responsible and consultants within SHE and climate and environment.",
+    "leverandor": {
+     "orgnr": "995146126"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2024-07-09",
+    "antall_tilbud": 7,
+    "prosedyre": "neg-w-call",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-409968-2024",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-765207-2026",
+    "navn": "Technical installations and internal works, Fornebu station and base (K5B)",
+    "leverandor": {
+     "orgnr": "990749655"
+    },
+    "belop_nok": 2314447420.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2026-10-19Z",
+    "antall_tilbud": 3,
+    "prosedyre": "neg-w-call",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-765207-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
    }
   ],
   "utbetalinger": {
@@ -322,9 +607,10 @@
    },
    {
     "type": "avlyst_konkurranse",
-    "tekst": "Konkurransen om K5B (teknisk installasjon) er avlyst og lyses ut på nytt.",
+    "tekst": "Den første konkurransen om K5B (teknisk installasjon, Fornebu stasjon og base) ble avlyst høsten 2025. Ny konkurranse endte med kontrakt til HENT AS på 2,31 mrd. kr, inngått 19.10.2026 (3 tilbud).",
     "kilder": [
-     "afk-2025-11-12"
+     "afk-2025-11-12",
+     "ted-765207-2026"
     ],
     "sikkerhet": "verifisert"
    },
@@ -338,12 +624,17 @@
    },
    {
     "type": "konkurranse",
-    "tekst": "To kontrakter med TED-kunngjøring fikk 3 tilbud hver. Antall tilbud for de øvrige er ikke hentet.",
+    "tekst": "Antall tilbud er kjent for 9 kontrakter: 3, 3, 3, 3, 5, 6, 7 og 3 (K5B). Ingen av de store kontraktene fikk færre enn 3 tilbud.",
     "kilder": [
      "ted-240033-2021",
-     "ted-240034-2021"
+     "ted-240034-2021",
+     "ted-225413-2024",
+     "ted-225544-2024",
+     "ted-409968-2024",
+     "ted-363338-2025",
+     "ted-765207-2026"
     ],
-    "sikkerhet": "verifisert (2 av 14)"
+    "sikkerhet": "verifisert"
    },
    {
     "type": "endringer_kontraktsvekst",
@@ -356,9 +647,65 @@
     "tekst": "Byggherrens kjøp av rådgivning/prosjektledelse er ikke kartlagt ennå (finnes trolig som rammeavtaler på Doffin).",
     "kilder": [],
     "sikkerhet": "ukjent (ikke hentet)"
+   },
+   {
+    "type": "direkte_anskaffelse",
+    "kontrakt": "ted-91690-2022",
+    "tekst": "«Norway-Lysaker: Bridge» ble tildelt uten forutgående konkurranse (prosedyre: neg-wo-call).",
+    "kilder": [
+     "ted-91690-2022"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "direkte_anskaffelse",
+    "kontrakt": "ted-15271-2023",
+    "tekst": "«Norway-Lysaker: Software supply services» ble tildelt uten forutgående konkurranse (prosedyre: V).",
+    "kilder": [
+     "ted-15271-2023"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
    }
   ],
-  "kategori": "kollektiv"
+  "kategori": "kollektiv",
+  "budsjett": {
+   "departement": "Samferdselsdepartementet",
+   "kapittel": 1332,
+   "merknad": "Statens andel via byvekstavtalen (50/50-ordningen)"
+  },
+  "kunngjoringer_uten_detaljer": [
+   {
+    "kunngjoring": "19872-2018",
+    "type": "can-standard",
+    "dato": "2018-01-16",
+    "prosedyre": "open",
+    "url": "https://ted.europa.eu/en/notice/19872-2018/pdf"
+   },
+   {
+    "kunngjoring": "578496-2018",
+    "type": "can-desg",
+    "dato": "2018-12-29",
+    "prosedyre": "restricted",
+    "url": "https://ted.europa.eu/en/notice/578496-2018/pdf"
+   },
+   {
+    "kunngjoring": "240034-2021",
+    "type": "can-standard",
+    "dato": "2021-05-12",
+    "prosedyre": "4",
+    "url": "https://ted.europa.eu/en/notice/240034-2021/pdf"
+   },
+   {
+    "kunngjoring": "631910-2022",
+    "type": "can-standard",
+    "dato": "2022-11-15",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/631910-2022/pdf"
+   }
+  ],
+  "sist_innhentet": "2026-12-01"
  },
  "aktorer": {
   "974770474": {
@@ -368,10 +715,15 @@
   },
   "818379862": {
    "navn": "OSLO KOMMUNE FORNEBUBANEN",
-   "type": "ORGL (etat)",
+   "type": "ORGL",
    "overordnet": "974770474",
    "adresse": "Lysaker torg 45, 1366 Lysaker",
-   "kilde": "brreg"
+   "kilde": "brreg",
+   "stiftet": "2017-01-01",
+   "kommune": "BÆRUM",
+   "naering": "Offentlig administrasjon tilknyttet næringsvirksomhet og arbeidsmarked",
+   "konkurs": false,
+   "under_avvikling": false
   },
   "980332977": {
    "navn": "Implenia Norge AS",
@@ -404,109 +756,941 @@
    "type": "AS",
    "kilde": "brreg",
    "merknad": "Orgnr slått opp på navn; at det er denne enheten som har kontrakten er ikke bekreftet i en tildelingskunngjøring."
+  },
+  "881894742": {
+   "navn": "WSP NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2000-01-20",
+   "kommune": "OSLO",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "914601290": {
+   "navn": "NRC NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2014-11-24",
+   "kommune": "BÆRUM",
+   "naering": "Bygging av veier og motorveier",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "883889762": {
+   "navn": "AFRY NORWAY ADVISORY AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2001-09-18",
+   "kommune": "OSLO",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "995146126": {
+   "navn": "HEAD ENERGY AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2010-02-03",
+   "kommune": "BERGEN",
+   "naering": "Annen teknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "roller": [
   {
-   "enhet": "933073319",
-   "rolle": "Deltaker med fullt ansvar (DTSO)",
-   "innehaver": {
-    "orgnr": "985386854"
-   },
+   "enhet": "914601290",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
    "kilde": "brreg",
-   "sikkerhet": "verifisert"
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Anders Fredrik Gustafsson"
+   }
+  },
+  {
+   "enhet": "914601290",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Anders Fredrik Gustafsson"
+   }
+  },
+  {
+   "enhet": "914601290",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Alfred Beck"
+   }
+  },
+  {
+   "enhet": "914601290",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "987009713",
+    "navn": "PRICEWATERHOUSECOOPERS AS"
+   }
+  },
+  {
+   "enhet": "914601290",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "983338917",
+    "navn": "AZETS INSIGHT AS"
+   }
   },
   {
    "enhet": "933073319",
-   "rolle": "Deltaker med fullt ansvar (DTSO)",
-   "innehaver": {
-    "orgnr": "932945908"
-   },
+   "rolle": "Deltaker med fullt ansvar",
+   "rollekode": "DTSO",
    "kilde": "brreg",
-   "sikkerhet": "verifisert"
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "985386854",
+    "navn": "HAB CONSTRUCTION AS"
+   }
+  },
+  {
+   "enhet": "933073319",
+   "rolle": "Deltaker med fullt ansvar",
+   "rollekode": "DTSO",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "932945908",
+    "navn": "DRAGADOS SA NUF"
+   }
   },
   {
    "enhet": "933073319",
    "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
    "innehaver": {
     "person": "Federico Conde Del Pozo"
-   },
-   "kilde": "brreg",
-   "sikkerhet": "verifisert"
+   }
   },
   {
    "enhet": "933073319",
    "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
    "innehaver": {
     "person": "Christian Tanum"
-   },
-   "kilde": "brreg",
-   "sikkerhet": "verifisert"
+   }
   },
   {
    "enhet": "933073319",
    "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
    "innehaver": {
     "orgnr": "922829845",
     "navn": "CROWE PARTNER REVISJON AS"
-   },
+   }
+  },
+  {
+   "enhet": "932945908",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
    "kilde": "brreg",
-   "sikkerhet": "verifisert"
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Federico Conde Del Pozo"
+   }
+  },
+  {
+   "enhet": "932945908",
+   "rolle": "Norsk repr. for utenl. enhet",
+   "rollekode": "REPR",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "996802329",
+    "navn": "ECONTAX AS"
+   }
+  },
+  {
+   "enhet": "932945908",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "922829845",
+    "navn": "CROWE PARTNER REVISJON AS"
+   }
+  },
+  {
+   "enhet": "932945908",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "831087692",
+    "navn": "ECONPARTNER AS"
+   }
+  },
+  {
+   "enhet": "932945908",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "922633452",
+    "navn": "AIDER AS"
+   }
+  },
+  {
+   "enhet": "932945908",
+   "rolle": "Oppl om foretaket i hjemlandet",
+   "rollekode": "HFOR",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "932998270",
+    "navn": "DRAGADOS SOCIEDAD ANONIMA"
+   }
+  },
+  {
+   "enhet": "985386854",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Christian Tanum"
+   }
+  },
+  {
+   "enhet": "985386854",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Jeppe Bjørnerud Raaholt"
+   }
+  },
+  {
+   "enhet": "985386854",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Einar Olsen"
+   }
+  },
+  {
+   "enhet": "985386854",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Hanne Vaadal Snipen"
+   }
+  },
+  {
+   "enhet": "985386854",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "976389387",
+    "navn": "ERNST & YOUNG AS"
+   }
+  },
+  {
+   "enhet": "985386854",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "922829845",
+    "navn": "CROWE PARTNER REVISJON AS"
+   }
+  },
+  {
+   "enhet": "881894742",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Håkon Dragsund"
+   }
+  },
+  {
+   "enhet": "881894742",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Håkon Dragsund"
+   }
+  },
+  {
+   "enhet": "881894742",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Azib Mohammad Banaras"
+   }
+  },
+  {
+   "enhet": "881894742",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Christine Biørnstad Wiig"
+   }
+  },
+  {
+   "enhet": "881894742",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Øyvind Bjørnson Lunke"
+   }
+  },
+  {
+   "enhet": "881894742",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Kristina Gyrid Egdetveit Esposito"
+   }
+  },
+  {
+   "enhet": "881894742",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Espen Myhr Grandalsmo"
+   }
+  },
+  {
+   "enhet": "881894742",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Trym Haatuft"
+   }
+  },
+  {
+   "enhet": "881894742",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Kirsti Løtveit"
+   }
+  },
+  {
+   "enhet": "881894742",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Martine Firing"
+   }
+  },
+  {
+   "enhet": "881894742",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "987009713",
+    "navn": "PRICEWATERHOUSECOOPERS AS"
+   }
+  },
+  {
+   "enhet": "881894742",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "935701430",
+    "navn": "ENORA AS"
+   }
+  },
+  {
+   "enhet": "943049467",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Stein Ivar Hellestad"
+   }
+  },
+  {
+   "enhet": "943049467",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Ståle Rød"
+   }
+  },
+  {
+   "enhet": "943049467",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Frank Heine Jensen"
+   }
+  },
+  {
+   "enhet": "943049467",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Gunnar Lauritz Garred"
+   }
+  },
+  {
+   "enhet": "943049467",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Kristin Holthe"
+   }
+  },
+  {
+   "enhet": "943049467",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Olav Inge Beisland"
+   }
+  },
+  {
+   "enhet": "943049467",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Linn Rålien Westersø"
+   }
+  },
+  {
+   "enhet": "943049467",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Anja Fjeld Lycke"
+   }
+  },
+  {
+   "enhet": "943049467",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Nils Erlend Jørgensen"
+   }
+  },
+  {
+   "enhet": "943049467",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Haakon Ruud"
+   }
+  },
+  {
+   "enhet": "943049467",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Mariann Engestøl"
+   }
+  },
+  {
+   "enhet": "943049467",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Åse Helen Tangen"
+   }
+  },
+  {
+   "enhet": "943049467",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Hennie Barstrand Stornes"
+   }
+  },
+  {
+   "enhet": "943049467",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "976389387",
+    "navn": "ERNST & YOUNG AS"
+   }
+  },
+  {
+   "enhet": "990749655",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Jan Konrad Jahren"
+   }
+  },
+  {
+   "enhet": "990749655",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Gunnar Olof Hagman"
+   }
+  },
+  {
+   "enhet": "990749655",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Sverre Alf Hærem"
+   }
+  },
+  {
+   "enhet": "990749655",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Johan Henry Eide"
+   }
+  },
+  {
+   "enhet": "990749655",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Gaute Tårnesvik Dreiås"
+   }
+  },
+  {
+   "enhet": "990749655",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Elin Busch Reitan"
+   }
+  },
+  {
+   "enhet": "990749655",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Iven Opsahl Jebsen"
+   }
+  },
+  {
+   "enhet": "990749655",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Pernille Marie Jahr Dolmen"
+   }
+  },
+  {
+   "enhet": "990749655",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Erik Tveit"
+   }
+  },
+  {
+   "enhet": "990749655",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Robert Rendum"
+   }
+  },
+  {
+   "enhet": "990749655",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Lisa Vibeke Granli"
+   }
+  },
+  {
+   "enhet": "990749655",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Nora Høyning"
+   }
+  },
+  {
+   "enhet": "990749655",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "976389387",
+    "navn": "ERNST & YOUNG AS"
+   }
   },
   {
    "enhet": "980332977",
    "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
    "innehaver": {
     "person": "Berger Brehmer Johannessen"
-   },
-   "kilde": "brreg",
-   "sikkerhet": "verifisert"
+   }
   },
   {
    "enhet": "980332977",
    "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
    "innehaver": {
     "person": "Rene Fischer"
-   },
-   "kilde": "brreg",
-   "sikkerhet": "verifisert"
+   }
   },
   {
    "enhet": "980332977",
    "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
    "innehaver": {
     "person": "Kenneth Jensen"
-   },
-   "kilde": "brreg",
-   "sikkerhet": "verifisert"
+   }
   },
   {
    "enhet": "980332977",
    "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
    "innehaver": {
     "person": "Ketil Myklebost"
-   },
-   "kilde": "brreg",
-   "sikkerhet": "verifisert"
+   }
   },
   {
    "enhet": "980332977",
    "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
    "innehaver": {
     "person": "Christoph Roger Steiner"
-   },
-   "kilde": "brreg",
-   "sikkerhet": "verifisert"
+   }
   },
   {
    "enhet": "980332977",
    "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
    "innehaver": {
     "orgnr": "987009713",
     "navn": "PRICEWATERHOUSECOOPERS AS"
-   },
+   }
+  },
+  {
+   "enhet": "883889762",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
    "kilde": "brreg",
-   "sikkerhet": "verifisert"
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Per Johan Åkerman"
+   }
+  },
+  {
+   "enhet": "883889762",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Richard John Beard"
+   }
+  },
+  {
+   "enhet": "883889762",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Nils Elon Hägg"
+   }
+  },
+  {
+   "enhet": "883889762",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Nicholas Aleksander Oksanen"
+   }
+  },
+  {
+   "enhet": "883889762",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Anne Elisabeth Kinnander"
+   }
+  },
+  {
+   "enhet": "883889762",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Cecilia Eva Maria Ekdahl Krohn"
+   }
+  },
+  {
+   "enhet": "883889762",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Ole Andreas Rasmussen"
+   }
+  },
+  {
+   "enhet": "883889762",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Vanja Almåsbro Formo"
+   }
+  },
+  {
+   "enhet": "883889762",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Odd Magne Toresen Altrichter"
+   }
+  },
+  {
+   "enhet": "883889762",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "980211282",
+    "navn": "DELOITTE AS"
+   }
+  },
+  {
+   "enhet": "995146126",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Morten Leikvoll"
+   }
+  },
+  {
+   "enhet": "995146126",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Nils Erik Haukeland"
+   }
+  },
+  {
+   "enhet": "995146126",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Morten Leikvoll"
+   }
+  },
+  {
+   "enhet": "995146126",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Anders Lunde"
+   }
+  },
+  {
+   "enhet": "995146126",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Merethe Roulund Pallesen"
+   }
+  },
+  {
+   "enhet": "995146126",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Kristin Alfsvåg Tysse"
+   }
+  },
+  {
+   "enhet": "995146126",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Christine Flataker Johannessen"
+   }
+  },
+  {
+   "enhet": "995146126",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Jon Haugervåg"
+   }
+  },
+  {
+   "enhet": "995146126",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Øystein Bøe"
+   }
+  },
+  {
+   "enhet": "995146126",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "987009713",
+    "navn": "PRICEWATERHOUSECOOPERS AS"
+   }
   }
  ],
  "kilder": {
@@ -541,7 +1725,7 @@
    "hentet": "2026-12-01"
   },
   "ted-240033-2021": {
-   "tittel": "TED 240033-2021, kontraktstildeling: Ground Work for Fornebu Station and Base",
+   "tittel": "TED 240033-2021: Norway-Oslo: Construction work",
    "url": "https://ted.europa.eu/en/notice/240033-2021/pdf",
    "type": "offentlig_primær",
    "hentet": "2026-12-01"
@@ -584,13 +1768,103 @@
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)",
-   "url": "https://data.brreg.no/enhetsregisteret/api/",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
    "hentet": "2026-12-01"
   },
   "sd-prop1-2026": {
    "tittel": "Prop. 1 S (2025–2026) Samferdselsdepartementet, kap. 1332 og tabell 4.28 Fornebubanen (s. 128)",
    "url": "https://www.regjeringen.no/contentassets/2eaad89d75a84555b16981e2943b3278/no/pdfs/prp202520260001_sddddpdfs.pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-141472-2018": {
+   "tittel": "TED 141472-2018: Norway-Oslo: Engineering services",
+   "url": "https://ted.europa.eu/en/notice/141472-2018/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-201091-2018": {
+   "tittel": "TED 201091-2018: Norway-Oslo: Ground investigation services",
+   "url": "https://ted.europa.eu/en/notice/201091-2018/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-473889-2018": {
+   "tittel": "TED 473889-2018: Norway-Oslo: Real estate services",
+   "url": "https://ted.europa.eu/en/notice/473889-2018/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-209243-2020": {
+   "tittel": "TED 209243-2020: Norway-Oslo: Architectural, construction, engineering and inspection services",
+   "url": "https://ted.europa.eu/en/notice/209243-2020/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-265462-2021": {
+   "tittel": "TED 265462-2021: Norway-Oslo: Construction work",
+   "url": "https://ted.europa.eu/en/notice/265462-2021/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-472341-2021": {
+   "tittel": "TED 472341-2021: Norway-Lysaker: Consultative engineering and construction services",
+   "url": "https://ted.europa.eu/en/notice/472341-2021/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-91690-2022": {
+   "tittel": "TED 91690-2022: Norway-Lysaker: Bridge",
+   "url": "https://ted.europa.eu/en/notice/91690-2022/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-15271-2023": {
+   "tittel": "TED 15271-2023: Norway-Lysaker: Software supply services",
+   "url": "https://ted.europa.eu/en/notice/15271-2023/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-97494-2024": {
+   "tittel": "TED 97494-2024: Subject responsible constructions",
+   "url": "https://ted.europa.eu/en/notice/97494-2024/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-225413-2024": {
+   "tittel": "TED 225413-2024: Introduction Majorstuen (K1A)",
+   "url": "https://ted.europa.eu/en/notice/225413-2024/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-225544-2024": {
+   "tittel": "TED 225544-2024: Framework, Fornebu station and base (K5A) (new)",
+   "url": "https://ted.europa.eu/en/notice/225544-2024/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-409968-2024": {
+   "tittel": "TED 409968-2024: Responsible and consultants within SHE and climate and environment.",
+   "url": "https://ted.europa.eu/en/notice/409968-2024/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-363338-2025": {
+   "tittel": "TED 363338-2025: Skøyen Station (K10)",
+   "url": "https://ted.europa.eu/en/notice/363338-2025/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-765207-2026": {
+   "tittel": "TED 765207-2026: Technical installations and internal works, Fornebu station and base (K5B)",
+   "url": "https://ted.europa.eu/en/notice/765207-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-sok": {
+   "tittel": "TED søk: buyer-name ~ (\"Fornebubanen\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
    "hentet": "2026-12-01"
   }

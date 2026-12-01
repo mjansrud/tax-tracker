@@ -33,7 +33,1890 @@
    }
   ],
   "finansiering": [],
-  "kontrakter": [],
+  "kontrakter": [
+   {
+    "id": "ted-261375-2024",
+    "navn": "2024/675 - Project 1004501 Life Science - Process controls count-down process line and train",
+    "leverandor": {
+     "orgnr": "883889762"
+    },
+    "belop_nok": 12000000.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2024-05-02",
+    "antall_tilbud": 4,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-261375-2024",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-695478-2024",
+    "navn": "1105601 UiO-OUS Life Science user equipment K921.01 Laboratory washing machines.",
+    "leverandor": {
+     "orgnr": "820867432"
+    },
+    "belop_nok": 11775900.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2024-02-06Z",
+    "antall_tilbud": 2,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-695478-2024",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-729400-2024",
+    "navn": "1105601 UiO-OUS Life Science user equipment K921.08 Autoclaves OUS and UiO",
+    "leverandor": {
+     "orgnr": "970972730"
+    },
+    "belop_nok": 11000000.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2024-05-02Z",
+    "antall_tilbud": 3,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-729400-2024",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-730938-2024",
+    "navn": "1105601 UiO-OUS Life Science user equipment K920.02 Fish storage",
+    "leverandor": {
+     "orgnr": "916404409"
+    },
+    "belop_nok": 26200000.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2024-02-14Z",
+    "antall_tilbud": 1,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-730938-2024",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-7011-2025",
+    "navn": "2024/4572 - Project 1004501 Life Sciences - SHA Coordinator for the Execution Phase (KU) - NEW ANNOUNCEMENT",
+    "leverandor": {
+     "orgnr": "883889762"
+    },
+    "belop_nok": 4000000.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2025-01-07",
+    "antall_tilbud": 4,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-7011-2025",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 6000000.0,
+    "antall_vinnere": 2,
+    "id": "ted-102324-2025-1",
+    "navn": "2024/5155 - 1004501 Project Life Science Consultancy services - H041 Progress Planner",
+    "leverandor": {
+     "orgnr": "883889762"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2025-02-14",
+    "antall_tilbud": 3,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-102324-2025",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 6000000.0,
+    "antall_vinnere": 2,
+    "id": "ted-102324-2025-2",
+    "navn": "2024/5155 - 1004501 Project Life Science Consultancy services - H041 Progress Planner",
+    "leverandor": {
+     "orgnr": "922567573"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2025-02-14",
+    "antall_tilbud": 3,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-102324-2025",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "verdi_annen_valuta": 55740.0,
+    "valuta": "EUR",
+    "id": "ted-104847-2025",
+    "navn": "Project 1105601 UiO Life Sciences user equipment K930.06.04 Climate cabinets",
+    "leverandor": {
+     "orgnr": "929578376"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2025-02-13Z",
+    "antall_tilbud": 2,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-104847-2025",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-105554-2025",
+    "navn": "Project 1105601 UiO Life Sciences user equipment K930.06.03 Incubator cabinets",
+    "leverandor": {
+     "orgnr": "929578376"
+    },
+    "belop_nok": 5336237.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2025-02-13Z",
+    "antall_tilbud": 4,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-105554-2025",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 3900000.0,
+    "antall_vinnere": 2,
+    "id": "ted-111109-2025-1",
+    "navn": "1105601 UiO Life Sciences user equipment K930.06.02 CO2 incubators",
+    "leverandor": {
+     "orgnr": "928653382"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2025-01-22Z",
+    "antall_tilbud": 7,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-111109-2025",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 3900000.0,
+    "antall_vinnere": 2,
+    "id": "ted-111109-2025-2",
+    "navn": "1105601 UiO Life Sciences user equipment K930.06.02 CO2 incubators",
+    "leverandor": {
+     "orgnr": "970972730"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2025-01-22Z",
+    "antall_tilbud": 7,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-111109-2025",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-207599-2025",
+    "navn": "2024/5157 - Project 1004501 Life Sciences - H039 SHA Coordinator for the execution phase (KU).",
+    "leverandor": {
+     "orgnr": "883889762"
+    },
+    "belop_nok": 6000000.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2025-04-01",
+    "antall_tilbud": 3,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-207599-2025",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-230462-2025",
+    "navn": "2025/646 - Project 1004501 Life Sciences H042 Progress Planner",
+    "leverandor": {
+     "orgnr": "917807590"
+    },
+    "belop_nok": 3000000.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2025-04-09",
+    "antall_tilbud": 3,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-230462-2025",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-594820-2025",
+    "navn": "Project 1105601 Life Sciences - Assistant Project Manager, User Equipment.",
+    "leverandor": {
+     "orgnr": "917807590"
+    },
+    "belop_nok": 700000.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2025-09-09Z",
+    "antall_tilbud": 3,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-594820-2025",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-296779-2026",
+    "navn": "1105601 UiO Life Sciences user equipment. K949.04 Noise reducing cabinets",
+    "leverandor": {
+     "orgnr": "981059794"
+    },
+    "belop_nok": 399000.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2026-03-02Z",
+    "antall_tilbud": 1,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-296779-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 7999093.0,
+    "antall_vinnere": 3,
+    "id": "ted-296817-2026-1",
+    "navn": "1105601 UiO Life Sciences user equipment. K931.03 Various chromatography",
+    "leverandor": {
+     "orgnr": "981059794"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2026-04-07Z",
+    "antall_tilbud": 8,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-296817-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 7999093.0,
+    "antall_vinnere": 3,
+    "id": "ted-296817-2026-2",
+    "navn": "1105601 UiO Life Sciences user equipment. K931.03 Various chromatography",
+    "leverandor": {
+     "orgnr": "919981210"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2026-04-07Z",
+    "antall_tilbud": 8,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-296817-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 7999093.0,
+    "antall_vinnere": 3,
+    "id": "ted-296817-2026-3",
+    "navn": "1105601 UiO Life Sciences user equipment. K931.03 Various chromatography",
+    "leverandor": {
+     "navn": "UVISON Technologies Limited",
+     "land": "GBR"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2026-04-07Z",
+    "antall_tilbud": 8,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-296817-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 3217178.0,
+    "antall_vinnere": 3,
+    "id": "ted-297663-2026-1",
+    "navn": "1105601 UiO Life Sciences user equipment. K930.05.01 General laboratory instruments",
+    "leverandor": {
+     "orgnr": "860964732"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2026-03-18Z",
+    "antall_tilbud": 3,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-297663-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 3217178.0,
+    "antall_vinnere": 3,
+    "id": "ted-297663-2026-2",
+    "navn": "1105601 UiO Life Sciences user equipment. K930.05.01 General laboratory instruments",
+    "leverandor": {
+     "orgnr": "829220032"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2026-03-18Z",
+    "antall_tilbud": 3,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-297663-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 3217178.0,
+    "antall_vinnere": 3,
+    "id": "ted-297663-2026-3",
+    "navn": "1105601 UiO Life Sciences user equipment. K930.05.01 General laboratory instruments",
+    "leverandor": {
+     "navn": "AH Diagnostics A/S",
+     "land": "DNK"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2026-03-18Z",
+    "antall_tilbud": 3,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-297663-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-297949-2026",
+    "navn": "1105601 UiO Life Sciences user equipment. K930.16 Anaerobic work station",
+    "leverandor": {
+     "orgnr": "914553695"
+    },
+    "belop_nok": 5032415.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2026-03-26Z",
+    "antall_tilbud": 1,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-297949-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 829375.0,
+    "antall_vinnere": 2,
+    "id": "ted-298339-2026-1",
+    "navn": "1105601 UiO Life Sciences user equipment. K930.15 Plate readers and plate washers",
+    "leverandor": {
+     "orgnr": "963538952"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2026-03-24Z",
+    "antall_tilbud": 3,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-298339-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 829375.0,
+    "antall_vinnere": 2,
+    "id": "ted-298339-2026-2",
+    "navn": "1105601 UiO Life Sciences user equipment. K930.15 Plate readers and plate washers",
+    "leverandor": {
+     "navn": "TRIOLAB AS",
+     "land": "SWE"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2026-03-24Z",
+    "antall_tilbud": 3,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-298339-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-301366-2026",
+    "navn": "1105601 UiO Life Sciences user equipment. K930.25 Freezer dryers",
+    "leverandor": {
+     "orgnr": "958931344"
+    },
+    "belop_nok": 180089.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2026-02-12Z",
+    "antall_tilbud": 1,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-301366-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 532114.0,
+    "antall_vinnere": 2,
+    "id": "ted-302047-2026-1",
+    "navn": "1105601 UiO Life Sciences user equipment. K931.02 Gas chromatography",
+    "leverandor": {
+     "orgnr": "981059794"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2026-01-05Z",
+    "antall_tilbud": 5,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-302047-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 532114.0,
+    "antall_vinnere": 2,
+    "id": "ted-302047-2026-2",
+    "navn": "1105601 UiO Life Sciences user equipment. K931.02 Gas chromatography",
+    "leverandor": {
+     "orgnr": "913698967"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2026-01-05Z",
+    "antall_tilbud": 5,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-302047-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-302911-2026",
+    "navn": "1105601 UiO Life Sciences user equipment. K930.04 Scales",
+    "leverandor": {
+     "orgnr": "959569452"
+    },
+    "belop_nok": 2769031.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2026-01-12Z",
+    "antall_tilbud": 2,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-302911-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 8002446.0,
+    "antall_vinnere": 2,
+    "id": "ted-303857-2026-1",
+    "navn": "1105601 UiO Life Sciences user equipment. K932 X-ray differentiation",
+    "leverandor": {
+     "orgnr": "981059794"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2026-04-01Z",
+    "antall_tilbud": 2,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-303857-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 8002446.0,
+    "antall_vinnere": 2,
+    "id": "ted-303857-2026-2",
+    "navn": "1105601 UiO Life Sciences user equipment. K932 X-ray differentiation",
+    "leverandor": {
+     "orgnr": "175523793"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2026-04-01Z",
+    "antall_tilbud": 2,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-303857-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-304044-2026",
+    "navn": "1105601 UiO Life Sciences user equipment. K942.02 Quartz crystal microweight (QCM)",
+    "leverandor": {
+     "navn": "Biolin Scientific AB",
+     "land": "SWE"
+    },
+    "belop_nok": 3104761.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2026-02-09Z",
+    "antall_tilbud": 2,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-304044-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 16795401.0,
+    "antall_vinnere": 2,
+    "id": "ted-304740-2026-1",
+    "navn": "1105601 UiO Life Sciences user equipment. K931.01 Fluid chromatography",
+    "leverandor": {
+     "navn": "Waters Sverige AB",
+     "land": "SWE"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2025-12-24Z",
+    "antall_tilbud": 4,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-304740-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 16795401.0,
+    "antall_vinnere": 2,
+    "id": "ted-304740-2026-2",
+    "navn": "1105601 UiO Life Sciences user equipment. K931.01 Fluid chromatography",
+    "leverandor": {
+     "navn": "Thermo Electron Sweden AB",
+     "land": "SWE"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2025-12-24Z",
+    "antall_tilbud": 4,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-304740-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-309522-2026",
+    "navn": "1105601 UiO Life Science user equipment K930.02.02 Interferometers",
+    "leverandor": {
+     "navn": "Sartorius Lab Instruments GmbH & Co. KG",
+     "land": "DEU"
+    },
+    "belop_nok": 4385838.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2025-12-12Z",
+    "antall_tilbud": 2,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-309522-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-310385-2026",
+    "navn": "1105601 UiO Life Science user equipment, K951 Heat exchangers",
+    "leverandor": {
+     "orgnr": "914553695"
+    },
+    "belop_nok": 4482125.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2025-10-14Z",
+    "antall_tilbud": 1,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-310385-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-311545-2026",
+    "navn": "1105601 UiO Life Science User Equipment, K930.21 SPR (Surface Plasmon Resonance)",
+    "leverandor": {
+     "orgnr": "968146092"
+    },
+    "belop_nok": 3748343.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2025-12-19Z",
+    "antall_tilbud": 2,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-311545-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 2029135.0,
+    "antall_vinnere": 3,
+    "id": "ted-311570-2026-1",
+    "navn": "1105601 UiO Life Sciences user equipment. K908 Kitchen equipment and crockery",
+    "leverandor": {
+     "orgnr": "986330615"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2026-01-30Z",
+    "antall_tilbud": 2,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-311570-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 2029135.0,
+    "antall_vinnere": 3,
+    "id": "ted-311570-2026-2",
+    "navn": "1105601 UiO Life Sciences user equipment. K908 Kitchen equipment and crockery",
+    "leverandor": {
+     "orgnr": "914761026"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2026-01-30Z",
+    "antall_tilbud": 2,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-311570-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 2029135.0,
+    "antall_vinnere": 3,
+    "id": "ted-311570-2026-3",
+    "navn": "1105601 UiO Life Sciences user equipment. K908 Kitchen equipment and crockery",
+    "leverandor": {
+     "navn": "Culina Norge AS",
+     "land": null
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2026-01-30Z",
+    "antall_tilbud": 2,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-311570-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-311922-2026",
+    "navn": "Project 1105601 UiO Life Science user equipment K947.01 Particle size analysis",
+    "leverandor": {
+     "orgnr": "929578376"
+    },
+    "belop_nok": 1797125.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2026-01-29Z",
+    "antall_tilbud": 2,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-311922-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-333046-2026",
+    "navn": "1105601 UiO Life Sciences user equipment. K949.03 Weighing tables",
+    "leverandor": {
+     "orgnr": "912722570"
+    },
+    "belop_nok": 853275.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2026-01-16Z",
+    "antall_tilbud": 3,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-333046-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-334569-2026",
+    "navn": "1105601 UiO Life Sciences user equipment K930.26 Titration",
+    "leverandor": {
+     "orgnr": "880818392"
+    },
+    "belop_nok": 1437830.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2025-12-05Z",
+    "antall_tilbud": 3,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-334569-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 50324903.0,
+    "antall_vinnere": 3,
+    "id": "ted-350302-2026-1",
+    "navn": "1105601 UiO Life Sciences user equipment K901 Furniture and fixtures",
+    "leverandor": {
+     "orgnr": "912040216"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2025-06-13Z",
+    "antall_tilbud": 6,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-350302-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 50324903.0,
+    "antall_vinnere": 3,
+    "id": "ted-350302-2026-2",
+    "navn": "1105601 UiO Life Sciences user equipment K901 Furniture and fixtures",
+    "leverandor": {
+     "orgnr": "941920020"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2025-06-13Z",
+    "antall_tilbud": 6,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-350302-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 50324903.0,
+    "antall_vinnere": 3,
+    "id": "ted-350302-2026-3",
+    "navn": "1105601 UiO Life Sciences user equipment K901 Furniture and fixtures",
+    "leverandor": {
+     "navn": "Input interior Norway AS",
+     "land": null
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2025-06-13Z",
+    "antall_tilbud": 6,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-350302-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-353663-2026",
+    "navn": "1105601 UiO Life Science user equipment, K930.08 Vacuum pumps.",
+    "leverandor": {
+     "orgnr": "914553695"
+    },
+    "belop_nok": 3355000.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2025-11-26Z",
+    "antall_tilbud": 5,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-353663-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-365875-2026",
+    "navn": "1105601 UiO Life Science user equipment K930.31 Rotavapor",
+    "leverandor": {
+     "orgnr": "981059794"
+    },
+    "belop_nok": 166775.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2025-09-30Z",
+    "antall_tilbud": 4,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-365875-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 217617.0,
+    "antall_vinnere": 5,
+    "id": "ted-401268-2026-1",
+    "navn": "1105601 UiO Life Science user equipment K930.02.01 Photometer",
+    "leverandor": {
+     "orgnr": "929578376"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2025-09-25Z",
+    "antall_tilbud": 6,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-401268-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 217617.0,
+    "antall_vinnere": 5,
+    "id": "ted-401268-2026-2",
+    "navn": "1105601 UiO Life Science user equipment K930.02.01 Photometer",
+    "leverandor": {
+     "orgnr": "860964732"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2025-09-25Z",
+    "antall_tilbud": 6,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-401268-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 217617.0,
+    "antall_vinnere": 5,
+    "id": "ted-401268-2026-3",
+    "navn": "1105601 UiO Life Science user equipment K930.02.01 Photometer",
+    "leverandor": {
+     "orgnr": "981059794"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2025-09-25Z",
+    "antall_tilbud": 6,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-401268-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 217617.0,
+    "antall_vinnere": 5,
+    "id": "ted-401268-2026-4",
+    "navn": "1105601 UiO Life Science user equipment K930.02.01 Photometer",
+    "leverandor": {
+     "orgnr": "926087398"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2025-09-25Z",
+    "antall_tilbud": 6,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-401268-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 217617.0,
+    "antall_vinnere": 5,
+    "id": "ted-401268-2026-5",
+    "navn": "1105601 UiO Life Science user equipment K930.02.01 Photometer",
+    "leverandor": {
+     "navn": "SHIMADZU NORWAY NUF",
+     "land": null
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2025-09-25Z",
+    "antall_tilbud": 6,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-401268-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-402374-2026",
+    "navn": "1105601 UiO Life Science user equipment K930.30 Automatic colonisers",
+    "leverandor": {
+     "orgnr": "923685561"
+    },
+    "belop_nok": 230225.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2025-10-30Z",
+    "antall_tilbud": 5,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-402374-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-413560-2026",
+    "navn": "1105601 UiO Life Sciences user equipment. K938 Radioactivity Analysis",
+    "leverandor": {
+     "orgnr": "965612246"
+    },
+    "belop_nok": 2802320.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2026-06-05Z",
+    "antall_tilbud": 1,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-413560-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-414904-2026",
+    "navn": "1105601 UiO Life Sciences user equipment K930.09 Automated workstation",
+    "leverandor": {
+     "orgnr": "914553695"
+    },
+    "belop_nok": 6033374.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2025-10-30Z",
+    "antall_tilbud": 2,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-414904-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 13040771.0,
+    "antall_vinnere": 2,
+    "id": "ted-414940-2026-1",
+    "navn": "1105601 UiO Life Science User Equipment K934.01 Scanning Electroscope",
+    "leverandor": {
+     "navn": "JEOL (Nordic) AB",
+     "land": "SWE"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2025-11-25Z",
+    "antall_tilbud": 3,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-414940-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 13040771.0,
+    "antall_vinnere": 2,
+    "id": "ted-414940-2026-2",
+    "navn": "1105601 UiO Life Science User Equipment K934.01 Scanning Electroscope",
+    "leverandor": {
+     "navn": "FEI Europe B.V.",
+     "land": "NLD"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2025-11-25Z",
+    "antall_tilbud": 3,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-414940-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-416576-2026",
+    "navn": "1105601 UiO Life Sciences user equipment K944.01 Thermogravimetry",
+    "leverandor": {
+     "navn": "NETZSCH-Gerätebau GmbH Tyskland filial",
+     "land": "SWE"
+    },
+    "belop_nok": 1917219.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2025-08-11Z",
+    "antall_tilbud": 1,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-416576-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-417258-2026",
+    "navn": "1105601 UiO Life Science User Equipment K934.02 Transmission Electroscope",
+    "leverandor": {
+     "navn": "JEOL (Nordic) AB",
+     "land": "SWE"
+    },
+    "belop_nok": 15112000.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2025-09-18Z",
+    "antall_tilbud": 3,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-417258-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 43184901.0,
+    "antall_vinnere": 6,
+    "id": "ted-419726-2026-1",
+    "navn": "1105601 UiO Life Science user equipment K935 Optical microscopy",
+    "leverandor": {
+     "orgnr": "965612246"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2025-12-09Z",
+    "antall_tilbud": 11,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-419726-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 43184901.0,
+    "antall_vinnere": 6,
+    "id": "ted-419726-2026-2",
+    "navn": "1105601 UiO Life Science user equipment K935 Optical microscopy",
+    "leverandor": {
+     "orgnr": "938998582"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2025-12-09Z",
+    "antall_tilbud": 11,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-419726-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 43184901.0,
+    "antall_vinnere": 6,
+    "id": "ted-419726-2026-3",
+    "navn": "1105601 UiO Life Science user equipment K935 Optical microscopy",
+    "leverandor": {
+     "orgnr": "941218555"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2025-12-09Z",
+    "antall_tilbud": 11,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-419726-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 43184901.0,
+    "antall_vinnere": 6,
+    "id": "ted-419726-2026-4",
+    "navn": "1105601 UiO Life Science user equipment K935 Optical microscopy",
+    "leverandor": {
+     "navn": "Revvity Norge AS",
+     "land": "SWE"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2025-12-09Z",
+    "antall_tilbud": 11,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-419726-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 43184901.0,
+    "antall_vinnere": 6,
+    "id": "ted-419726-2026-5",
+    "navn": "1105601 UiO Life Science user equipment K935 Optical microscopy",
+    "leverandor": {
+     "navn": "Luxendo GmbH c/o Bruker Nordic AB",
+     "land": "DEU"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2025-12-09Z",
+    "antall_tilbud": 11,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-419726-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 43184901.0,
+    "antall_vinnere": 6,
+    "id": "ted-419726-2026-6",
+    "navn": "1105601 UiO Life Science user equipment K935 Optical microscopy",
+    "leverandor": {
+     "navn": "Park System Europe GMBH",
+     "land": null
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2025-12-09Z",
+    "antall_tilbud": 11,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-419726-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-420125-2026",
+    "navn": "1105601 UiO Life Sciences user equipment. K935 Optical microscopy, contract A",
+    "leverandor": {
+     "orgnr": "967289965"
+    },
+    "belop_nok": 4561385.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2025-11-28Z",
+    "antall_tilbud": 4,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-420125-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-542991-2026",
+    "navn": "1105601 UiO Life Sciences user equipment. K932.02 Small angle x-ray spreading instrument",
+    "leverandor": {
+     "orgnr": "981059794"
+    },
+    "belop_nok": 9950000.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2026-06-12Z",
+    "antall_tilbud": 3,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-542991-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-543438-2026",
+    "navn": "1105601 UiO Life Sciences user equipment. K930.01.02 Conventional flow cytometer",
+    "leverandor": {
+     "orgnr": "981059794"
+    },
+    "belop_nok": 1949000.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2026-07-01Z",
+    "antall_tilbud": 2,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-543438-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-543447-2026",
+    "navn": "1105601 UiO Life Sciences user equipment. K951.02 Heat exchangers",
+    "leverandor": {
+     "orgnr": "914553695"
+    },
+    "belop_nok": 3893180.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2026-07-02Z",
+    "antall_tilbud": 1,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-543447-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-544029-2026",
+    "navn": "1105601 UiO Life Sciences user equipment. K930.15.03.02 High Content Imager",
+    "leverandor": {
+     "orgnr": "953968886"
+    },
+    "belop_nok": 222325.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2026-07-01Z",
+    "antall_tilbud": 4,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-544029-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 4306357.0,
+    "antall_vinnere": 3,
+    "id": "ted-544080-2026-1",
+    "navn": "1105601 UiO Life Sciences user equipment K930.03 Centrifuges",
+    "leverandor": {
+     "orgnr": "929578376"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2025-10-07Z",
+    "antall_tilbud": 6,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-544080-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 4306357.0,
+    "antall_vinnere": 3,
+    "id": "ted-544080-2026-2",
+    "navn": "1105601 UiO Life Sciences user equipment K930.03 Centrifuges",
+    "leverandor": {
+     "orgnr": "860964732"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2025-10-07Z",
+    "antall_tilbud": 6,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-544080-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 4306357.0,
+    "antall_vinnere": 3,
+    "id": "ted-544080-2026-3",
+    "navn": "1105601 UiO Life Sciences user equipment K930.03 Centrifuges",
+    "leverandor": {
+     "orgnr": "955671678"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2025-10-07Z",
+    "antall_tilbud": 6,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-544080-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 5016140.0,
+    "antall_vinnere": 2,
+    "id": "ted-544522-2026-1",
+    "navn": "1105601 UiO Life Science user equipment K922 Refrigeration and freezers: Ultra and cross-freezers",
+    "leverandor": {
+     "orgnr": "929578376"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2026-05-21Z",
+    "antall_tilbud": 4,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-544522-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 5016140.0,
+    "antall_vinnere": 2,
+    "id": "ted-544522-2026-2",
+    "navn": "1105601 UiO Life Science user equipment K922 Refrigeration and freezers: Ultra and cross-freezers",
+    "leverandor": {
+     "orgnr": "860964732"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2026-05-21Z",
+    "antall_tilbud": 4,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-544522-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-544769-2026",
+    "navn": "1105601 UiO Life Science user equipment K942 Polymer and surface chemistry",
+    "leverandor": {
+     "navn": "Cromocol Scandinavia AB",
+     "land": "SWE"
+    },
+    "belop_nok": 647299.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2025-12-02Z",
+    "antall_tilbud": 2,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-544769-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-545714-2026",
+    "navn": "1105601 UiO Life Science user equipment K941 gas generator",
+    "leverandor": {
+     "orgnr": "981059794"
+    },
+    "belop_nok": 1824000.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2025-10-09Z",
+    "antall_tilbud": 2,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-545714-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-548215-2026",
+    "navn": "1105601 UiO Life Science user equipment K909 Storage and workshop fixtures.",
+    "leverandor": {
+     "orgnr": "980183793"
+    },
+    "belop_nok": 2480821.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2025-05-13Z",
+    "antall_tilbud": 2,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-548215-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-548975-2026",
+    "navn": "1105601 UiO Life Science User Equipment Framework agreement K910 Signage and foliation.",
+    "leverandor": {
+     "orgnr": "984238096"
+    },
+    "belop_nok": 5517763.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2025-07-03Z",
+    "antall_tilbud": 5,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-548975-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-550198-2026",
+    "navn": "1105601 UiO Life Science user equipment K907 H2O2 disinfection equipment.",
+    "leverandor": {
+     "orgnr": "989730282"
+    },
+    "belop_nok": 599900.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2025-04-25Z",
+    "antall_tilbud": 5,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-550198-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-550499-2026",
+    "navn": "Project 1105601 UiO Life Science user equipment K912 Laboratory chairs",
+    "leverandor": {
+     "orgnr": "912533662"
+    },
+    "belop_nok": 5594690.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2025-08-22Z",
+    "antall_tilbud": 4,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-550499-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-551019-2026",
+    "navn": "1105601 UiO Life Science User Equipment K914.01 Glove boxes",
+    "leverandor": {
+     "orgnr": "955671678"
+    },
+    "belop_nok": 815407.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2025-04-16Z",
+    "antall_tilbud": 3,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-551019-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-551637-2026",
+    "navn": "1105601 UiO Life Sciences user equipment. K962 Assistance with disassembly and reassembly of laboratory equipment.",
+    "leverandor": {
+     "orgnr": "981059794"
+    },
+    "belop_nok": 240000.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2026-01-16Z",
+    "antall_tilbud": 1,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-551637-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 11403152.0,
+    "antall_vinnere": 2,
+    "id": "ted-554912-2026-1",
+    "navn": "1105601 UiO-OUS Life Science user equipment K914.02 Safety cabinet",
+    "leverandor": {
+     "navn": "Nordic Labtech AB",
+     "land": "SWE"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2024-03-04Z",
+    "antall_tilbud": 4,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-554912-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "delt_verdi_nok": 11403152.0,
+    "antall_vinnere": 2,
+    "id": "ted-554912-2026-2",
+    "navn": "1105601 UiO-OUS Life Science user equipment K914.02 Safety cabinet",
+    "leverandor": {
+     "navn": "Nordic Labtech AB",
+     "land": null
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2024-03-04Z",
+    "antall_tilbud": 4,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-554912-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-556167-2026",
+    "navn": "1105601 UiO Life Sciences user equipment K914.04 Sterile benches",
+    "leverandor": {
+     "navn": "Nordic Labtech AB",
+     "land": "SWE"
+    },
+    "belop_nok": 1294742.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2025-02-20Z",
+    "antall_tilbud": 4,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-556167-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-562049-2026",
+    "navn": "1105601 UiO Life Science user equipment K922.02 Freezer and fridge laboratory",
+    "leverandor": {
+     "orgnr": "988662690"
+    },
+    "belop_nok": 6398233.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2025-04-11Z",
+    "antall_tilbud": 2,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-562049-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-562578-2026",
+    "navn": "1105601 UiO-OUS Life Science user equipment K921.02 Autoclaves UiO",
+    "leverandor": {
+     "orgnr": "936711707"
+    },
+    "belop_nok": 2414500.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2024-03-20Z",
+    "antall_tilbud": 4,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-562578-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-633090-2026",
+    "navn": "1105601 UiO Life Sciences user equipment. K930.09.02 Pipetting robot",
+    "leverandor": {
+     "orgnr": "914553695"
+    },
+    "belop_nok": 2266320.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2026-08-07Z",
+    "antall_tilbud": 2,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-633090-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-633501-2026",
+    "navn": "1105601 UiO Life Science user equipment K930.01 Spectral flowytometer",
+    "leverandor": {
+     "navn": "Cytek Biosciences",
+     "land": "NLD"
+    },
+    "belop_nok": 725674.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2026-03-26Z",
+    "antall_tilbud": 2,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-633501-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "verdi_annen_valuta": 498778.0,
+    "valuta": "EUR",
+    "id": "ted-635564-2026",
+    "navn": "1105601 UiO Life Science user equipment K930.06.01 Risteinkubators",
+    "leverandor": {
+     "orgnr": "929578376"
+    },
+    "belop_nok": null,
+    "belop_type": null,
+    "dato": "2026-04-02Z",
+    "antall_tilbud": 3,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-635564-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-733724-2026",
+    "navn": "1105601 UiO Life Sciences user equipment. K936.04.01 Automated pipetting and sorting system for zebrafish embryos, eggs and larvae",
+    "leverandor": {
+     "navn": "Life Science Methods BV",
+     "land": "NLD"
+    },
+    "belop_nok": 1525198.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2026-10-16Z",
+    "antall_tilbud": 1,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-733724-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-734862-2026",
+    "navn": "1105601 UiO Life Sciences user equipment. K930.17 Bio reactors for fermentation",
+    "leverandor": {
+     "orgnr": "923939512"
+    },
+    "belop_nok": 9908650.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2026-10-01Z",
+    "antall_tilbud": 3,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-734862-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   }
+  ],
   "signaler": [
    {
     "type": "prognose_over_styringsramme",
@@ -42,16 +1925,3632 @@
      "hso-t3-2025"
     ],
     "sikkerhet": "verifisert"
+   },
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-695478-2024",
+    "tekst": "«1105601 UiO-OUS Life Science user equipment K921.01 Laboratory washing machines.» fikk 2 tilbud.",
+    "kilder": [
+     "ted-695478-2024"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-730938-2024",
+    "tekst": "«1105601 UiO-OUS Life Science user equipment K920.02 Fish storage» fikk 1 tilbud.",
+    "kilder": [
+     "ted-730938-2024"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-104847-2025",
+    "tekst": "«Project 1105601 UiO Life Sciences user equipment K930.06.04 Climate cabinets» fikk 2 tilbud.",
+    "kilder": [
+     "ted-104847-2025"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-296779-2026",
+    "tekst": "«1105601 UiO Life Sciences user equipment. K949.04 Noise reducing cabinets» fikk 1 tilbud.",
+    "kilder": [
+     "ted-296779-2026"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-297949-2026",
+    "tekst": "«1105601 UiO Life Sciences user equipment. K930.16 Anaerobic work station» fikk 1 tilbud.",
+    "kilder": [
+     "ted-297949-2026"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-301366-2026",
+    "tekst": "«1105601 UiO Life Sciences user equipment. K930.25 Freezer dryers» fikk 1 tilbud.",
+    "kilder": [
+     "ted-301366-2026"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-302911-2026",
+    "tekst": "«1105601 UiO Life Sciences user equipment. K930.04 Scales» fikk 2 tilbud.",
+    "kilder": [
+     "ted-302911-2026"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-303857-2026-1",
+    "tekst": "«1105601 UiO Life Sciences user equipment. K932 X-ray differentiation» fikk 2 tilbud.",
+    "kilder": [
+     "ted-303857-2026"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-303857-2026-2",
+    "tekst": "«1105601 UiO Life Sciences user equipment. K932 X-ray differentiation» fikk 2 tilbud.",
+    "kilder": [
+     "ted-303857-2026"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-304044-2026",
+    "tekst": "«1105601 UiO Life Sciences user equipment. K942.02 Quartz crystal microweight (QCM)» fikk 2 tilbud.",
+    "kilder": [
+     "ted-304044-2026"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-309522-2026",
+    "tekst": "«1105601 UiO Life Science user equipment K930.02.02 Interferometers» fikk 2 tilbud.",
+    "kilder": [
+     "ted-309522-2026"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-310385-2026",
+    "tekst": "«1105601 UiO Life Science user equipment, K951 Heat exchangers» fikk 1 tilbud.",
+    "kilder": [
+     "ted-310385-2026"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-311545-2026",
+    "tekst": "«1105601 UiO Life Science User Equipment, K930.21 SPR (Surface Plasmon Resonance)» fikk 2 tilbud.",
+    "kilder": [
+     "ted-311545-2026"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-311570-2026-1",
+    "tekst": "«1105601 UiO Life Sciences user equipment. K908 Kitchen equipment and crockery» fikk 2 tilbud.",
+    "kilder": [
+     "ted-311570-2026"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-311570-2026-2",
+    "tekst": "«1105601 UiO Life Sciences user equipment. K908 Kitchen equipment and crockery» fikk 2 tilbud.",
+    "kilder": [
+     "ted-311570-2026"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-311570-2026-3",
+    "tekst": "«1105601 UiO Life Sciences user equipment. K908 Kitchen equipment and crockery» fikk 2 tilbud.",
+    "kilder": [
+     "ted-311570-2026"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-311922-2026",
+    "tekst": "«Project 1105601 UiO Life Science user equipment K947.01 Particle size analysis» fikk 2 tilbud.",
+    "kilder": [
+     "ted-311922-2026"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-413560-2026",
+    "tekst": "«1105601 UiO Life Sciences user equipment. K938 Radioactivity Analysis» fikk 1 tilbud.",
+    "kilder": [
+     "ted-413560-2026"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-414904-2026",
+    "tekst": "«1105601 UiO Life Sciences user equipment K930.09 Automated workstation» fikk 2 tilbud.",
+    "kilder": [
+     "ted-414904-2026"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-416576-2026",
+    "tekst": "«1105601 UiO Life Sciences user equipment K944.01 Thermogravimetry» fikk 1 tilbud.",
+    "kilder": [
+     "ted-416576-2026"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-543438-2026",
+    "tekst": "«1105601 UiO Life Sciences user equipment. K930.01.02 Conventional flow cytometer» fikk 2 tilbud.",
+    "kilder": [
+     "ted-543438-2026"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-543447-2026",
+    "tekst": "«1105601 UiO Life Sciences user equipment. K951.02 Heat exchangers» fikk 1 tilbud.",
+    "kilder": [
+     "ted-543447-2026"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-544769-2026",
+    "tekst": "«1105601 UiO Life Science user equipment K942 Polymer and surface chemistry» fikk 2 tilbud.",
+    "kilder": [
+     "ted-544769-2026"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-545714-2026",
+    "tekst": "«1105601 UiO Life Science user equipment K941 gas generator» fikk 2 tilbud.",
+    "kilder": [
+     "ted-545714-2026"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-548215-2026",
+    "tekst": "«1105601 UiO Life Science user equipment K909 Storage and workshop fixtures.» fikk 2 tilbud.",
+    "kilder": [
+     "ted-548215-2026"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-551637-2026",
+    "tekst": "«1105601 UiO Life Sciences user equipment. K962 Assistance with disassembly and reassembly of laboratory equipment.» fikk 1 tilbud.",
+    "kilder": [
+     "ted-551637-2026"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-562049-2026",
+    "tekst": "«1105601 UiO Life Science user equipment K922.02 Freezer and fridge laboratory» fikk 2 tilbud.",
+    "kilder": [
+     "ted-562049-2026"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-633090-2026",
+    "tekst": "«1105601 UiO Life Sciences user equipment. K930.09.02 Pipetting robot» fikk 2 tilbud.",
+    "kilder": [
+     "ted-633090-2026"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-633501-2026",
+    "tekst": "«1105601 UiO Life Science user equipment K930.01 Spectral flowytometer» fikk 2 tilbud.",
+    "kilder": [
+     "ted-633501-2026"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-733724-2026",
+    "tekst": "«1105601 UiO Life Sciences user equipment. K936.04.01 Automated pipetting and sorting system for zebrafish embryos, eggs and larvae» fikk 1 tilbud.",
+    "kilder": [
+     "ted-733724-2026"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
    }
   ],
-  "status_innhenting": "rammer og revisjonsfunn lagt inn for hånd; kontrakter hentes av innhenteren"
+  "status_innhenting": "rammer og revisjonsfunn lagt inn for hånd; kontrakter hentes av innhenteren",
+  "byggherre": {
+   "orgnr": "971278374",
+   "kilde": "brreg"
+  },
+  "kunngjoringer_uten_detaljer": [
+   {
+    "kunngjoring": "719779-2024",
+    "type": "can-standard",
+    "dato": "2024-11-26",
+    "prosedyre": "open",
+    "url": "https://ted.europa.eu/en/notice/719779-2024/pdf"
+   },
+   {
+    "kunngjoring": "786357-2024",
+    "type": "can-standard",
+    "dato": "2024-12-20",
+    "prosedyre": "open",
+    "url": "https://ted.europa.eu/en/notice/786357-2024/pdf"
+   },
+   {
+    "kunngjoring": "27646-2025",
+    "type": "can-standard",
+    "dato": "2025-01-15",
+    "prosedyre": "open",
+    "url": "https://ted.europa.eu/en/notice/27646-2025/pdf"
+   },
+   {
+    "kunngjoring": "262620-2025",
+    "type": "veat",
+    "dato": "2025-04-23",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/262620-2025/pdf"
+   },
+   {
+    "kunngjoring": "376830-2025",
+    "type": "veat",
+    "dato": "2025-06-11",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/376830-2025/pdf"
+   },
+   {
+    "kunngjoring": "455972-2025",
+    "type": "can-standard",
+    "dato": "2025-07-14",
+    "prosedyre": "open",
+    "url": "https://ted.europa.eu/en/notice/455972-2025/pdf"
+   },
+   {
+    "kunngjoring": "520849-2025",
+    "type": "can-standard",
+    "dato": "2025-08-08",
+    "prosedyre": "open",
+    "url": "https://ted.europa.eu/en/notice/520849-2025/pdf"
+   },
+   {
+    "kunngjoring": "539111-2025",
+    "type": "can-standard",
+    "dato": "2025-08-19",
+    "prosedyre": "open",
+    "url": "https://ted.europa.eu/en/notice/539111-2025/pdf"
+   },
+   {
+    "kunngjoring": "579757-2025",
+    "type": "veat",
+    "dato": "2025-09-05",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/579757-2025/pdf"
+   },
+   {
+    "kunngjoring": "654384-2025",
+    "type": "veat",
+    "dato": "2025-10-07",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/654384-2025/pdf"
+   },
+   {
+    "kunngjoring": "743587-2025",
+    "type": "veat",
+    "dato": "2025-11-10",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/743587-2025/pdf"
+   },
+   {
+    "kunngjoring": "823085-2025",
+    "type": "veat",
+    "dato": "2025-12-11",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/823085-2025/pdf"
+   },
+   {
+    "kunngjoring": "823525-2025",
+    "type": "veat",
+    "dato": "2025-12-11",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/823525-2025/pdf"
+   },
+   {
+    "kunngjoring": "9394-2026",
+    "type": "can-standard",
+    "dato": "2026-01-08",
+    "prosedyre": "open",
+    "url": "https://ted.europa.eu/en/notice/9394-2026/pdf"
+   },
+   {
+    "kunngjoring": "96569-2026",
+    "type": "veat",
+    "dato": "2026-02-10",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/96569-2026/pdf"
+   },
+   {
+    "kunngjoring": "105187-2026",
+    "type": "veat",
+    "dato": "2026-02-13",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/105187-2026/pdf"
+   },
+   {
+    "kunngjoring": "116262-2026",
+    "type": "veat",
+    "dato": "2026-02-18",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/116262-2026/pdf"
+   },
+   {
+    "kunngjoring": "149697-2026",
+    "type": "veat",
+    "dato": "2026-03-04",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/149697-2026/pdf"
+   },
+   {
+    "kunngjoring": "155614-2026",
+    "type": "veat",
+    "dato": "2026-03-05",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/155614-2026/pdf"
+   },
+   {
+    "kunngjoring": "183105-2026",
+    "type": "veat",
+    "dato": "2026-03-17",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/183105-2026/pdf"
+   },
+   {
+    "kunngjoring": "257282-2026",
+    "type": "veat",
+    "dato": "2026-04-15",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/257282-2026/pdf"
+   },
+   {
+    "kunngjoring": "291875-2026",
+    "type": "veat",
+    "dato": "2026-04-28",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/291875-2026/pdf"
+   },
+   {
+    "kunngjoring": "389499-2026",
+    "type": "veat",
+    "dato": "2026-06-08",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/389499-2026/pdf"
+   },
+   {
+    "kunngjoring": "395694-2026",
+    "type": "can-standard",
+    "dato": "2026-06-10",
+    "prosedyre": "open",
+    "url": "https://ted.europa.eu/en/notice/395694-2026/pdf"
+   },
+   {
+    "kunngjoring": "545647-2026",
+    "type": "can-standard",
+    "dato": "2026-08-06",
+    "prosedyre": "open",
+    "url": "https://ted.europa.eu/en/notice/545647-2026/pdf"
+   },
+   {
+    "kunngjoring": "546137-2026",
+    "type": "can-standard",
+    "dato": "2026-08-06",
+    "prosedyre": "open",
+    "url": "https://ted.europa.eu/en/notice/546137-2026/pdf"
+   },
+   {
+    "kunngjoring": "632892-2026",
+    "type": "veat",
+    "dato": "2026-09-15",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/632892-2026/pdf"
+   },
+   {
+    "kunngjoring": "706635-2026",
+    "type": "veat",
+    "dato": "2026-10-13",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/706635-2026/pdf"
+   }
+  ],
+  "sist_innhentet": "2026-12-01"
  },
- "aktorer": {},
- "roller": [],
+ "aktorer": {
+  "971278374": {
+   "navn": "STATSBYGG",
+   "type": "ORGL",
+   "overordnet": "932384469",
+   "stiftet": null,
+   "kommune": "OSLO",
+   "naering": "Kombinerte tjenester tilknyttet eiendomsdrift",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "883889762": {
+   "navn": "AFRY NORWAY ADVISORY AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2001-09-18",
+   "kommune": "OSLO",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "820867432": {
+   "navn": "STEELCO NORGE NUF",
+   "type": "NUF",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": null,
+   "naering": null,
+   "konkurs": null,
+   "under_avvikling": null,
+   "kilde": "brreg"
+  },
+  "970972730": {
+   "navn": "THUNE PRODUKTER AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1994-05-10",
+   "kommune": "HAMAR",
+   "naering": "Engroshandel med apotekvarer og medisinske varer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "916404409": {
+   "navn": "SCANBUR AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1967-12-27",
+   "kommune": "NITTEDAL",
+   "naering": "Uspesifisert engroshandel",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "922567573": {
+   "navn": "MAGNA PROSJEKT AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2019-03-05",
+   "kommune": "OSLO",
+   "naering": "Annen teknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "929578376": {
+   "navn": "DIPL. ING. HOUM AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1980-12-18",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med maskiner og utstyr ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "928653382": {
+   "navn": "LABHUSET AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2022-01-01",
+   "kommune": "BÆRUM",
+   "naering": "Engroshandel med maskiner og utstyr ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "917807590": {
+   "navn": "METIER AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2016-09-15",
+   "kommune": "OSLO",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "981059794": {
+   "navn": "MATRIKS AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1999-09-06",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med maskiner og utstyr ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "919981210": {
+   "navn": "BIO-RAD NORWAY AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2017-11-20",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med apotekvarer og medisinske varer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "860964732": {
+   "navn": "VWR INTERNATIONAL AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1991-03-08",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med apotekvarer og medisinske varer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "829220032": {
+   "navn": "TEKNOLAB AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1980-02-25",
+   "kommune": "NORDRE FOLLO",
+   "naering": "Engroshandel med apotekvarer og medisinske varer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "914553695": {
+   "navn": "NERLIENS MESZANSKY AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1917-03-01",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med apotekvarer og medisinske varer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "963538952": {
+   "navn": "TRIOLAB AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1992-01-02",
+   "kommune": "LILLESTRØM",
+   "naering": "Engroshandel med apotekvarer og medisinske varer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "958931344": {
+   "navn": "BUSCH VACUUM SOLUTIONS NORWAY AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1990-08-17",
+   "kommune": "FROGN",
+   "naering": "Engroshandel med maskiner og utstyr ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "913698967": {
+   "navn": "PHOENIX TRADING AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1976-12-31",
+   "kommune": "STAVANGER",
+   "naering": "Engroshandel med maskiner og utstyr ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "959569452": {
+   "navn": "ACT LOGIMARK AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1990-12-11",
+   "kommune": "NANNESTAD",
+   "naering": "Engroshandel med maskiner og utstyr ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "175523793": {
+   "navn": "Matriks AS",
+   "kilde": "ted-303857-2026"
+  },
+  "968146092": {
+   "navn": "CYTIVA EUROPE GMBH NUF",
+   "type": "NUF",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": "RINGERIKE",
+   "naering": "Uspesifisert engroshandel",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "986330615": {
+   "navn": "CULINA NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2003-09-02",
+   "kommune": "BÆRUM",
+   "naering": "Engroshandel med kjøkkenutstyr av porselen, glass og steintøy og rengjøringsmidler",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "914761026": {
+   "navn": "NORRØNA STORKJØKKEN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1976-04-28",
+   "kommune": "STAVANGER",
+   "naering": "Engroshandel med maskiner og utstyr ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "912722570": {
+   "navn": "ICARE MEDICAL AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2013-11-08",
+   "kommune": "SKIEN",
+   "naering": "Engroshandel med apotekvarer og medisinske varer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "880818392": {
+   "navn": "METROHM NORDIC AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1999-04-23",
+   "kommune": "BÆRUM",
+   "naering": "Engroshandel med maskiner og utstyr ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "912040216": {
+   "navn": "SENAB EIKELAND OSLO AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2013-05-03",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med husholdnings-, kontor- og butikkmøbler, gulvtepper og belysningsutstyr",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "941920020": {
+   "navn": "INPUT INTERIOR NORWAY AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1986-10-13",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med husholdnings-, kontor- og butikkmøbler, gulvtepper og belysningsutstyr",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "926087398": {
+   "navn": "SHIMADZU NORWAY NUF",
+   "type": "NUF",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": "OSLO",
+   "naering": "Forskning og eksperimentell utvikling innenfor naturvitenskap og teknikk",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "923685561": {
+   "navn": "LABOLYTIC AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2019-10-03",
+   "kommune": "TRONDHEIM",
+   "naering": "Engroshandel med maskiner og utstyr ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "965612246": {
+   "navn": "REVVITY NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1992-10-30",
+   "kommune": "OSLO",
+   "naering": "Agenturhandel med maskiner, produksjonsutstyr, båter og luftfartøy",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "938998582": {
+   "navn": "ORTOMEDIC AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1986-04-10",
+   "kommune": "BÆRUM",
+   "naering": "Engroshandel med apotekvarer og medisinske varer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "941218555": {
+   "navn": "LIFE TECHNOLOGIES AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1986-02-06",
+   "kommune": "OSLO",
+   "naering": "Produksjon av andre kjemiske produkter ikke nevnt annet sted",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "967289965": {
+   "navn": "HOLGER HARTMANN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1993-08-09",
+   "kommune": "NORDRE FOLLO",
+   "naering": "Engroshandel med maskiner og utstyr ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "953968886": {
+   "navn": "INTER INSTRUMENT AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1987-08-20",
+   "kommune": "BÆRUM",
+   "naering": "Uspesifisert engroshandel",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "955671678": {
+   "navn": "NORSK LABEX AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1990-01-02",
+   "kommune": "BÆRUM",
+   "naering": "Engroshandel med apotekvarer og medisinske varer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "980183793": {
+   "navn": "TRALLEFABRIKKEN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1998-07-01",
+   "kommune": "ÅS",
+   "naering": "Engroshandel med jernvarer, rørleggerartikler og oppvarmingsutstyr",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "984238096": {
+   "navn": "SOLVANG´S DEKORBYRÅ AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2002-02-15",
+   "kommune": "OSLO",
+   "naering": "Reklamebyråvirksomhet",
+   "konkurs": true,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "989730282": {
+   "navn": "DECON-X INTERNATIONAL AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2006-03-24",
+   "kommune": "BÆRUM",
+   "naering": "Andre helsetjenester ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "912533662": {
+   "navn": "VERMUND LARSEN NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2013-09-20",
+   "kommune": "MOSS",
+   "naering": "Engroshandel med husholdnings-, kontor- og butikkmøbler, gulvtepper og belysningsutstyr",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "988662690": {
+   "navn": "BECKMAN SOLUTIONS AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2005-07-01",
+   "kommune": "ÅS",
+   "naering": "Engroshandel med maskiner og utstyr ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "936711707": {
+   "navn": "HECO LABORATORIEUTSTYR AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1985-02-15",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med apotekvarer og medisinske varer",
+   "konkurs": true,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "923939512": {
+   "navn": "SØREN BERNER AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2019-11-01",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med apotekvarer og medisinske varer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "roller": [
+  {
+   "enhet": "965612246",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Christopher James Hughes"
+   }
+  },
+  {
+   "enhet": "965612246",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "John Leo Healy"
+   }
+  },
+  {
+   "enhet": "965612246",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Christopher James Hughes"
+   }
+  },
+  {
+   "enhet": "965612246",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "935416779",
+    "navn": "CEDRA NORGE AS"
+   }
+  },
+  {
+   "enhet": "965612246",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "828044702",
+    "navn": "FORVIS MAZARS OUTSOURCING AS"
+   }
+  },
+  {
+   "enhet": "912040216",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Kathrin Bugge Opheim"
+   }
+  },
+  {
+   "enhet": "912040216",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Fredrik Hannestad"
+   }
+  },
+  {
+   "enhet": "912040216",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Ellen Kathrine Enga"
+   }
+  },
+  {
+   "enhet": "912040216",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "834836912",
+    "navn": "TELL NORGE AS"
+   }
+  },
+  {
+   "enhet": "967289965",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Petter Sævik"
+   }
+  },
+  {
+   "enhet": "967289965",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Henrik Gustav Perbeck"
+   }
+  },
+  {
+   "enhet": "967289965",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Christian Brikt Andersen"
+   }
+  },
+  {
+   "enhet": "967289965",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "993606650",
+    "navn": "BDO AS"
+   }
+  },
+  {
+   "enhet": "967289965",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "987260335",
+    "navn": "VIEW GROUP AS"
+   }
+  },
+  {
+   "enhet": "938998582",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Thormod Dønås"
+   }
+  },
+  {
+   "enhet": "938998582",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "John Giverholt"
+   }
+  },
+  {
+   "enhet": "938998582",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Thormod Dønås"
+   }
+  },
+  {
+   "enhet": "938998582",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Kjell Thygesen"
+   }
+  },
+  {
+   "enhet": "938998582",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Christian Bryn"
+   }
+  },
+  {
+   "enhet": "938998582",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Chirsti Erichsen Hurlen"
+   }
+  },
+  {
+   "enhet": "938998582",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Lise Merete Von Tangen-Jordan"
+   }
+  },
+  {
+   "enhet": "938998582",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Cecilie Steenhoff Lind"
+   }
+  },
+  {
+   "enhet": "938998582",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Georg Kervel"
+   }
+  },
+  {
+   "enhet": "938998582",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Kristine Riis"
+   }
+  },
+  {
+   "enhet": "938998582",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Grete Josefine Fivel"
+   }
+  },
+  {
+   "enhet": "938998582",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "935650798",
+    "navn": "BHL AS"
+   }
+  },
+  {
+   "enhet": "958931344",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Øyvind Hansen Billing"
+   }
+  },
+  {
+   "enhet": "958931344",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Sami Sinan Busch"
+   }
+  },
+  {
+   "enhet": "958931344",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Attila Kaya Busch"
+   }
+  },
+  {
+   "enhet": "958931344",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Jørgen Wittendorf Lorentsen"
+   }
+  },
+  {
+   "enhet": "958931344",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Øyvind Hansen Billing"
+   }
+  },
+  {
+   "enhet": "958931344",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "935174627",
+    "navn": "KPMG AS"
+   }
+  },
+  {
+   "enhet": "984238096",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Tommy Modøl"
+   }
+  },
+  {
+   "enhet": "984238096",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Tommy Modøl"
+   }
+  },
+  {
+   "enhet": "984238096",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "936032249",
+    "navn": "CEDRA NORGE MOMENTUM AS"
+   }
+  },
+  {
+   "enhet": "984238096",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "957170005",
+    "navn": "AMESTO ACCOUNTHOUSE AS"
+   }
+  },
+  {
+   "enhet": "980183793",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Øystein Haukelidsæter"
+   }
+  },
+  {
+   "enhet": "980183793",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Knut Erik Haukelidsæter"
+   }
+  },
+  {
+   "enhet": "980183793",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Øystein Haukelidsæter"
+   }
+  },
+  {
+   "enhet": "980183793",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Ingar Haukelidsæter"
+   }
+  },
+  {
+   "enhet": "980183793",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Terje Haukelidsæter"
+   }
+  },
+  {
+   "enhet": "980183793",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "987593636",
+    "navn": "REVISORKOLLEGIET AS"
+   }
+  },
+  {
+   "enhet": "980183793",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "922633452",
+    "navn": "AIDER AS"
+   }
+  },
+  {
+   "enhet": "916404409",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Anita Kristin Hagen"
+   }
+  },
+  {
+   "enhet": "916404409",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Henrik Møllgaard Bjerre"
+   }
+  },
+  {
+   "enhet": "916404409",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "972412112",
+    "navn": "SLM REVISJON AS"
+   }
+  },
+  {
+   "enhet": "916404409",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "967661643",
+    "navn": "SPAREBANK 1 FORRETNINGSPARTNER ØSTLANDET AS"
+   }
+  },
+  {
+   "enhet": "914761026",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Frederik Bøe"
+   }
+  },
+  {
+   "enhet": "914761026",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Frederik Bøe"
+   }
+  },
+  {
+   "enhet": "914761026",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Helge Fossmark"
+   }
+  },
+  {
+   "enhet": "914761026",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Stacey Alexandria Ogilvy Hoelsæther"
+   }
+  },
+  {
+   "enhet": "914761026",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Gunnar Lauritz Bøe"
+   }
+  },
+  {
+   "enhet": "914761026",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "987009713",
+    "navn": "PRICEWATERHOUSECOOPERS AS"
+   }
+  },
+  {
+   "enhet": "914761026",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "926956027",
+    "navn": "ADDVANT STAVANGER AS"
+   }
+  },
+  {
+   "enhet": "914553695",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Nina Nielsen Bjerke"
+   }
+  },
+  {
+   "enhet": "914553695",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Joacim Rød Christiansen"
+   }
+  },
+  {
+   "enhet": "914553695",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Morten Sandell"
+   }
+  },
+  {
+   "enhet": "914553695",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Ghazal Rahmani Monfared Fogeby"
+   }
+  },
+  {
+   "enhet": "914553695",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Christine Rindal Ibra"
+   }
+  },
+  {
+   "enhet": "914553695",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "980211282",
+    "navn": "DELOITTE AS"
+   }
+  },
+  {
+   "enhet": "914553695",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "967661643",
+    "navn": "SPAREBANK 1 FORRETNINGSPARTNER ØSTLANDET AS"
+   }
+  },
+  {
+   "enhet": "989730282",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Bjørn Philip Parrinder Platou"
+   }
+  },
+  {
+   "enhet": "989730282",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Hallvard Thonstad"
+   }
+  },
+  {
+   "enhet": "989730282",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Thor Bendik Weider"
+   }
+  },
+  {
+   "enhet": "989730282",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Bjørn Philip Parrinder Platou"
+   }
+  },
+  {
+   "enhet": "989730282",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Lars Tormodsgard"
+   }
+  },
+  {
+   "enhet": "989730282",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "823389272",
+    "navn": "MOORE AS"
+   }
+  },
+  {
+   "enhet": "989730282",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "919273615",
+    "navn": "HAGASETH CONSULT AS"
+   }
+  },
+  {
+   "enhet": "929578376",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Jan Schäffer"
+   }
+  },
+  {
+   "enhet": "929578376",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Philip Bailli Nergaard Mørch"
+   }
+  },
+  {
+   "enhet": "929578376",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Cato Mørch"
+   }
+  },
+  {
+   "enhet": "929578376",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Cathinka Yvonne Mørch-Raastad"
+   }
+  },
+  {
+   "enhet": "929578376",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "935650798",
+    "navn": "BHL AS"
+   }
+  },
+  {
+   "enhet": "941218555",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Anne Haugland"
+   }
+  },
+  {
+   "enhet": "941218555",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Petrus Thomas Adrianus Van Der Zande"
+   }
+  },
+  {
+   "enhet": "941218555",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Kari Hafskjær"
+   }
+  },
+  {
+   "enhet": "941218555",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Anne Haugland"
+   }
+  },
+  {
+   "enhet": "941218555",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Geir Hetland"
+   }
+  },
+  {
+   "enhet": "941218555",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Siobhan Lisa Anton Moroney"
+   }
+  },
+  {
+   "enhet": "941218555",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Thomas Nordbø Solvi"
+   }
+  },
+  {
+   "enhet": "941218555",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Ingrid Oddhild Finseth Manger"
+   }
+  },
+  {
+   "enhet": "941218555",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Lars Emil Andersen"
+   }
+  },
+  {
+   "enhet": "941218555",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Maren Teresa Johansen"
+   }
+  },
+  {
+   "enhet": "941218555",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "987009713",
+    "navn": "PRICEWATERHOUSECOOPERS AS"
+   }
+  },
+  {
+   "enhet": "941218555",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "983338917",
+    "navn": "AZETS INSIGHT AS"
+   }
+  },
+  {
+   "enhet": "941218555",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "989987429",
+    "navn": "TMF NORWAY AS"
+   }
+  },
+  {
+   "enhet": "968146092",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Carol Eve Beatrice Issalene"
+   }
+  },
+  {
+   "enhet": "968146092",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "976389387",
+    "navn": "ERNST & YOUNG AS"
+   }
+  },
+  {
+   "enhet": "968146092",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "962066321",
+    "navn": "PWC TAX SERVICES AS"
+   }
+  },
+  {
+   "enhet": "968146092",
+   "rolle": "Oppl om foretaket i hjemlandet",
+   "rollekode": "HFOR",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "868146362",
+    "navn": "CYTIVA EUROPE GMBH"
+   }
+  },
+  {
+   "enhet": "860964732",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Maria Berg Stenseth"
+   }
+  },
+  {
+   "enhet": "860964732",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Ian Soellaart"
+   }
+  },
+  {
+   "enhet": "860964732",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Anette Rokne"
+   }
+  },
+  {
+   "enhet": "860964732",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Maria Berg Stenseth"
+   }
+  },
+  {
+   "enhet": "860964732",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "980211282",
+    "navn": "DELOITTE AS"
+   }
+  },
+  {
+   "enhet": "860964732",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "957170005",
+    "navn": "AMESTO ACCOUNTHOUSE AS"
+   }
+  },
+  {
+   "enhet": "829220032",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Roger Trones"
+   }
+  },
+  {
+   "enhet": "829220032",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Jon Ola Frankplads"
+   }
+  },
+  {
+   "enhet": "829220032",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Roger Trones"
+   }
+  },
+  {
+   "enhet": "829220032",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Trond Løvli"
+   }
+  },
+  {
+   "enhet": "829220032",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "987562765",
+    "navn": "PEDERSEN & SKOGHOLT AS"
+   }
+  },
+  {
+   "enhet": "917807590",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Halvard Schie Kilde"
+   }
+  },
+  {
+   "enhet": "917807590",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Egil Olav Hogna"
+   }
+  },
+  {
+   "enhet": "917807590",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Espen Yoon Grubbmo"
+   }
+  },
+  {
+   "enhet": "917807590",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Aashild Baasen"
+   }
+  },
+  {
+   "enhet": "917807590",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Maria Erika Carlsten"
+   }
+  },
+  {
+   "enhet": "917807590",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Kathrine Duun Moen"
+   }
+  },
+  {
+   "enhet": "917807590",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Caroline Marie Sandberg Landmark"
+   }
+  },
+  {
+   "enhet": "917807590",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Anders Tellefsen"
+   }
+  },
+  {
+   "enhet": "917807590",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Petter Sverre Møller"
+   }
+  },
+  {
+   "enhet": "917807590",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Anna Birgitte Ørnehaug"
+   }
+  },
+  {
+   "enhet": "917807590",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "976389387",
+    "navn": "ERNST & YOUNG AS"
+   }
+  },
+  {
+   "enhet": "986330615",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Øystein Ulvund Eriksen"
+   }
+  },
+  {
+   "enhet": "986330615",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Niels-Ole Krøjer Svendsen"
+   }
+  },
+  {
+   "enhet": "986330615",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Øystein Ulvund Eriksen"
+   }
+  },
+  {
+   "enhet": "986330615",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "993606650",
+    "navn": "BDO AS"
+   }
+  },
+  {
+   "enhet": "912533662",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Jon Guren"
+   }
+  },
+  {
+   "enhet": "912533662",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Per Buus"
+   }
+  },
+  {
+   "enhet": "912533662",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Poul Erik Jensen"
+   }
+  },
+  {
+   "enhet": "912533662",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "993606650",
+    "navn": "BDO AS"
+   }
+  },
+  {
+   "enhet": "923939512",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Sten Johan Bivren"
+   }
+  },
+  {
+   "enhet": "923939512",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Nicolas Rolf Berner"
+   }
+  },
+  {
+   "enhet": "923939512",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Sten Johan Bivren"
+   }
+  },
+  {
+   "enhet": "923939512",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Anna Gabriella Älverstad"
+   }
+  },
+  {
+   "enhet": "923939512",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "976389387",
+    "navn": "ERNST & YOUNG AS"
+   }
+  },
+  {
+   "enhet": "923685561",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Einar Olav Nilsen"
+   }
+  },
+  {
+   "enhet": "923685561",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Einar Olav Nilsen"
+   }
+  },
+  {
+   "enhet": "923685561",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "938063109",
+    "navn": "REVISIONSBUREAUET AS"
+   }
+  },
+  {
+   "enhet": "923685561",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "921235380",
+    "navn": "KL ØKONOMI OG HR AS"
+   }
+  },
+  {
+   "enhet": "913698967",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Knut Wielechowski"
+   }
+  },
+  {
+   "enhet": "913698967",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Knut Wielechowski"
+   }
+  },
+  {
+   "enhet": "913698967",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Henrik Austevoll Wielechowski"
+   }
+  },
+  {
+   "enhet": "913698967",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Astrid Halina Thomseth Wielechowski"
+   }
+  },
+  {
+   "enhet": "913698967",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Julie Kyllingstad Wielechowski"
+   }
+  },
+  {
+   "enhet": "913698967",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Karina Maria Thomseth Wielechowski"
+   }
+  },
+  {
+   "enhet": "913698967",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "913094751",
+    "navn": "ABACUS REVISJON AS"
+   }
+  },
+  {
+   "enhet": "913698967",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "983338917",
+    "navn": "AZETS INSIGHT AS"
+   }
+  },
+  {
+   "enhet": "936711707",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Lars Magnus Mikkelsen"
+   }
+  },
+  {
+   "enhet": "936711707",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Christopher Hellebust"
+   }
+  },
+  {
+   "enhet": "936711707",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Siri Lilholt Hellebust"
+   }
+  },
+  {
+   "enhet": "936711707",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Solveig Lilholt"
+   }
+  },
+  {
+   "enhet": "936711707",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "993606650",
+    "navn": "BDO AS"
+   }
+  },
+  {
+   "enhet": "936711707",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "924505036",
+    "navn": "WEFILE AS"
+   }
+  },
+  {
+   "enhet": "959569452",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Morten Mathiesen"
+   }
+  },
+  {
+   "enhet": "959569452",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Bernardus Hendricus Johannes Dijk"
+   }
+  },
+  {
+   "enhet": "959569452",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "993606650",
+    "navn": "BDO AS"
+   }
+  },
+  {
+   "enhet": "926087398",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Lage Morten Thaning"
+   }
+  },
+  {
+   "enhet": "926087398",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "922829845",
+    "navn": "CROWE PARTNER REVISJON AS"
+   }
+  },
+  {
+   "enhet": "926087398",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "980289648",
+    "navn": "SPAREBANK 1 REGNSKAPSHUSET VALHALL AS"
+   }
+  },
+  {
+   "enhet": "926087398",
+   "rolle": "Oppl om foretaket i hjemlandet",
+   "rollekode": "HFOR",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "926439391",
+    "navn": "SHIMADZU EUROPA GMBH"
+   }
+  },
+  {
+   "enhet": "880818392",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Salla Emilia Paajanen"
+   }
+  },
+  {
+   "enhet": "880818392",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Salla Emilia Paajanen"
+   }
+  },
+  {
+   "enhet": "880818392",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Odd Arne Jonasmo"
+   }
+  },
+  {
+   "enhet": "880818392",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "936106439",
+    "navn": "VIDI REVISJON AS"
+   }
+  },
+  {
+   "enhet": "880818392",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "980995151",
+    "navn": "BDT VIKEN AS"
+   }
+  },
+  {
+   "enhet": "955671678",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Max Arvid Leif Pihlqvist"
+   }
+  },
+  {
+   "enhet": "955671678",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Max Arvid Leif Pihlqvist"
+   }
+  },
+  {
+   "enhet": "955671678",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Johan Erny Erlandsson"
+   }
+  },
+  {
+   "enhet": "955671678",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Madeleine Ulla Tove Lång"
+   }
+  },
+  {
+   "enhet": "955671678",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "979605994",
+    "navn": "FORVIS MAZARS AS"
+   }
+  },
+  {
+   "enhet": "955671678",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "996414353",
+    "navn": "PEDERSEN & SKOGHOLT REGNSKAP AS"
+   }
+  },
+  {
+   "enhet": "883889762",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Per Johan Åkerman"
+   }
+  },
+  {
+   "enhet": "883889762",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Richard John Beard"
+   }
+  },
+  {
+   "enhet": "883889762",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Nils Elon Hägg"
+   }
+  },
+  {
+   "enhet": "883889762",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Nicholas Aleksander Oksanen"
+   }
+  },
+  {
+   "enhet": "883889762",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Anne Elisabeth Kinnander"
+   }
+  },
+  {
+   "enhet": "883889762",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Cecilia Eva Maria Ekdahl Krohn"
+   }
+  },
+  {
+   "enhet": "883889762",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Ole Andreas Rasmussen"
+   }
+  },
+  {
+   "enhet": "883889762",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Vanja Almåsbro Formo"
+   }
+  },
+  {
+   "enhet": "883889762",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Odd Magne Toresen Altrichter"
+   }
+  },
+  {
+   "enhet": "883889762",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "980211282",
+    "navn": "DELOITTE AS"
+   }
+  },
+  {
+   "enhet": "922567573",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Marius Tunstad"
+   }
+  },
+  {
+   "enhet": "922567573",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Knut Hegge"
+   }
+  },
+  {
+   "enhet": "922567573",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Lars Pettersvold"
+   }
+  },
+  {
+   "enhet": "922567573",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Julie Kirkemo Forseth"
+   }
+  },
+  {
+   "enhet": "922567573",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "922829845",
+    "navn": "CROWE PARTNER REVISJON AS"
+   }
+  },
+  {
+   "enhet": "922567573",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "993800139",
+    "navn": "ECIT SERVICES AS"
+   }
+  },
+  {
+   "enhet": "988662690",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Tom Beckman"
+   }
+  },
+  {
+   "enhet": "988662690",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Tom Beckman"
+   }
+  },
+  {
+   "enhet": "988662690",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Hans Nobel Coucheron-Aamot"
+   }
+  },
+  {
+   "enhet": "988662690",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "943708428",
+    "navn": "REVISJON SØR AS"
+   }
+  },
+  {
+   "enhet": "963538952",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Gøran Lysø-Jakobsen"
+   }
+  },
+  {
+   "enhet": "963538952",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Kai Tapani Rantanen"
+   }
+  },
+  {
+   "enhet": "963538952",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Göran Fredrik Brandt"
+   }
+  },
+  {
+   "enhet": "963538952",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "834836912",
+    "navn": "TELL NORGE AS"
+   }
+  },
+  {
+   "enhet": "928653382",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Pascal Mørch"
+   }
+  },
+  {
+   "enhet": "928653382",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Frode Rangset"
+   }
+  },
+  {
+   "enhet": "928653382",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Pascal Mørch"
+   }
+  },
+  {
+   "enhet": "928653382",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "935650798",
+    "navn": "BHL AS"
+   }
+  },
+  {
+   "enhet": "928653382",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "922885435",
+    "navn": "RUBIX ØKONOMI AS"
+   }
+  },
+  {
+   "enhet": "919981210",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Olof Henrik Skoglund"
+   }
+  },
+  {
+   "enhet": "919981210",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Olof Henrik Skoglund"
+   }
+  },
+  {
+   "enhet": "919981210",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Jennifer Marie Tweet"
+   }
+  },
+  {
+   "enhet": "919981210",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "935174627",
+    "navn": "KPMG AS"
+   }
+  },
+  {
+   "enhet": "919981210",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "983338917",
+    "navn": "AZETS INSIGHT AS"
+   }
+  },
+  {
+   "enhet": "981059794",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Ørjan Espeseth"
+   }
+  },
+  {
+   "enhet": "981059794",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "John David Wennerström"
+   }
+  },
+  {
+   "enhet": "981059794",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Sølvi Holmefjord"
+   }
+  },
+  {
+   "enhet": "981059794",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Håkon Løvset Glad"
+   }
+  },
+  {
+   "enhet": "981059794",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Katarina Marie Alenäs"
+   }
+  },
+  {
+   "enhet": "981059794",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Petter Bentsen Lassen"
+   }
+  },
+  {
+   "enhet": "981059794",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "914658314",
+    "navn": "NITSCHKE AS"
+   }
+  },
+  {
+   "enhet": "981059794",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "987260335",
+    "navn": "VIEW GROUP AS"
+   }
+  },
+  {
+   "enhet": "953968886",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Anja Rose Strohmaier"
+   }
+  },
+  {
+   "enhet": "953968886",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Anja Rose Strohmaier"
+   }
+  },
+  {
+   "enhet": "953968886",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "972412112",
+    "navn": "SLM REVISJON AS"
+   }
+  },
+  {
+   "enhet": "953968886",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "993800139",
+    "navn": "ECIT SERVICES AS"
+   }
+  },
+  {
+   "enhet": "941920020",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Ulf Magnus Book"
+   }
+  },
+  {
+   "enhet": "941920020",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Terje Kristiansen"
+   }
+  },
+  {
+   "enhet": "941920020",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "918494138",
+    "navn": "MPR REVISJON AS"
+   }
+  },
+  {
+   "enhet": "912722570",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Jon Terje Heimdal"
+   }
+  },
+  {
+   "enhet": "912722570",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Asbjørn Joar Jacobsen"
+   }
+  },
+  {
+   "enhet": "912722570",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Marianne Heimdal"
+   }
+  },
+  {
+   "enhet": "912722570",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "888048472",
+    "navn": "SOLVANG REVISJON AS"
+   }
+  },
+  {
+   "enhet": "912722570",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "922633452",
+    "navn": "AIDER AS"
+   }
+  },
+  {
+   "enhet": "970972730",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Bjørg Hagen"
+   }
+  },
+  {
+   "enhet": "970972730",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Rune Evensen"
+   }
+  },
+  {
+   "enhet": "970972730",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Ragnar Evensen"
+   }
+  },
+  {
+   "enhet": "970972730",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "913801415",
+    "navn": "REVISJONSFORUM AS"
+   }
+  },
+  {
+   "enhet": "970972730",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "991606823",
+    "navn": "FRISIKT VEST AS"
+   }
+  }
+ ],
  "kilder": {
   "hso-t3-2025": {
    "tittel": "Helse Sør-Øst RHF styresak 025-2026: Tertialrapport T3 2025 for regionale byggeprosjekter (26.02.2026)",
    "url": "https://www.helse-sorost.no/499f30/siteassets/documents/styret/styremoter/2026/0305/025-2026-tertialrapport-t3-2025-for-regionale-byggeprosjekter.pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-261375-2024": {
+   "tittel": "TED 261375-2024: 2024/675 - Project 1004501 Life Science - Process controls count-down process line and train",
+   "url": "https://ted.europa.eu/en/notice/261375-2024/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-695478-2024": {
+   "tittel": "TED 695478-2024: 1105601 UiO-OUS Life Science user equipment K921.01 Laboratory washing machines.",
+   "url": "https://ted.europa.eu/en/notice/695478-2024/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-729400-2024": {
+   "tittel": "TED 729400-2024: 1105601 UiO-OUS Life Science user equipment K921.08 Autoclaves OUS and UiO",
+   "url": "https://ted.europa.eu/en/notice/729400-2024/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-730938-2024": {
+   "tittel": "TED 730938-2024: 1105601 UiO-OUS Life Science user equipment K920.02 Fish storage",
+   "url": "https://ted.europa.eu/en/notice/730938-2024/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-7011-2025": {
+   "tittel": "TED 7011-2025: 2024/4572 - Project 1004501 Life Sciences - SHA Coordinator for the Execution Phase (KU) - NEW ANNOUNCEMENT",
+   "url": "https://ted.europa.eu/en/notice/7011-2025/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-102324-2025": {
+   "tittel": "TED 102324-2025: 2024/5155 - 1004501 Project Life Science Consultancy services - H041 Progress Planner",
+   "url": "https://ted.europa.eu/en/notice/102324-2025/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-104847-2025": {
+   "tittel": "TED 104847-2025: Project 1105601 UiO Life Sciences user equipment K930.06.04 Climate cabinets",
+   "url": "https://ted.europa.eu/en/notice/104847-2025/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-105554-2025": {
+   "tittel": "TED 105554-2025: Project 1105601 UiO Life Sciences user equipment K930.06.03 Incubator cabinets",
+   "url": "https://ted.europa.eu/en/notice/105554-2025/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-111109-2025": {
+   "tittel": "TED 111109-2025: 1105601 UiO Life Sciences user equipment K930.06.02 CO2 incubators",
+   "url": "https://ted.europa.eu/en/notice/111109-2025/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-207599-2025": {
+   "tittel": "TED 207599-2025: 2024/5157 - Project 1004501 Life Sciences - H039 SHA Coordinator for the execution phase (KU).",
+   "url": "https://ted.europa.eu/en/notice/207599-2025/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-230462-2025": {
+   "tittel": "TED 230462-2025: 2025/646 - Project 1004501 Life Sciences H042 Progress Planner",
+   "url": "https://ted.europa.eu/en/notice/230462-2025/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-594820-2025": {
+   "tittel": "TED 594820-2025: Project 1105601 Life Sciences - Assistant Project Manager, User Equipment.",
+   "url": "https://ted.europa.eu/en/notice/594820-2025/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-296779-2026": {
+   "tittel": "TED 296779-2026: 1105601 UiO Life Sciences user equipment. K949.04 Noise reducing cabinets",
+   "url": "https://ted.europa.eu/en/notice/296779-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-296817-2026": {
+   "tittel": "TED 296817-2026: 1105601 UiO Life Sciences user equipment. K931.03 Various chromatography",
+   "url": "https://ted.europa.eu/en/notice/296817-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-297663-2026": {
+   "tittel": "TED 297663-2026: 1105601 UiO Life Sciences user equipment. K930.05.01 General laboratory instruments",
+   "url": "https://ted.europa.eu/en/notice/297663-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-297949-2026": {
+   "tittel": "TED 297949-2026: 1105601 UiO Life Sciences user equipment. K930.16 Anaerobic work station",
+   "url": "https://ted.europa.eu/en/notice/297949-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-298339-2026": {
+   "tittel": "TED 298339-2026: 1105601 UiO Life Sciences user equipment. K930.15 Plate readers and plate washers",
+   "url": "https://ted.europa.eu/en/notice/298339-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-301366-2026": {
+   "tittel": "TED 301366-2026: 1105601 UiO Life Sciences user equipment. K930.25 Freezer dryers",
+   "url": "https://ted.europa.eu/en/notice/301366-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-302047-2026": {
+   "tittel": "TED 302047-2026: 1105601 UiO Life Sciences user equipment. K931.02 Gas chromatography",
+   "url": "https://ted.europa.eu/en/notice/302047-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-302911-2026": {
+   "tittel": "TED 302911-2026: 1105601 UiO Life Sciences user equipment. K930.04 Scales",
+   "url": "https://ted.europa.eu/en/notice/302911-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-303857-2026": {
+   "tittel": "TED 303857-2026: 1105601 UiO Life Sciences user equipment. K932 X-ray differentiation",
+   "url": "https://ted.europa.eu/en/notice/303857-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-304044-2026": {
+   "tittel": "TED 304044-2026: 1105601 UiO Life Sciences user equipment. K942.02 Quartz crystal microweight (QCM)",
+   "url": "https://ted.europa.eu/en/notice/304044-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-304740-2026": {
+   "tittel": "TED 304740-2026: 1105601 UiO Life Sciences user equipment. K931.01 Fluid chromatography",
+   "url": "https://ted.europa.eu/en/notice/304740-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-309522-2026": {
+   "tittel": "TED 309522-2026: 1105601 UiO Life Science user equipment K930.02.02 Interferometers",
+   "url": "https://ted.europa.eu/en/notice/309522-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-310385-2026": {
+   "tittel": "TED 310385-2026: 1105601 UiO Life Science user equipment, K951 Heat exchangers",
+   "url": "https://ted.europa.eu/en/notice/310385-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-311545-2026": {
+   "tittel": "TED 311545-2026: 1105601 UiO Life Science User Equipment, K930.21 SPR (Surface Plasmon Resonance)",
+   "url": "https://ted.europa.eu/en/notice/311545-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-311570-2026": {
+   "tittel": "TED 311570-2026: 1105601 UiO Life Sciences user equipment. K908 Kitchen equipment and crockery",
+   "url": "https://ted.europa.eu/en/notice/311570-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-311922-2026": {
+   "tittel": "TED 311922-2026: Project 1105601 UiO Life Science user equipment K947.01 Particle size analysis",
+   "url": "https://ted.europa.eu/en/notice/311922-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-333046-2026": {
+   "tittel": "TED 333046-2026: 1105601 UiO Life Sciences user equipment. K949.03 Weighing tables",
+   "url": "https://ted.europa.eu/en/notice/333046-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-334569-2026": {
+   "tittel": "TED 334569-2026: 1105601 UiO Life Sciences user equipment K930.26 Titration",
+   "url": "https://ted.europa.eu/en/notice/334569-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-350302-2026": {
+   "tittel": "TED 350302-2026: 1105601 UiO Life Sciences user equipment K901 Furniture and fixtures",
+   "url": "https://ted.europa.eu/en/notice/350302-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-353663-2026": {
+   "tittel": "TED 353663-2026: 1105601 UiO Life Science user equipment, K930.08 Vacuum pumps.",
+   "url": "https://ted.europa.eu/en/notice/353663-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-365875-2026": {
+   "tittel": "TED 365875-2026: 1105601 UiO Life Science user equipment K930.31 Rotavapor",
+   "url": "https://ted.europa.eu/en/notice/365875-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-401268-2026": {
+   "tittel": "TED 401268-2026: 1105601 UiO Life Science user equipment K930.02.01 Photometer",
+   "url": "https://ted.europa.eu/en/notice/401268-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-402374-2026": {
+   "tittel": "TED 402374-2026: 1105601 UiO Life Science user equipment K930.30 Automatic colonisers",
+   "url": "https://ted.europa.eu/en/notice/402374-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-413560-2026": {
+   "tittel": "TED 413560-2026: 1105601 UiO Life Sciences user equipment. K938 Radioactivity Analysis",
+   "url": "https://ted.europa.eu/en/notice/413560-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-414904-2026": {
+   "tittel": "TED 414904-2026: 1105601 UiO Life Sciences user equipment K930.09 Automated workstation",
+   "url": "https://ted.europa.eu/en/notice/414904-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-414940-2026": {
+   "tittel": "TED 414940-2026: 1105601 UiO Life Science User Equipment K934.01 Scanning Electroscope",
+   "url": "https://ted.europa.eu/en/notice/414940-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-416576-2026": {
+   "tittel": "TED 416576-2026: 1105601 UiO Life Sciences user equipment K944.01 Thermogravimetry",
+   "url": "https://ted.europa.eu/en/notice/416576-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-417258-2026": {
+   "tittel": "TED 417258-2026: 1105601 UiO Life Science User Equipment K934.02 Transmission Electroscope",
+   "url": "https://ted.europa.eu/en/notice/417258-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-419726-2026": {
+   "tittel": "TED 419726-2026: 1105601 UiO Life Science user equipment K935 Optical microscopy",
+   "url": "https://ted.europa.eu/en/notice/419726-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-420125-2026": {
+   "tittel": "TED 420125-2026: 1105601 UiO Life Sciences user equipment. K935 Optical microscopy, contract A",
+   "url": "https://ted.europa.eu/en/notice/420125-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-542991-2026": {
+   "tittel": "TED 542991-2026: 1105601 UiO Life Sciences user equipment. K932.02 Small angle x-ray spreading instrument",
+   "url": "https://ted.europa.eu/en/notice/542991-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-543438-2026": {
+   "tittel": "TED 543438-2026: 1105601 UiO Life Sciences user equipment. K930.01.02 Conventional flow cytometer",
+   "url": "https://ted.europa.eu/en/notice/543438-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-543447-2026": {
+   "tittel": "TED 543447-2026: 1105601 UiO Life Sciences user equipment. K951.02 Heat exchangers",
+   "url": "https://ted.europa.eu/en/notice/543447-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-544029-2026": {
+   "tittel": "TED 544029-2026: 1105601 UiO Life Sciences user equipment. K930.15.03.02 High Content Imager",
+   "url": "https://ted.europa.eu/en/notice/544029-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-544080-2026": {
+   "tittel": "TED 544080-2026: 1105601 UiO Life Sciences user equipment K930.03 Centrifuges",
+   "url": "https://ted.europa.eu/en/notice/544080-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-544522-2026": {
+   "tittel": "TED 544522-2026: 1105601 UiO Life Science user equipment K922 Refrigeration and freezers: Ultra and cross-freezers",
+   "url": "https://ted.europa.eu/en/notice/544522-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-544769-2026": {
+   "tittel": "TED 544769-2026: 1105601 UiO Life Science user equipment K942 Polymer and surface chemistry",
+   "url": "https://ted.europa.eu/en/notice/544769-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-545714-2026": {
+   "tittel": "TED 545714-2026: 1105601 UiO Life Science user equipment K941 gas generator",
+   "url": "https://ted.europa.eu/en/notice/545714-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-548215-2026": {
+   "tittel": "TED 548215-2026: 1105601 UiO Life Science user equipment K909 Storage and workshop fixtures.",
+   "url": "https://ted.europa.eu/en/notice/548215-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-548975-2026": {
+   "tittel": "TED 548975-2026: 1105601 UiO Life Science User Equipment Framework agreement K910 Signage and foliation.",
+   "url": "https://ted.europa.eu/en/notice/548975-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-550198-2026": {
+   "tittel": "TED 550198-2026: 1105601 UiO Life Science user equipment K907 H2O2 disinfection equipment.",
+   "url": "https://ted.europa.eu/en/notice/550198-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-550499-2026": {
+   "tittel": "TED 550499-2026: Project 1105601 UiO Life Science user equipment K912 Laboratory chairs",
+   "url": "https://ted.europa.eu/en/notice/550499-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-551019-2026": {
+   "tittel": "TED 551019-2026: 1105601 UiO Life Science User Equipment K914.01 Glove boxes",
+   "url": "https://ted.europa.eu/en/notice/551019-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-551637-2026": {
+   "tittel": "TED 551637-2026: 1105601 UiO Life Sciences user equipment. K962 Assistance with disassembly and reassembly of laboratory equipment.",
+   "url": "https://ted.europa.eu/en/notice/551637-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-554912-2026": {
+   "tittel": "TED 554912-2026: 1105601 UiO-OUS Life Science user equipment K914.02 Safety cabinet",
+   "url": "https://ted.europa.eu/en/notice/554912-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-556167-2026": {
+   "tittel": "TED 556167-2026: 1105601 UiO Life Sciences user equipment K914.04 Sterile benches",
+   "url": "https://ted.europa.eu/en/notice/556167-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-562049-2026": {
+   "tittel": "TED 562049-2026: 1105601 UiO Life Science user equipment K922.02 Freezer and fridge laboratory",
+   "url": "https://ted.europa.eu/en/notice/562049-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-562578-2026": {
+   "tittel": "TED 562578-2026: 1105601 UiO-OUS Life Science user equipment K921.02 Autoclaves UiO",
+   "url": "https://ted.europa.eu/en/notice/562578-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-633090-2026": {
+   "tittel": "TED 633090-2026: 1105601 UiO Life Sciences user equipment. K930.09.02 Pipetting robot",
+   "url": "https://ted.europa.eu/en/notice/633090-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-633501-2026": {
+   "tittel": "TED 633501-2026: 1105601 UiO Life Science user equipment K930.01 Spectral flowytometer",
+   "url": "https://ted.europa.eu/en/notice/633501-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-635564-2026": {
+   "tittel": "TED 635564-2026: 1105601 UiO Life Science user equipment K930.06.01 Risteinkubators",
+   "url": "https://ted.europa.eu/en/notice/635564-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-733724-2026": {
+   "tittel": "TED 733724-2026: 1105601 UiO Life Sciences user equipment. K936.04.01 Automated pipetting and sorting system for zebrafish embryos, eggs and larvae",
+   "url": "https://ted.europa.eu/en/notice/733724-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-734862-2026": {
+   "tittel": "TED 734862-2026: 1105601 UiO Life Sciences user equipment. K930.17 Bio reactors for fermentation",
+   "url": "https://ted.europa.eu/en/notice/734862-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-sok": {
+   "tittel": "TED søk: buyer-name ~ (\"Statsbygg\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
    "hentet": "2026-12-01"
   }

@@ -10,11 +10,69 @@
   },
   "rammer": [],
   "finansiering": [],
-  "kontrakter": [],
+  "kontrakter": [
+   {
+    "id": "ted-304361-2024",
+    "navn": "E18 Vestkorridoren - E105 Gjønnes tunnel",
+    "leverandor": {
+     "navn": "OBRASCÓN HUARTE LAIN S.A",
+     "land": "ESP"
+    },
+    "belop_nok": 1744440959.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2024-05-23",
+    "antall_tilbud": 3,
+    "prosedyre": "neg-w-call",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-304361-2024",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   }
+  ],
   "signaler": [],
-  "status_innhenting": "skjelett: rammer og kontrakter ikke hentet ennå"
+  "status_innhenting": "skjelett: rammer og kontrakter ikke hentet ennå",
+  "byggherre": {
+   "orgnr": "971032081",
+   "kilde": "brreg"
+  },
+  "kunngjoringer_uten_detaljer": [],
+  "sist_innhentet": "2026-12-01"
  },
- "aktorer": {},
+ "aktorer": {
+  "971032081": {
+   "navn": "STATENS VEGVESEN",
+   "type": "ORGL",
+   "overordnet": "972417904",
+   "stiftet": null,
+   "kommune": "OSLO",
+   "naering": "Offentlig administrasjon tilknyttet næringsvirksomhet og arbeidsmarked",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
  "roller": [],
- "kilder": {}
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED søk: FT ~ (\"E18 Vestkorridoren\") AND buyer-country IN (NOR) AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101 | FT ~ (\"Ramstadsletta\") AND buyer-country IN (NOR) AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-304361-2024": {
+   "tittel": "TED 304361-2024: E18 Vestkorridoren - E105 Gjønnes tunnel",
+   "url": "https://ted.europa.eu/en/notice/304361-2024/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  }
+ }
 }
