@@ -33,6 +33,7 @@ def main():
     kons = defaultdict(lambda: defaultdict(float))
     typ = defaultdict(lambda: defaultdict(float))
     lonn = defaultdict(lambda: defaultdict(float))
+    andre = defaultdict(lambda: defaultdict(float))  # 675–679: kjøp av andre fremmede tjenester
     navn, finnes = {}, defaultdict(set)
     for å in ÅR:
         for r in les(f'dfo-artskonto-{å}.csv'):
@@ -42,6 +43,8 @@ def main():
             if a in KONS:
                 kons[o][å] += v
                 typ[KONS[a]][å] += v
+            elif a in ('675', '676', '677', '678', '679'):
+                andre[o][å] += v
             elif a[:2] in ('50', '51'):
                 lonn[o][å] += v
     alle = set.intersection(*finnes.values())
@@ -67,6 +70,9 @@ def main():
     opp = sorted(store, key=lambda r: -r['endring_faste_kr'])[:8]
     ned = sorted(store, key=lambda r: r['endring_faste_kr'])[:5]
     topp = opp[0]
+    andre_tot = {å: sum(andre[o][å] for o in andre) for å in ÅR}
+    andre_real = andre_tot[ÅR[-1]] / (andre_tot[ÅR[0]] * fast[ÅR[0]]) - 1
+    andre_drivere = sorted(andre, key=lambda o: (-(andre[o][ÅR[-1]] - andre[o][ÅR[0]] * fast[ÅR[0]]), o))[:3]
     ikt_andel = typ['ikt'][ÅR[-1]] / tot[ÅR[-1]]
     tab = lambda r: {'Virksomhet': r['virksomhet'], '2021': nok(r['konsulent_2021_kr']), '2025': nok(r['konsulent_2025_kr']),
                      'Endring i faste kroner': prosent(r['realvekst_pst'] / 100), 'Konsulenter i % av lønn, 2025': prosent((r['konsulent_andel_av_lonn_2025_pst'] or 0) / 100)}
@@ -92,14 +98,18 @@ def main():
         'tabell_under': [tab(r) for r in ned], 'tabell_under_tittel': 'Største nedgang i faste kroner',
         'serie': {'aar': ÅR, 'konsulenter_kr': [round(tot[å]) for å in ÅR],
                   'konsulenter_faste_2025_kr': [round(tot[å] * fast[å]) for å in ÅR],
-                  'per_type_kr': {t: [round(typ[t][å]) for å in ÅR] for t in KONS.values()}},
+                  'per_type_kr': {t: [round(typ[t][å]) for å in ÅR] for t in KONS.values()},
+                  'andre_fremmede_tjenester_kr': [round(andre_tot[å]) for å in ÅR]},
         'kilder': dfo_kilder(('raadata',)) + [{'tittel': 'SSB tabell 03014: Konsumprisindeks, årsgjennomsnitt',
                                                 'url': 'https://www.ssb.no/statbank/table/03014', 'lisens': 'CC BY 4.0'}],
         'forbehold': [
             "Bare virksomheter som fører regnskap direkte mot bevilgningen (bruttobudsjetterte) er med. Universiteter, "
             "høyskoler og andre nettobudsjetterte virksomheter, helseforetak og statlige selskaper er ikke med.",
             "Hvordan kjøp føres (konsulent eller annen fremmed tjeneste, art 675–679) varierer mellom virksomheter. Kjøp av "
-            "andre fremmede tjenester økte mye mer i perioden, men inneholder også mye som ikke er rådgivning.",
+            f"andre fremmede tjenester økte fra {nok(andre_tot[ÅR[0]])} i 2021 til {nok(andre_tot[ÅR[-1]])} i 2025 "
+            f"({prosent(andre_real)} i faste kroner). Mest økte {', '.join(navn[o] for o in andre_drivere[:-1])} og "
+            f"{navn[andre_drivere[-1]]}. Dette er i hovedsak tjenester kjøpt inn til selve driften, ikke rådgivning, men det viser "
+            "at fallet i konsulentkjøp ikke betyr at staten kjøper mindre tjenester utenfra.",
             "Omorganiseringer flytter tall mellom virksomheter, for eksempel da Direktoratet for e-helse ble lagt inn i Helsedirektoratet i 2024.",
         ],
         'legitime_forklaringer': [

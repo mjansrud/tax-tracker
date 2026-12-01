@@ -563,7 +563,7 @@ Statlige virksomheter i bevilgningsregnskapet kjøpte konsulenttjenester for 12,
 **Forbehold.**
 
 - Bare virksomheter som fører regnskap direkte mot bevilgningen (bruttobudsjetterte) er med. Universiteter, høyskoler og andre nettobudsjetterte virksomheter, helseforetak og statlige selskaper er ikke med.
-- Hvordan kjøp føres (konsulent eller annen fremmed tjeneste, art 675–679) varierer mellom virksomheter. Kjøp av andre fremmede tjenester økte mye mer i perioden, men inneholder også mye som ikke er rådgivning.
+- Hvordan kjøp føres (konsulent eller annen fremmed tjeneste, art 675–679) varierer mellom virksomheter. Kjøp av andre fremmede tjenester økte fra 17,0 mrd. kr i 2021 til 26,2 mrd. kr i 2025 (30 % i faste kroner). Mest økte Forsvarets regnskapsadministrasjon, Barne-, ungdoms- og familiedirektoratet og Utlendingsdirektoratet. Dette er i hovedsak tjenester kjøpt inn til selve driften, ikke rådgivning, men det viser at fallet i konsulentkjøp ikke betyr at staten kjøper mindre tjenester utenfra.
 - Omorganiseringer flytter tall mellom virksomheter, for eksempel da Direktoratet for e-helse ble lagt inn i Helsedirektoratet i 2024.
 
 **Mulige legitime forklaringer.**
