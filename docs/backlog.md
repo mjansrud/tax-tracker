@@ -14,11 +14,15 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 
 ## Kvalitet og ytelse
 - [ ] graph.json (kjernen) er 2,4 MB rå og 340 kB gzip. Neste steg: flytt prosjekter og merknader til detaljer, eller del detaljene per område.
-- [ ] Mobil: gjennomgått på 390 px (lister med to linjer, støttetabellen uten formålskolonne). Gjenstår: konsulenttabellen og kommunetabellen.
+- [ ] Mobil: alle tabellene er gjennomgått på 390 px og har ikke sidescroll. Gjenstår: kommunetabellen med mange tjenester er lang; vurder å folde ut underkategoriene.
+- [ ] Støttevelgeren: tilskudd.no-postene står ved siden av Støtteregisteret-giverne. Vurder egne faner for «statsstøtte» og «tilskudd til organisasjoner».
+- [ ] Lederlønn: vis utviklingen over år for samme leder (eldre år står bare som merknad nå).
 - [ ] Tilgjengelighet: flyten har tastaturnavigasjon. Siden har ikke mørk modus; vurder om det trengs.
 - [ ] Kontroll: varsle når regnskapet avviker kraftig fra bevilgningen (alle kapitler har regnskapskobling i dag).
 
 ## Ferdig
+- [x] Gjennomgang av hele siden på desktop og mobil (1. desember): støttevelger med de største giverne som knapper og resten i en liste, tilskudd.no-givere navngitt etter posten, lederlønn med én rad per virksomhet og rolle (siste år), responsivt lederlønnsplott, mobiltabeller uten sidescroll, hundrelappen uten avkuttet tekst, ryddigere kildetekster
+- [x] Kontrakter med oppgitt timepris eller enhetspris (under 100 000 kr) vises som det, ikke som totalverdi
 - [x] Kommunenes og fylkeskommunenes leverandører (12 største kommuner, alle fylkeskommuner): i kommune- og fylkespanelet, som eget valg i «Hvem får mest av de offentlige innkjøpene?», og på selskapssidene sammen med statlige kontrakter
 - [x] «Hva betyr et kutt eller en økning?» i panelet: glidebryter −30 % til +30 %, virkning per innbygger, for deg, per mottaker (trygd), hva det tilsvarer, og fordelt på mottakerne
 - [x] «Hvem får mest av statens innkjøp?»: de 300 største leverandørene på tvers av 50 innkjøpere (felles anskaffelser telt én gang), med ett tilbud, uten konkurranse og konkursstatus
