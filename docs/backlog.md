@@ -11,7 +11,6 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 - [ ] Folketrygden: foreldrepenger og fordeling på alder og kommune (antall og snitt for de store ytelsene er ferdig, fra SSB 07778).
 - [ ] Statens kjøp fra leverandører: flere innkjøpere og Doffin under EØS-terskelen.
 - [ ] Kommune: vis utvikling over flere år i KOSTRA og rammetilskudd per innbygger mot landet.
-- [ ] Fylkeskommunene: KOSTRA-tjenester (videregående, fylkesvei, kollektiv).
 
 ## Kvalitet og ytelse
 - [ ] graph.json er stor (2,2 MB rå): del opp (kjerne + lazy-lastede detaljer per område).
@@ -20,6 +19,7 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 - [ ] Kontroll: varsle når regnskapet avviker kraftig fra bevilgningen (alle kapitler har regnskapskobling i dag).
 
 ## Ferdig
+- [x] Fylkeskommunene: netto driftsutgifter per tjenesteområde mot typisk fylkeskommune (KOSTRA 12163)
 - [x] Momskompensasjon (kap. 1632.61) fordelt på kommunene og fylkeskommunene etter KOSTRA art 729
 - [x] Innsatsstyrt finansiering og momskompensasjon i helse fordelt på RHF-ene (beregnet etter SSB 14022), og videre til helseforetakene
 - [x] Røyktest i CI (scripts/smoke.sh): siden åpnes i headless Chrome på flere ruter før publisering, så en krasj stopper deployen

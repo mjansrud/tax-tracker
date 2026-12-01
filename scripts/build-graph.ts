@@ -269,6 +269,14 @@ if (existsSync(join(ROOT, 'data/seed/moms.json')) && noder['post-1632-61'] && !f
   check('Fordeling fra post-1632-61', flyt.filter((f) => f.fra === 'post-1632-61').reduce((a, f) => a + f.belop, 0), tot);
 }
 
+// 5l. Fylkeskommunene: netto driftsutgifter per tjenesteområde (SSB KOSTRA 12163)
+let fylkeTall: any = null;
+if (existsSync(join(ROOT, 'data/seed/fylker.json'))) {
+  const d = readJson<any>('data/seed/fylker.json');
+  kilder.fylker = { tittel: d.kilde.tittel, url: d.kilde.url, data: d.kilde.data, type: 'offentlig_primær', hentet: d.hentet, tabell: 'Art AGD2 (netto driftsutgifter), beløp og kroner per innbygger' };
+  fylkeTall = { aar: d.aar, kilde: 'fylker', omrader: d.omrader, fylker: Object.fromEntries(Object.entries<any>(d.fylker).filter(([k]) => k !== '0300' && noder[`fylke-${k}`]).map(([k, f]) => [`fylke-${k}`, f])) };
+}
+
 // 5d. Helseforetak: RHF-enes penger fordelt på helseforetakene etter driftskostnader (SSB 14022)
 if (existsSync(join(ROOT, 'data/seed/helse.json'))) {
   const h = readJson<any>('data/seed/helse.json');
@@ -629,7 +637,7 @@ if (feil.length) {
 
 const graph: Graph = {
   meta: { aar: AAR, generert: new Date().toISOString(), budsjett: 'Saldert budsjett 2026', total: ut, forbruk, versjon: '0.2' },
-  kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, direktorer, kostra, virksomheter, stotte, ytelser, kjopere, landbruk, uh, dekning, ufulgt: ufulgt.sort((a, b) => b.belop - a.belop).slice(0, 20), kontroll: { antall: kontroller, bygget: new Date().toISOString().slice(0, 10) },
+  kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, direktorer, kostra, virksomheter, stotte, ytelser, kjopere, landbruk, uh, fylker: fylkeTall, dekning, ufulgt: ufulgt.sort((a, b) => b.belop - a.belop).slice(0, 20), kontroll: { antall: kontroller, bygget: new Date().toISOString().slice(0, 10) },
 };
 mkdirSync(join(ROOT, 'public/data'), { recursive: true });
 writeFileSync(join(ROOT, 'public/data/graph.json'), JSON.stringify(graph));

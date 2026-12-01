@@ -18,6 +18,8 @@ Tallene ligger i `data/seed/`, og `scripts/build-graph.ts` kontrollerer alle sum
 | Største leverandører per statlig innkjøper | Kontraktskunngjøringer i TED, samlet i `data/kjopere/` av innhenteren (se innhenter.md) | kr (kontraktsverdi) |
 | Hvem som får produksjons- og avløsertilskudd i jordbruket | Landbruksdirektoratets åpne data på GitHub (ett beløp per foretak), hentet med `scripts/fetch-landbruk.ts` til `data/seed/landbruk-YYYY.json` | kr |
 | Universiteter og høyskoler: bevilgning fra KD per institusjon | DBH (HK-dir) tabell 700, saldobalanse, hentet med `scripts/fetch-uh.ts` til `data/seed/uh-YYYY.json` | kr |
+| Hva fylkeskommunene bruker pengene på | SSB KOSTRA 12163, hentet med `scripts/fetch-fylker.ts` til `data/seed/fylker.json` | kr per innbygger |
+| Momskompensasjon per kommune og fylkeskommune | SSB KOSTRA 12367, 12368, 13552 og 13548 (art 729), hentet med `scripts/fetch-moms.ts` til `data/seed/moms.json` | kr |
 | Hva kommunene bruker penger på, per kommune og tjeneste | SSB, KOSTRA tabell 12362 (netto driftsutgifter, kommunekonsern), hentet med `scripts/fetch-kostra.ts` til `data/seed/kostra.json` | 1000 kr og kr per innbygger |
 
 ## Kontrollsummer (alle stemmer til kronen)
