@@ -1,0 +1,96 @@
+{
+ "skjema": "skatteflyt/prosjekt v0.2",
+ "prosjekt": {
+  "id": "rogfast",
+  "navn": "E39 Rogfast",
+  "kategori": "veg",
+  "budsjett": {
+   "departement": "Samferdselsdepartementet",
+   "kapittel": 1320
+  },
+  "rammer": [
+   {
+    "dato": "2017 (Prop. 105 S 2016–2017)",
+    "type": "styringsramme",
+    "belop_mrd": 16.4,
+    "prisniva": "2016-kr",
+    "kilde": "innst-150s-2020"
+   },
+   {
+    "dato": "2017 (Prop. 105 S 2016–2017)",
+    "type": "kostnadsramme",
+    "belop_mrd": 18.4,
+    "prisniva": "2016-kr",
+    "kilde": "innst-150s-2020"
+   },
+   {
+    "dato": "2020-12 (Prop. 54 S 2020–2021)",
+    "type": "styringsramme",
+    "belop_mrd": 20.6,
+    "prisniva": "2020-kr",
+    "merknad": "tilsvarende opprinnelig ramme i 2020-kr: 18,564 mrd.",
+    "kilde": "innst-150s-2020"
+   },
+   {
+    "dato": "2020-12 (Prop. 54 S 2020–2021)",
+    "type": "kostnadsramme",
+    "belop_mrd": 24.8,
+    "prisniva": "2020-kr",
+    "merknad": "tilsvarende opprinnelig ramme i 2020-kr: 20,828 mrd.",
+    "kilde": "innst-150s-2020"
+   }
+  ],
+  "finansiering": [
+   {
+    "kilde_aktor": "Staten",
+    "belop_mrd": 8.24,
+    "prisniva": "2020-kr",
+    "merknad": "2022–2030; kostnader over 20,6 mrd. finansieres i sin helhet av staten",
+    "kilde": "innst-150s-2020",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "kilde_aktor": "Bompenger (Rogaland fylkeskommune garanterer lån inntil 16 mrd.)",
+    "belop_mrd": null,
+    "kilde": "innst-150s-2020",
+    "sikkerhet": "verifisert (garanti), beløp bompengeandel ikke hentet"
+   }
+  ],
+  "kontrakter": [],
+  "signaler": [
+   {
+    "type": "rammevekst",
+    "tekst": "Kostnadsrammen økte fra 20,8 til 24,8 mrd. 2020-kr (+19 %) i 2020 etter at tilbudene kom inn langt over forventet. Senere økninger er ikke hentet ennå.",
+    "kilder": [
+     "innst-150s-2020"
+    ],
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "forsinkelse",
+    "tekst": "Opprinnelig planlagt åpning august 2031. Ny prognose vises uleselig i kilden (trolig 2033), så den er ikke registrert som fakta.",
+    "kilder": [
+     "dok15-238-2025"
+    ],
+    "sikkerhet": "usikker"
+   }
+  ],
+  "status_innhenting": "rammer og revisjonsfunn lagt inn for hånd; kontrakter hentes av innhenteren"
+ },
+ "aktorer": {},
+ "roller": [],
+ "kilder": {
+  "innst-150s-2020": {
+   "tittel": "Innst. 150 S (2020–2021) til Prop. 54 S (2020–2021), E39 Rogfast, 11.12.2020",
+   "url": "https://stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2020-2021/inns-202021-150s/?all=true",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "dok15-238-2025": {
+   "tittel": "Skriftlig spørsmål 238 (2025–2026), svar fra samferdselsministeren 05.11.2025: status store vegprosjekter",
+   "url": "https://www.stortinget.no/globalassets/pdf/dokumentserien/2025-2026/dok15-202526-0238-vedlegg.pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  }
+ }
+}

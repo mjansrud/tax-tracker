@@ -1,0 +1,60 @@
+{
+ "skjema": "skatteflyt/prosjekt v0.2",
+ "prosjekt": {
+  "id": "aker-gaustad",
+  "navn": "Nye Oslo universitetssykehus (Aker og Gaustad)",
+  "kategori": "sykehus",
+  "budsjett": {
+   "departement": "Helse- og omsorgsdepartementet",
+   "kapittel": 732,
+   "merknad": "Statlig investeringslån til helseforetak"
+  },
+  "rammer": [
+   {
+    "dato": "2026-02",
+    "type": "styringsramme P50 Nye Aker",
+    "belop_mrd": 22.9,
+    "prisniva": "ikke oppgitt",
+    "kilde": "hso-t3-2025"
+   },
+   {
+    "dato": "2026-02",
+    "type": "styringsramme P50 Nye Rikshospitalet",
+    "belop_mrd": 23.1,
+    "prisniva": "ikke oppgitt",
+    "kilde": "hso-t3-2025"
+   },
+   {
+    "dato": "2026-02",
+    "type": "styringsramme P50, sum Nye Aker og Nye Rikshospitalet (beregnet)",
+    "belop_mrd": 46.0,
+    "prisniva": "ikke oppgitt",
+    "hoved": true,
+    "kilde": "hso-t3-2025"
+   }
+  ],
+  "finansiering": [],
+  "kontrakter": [],
+  "signaler": [
+   {
+    "type": "forsinkelse",
+    "tekst": "Nye Aker: to råbyggentrepriser ligger etter fremdriftsplanen (fremdrift 17,8 %, 0,5 prosentpoeng bak). Nye Rikshospitalet 0,8 prosentpoeng bak. Sluttprognosene er lik styringsrammene.",
+    "kilder": [
+     "hso-t3-2025"
+    ],
+    "sikkerhet": "verifisert"
+   }
+  ],
+  "status_innhenting": "rammer og revisjonsfunn lagt inn for hånd; kontrakter hentes av innhenteren"
+ },
+ "aktorer": {},
+ "roller": [],
+ "kilder": {
+  "hso-t3-2025": {
+   "tittel": "Helse Sør-Øst RHF styresak 025-2026: Tertialrapport T3 2025 for regionale byggeprosjekter (26.02.2026)",
+   "url": "https://www.helse-sorost.no/499f30/siteassets/documents/styret/styremoter/2026/0305/025-2026-tertialrapport-t3-2025-for-regionale-byggeprosjekter.pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  }
+ }
+}

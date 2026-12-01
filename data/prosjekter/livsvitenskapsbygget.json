@@ -1,0 +1,59 @@
+{
+ "skjema": "skatteflyt/prosjekt v0.2",
+ "prosjekt": {
+  "id": "livsvitenskapsbygget",
+  "navn": "Livsvitenskapsbygget (UiO)",
+  "kategori": "bygg",
+  "budsjett": {
+   "departement": "Digitaliserings- og forvaltningsdepartementet",
+   "kapittel": 2445
+  },
+  "rammer": [
+   {
+    "dato": "2026-02",
+    "type": "styringsramme P50",
+    "belop_mrd": 13.489,
+    "prisniva": "ikke oppgitt",
+    "merknad": "tabellen i samme dokument oppgir 13,1 mrd.; avviket er ikke forklart",
+    "kilde": "hso-t3-2025"
+   },
+   {
+    "dato": "2026-02",
+    "type": "kostnadsramme",
+    "belop_mrd": 13.575,
+    "prisniva": "ikke oppgitt",
+    "kilde": "hso-t3-2025"
+   },
+   {
+    "dato": "2026-02",
+    "type": "prognose",
+    "belop_mrd": 13.5,
+    "prisniva": "P50-analyse nov. 2025",
+    "kilde": "hso-t3-2025"
+   }
+  ],
+  "finansiering": [],
+  "kontrakter": [],
+  "signaler": [
+   {
+    "type": "prognose_over_styringsramme",
+    "tekst": "Prognosen er 371 mill. kr over styringsrammen. Ferdig 4. kvartal 2026, klinisk drift 1. kvartal 2027.",
+    "kilder": [
+     "hso-t3-2025"
+    ],
+    "sikkerhet": "verifisert"
+   }
+  ],
+  "status_innhenting": "rammer og revisjonsfunn lagt inn for hånd; kontrakter hentes av innhenteren"
+ },
+ "aktorer": {},
+ "roller": [],
+ "kilder": {
+  "hso-t3-2025": {
+   "tittel": "Helse Sør-Øst RHF styresak 025-2026: Tertialrapport T3 2025 for regionale byggeprosjekter (26.02.2026)",
+   "url": "https://www.helse-sorost.no/499f30/siteassets/documents/styret/styremoter/2026/0305/025-2026-tertialrapport-t3-2025-for-regionale-byggeprosjekter.pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  }
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "skjema": "skatteflyt/prosjekt v0.2",
+ "prosjekt": {
+  "id": "sykehuset-drammen",
+  "navn": "Nytt sykehus i Drammen",
+  "kategori": "sykehus",
+  "budsjett": {
+   "departement": "Helse- og omsorgsdepartementet",
+   "kapittel": 732
+  },
+  "rammer": [
+   {
+    "dato": "2026-02",
+    "type": "styringsramme P50 (revidert)",
+    "belop_mrd": 15.5,
+    "prisniva": "ikke oppgitt",
+    "kilde": "hso-t3-2025"
+   },
+   {
+    "dato": "2026-02",
+    "type": "sluttprognose",
+    "belop_mrd": 15.3,
+    "prisniva": "ikke oppgitt",
+    "merknad": "ca. 230 mill. under revidert styringsramme; tatt i bruk høsten 2025",
+    "kilde": "hso-t3-2025"
+   }
+  ],
+  "finansiering": [],
+  "kontrakter": [],
+  "signaler": [],
+  "status_innhenting": "rammer og revisjonsfunn lagt inn for hånd; kontrakter hentes av innhenteren"
+ },
+ "aktorer": {},
+ "roller": [],
+ "kilder": {
+  "hso-t3-2025": {
+   "tittel": "Helse Sør-Øst RHF styresak 025-2026: Tertialrapport T3 2025 for regionale byggeprosjekter (26.02.2026)",
+   "url": "https://www.helse-sorost.no/499f30/siteassets/documents/styret/styremoter/2026/0305/025-2026-tertialrapport-t3-2025-for-regionale-byggeprosjekter.pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  }
+ }
+}

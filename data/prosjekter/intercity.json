@@ -1,0 +1,20 @@
+{
+ "skjema": "skatteflyt/prosjekt v0.2",
+ "prosjekt": {
+  "id": "intercity",
+  "navn": "InterCity-utbyggingen (Bane NOR)",
+  "kategori": "jernbane",
+  "budsjett": {
+   "departement": "Samferdselsdepartementet",
+   "kapittel": 1352
+  },
+  "rammer": [],
+  "finansiering": [],
+  "kontrakter": [],
+  "signaler": [],
+  "status_innhenting": "skjelett: rammer og kontrakter ikke hentet ennå"
+ },
+ "aktorer": {},
+ "roller": [],
+ "kilder": {}
+}

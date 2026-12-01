@@ -1,0 +1,21 @@
+{
+ "skjema": "skatteflyt/prosjekt v0.2",
+ "prosjekt": {
+  "id": "nye-bodo-lufthavn",
+  "navn": "Nye Bodø lufthavn",
+  "kategori": "luftfart",
+  "budsjett": {
+   "departement": "Samferdselsdepartementet",
+   "kapittel": null,
+   "merknad": "Avinor AS er statseid; koblingen til statsbudsjettet er ikke kartlagt ennå"
+  },
+  "rammer": [],
+  "finansiering": [],
+  "kontrakter": [],
+  "signaler": [],
+  "status_innhenting": "skjelett: rammer og kontrakter ikke hentet ennå"
+ },
+ "aktorer": {},
+ "roller": [],
+ "kilder": {}
+}
