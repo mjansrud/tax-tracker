@@ -19,7 +19,7 @@ const status: Record<string, unknown> = {};
 let feil = 0;
 for (const [id, url] of Object.entries(KILDER)) {
   try {
-    const res = await fetch(url, { headers: { 'user-agent': 'skatteflyt-datasjekk (+https://github.com/mjansrud/tax-trackef)' } });
+    const res = await fetch(url, { headers: { 'user-agent': 'skatteflyt-datasjekk (+https://github.com/mjansrud/tax-tracker)' } });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const buf = Buffer.from(await res.arrayBuffer());
     const sha256 = createHash('sha256').update(buf).digest('hex');

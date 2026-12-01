@@ -13,7 +13,7 @@ const kilder: Record<string, Kilde> = {
   blaa: { tittel: 'Stortinget: Statsbudsjettet 2026 («Blå bok»), oversikt over utgifter og inntekter', url: 'https://stortinget.no/globalassets/pdf/budsjettsiden/blaabok_2026.pdf', type: 'offentlig_primær' },
   saldert: { tittel: 'Stortinget: Saldert budsjett 2026, kapittelsummer', url: 'https://www.stortinget.no/globalassets/pdf/budsjettsiden/statsbudsjettet-2026/saldert-budsjett-2026.pdf', type: 'offentlig_primær' },
   gul2027: { tittel: 'Finansdepartementet: Prop. 1 S (2026–2027) Gul bok, kolonnen «Saldert budsjett 2026»', url: 'https://www.regjeringen.no/contentassets/a3f3b731f8fe42408c1eedb031003a98/no/pdfs/prp202620270001guldddpdfs.pdf', type: 'offentlig_primær' },
-  beregnet: { tittel: 'Beregnet av Skatteflyt som differanse mellom totalsum og kjente deler', url: 'https://github.com/mjansrud/skatteflyt/blob/main/docs/datagrunnlag.md', type: 'beregning' },
+  beregnet: { tittel: 'Beregnet av Skatteflyt som differanse mellom totalsum og kjente deler', url: 'https://github.com/mjansrud/tax-tracker/blob/main/docs/datagrunnlag.md', type: 'beregning' },
 };
 
 const noder: Record<string, GNode> = {};

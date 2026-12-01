@@ -4,6 +4,8 @@ En åpen nettapp som lar alle i Norge følge skattepengene: fra statskassen til 
 
 *Arbeidsnavn på repoet: `tax-tracker`. Produktnavnet er ikke bestemt.*
 
+Nettsiden publiseres på https://mjansrud.github.io/tax-tracker/ når GitHub Pages er slått på (Settings → Pages → Source: GitHub Actions).
+
 ## Hva appen gjør
 
 - **Animert flyt:** pengene vises som partikler som strømmer fra inntektene, gjennom statskassen og ut til formålene. Klikk for å zoome ned ett nivå om gangen, eller til venstre for å se hvor pengene kom fra.
