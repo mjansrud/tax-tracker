@@ -308,6 +308,12 @@ function buildOrgs() {
   for (const k of G.kjopere ?? []) for (const l of k.topp) if (l.orgnr) {
     const o = get(l.orgnr, titleCase(l.navn)); (o.kjop ??= []).push({ kjoper: k.navn, node: k.node, sum: l.sum, antall: l.antall, delt: l.delt, fra: k.fra, kilde: k.kilde });
   }
+  // Leverandører utenfor topp 25 hos hver innkjøper får kontraktene fra den samlede listen
+  const K = new Map((G.kjopere ?? []).map((k) => [k.id, k]));
+  for (const l of G.leverandorer?.topp ?? []) if (l.orgnr) {
+    const o = get(l.orgnr, titleCase(l.navn));
+    for (const k of l.kjopere) if (!(o.kjop ?? []).some((x) => x.kjoper === k.navn)) (o.kjop ??= []).push({ kjoper: k.navn, node: k.node, sum: k.sum, antall: k.antall, delt: 0, fra: K.get(k.id)?.fra ?? G.leverandorer!.fra ?? '', kilde: K.get(k.id)?.kilde ?? G.leverandorer!.kilde });
+  }
   for (const [pid, d] of Object.entries<any>(G.prosjekter ?? {})) for (const k of d.prosjekt?.kontrakter ?? []) {
     const nr = k.leverandor?.orgnr; if (!nr || !/^\d{9}$/.test(nr)) continue;
     const navn = d.aktorer?.[nr]?.navn ?? k.leverandor?.navn ?? nr;
@@ -813,6 +819,29 @@ function llPlot(rows: Leder[]) {
     <p class="sub">Hver prikk er én toppleder (${pts.length} med kjent antall ansatte). Hold over en prikk for navn og beløp; tabellen under har alle tallene med kilde. Størrelse forklarer bare en del av forskjellene. Ansvar, marked og eierstyring kan gi gode grunner til høyere eller lavere lønn.</p>`;
 }
 
+// ---------- Største leverandører på tvers av innkjøperne ----------
+function setupInnkjop() {
+  const L = G.leverandorer; if (!L?.topp.length) { $('innkjop').hidden = true; return; }
+  const topp10 = L.topp.slice(0, 10).reduce((s, l) => s + l.sum, 0);
+  $('innsum').textContent = `${L.antall.toLocaleString('nb-NO')} leverandører fikk ${fmtKr(L.sum)} i kontrakter fra ${L.innkjopere} innkjøpere${L.fra ? ` siden ${/^\d{4}-\d{2}/.test(L.fra) ? new Date(L.fra.slice(0, 7) + '-01').toLocaleDateString('nb-NO', { month: 'long', year: 'numeric' }) : L.fra}` : ''}. De ti største fikk ${pct(L.andelTopp10)} (${fmtKr(topp10)}).`;
+  let all = false;
+  const draw = () => {
+    const show = all ? L.topp : L.topp.slice(0, 15);
+    $('inntab').innerHTML = `<thead><tr><th>Leverandør</th><th class="fm">Innkjøpere</th><th class="num">Kontrakter</th><th class="num">Beløp</th></tr></thead><tbody>${show.map((l) => {
+      const kj = l.kjopere.slice().sort((a, b) => b.sum - a.sum);
+      const kjTxt = kj.slice(0, 3).map((k) => k.navn).join(', ') + (kj.length > 3 ? ` og ${kj.length - 3} til` : '');
+      const merk = [l.ettTilbud ? `${l.ettTilbud} med ett tilbud` : '', l.utenKonk ? `${l.utenKonk} uten konkurranse` : ''].filter(Boolean).join(', ');
+      return `<tr><td>${l.orgnr ? `<a href="#o-${l.orgnr}">${esc(titleCase(l.navn))}</a>` : esc(titleCase(l.navn))}${l.status ? `<div class="sure">Registrert som ${esc(l.status)} i Enhetsregisteret</div>` : ''}<div class="sure mob">${esc(kjTxt)}</div></td>
+        <td class="fm"><span class="sure">${esc(kjTxt)}</span></td><td class="num">${l.antall}${merk ? `<div class="sure">${esc(merk)}</div>` : ''}</td><td class="num">${fmtKr(l.sum)}${l.delt ? `<div class="sure">+ ${fmtKr(l.delt)} delt</div>` : ''}</td></tr>`;
+    }).join('')}</tbody>`;
+    const b = $('innmore'); b.hidden = L.topp.length <= 15; b.textContent = all ? 'Vis færre' : `Vis alle ${L.topp.length}`;
+  };
+  $('innmore').addEventListener('click', () => { all = !all; draw(); });
+  draw();
+  const k = G.kilder[L.kilde];
+  $('innsrc').innerHTML = k ? `Kilde: <a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a>. ${esc(k.beregning ?? '')}` : '';
+}
+
 function setupDirectors() {
   const rows = (G.direktorer ?? []).slice().sort((a, b) => (b.lonn ?? 0) - (a.lonn ?? 0));
   if (!rows.length) { $('dirwrap').hidden = true; return; }
@@ -876,6 +905,7 @@ async function main() {
     setupSpent();
     setupConsultants();
     setupStotte();
+    setupInnkjop();
   });
   addEventListener('hashchange', () => { if (location.hash.startsWith('#o-')) detaljer.then(route); else route(); });
   if (location.hash.startsWith('#o-')) await detaljer;

@@ -19,6 +19,7 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 - [ ] Kontroll: varsle når regnskapet avviker kraftig fra bevilgningen (alle kapitler har regnskapskobling i dag).
 
 ## Ferdig
+- [x] «Hvem får mest av statens innkjøp?»: de 300 største leverandørene på tvers av 50 innkjøpere (felles anskaffelser telt én gang), med ett tilbud, uten konkurranse og konkursstatus
 - [x] Data delt i kjerne (graph.json, strømmen) og detaljer (detaljer.json: støtte, innkjøp, jordbruk, KOSTRA, virksomheter), hentet samtidig; strømmen vises uten å vente på detaljene (165 kB gzip mindre før første visning)
 - [x] Lederlønn mot størrelse: spredningsplott med ansatte (log) mot samlet godtgjørelse, per sektor, delår markert
 - [x] Tilskudd.no: tilskudd til frivillige og ideelle organisasjoner fra 47 poster, ned til organisasjon med org.nr. (momskompensasjon, tros- og livssynssamfunn, partistøtte, rusfeltet m.fl.)

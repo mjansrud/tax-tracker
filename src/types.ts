@@ -84,6 +84,7 @@ export interface Graph {
   landbruk?: Landbruk | null;
   fylker?: { aar: number; kilde: string; omrader: { kode: string; navn: string }[]; fylker: Record<string, { navn: string; belop: Record<string, number | null>; perInnbygger: Record<string, number | null> }> } | null;
   uh?: { aar: number; kilde: string; institusjoner: { orgnr: string; navn: string; bevilgning: number }[] } | null;
+  leverandorer?: Leverandorer | null;
   tilskudd?: { aar: number; kilde: string; poster: { post: string; node: string; ordninger: string[]; sum: number; antallMottakere: number }[]; ordninger: { dt: string; tittel: string; forvalter: string; poster: string[]; tildelt: number; url: string }[] } | null;
   kontroll?: { antall: number; bygget: string };
   dekning?: Record<string, number>;
@@ -115,6 +116,9 @@ export interface Ytelser { aar: number; kilde: string; befolkning: number | null
 export interface Kjoper { id: string; navn: string; node: string | null; kilde: string; fra: string; sum: number; kunngjoringer: number; leverandorer: number; merknad: string | null;
   signaler: { type: string; tekst: string }[];
   topp: { orgnr: string; navn: string; land: string | null; sum: number; antall: number; delt: number; ettTilbud: number; utenKonk: number }[] }
+export interface Leverandorer { kilde: string; antall: number; sum: number; andelTopp10: number; innkjopere: number; fra: string | null;
+  topp: { orgnr: string; navn: string; land: string | null; sum: number; delt: number; antall: number; ettTilbud: number; utenKonk: number; status: string | null;
+    kjopere: { id: string; navn: string; sum: number; antall: number; node: string | null }[] }[] }
 export interface Foretak { orgnr: string; navn: string; kommune: string; sum: number }
 export interface Landbruk { aar: number; kilde: string; total: number; antall: number; median: number; p90: number; topp10andel: number; ordninger: Record<string, number>;
   fylker: Record<string, { navn: string; sum: number; antall: number; topp: Foretak[] }>; topp: Foretak[]; kommuner: Record<string, { sum: number; antall: number }> }
