@@ -13,9 +13,9 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 - [ ] Kommune: vis utvikling over flere år i KOSTRA og rammetilskudd per innbygger mot landet.
 
 ## Kvalitet og ytelse
-- [ ] graph.json er stor (2,2 MB rå): del opp (kjerne + lazy-lastede detaljer per område).
+- [ ] graph.json er 2,3 MB rå og 370 kB gzip: del opp (kjerne + lazy-lastede detaljer per område).
 - [ ] Mobil: gjennomgått på 390 px (lister med to linjer, støttetabellen uten formålskolonne). Gjenstår: konsulenttabellen og kommunetabellen.
-- [ ] Tilgjengelighet: tastaturnavigasjon i flyten, kontrast i mørk modus.
+- [ ] Tilgjengelighet: flyten har tastaturnavigasjon. Siden har ikke mørk modus; vurder om det trengs.
 - [ ] Kontroll: varsle når regnskapet avviker kraftig fra bevilgningen (alle kapitler har regnskapskobling i dag).
 
 ## Ferdig
