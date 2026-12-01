@@ -1,0 +1,344 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "lanekassen",
+ "navn": "Statens lånekasse for utdanning",
+ "orgnr": null,
+ "budsjett": {
+  "departement": "Statsbankene",
+  "kapittel": 2410
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-01",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 164547680.0,
+ "antall_kunngjoringer": 5,
+ "leverandorer": [
+  {
+   "orgnr": "976239997",
+   "navn": "ATEA AS",
+   "land": "NOR",
+   "sum_alene_nok": 150000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.9251
+  },
+  {
+   "orgnr": "890164072",
+   "navn": "GLOBALCONNECT AS",
+   "land": "NOR",
+   "sum_alene_nok": 6000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.037
+  },
+  {
+   "orgnr": "948762404",
+   "navn": "RANDSTAD AS",
+   "land": "NOR",
+   "sum_alene_nok": 3500000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0216
+  },
+  {
+   "orgnr": "911463830",
+   "navn": "ABILITY FM AS",
+   "land": "NOR",
+   "sum_alene_nok": 2647680.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0163
+  },
+  {
+   "orgnr": "947447998",
+   "navn": "INVENTUM ØST AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 2400000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "989800086",
+   "navn": "VAROMA AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 2400000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "984522738",
+   "navn": "CULLIGAN NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 2400000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "924496150",
+   "navn": "WJ BUSINESS PARTNER AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 2400000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "730442-2024",
+   "navn": "Hire coffee and water machines",
+   "dato": "2024-11-29",
+   "leverandor": "947447998",
+   "belop_nok": null,
+   "delt_verdi_nok": 2400000.0,
+   "antall_vinnere": 4,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "730442-2024",
+   "navn": "Hire coffee and water machines",
+   "dato": "2024-11-29",
+   "leverandor": "989800086",
+   "belop_nok": null,
+   "delt_verdi_nok": 2400000.0,
+   "antall_vinnere": 4,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "730442-2024",
+   "navn": "Hire coffee and water machines",
+   "dato": "2024-11-29",
+   "leverandor": "984522738",
+   "belop_nok": null,
+   "delt_verdi_nok": 2400000.0,
+   "antall_vinnere": 4,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "730442-2024",
+   "navn": "Hire coffee and water machines",
+   "dato": "2024-11-29",
+   "leverandor": "924496150",
+   "belop_nok": null,
+   "delt_verdi_nok": 2400000.0,
+   "antall_vinnere": 4,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "13405-2026",
+   "navn": "Procurement of a contact centre system for the Norwegian State Education Fund.",
+   "dato": "2025-12-18",
+   "leverandor": "890164072",
+   "belop_nok": 6000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "73308-2026",
+   "navn": "Open tender contest for a framework agreement for a Licence Partner (LSP).",
+   "dato": "2026-01-27",
+   "leverandor": "976239997",
+   "belop_nok": 150000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "329093-2026",
+   "navn": "Engagement as IT Controller",
+   "dato": "2026-05-08",
+   "leverandor": "948762404",
+   "belop_nok": 3500000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_tilbud": 13,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "699308-2026",
+   "navn": "Cleaning services for the Norwegian State Education Fund Trondheim.",
+   "dato": "2026-08-17",
+   "leverandor": "911463830",
+   "belop_nok": 2647680.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_tilbud": 6,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "0 av 8 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.0,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "konsentrasjon",
+   "tekst": "ATEA AS har 93% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "947447998": {
+   "navn": "INVENTUM ØST AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1988-01-25",
+   "kommune": "GJØVIK",
+   "naering": "Engroshandel med informasjons- og kommunikasjonsteknologiutstyr",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "989800086": {
+   "navn": "VAROMA AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2006-04-19",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med maskiner og utstyr ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "984522738": {
+   "navn": "CULLIGAN NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2002-05-01",
+   "kommune": "NORDRE FOLLO",
+   "naering": "Engroshandel med maskiner og utstyr ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "924496150": {
+   "navn": "WJ BUSINESS PARTNER AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": null,
+   "naering": null,
+   "konkurs": null,
+   "under_avvikling": null,
+   "kilde": "brreg"
+  },
+  "890164072": {
+   "navn": "GLOBALCONNECT AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2006-07-31",
+   "kommune": "BÆRUM",
+   "naering": "Kabelbasert, satellittbasert og trådløs telekommunikasjon",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "976239997": {
+   "navn": "ATEA AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1996-02-16",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med informasjons- og kommunikasjonsteknologiutstyr",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "948762404": {
+   "navn": "RANDSTAD AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1988-10-26",
+   "kommune": "OSLO",
+   "naering": "Utleie av arbeidskraft og andre personaladministrative tjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "911463830": {
+   "navn": "ABILITY FM AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1976-09-01",
+   "kommune": "BERGEN",
+   "naering": "Rengjøring av bygninger",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Lånekassen\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101 | buyer-name ~ (\"Statens lånekasse for utdanning\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  }
+ }
+}
