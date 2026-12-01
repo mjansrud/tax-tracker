@@ -211,12 +211,21 @@
     "kapittel": 732
    },
    "byggherre": "983974880",
-   "siste_ramme": null,
+   "siste_ramme": {
+    "dato": "2025-09-15",
+    "type": "bokført kostnad Finnmarkssykehuset HF per 2024",
+    "belop_mrd": 2.38,
+    "prisniva": "løpende kr",
+    "merknad": "I tillegg kommer Hammerfest kommunes del, rundt 300–332 mill. kr ved utgangen av 2024. Sluttrapporten oppgir ikke styringsrammen som tall.",
+    "kilde": "hf-sluttrapport-2025"
+   },
    "kjent_kontraktsverdi_nok": 0,
    "antall_kontrakter": 0,
    "antall_kontrakter_med_belop": 0,
    "antall_leverandorer": 0,
-   "signaler": [],
+   "signaler": [
+    "revisjonsfunn"
+   ],
    "sist_innhentet": "2026-12-01",
    "fil": "hammerfest-sykehus.json"
   },
@@ -259,12 +268,22 @@
     "kapittel": 1320
    },
    "byggherre": "971032081",
-   "siste_ramme": null,
+   "siste_ramme": {
+    "dato": "2020 (Innst. 393 S 2019–2020)",
+    "type": "kostnadsramme (vedtatt)",
+    "belop_mrd": 17.4,
+    "prisniva": "2019-kr",
+    "hoved": true,
+    "merknad": "Stortinget la til grunn statlig fullfinansiering; proposisjonen hadde statlig andel på 34 %",
+    "kilde": "innst-393s-2020"
+   },
    "kjent_kontraktsverdi_nok": 1744440959.0,
    "antall_kontrakter": 1,
    "antall_kontrakter_med_belop": 1,
    "antall_leverandorer": 1,
-   "signaler": [],
+   "signaler": [
+    "rammevekst"
+   ],
    "sist_innhentet": "2026-12-01",
    "fil": "e18-vestkorridoren.json"
   },
