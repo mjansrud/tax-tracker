@@ -1,0 +1,186 @@
+#!/usr/bin/env python3
+"""Hvem får pengene? Innhenting per statlig innkjøper.
+
+For hver innkjøper i data/kjopere/register.json hentes alle tildelinger i TED fra og med
+eForms (nov. 2023), der leverandør, orgnr, verdi og antall tilbud står i søkesvaret.
+Resultatet aggregeres per leverandør og skrives til data/kjopere/<id>.json, med en
+oppsummering i data/kjopere/index.json.
+
+Viktig: beløpene er tildelt kontraktsverdi slik innkjøperen har kunngjort den, ofte
+maksimal verdi for rammeavtaler. Det er ikke utbetalte beløp.
+
+Bruk:
+  python3 -I innhenter/kjopere.py              # alle
+  python3 -I innhenter/kjopere.py --kjoper statens-vegvesen
+"""
+import argparse
+import json
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import innhent as I  # noqa: E402
+
+ROT = I.ROT
+DATA = os.path.join(ROT, "data", "kjopere")
+FRA = "20231101"  # eForms ble obligatorisk 25.10.2023; eldre kunngjøringer mangler leverandør i søkesvaret
+
+
+def sok(navn, fra=FRA):
+    q = f'buyer-name ~ ("{navn}") AND notice-type IN ({I.TILDELINGSTYPER}) AND publication-date>={fra}'
+    body = {"query": q, "fields": I.SOKEFELT, "limit": 250, "scope": "ALL",
+            "onlyLatestVersions": True, "paginationMode": "ITERATION"}
+    treff = []
+    while True:
+        kode, raw = I.http(I.TED_SEARCH, data=json.dumps(body).encode(),
+                           headers={"Content-Type": "application/json"})
+        if kode != 200:
+            I.logg(f"  TED avviste spørringen ({kode}): {raw[:200]!r}")
+            break
+        side = json.loads(raw)
+        treff += side.get("notices", [])
+        tok = side.get("iterationNextToken")
+        if not tok or not side.get("notices"):
+            break
+        body["iterationNextToken"] = tok
+    return treff, q
+
+
+def kjoper_matcher(n, krav):
+    """Søket på kjøpernavn er et ordsøk; vi krever at hele navnet står i kjøpernavnet."""
+    if not krav:
+        return True
+    navn = json.dumps(n.get("buyer-name") or {}, ensure_ascii=False).lower()
+    return any(k.lower() in navn for k in krav)
+
+
+def kjor(reg):
+    I.logg(f"\n== {reg['navn']} ({reg['id']})")
+    treff = {}
+    sporringer = []
+    for s in reg.get("ted_sok", [reg["navn"]]):
+        t, q = sok(s, reg.get("fra_dato", FRA))
+        sporringer.append(q)
+        for n in t:
+            if kjoper_matcher(n, reg.get("kjopernavn_krav", reg.get("ted_sok", [reg["navn"]]))):
+                treff.setdefault(n["publication-number"], n)
+    I.logg(f"  {len(treff)} kunngjøringer")
+
+    kontrakter, leverandorer, aktorer = [], {}, {}
+    sett = set()
+    for pub, n in sorted(treff.items(), key=lambda x: x[1].get("publication-date", "")):
+        d = I.fra_sokefelt(n)
+        if not d or not d["vinnere"]:
+            continue
+        # samme tildeling kunngjort på nytt (rettelse/ny versjon med nytt nummer)
+        sig = (I.rens_tittel(d.get("tittel") or "").lower(), tuple(sorted(v.get("orgnr") or v.get("navn") or "" for v in d["vinnere"])), d.get("verdi"))
+        if sig in sett:
+            continue
+        sett.add(sig)
+        flere = len(d["vinnere"]) > 1
+        for v in d["vinnere"]:
+            nokkel = v.get("orgnr") or (v.get("navn") or "").upper()
+            if not nokkel:
+                continue
+            rad = {"kunngjoring": pub, "navn": I.rens_tittel(d.get("tittel")),
+                   "dato": (d.get("kontraktsdato") or n.get("publication-date") or "")[:10],
+                   "leverandor": nokkel, "belop_nok": None if flere else d.get("verdi"),
+                   "delt_verdi_nok": d.get("verdi") if flere else None,
+                   "antall_vinnere": len(d["vinnere"]), "antall_tilbud": d.get("antall_tilbud"),
+                   "prosedyre": d.get("prosedyre"), "type": n.get("notice-type")}
+            kontrakter.append(rad)
+            L = leverandorer.setdefault(nokkel, {"orgnr": v.get("orgnr"), "navn": v.get("navn"), "land": v.get("land"),
+                                                 "sum_alene_nok": 0, "antall_kontrakter": 0, "antall_delte": 0,
+                                                 "sum_delt_nok": 0, "ett_tilbud": 0, "uten_konkurranse": 0})
+            L["antall_kontrakter"] += 1
+            if flere:
+                L["antall_delte"] += 1
+                L["sum_delt_nok"] += d.get("verdi") or 0
+            else:
+                L["sum_alene_nok"] += d.get("verdi") or 0
+            if d.get("antall_tilbud") == 1:
+                L["ett_tilbud"] += 1
+            if d.get("prosedyre") in I.DIREKTE or n.get("notice-type") == "veat":
+                L["uten_konkurranse"] += 1
+
+    for o in [k for k in leverandorer if leverandorer[k]["orgnr"]]:
+        e = I.brreg_enhet(o)
+        if e:
+            aktorer[o] = e
+            leverandorer[o]["navn"] = e["navn"] or leverandorer[o]["navn"]
+            leverandorer[o]["organisasjonsform"] = e.get("type")
+
+    lev = sorted(leverandorer.values(), key=lambda x: -(x["sum_alene_nok"]))
+    sum_alene = sum(x["sum_alene_nok"] for x in lev)
+    for x in lev:
+        x["andel_av_sum_alene"] = round(x["sum_alene_nok"] / sum_alene, 4) if sum_alene else None
+    med_tilbud = [k for k in kontrakter if k["antall_tilbud"] is not None]
+    signaler = []
+    ett = [k for k in med_tilbud if k["antall_tilbud"] == 1]
+    if med_tilbud:
+        signaler.append({"type": "lav_konkurranse",
+                         "tekst": f"{len(ett)} av {len(med_tilbud)} tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+                         "andel": round(len(ett) / len(med_tilbud), 3), "kilder": ["ted-sok"]})
+    uten = [k for k in kontrakter if k["prosedyre"] in I.DIREKTE or k["type"] == "veat"]
+    if uten:
+        verdi = sum(k["belop_nok"] or 0 for k in uten)
+        signaler.append({"type": "direkte_anskaffelse",
+                         "tekst": f"{len(uten)} tildelinger uten forutgående konkurranse, til sammen {f'{verdi / 1e6:,.0f}'.replace(',', ' ')} mill. kr der verdien er oppgitt.",
+                         "kilder": ["ted-sok"]})
+    if lev and lev[0]["andel_av_sum_alene"] and lev[0]["andel_av_sum_alene"] > 0.25:
+        signaler.append({"type": "konsentrasjon",
+                         "tekst": f"{lev[0]['navn']} har {lev[0]['andel_av_sum_alene']:.0%} av kontraktsverdien som ikke er delt mellom flere leverandører.",
+                         "kilder": ["ted-sok"]})
+    for s in signaler:
+        s.update({"opprinnelse": "auto", "sikkerhet": "verifisert"})
+
+    doc = {
+        "skjema": "skatteflyt/kjoper v0.1",
+        "id": reg["id"], "navn": reg["navn"], "orgnr": reg.get("orgnr"), "budsjett": reg.get("budsjett"),
+        "periode_fra": reg.get("fra_dato", FRA)[:4] + "-" + reg.get("fra_dato", FRA)[4:6], "sist_innhentet": I.IDAG,
+        "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+        "sum_kjent_kontraktsverdi_nok": sum_alene + sum({k["kunngjoring"]: k["delt_verdi_nok"] or 0 for k in kontrakter if k["delt_verdi_nok"]}.values()),
+        "antall_kunngjoringer": len({k["kunngjoring"] for k in kontrakter}),
+        "leverandorer": lev, "kontrakter": kontrakter, "signaler": signaler, "aktorer": aktorer,
+        "kilder": {"ted-sok": {"tittel": "TED Search API: " + " | ".join(sporringer), "url": I.TED_SEARCH,
+                               "type": "offentlig_primær", "hentet": I.IDAG},
+                   "brreg": {"tittel": "Enhetsregisteret åpent API", "url": I.BRREG, "type": "offentlig_primær", "hentet": I.IDAG}},
+    }
+    I.logg(f"  {len(kontrakter)} tildelingsrader, {len(lev)} leverandører, sum {doc['sum_kjent_kontraktsverdi_nok'] / 1e9:.1f} mrd.")
+    return doc
+
+
+def oppsummer(doc):
+    return {"id": doc["id"], "navn": doc["navn"], "budsjett": doc.get("budsjett"),
+            "sum_kjent_kontraktsverdi_nok": doc["sum_kjent_kontraktsverdi_nok"],
+            "antall_kunngjoringer": doc["antall_kunngjoringer"], "antall_leverandorer": len(doc["leverandorer"]),
+            "storste_leverandorer": [{k: x[k] for k in ("orgnr", "navn", "sum_alene_nok", "antall_kontrakter")} for x in doc["leverandorer"][:10]],
+            "signaler": [s["type"] for s in doc["signaler"]], "sist_innhentet": doc["sist_innhentet"],
+            "fil": f"{doc['id']}.json"}
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--kjoper")
+    a = ap.parse_args()
+    with open(os.path.join(DATA, "register.json"), encoding="utf-8") as f:
+        register = json.load(f)["kjopere"]
+    for reg in register:
+        if a.kjoper and reg["id"] != a.kjoper:
+            continue
+        doc = kjor(reg)
+        with open(os.path.join(DATA, f"{reg['id']}.json"), "w", encoding="utf-8") as f:
+            json.dump(doc, f, ensure_ascii=False, indent=1)
+    idx = []
+    for reg in register:
+        p = os.path.join(DATA, f"{reg['id']}.json")
+        if os.path.exists(p):
+            with open(p, encoding="utf-8") as f:
+                idx.append(oppsummer(json.load(f)))
+    with open(os.path.join(DATA, "index.json"), "w", encoding="utf-8") as f:
+        json.dump({"generert": I.IDAG, "merknad": "Tildelt kontraktsverdi fra TED, ikke utbetalinger.", "kjopere": idx},
+                  f, ensure_ascii=False, indent=1)
+
+
+if __name__ == "__main__":
+    main()

@@ -218,7 +218,7 @@ def overfort():
     siste = ÅR[-1] + 1
     rader = sorted([{'aar_overfort_til': siste, 'kapittel': int(r['kapittel']), 'post': int(r['post']), 'kapittelnavn': r['kapittelnavn'],
                      'postnavn': r['postnavn'], 'overfort_kr': round(float(r['overfort_1000']) * 1000)}
-                    for r in filer[siste] if float(r['overfort_1000']) != 0], key=lambda r: -r['overfort_kr'])
+                    for r in filer[siste] if float(r['overfort_1000']) != 0], key=lambda r: (-r['overfort_kr'], r['kapittel'], r['post']))
     tidligere = [serie[å] for å in ÅR]
     tabell = [{'Overført til': str(å), 'Totalt': nok(serie[å]), 'Forsvarsdepartementets kapitler': nok(serie_f[å])} for å in sorted(serie)]
     topp = [{'Post': f"{r['kapittel']}.{r['post']:02d} {r['kapittelnavn']}: {r['postnavn'].split(',')[0]}", 'Overført': nok(r['overfort_kr'])} for r in rader[:8]]

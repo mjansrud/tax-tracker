@@ -88,14 +88,14 @@ def ett_tilbud(lots, kunngj):
         tell[r['nøkkel']][r['oppdragsgiver']] += 1
     navn = {k: c.most_common(1)[0][0] for k, c in tell.items()}
     rader = []
-    for k, (a, e) in sorted(kjøper.items(), key=lambda kv: -kv[1][0]):
+    for k, (a, e) in sorted(kjøper.items(), key=lambda kv: (-kv[1][0], kv[0])):
         rader.append({'oppdragsgiver': navn[k], 'orgnr': k if k.isdigit() else '', 'sektor': next(r['sektor'] for r, _ in lots if r['nøkkel'] == k),
                       'delkontrakter': a, 'med_ett_tilbud': e, 'andel_ett_tilbud_pst': round(e / a * 100, 1)})
     store = [r for r in rader if r['delkontrakter'] >= 25]
-    store.sort(key=lambda r: -r['andel_ett_tilbud_pst'])
-    mk = sorted([(k, a, e) for k, (a, e) in marked.items() if a >= 50], key=lambda x: -x[2] / x[1])
+    store.sort(key=lambda r: (-r['andel_ett_tilbud_pst'], -r['delkontrakter'], r['oppdragsgiver']))
+    mk = sorted([(k, a, e) for k, (a, e) in marked.items() if a >= 50], key=lambda x: (-x[2] / x[1], x[0]))
     tabell = [{'Sektor': k, 'Delkontrakter': a, 'Med ett tilbud': e, 'Andel': prosent(e / a)}
-              for k, (a, e) in sorted(sek.items(), key=lambda kv: -kv[1][1] / kv[1][0])]
+              for k, (a, e) in sorted(sek.items(), key=lambda kv: (-kv[1][1] / kv[1][0], kv[0]))]
     tabell_k = [{'Oppdragsgiver': r['oppdragsgiver'], 'Delkontrakter': r['delkontrakter'], 'Med ett tilbud': r['med_ett_tilbud'],
                  'Andel': prosent(r['andel_ett_tilbud_pst'] / 100)} for r in store[:10]]
     tabell_m = [{'Marked (CPV)': f"{CPV.get(k, k)} ({k})", 'Delkontrakter': a, 'Med ett tilbud': e, 'Andel': prosent(e / a)} for k, a, e in mk[:8]]
@@ -174,7 +174,7 @@ def uten_konkurranse(kunngj):
     sh = per.most_common(1)[0]
     cpv_sh = Counter(r['cpv'][:2] for r in direkte if r['nøkkel'] == sh[0]).most_common(1)[0]
     hf_uten_sh = [r for r in direkte if r['sektor'] == 'Helseforetak' and r['nøkkel'] != sh[0]]
-    størst = sorted([r for r in direkte if r['verdi']], key=lambda r: -float(r['verdi']))[:3]
+    størst = sorted([r for r in direkte if r['verdi']], key=lambda r: (-float(r['verdi']), r['publikasjon']))[:3]
     størst_tekst = ', '.join(f"{navn[r['nøkkel']]} ({nok(float(r['verdi']))}, {CPV.get(r['cpv'][:2], 'annet').lower()})" for r in størst)
     skriv_funn({
         'id': 'uten-konkurranse',
@@ -251,8 +251,8 @@ def leverandører(kunngj):
         rader.append({'cpv4': c, 'marked': CPV4.get(c, CPV.get(c[:2], '')), 'kunngjoringer': t, 'storste_leverandor': navn.get(i, i),
                       'leverandor_id': i, 'vunnet': n, 'andel_pst': round(n / t * 100, 1),
                       'antall_ulike_vinnere': len(marked[c])})
-    store = sorted([r for r in rader if r['kunngjoringer'] >= MIN], key=lambda r: -r['andel_pst'])
-    bred = sorted(kjøpere, key=lambda i: (-len(kjøpere[i]), -antall[i]))[:10]
+    store = sorted([r for r in rader if r['kunngjoringer'] >= MIN], key=lambda r: (-r['andel_pst'], -r['kunngjoringer'], r['cpv4']))
+    bred = sorted(kjøpere, key=lambda i: (-len(kjøpere[i]), -antall[i], i))[:10]
     topp = store[0]
     skriv_funn({
         'id': 'dominerende-leverandorer',

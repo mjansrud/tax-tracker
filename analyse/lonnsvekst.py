@@ -47,7 +47,7 @@ def main():
         rad['volumvekst_pst'] = round((b / (a * faktor) - 1) * 100, 1)
         rad['volumokning_2025_kr'] = round(b - a * faktor)
         rader.append(rad)
-    rader.sort(key=lambda r: -r['volumokning_2025_kr'])
+    rader.sort(key=lambda r: (-r['volumokning_2025_kr'], r['orgnr']))
     per_dep = defaultdict(float)
     for r in rader:
         per_dep[r['departement']] += r['volumokning_2025_kr']

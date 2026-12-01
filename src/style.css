@@ -164,3 +164,8 @@ footer{border-top:1px solid var(--line)}
 .sec3{font:600 22px/1.2 Outfit,sans-serif;margin:48px 0 8px}
 .ptable td.hot{color:var(--acc);font-weight:600}
 .ktab td.hot,.ktab td.hot b{color:var(--acc)}
+.ktab.tight{font-size:14px}.ktab.tight td,.ktab.tight th{padding-left:4px;padding-right:4px}.ktab.tight td:first-child{padding-left:0}
+.lst span.r2{text-align:right}.lst span.r2 small{display:block;font-size:13px}
+.mob{display:none}
+@media (max-width:600px){td.fm,th.fm{display:none}.mob{display:block}}
+@media (max-width:600px){#sttab{min-width:0}#sttab .mob{white-space:normal}}

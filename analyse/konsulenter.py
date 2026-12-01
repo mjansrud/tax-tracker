@@ -46,13 +46,13 @@ def main():
                 lonn[o][å] += v
     alle = set.intersection(*finnes.values())
     tot = {å: sum(kons[o][å] for o in kons) for å in ÅR}
-    tot_felles = {å: sum(kons[o][å] for o in alle) for å in ÅR}
-    lonn_felles = {å: sum(lonn[o][å] for o in alle) for å in ÅR}
+    tot_felles = {å: sum(kons[o][å] for o in sorted(alle) if o in kons) for å in ÅR}
+    lonn_felles = {å: sum(lonn[o][å] for o in sorted(alle) if o in lonn) for å in ÅR}
     real = tot_felles[ÅR[-1]] / (tot_felles[ÅR[0]] * fast[ÅR[0]]) - 1
     nom = tot_felles[ÅR[-1]] / tot_felles[ÅR[0]] - 1
     lonn_vekst = lonn_felles[ÅR[-1]] / lonn_felles[ÅR[0]] - 1
     rader = []
-    for o in sorted(kons, key=lambda o: -kons[o][ÅR[-1]]):
+    for o in sorted(kons, key=lambda o: (-kons[o][ÅR[-1]], o)):
         rad = {'orgnr': o, 'virksomhet': navn[o], 'med_alle_ar': o in alle}
         for å in ÅR:
             rad[f'konsulent_{å}_kr'] = round(kons[o][å])

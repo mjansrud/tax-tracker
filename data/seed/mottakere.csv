@@ -15,3 +15,6 @@ politiet;Politiet;virksomhet;440;
 kirken;Den norske kirke;trossamfunn;880;
 kommunene;Kommunene;kommuner;571:60,571:61,571:62,571:64,571:66,571:67;Rammetilskuddet er frie midler. Kommunene bestemmer selv hva pengene brukes til, sammen med skatteinntektene sine.
 fylkeskommunene;Fylkeskommunene;fylkeskommuner;572;Rammetilskuddet er frie midler. Fylkene bruker dem særlig på videregående skole, fylkesveier og kollektivtrafikk.
+nrk;Norsk rikskringkasting AS (NRK);selskap;335:79;Statens tilskudd til NRK etter at lisensen ble avviklet. Posten går i sin helhet til selskapet.
+bane-nor;Bane NOR SF;selskap;1352:71,1352:72,1352:73;Jernbanedirektoratet kjøper drift, vedlikehold, fornying og investeringer i jernbanenettet av Bane NOR. Postene går i sin helhet til foretaket.
+statsgjeld;Långivere til staten (eiere av statsobligasjoner og statskassevekslere);gruppe;1650:89,1651:98;Renter og avdrag på statens innenlandske gjeld. Hvem som eier statsobligasjonene, er ikke offentlig per eier.
