@@ -27,6 +27,8 @@ export interface GNode {
   merknad?: string;
   /** Saldert budsjett tidligere år, kroner */
   historikk?: Record<string, number>;
+  /** Statsregnskapet per år: samlet bevilgning, regnskap og overført fra året før (kroner). mnd < 12 betyr hittil i år. */
+  regnskap?: Record<string, { mnd: number; bevilget: number; regnskap: number; overfort: number }>;
   tidligereNavn?: Record<string, string>;
 }
 

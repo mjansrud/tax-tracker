@@ -39,3 +39,14 @@ test('KOSTRA: kommunene får tall og mottakeren Kommunene får rammetilskuddet',
   const inn = g.flyt.filter((f: any) => f.til === 'mottaker-kommunene').reduce((s: number, f: any) => s + f.belop, 0);
   assert.ok(inn > 200e9, `Kommunene får bare ${inn}`);
 });
+
+test('Statsregnskapet: kapitlene har regnskap, og summen for fjoråret er rimelig', () => {
+  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  const y = String(g.meta.aar - 1);
+  const kap = Object.values<any>(g.noder).filter((n) => n.type === 'kapittel');
+  const med = kap.filter((n) => n.regnskap?.[y]);
+  assert.ok(med.length > 300, `bare ${med.length} kapitler har regnskap ${y}`);
+  const sum = med.reduce((s, n) => s + n.regnskap[y].regnskap, 0);
+  assert.ok(sum > 2.5e12 && sum < 4e12, `regnskap ${y} er ${sum}`);
+  assert.ok(g.kilder[`regnskap${y}`]?.url, 'kilde mangler');
+});

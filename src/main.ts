@@ -196,6 +196,7 @@ function panelNode(n: RNode) {
     ${yours(n)}
     ${n.forklaring ? `<p>${esc(n.forklaring)}</p>` : n.type === 'post' && n.postgruppe ? `<p>${esc(PG[n.postgruppe][1])}</p>` : ''}
     ${history(n)}
+    ${spent(n)}
     ${pgBar(n.id)}
     ${n.merknad ? `<p class="sub">${esc(n.merknad)}</p>` : ''}
     ${direct.length ? `<h3>Signaler</h3>${direct.map((s) => sigCard(s)).join('')}` : ''}
@@ -343,6 +344,39 @@ function setupSignals() {
   draw();
 }
 
+// ---------- Statsregnskapet: brukt i praksis ----------
+const MNDN = ['januar', 'februar', 'mars', 'april', 'mai', 'juni', 'juli', 'august', 'september', 'oktober', 'november', 'desember'];
+function spent(n: RNode) {
+  const R = n.regnskap;
+  if (!R || n.type === 'statskasse') return '';
+  const rows = Object.entries(R).sort(([a], [b]) => Number(b) - Number(a)).map(([y, r]) => {
+    const andel = r.bevilget > 0 ? r.regnskap / r.bevilget : 0;
+    const tid = r.mnd < 12 ? r.mnd / 12 : 1;
+    const sal = n.historikk?.[y] ?? (Number(y) === G.meta.aar ? value(n) : undefined);
+    const over = andel > 1.005;
+    const kilde = G.kilder[`regnskap${y}`];
+    return `<div class="spent"><p class="sl"><b>${y}${r.mnd < 12 ? `, hittil per ${MNDN[r.mnd - 1]}` : ''}</b><span>${fmtKr(r.regnskap)} av ${fmtKr(r.bevilget)}</span></p>
+      <div class="sb${over ? ' over' : ''}"><i style="width:${Math.min(100, andel * 100).toFixed(1)}%"></i>${r.mnd < 12 ? `<b style="left:${(tid * 100).toFixed(1)}%" title="${r.mnd} av 12 måneder"></b>` : ''}</div>
+      <p class="sub">${r.mnd < 12 ? `Brukt ${pct(andel)} av rammen etter ${r.mnd} av 12 måneder (streken).` : `Brukt ${pct(andel)} av rammen${over ? ', altså mer enn bevilget. Det skjer ofte på regelstyrte ordninger der Stortinget har gitt en overslagsbevilgning' : andel < 0.95 ? `. ${fmtKr(r.bevilget - r.regnskap)} ble ikke brukt. Penger på poster merket «kan overføres» kan tas med til neste år, så dette er ikke nødvendigvis spart` : ''}.`}${sal && Math.abs(r.bevilget - sal) / sal > 0.02 ? ` Rammen inkluderer endringer gjennom året og overføringer fra året før. Saldert budsjett var ${fmtKr(sal)}.` : ''}${kilde ? ` <a href="${esc(kilde.url)}" rel="noopener">Kilde</a>` : ''}</p></div>`;
+  }).join('');
+  return `<h3>Brukt i praksis</h3>${rows}`;
+}
+
+function setupSpent() {
+  const y = String(G.meta.aar - 1);
+  const rows = [...byId.values()].filter((n) => n.type === 'kapittel' && n.regnskap?.[y] && n.historikk?.[y] && !n.ikkeForbruk && !n.tidligereNavn?.[y])
+    .map((n) => ({ n, sal: n.historikk![y], ...n.regnskap![y] }));
+  if (!rows.length) { $('regnskap').hidden = true; return; }
+  const more = rows.slice().sort((a, b) => (b.regnskap - b.sal) - (a.regnskap - a.sal)).slice(0, 10);
+  const unused = rows.filter((r) => r.bevilget > 2e8).sort((a, b) => (b.bevilget - b.regnskap) - (a.bevilget - a.regnskap)).slice(0, 10);
+  const li = (r: typeof rows[number], v: number, extra: string) => `<li><button data-go="${esc(r.n.id)}">${esc(label(r.n))}</button><span>${v >= 0 ? '+' : '−'}${fmtKr(Math.abs(v))} · ${extra}</span></li>`;
+  const tot = rows.reduce((s, r) => ({ sal: s.sal + r.sal, regn: s.regn + r.regnskap }), { sal: 0, regn: 0 });
+  $('spentlists').innerHTML = `<div><h3>Brukte mest mer enn saldert budsjett</h3><ul class="lst">${more.map((r) => li(r, r.regnskap - r.sal, `brukt ${fmtKr(r.regnskap)}`)).join('')}</ul></div>
+    <div><h3>Mest penger igjen ved årets slutt</h3><ul class="lst">${unused.map((r) => li(r, -(r.bevilget - r.regnskap), `${pct(r.regnskap / r.bevilget)} brukt`)).join('')}</ul></div>`;
+  const k = G.kilder[`regnskap${y}`];
+  $('spentsrc').innerHTML = `Til sammen brukte disse kapitlene ${fmtKr(tot.regn)} i ${y}, mot ${fmtKr(tot.sal)} i saldert budsjett. Kilde: ${k ? `<a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a>` : 'DFØ'} og Stortingets saldert budsjett ${y}. Kapitler som har byttet navn er utelatt.`;
+}
+
 // ---------- Hundrelappen ----------
 function hundred() {
   const flows = (outF.get('statskassen') ?? []).filter((f) => !byId.get(f.til)!.ikkeForbruk);
@@ -456,6 +490,7 @@ async function main() {
   setupLeaders();
   setupChanges();
   setupKommune();
+  setupSpent();
   const used = new Set<string>([...G.flyt.map((f) => f.kilde), ...Object.values(G.noder).map((n) => n.kilde ?? '')]);
   $('sources').innerHTML = Object.entries(G.kilder).filter(([k]) => used.has(k)).map(([, k]) => `<li><a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a></li>`).join('')
     + [...new Map(G.signaler.flatMap((s) => s.kilder).map((k) => [k.url, k])).values()].map((k) => `<li><a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a></li>`).join('');

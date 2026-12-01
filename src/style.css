@@ -154,3 +154,10 @@ footer{border-top:1px solid var(--line)}
 .kleg i{display:inline-block;width:14px;height:10px;border-radius:3px;background:var(--sky);margin-right:6px;vertical-align:middle}
 .kleg i.hi{background:var(--acc)}.kleg i.m{width:2px;height:14px;background:var(--node)}
 @media (max-width:600px){.ktab .kbar{display:none}}
+.spent{margin:6px 0 12px}.spent .sl{display:flex;justify-content:space-between;gap:10px;margin:0 0 6px;font-size:14px}
+.spent .sl span{color:var(--mut);font-variant-numeric:tabular-nums}
+.sb{position:relative;height:10px;background:var(--soft);border-radius:5px}
+.sb i{position:absolute;inset:0 auto 0 0;background:var(--sky);border-radius:5px}
+.sb.over i{background:var(--acc)}
+.sb b{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--node)}
+.spent .sub{margin-top:6px}

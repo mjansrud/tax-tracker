@@ -138,6 +138,33 @@ for (const aar of [2024, 2025]) {
   for (const n of Object.values(noder)) if (n.type === 'omrade' && depSum[n.navn] !== undefined) (n.historikk ??= {})[aar] = depSum[n.navn];
 }
 
+// 4b. Statsregnskapet (DFØ): hva som faktisk ble brukt. data/seed/regnskap/, scripts/fetch-statsregnskap.ts
+const regnMeta: any[] = existsSync(join(ROOT, 'data/seed/regnskap/meta.json')) ? readJson<any[]>('data/seed/regnskap/meta.json') : [];
+const kapOmr = new Map(flyt.filter((f) => f.fra.startsWith('omrade-') && f.til.startsWith('kap-')).map((f) => [f.til, f.fra]));
+for (const m of regnMeta) {
+  const f = `data/seed/regnskap/utgifter-${m.aar}.csv`;
+  if (!existsSync(join(ROOT, f))) continue;
+  const MNDN = ['januar', 'februar', 'mars', 'april', 'mai', 'juni', 'juli', 'august', 'september', 'oktober', 'november', 'desember'];
+  kilder[`regnskap${m.aar}`] = { tittel: `DFØ: Statsregnskapet, utgifter ${MNDN[m.mnd - 1]} ${m.aar}${m.mnd < 12 ? ' (foreløpig, hittil i år)' : ''}`, url: m.side, type: 'offentlig_primær', hentet: m.hentet };
+  const add = (n: GNode | undefined, r: any) => {
+    if (!n) return;
+    const x = ((n.regnskap ??= {})[m.aar] ??= { mnd: m.mnd, bevilget: 0, regnskap: 0, overfort: 0 });
+    x.bevilget += num(r.samlet_1000) * 1000; x.regnskap += num(r.regnskap_1000) * 1000; x.overfort += num(r.overfort_1000) * 1000;
+  };
+  const navnOk = (a: string, b: string, k = 12) => slug(a).slice(0, k) === slug(b).slice(0, k);
+  let treff = 0;
+  for (const r of readCsv(f)) {
+    const kap = noder['kap-' + r.kapittel];
+    if (!kap || !navnOk(kap.navn, r.kapittelnavn, 10)) { if (kap && process.env.DEBUG) console.log(kap.navn, "≠", r.kapittelnavn); continue; }
+    treff++;
+    add(kap, r);
+    add(noder[kapOmr.get(kap.id) ?? ''], r);
+    const post = noder[`post-${r.kapittel}-${r.post}`];
+    if (post && navnOk(post.navn, r.postnavn)) add(post, r);
+  }
+  if (treff < 800) feil.push(`Statsregnskap ${m.aar}: bare ${treff} poster koblet`);
+}
+
 // 5. Mottakere: kapitler som i sin helhet går til én virksomhet eller ett selskap
 for (const r of readCsv('data/seed/mottakere.csv')) {
   const id = 'mottaker-' + slug(r.id);

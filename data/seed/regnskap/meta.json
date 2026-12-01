@@ -1,0 +1,18 @@
+[
+  {
+    "aar": 2025,
+    "mnd": 12,
+    "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2025",
+    "fil": "https://www.dfo.no/sites/default/files/2026-02/utgifter_til_staten_desember_2025-uformatert.xlsx",
+    "hentet": "2026-12-01",
+    "poster": 1250
+  },
+  {
+    "aar": 2026,
+    "mnd": 10,
+    "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-oktober-2026",
+    "fil": "https://www.dfo.no/sites/default/files/2026-11/utgifter-oktober-2026-uformatert.xlsx",
+    "hentet": "2026-12-01",
+    "poster": 1238
+  }
+]

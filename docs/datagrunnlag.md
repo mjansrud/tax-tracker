@@ -9,6 +9,7 @@ Tallene ligger i `data/seed/`, og `scripts/build-graph.ts` kontrollerer alle sum
 | Kapittelsummer, 14 departementer (kap. 1–1161) | Stortinget, *Saldert budsjett 2026*: https://www.stortinget.no/globalassets/pdf/budsjettsiden/statsbudsjettet-2026/saldert-budsjett-2026.pdf | kr |
 | Alle utgiftskapitler og -poster (inkl. folketrygden) | Saldert budsjett 2026, lest med `scripts/parse-saldert.ts` | kr |
 | Utvikling 2024 og 2025 per kapittel og post | Stortinget, *Bevilgningsvedtak i saldert budsjett 2024/2025*, samme parser, lagret i `data/seed/historikk/` | kr |
+| Hva som faktisk ble brukt per kapittel og post (2025 hele året, 2026 hittil i år) | DFØ, månedlige rapporter fra statsregnskapet (Excel, NLOD), hentet med `scripts/fetch-statsregnskap.ts` til `data/seed/regnskap/` | 1000 kr |
 | Hva kommunene bruker penger på, per kommune og tjeneste | SSB, KOSTRA tabell 12362 (netto driftsutgifter, kommunekonsern), hentet med `scripts/fetch-kostra.ts` til `data/seed/kostra.json` | 1000 kr og kr per innbygger |
 
 ## Kontrollsummer (alle stemmer til kronen)
@@ -24,6 +25,13 @@ Tallene ligger i `data/seed/`, og `scripts/build-graph.ts` kontrollerer alle sum
 - Noen kapittelnavn er forkortet eller presisert (f.eks. kap. 43 «Sivilombudet», kap. 44 «EOS-utvalget»).
 - Endringer etter salderingen (revidert nasjonalbudsjett, nysaldering) er ikke med.
 
+## Statsregnskapet
+- DFØ publiserer hver måned et regneark med overført fra året før, bevilgning, samlet bevilgning og regnskap hittil i år per kapittel og post. Desember-tallene er bekreftet av departementene og publiseres normalt i februar eller mars.
+- Postene summeres og sjekkes mot arkets totalrad før de lagres. Kapitler kobles på nummer og navn, så et kapittel som har fått nytt innhold under samme nummer ikke blandes.
+- «Samlet bevilgning» inkluderer endringer Stortinget gjør gjennom året og penger overført fra året før. Den er derfor ofte høyere enn saldert budsjett.
+- Mer brukt enn bevilget skjer på overslagsbevilgninger (regelstyrte ordninger som trygd og renter). Ubrukte penger på poster merket «kan overføres» kan tas med til neste år, så de er ikke nødvendigvis spart.
+- Lese-scriptet `scripts/xlsx.ts` bruker `unzip` og har ingen avhengigheter.
+
 ## KOSTRA
 - Netto driftsutgifter er det kommunene betaler med frie inntekter, altså skatt og rammetilskudd. Derfor brukes netto, ikke brutto.
 - Vann, avløp og renovasjon og næringsforvaltning er utelatt fordi de i hovedsak dekkes av gebyrer og salg. Fellesutgifter er utelatt fordi de er negative på grunn av pensjonsføringer.
@@ -32,8 +40,8 @@ Tallene ligger i `data/seed/`, og `scripts/build-graph.ts` kontrollerer alle sum
 - Mottakeren «Kommunene» får postene 60–67 i kap. 571. Post 21 er statens egne driftsutgifter og går ikke til kommunene.
 
 ## Neste nivåer
-1. Statsregnskapet (DFØ) for faktiske utbetalinger. statsregnskapet.no har ingen enkel nedlasting, og Gul bok på regjeringen.no er bak en tilgangssperre for automatiske klienter.
-2. KOSTRA for fylkeskommunene (kap. 572).
+1. KOSTRA for fylkeskommunene (kap. 572).
+2. DFØ sitt rådatauttrekk etter artskonto (lønn, konsulenter, husleie per virksomhet).
 3. Doffin/TED for offentlige kontrakter (utlysninger og tildelinger, ikke utbetalinger).
 5. Tilskuddsmottakere der det finnes åpne data (Forskningsrådets prosjektbank, Norads bistandsstatistikk, Landbruksdirektoratet).
 

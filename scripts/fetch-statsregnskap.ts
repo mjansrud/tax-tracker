@@ -1,0 +1,63 @@
+// Henter statsregnskapet fra DFØ: hva som faktisk ble brukt per kapittel og post.
+// DFØ publiserer månedlige rapporter i Excel (NLOD-lisens). Vi henter
+//  - desember-rapporten for fjoråret (hele året, bekreftet av departementene)
+//  - siste månedsrapport for inneværende år (foreløpige tall hittil i år)
+// og lagrer dem som CSV i data/seed/regnskap/. Bygget kontrollerer at postene summerer til totalen.
+import { writeFileSync, mkdirSync, mkdtempSync } from 'node:fs';
+import { join } from 'node:path';
+import { tmpdir } from 'node:os';
+import { ROOT } from './lib.ts';
+import { readXlsx } from './xlsx.ts';
+
+const BASE = 'https://www.dfo.no';
+const LISTE = (y: number) => `${BASE}/fagomrader/statlig-regnskap/rapportering-til-statsregnskapet/manedlige-rapporter-fra-statsregnskapet/manedlige-rapporter-${y}`;
+const MND = ['januar', 'februar', 'mars', 'april', 'mai', 'juni', 'juli', 'august', 'september', 'oktober', 'november', 'desember'];
+const UA = { 'user-agent': 'skatteflyt-datasjekk (+https://github.com/mjansrud/tax-tracker)' };
+const text = async (u: string) => { const r = await fetch(u, { headers: UA }); if (!r.ok) throw new Error(`${u}: HTTP ${r.status}`); return r.text(); };
+
+async function hent(aar: number, kunDesember: boolean) {
+  const liste = await text(LISTE(aar));
+  const sider = [...liste.matchAll(/href="(\/nyhetsarkiv\/manedlig-regnskap-([a-z]+)-(\d{4}))"/g)]
+    .map((m) => ({ url: BASE + m[1], mnd: MND.indexOf(m[2]) + 1 })).filter((s) => s.mnd > 0 && (!kunDesember || s.mnd === 12))
+    .sort((a, b) => b.mnd - a.mnd);
+  if (!sider.length) throw new Error(`Fant ingen månedsrapport for ${aar}`);
+  const side = sider[0];
+  const html = await text(side.url);
+  const fil = /href="([^"]*utgifter[^"]*uformatert\.xlsx)"/i.exec(html)?.[1];
+  if (!fil) throw new Error(`Fant ikke uformatert utgiftsfil på ${side.url}`);
+  const url = fil.startsWith('http') ? fil : BASE + fil;
+  const res = await fetch(url, { headers: UA });
+  if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
+  const tmp = join(mkdtempSync(join(tmpdir(), 'dfo-')), 'utg.xlsx');
+  writeFileSync(tmp, Buffer.from(await res.arrayBuffer()));
+  const rows = readXlsx(tmp);
+  const head = rows.findIndex((r) => r[0] === 'Departement');
+  if (head < 0) throw new Error('Fant ikke overskriftsraden');
+  const h = rows[head].map((x) => String(x ?? '').trim());
+  const ix = (name: string) => { const i = h.indexOf(name); if (i < 0) throw new Error(`Mangler kolonnen «${name}»`); return i; };
+  const cK = ix('Kapittel'), cKT = h.indexOf('Tekst', cK), cP = ix('Post'), cPT = h.indexOf('Tekst', cP);
+  const [cO, cB, cS, cR] = ['Overført fra i fjor', 'Bevilgning', 'Samlet bevilgning', 'Regnskap HIÅ'].map(ix);
+  const out = ['kapittel;post;kapittelnavn;postnavn;overfort_1000;bevilgning_1000;samlet_1000;regnskap_1000'];
+  let sum = 0, total: number | null = null;
+  for (const r of rows.slice(head + 1)) {
+    const k = String(r[cK] ?? ''), p = String(r[cP] ?? '');
+    if (/^\d{4}$/.test(k) && /^\d{2}$/.test(p)) {
+      const n = (i: number) => Math.round(Number(r[i] ?? 0));
+      out.push([Number(k), Number(p), String(r[cKT]).replace(/:$/, '').trim(), String(r[cPT]).trim(), n(cO), n(cB), n(cS), n(cR)].join(';'));
+      sum += Number(r[cR] ?? 0);
+    } else if (r[cK] == null && typeof r[cR] === 'number') total = r[cR] as number;
+  }
+  if (total !== null && Math.abs(total - sum) > 5) throw new Error(`Postene summerer til ${sum}, men totalen er ${total}`);
+  mkdirSync(join(ROOT, 'data/seed/regnskap'), { recursive: true });
+  writeFileSync(join(ROOT, `data/seed/regnskap/utgifter-${aar}.csv`), out.join('\n') + '\n');
+  console.log(`statsregnskap ${aar}: ${out.length - 1} poster, ${MND[side.mnd - 1]}, regnskap ${Math.round(sum / 1e6)} mrd`);
+  return { aar, mnd: side.mnd, side: side.url, fil: url, hentet: new Date().toISOString().slice(0, 10), poster: out.length - 1 };
+}
+
+const naa = new Date().getFullYear();
+const meta: any[] = [];
+for (const [aar, des] of [[naa - 1, true], [naa, false]] as const) {
+  try { meta.push(await hent(aar, des)); } catch (e) { console.warn(`statsregnskap ${aar}: ${e}`); }
+}
+if (!meta.length) process.exit(1);
+writeFileSync(join(ROOT, 'data/seed/regnskap/meta.json'), JSON.stringify(meta, null, 2) + '\n');
