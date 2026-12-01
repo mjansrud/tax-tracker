@@ -198,6 +198,7 @@ export function buildStories(c: Ctx): Story[] {
 }
 
 export const KPI_KILDE: Kilde = KPI.kilde;
+export const KPI_AAR = KPI.aar as Record<string, number>;
 const KPI_LAST = Object.keys(KPI.aar).sort().at(-1)!;
 const kpi = (y: string) => (KPI.aar as Record<string, number>)[y];
 /** «2018-kr» → 2018, «1.7.2023» → 2023, «Q4 2023-kr» → 2023. Løpende kroner gir null. */
