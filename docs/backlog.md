@@ -19,6 +19,7 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 - [ ] Kontroll: varsle når regnskapet avviker kraftig fra bevilgningen (alle kapitler har regnskapskobling i dag).
 
 ## Ferdig
+- [x] Kommunenes og fylkeskommunenes leverandører (12 største kommuner, alle fylkeskommuner): i kommune- og fylkespanelet, som eget valg i «Hvem får mest av de offentlige innkjøpene?», og på selskapssidene sammen med statlige kontrakter
 - [x] «Hva betyr et kutt eller en økning?» i panelet: glidebryter −30 % til +30 %, virkning per innbygger, for deg, per mottaker (trygd), hva det tilsvarer, og fordelt på mottakerne
 - [x] «Hvem får mest av statens innkjøp?»: de 300 største leverandørene på tvers av 50 innkjøpere (felles anskaffelser telt én gang), med ett tilbud, uten konkurranse og konkursstatus
 - [x] Data delt i kjerne (graph.json, strømmen) og detaljer (detaljer.json: støtte, innkjøp, jordbruk, KOSTRA, virksomheter), hentet samtidig; strømmen vises uten å vente på detaljene (165 kB gzip mindre før første visning)

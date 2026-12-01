@@ -157,6 +157,9 @@ function share(n: RNode) {
   return `${pct(v / G.meta.total)} av statens utgifter i ${G.meta.aar}`;
 }
 
+// «2023-11» → «november 2023»
+const maaned = (s: string) => /^\d{4}-\d{2}/.test(s) ? new Date(s.slice(0, 7) + '-01').toLocaleDateString('nb-NO', { month: 'long', year: 'numeric' }) : s;
+
 // ---------- Hva betyr et kutt eller en økning? ----------
 // Et mekanisk regnestykke: beløpet endres med valgt prosent, og alle ledd under endres like mye i prosent.
 function endring(n: RNode) {
@@ -342,9 +345,9 @@ function buildOrgs() {
   }
   // Leverandører utenfor topp 25 hos hver innkjøper får kontraktene fra den samlede listen
   const K = new Map((G.kjopere ?? []).map((k) => [k.id, k]));
-  for (const l of G.leverandorer?.topp ?? []) if (l.orgnr) {
+  for (const LV of [G.leverandorer, G.leverandorerKommunal]) for (const l of LV?.topp ?? []) if (l.orgnr) {
     const o = get(l.orgnr, titleCase(l.navn));
-    for (const k of l.kjopere) if (!(o.kjop ?? []).some((x) => x.kjoper === k.navn)) (o.kjop ??= []).push({ kjoper: k.navn, node: k.node, sum: k.sum, antall: k.antall, delt: 0, fra: K.get(k.id)?.fra ?? G.leverandorer!.fra ?? '', kilde: K.get(k.id)?.kilde ?? G.leverandorer!.kilde });
+    for (const k of l.kjopere) if (!(o.kjop ?? []).some((x) => x.kjoper === k.navn)) (o.kjop ??= []).push({ kjoper: k.navn, node: k.node, sum: k.sum, antall: k.antall, delt: 0, fra: K.get(k.id)?.fra ?? LV!.fra ?? '', kilde: K.get(k.id)?.kilde ?? LV!.kilde });
   }
   for (const [pid, d] of Object.entries<any>(G.prosjekter ?? {})) for (const k of d.prosjekt?.kontrakter ?? []) {
     const nr = k.leverandor?.orgnr; if (!nr || !/^\d{9}$/.test(nr)) continue;
@@ -383,7 +386,7 @@ function orgRoute(orgnr: string) {
   $('panel').innerHTML = `<p class="type">Selskap eller organisasjon · org.nr. ${orgnr}</p><h2>${esc(o.navn)}</h2>
     <p class="amount">${fmtKr(tot)}</p><p class="sub">Registrert støtte og kontrakter fra det offentlige i dataene våre.</p>
     ${o.stotte.length ? `<h3>Støtte og tilskudd</h3><ul class="lst">${o.stotte.sort((a, b) => b.sum - a.sum).map((s) => `<li><span style="flex:1;color:inherit;white-space:normal">${s.node ? `<button data-go="${esc(s.node)}">${esc(s.giver)}</button>` : esc(s.giver)}${s.formaal ? `<div class="sure">${esc(s.formaal)}</div>` : ''}${s.antall > 1 ? `<div class="sure">${s.antall} tildelinger</div>` : ''}</span><span>${fmtKr(s.sum)}</span></li>`).join('')}</ul>` : ''}
-    ${o.kjop?.length ? `<h3>Kontrakter med statlige innkjøpere</h3><ul class="lst">${o.kjop.sort((a, b) => b.sum - a.sum).map((k) => `<li><span style="flex:1;color:inherit;white-space:normal">${k.node ? `<button data-go="${esc(k.node)}">${esc(k.kjoper)}</button>` : esc(k.kjoper)}<div class="sure">${k.antall} ${k.antall === 1 ? 'kontrakt' : 'kontrakter'} siden ${esc(k.fra)}${k.delt > 0 ? `, pluss rammeavtaler delt med andre på ${fmtKr(k.delt)}` : ''}</div></span><span><a href="${esc(G.kilder[k.kilde]?.url ?? '')}" rel="noopener">${fmtKr(k.sum)}</a></span></li>`).join('')}</ul><p class="sub">Tildelt kontraktsverdi fra kunngjøringer i TED, ikke utbetalinger. Rammeavtaler oppgis ofte med maksimal verdi.</p>` : ''}
+    ${o.kjop?.length ? `<h3>Kontrakter med offentlige innkjøpere</h3><ul class="lst">${o.kjop.sort((a, b) => b.sum - a.sum).map((k) => `<li><span style="flex:1;color:inherit;white-space:normal">${k.node ? `<button data-go="${esc(k.node)}">${esc(k.kjoper)}</button>` : esc(k.kjoper)}<div class="sure">${k.antall} ${k.antall === 1 ? 'kontrakt' : 'kontrakter'} siden ${esc(maaned(k.fra))}${k.delt > 0 ? `, pluss rammeavtaler delt med andre på ${fmtKr(k.delt)}` : ''}</div></span><span><a href="${esc(G.kilder[k.kilde]?.url ?? '')}" rel="noopener">${fmtKr(k.sum)}</a></span></li>`).join('')}</ul><p class="sub">Tildelt kontraktsverdi fra kunngjøringer i TED, ikke utbetalinger. Rammeavtaler oppgis ofte med maksimal verdi.</p>` : ''}
     ${o.kontrakter.length ? `<h3>Kontrakter i store prosjekter</h3><ul class="lst">${o.kontrakter.map((k) => `<li><span style="flex:1;color:inherit;white-space:normal"><button data-go="${esc(k.prosjekt)}">${esc(byId.get(k.prosjekt)?.navn ?? k.prosjekt)}</button><div class="sure">${esc(k.navn)}</div></span><span>${k.belop ? fmtKr(k.belop) + (k.delt ? '*' : '') : '–'}</span></li>`).join('')}</ul>${o.kontrakter.some((k) => k.delt) ? '<p class="sub">* Rammeavtale delt mellom flere leverandører. Beløpet er den samlede rammen.</p>' : ''}` : ''}
     ${o.node ? `<p><button data-go="${esc(o.node)}">Se virksomheten i budsjettet</button></p>` : ''}
     <p class="src">Mer om selskapet: <a href="${brreg(orgnr)}" rel="noopener">Enhetsregisteret</a>${S && o.stotte.length ? ' · Støtte: ' + [...new Set(o.stotte.map((s) => s.kilde ?? S.kilde))].map((k) => `<a href="${esc(G.kilder[k]?.url ?? '')}" rel="noopener">${({ kultur: 'Kulturdirektoratets vedtaksliste', landbruk: 'Landbruksdirektoratet' } as Record<string, string>)[k] ?? 'Støtteregisteret'}</a>`).join(' · ') : ''}</p>`;
@@ -565,7 +568,7 @@ function kjoperPanel(id: string) {
   return (G.kjopere ?? []).filter((k) => k.node === id).map((k) => {
     const src = G.kilder[k.kilde];
     return `<h3>Største leverandører: ${esc(k.navn)}</h3>
-    <p class="sub">${fmtKr(k.sum)} i tildelte kontrakter til ${k.leverandorer.toLocaleString('nb-NO')} leverandører siden ${esc(k.fra)} (${k.kunngjoringer.toLocaleString('nb-NO')} kunngjøringer). Kontraktsverdi, ikke utbetalinger.${k.merknad ? ' ' + esc(k.merknad) + '.' : ''}</p>
+    <p class="sub">${fmtKr(k.sum)} i tildelte kontrakter til ${k.leverandorer.toLocaleString('nb-NO')} leverandører siden ${esc(maaned(k.fra))} (${k.kunngjoringer.toLocaleString('nb-NO')} kunngjøringer). Kontraktsverdi, ikke utbetalinger.${k.merknad ? ' ' + esc(k.merknad) + '.' : ''}</p>
     <ul class="lst">${k.topp.slice(0, 8).map((l) => `<li>${l.orgnr ? `<a href="#o-${l.orgnr}" style="flex:1;padding:9px 0;white-space:normal">${esc(titleCase(l.navn))}</a>` : `<span style="flex:1;padding:9px 0;white-space:normal">${esc(titleCase(l.navn))}</span>`}<span>${l.sum > 0 ? fmtKr(l.sum) : 'delt'}</span></li>`).join('')}</ul>
     ${k.signaler.length ? `<ul class="sub" style="padding-left:18px">${k.signaler.map((s) => `<li>${esc(s.tekst)}</li>`).join('')}</ul>` : ''}
     <p class="src">Kilde: <a href="${esc(src?.data ?? src?.url ?? '')}" rel="noopener">${esc(src?.tittel ?? 'TED')}</a>, hentet ${esc(src?.hentet ?? '')}. ${esc(src?.beregning ?? '')}</p>`;
@@ -853,11 +856,16 @@ function llPlot(rows: Leder[]) {
 
 // ---------- Største leverandører på tvers av innkjøperne ----------
 function setupInnkjop() {
-  const L = G.leverandorer; if (!L?.topp.length) { $('innkjop').hidden = true; return; }
-  const topp10 = L.topp.slice(0, 10).reduce((s, l) => s + l.sum, 0);
-  $('innsum').textContent = `${L.antall.toLocaleString('nb-NO')} leverandører fikk ${fmtKr(L.sum)} i kontrakter fra ${L.innkjopere} innkjøpere${L.fra ? ` siden ${/^\d{4}-\d{2}/.test(L.fra) ? new Date(L.fra.slice(0, 7) + '-01').toLocaleDateString('nb-NO', { month: 'long', year: 'numeric' }) : L.fra}` : ''}. De ti største fikk ${pct(L.andelTopp10)} (${fmtKr(topp10)}).`;
-  let all = false;
+  const valg: [string, string, typeof G.leverandorer][] = [['stat', 'Staten', G.leverandorer], ['kommunal', 'Kommuner og fylkeskommuner', G.leverandorerKommunal]];
+  const finnes = valg.filter(([, , L]) => L?.topp.length);
+  if (!finnes.length) { $('innkjop').hidden = true; return; }
+  let cur = finnes[0][0], all = false;
   const draw = () => {
+    const [, hvem, L0] = finnes.find((v) => v[0] === cur)!; const L = L0!;
+    $('innchips').innerHTML = finnes.length > 1 ? finnes.map(([id, t]) => `<button aria-pressed="${id === cur}" data-inn="${id}">${esc(t)}</button>`).join('') : '';
+    const topp10 = L.topp.slice(0, 10).reduce((s, l) => s + l.sum, 0);
+    const fra = L.fra ? ` siden ${maaned(L.fra)}` : '';
+    $('innsum').textContent = `${hvem}: ${L.antall.toLocaleString('nb-NO')} leverandører fikk ${fmtKr(L.sum)} i kontrakter fra ${L.innkjopere} innkjøpere${fra}. De ti største fikk ${pct(L.andelTopp10)} (${fmtKr(topp10)}).${cur === 'kommunal' ? ' Med er de tolv største kommunene og alle fylkeskommunene.' : ''}`;
     const show = all ? L.topp : L.topp.slice(0, 15);
     $('inntab').innerHTML = `<thead><tr><th>Leverandør</th><th class="fm">Innkjøpere</th><th class="num">Kontrakter</th><th class="num">Beløp</th></tr></thead><tbody>${show.map((l) => {
       const kj = l.kjopere.slice().sort((a, b) => b.sum - a.sum);
@@ -867,11 +875,12 @@ function setupInnkjop() {
         <td class="fm"><span class="sure">${esc(kjTxt)}</span></td><td class="num">${l.antall}${merk ? `<div class="sure">${esc(merk)}</div>` : ''}</td><td class="num">${fmtKr(l.sum)}${l.delt ? `<div class="sure">+ ${fmtKr(l.delt)} delt</div>` : ''}</td></tr>`;
     }).join('')}</tbody>`;
     const b = $('innmore'); b.hidden = L.topp.length <= 15; b.textContent = all ? 'Vis færre' : `Vis alle ${L.topp.length}`;
+    const k = G.kilder[L.kilde];
+    $('innsrc').innerHTML = k ? `Kilde: <a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a>. ${esc(k.beregning ?? '')}` : '';
   };
   $('innmore').addEventListener('click', () => { all = !all; draw(); });
+  $('innchips').addEventListener('click', (e) => { const b = (e.target as Element).closest('[data-inn]') as HTMLElement | null; if (b) { cur = b.dataset.inn!; all = false; draw(); } });
   draw();
-  const k = G.kilder[L.kilde];
-  $('innsrc').innerHTML = k ? `Kilde: <a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a>. ${esc(k.beregning ?? '')}` : '';
 }
 
 function setupDirectors() {
@@ -931,7 +940,7 @@ async function main() {
   setupChanges();
   setupDekning();
   if (G.kontroll) $("kontroll").textContent = `Ved siste oppdatering (${new Date(G.kontroll.bygget).toLocaleDateString("nb-NO", { day: "numeric", month: "long", year: "numeric" })}) stemte alle ${G.kontroll.antall.toLocaleString("nb-NO")} kontrollsummene til kronen. Blant annet sender hvert ledd i pengestrømmen videre nøyaktig det det får inn.`;
-  const used = new Set<string>([...G.flyt.map((f) => f.kilde), ...Object.values(G.noder).map((n) => n.kilde ?? ''), ...Object.keys(G.kilder).filter((k) => /^(regnskap|raadata|saldert20|kostra|stotte|helse|forskning|kultur|ytelser|kjoper-|landbruk|uh|moms|fylker)/.test(k))]);
+  const used = new Set<string>([...G.flyt.map((f) => f.kilde), ...Object.values(G.noder).map((n) => n.kilde ?? ''), ...Object.keys(G.kilder).filter((k) => /^(regnskap|raadata|saldert20|kostra|stotte|helse|forskning|kultur|ytelser|kjoper-|leverandorer|landbruk|uh|moms|fylker)/.test(k))]);
   const srcs = [...Object.entries(G.kilder).filter(([k]) => used.has(k)).map(([, k]) => k), ...new Map(G.signaler.flatMap((s) => s.kilder).map((k) => [k.url, k])).values()];
   const ted = srcs.filter((k) => /ted\.europa\.eu/.test(k.url)), other = srcs.filter((k) => !ted.includes(k));
   const li = (k: { url: string; tittel: string }) => `<li><a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a></li>`;
