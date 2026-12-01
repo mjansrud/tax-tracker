@@ -466,5 +466,25 @@
  "eidsiva-2024-ks": {
   "status": "funnet_men_spredt",
   "kjort": "2026-12-01"
+ },
+ "hso-2023-ad": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "hso-2022-ad": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "hb-2023-ad": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "hb-2022-ad": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "hmr-2022-ad": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
  }
 }
