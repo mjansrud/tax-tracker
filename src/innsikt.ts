@@ -24,11 +24,24 @@ function table(rows: Record<string, unknown>[], title?: string) {
 }
 const ul = (xs?: string[]) => (xs?.length ? `<ul>${xs.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : '');
 
+/** Liten søylegraf for den første serien i kroner (eller den første tallserien). */
+function chart(serie: any) {
+  if (!serie?.aar?.length) return '';
+  const keys = Object.keys(serie).filter((k) => k !== 'aar' && Array.isArray(serie[k]) && serie[k].length === serie.aar.length && serie[k].every((v: unknown) => typeof v === 'number'));
+  const k = keys.find((x) => /_kr$/.test(x)) ?? keys[0];
+  if (!k) return '';
+  const v: number[] = serie[k], max = Math.max(...v);
+  const lab = k.replace(/_kr$/, '').replace(/_/g, ' ').replace(/faste (\d{4})/, 'i faste $1-kroner');
+  const f = (x: number) => (/_kr$/.test(k) ? fmtKr(x) : nf(x));
+  return `<h4>Utvikling: ${esc(lab)}</h4><div class="hist">${v.map((x, i) => `<div><i style="height:${Math.max(2, (x / max) * 54)}px"></i><span>${esc(f(x))}</span><b>${serie.aar[i]}</b></div>`).join('')}</div>`;
+}
+
 function detail(d: any) {
   const tabs = Object.keys(d).filter((k) => /^tabell(_|$)/.test(k) && !k.endsWith('_tittel') && Array.isArray(d[k]));
   const ks: Kilde[] = d.kilder ?? [];
   return `
     ${d.hvorfor_viktig ? `<h4>Hvorfor det er viktig</h4><p>${esc(d.hvorfor_viktig)}</p>` : ''}
+    ${chart(d.serie)}
     ${tabs.map((k) => table(d[k], d[`${k}_tittel`])).join('')}
     ${d.legitime_forklaringer?.length ? `<h4>Kan ha en god grunn</h4>${ul(d.legitime_forklaringer)}` : ''}
     ${d.forbehold?.length ? `<h4>Forbehold</h4>${ul(d.forbehold)}` : ''}
