@@ -260,14 +260,17 @@ const historikk = existsSync(join(ROOT, histFil)) ? (() => {
   const h = readJson<any>(histFil);
   const aar = Object.keys(h.aar).map(Number).sort();
   const rader: number[][] = [];
+  // Historikken lastes som egen fil, med egen strengtabell.
+  const strenger: string[] = [], sIdx = new Map<string, number>();
+  const HS = (x: string) => { if (!sIdx.has(x)) sIdx.set(x, strenger.push(x) - 1); return sIdx.get(x)!; };
   for (const [i, y] of aar.entries()) for (const r of h.aar[y]) {
-    rader.push([i, nr(r[0]), nr(r[1]), S(String(r[2]).trim()), S(no(r[3])), S(no(r[4])), S(no(r[5])), r[6]]);
+    rader.push([i, nr(r[0]), nr(r[1]), HS(String(r[2]).trim()), HS(no(r[3])), HS(no(r[4])), HS(no(r[5])), r[6]]);
   }
   for (const y of aar) {
     const sum = h.aar[y].reduce((t: number, r: any[]) => t + r[6], 0);
     if (KONTROLL[y] && Math.abs(sum / 1e9 - KONTROLL[y].mrd) > 0.05) feil.push(`Historikk ${y}: ${(sum / 1e9).toFixed(2)} mrd, Norad oppgir ${KONTROLL[y].mrd}`);
   }
-  return { aar, felt: ['aar', 'kap', 'post', 'partner', 'gruppe', 'land', 'omrade', 'kr'], rader };
+  return { aar, felt: ['aar', 'kap', 'post', 'partner', 'gruppe', 'land', 'omrade', 'kr'], strenger, rader };
 })() : null;
 if (feil.length) { console.error('Kontroll feilet (bistand):\n - ' + feil.join('\n - ')); process.exit(1); }
 
@@ -280,7 +283,6 @@ const ut = {
   afelt: AFELT,
   spor: SPOR,
   strenger,
-  historikk,
   // Avtaledetaljer lagres én gang per (ramme)avtale; kobling sier hvilken rammeavtale et underavtalenummer hører til.
   detaljer: Object.fromEntries(Object.entries<any>(det).map(([k, d]) => [k, { type: d.type, fra: d.fra, til: d.til, avtalt: d.avtalt, totalt: d.totalt, underavtaler: d.underavtaler, aar: d.aar }])),
   kobling: Object.fromEntries(Object.entries(kobling).filter(([n, b]) => n !== b)),
@@ -292,6 +294,7 @@ const ut = {
 };
 mkdirSync(join(ROOT, 'public/data'), { recursive: true });
 writeFileSync(join(ROOT, 'public/data/bistand.json'), JSON.stringify(ut));
+if (historikk) writeFileSync(join(ROOT, 'public/data/bistand-historikk.json'), JSON.stringify(historikk));
 // Beskrivelsene er store og trengs bare på avtalesidene, så de lastes for seg.
 writeFileSync(join(ROOT, 'public/data/bistand-tekst.json'), JSON.stringify(raw.beskrivelse));
 console.log(`bistand.json: ${liste.length} avtaler, ${partnere.length} partnere, ${(total / 1e9).toFixed(2)} mrd kr i ${AAR}. ${Object.keys(ocha).length} OCHA-fond, ${iati.length} IATI-aktiviteter. Kontroller OK.`);

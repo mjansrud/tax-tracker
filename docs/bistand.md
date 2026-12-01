@@ -10,13 +10,13 @@ Bistandsdelen (`#b`) lar deg følge norsk bistand fra budsjettkapittel og post, 
 | Avtaledetaljer | Norads avtale-API (samme portal) | Avtaletype, periode, avtalt beløp, utbetalt og planlagt per år |
 | FNs humanitære landfond | UN OCHA Country-Based Pooled Funds ([cbpf.data.unocha.org](https://cbpf.data.unocha.org/)) | Norges innbetaling per fond, fondets tildelinger per organisasjon, fondets egne driftskostnader |
 | Neste ledd hos FN og Verdensbanken | IATI-data via [d-portal.org](https://d-portal.org/) | Aktiviteter der Norge står som giver, med gjennomførende organisasjoner og mottakerland |
-| Tidligere år | Samme Norad-uttrekk for de fire foregående årene, summert per kapittel, post, partner, land og formål | Utvikling over tid for hvert utvalg |
+| Tidligere år | Samme Norad-uttrekk for de ti foregående årene (2015–2024), summert per kapittel, post, partner, land og formål | Utvikling over tid for hvert utvalg |
 | Norfund | [Investment overview](https://www.norfund.no/investment-overview/) (regneark) | Nye investeringer siste år og hele porteføljen, med land og sektor |
 | Signaler | Riksrevisjonen (Dokument 3:4 og 3:12 (2025–2026)) | Se `data/seed/bistand/signaler.json` |
 
 `npm run data:fetch` kjører `scripts/fetch-bistand.ts`, som lagrer alt i `data/seed/bistand/`. Enkeltdeler kan hentes med f.eks. `node scripts/fetch-bistand.ts ocha iati`. Avtaledetaljene tar om lag 20 minutter, fordi Norads API svarer på én avtale om gangen.
 
-`npm run data:build` kjører `scripts/build-bistand.ts`, som skriver `public/data/bistand.json` (om lag 0,4 MB komprimert) og `public/data/bistand-tekst.json` med avtalebeskrivelsene. Filene lastes først når noen åpner en bistandsside eller begynner å søke. Avtalene lagres som rader med en strengtabell, og avtaledetaljer én gang per rammeavtale.
+`npm run data:build` kjører `scripts/build-bistand.ts`, som skriver `public/data/bistand.json` (om lag 0,35 MB komprimert) `public/data/bistand-tekst.json` med avtalebeskrivelsene og `public/data/bistand-historikk.json` med tidligere år (om lag 0,3 MB komprimert hver). Filene lastes først når noen åpner en bistandsside eller begynner å søke. Avtalene lagres som rader med en strengtabell, og avtaledetaljer én gang per rammeavtale.
 
 ## Kontroller
 

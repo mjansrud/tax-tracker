@@ -26,7 +26,6 @@ export interface Bistand {
   spor: { id: string; tittel: string; forklaring: string }[];
   norfund: Norfund | null;
   strenger: string[];
-  historikk: { aar: number[]; rader: number[][] } | null;
   signaler: Sig[];
 }
 
@@ -42,6 +41,9 @@ export interface Ctx {
 
 let B: Bistand | null = null;
 let tekster: Promise<Record<string, string>> | null = null;
+type Historikk = { aar: number[]; strenger: string[]; rader: number[][] };
+let hist: Promise<Historikk | null> | null = null;
+const historikk = () => (hist ??= fetch(new URL('data/bistand-historikk.json', document.baseURI)).then((r) => (r.ok ? r.json() : null)).catch(() => null));
 const beskrivelser = () => (tekster ??= fetch(new URL('data/bistand-tekst.json', document.baseURI)).then((r) => (r.ok ? r.json() : {})).catch(() => ({})) as Promise<Record<string, string>>);
 let laster: Promise<Bistand> | null = null;
 export function load(): Promise<Bistand> {
@@ -240,10 +242,15 @@ function budsjettLenke(b: Bistand, s: State, ctx: Ctx) {
 }
 
 /** Utbetalt per år for samme utvalg (Norads tall for tidligere år). Ikke for filtre som tidligere år mangler. */
-function utvikling(b: Bistand, s: State, total: number) {
-  const h = b.historikk;
-  if (!h || s.a || s.gj || s.ty || s.sp || s.ledd || s.neg || s.over) return '';
-  const st = b.strenger;
+const harUtvikling = (s: State) => !(s.a || s.gj || s.ty || s.sp || s.ledd || s.neg || s.over);
+/** Historikken lastes for seg og fylles inn når den er klar. */
+function fyllUtvikling(b: Bistand, s: State, total: number, ctx: Ctx) {
+  if (!harUtvikling(s)) return;
+  const nå = location.hash;
+  historikk().then((h) => { const el = ctx.panel.querySelector('#butv'); if (h && el && location.hash === nå) el.innerHTML = utvikling(b, h, s, total); });
+}
+function utvikling(b: Bistand, h: Historikk, s: State, total: number) {
+  const st = h.strenger;
   const sum = h.aar.map(() => 0);
   for (const r of h.rader) {
     if (s.k && r[1] !== s.k) continue;
@@ -258,8 +265,11 @@ function utvikling(b: Bistand, s: State, total: number) {
   const max = Math.max(1, ...v.map(Math.abs));
   const forrige = v[v.length - 2];
   const endring = forrige > 0 ? total / forrige - 1 : null;
-  return `<h3>Utvikling</h3><div class="hist">${aar.map((y, i) => `<div><i style="height:${Math.max(2, (Math.max(0, v[i]) / max) * 54)}px"></i><span>${fmtKr(v[i])}</span><b>${y}</b></div>`).join('')}</div>
-    <p class="sub">Utbetalt per år, i løpende kroner.${endring !== null ? ` ${endring >= 0 ? 'Økt' : 'Redusert'} med ${pct(Math.abs(endring))} fra ${b.meta.aar - 1}.` : ''}${s.k ? ' Kapitler og poster blir noen ganger omorganisert, så et hopp kan skyldes at pengene er flyttet.' : ''}</p>`;
+  const første = v.findIndex((x) => x > 0);
+  const lang = første >= 0 && første < v.length - 2 ? total / v[første] - 1 : null;
+  // Beløpene står i teksten under og i tooltip, så søylene får plass også på mobil.
+  return `<h3>Utvikling</h3><div class="hist">${aar.map((y, i) => `<div title="${y}: ${fmtKr(v[i])}"><i style="height:${Math.max(2, (Math.max(0, v[i]) / max) * 54)}px"></i><b>${i === 0 || i === aar.length - 1 || y % 5 === 0 ? y : `’${String(y).slice(2)}`}</b></div>`).join('')}</div>
+    <p class="sub">${fmtKr(total)} i ${b.meta.aar}, utbetalt i løpende kroner.${endring !== null ? ` ${endring >= 0 ? 'Økt' : 'Redusert'} med ${pct(Math.abs(endring))} fra ${b.meta.aar - 1} (${fmtKr(forrige)})` : ''}${lang !== null && isFinite(lang) ? `${endring !== null ? ',' : ''} ${lang >= 1 ? `${endring !== null ? 'og ' : ''}${(1 + lang).toLocaleString('nb-NO', { maximumFractionDigits: lang >= 9 ? 0 : 1 })} ganger så mye som i ${aar[første]} (${fmtKr(v[første])})` : `${endring !== null ? 'og ' : ''}${lang >= 0 ? 'økt' : 'redusert'} med ${pct(Math.abs(lang))} fra ${aar[første]} (${fmtKr(v[første])})`}.` : endring !== null ? '.' : ''}${s.k ? ' Kapitler og poster blir noen ganger omorganisert, så et hopp kan skyldes at pengene er flyttet.' : ''}</p>`;
 }
 
 function panelOversikt(b: Bistand, s: State, as: Avtale[], d: Dim, gs: Grp[], total: number, ctx: Ctx) {
@@ -275,7 +285,7 @@ function panelOversikt(b: Bistand, s: State, as: Avtale[], d: Dim, gs: Grp[], to
     <p class="sub">${t.length ? `${pct(total / b.meta.total)} av norsk bistand i ${b.meta.aar}. ` : ''}${as.length.toLocaleString('nb-NO')} ${as.length === 1 ? 'avtale' : 'avtaler'}${np > 1 ? ` med ${np.toLocaleString('nb-NO')} partnere` : ''}.</p>
     ${!t.length ? `<p>Dette er alle utbetalinger av norsk bistand i ${b.meta.aar}, avtale for avtale, slik Norad publiserer dem. Klikk deg ned fra budsjettkapittel og post til organisasjonen som fikk pengene, landet og selve avtalen. Der det finnes offentlige data om neste ledd, viser vi hvem som fikk pengene videre.</p>` : ''}
     ${budsjettLenke(b, s, ctx)}
-    ${utvikling(b, s, total)}
+    ${harUtvikling(s) ? '<div id="butv"></div>' : ''}
     ${!s.sp && as.length > 1 ? sporHtml(b, s, as, total) : ''}
     ${s.sp ? `<p class="sub">${esc(b.spor.find((x) => x.id === s.sp)?.forklaring ?? '')}</p>` : ''}
     ${s.k ? (() => { const h = ctx.signaler(s.po != null ? `post-${s.k}-${s.po}` : `kap-${s.k}`); return h ? `<h3>Signaler</h3>${h}` : ''; })() : ''}
@@ -488,6 +498,7 @@ export async function route(h: string, ctx: Ctx) {
   const gs = grupper(b, s, as, d);
   flowView(b, s, as, d, gs, total, ctx);
   ctx.panel.innerHTML = panelOversikt(b, s, as, d, gs, total, ctx);
+  fyllUtvikling(b, s, total, ctx);
   const t = tittelFor(b, s);
   document.title = `${t[t.length - 1] ?? 'Bistand'} – Skatteflyt`;
 }

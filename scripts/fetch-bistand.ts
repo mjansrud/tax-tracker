@@ -186,7 +186,7 @@ if (skal('iati')) {
 // ---------- 1c. Tidligere år: utbetalinger per kapittel, post, partner og land (for utvikling over tid) ----------
 if (skal('historikk')) {
   const ut: Record<string, (string | number)[][]> = {};
-  for (let y = aar - 4; y < aar; y++) {
+  for (let y = aar - 10; y < aar; y++) {
     const url = `${API}/microdata?from_year=${y}&to_year=${y}&main_region_code=&country_iso_code=&agreement_partner_group_sid=&target_area_code=&chapter_code=&format=csv&language=no`;
     const buf = Buffer.from(await (await get(url)).arrayBuffer());
     const rows = objects(parseCsv((buf[1] === 0 ? buf.toString('utf16le') : buf.toString('utf8')).replace(/^\uFEFF/, '')));
