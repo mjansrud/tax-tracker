@@ -38,6 +38,7 @@ UA = "skatteflyt-innhenter/0.1 (apne offentlige data)"
 TILDELINGSTYPER = "can-standard can-social can-desg can-tran can-modif veat"
 IDAG = date.today().isoformat()
 LOGG = []
+STATUS = {}
 
 
 def logg(*a):
@@ -60,6 +61,12 @@ def http(url, data=None, headers=None, cache=True, forsok=4):
             req = urllib.request.Request(url, data=data, headers=h)
             with urllib.request.urlopen(req, timeout=60) as r:
                 body = r.read()
+                if r.headers.get("Content-Encoding") == "gzip":
+                    import gzip
+                    body = gzip.decompress(body)
+                STATUS[url] = (r.status, r.headers.get("Content-Type"), len(body))
+            if not body:
+                return 204, b""
             if cache:
                 os.makedirs(CACHE, exist_ok=True)
                 with open(sti, "wb") as f:
@@ -163,7 +170,7 @@ def ted_sok(sokeord, fra_dato="20150101"):
         f"FT ~ ({ord_}) AND buyer-country IN (NOR) AND notice-type IN ({TILDELINGSTYPER}) AND publication-date>={fra_dato}",
         f"FT ~ ({ord_}) AND buyer-country IN (NOR)",
     ]
-    felt = ["publication-number", "notice-type", "publication-date", "notice-title", "buyer-name"]
+    felt = ["publication-number", "notice-type", "publication-date", "notice-title", "buyer-name", "links"]
     for q in maler:
         body = {"query": q, "fields": felt, "limit": 250, "scope": "ALL",
                 "onlyLatestVersions": False, "paginationMode": "ITERATION"}
@@ -183,6 +190,8 @@ def ted_sok(sokeord, fra_dato="20150101"):
             body["iterationNextToken"] = tok
         if ok:
             logg(f"  TED: {len(alle)} treff med spørring: {q[:110]}")
+            if alle:
+                logg(f"  Lenker i første treff: {json.dumps(alle[0].get('links'), ensure_ascii=False)[:400]}")
             return alle, q
     return [], None
 
@@ -319,23 +328,47 @@ def _unik(vinnere):
     return ut
 
 
-def ted_kunngjoring(pub, lenker=None):
-    url = None
+TED_XML_ALT = [
+    "https://ted.europa.eu/en/notice/{pub}/xml",
+    "https://ted.europa.eu/udl?uri=TED:NOTICE:{pub}:DATA:EN:XML",
+    "https://ted.europa.eu/en/notice/{pub}/xml?format=xml",
+]
+
+
+def xml_kandidater(pub, lenker):
+    ut = []
     if isinstance(lenker, dict):
-        x = lenker.get("xml") or {}
-        url = x.get("MUL") or next(iter(x.values()), None) if isinstance(x, dict) else None
-    url = url or TED_XML.format(pub=pub)
-    kode, raw = http(url)
-    if kode != 200:
-        logg(f"  Kunne ikke hente XML for {pub} ({kode})")
-        return None
-    try:
-        d = parse_ted_xml(raw)
-    except ET.ParseError as e:
-        logg(f"  Ugyldig XML for {pub}: {e}")
-        return None
-    d["url"] = f"https://ted.europa.eu/en/notice/{pub}/pdf"
-    return d
+        x = lenker.get("xml")
+        if isinstance(x, dict):
+            ut += [x.get("MUL")] + list(x.values())
+        elif isinstance(x, str):
+            ut.append(x)
+    ut += [u.format(pub=pub) for u in TED_XML_ALT]
+    sett, unike = set(), []
+    for u in ut:
+        if u and u not in sett:
+            sett.add(u)
+            unike.append(u)
+    return unike
+
+
+def ted_kunngjoring(pub, lenker=None):
+    forsok = []
+    for url in xml_kandidater(pub, lenker):
+        kode, raw = http(url, headers={"Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"})
+        info = STATUS.get(url)
+        forsok.append(f"{url} -> {kode} {info[1] if info else ''} {len(raw)} byte")
+        if kode != 200 or not raw.lstrip().startswith(b"<") or b"<html" in raw[:1000].lower():
+            continue
+        try:
+            d = parse_ted_xml(raw)
+        except ET.ParseError:
+            forsok[-1] += " (ikke gyldig XML)"
+            continue
+        d["url"] = f"https://ted.europa.eu/en/notice/{pub}/pdf"
+        return d
+    logg(f"  Fant ingen lesbar XML for {pub}: " + " | ".join(forsok))
+    return None
 
 
 def flerspraklig(v, foretrukket=("nor", "nob", "eng")):
