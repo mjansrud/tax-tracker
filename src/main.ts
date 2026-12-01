@@ -206,6 +206,7 @@ function panelNode(n: RNode) {
     ${(G.ledere?.[n.id] ?? []).length ? `<h3>Lederlønn</h3><ul class="lst">${G.ledere[n.id].map((i) => G.lederlonn[i]).sort((a, b) => (b.total ?? 0) - (a.total ?? 0)).map((l) => `<li><span style="flex:1;color:inherit;white-space:normal">${esc(l.rolle)}, ${esc(l.navn)} (${l.aar})</span><span>${l.total ? `<a href="${esc(l.kilde)}" rel="noopener">${fmtKr(l.total)}</a>` : '–'}</span></li>`).join('')}</ul>` : ''}
     ${n.id === 'mottaker-kommunene' ? kostraPanel() : ''}
     ${kommunePanel(n)}
+    ${stottePanel(n.id)}
     ${virkPanel(n.id)}
     ${dirPanel(n.id)}
     ${list('Pengene går til', outF.get(n.id) ?? [], 'til')}
@@ -442,6 +443,44 @@ function arterPanel(n: RNode) {
     <p class="sub">${n.type === 'post' ? `Gjelder hele kapittel ${n.kap} sine driftsposter. ` : ''}Fra statsregnskapets artskontoer for post 01–29, uten egne inntekter. Endring er fra ${p ?? 'året før'}.${k ? ` <a href="${esc(k.url)}" rel="noopener">Kilde</a>` : ''}${k?.data ? ` · <a href="${esc(k.data)}" rel="noopener">Rådata</a>` : ''}</p>`;
 }
 
+// ---------- Støtteregisteret: hvem fikk støtte ----------
+const brreg = (orgnr: string) => `https://virksomhet.brreg.no/nb/oppslag/enheter/${orgnr}`;
+const titleCase = (s: string) => s.toLowerCase().replace(/(^|[\s\-(/])(\p{L})/gu, (m, a, b) => a + b.toUpperCase()).replace(/\b(As|Asa|Sf|Hf|Ks|Da|Ans|Sa|Iks)\b/g, (m) => m.toUpperCase());
+function stottePanel(id: string) {
+  const S = G.stotte; if (!S) return '';
+  const g = S.givere.find((x) => x.node === id); if (!g) return '';
+  return `<h3>Hvem fikk støtte (${S.aar})</h3>
+    <p class="sub">${titleCase(g.navn)} ga ${fmtKr(g.sum)} til ${g.antallMottakere.toLocaleString('nb-NO')} mottakere i ${g.antall.toLocaleString('nb-NO')} tildelinger.${g.merknad ? ' ' + esc(g.merknad) : ''}</p>
+    <ul class="lst">${g.mottakere.slice(0, 8).map((m) => `<li><a href="${brreg(m.orgnr)}" rel="noopener" style="flex:1;padding:9px 0;white-space:normal">${esc(titleCase(m.navn))}</a><span>${fmtKr(m.sum)}</span></li>`).join('')}</ul>
+    <p class="sub"><a href="#stotte" data-giver="${esc(g.orgnr)}">Se alle mottakere</a> · <a href="${esc(G.kilder[S.kilde]?.url ?? '')}" rel="noopener">Kilde</a></p>`;
+}
+function setupStotte() {
+  const S = G.stotte; if (!S) { $('stotte').hidden = true; return; }
+  const givere = S.givere.filter((g) => g.sum >= 5e7);
+  let cur = givere.find((g) => !g.skatt)?.orgnr ?? givere[0].orgnr, all = false, q = '';
+  const chips = () => { $('stchips').innerHTML = givere.map((g) => `<button aria-pressed="${g.orgnr === cur}" data-st="${g.orgnr}">${esc(titleCase(g.navn).replace(/ - Selskapet For Industrivekst/, ''))}</button>`).join(''); };
+  const draw = () => {
+    const g = givere.find((x) => x.orgnr === cur)!;
+    const rows = g.mottakere.filter((m) => !q || m.navn.toLowerCase().includes(q));
+    const show = all || q ? rows : rows.slice(0, 15);
+    $('stinfo').innerHTML = `<p><b>${esc(titleCase(g.navn))}</b> ga ${fmtKr(g.sum)} i ${g.antall.toLocaleString('nb-NO')} tildelinger til ${g.antallMottakere.toLocaleString('nb-NO')} mottakere i ${S.aar}.${g.node ? ` <a href="#n-${esc(g.node)}">Se i pengestrømmen</a>.` : ''}</p>${g.merknad ? `<p class="sub">${esc(g.merknad)}</p>` : ''}`;
+    $('sttab').innerHTML = `<thead><tr><th>Mottaker</th><th>Formål</th><th class="num">Tildelinger</th><th class="num">Beløp</th></tr></thead><tbody>${show.map((m) => `<tr><td><a href="${brreg(m.orgnr)}" rel="noopener">${esc(titleCase(m.navn))}</a><div class="sure">org.nr. ${m.orgnr}</div></td><td><span class="sure">${esc(m.formaal ?? '')}</span></td><td class="num">${m.antall}</td><td class="num">${fmtKr(m.sum)}</td></tr>`).join('')}${!q && all && g.resten.antall ? `<tr><td colspan="3">${g.resten.antall.toLocaleString('nb-NO')} mindre mottakere</td><td class="num">${fmtKr(g.resten.sum)}</td></tr>` : ''}</tbody>`;
+    const b = $('stmore'); b.hidden = !!q || rows.length <= 15; b.textContent = all ? 'Vis færre' : `Vis de ${rows.length} største`;
+    chips();
+  };
+  document.addEventListener('click', (e) => {
+    const c = (e.target as Element).closest('[data-st],[data-giver]') as HTMLElement | null;
+    if (!c) return;
+    const o = c.dataset.st ?? c.dataset.giver!;
+    if (givere.some((g) => g.orgnr === o)) { cur = o; all = false; draw(); }
+  });
+  $('stmore').addEventListener('click', () => { all = !all; draw(); });
+  $<HTMLInputElement>('stq').addEventListener('input', (e) => { q = (e.target as HTMLInputElement).value.trim().toLowerCase(); draw(); });
+  const k = G.kilder[S.kilde];
+  $('stsrc').innerHTML = `Kilde: <a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a>, hentet ${k.hentet}. ${S.tildelinger.toLocaleString('nb-NO')} tildelinger. Beløpene er tildelt, ikke nødvendigvis utbetalt samme år. Registeret har støtte som regnes som statsstøtte etter EØS-reglene, så for eksempel tilskudd til kommuner, privatpersoner og ordinær forskning er ikke med.`;
+  draw();
+}
+
 // ---------- Hundrelappen ----------
 function hundred() {
   const flows = (outF.get('statskassen') ?? []).filter((f) => !byId.get(f.til)!.ikkeForbruk);
@@ -599,7 +638,8 @@ async function main() {
   setupKommune();
   setupSpent();
   setupConsultants();
-  const used = new Set<string>([...G.flyt.map((f) => f.kilde), ...Object.values(G.noder).map((n) => n.kilde ?? ''), ...Object.keys(G.kilder).filter((k) => /^(regnskap|raadata|saldert20|kostra)/.test(k))]);
+  setupStotte();
+  const used = new Set<string>([...G.flyt.map((f) => f.kilde), ...Object.values(G.noder).map((n) => n.kilde ?? ''), ...Object.keys(G.kilder).filter((k) => /^(regnskap|raadata|saldert20|kostra|stotte)/.test(k))]);
   const srcs = [...Object.entries(G.kilder).filter(([k]) => used.has(k)).map(([, k]) => k), ...new Map(G.signaler.flatMap((s) => s.kilder).map((k) => [k.url, k])).values()];
   const ted = srcs.filter((k) => /ted\.europa\.eu/.test(k.url)), other = srcs.filter((k) => !ted.includes(k));
   const li = (k: { url: string; tittel: string }) => `<li><a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a></li>`;

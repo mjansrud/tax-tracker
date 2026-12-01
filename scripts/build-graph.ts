@@ -242,6 +242,24 @@ if (kostra) {
     .map(([kode, f]) => [`fylke-${kode}`, f.navn, f.ramme1000, { kommune: { kode, ramme: f.ramme1000 * 1000, skatt: null, innbyggere: null } }]), 'fylkeskommune');
 }
 
+// 5c. Støtteregisteret: hvem fikk støtte fra Enova, Innovasjon Norge osv. (data/seed/stotte-YYYY.json)
+let stotte: any = null;
+{
+  const f = listJson('data/seed').filter((x) => /stotte-\d{4}\.json$/.test(x)).sort().pop();
+  if (f) {
+    const d = readJson<any>(f);
+    const map = new Map(readCsv('data/seed/stottegivere.csv').map((r) => [r.giver, r]));
+    kilder[`stotte${d.aar}`] = { tittel: d.kilde.tittel, url: d.kilde.url, data: d.kilde.data, type: 'offentlig_primær', hentet: d.hentet,
+      tabell: 'Støttetildelinger med tildelingsdato i året, alle givere', beregning: 'Summert per giver og mottaker (orgnr). Tildelt beløp, ikke nødvendigvis utbetalt samme år.' };
+    stotte = { aar: d.aar, kilde: `stotte${d.aar}`, tildelinger: d.tildelinger, givere: d.givere.map((g: any) => {
+      const m = map.get(g.navn);
+      const node = m?.node && noder[m.node] ? m.node : null;
+      if (m?.node && !node) feil.push(`Støttegiver ${g.navn}: fant ikke noden ${m.node}`);
+      return { ...g, node, merknad: m?.merknad || null, skatt: g.navn === 'SKATTEETATEN' };
+    }) };
+  }
+}
+
 // 6. Signaler (manuelt kuraterte, med kilde)
 const signaler: Signal[] = readJson<any[]>('data/seed/signaler.json').map((s) => ({
   ...s, kilder: [s.kilde],
@@ -346,7 +364,7 @@ if (feil.length) {
 
 const graph: Graph = {
   meta: { aar: AAR, generert: new Date().toISOString(), budsjett: 'Saldert budsjett 2026', total: ut, forbruk, versjon: '0.2' },
-  kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, direktorer, kostra, virksomheter,
+  kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, direktorer, kostra, virksomheter, stotte,
 };
 mkdirSync(join(ROOT, 'public/data'), { recursive: true });
 writeFileSync(join(ROOT, 'public/data/graph.json'), JSON.stringify(graph));

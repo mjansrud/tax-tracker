@@ -10,6 +10,7 @@ Tallene ligger i `data/seed/`, og `scripts/build-graph.ts` kontrollerer alle sum
 | Alle utgiftskapitler og -poster (inkl. folketrygden) | Saldert budsjett 2026, lest med `scripts/parse-saldert.ts` | kr |
 | Utvikling 2024 og 2025 per kapittel og post | Stortinget, *Bevilgningsvedtak i saldert budsjett 2024/2025*, samme parser, lagret i `data/seed/historikk/` | kr |
 | Hva som faktisk ble brukt per kapittel og post (2025 hele året, 2026 hittil i år) | DFØ, månedlige rapporter fra statsregnskapet (Excel, NLOD), hentet med `scripts/fetch-statsregnskap.ts` til `data/seed/regnskap/` | 1000 kr |
+| Navngitte mottakere av statsstøtte (Enova, Innovasjon Norge, Forskningsrådet m.fl.) | Brønnøysundregistrene, Støtteregisteret (åpent API), hentet med `scripts/fetch-stotte.ts` til `data/seed/stotte-YYYY.json`. Giver kobles til budsjettnode i `data/seed/stottegivere.csv` | kr |
 | Hva kommunene bruker penger på, per kommune og tjeneste | SSB, KOSTRA tabell 12362 (netto driftsutgifter, kommunekonsern), hentet med `scripts/fetch-kostra.ts` til `data/seed/kostra.json` | 1000 kr og kr per innbygger |
 
 ## Kontrollsummer (alle stemmer til kronen)
@@ -31,6 +32,12 @@ Tallene ligger i `data/seed/`, og `scripts/build-graph.ts` kontrollerer alle sum
 - «Samlet bevilgning» inkluderer endringer Stortinget gjør gjennom året og penger overført fra året før. Den er derfor ofte høyere enn saldert budsjett.
 - Mer brukt enn bevilget skjer på overslagsbevilgninger (regelstyrte ordninger som trygd og renter). Ubrukte penger på poster merket «kan overføres» kan tas med til neste år, så de er ikke nødvendigvis spart.
 - Lese-scriptet `scripts/xlsx.ts` bruker `unzip` og har ingen avhengigheter.
+
+## Støtteregisteret
+- Alle tildelinger med tildelingsdato i fjoråret hentes (rundt 6 000) og summeres per giver og mottaker (org.nr.). De 150 største mottakerne per giver lagres med navn; resten summeres.
+- Beløpene er tildelt, ikke nødvendigvis utbetalt samme år, og de vises derfor ikke som strømmer i budsjettet, bare i panelet og i egen seksjon.
+- Registeret har bare støtte som er statsstøtte etter EØS-reglene. Tilskudd til kommuner, privatpersoner, frivillige organisasjoner og ordinær forskning er ikke med.
+- Skatteetaten står som giver av skatte- og avgiftsfordeler (blant annet SkatteFUNN). Det er inntekter staten gir avkall på, ikke utgifter.
 
 ## KOSTRA
 - Netto driftsutgifter er det kommunene betaler med frie inntekter, altså skatt og rammetilskudd. Derfor brukes netto, ikke brutto.

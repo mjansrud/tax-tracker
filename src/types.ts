@@ -75,6 +75,7 @@ export interface Graph {
   kostra: Kostra | null;
   direktorer: Direktorer[];
   virksomheter: Virksomhet[];
+  stotte: Stotte | null;
 }
 
 export interface Leder { org: string; orgnr?: string; sektor?: string; rolle: string; navn: string; aar: number; helaar?: boolean;
@@ -92,3 +93,8 @@ export interface Direktorer { virksomhet: string; omrade?: string; tidspunkt?: s
 
 export interface Virksomhet { orgnr: string; navn: string; node: string | null;
   aar: Record<string, { drift: number; lonn: number; konsulenter: number; ikt: number; vikarer: number }> }
+
+export interface StotteGiver { orgnr: string; navn: string; sum: number; antall: number; antallMottakere: number; instrument: Record<string, number>;
+  mottakere: { orgnr: string; navn: string; sum: number; antall: number; formaal: string | null }[]; resten: { antall: number; sum: number };
+  node: string | null; merknad: string | null; skatt: boolean }
+export interface Stotte { aar: number; kilde: string; tildelinger: number; givere: StotteGiver[] }

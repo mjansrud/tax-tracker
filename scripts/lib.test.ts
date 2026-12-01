@@ -59,3 +59,13 @@ test('Rammetilskuddet kan følges helt ned til hver kommune, og summen stemmer',
   assert.equal(ut.reduce((s: number, f: any) => s + f.belop, 0), inn);
   assert.ok(g.noder['kommune-4601']?.kommune?.innbyggere > 0);
 });
+
+test('Støtteregisteret: Enova har navngitte mottakere og summen stemmer', () => {
+  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  const e = g.stotte?.givere.find((x: any) => x.navn === 'ENOVA SF');
+  assert.ok(e, 'Enova mangler');
+  assert.equal(e.node, 'kap-1428');
+  assert.ok(e.mottakere.length > 50);
+  const s = e.mottakere.reduce((a: number, m: any) => a + m.sum, 0) + e.resten.sum;
+  assert.ok(Math.abs(s - e.sum) < 1000, `${s} ≠ ${e.sum}`);
+});
