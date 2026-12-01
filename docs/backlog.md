@@ -19,6 +19,7 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 - [ ] Kontroll: varsle når regnskapet avviker kraftig fra bevilgningen (alle kapitler har regnskapskobling i dag).
 
 ## Ferdig
+- [x] Lederlønn mot størrelse: spredningsplott med ansatte (log) mot samlet godtgjørelse, per sektor, delår markert
 - [x] Tilskudd.no: tilskudd til frivillige og ideelle organisasjoner fra 47 poster, ned til organisasjon med org.nr. (momskompensasjon, tros- og livssynssamfunn, partistøtte, rusfeltet m.fl.)
 - [x] Persontog (kap. 1352.70) til Vy, SJ, Go-Ahead og SJ AB etter faktisk vederlag (Jernbanedirektoratets årsrapport)
 - [x] Byvekstavtalene (kap. 1332.66) til de tolv byområdene (Statens vegvesens årsrapport)

@@ -169,3 +169,11 @@ footer{border-top:1px solid var(--line)}
 .mob{display:none}
 @media (max-width:600px){td.fm,th.fm{display:none}.mob{display:block}}
 @media (max-width:600px){#sttab{min-width:0}#sttab .mob{white-space:normal}}
+
+#llplot{margin:8px 0 18px}
+.llsvg{width:100%;height:auto;font-size:11px;fill:#5b6b7c}
+.llsvg .lllab{fill:#10223a;font-size:11px}
+.llsvg .llax{font-size:12px}
+.llsvg .lldot:hover circle:last-of-type{r:7}
+.lllegend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;margin-bottom:6px}
+.lllegend b{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px;box-sizing:border-box}

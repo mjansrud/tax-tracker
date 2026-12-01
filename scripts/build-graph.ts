@@ -664,8 +664,9 @@ const direktorer: any[] = [];
     for (const r of readJson<any>(f).registreringer ?? []) {
       if (!r.kilde_url) continue; // aldri tall uten kilde
       const i = lederlonn.push({ org: r.organisasjon, orgnr: r.orgnr, sektor: r.sektor, rolle: r.rolle, navn: r.navn, aar: r.aar, helaar: r.helaar,
-        total: r.belop_kr?.total_godtgjorelse ?? null, totalType: r.belop_kr?.total_type, fast: r.belop_kr?.fast_lonn ?? null,
-        ansatte: r.org_storrelse?.antall_ansatte ?? null, kilde: r.kilde_url, kontroll: r.verifisering?.status ?? r.kontroll }) - 1;
+        total: r.belop_kr?.total_godtgjorelse ?? r.belop_kr?.fast_pluss_variabel ?? null,
+        totalType: r.belop_kr?.total_godtgjorelse != null ? r.belop_kr?.total_type : r.belop_kr?.fast_pluss_variabel != null ? 'fast + variabel lønn' : undefined, fast: r.belop_kr?.fast_lonn ?? null,
+        ansatte: r.org_storrelse?.antall_ansatte ?? null, driftsinntekter: r.org_storrelse?.driftsinntekter ?? null, niva: r.rolle_niva ?? null, kilde: r.kilde_url, kontroll: r.verifisering?.status ?? r.kontroll }) - 1;
       const node = navnTilNode.get(norm(r.organisasjon));
       if (node) (ledere[node] ??= []).push(i);
     }

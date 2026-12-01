@@ -91,7 +91,7 @@ export interface Graph {
 }
 
 export interface Leder { org: string; orgnr?: string; sektor?: string; rolle: string; navn: string; aar: number; helaar?: boolean;
-  total: number | null; totalType?: string; fast: number | null; ansatte: number | null; kilde: string; kontroll?: string }
+  total: number | null; totalType?: string; fast: number | null; ansatte: number | null; driftsinntekter?: number | null; niva?: string | null; kilde: string; kontroll?: string }
 
 export interface Kostra {
   aar: number; forrige: number; oppdatert: string; kilde: { tittel: string; url: string };

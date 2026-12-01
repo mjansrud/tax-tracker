@@ -1,5 +1,5 @@
 import './style.css';
-import type { Graph, GNode, Flyt, Signal } from './types.ts';
+import type { Graph, GNode, Flyt, Signal, Leder } from './types.ts';
 import { Flow, type View, type VLink, type VNode } from './flow.ts';
 import { fmtKr, pct, kr, esc } from './format.ts';
 
@@ -784,6 +784,33 @@ function setupLeaders() {
   };
   $('llmore').addEventListener('click', () => { all = !all; draw(); });
   draw();
+  llPlot(rows);
+}
+
+// Spredningsplott: toppledernes godtgjørelse mot antall ansatte (log-akse), farget per sektor
+function llPlot(rows: Leder[]) {
+  const SEK: [string, string, string][] = [['statlig_selskap', 'Statlige selskaper', '#257de0'], ['helseforetak', 'Helseforetak', '#f47230'], ['kommunalt_selskap', 'Kommunale selskaper', '#00b894']];
+  const pts = rows.filter((l) => l.ansatte && l.total && (l.niva ?? 'toppleder') === 'toppleder');
+  if (pts.length < 5) return;
+  const W = 760, H = 340, m = { l: 56, r: 34, t: 12, b: 40 };
+  const x0 = Math.log10(Math.min(...pts.map((p) => p.ansatte!))), x1 = Math.log10(Math.max(...pts.map((p) => p.ansatte!)));
+  const lo = Math.floor(x0), hi = Math.ceil(x1);
+  const yMax = Math.ceil(Math.max(...pts.map((p) => p.total!)) / 4e6) * 4e6;
+  const X = (a: number) => m.l + (Math.log10(a) - lo) / (hi - lo) * (W - m.l - m.r);
+  const Y = (v: number) => H - m.b - v / yMax * (H - m.t - m.b);
+  const col = (s?: string) => SEK.find((k) => k[0] === s)?.[2] ?? '#7b8a9c';
+  const xt: string[] = []; for (let e = lo; e <= hi; e++) { const v = 10 ** e; xt.push(`<line x1="${X(v)}" x2="${X(v)}" y1="${m.t}" y2="${H - m.b}" stroke="#e3e8ee"/><text x="${X(v)}" y="${H - m.b + 16}" text-anchor="middle">${v.toLocaleString('nb-NO')}</text>`); }
+  const yt: string[] = []; const step = 4e6; for (let v = 0; v <= yMax; v += step) yt.push(`<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="#e3e8ee"/><text x="${m.l - 6}" y="${Y(v) + 4}" text-anchor="end">${v / 1e6} mill</text>`);
+  const top = new Set(pts.slice(0, 3));
+  const dots = pts.slice().reverse().map((l) => {
+    const c = col(l.sektor), cx = X(l.ansatte!), cy = Y(l.total!);
+    const tip = `${l.org}${l.navn ? ', ' + l.navn : ''} (${l.aar}${l.helaar === false ? ', ikke helt år' : ''}): ${kr(l.total!)}, ${l.ansatte!.toLocaleString('nb-NO')} ansatte`;
+    return `<g class="lldot"><title>${esc(tip)}</title><circle cx="${cx}" cy="${cy}" r="10" fill="transparent"/><circle cx="${cx}" cy="${cy}" r="5" fill="${l.helaar === false ? '#fff' : c}" stroke="${l.helaar === false ? c : '#fff'}" stroke-width="2"/>${top.has(l) ? `<text x="${cx + 8}" y="${cy + 4}" class="lllab">${esc(l.org)}</text>` : ''}</g>`;
+  }).join('');
+  $('llplot').innerHTML = `<div class="lllegend">${SEK.filter((k) => pts.some((p) => p.sektor === k[0])).map(([, t, c]) => `<span><b style="background:${c}"></b>${esc(t)}</span>`).join('')}<span><b style="background:#fff;border:2px solid #7b8a9c"></b>Ikke helt år</span></div>
+    <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Toppledernes samlede godtgjørelse mot antall ansatte i virksomheten" class="llsvg">${xt.join('')}${yt.join('')}${dots}
+    <text x="${(W + m.l) / 2}" y="${H - 4}" text-anchor="middle" class="llax">Ansatte i virksomheten (logaritmisk skala)</text></svg>
+    <p class="sub">Hver prikk er én toppleder (${pts.length} med kjent antall ansatte). Hold over en prikk for navn og beløp; tabellen under har alle tallene med kilde. Størrelse forklarer bare en del av forskjellene. Ansvar, marked og eierstyring kan gi gode grunner til høyere eller lavere lønn.</p>`;
 }
 
 function setupDirectors() {
