@@ -1,0 +1,23 @@
+{
+  "aar": 2025,
+  "kilde": {
+    "tittel": "Statens vegvesen: Årsrapport 2025, vedlegg 3 «Nærmere om byvekst- og belønningsavtaler, samt tilskudd til mindre byområder» (tabell 3–23, s. 150–162)",
+    "url": "https://www.vegvesen.no/contentassets/1965cea0073b470eba99533aeb713576/arsrapport-for-statens-vegvesen-2025.pdf"
+  },
+  "hentet": "2026-12-01",
+  "merknad": "Mill. kr, kolonnen «Resultat 2025» i tabellene for kap. 1332 post 66, pluss beløpene i teksten for reduserte billettpriser, reduserte bompenger, Ring 1-tilskuddet og mindre investeringstiltak på kommunal vei og fylkesvei. Pengene utbetales til fylkeskommunene og kommunene i avtalen (og til prosjekteier for mindre investeringstiltak).",
+  "omrader": [
+    { "id": "oslo", "navn": "Oslo-området", "parter": "Oslo kommune og Akershus fylkeskommune", "deler": { "Belønningsmidler": 427.9, "Bedre kollektivtilbud (Fornebubanen)": 678.6, "Reduserte billettpriser": 60, "Styrket kollektivtilbud ved stengt Ring 1": 23.8, "Mindre investeringstiltak": 207.5 } },
+    { "id": "bergen", "navn": "Bergensområdet", "parter": "Vestland fylkeskommune (Skyss), Bergen og nabokommunene", "deler": { "Belønningsmidler": 424.0, "Bedre kollektivtilbud (Bybanen)": 118.6, "Reduserte billettpriser": 60, "Mindre investeringstiltak": 213.2 } },
+    { "id": "nord-jaeren", "navn": "Nord-Jæren", "parter": "Rogaland fylkeskommune, Stavanger, Sandnes, Sola og Randaberg", "deler": { "Belønningsmidler": 256.3, "Bedre kollektivtilbud": 82.1, "Reduserte bompenger": 100, "Reduserte billettpriser": 66.9, "Mindre investeringstiltak": 56 } },
+    { "id": "trondheim", "navn": "Trondheimsområdet", "parter": "Trøndelag fylkeskommune, Trondheim og nabokommunene", "deler": { "Belønningsmidler": 303.3, "Bedre kollektivtilbud (Metrobuss)": 74.5, "Reduserte billettpriser": 60, "Mindre investeringstiltak": 47.9 } },
+    { "id": "kristiansand", "navn": "Kristiansandsregionen", "parter": "Agder fylkeskommune og kommunene i regionen", "deler": { "Tilskudd til byvekstavtaler": 229.5 } },
+    { "id": "tromso", "navn": "Tromsø", "parter": "Troms fylkeskommune og Tromsø kommune", "deler": { "Tilskudd til byvekstavtaler": 228.3 } },
+    { "id": "nedre-glomma", "navn": "Nedre Glomma", "parter": "Østfold fylkeskommune, Fredrikstad og Sarpsborg", "deler": { "Tilskudd til byvekstavtaler": 204.8 } },
+    { "id": "grenland", "navn": "Grenland", "parter": "Telemark fylkeskommune og Grenlandskommunene", "deler": { "Belønningsmidler": 121.0 } },
+    { "id": "buskerudbyen", "navn": "Buskerudbyen", "parter": "Buskerud fylkeskommune og kommunene i Buskerudbyen", "deler": { "Belønningsmidler": 101.1 } },
+    { "id": "bodo", "navn": "Bodø", "parter": "Nordland fylkeskommune og Bodø kommune", "deler": { "Tilskudd til mindre byområder": 16.1 } },
+    { "id": "alesund", "navn": "Ålesund", "parter": "Møre og Romsdal fylkeskommune og Ålesund kommune", "deler": { "Tilskudd til mindre byområder": 10 } },
+    { "id": "haugesund", "navn": "Haugesund–Karmøy", "parter": "Rogaland fylkeskommune, Haugesund og Karmøy", "deler": { "Tilskudd til mindre byområder": 4.1 } }
+  ]
+}

@@ -84,13 +84,14 @@ export interface Graph {
   landbruk?: Landbruk | null;
   fylker?: { aar: number; kilde: string; omrader: { kode: string; navn: string }[]; fylker: Record<string, { navn: string; belop: Record<string, number | null>; perInnbygger: Record<string, number | null> }> } | null;
   uh?: { aar: number; kilde: string; institusjoner: { orgnr: string; navn: string; bevilgning: number }[] } | null;
+  tilskudd?: { aar: number; kilde: string; poster: { post: string; node: string; ordninger: string[]; sum: number; antallMottakere: number }[]; ordninger: { dt: string; tittel: string; forvalter: string; poster: string[]; tildelt: number; url: string }[] } | null;
   kontroll?: { antall: number; bygget: string };
   dekning?: Record<string, number>;
   ufulgt?: { id: string; belop: number }[];
 }
 
 export interface Leder { org: string; orgnr?: string; sektor?: string; rolle: string; navn: string; aar: number; helaar?: boolean;
-  total: number | null; totalType?: string; fast: number | null; ansatte: number | null; kilde: string; kontroll?: string }
+  total: number | null; totalType?: string; fast: number | null; ansatte: number | null; driftsinntekter?: number | null; niva?: string | null; kilde: string; kontroll?: string }
 
 export interface Kostra {
   aar: number; forrige: number; oppdatert: string; kilde: { tittel: string; url: string };
