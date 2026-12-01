@@ -195,6 +195,7 @@ function panelNode(n: RNode) {
     <h2>${esc(n.navn)}</h2>
     <p class="amount">${fmtKr(value(n))}</p><p class="sub">${share(n)}${scaleNote(n)}</p>
     ${provenance(n)}
+    ${whatIf(n)}
     ${yours(n)}
     ${n.forklaring ? `<p>${esc(n.forklaring)}</p>` : n.type === 'post' && n.postgruppe ? `<p>${esc(PG[n.postgruppe][1])}</p>` : ''}
     ${history(n)}
@@ -620,6 +621,23 @@ function provenance(n: RNode) {
     ${n.side === 'ut' && n.type !== 'statskasse' ? `<p>Per innbygger: ${fmtKr(value(n))} ÷ ${pop.n.toLocaleString('nb-NO')} innbyggere. Andel: ${fmtKr(value(n))} ÷ ${fmtKr(G.meta.total)} (alle statens utgifter i ${G.meta.aar}).</p>` : ''}
     ${kl ? `<ul class="klist">${kl}</ul>` : ''}<p><a href="#metode">Om metoden</a> · <a href="data/graph.json" download>Last ned alle dataene (JSON)</a></p></details>`;
 }
+
+
+/** «Hva betyr en endring?»: skyveknapp for kutt eller økning, i kroner, per innbygger og av din skatt. */
+function whatIf(n: RNode) {
+  if (n.side !== 'ut' || n.type === 'statskasse' || n.ikkeForbruk || value(n) < 1e6) return '';
+  return `<details class="calc whatif" data-v="${value(n)}"><summary>Hva betyr et kutt eller en økning?</summary>
+    <label class="wl"><span>Endring</span><input type="range" min="-20" max="20" step="1" value="-5" aria-label="Endring i prosent"><b class="wp">−5 %</b></label>
+    <p class="wo"></p></details>`;
+}
+function drawWhatIf(d: HTMLElement) {
+  const inp = d.querySelector('input')!, v = Number(d.dataset.v), p = Number(inp.value) / 100, dv = v * p;
+  d.querySelector('.wp')!.textContent = `${p > 0 ? '+' : p < 0 ? '−' : ''}${Math.abs(p * 100)} %`;
+  const pc = Math.abs(dv) / population(G).n;
+  d.querySelector('.wo')!.innerHTML = p === 0 ? 'Ingen endring.' : `${p < 0 ? 'Et kutt' : 'En økning'} på ${Math.abs(p * 100)} % er <b>${fmtKr(Math.abs(dv))}</b> i året, eller ${kr(pc >= 1000 ? Math.round(pc / 10) * 10 : pc)} per innbygger${tax ? ` og ${kr(Math.abs(dv) / G.meta.forbruk * tax)} av din skatt` : ''}. Det tilsvarer ${pct(Math.abs(dv) / G.meta.forbruk)} av statens samlede forbruk.${p < 0 ? ' Beløpet sier ikke hva et kutt vil bety for tjenestene.' : ''}`;
+}
+document.addEventListener('input', (e) => { const d = (e.target as Element).closest('.whatif') as HTMLElement | null; if (d) drawWhatIf(d); });
+document.addEventListener('toggle', (e) => { const d = e.target as HTMLElement; if (d.classList?.contains('whatif')) drawWhatIf(d); }, true);
 
 // ---------- Visste du at ----------
 function setupStories() {

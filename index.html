@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Skatteflyt – hvor går skatten?</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Skatteflyt">
+<meta property="og:title" content="Hvor går skatten?">
+<meta property="og:description" content="Følg statsbudsjettet krone for krone ned til hvem som får pengene. Revisjonsfunn, kostnadsvekst og konsulentbruk, med kilde og utregning på hvert tall.">
+<meta property="og:image" content="https://mjansrud.github.io/tax-tracker/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Følg skattepengene fra statskassen til departementer, kapitler, virksomheter og prosjekter. Kildebelagt, med signaler om mulig sløsing.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -126,8 +133,15 @@
     <div class="in cols">
       <div>
         <h2 id="omh">Slik er tallene laget</h2>
-        <p>Tallene for 2026 er Stortingets vedtatte budsjett (saldert budsjett). Alle summer kontrolleres automatisk mot totalene i kildedokumentene hver gang dataene bygges, og oppdateringen stopper hvis noe ikke stemmer.</p>
-        <p>Beregnede tall, som en rest når ikke alle detaljer er hentet ennå, er merket «beregnet». Prosjekter som går over flere år vises som koblinger, ikke som en del av årets strøm, fordi beløpene ikke kan legges sammen.</p>
+        <p>Tallene for 2026 er Stortingets vedtatte budsjett (saldert budsjett). Hva som faktisk ble brukt, kommer fra statsregnskapet hos DFØ. Alle summer kontrolleres automatisk mot totalene i kildedokumentene hver gang dataene bygges, og oppdateringen stopper hvis noe ikke stemmer.</p>
+        <p>Beregnede tall, som en rest når ikke alle detaljer er hentet ennå eller en fordeling etter fjorårets andeler, er merket «beregnet». Prosjekter som går over flere år vises som koblinger, ikke som en del av årets strøm, fordi beløpene ikke kan legges sammen. Beløp fra ulike år sammenlignes i løpende kroner med mindre det står «prisjustert».</p>
+        <h3>Etterprøv selv</h3>
+        <ul>
+          <li>Hvert tall har «Slik er tallet beregnet» med kilde, tabell og regnestykke.</li>
+          <li><a href="data/graph.json" download>Last ned alle dataene</a> (JSON, samme fil som siden bruker).</li>
+          <li>Koden, rådataene og byggeskriptene er åpne på <a href="https://github.com/mjansrud/tax-tracker" rel="noopener">GitHub</a>. Med <code>npm ci</code> og <code>npm run build</code> bygger du nøyaktig de samme tallene. Se <a href="https://github.com/mjansrud/tax-tracker/blob/main/docs/datagrunnlag.md" rel="noopener">datagrunnlaget</a>.</li>
+          <li>Finner du en feil? <a href="https://github.com/mjansrud/tax-tracker/issues" rel="noopener">Meld den her</a>.</li>
+        </ul>
       </div>
       <div>
         <h2>Dette bør du vite</h2>
@@ -136,6 +150,8 @@
           <li><b>Statsbankene er mest utlån</b> som betales tilbake, ikke forbruk.</li>
           <li><b>Kommunene har egne skatteinntekter</b> som ikke er med her. Rammetilskuddet fra staten er bare en del av pengene de har.</li>
           <li><b>Din skatt er ikke øremerket.</b> «Din skatt»-tallene viser din andel av statens forbruk, utenom oljefondet og utlån.</li>
+          <li><b>Per innbygger</b> er beløpet delt på folketallet, summert fra alle kommunene i SSBs KOSTRA.</li>
+          <li><b>Et signal er et spørsmål, ikke en dom.</b> Alle signaler har kilde og en forklaring på hvorfor det kan ha en god grunn.</li>
         </ul>
       </div>
     </div>
