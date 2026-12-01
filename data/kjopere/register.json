@@ -173,6 +173,120 @@
     "departement": "Helse- og omsorgsdepartementet",
     "kapittel": 732
    }
+  },
+  {
+   "id": "uio",
+   "navn": "Universitetet i Oslo",
+   "ted_sok": [
+    "Universitetet i Oslo"
+   ],
+   "budsjett": {
+    "departement": "Kunnskapsdepartementet",
+    "kapittel": 260
+   }
+  },
+  {
+   "id": "ntnu",
+   "navn": "Norges teknisk-naturvitenskapelige universitet",
+   "ted_sok": [
+    "NTNU",
+    "Norges teknisk-naturvitenskapelige universitet"
+   ],
+   "budsjett": {
+    "departement": "Kunnskapsdepartementet",
+    "kapittel": 260
+   }
+  },
+  {
+   "id": "uib",
+   "navn": "Universitetet i Bergen",
+   "ted_sok": [
+    "Universitetet i Bergen"
+   ],
+   "budsjett": {
+    "departement": "Kunnskapsdepartementet",
+    "kapittel": 260
+   }
+  },
+  {
+   "id": "uit",
+   "navn": "UiT Norges arktiske universitet",
+   "ted_sok": [
+    "UiT Norges arktiske universitet"
+   ],
+   "budsjett": {
+    "departement": "Kunnskapsdepartementet",
+    "kapittel": 260
+   }
+  },
+  {
+   "id": "kriminalomsorgen",
+   "navn": "Kriminalomsorgsdirektoratet",
+   "ted_sok": [
+    "Kriminalomsorgsdirektoratet",
+    "Kriminalomsorgen"
+   ],
+   "budsjett": {
+    "departement": "Justis- og beredskapsdepartementet",
+    "kapittel": 430
+   }
+  },
+  {
+   "id": "udi",
+   "navn": "Utlendingsdirektoratet",
+   "ted_sok": [
+    "Utlendingsdirektoratet"
+   ],
+   "budsjett": {
+    "departement": "Justis- og beredskapsdepartementet",
+    "kapittel": 490
+   }
+  },
+  {
+   "id": "domstolene",
+   "navn": "Domstoladministrasjonen",
+   "ted_sok": [
+    "Domstoladministrasjonen",
+    "Domstolene"
+   ],
+   "budsjett": {
+    "departement": "Justis- og beredskapsdepartementet",
+    "kapittel": 410
+   }
+  },
+  {
+   "id": "helsedirektoratet",
+   "navn": "Helsedirektoratet",
+   "ted_sok": [
+    "Helsedirektoratet"
+   ],
+   "budsjett": {
+    "departement": "Helse- og omsorgsdepartementet",
+    "kapittel": 740
+   }
+  },
+  {
+   "id": "kystverket",
+   "navn": "Kystverket",
+   "ted_sok": [
+    "Kystverket"
+   ],
+   "budsjett": {
+    "departement": "Nærings- og fiskeridepartementet",
+    "kapittel": 916
+   }
+  },
+  {
+   "id": "lanekassen",
+   "navn": "Statens lånekasse for utdanning",
+   "ted_sok": [
+    "Lånekassen",
+    "Statens lånekasse for utdanning"
+   ],
+   "budsjett": {
+    "departement": "Statsbankene",
+    "kapittel": 2410
+   }
   }
  ]
 }
