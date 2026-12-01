@@ -69,18 +69,24 @@ if (skal('norad')) {
 // ---------- 1b. Norads kodelister: engelsk → norsk for land, regioner, sektorer og partnergrupper ----------
 if (skal('norad') || skal('koder')) {
   const ord: Record<string, string> = {};
+  const iso: Record<string, string> = {};
   for (const e of ['regioncountrycode', 'sectorcode', 'partnercode', 'budgetcode']) {
     for (const lvl of [1, 2, 3]) {
       const r = await get(`${API}/${e}?level=${lvl}`);
       const t = await r.text();
       if (!t.startsWith('[')) continue;
-      for (const x of JSON.parse(t)) if (x.english && x.norwegian) ord[x.english.trim()] = x.norwegian.trim();
+      for (const x of JSON.parse(t)) {
+        if (x.english && x.norwegian) ord[x.english.trim()] = x.norwegian.trim();
+        if (e === 'regioncountrycode' && x.is_country === 1 && /^[a-z]{2}$/.test(x.code ?? '')) iso[x.english.trim()] = x.code.toUpperCase();
+      }
     }
   }
   // Behold bare ord som faktisk brukes i datasettet.
   const d = JSON.parse(readFileSync(join(DIR, `norad-${aar}.json`), 'utf8'));
   const brukt = new Set<string>(d.rader.flatMap((r: string[]) => r.flatMap((c) => [c.trim(), c.replace(/^\d+ - /, '').trim()])));
   for (const k of Object.keys(ord)) if (!brukt.has(k)) delete ord[k];
+  for (const k of Object.keys(iso)) if (!brukt.has(k)) delete iso[k];
+  writeFileSync(join(DIR, 'iso.json'), JSON.stringify(iso, null, 1));
   writeFileSync(join(DIR, 'koder.json'), JSON.stringify(ord, null, 1));
   console.log(`Norad kodelister: ${Object.keys(ord).length} oversettelser`);
 }

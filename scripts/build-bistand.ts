@@ -124,7 +124,9 @@ const kurs = (() => { const fs = Object.values<any>(ocha).filter((f) => f.norge_
 
 // ---------- IATI: aktiviteter der Norge er giver ----------
 const iatiFil = `${DIR}/iati-${AAR}.json`;
-const iati: any[] = existsSync(join(ROOT, iatiFil)) ? readJson<any[]>(iatiFil) : [];
+const iatiRaa: any[] = existsSync(join(ROOT, iatiFil)) ? readJson<any[]>(iatiFil) : [];
+// Lange lister over gjennomførere kortes ned til de tre første, pluss antallet resten.
+const iati = iatiRaa.map((x) => { const g = String(x.gjennomforer ?? '').split(' | ').filter(Boolean); return { ...x, gjennomforer: g.slice(0, 3).join(' | '), ...(g.length > 3 ? { fler: g.length - 3 } : {}), ...(x.norskId ? {} : { norskId: undefined }) }; });
 const IATI_PARTNER: [RegExp, RegExp][] = [
   [/^UNICEF/, /^UNICEF$/], [/^UNDP - /, /^United Nations Development Programme$/], [/^WFP/, /^World Food Programme$/],
   [/^WHO/, /^World Health Organization$/], [/^(IBRD - |IDA - International|World Bank$)/, /^World Bank Trust Funds$/], [/^UNAIDS/, /UNAIDS/],
@@ -141,6 +143,13 @@ for (const [i, p] of partnere.entries()) {
   if (akt.length) iatiPerPartner[i] = akt.slice(0, 60);
 }
 // Direkte koblinger: IATI-aktiviteter som oppgir et norsk avtalenummer
+// Per land: norsk landnavn → ISO-kode, og de største IATI-aktivitetene i hvert land.
+const isoFil = `${DIR}/iso.json`;
+const iso: Record<string, string> = {};
+if (existsSync(join(ROOT, isoFil))) for (const [en, kode] of Object.entries(readJson<Record<string, string>>(isoFil))) iso[no(en)] = kode;
+const brukteIso = new Set(Object.values(iso));
+const iatiPerLand: Record<string, any[]> = {};
+for (const x of [...iati].sort((a, b) => b.usd - a.usd)) if (brukteIso.has(x.land) && (iatiPerLand[x.land] ??= []).length < 12) iatiPerLand[x.land].push(x);
 const iatiPerAvtale: Record<string, any[]> = {};
 for (const x of iati) for (const id of String(x.norskId).split(',')) {
   const m = /([A-Z]{3}-\d{2}\/\d{3,4}(-\d+)?)/.exec(id);
@@ -243,7 +252,8 @@ const ut = {
   detaljer: Object.fromEntries(Object.entries<any>(det).map(([k, d]) => [k, { type: d.type, fra: d.fra, til: d.til, avtalt: d.avtalt, totalt: d.totalt, underavtaler: d.underavtaler, aar: d.aar }])),
   kobling: Object.fromEntries(Object.entries(kobling).filter(([n, b]) => n !== b)),
   ocha: Object.fromEntries(Object.entries<any>(ocha).map(([id, f]) => [id, { ...f, avtaler: fondTilAvtaler[id] ?? [] }])),
-  iati: { perPartner: iatiPerPartner, perAvtale: iatiPerAvtale },
+  iati: { perPartner: iatiPerPartner, perAvtale: iatiPerAvtale, perLand: iatiPerLand },
+  iso,
   norfund,
   signaler,
 };

@@ -9,7 +9,7 @@ interface Avtale { nr: string; tittel: string; p: number; g: number; kap: number
 interface Detalj { type?: string; fra?: number; til?: number; avtalt?: number; totalt?: number; underavtaler?: number; aar?: Record<string, number>; ramme?: string; partner?: string; oppdatert?: string }
 interface Fond { navn: string; land: string; innbetalt_usd: number; norge_usd: number; norge_nok: number; givere: number; adm_usd: number; tildelt_usd: number;
   norad_kr: number; stemmer: boolean; region?: boolean; avtaler: string[]; org: { navn: string; type: string; usd: number; prosjekter: number }[] }
-interface Iati { id: string; rapportor: string; tittel: string; usd: number; land: string; gjennomforer: string; givere: number; norskId: string }
+interface Iati { id: string; rapportor: string; tittel: string; usd: number; land: string; gjennomforer: string; givere: number; norskId?: string; fler?: number }
 interface NfInv { navn: string; sektor: string; under: string; mandat: string; instrument?: string; dato?: string; forste?: string; nok: number; land: [string, number][]; beskr?: string }
 interface Norfund { url: string; fil: string; aktiveSum: number; antallAktive: number; aktive: NfInv[]; nye: NfInv[] }
 interface Sig { id: string; type: string; tittel: string; tekst: string; forklaring?: string; filter?: Record<string, unknown>; kilde?: string }
@@ -21,7 +21,8 @@ export interface Bistand {
   avtaler: Avtale[];
   detaljer: Record<string, Detalj>;
   ocha: Record<string, Fond>;
-  iati: { perPartner: Record<string, Iati[]>; perAvtale: Record<string, Iati[]> };
+  iati: { perPartner: Record<string, Iati[]>; perAvtale: Record<string, Iati[]>; perLand?: Record<string, Iati[]> };
+  iso?: Record<string, string>;
   norfund: Norfund | null;
   strenger: string[];
   historikk: { aar: number[]; rader: number[][] } | null;
@@ -274,6 +275,7 @@ function panelOversikt(b: Bistand, s: State, as: Avtale[], d: Dim, gs: Grp[], to
     ${utvikling(b, s, total)}
     ${s.k ? (() => { const h = ctx.signaler(s.po != null ? `post-${s.k}-${s.po}` : `kap-${s.k}`); return h ? `<h3>Signaler</h3>${h}` : ''; })() : ''}
     ${partner ? partnerInfo(b, partner, as, s) : ''}
+    ${s.l && !s.p ? landInfo(b, s) : ''}
     <h3>Del opp etter</h3><div class="chips bchips">${chips}</div>
     ${gruppeListe(gs, s, total)}
     ${d !== 'avtale' && as.length > 1 ? `<h3>Største avtaler</h3>${gruppeListe(grupper(b, s, as, 'avtale'), s, total, 8)}` : ''}
@@ -297,13 +299,28 @@ function partnerInfo(b: Bistand, p: { navn: string; gruppe: string }, as: Avtale
     ${p.navn === 'Norfund' ? norfundHtml(b) : ''}`;
 }
 
-const kort = (s: string) => { const l = s.split(' | '); return l.length > 3 ? `${l.slice(0, 3).join(', ')} og ${l.length - 3} til` : l.join(', '); };
-function iatiListe(b: Bistand, xs: Iati[], navn: string, max = 10) {
+function landInfo(b: Bistand, s: State) {
+  const navn = Object.keys(b.iso ?? {}).find((n) => slug(n) === s.l);
+  const kode = navn ? b.iso![navn] : undefined;
+  if (!kode) return '';
+  const fond = Object.values(b.ocha).filter((f) => f.land === kode && f.avtaler.length);
+  const iati = b.iati.perLand?.[kode] ?? [];
   const kurs = USDNOK(b);
-  return `<h3>Neste ledd: prosjekter der Norge er giver</h3>
-    <p class="sub">${esc(navn)} rapporterer til den internasjonale åpenhetsstandarden IATI. Her er de største aktivitetene i ${b.meta.aar} der Norge står som en av giverne, med hvem som gjennomfører dem. Beløpene gjelder hele aktiviteten, ikke bare den norske delen.</p>
+  return `${fond.map((f) => `<h3>FNs humanitære landfond${f.region ? ' (regionalt)' : ''}</h3>
+      <p class="sub">Norge ga ${fmtKr(f.norge_nok)} til ${esc(f.navn)} i ${b.meta.aar}. Fondet fordelte ${fmtKr(f.tildelt_usd * kurs)} til ${f.org.length} organisasjoner. <a href="#${esc(hash({ a: f.avtaler[0] }))}">Se hvem som fikk pengene</a>.</p>`).join('')}
+    ${iati.length ? iatiListe(b, iati, '', 8, navn) : ''}`;
+}
+
+const kort = (s: string, fler = 0) => { const l = s.split(' | '); const n = fler + Math.max(0, l.length - 3); return n ? `${l.slice(0, 3).join(', ')} og ${n} til` : l.join(', '); };
+function iatiListe(b: Bistand, xs: Iati[], navn: string, max = 10, land = '') {
+  const kurs = USDNOK(b);
+  const intro = land
+    ? `FN-organisasjoner, Verdensbanken og andre som rapporterer til den internasjonale åpenhetsstandarden IATI, oppgir disse som de største aktivitetene i ${esc(land)} i ${b.meta.aar} der Norge er en av giverne. Beløpene gjelder hele aktiviteten, ikke bare den norske delen.`
+    : `${esc(navn)} rapporterer til den internasjonale åpenhetsstandarden IATI. Her er de største aktivitetene i ${b.meta.aar} der Norge står som en av giverne, med hvem som gjennomfører dem. Beløpene gjelder hele aktiviteten, ikke bare den norske delen.`;
+  return `<h3>${land ? 'Prosjekter i landet der Norge er giver' : 'Neste ledd: prosjekter der Norge er giver'}</h3>
+    <p class="sub">${intro}</p>
     <ul class="lst">${xs.slice(0, max).map((x) => `<li><span style="flex:1;padding:9px 0;white-space:normal;color:inherit"><a href="https://d-portal.org/ctrack.html#view=act&aid=${encodeURIComponent(x.id)}" rel="noopener">${esc(x.tittel || x.id)}</a>
-      <small class="sure">${esc([x.land, x.gjennomforer && x.gjennomforer !== x.rapportor ? 'Gjennomføres av ' + kort(x.gjennomforer) : '', x.givere > 1 ? `${x.givere} givere` : 'Norge eneste oppførte giver'].filter(Boolean).join(' · '))}</small></span><span>${x.usd ? '≈ ' + fmtKr(x.usd * kurs) : '–'}</span></li>`).join('')}</ul>
+      <small class="sure">${esc([land ? x.rapportor : x.land, x.gjennomforer && x.gjennomforer !== x.rapportor ? 'Gjennomføres av ' + kort(x.gjennomforer, x.fler) : '', x.givere > 1 ? `${x.givere} givere` : ''].filter(Boolean).join(' · '))}</small></span><span>${x.usd ? '≈ ' + fmtKr(x.usd * kurs) : '–'}</span></li>`).join('')}</ul>
     ${kilder(b, ['iati'])}`;
 }
 

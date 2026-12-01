@@ -41,6 +41,10 @@ Bistand regnes etter OECDs regler, så tallene omfatter også bistand over andre
 | Norske og andre frivillige organisasjoner | Gjennomførende partner fra Norad | Organisasjonene rapporterer til Norad, men videre tildelinger til lokale partnere publiseres ikke som åpne data |
 | Myndigheter i mottakerland | | Pengene blir en del av landets budsjett |
 
+## Landsider
+
+`#b/l=<land>` viser i tillegg FNs humanitære landfond for landet (når det finnes) og de største IATI-aktivitetene i landet der Norge er oppført som giver. Norads engelske landnavn kobles til ISO-koder i `koder`-steget (`data/seed/bistand/iso.json`). Lange lister over gjennomførere i IATI kortes ned til de tre første i datafilen.
+
 ## Beregnede signaler
 
 Bygget lager nøytrale signaler som vises på bistandsforsiden. Alle er merket «Beregnet» og har en «Kan ha en god grunn»-tekst:
