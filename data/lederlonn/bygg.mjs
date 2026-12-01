@@ -287,7 +287,7 @@ const registreringer = reg.map(r => {
     periode_merknad: r.periode_merknad || null,
     helaar: r.helaar === 'ja',
     belop_kr: { ...komp, total_godtgjorelse: total, total_type: oppgitt != null ? 'oppgitt' : total != null ? 'beregnet' : null, fast_pluss_variabel: komp.fast_lonn != null ? komp.fast_lonn + (komp.variabel_lonn ?? 0) : null },
-    org_storrelse: org ? { antall_ansatte: org.antall_ansatte, driftsinntekter: org.regnskap?.driftsinntekter ?? null, regnskapsaar: org.regnskap?.periode_til?.slice(0, 4) ?? null } : null,
+    org_storrelse: org ? { antall_ansatte: org.antall_ansatte, gjelder: 'juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)', driftsinntekter: org.regnskap?.driftsinntekter ?? null, regnskapsaar: org.regnskap?.periode_til?.slice(0, 4) ?? null } : null,
     kilde_id: r.kilde_id,
     // Bekreftet i primærkilden → pek dit, og behold sekundærkilden som referanse.
     ...(verifisering[r.id]?.primaerkilde === 'funnet_i_kilde'
