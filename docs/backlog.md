@@ -44,4 +44,7 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 - [x] Prosjekter med TED-kontrakter, antall tilbud og prosedyre.
 
 ## Notater
+- Integreringstilskudd per kommune (kap. 671.60): IMDi publiserer bare i PDF-rapporter, og SSB har ikke flyktninger per kommune med botid. Utsatt.
+- Pristilskudd i jordbruket (kap. 1150.73): Landbruksdirektoratet har data per jordbruksforetak for 2024 på GitHub, men filnavnet er ukjent og GitHub-sidene er sperret herfra. Industriforetak 2025 finnes (raw.githubusercontent.com/.../pristilskudd/industriforetak2025/dataset.csv).
+- DBH: dbh-data.dataporten-api.no virker uten nøkkel, dbh.hkdir.no/api krever innlogging. Tabelloversikt: /Tabeller/bulk-csv?rptNr=001.
 - Nav sine statistikkfiler (mottakere per ordning) er Excel med varierende oppsett per ordning. Antall mottakere og snittutbetaling for folketrygden krever en egen parser per fil; utsatt.
