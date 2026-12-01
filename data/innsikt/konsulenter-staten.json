@@ -220,5 +220,5 @@
  "etterprov": "CSV-en har konsulentkjøp og lønn per virksomhet og år. Åpne DFØ sin rådatafil for desember, filtrer på organisasjonsnummer og artskonto 670–673 og summer kolonnen «Regnskap HIÅ».",
  "skript": "analyse/konsulenter.py",
  "csv": "data/innsikt/konsulenter-staten.csv",
- "generert": "2026-12-01"
+ "grunnlag_hentet": "2026-12-01"
 }

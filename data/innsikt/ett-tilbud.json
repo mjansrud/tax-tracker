@@ -193,5 +193,5 @@
  "etterprov": "Last ned CSV-en (én rad per oppdragsgiver) eller grunnlaget data/innsikt/grunnlag/ted-tildelinger-2025.csv (én rad per kunngjøring). Søk opp publikasjonsnummeret på ted.europa.eu og se «Number of tenders received» under resultatet.",
  "skript": "analyse/konkurranse.py",
  "csv": "data/innsikt/ett-tilbud.csv",
- "generert": "2026-12-01"
+ "grunnlag_hentet": "2026-12-01"
 }

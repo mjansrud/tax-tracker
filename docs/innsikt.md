@@ -75,7 +75,7 @@ Hver analyse for seg viser en liste. Når vi legger dem oppå hverandre, skiller
 - [DFØ, statsregnskapet desember 2022: Rådata etter artskonto](https://www.dfo.no/sites/default/files/2023-02/Raadata%20202212%20bevilgningsregnskap.xlsx)
 - … og 5 filer til fra samme kilde (se JSON)
 
-Data: [`data/innsikt/flere-signaler.csv`](../data/innsikt/flere-signaler.csv) · Skript: [`analyse/profiler.py`](../analyse/profiler.py) · Generert 2026-12-01
+Data: [`data/innsikt/flere-signaler.csv`](../data/innsikt/flere-signaler.csv) · Skript: [`analyse/profiler.py`](../analyse/profiler.py) · Grunnlag hentet 2026-12-01
 
 <a id="overslag-samme-retning"></a>
 ### 12 regelstyrte ordninger kostet mer enn Stortinget vedtok i desember, hvert eneste år 2021–2025
@@ -140,7 +140,7 @@ For regelstyrte ordninger som trygd og stønader vedtar Stortinget et anslag (ov
 - [DFØ, statsregnskapet desember 2021: Utgifter (uformatert)](https://www.dfo.no/sites/default/files/2022-03/Utgifter%20desember%202021%20uredigert.xlsx)
 - … og 8 filer til fra samme kilde (se JSON)
 
-Data: [`data/innsikt/overslag-samme-retning.csv`](../data/innsikt/overslag-samme-retning.csv) · Skript: [`analyse/treffsikkerhet.py`](../analyse/treffsikkerhet.py) · Generert 2026-12-01
+Data: [`data/innsikt/overslag-samme-retning.csv`](../data/innsikt/overslag-samme-retning.csv) · Skript: [`analyse/treffsikkerhet.py`](../analyse/treffsikkerhet.py) · Grunnlag hentet 2026-12-01
 
 <a id="ubrukt-overfort"></a>
 ### 34,4 mrd. kr av bevilgningene for 2025 ble ikke brukt og er overført til 2026, det høyeste på minst seks år
@@ -203,7 +203,7 @@ Når en bevilgning ikke blir brukt opp, kan resten på mange poster tas med til 
 - [DFØ, statsregnskapet desember 2022: Utgifter (uformatert)](https://www.dfo.no/sites/default/files/2023-02/Utgifter%20desember%202022%20uredigert.xlsx)
 - … og 4 filer til fra samme kilde (se JSON)
 
-Data: [`data/innsikt/ubrukt-overfort.csv`](../data/innsikt/ubrukt-overfort.csv) · Skript: [`analyse/treffsikkerhet.py`](../analyse/treffsikkerhet.py) · Generert 2026-12-01
+Data: [`data/innsikt/ubrukt-overfort.csv`](../data/innsikt/ubrukt-overfort.csv) · Skript: [`analyse/treffsikkerhet.py`](../analyse/treffsikkerhet.py) · Grunnlag hentet 2026-12-01
 
 <a id="brukt-mindre-enn-vedtatt"></a>
 ### 5 budsjettkapitler brukte minst 10 % mindre enn Stortinget vedtok, fem år på rad
@@ -250,7 +250,7 @@ Av 240 kapitler med over 100 mill. kr i budsjettet for 2025 og tall for alle fem
 - [DFØ, statsregnskapet desember 2021: Utgifter (uformatert)](https://www.dfo.no/sites/default/files/2022-03/Utgifter%20desember%202021%20uredigert.xlsx)
 - … og 8 filer til fra samme kilde (se JSON)
 
-Data: [`data/innsikt/brukt-mindre-enn-vedtatt.csv`](../data/innsikt/brukt-mindre-enn-vedtatt.csv) · Skript: [`analyse/treffsikkerhet.py`](../analyse/treffsikkerhet.py) · Generert 2026-12-01
+Data: [`data/innsikt/brukt-mindre-enn-vedtatt.csv`](../data/innsikt/brukt-mindre-enn-vedtatt.csv) · Skript: [`analyse/treffsikkerhet.py`](../analyse/treffsikkerhet.py) · Grunnlag hentet 2026-12-01
 
 <a id="ett-tilbud"></a>
 ### Nesten hver femte offentlige kontrakt over EØS-terskelen fikk bare ett tilbud
@@ -327,7 +327,7 @@ I 2024 og 2025 ble 5795 delkontrakter over EØS-terskelverdiene tildelt etter ko
 - [TED (Tenders Electronic Daily), Search API v3: norske tildelingskunngjøringer](https://docs.ted.europa.eu/api/latest/search.html)
 - [Enhetsregisteret (Brønnøysundregistrene): organisasjonsform og sektor for oppdragsgiverne](https://data.brreg.no/enhetsregisteret/api/docs/index.html)
 
-Data: [`data/innsikt/ett-tilbud.csv`](../data/innsikt/ett-tilbud.csv) · Skript: [`analyse/konkurranse.py`](../analyse/konkurranse.py) · Generert 2026-12-01
+Data: [`data/innsikt/ett-tilbud.csv`](../data/innsikt/ett-tilbud.csv) · Skript: [`analyse/konkurranse.py`](../analyse/konkurranse.py) · Grunnlag hentet 2026-12-01
 
 <a id="uten-konkurranse"></a>
 ### Offentlige oppdragsgivere varslet 860 kjøp uten konkurranse over EØS-terskelen i 2024–2025
@@ -392,7 +392,7 @@ Når en offentlig oppdragsgiver vil kjøpe noe over EØS-terskelen uten konkurra
 - [TED (Tenders Electronic Daily), Search API v3: norske tildelingskunngjøringer](https://docs.ted.europa.eu/api/latest/search.html)
 - [Enhetsregisteret (Brønnøysundregistrene): organisasjonsform og sektor for oppdragsgiverne](https://data.brreg.no/enhetsregisteret/api/docs/index.html)
 
-Data: [`data/innsikt/uten-konkurranse.csv`](../data/innsikt/uten-konkurranse.csv) · Skript: [`analyse/konkurranse.py`](../analyse/konkurranse.py) · Generert 2026-12-01
+Data: [`data/innsikt/uten-konkurranse.csv`](../data/innsikt/uten-konkurranse.csv) · Skript: [`analyse/konkurranse.py`](../analyse/konkurranse.py) · Grunnlag hentet 2026-12-01
 
 <a id="dominerende-leverandorer"></a>
 ### I enkelte markeder vinner én leverandør nesten halvparten av de offentlige konkurransene
@@ -458,7 +458,7 @@ Av 5572 tildelingskunngjøringer over EØS-terskelen i 2024–2025 har vi sett p
 - [TED (Tenders Electronic Daily), Search API v3: norske tildelingskunngjøringer](https://docs.ted.europa.eu/api/latest/search.html)
 - [Enhetsregisteret (Brønnøysundregistrene): organisasjonsform og sektor for oppdragsgiverne](https://data.brreg.no/enhetsregisteret/api/docs/index.html)
 
-Data: [`data/innsikt/dominerende-leverandorer.csv`](../data/innsikt/dominerende-leverandorer.csv) · Skript: [`analyse/konkurranse.py`](../analyse/konkurranse.py) · Generert 2026-12-01
+Data: [`data/innsikt/dominerende-leverandorer.csv`](../data/innsikt/dominerende-leverandorer.csv) · Skript: [`analyse/konkurranse.py`](../analyse/konkurranse.py) · Grunnlag hentet 2026-12-01
 
 <a id="staten-vokser"></a>
 ### Lønnskostnadene i staten har vokst 9 % mer enn lønnsveksten siden 2021, og 58 % av økningen er i forsvarssektoren
@@ -522,7 +522,7 @@ De 149 statlige virksomhetene som fører regnskap direkte mot statsbudsjettet, b
 - [DFØ, statsregnskapet desember 2022: Rådata etter artskonto](https://www.dfo.no/sites/default/files/2023-02/Raadata%20202212%20bevilgningsregnskap.xlsx)
 - … og 4 filer til fra samme kilde (se JSON)
 
-Data: [`data/innsikt/staten-vokser.csv`](../data/innsikt/staten-vokser.csv) · Skript: [`analyse/lonnsvekst.py`](../analyse/lonnsvekst.py) · Generert 2026-12-01
+Data: [`data/innsikt/staten-vokser.csv`](../data/innsikt/staten-vokser.csv) · Skript: [`analyse/lonnsvekst.py`](../analyse/lonnsvekst.py) · Grunnlag hentet 2026-12-01
 
 <a id="konsulenter-staten"></a>
 ### Statens konsulentkjøp har falt 5 % i faste kroner siden 2021, mens Forsvarsmateriell har mer enn tredoblet sine
@@ -584,4 +584,4 @@ Statlige virksomheter i bevilgningsregnskapet kjøpte konsulenttjenester for 12,
 - [DFØ, statsregnskapet desember 2022: Rådata etter artskonto](https://www.dfo.no/sites/default/files/2023-02/Raadata%20202212%20bevilgningsregnskap.xlsx)
 - … og 4 filer til fra samme kilde (se JSON)
 
-Data: [`data/innsikt/konsulenter-staten.csv`](../data/innsikt/konsulenter-staten.csv) · Skript: [`analyse/konsulenter.py`](../analyse/konsulenter.py) · Generert 2026-12-01
+Data: [`data/innsikt/konsulenter-staten.csv`](../data/innsikt/konsulenter-staten.csv) · Skript: [`analyse/konsulenter.py`](../analyse/konsulenter.py) · Grunnlag hentet 2026-12-01

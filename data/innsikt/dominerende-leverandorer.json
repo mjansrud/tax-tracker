@@ -144,5 +144,5 @@
  "etterprov": "CSV-en har ett marked per rad med største leverandør og andel. Grunnlaget (ted-tildelinger-*.csv) har vinnerne per kunngjøring.",
  "skript": "analyse/konkurranse.py",
  "csv": "data/innsikt/dominerende-leverandorer.csv",
- "generert": "2026-12-01"
+ "grunnlag_hentet": "2026-12-01"
 }

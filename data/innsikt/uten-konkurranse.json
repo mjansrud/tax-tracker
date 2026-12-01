@@ -117,5 +117,5 @@
  "etterprov": "CSV-en har én rad per kunngjøring med lenke til TED, der begrunnelsen for unntaket står.",
  "skript": "analyse/konkurranse.py",
  "csv": "data/innsikt/uten-konkurranse.csv",
- "generert": "2026-12-01"
+ "grunnlag_hentet": "2026-12-01"
 }

@@ -6,7 +6,6 @@ etterprøve det. Alle beløp i grunnlaget fra DFØ er i 1000 kr.
 """
 import csv
 import json
-from datetime import date
 from pathlib import Path
 
 ROT = Path(__file__).resolve().parent.parent
@@ -16,6 +15,12 @@ UT = ROT / 'data/innsikt'
 REPO = 'https://github.com/mjansrud/tax-tracker/blob/main/'
 
 DFO_SIDE = 'https://www.dfo.no/fagomrader/statlig-regnskap/rapportering-til-statsregnskapet/manedlige-rapporter-fra-statsregnskapet'
+
+
+def datagrunnlag_dato() -> str:
+    """Siste hentedato i grunnlaget. Brukes som «generert», så samme grunnlag alltid gir byte-like filer."""
+    meta = json.loads((GRUNNLAG / 'dfo-kilder.json').read_text())
+    return max(m['hentet'] for m in meta.values())
 
 
 def les(navn: str) -> list[dict]:
@@ -68,6 +73,6 @@ def skriv_funn(funn: dict, rader: list[dict]):
     mangler = [k for k in påkrevd if not funn.get(k)]
     if mangler:
         raise SystemExit(f'{fid}: mangler {mangler}')
-    funn = {**funn, 'csv': f'data/innsikt/{fid}.csv' if rader else None, 'generert': date.today().isoformat()}
+    funn = {**funn, 'csv': f'data/innsikt/{fid}.csv' if rader else None, 'grunnlag_hentet': datagrunnlag_dato()}
     (UT / f'{fid}.json').write_text(json.dumps(funn, ensure_ascii=False, indent=1) + '\n')
     print(f'{fid}: {funn["tittel"]}')

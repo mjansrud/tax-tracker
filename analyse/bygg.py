@@ -8,7 +8,6 @@ Kjør:  python3 -I analyse/bygg.py
 import json
 import runpy
 import sys
-from datetime import date
 from pathlib import Path
 
 HER = Path(__file__).resolve().parent
@@ -16,6 +15,7 @@ UT = HER.parent / 'data/innsikt'
 ANALYSER = ['treffsikkerhet.py', 'konsulenter.py', 'konkurranse.py', 'lonnsvekst.py', 'profiler.py']  # profiler.py må være sist
 
 sys.path.insert(0, str(HER))
+from felles import datagrunnlag_dato  # noqa: E402
 for a in ANALYSER:
     runpy.run_path(str(HER / a), run_name='__main__')
 
@@ -27,7 +27,7 @@ if ukjent:
     raise SystemExit(f'Funn uten plass i REKKEFØLGE: {ukjent}')
 index = {
     'skjema': 'skatteflyt/innsikt v0.1 (se docs/innsikt.md)',
-    'generert': date.today().isoformat(),
+    'grunnlag_hentet': datagrunnlag_dato(),
     'funn': [{'id': f['id'], 'tema': f.get('tema'), 'tittel': f['tittel'], 'tall': f['tall'], 'ingress': f['ingress'],
               'fil': f'data/innsikt/{f["id"]}.json', 'csv': f.get('csv'), 'skript': f['skript']}
              for f in (funn[i] for i in REKKEFØLGE if i in funn)],
@@ -88,6 +88,6 @@ for i in index['funn']:
     md += ['**Slik etterprøver du.** ' + f['etterprov'], '']
     kilder = f['kilder'] if len(f['kilder']) <= 4 else f['kilder'][:2] + [{'tittel': f'… og {len(f["kilder"]) - 2} filer til fra samme kilde (se JSON)', 'url': ''}]
     md += ['**Kilder.**', ''] + [f'- [{k["tittel"]}]({k["url"]})' if k['url'] else f'- {k["tittel"]}' for k in kilder] + ['']
-    md += [f'Data: [`{f["csv"]}`](../{f["csv"]}) · Skript: [`{f["skript"]}`](../{f["skript"]}) · Generert {f["generert"]}', '']
+    md += [f'Data: [`{f["csv"]}`](../{f["csv"]}) · Skript: [`{f["skript"]}`](../{f["skript"]}) · Grunnlag hentet {f["grunnlag_hentet"]}', '']
 (HER.parent / 'docs/innsikt.md').write_text('\n'.join(md))
 print('docs/innsikt.md skrevet')

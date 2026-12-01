@@ -116,5 +116,5 @@
  "etterprov": "CSV-en har én rad per virksomhet med minst ett signal og tallene bak. Hvert tall kan følges tilbake til CSV-en for funnet det kommer fra (konsulenter-staten, ett-tilbud, staten-vokser og uten-konkurranse).",
  "skript": "analyse/profiler.py",
  "csv": "data/innsikt/flere-signaler.csv",
- "generert": "2026-12-01"
+ "grunnlag_hentet": "2026-12-01"
 }
