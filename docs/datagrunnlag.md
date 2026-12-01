@@ -91,6 +91,10 @@ Oljefondet og statsbankenes utlån holdes utenfor. Klassifiseringen summerer til
 - Post 260.50 fordeles på universitetene og høyskolene etter denne andelen, merket «beregnet». Direktorater i samme tabell (HK-dir, Sikt, NOKUT og andre) er holdt utenfor.
 - Den faktiske fordelingen står i Prop. 1 S og tildelingsbrevene, men regjeringen.no stenger for automatiske kall.
 
+## Momskompensasjon
+- Kommunene og fylkeskommunene får tilbake merverdiavgift gjennom kap. 1632 post 61. KOSTRA art 729 viser hvor mye hver mottaker fikk i drift (tabell 12367 og 12368) og investering (13552 og 13548).
+- Posten fordeles etter denne andelen og er merket «beregnet». Oslo kommune og Oslo fylke er slått sammen.
+
 ## Støtteregisteret
 - Alle tildelinger med tildelingsdato i fjoråret hentes (rundt 6 000) og summeres per giver og mottaker (org.nr.). De 150 største mottakerne per giver lagres med navn; resten summeres.
 - Beløpene er tildelt, ikke nødvendigvis utbetalt samme år, og de vises derfor ikke som strømmer i budsjettet, bare i panelet og i egen seksjon.

@@ -249,6 +249,26 @@ if (kostra) {
     .map(([kode, f]) => [`fylke-${kode}`, f.navn, f.ramme1000, { kommune: { kode, ramme: f.ramme1000 * 1000, skatt: null, innbyggere: null } }]), 'fylkeskommune', 'kostra-fordeling', 'kostra');
 }
 
+// 5k. Momskompensasjon (kap. 1632 post 61) fordelt på kommunene og fylkeskommunene etter KOSTRA art 729
+if (existsSync(join(ROOT, 'data/seed/moms.json')) && noder['post-1632-61'] && !flyt.some((f) => f.fra === 'post-1632-61')) {
+  const d = readJson<any>('data/seed/moms.json');
+  kilder.moms = { tittel: d.kilde.tittel, url: d.kilde.url, data: d.kilde.data, type: 'offentlig_primær', hentet: d.hentet, tabell: d.tabeller,
+    beregning: 'Drift summert over enkeltfunksjoner (tre siffer), pluss investering, per kommune og fylkeskommune.' };
+  kilder['moms-fordeling'] = { tittel: `Beregnet: momskompensasjonen ${AAR} fordelt etter hver mottakers kompensasjon i ${d.aar} (SSB KOSTRA)`, url: d.kilde.url, type: 'beregning',
+    beregning: `Beløp = post 1632.61 i saldert budsjett ${AAR} × mottakerens momskompensasjon i ${d.aar} / summen for alle. Posten dekker også noen private og ideelle virksomheter som får kompensasjon gjennom egne ordninger.` };
+  const liste: [string, number][] = [];
+  for (const [kode, v] of Object.entries<any>(d.mottakere)) {
+    const id = kode === '0300' ? 'kommune-0301' : noder[`kommune-${kode}`] ? `kommune-${kode}` : noder[`fylke-${kode}`] ? `fylke-${kode}` : null;
+    if (id) liste.push([id, v.drift + v.investering]);
+  }
+  const tot = flyt.filter((f) => f.til === 'post-1632-61').reduce((a, f) => a + f.belop, 0);
+  const samlet = new Map<string, number>(); for (const [id, v] of liste) if (v > 0) samlet.set(id, (samlet.get(id) ?? 0) + v);
+  const l = [...samlet].sort((a, b) => b[1] - a[1]); const sum = l.reduce((a, [, v]) => a + v, 0);
+  const b = l.map(([, v]) => Math.floor(tot * v / sum)); b[0] += tot - b.reduce((a, x) => a + x, 0);
+  l.forEach(([id], i) => { if (b[i] > 0) flow('post-1632-61', id, b[i], 'moms-fordeling'); });
+  check('Fordeling fra post-1632-61', flyt.filter((f) => f.fra === 'post-1632-61').reduce((a, f) => a + f.belop, 0), tot);
+}
+
 // 5d. Helseforetak: RHF-enes penger fordelt på helseforetakene etter driftskostnader (SSB 14022)
 if (existsSync(join(ROOT, 'data/seed/helse.json'))) {
   const h = readJson<any>('data/seed/helse.json');
