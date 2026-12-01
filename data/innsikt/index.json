@@ -1,0 +1,76 @@
+{
+ "skjema": "skatteflyt/innsikt v0.1 (se docs/innsikt.md)",
+ "generert": "2026-12-01",
+ "funn": [
+  {
+   "id": "overslag-samme-retning",
+   "tema": "Budsjett mot regnskap",
+   "tittel": "12 regelstyrte ordninger kostet mer enn Stortinget vedtok i desember, hvert eneste år 2021–2025",
+   "tall": {
+    "verdi": 12,
+    "enhet": "ordninger",
+    "tekst": "12 av 87 ordninger over vedtatt alle fem år, 10 under alle fem år"
+   },
+   "ingress": "For regelstyrte ordninger som trygd og stønader vedtar Stortinget et anslag (overslagsbevilgning). Av 87 slike poster som fantes alle fem årene, endte 12 over anslaget hvert år og 10 under hvert år. Hvis bommene var tilfeldige, ville vi ventet rundt 5 i hver gruppe. Størst er arbeidsavklaringspenger: 12,7 mrd. kr mer enn vedtatt over fem år. Til sammen ble de 12 ordningene 25,5 mrd. kr dyrere enn vedtatt, mens de 10 som alltid lå under brukte 1,2 mrd. kr mindre. For alle de 12 ordningene la Stortinget til minst halvparten av merbehovet underveis i året, i revidert budsjett eller nysalderingen.",
+   "fil": "data/innsikt/overslag-samme-retning.json",
+   "csv": "data/innsikt/overslag-samme-retning.csv",
+   "skript": "analyse/treffsikkerhet.py"
+  },
+  {
+   "id": "brukt-mindre-enn-vedtatt",
+   "tema": "Budsjett mot regnskap",
+   "tittel": "5 budsjettkapitler brukte minst 10 % mindre enn Stortinget vedtok, fem år på rad",
+   "tall": {
+    "verdi": 6275838000,
+    "enhet": "kr",
+    "tekst": "6,3 mrd. kr mindre enn vedtatt i 5 kapitler, 2021–2025"
+   },
+   "ingress": "Av 240 kapitler med over 100 mill. kr i budsjettet for 2025 og tall for alle fem årene, traff 38 innenfor ±5 % av vedtaket hvert år. 5 kapitler brukte derimot minst 10 % mindre enn vedtatt hvert eneste år 2021–2025, til sammen 6,3 mrd. kr. Størst er redningshelikoptertjenesten (3,9 mrd. kr).",
+   "fil": "data/innsikt/brukt-mindre-enn-vedtatt.json",
+   "csv": "data/innsikt/brukt-mindre-enn-vedtatt.csv",
+   "skript": "analyse/treffsikkerhet.py"
+  },
+  {
+   "id": "ett-tilbud",
+   "tema": "Konkurranse",
+   "tittel": "Nesten hver femte offentlige kontrakt over EØS-terskelen fikk bare ett tilbud",
+   "tall": {
+    "verdi": 18.4,
+    "enhet": "%",
+    "tekst": "1067 av 5795 delkontrakter i 2024–2025 fikk ett tilbud"
+   },
+   "ingress": "I 2024 og 2025 ble 5795 delkontrakter over EØS-terskelverdiene tildelt etter konkurranse og kunngjort i TED. I 1067 av dem (18 %) kom det bare ett tilbud. Da har oppdragsgiveren ingen å sammenligne prisen med. Andelen varierer fra 14 % til 27 % mellom sektorene, og er høyest i markeder som laboratorie- og måleutstyr og programvare.",
+   "fil": "data/innsikt/ett-tilbud.json",
+   "csv": "data/innsikt/ett-tilbud.csv",
+   "skript": "analyse/konkurranse.py"
+  },
+  {
+   "id": "uten-konkurranse",
+   "tema": "Konkurranse",
+   "tittel": "Offentlige oppdragsgivere varslet 860 kjøp uten konkurranse over EØS-terskelen i 2024–2025",
+   "tall": {
+    "verdi": 860,
+    "enhet": "kunngjøringer",
+    "tekst": "860 intensjonskunngjøringer om direkte tildeling, 2024–2025"
+   },
+   "ingress": "Når en offentlig oppdragsgiver vil kjøpe noe over EØS-terskelen uten konkurranse, kan den varsle det i en intensjonskunngjøring. I 2024 og 2025 kom det 860 slike fra norske oppdragsgivere. SYKEHUSINNKJØP HF står alene for 227, de fleste innen medisinsk utstyr og legemidler. Resten av helseforetakene har 84. De største oppgitte verdiene er Nye Veier (6,3 mrd. kr, bygg og anlegg), Nye Veier (4,0 mrd. kr, bygg og anlegg), VOIS - Vestfold Offentlige Innkjøpssamarbeid (550 mill. kr, helse- og sosialtjenester).",
+   "fil": "data/innsikt/uten-konkurranse.json",
+   "csv": "data/innsikt/uten-konkurranse.csv",
+   "skript": "analyse/konkurranse.py"
+  },
+  {
+   "id": "konsulenter-staten",
+   "tema": "Konsulenter",
+   "tittel": "Statens konsulentkjøp har falt 5 % i faste kroner siden 2021, mens Forsvarsmateriell har mer enn tredoblet sine",
+   "tall": {
+    "verdi": 12920429539,
+    "enhet": "kr",
+    "tekst": "12,9 mrd. kr til konsulenter i 2025"
+   },
+   "ingress": "Statlige virksomheter i bevilgningsregnskapet kjøpte konsulenttjenester for 12,9 mrd. kr i 2025. For de 162 virksomhetene som er med alle fem årene, økte kjøpene med 13 % fra 2021, men prisene steg 19 %, så i faste kroner er det en endring på −5 %. Lønnskostnadene i de samme virksomhetene økte 33 % i samme periode. Bak gjennomsnittet skjuler det seg store forskjeller: Forsvarsmateriell kjøpte for 1,3 mrd. kr i 2025 mot 388 mill. kr i 2021. 43 % av alle konsulentkjøp i 2025 var IKT-utvikling.",
+   "fil": "data/innsikt/konsulenter-staten.json",
+   "csv": "data/innsikt/konsulenter-staten.csv",
+   "skript": "analyse/konsulenter.py"
+  }
+ ]
+}

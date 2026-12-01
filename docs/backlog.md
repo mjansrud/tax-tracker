@@ -6,6 +6,9 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 - [ ] Mottakere under flere kapitler: statlige virksomheter (DFØ rådata, orgnr) som egne noder under kapitlet sitt.
 
 ## Neste
+- [ ] Innsikt: kommuner som skiller seg ut når utgiftsbehovet (kostnadsnøkkelen) er tatt med.
+- [ ] Innsikt: kostnadsvekst i statlige investeringsprosjekter (styringsramme mot prognose i Prop. 1 S).
+- [ ] Innsikt: leverandører som vinner hos mange oppdragsgivere, og markeder med én dominerende leverandør.
 - [ ] Tilskudd (post 70–89) til navngitte mottakere: Forskningsrådets prosjektbank, Kulturrådet, Innovasjon Norge, Enova, Landbruksdirektoratet. Én kilde om gangen, med kontrollsum mot posten.
 - [ ] Bistand (kap. 150–172) ned til organisasjon og land (egen tråd, Norads statistikk).
 - [ ] Helseforetak under hvert RHF (basisbevilgning fordelt per HF fra RHF-enes årsregnskap).
@@ -21,6 +24,7 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 - [ ] Kontroll: regnskap mot bevilgning per kapittel, varsle om kapitler som mangler kobling.
 
 ## Ferdig
+- [x] Innsikt: fem kildebelagte funn med metode, forbehold, CSV og presseinngang (`data/innsikt/`, `docs/innsikt.md`).
 - [x] Hele saldert budsjett 2026, alle kapitler og poster, kontrollert mot totalene.
 - [x] Utvikling 2024–2026 per kapittel og post.
 - [x] Statsregnskapet (DFØ): brukt i praksis 2025 og hittil i år.

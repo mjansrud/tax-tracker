@@ -1,0 +1,196 @@
+{
+ "id": "ett-tilbud",
+ "tema": "Konkurranse",
+ "tittel": "Nesten hver femte offentlige kontrakt over EØS-terskelen fikk bare ett tilbud",
+ "tall": {
+  "verdi": 18.4,
+  "enhet": "%",
+  "tekst": "1067 av 5795 delkontrakter i 2024–2025 fikk ett tilbud"
+ },
+ "ingress": "I 2024 og 2025 ble 5795 delkontrakter over EØS-terskelverdiene tildelt etter konkurranse og kunngjort i TED. I 1067 av dem (18 %) kom det bare ett tilbud. Da har oppdragsgiveren ingen å sammenligne prisen med. Andelen varierer fra 14 % til 27 % mellom sektorene, og er høyest i markeder som laboratorie- og måleutstyr og programvare.",
+ "hvorfor_viktig": "Ett tilbud er en av EUs standardindikatorer for svak konkurranse (Single Market Scoreboard). Forskning viser at kontrakter med én tilbyder i snitt blir dyrere. Indikatoren sier hvor det er verdt å se nærmere på hvordan konkurransen er lagt opp.",
+ "metode": "Alle tildelingskunngjøringer (can-standard, can-social, can-desg) med norsk oppdragsgiver publisert i TED 1.1.2024–31.12.2025, hentet med TEDs søke-API. Enheten er delkontrakt. Antall tilbud er feltet «received submissions» av typen «tenders» (eller elektroniske tilbud når det er det eneste). Vi tar med delkontrakter der en vinner ble valgt, og utelater kunngjøringer der antall tilbud og status ikke kan kobles én-til-én. Sektor er bestemt fra organisasjonsform og sektorkode i Enhetsregisteret. Listen over oppdragsgivere viser bare de med minst 25 delkontrakter.",
+ "tabell": [
+  {
+   "Sektor": "Helseforetak",
+   "Delkontrakter": 442,
+   "Med ett tilbud": 119,
+   "Andel": "27 %"
+  },
+  {
+   "Sektor": "Kommuner",
+   "Delkontrakter": 1735,
+   "Med ett tilbud": 340,
+   "Andel": "20 %"
+  },
+  {
+   "Sektor": "Selskaper og andre",
+   "Delkontrakter": 522,
+   "Med ett tilbud": 95,
+   "Andel": "18 %"
+  },
+  {
+   "Sektor": "Staten",
+   "Delkontrakter": 2260,
+   "Med ett tilbud": 390,
+   "Andel": "17 %"
+  },
+  {
+   "Sektor": "Kommunale foretak og samarbeid",
+   "Delkontrakter": 580,
+   "Med ett tilbud": 87,
+   "Andel": "15 %"
+  },
+  {
+   "Sektor": "Fylkeskommuner",
+   "Delkontrakter": 256,
+   "Med ett tilbud": 36,
+   "Andel": "14 %"
+  }
+ ],
+ "tabell_tittel": "Per sektor",
+ "tabell_under": [
+  {
+   "Oppdragsgiver": "FORSVARSMATERIELL",
+   "Delkontrakter": 43,
+   "Med ett tilbud": 23,
+   "Andel": "54 %"
+  },
+  {
+   "Oppdragsgiver": "Amgros I/S",
+   "Delkontrakter": 32,
+   "Med ett tilbud": 17,
+   "Andel": "53 %"
+  },
+  {
+   "Oppdragsgiver": "Oslo Universitetssykehus HF (hovedenhet)",
+   "Delkontrakter": 31,
+   "Med ett tilbud": 16,
+   "Andel": "52 %"
+  },
+  {
+   "Oppdragsgiver": "Miljødirektoratet",
+   "Delkontrakter": 34,
+   "Med ett tilbud": 13,
+   "Andel": "38 %"
+  },
+  {
+   "Oppdragsgiver": "Politiets fellestjenester",
+   "Delkontrakter": 120,
+   "Med ett tilbud": 45,
+   "Andel": "38 %"
+  },
+  {
+   "Oppdragsgiver": "Skatteetaten",
+   "Delkontrakter": 37,
+   "Med ett tilbud": 13,
+   "Andel": "35 %"
+  },
+  {
+   "Oppdragsgiver": "Oslo kommune v/ Utdanningsetaten",
+   "Delkontrakter": 25,
+   "Med ett tilbud": 8,
+   "Andel": "32 %"
+  },
+  {
+   "Oppdragsgiver": "NTNU",
+   "Delkontrakter": 78,
+   "Med ett tilbud": 24,
+   "Andel": "31 %"
+  },
+  {
+   "Oppdragsgiver": "Lillestrøm Kommune",
+   "Delkontrakter": 75,
+   "Med ett tilbud": 23,
+   "Andel": "31 %"
+  },
+  {
+   "Oppdragsgiver": "Departementenes sikkerhets- og serviceorganisasjon",
+   "Delkontrakter": 33,
+   "Med ett tilbud": 9,
+   "Andel": "27 %"
+  }
+ ],
+ "tabell_under_tittel": "Oppdragsgivere med høyest andel (minst 25 delkontrakter)",
+ "tabell_marked": [
+  {
+   "Marked (CPV)": "Laboratorie- og måleutstyr (38)",
+   "Delkontrakter": 136,
+   "Med ett tilbud": 45,
+   "Andel": "33 %"
+  },
+  {
+   "Marked (CPV)": "Programvare (48)",
+   "Delkontrakter": 81,
+   "Med ett tilbud": 25,
+   "Andel": "31 %"
+  },
+  {
+   "Marked (CPV)": "Mat og drikke (15)",
+   "Delkontrakter": 99,
+   "Med ett tilbud": 29,
+   "Andel": "29 %"
+  },
+  {
+   "Marked (CPV)": "Transporttjenester (60)",
+   "Delkontrakter": 179,
+   "Med ett tilbud": 51,
+   "Andel": "28 %"
+  },
+  {
+   "Marked (CPV)": "Kjøretøy og transportutstyr (34)",
+   "Delkontrakter": 238,
+   "Med ett tilbud": 65,
+   "Andel": "27 %"
+  },
+  {
+   "Marked (CPV)": "Avløp, avfall, renhold og miljø (90)",
+   "Delkontrakter": 591,
+   "Med ett tilbud": 154,
+   "Andel": "26 %"
+  },
+  {
+   "Marked (CPV)": "Andre tjenester (98)",
+   "Delkontrakter": 54,
+   "Med ett tilbud": 14,
+   "Andel": "26 %"
+  },
+  {
+   "Marked (CPV)": "Opplæring (80)",
+   "Delkontrakter": 92,
+   "Med ett tilbud": 22,
+   "Andel": "24 %"
+  }
+ ],
+ "kilder": [
+  {
+   "tittel": "TED (Tenders Electronic Daily), Search API v3: norske tildelingskunngjøringer",
+   "url": "https://docs.ted.europa.eu/api/latest/search.html",
+   "lisens": "Gjenbruk tillatt (EU-kommisjonens beslutning 2011/833/EU)"
+  },
+  {
+   "tittel": "Enhetsregisteret (Brønnøysundregistrene): organisasjonsform og sektor for oppdragsgiverne",
+   "url": "https://data.brreg.no/enhetsregisteret/api/docs/index.html",
+   "lisens": "NLOD"
+  }
+ ],
+ "forbehold": [
+  "Bare kontrakter over EØS-terskelverdiene kunngjøres i TED. Mindre anskaffelser (bare i Doffin) er ikke med.",
+  "Rammeavtaler med flere delkontrakter kan gi mange delkontrakter fra én konkurranse.",
+  "Feltene fylles ut av oppdragsgiveren selv. Kunngjøringer der antall tilbud mangler eller ikke kan kobles til delkontraktene, er utelatt (2900 av 7524 kunngjøringer bidrar ikke til tellingen, medregnet direkte anskaffelser)."
+ ],
+ "legitime_forklaringer": [
+  "Noen markeder har få leverandører i Norge (for eksempel spesialisert medisinsk utstyr og forsvarsmateriell).",
+  "Små kommuner i distriktene kan ha få aktuelle tilbydere innen rimelig avstand.",
+  "Ett tilbud kan likevel gi en god pris hvis leverandøren tror det kommer flere tilbud."
+ ],
+ "vinkler_for_presse": [
+  "Hvilke kontrakter i din kommune fikk bare ett tilbud? Filtrer CSV-en på oppdragsgiver.",
+  "Hva gjør oppdragsgiverne med høy andel for å få flere tilbydere (dialog med markedet, mindre delkontrakter)?",
+  "Sammenlign med EUs Single Market Scoreboard for offentlige anskaffelser."
+ ],
+ "etterprov": "Last ned CSV-en (én rad per oppdragsgiver) eller grunnlaget data/innsikt/grunnlag/ted-tildelinger-2025.csv (én rad per kunngjøring). Søk opp publikasjonsnummeret på ted.europa.eu og se «Number of tenders received» under resultatet.",
+ "skript": "analyse/konkurranse.py",
+ "csv": "data/innsikt/ett-tilbud.csv",
+ "generert": "2026-12-01"
+}

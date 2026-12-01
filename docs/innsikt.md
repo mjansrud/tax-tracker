@@ -1,0 +1,339 @@
+# Innsikt: mønstre i offentlig pengebruk
+
+Denne siden lages automatisk av `analyse/bygg.py` fra filene i `data/innsikt/`. Ikke rediger den for hånd.
+
+Hvert funn er et spørsmål verdt å stille, ikke en konklusjon. Alle funn har metode, kilder, forbehold og mulige
+legitime forklaringer, og radene bak hvert tall kan lastes ned som CSV. Analysene leser bare filer i
+`data/innsikt/grunnlag/`, som er hentet fra offentlige kilder med skriptene `analyse/hent_*.py`.
+
+## Slik etterprøver du
+
+```bash
+npm run innsikt:fetch   # henter grunnlaget på nytt fra DFØ, SSB, TED og Enhetsregisteret
+npm run innsikt         # kjører analysene og skriver data/innsikt/*.json, *.csv og denne siden
+npm test                # kontrollerer at hvert funn har kilder, metode, forbehold og CSV
+```
+
+Stabile adresser på nettsiden: `data/innsikt/index.json`, `data/innsikt/<id>.json` og `data/innsikt/<id>.csv`.
+
+## Funn
+
+- [12 regelstyrte ordninger kostet mer enn Stortinget vedtok i desember, hvert eneste år 2021–2025](#overslag-samme-retning)
+- [5 budsjettkapitler brukte minst 10 % mindre enn Stortinget vedtok, fem år på rad](#brukt-mindre-enn-vedtatt)
+- [Nesten hver femte offentlige kontrakt over EØS-terskelen fikk bare ett tilbud](#ett-tilbud)
+- [Offentlige oppdragsgivere varslet 860 kjøp uten konkurranse over EØS-terskelen i 2024–2025](#uten-konkurranse)
+- [Statens konsulentkjøp har falt 5 % i faste kroner siden 2021, mens Forsvarsmateriell har mer enn tredoblet sine](#konsulenter-staten)
+
+<a id="overslag-samme-retning"></a>
+### 12 regelstyrte ordninger kostet mer enn Stortinget vedtok i desember, hvert eneste år 2021–2025
+
+**12 av 87 ordninger over vedtatt alle fem år, 10 under alle fem år**
+
+For regelstyrte ordninger som trygd og stønader vedtar Stortinget et anslag (overslagsbevilgning). Av 87 slike poster som fantes alle fem årene, endte 12 over anslaget hvert år og 10 under hvert år. Hvis bommene var tilfeldige, ville vi ventet rundt 5 i hver gruppe. Størst er arbeidsavklaringspenger: 12,7 mrd. kr mer enn vedtatt over fem år. Til sammen ble de 12 ordningene 25,5 mrd. kr dyrere enn vedtatt, mens de 10 som alltid lå under brukte 1,2 mrd. kr mindre. For alle de 12 ordningene la Stortinget til minst halvparten av merbehovet underveis i året, i revidert budsjett eller nysalderingen.
+
+*Hvorfor det betyr noe:* Når et anslag bommer i samme retning år etter år, er det et tegn på at forutsetningene bak det kan ha en skjevhet. Det påvirker hvor mye handlingsrom Stortinget tror det har når budsjettet vedtas.
+
+**Over vedtatt alle fem år (største)**
+
+| Ordning | Kap./post | Mer enn vedtatt, 2021–2025 | Avvik per år |
+|---|---|---|---|
+| Arbeidsavklaringspenger | 2651.70 | 12,7 mrd. kr | 2,8 % til 13 % |
+| Regionale helseforetak: Laboratorie- og radiologiske undersøkelser | 732.77 | 3,2 mrd. kr | 9,9 % til 36 % |
+| Bolig- og bomiljøtiltak: Bostøtte | 581.70 | 2,9 mrd. kr | 0,9 % til 45 % |
+| Sykepenger: Pleie-, opplærings- og omsorgspenger mv. | 2650.72 | 2,4 mrd. kr | 10 % til 48 % |
+| Regionale helseforetak: Kompensasjon for merverdiavgift | 732.80 | 2,2 mrd. kr | 1,8 % til 10 % |
+| Tilskudd til private skoler mv.: Private grunnskoler | 228.70 | 785 mill. kr | 1,3 % til 7,2 % |
+| Grunn- og hjelpestønad, hjelpemidler mv.: Hjelpestønad | 2661.71 | 350 mill. kr | 0,3 % til 7,9 % |
+| Tilskudd til private skoler mv.: Private videregående skoler | 228.71 | 304 mill. kr | 1,3 % til 7,0 % |
+
+**Under vedtatt alle fem år (største)**
+
+| Ordning | Kap./post | Mindre enn vedtatt, 2021–2025 | Avvik per år |
+|---|---|---|---|
+| Miljødirektoratet: Utbetaling for vrakpant til kjøretøy og tilskudd til kassering av fritidsbåter | 1420.75 | 330 mill. kr | −22 % til −2,7 % |
+| Naturskade - erstatninger | 1148.71 | 319 mill. kr | −79 % til −10 % |
+| Historiske pensjonskostnader: Tilskudd | 737.70 | 259 mill. kr | −82 % til −7,7 % |
+| Tilskudd til trossamfunn m.m.: Tilskudd til tros- og livssynssamfunn | 881.70 | 160 mill. kr | −9,3 % til −0,6 % |
+| Stønad under arbeidsledighet til fiskere og fangstmenn: Tilskudd | 2540.70 | 69 mill. kr | −30 % til 0,0 % |
+| Adopsjonsstøtte: Tilskudd til foreldre som adopterer barn fra utlandet | 843.70 | 21 mill. kr | −74 % til −18 % |
+| Kulturdirektoratet og Kulturrådet m.m.: Garantiinntekter og langvarige stipend | 320.73 | 21 mill. kr | −3,2 % til −0,5 % |
+| Samliv og konfliktløsning: Refusjon av utgifter til DNA-analyser | 841.23 | 6 mill. kr | −42 % til −11 % |
+
+**Metode.** Saldert budsjett per post er hentet fra DFØ sin bevilgningshistorikk (linjen «Saldert budsjett»). Regnskapet er kolonnen «Regnskap HIÅ» i DFØ sin desemberrapport for samme år. Vi tar med alle utgiftsposter med «overslagsbevilgning» i navnet som fantes med positivt saldert beløp i alle årene 2021–2025, og teller hvor mange år regnskapet var over og under. Beløp er løpende kroner. «Forventet ved tilfeldighet» er antall poster × 2/32, altså sannsynligheten for fem like utfall på rad hvis over og under var like sannsynlig.
+
+**Forbehold.**
+
+- Sammenligningen er mot saldert budsjett fra desember. Stortinget justerer de fleste av disse postene i revidert budsjett og nysalderingen, og en overslagsbevilgning kan lovlig overskrides. Det er altså ikke snakk om brudd på vedtak.
+- Beløpene er løpende kroner. Prisvekst og regulering av grunnbeløpet (G) som ble høyere enn antatt, spesielt i 2022 og 2023, forklarer en del av avviket for ytelser som følger G.
+- Poster som har skiftet nummer eller navn i perioden er ikke med.
+
+**Mulige legitime forklaringer.**
+
+- Regelstyrte ordninger skal betale ut til alle som har rett, uansett hva som ble anslått.
+- Uventede endringer i sysselsetting, sykefravær og priser slår direkte inn.
+- Regelendringer vedtatt etter budsjettet (for eksempel utvidelser av pleiepenger) gir høyere utgifter enn anslått.
+
+**Tips til journalister.**
+
+- Hvorfor bommer anslaget for arbeidsavklaringspenger i samme retning hvert år? Spør departementet hvilke forutsetninger som ligger bak.
+- Hva betyr skjevheten for handlingsrommet: blir andre formål saldert ned i revidert budsjett for å dekke dette?
+- Sammenlign med Finansdepartementets egne avviksforklaringer i Prop. 1 S og statsregnskapet (Meld. St. 3).
+
+**Slik etterprøver du.** Last ned CSV-en: én rad per post med saldert og regnskap for hvert år. Kontroller ett tall ved å åpne DFØ sin bevilgningshistorikk for året, finne posten (f.eks. 265170) og lese linjen «Saldert budsjett», og deretter samme post i utgiftsrapporten for desember.
+
+**Kilder.**
+
+- [DFØ, statsregnskapet desember 2021: Bevilgningshistorikk](https://www.dfo.no/sites/default/files/2022-03/Bevilgningshistorikk%20desember%202021.xlsx)
+- [DFØ, statsregnskapet desember 2021: Utgifter (uformatert)](https://www.dfo.no/sites/default/files/2022-03/Utgifter%20desember%202021%20uredigert.xlsx)
+- … og 8 filer til fra samme kilde (se JSON)
+
+Data: [`data/innsikt/overslag-samme-retning.csv`](../data/innsikt/overslag-samme-retning.csv) · Skript: [`analyse/treffsikkerhet.py`](../analyse/treffsikkerhet.py) · Generert 2026-12-01
+
+<a id="brukt-mindre-enn-vedtatt"></a>
+### 5 budsjettkapitler brukte minst 10 % mindre enn Stortinget vedtok, fem år på rad
+
+**6,3 mrd. kr mindre enn vedtatt i 5 kapitler, 2021–2025**
+
+Av 240 kapitler med over 100 mill. kr i budsjettet for 2025 og tall for alle fem årene, traff 38 innenfor ±5 % av vedtaket hvert år. 5 kapitler brukte derimot minst 10 % mindre enn vedtatt hvert eneste år 2021–2025, til sammen 6,3 mrd. kr. Størst er redningshelikoptertjenesten (3,9 mrd. kr).
+
+*Hvorfor det betyr noe:* Penger som vedtas, men ikke brukes, er bundet opp og kunne vært prioritert til noe annet det året. Når det skjer fem år på rad, er det et spørsmål om bevilgningen er riktig dimensjonert.
+
+| Kapittel | Vedtatt 2025 | Brukt 2025 | Mindre enn vedtatt, 2021–2025 | Avvik per år |
+|---|---|---|---|---|
+| 454 Redningshelikoptertjenesten | 2,2 mrd. kr | 1,9 mrd. kr | 3,9 mrd. kr | −42 % til −14 % |
+| 470 Fri rettshjelp | 974 mill. kr | 771 mill. kr | 810 mill. kr | −25 % til −14 % |
+| 907 Norsk nukleær dekommisjonering | 730 mill. kr | 657 mill. kr | 710 mill. kr | −37 % til −10 % |
+| 604 Utviklingstiltak i arbeids- og velferdsforvaltningen | 445 mill. kr | 300 mill. kr | 567 mill. kr | −37 % til −13 % |
+| 1148 Naturskade - erstatninger | 136 mill. kr | 123 mill. kr | 318 mill. kr | −79 % til −10 % |
+
+**Metode.** Saldert budsjett og regnskap summeres per kapittel for postene 01–89 (utlån og kapitalposter 90–99 er utelatt). Bare kapitler som hadde saldert budsjett alle fem årene, og minst 100 mill. kr i 2025, er med. Kapittel 2309 Tilfeldige utgifter er tatt ut fordi det er en reserve som etter formålet sjelden brukes. Vi summerer per kapittel og ikke per post, fordi mange poster kan brukes under hverandre («kan nyttes under post …»).
+
+**Forbehold.**
+
+- Ubrukte midler på poster merket «kan overføres» kan tas med til neste år. De er derfor utsatt, ikke nødvendigvis spart.
+- Sammenligningen er mot saldert budsjett. Stortinget har i flere tilfeller selv redusert bevilgningen i løpet av året.
+- Midler som etter vedtak kan brukes under et annet kapittel, blir regnskapsført der og vises her som mindreforbruk.
+
+**Mulige legitime forklaringer.**
+
+- Store anskaffelser (som nye redningshelikoptre) blir forsinket hos leverandøren, og betalingene flyttes.
+- Rettighetsbaserte ordninger (som fri rettshjelp og naturskadeerstatning) avhenger av hvor mange som søker.
+- Langsiktige prosjekter (som nukleær opprydding og IT-utvikling i Nav) har usikker framdrift.
+
+**Tips til journalister.**
+
+- Redningshelikoptrene: hvor langt er leveransene, og hva har forsinkelsene kostet?
+- Fri rettshjelp: brukes mindre enn vedtatt hvert år, samtidig som inntektsgrensene er omdiskutert. Hvorfor?
+- Hvorfor justeres ikke bevilgningen ned når mindreforbruket gjentar seg?
+
+**Slik etterprøver du.** Last ned CSV-en med saldert og regnskap per kapittel og år. Velg et kapittel og sjekk postene i DFØ sin bevilgningshistorikk (linjen «Saldert budsjett») og utgiftsrapporten for desember (kolonnen «Regnskap HIÅ»).
+
+**Kilder.**
+
+- [DFØ, statsregnskapet desember 2021: Bevilgningshistorikk](https://www.dfo.no/sites/default/files/2022-03/Bevilgningshistorikk%20desember%202021.xlsx)
+- [DFØ, statsregnskapet desember 2021: Utgifter (uformatert)](https://www.dfo.no/sites/default/files/2022-03/Utgifter%20desember%202021%20uredigert.xlsx)
+- … og 8 filer til fra samme kilde (se JSON)
+
+Data: [`data/innsikt/brukt-mindre-enn-vedtatt.csv`](../data/innsikt/brukt-mindre-enn-vedtatt.csv) · Skript: [`analyse/treffsikkerhet.py`](../analyse/treffsikkerhet.py) · Generert 2026-12-01
+
+<a id="ett-tilbud"></a>
+### Nesten hver femte offentlige kontrakt over EØS-terskelen fikk bare ett tilbud
+
+**1067 av 5795 delkontrakter i 2024–2025 fikk ett tilbud**
+
+I 2024 og 2025 ble 5795 delkontrakter over EØS-terskelverdiene tildelt etter konkurranse og kunngjort i TED. I 1067 av dem (18 %) kom det bare ett tilbud. Da har oppdragsgiveren ingen å sammenligne prisen med. Andelen varierer fra 14 % til 27 % mellom sektorene, og er høyest i markeder som laboratorie- og måleutstyr og programvare.
+
+*Hvorfor det betyr noe:* Ett tilbud er en av EUs standardindikatorer for svak konkurranse (Single Market Scoreboard). Forskning viser at kontrakter med én tilbyder i snitt blir dyrere. Indikatoren sier hvor det er verdt å se nærmere på hvordan konkurransen er lagt opp.
+
+**Per sektor**
+
+| Sektor | Delkontrakter | Med ett tilbud | Andel |
+|---|---|---|---|
+| Helseforetak | 442 | 119 | 27 % |
+| Kommuner | 1735 | 340 | 20 % |
+| Selskaper og andre | 522 | 95 | 18 % |
+| Staten | 2260 | 390 | 17 % |
+| Kommunale foretak og samarbeid | 580 | 87 | 15 % |
+| Fylkeskommuner | 256 | 36 | 14 % |
+
+**Oppdragsgivere med høyest andel (minst 25 delkontrakter)**
+
+| Oppdragsgiver | Delkontrakter | Med ett tilbud | Andel |
+|---|---|---|---|
+| FORSVARSMATERIELL | 43 | 23 | 54 % |
+| Amgros I/S | 32 | 17 | 53 % |
+| Oslo Universitetssykehus HF (hovedenhet) | 31 | 16 | 52 % |
+| Miljødirektoratet | 34 | 13 | 38 % |
+| Politiets fellestjenester | 120 | 45 | 38 % |
+| Skatteetaten | 37 | 13 | 35 % |
+| Oslo kommune v/ Utdanningsetaten | 25 | 8 | 32 % |
+| NTNU | 78 | 24 | 31 % |
+| Lillestrøm Kommune | 75 | 23 | 31 % |
+| Departementenes sikkerhets- og serviceorganisasjon | 33 | 9 | 27 % |
+
+| Marked (CPV) | Delkontrakter | Med ett tilbud | Andel |
+|---|---|---|---|
+| Laboratorie- og måleutstyr (38) | 136 | 45 | 33 % |
+| Programvare (48) | 81 | 25 | 31 % |
+| Mat og drikke (15) | 99 | 29 | 29 % |
+| Transporttjenester (60) | 179 | 51 | 28 % |
+| Kjøretøy og transportutstyr (34) | 238 | 65 | 27 % |
+| Avløp, avfall, renhold og miljø (90) | 591 | 154 | 26 % |
+| Andre tjenester (98) | 54 | 14 | 26 % |
+| Opplæring (80) | 92 | 22 | 24 % |
+
+**Metode.** Alle tildelingskunngjøringer (can-standard, can-social, can-desg) med norsk oppdragsgiver publisert i TED 1.1.2024–31.12.2025, hentet med TEDs søke-API. Enheten er delkontrakt. Antall tilbud er feltet «received submissions» av typen «tenders» (eller elektroniske tilbud når det er det eneste). Vi tar med delkontrakter der en vinner ble valgt, og utelater kunngjøringer der antall tilbud og status ikke kan kobles én-til-én. Sektor er bestemt fra organisasjonsform og sektorkode i Enhetsregisteret. Listen over oppdragsgivere viser bare de med minst 25 delkontrakter.
+
+**Forbehold.**
+
+- Bare kontrakter over EØS-terskelverdiene kunngjøres i TED. Mindre anskaffelser (bare i Doffin) er ikke med.
+- Rammeavtaler med flere delkontrakter kan gi mange delkontrakter fra én konkurranse.
+- Feltene fylles ut av oppdragsgiveren selv. Kunngjøringer der antall tilbud mangler eller ikke kan kobles til delkontraktene, er utelatt (2900 av 7524 kunngjøringer bidrar ikke til tellingen, medregnet direkte anskaffelser).
+
+**Mulige legitime forklaringer.**
+
+- Noen markeder har få leverandører i Norge (for eksempel spesialisert medisinsk utstyr og forsvarsmateriell).
+- Små kommuner i distriktene kan ha få aktuelle tilbydere innen rimelig avstand.
+- Ett tilbud kan likevel gi en god pris hvis leverandøren tror det kommer flere tilbud.
+
+**Tips til journalister.**
+
+- Hvilke kontrakter i din kommune fikk bare ett tilbud? Filtrer CSV-en på oppdragsgiver.
+- Hva gjør oppdragsgiverne med høy andel for å få flere tilbydere (dialog med markedet, mindre delkontrakter)?
+- Sammenlign med EUs Single Market Scoreboard for offentlige anskaffelser.
+
+**Slik etterprøver du.** Last ned CSV-en (én rad per oppdragsgiver) eller grunnlaget data/innsikt/grunnlag/ted-tildelinger-2025.csv (én rad per kunngjøring). Søk opp publikasjonsnummeret på ted.europa.eu og se «Number of tenders received» under resultatet.
+
+**Kilder.**
+
+- [TED (Tenders Electronic Daily), Search API v3: norske tildelingskunngjøringer](https://docs.ted.europa.eu/api/latest/search.html)
+- [Enhetsregisteret (Brønnøysundregistrene): organisasjonsform og sektor for oppdragsgiverne](https://data.brreg.no/enhetsregisteret/api/docs/index.html)
+
+Data: [`data/innsikt/ett-tilbud.csv`](../data/innsikt/ett-tilbud.csv) · Skript: [`analyse/konkurranse.py`](../analyse/konkurranse.py) · Generert 2026-12-01
+
+<a id="uten-konkurranse"></a>
+### Offentlige oppdragsgivere varslet 860 kjøp uten konkurranse over EØS-terskelen i 2024–2025
+
+**860 intensjonskunngjøringer om direkte tildeling, 2024–2025**
+
+Når en offentlig oppdragsgiver vil kjøpe noe over EØS-terskelen uten konkurranse, kan den varsle det i en intensjonskunngjøring. I 2024 og 2025 kom det 860 slike fra norske oppdragsgivere. SYKEHUSINNKJØP HF står alene for 227, de fleste innen medisinsk utstyr og legemidler. Resten av helseforetakene har 84. De største oppgitte verdiene er Nye Veier (6,3 mrd. kr, bygg og anlegg), Nye Veier (4,0 mrd. kr, bygg og anlegg), VOIS - Vestfold Offentlige Innkjøpssamarbeid (550 mill. kr, helse- og sosialtjenester).
+
+*Hvorfor det betyr noe:* Direkte anskaffelser er lovlige i bestemte tilfeller (enerett, patent, hastesituasjoner), men de gir ingen priskonkurranse. Det er derfor nyttig å vite hvem som bruker unntaket, og til hva.
+
+**Flest direkte tildelinger**
+
+| Oppdragsgiver | Direkte tildelinger |
+|---|---|
+| SYKEHUSINNKJØP HF | 227 |
+| Oslo Universitetssykehus HF (hovedenhet) | 38 |
+| Sykehusbygg HF | 29 |
+| Stiftelsen Grid-Arendal | 18 |
+| Miljødirektoratet | 16 |
+| Barne-, ungdoms- og familiedirektoratet | 13 |
+| UiT Norges arktiske universitet | 12 |
+| FORSVARSMATERIELL | 12 |
+| Universitetet i Oslo | 11 |
+| Statens vegvesen | 10 |
+
+**Per sektor**
+
+| Sektor | Direkte tildelinger | Andel av sektorens kunngjøringer |
+|---|---|---|
+| Helseforetak | 310 | 39 % |
+| Staten | 213 | 8 % |
+| Kommuner | 207 | 10 % |
+| Selskaper og andre | 69 | 9 % |
+| Kommunale foretak og samarbeid | 35 | 5 % |
+| Fylkeskommuner | 26 | 7 % |
+
+**Metode.** Intensjonskunngjøringer (VEAT) i TED med prosedyretype «negotiated without prior call for competition» (neg-wo-call), publisert 2024–2025 med norsk oppdragsgiver. Tildelingskunngjøringer med samme prosedyre er med i CSV-en (kolonnen type), men telles ikke, fordi de ofte gjelder samme kjøp som en VEAT. Sektor fra Enhetsregisteret. Andelen per sektor er VEAT delt på alle tildelings- og intensjonskunngjøringer fra sektoren.
+
+**Forbehold.**
+
+- Verdien mangler i mange kunngjøringer, og samme kjøp kan være kunngjort mer enn én gang. Vi summerer derfor ikke beløpene.
+- Kunngjøringene viser intensjon eller tildeling, ikke hva som faktisk er utbetalt.
+- Direkte anskaffelser under EØS-terskelen og ulovlige direkte anskaffelser som aldri ble kunngjort, er ikke med.
+
+**Mulige legitime forklaringer.**
+
+- Legemidler og utstyr med patent eller enerett kan bare kjøpes fra én leverandør (vanlig for Sykehusinnkjøp).
+- Forlengelse av eksisterende systemer der bytte av leverandør ville gitt uforholdsmessige kostnader.
+- Akutte situasjoner, for eksempel beredskap og asylmottak i 2022–2023.
+- Store vegkontrakter kan være fase 2 av en samhandlingskontrakt der leverandøren ble valgt i konkurranse i fase 1. Overgangen kunngjøres da som en direkte tildeling. Les kunngjøringen før du konkluderer.
+
+**Tips til journalister.**
+
+- Les begrunnelsen i den enkelte kunngjøringen (lenke i CSV-en): holder den mål etter anskaffelsesforskriften?
+- Hvilke leverandører får flest direkte tildelinger på tvers av oppdragsgivere?
+- Klagenemnda for offentlige anskaffelser (KOFA) har avgjørelser om ulovlige direkte anskaffelser å sammenligne med.
+
+**Slik etterprøver du.** CSV-en har én rad per kunngjøring med lenke til TED, der begrunnelsen for unntaket står.
+
+**Kilder.**
+
+- [TED (Tenders Electronic Daily), Search API v3: norske tildelingskunngjøringer](https://docs.ted.europa.eu/api/latest/search.html)
+- [Enhetsregisteret (Brønnøysundregistrene): organisasjonsform og sektor for oppdragsgiverne](https://data.brreg.no/enhetsregisteret/api/docs/index.html)
+
+Data: [`data/innsikt/uten-konkurranse.csv`](../data/innsikt/uten-konkurranse.csv) · Skript: [`analyse/konkurranse.py`](../analyse/konkurranse.py) · Generert 2026-12-01
+
+<a id="konsulenter-staten"></a>
+### Statens konsulentkjøp har falt 5 % i faste kroner siden 2021, mens Forsvarsmateriell har mer enn tredoblet sine
+
+**12,9 mrd. kr til konsulenter i 2025**
+
+Statlige virksomheter i bevilgningsregnskapet kjøpte konsulenttjenester for 12,9 mrd. kr i 2025. For de 162 virksomhetene som er med alle fem årene, økte kjøpene med 13 % fra 2021, men prisene steg 19 %, så i faste kroner er det en endring på −5 %. Lønnskostnadene i de samme virksomhetene økte 33 % i samme periode. Bak gjennomsnittet skjuler det seg store forskjeller: Forsvarsmateriell kjøpte for 1,3 mrd. kr i 2025 mot 388 mill. kr i 2021. 43 % av alle konsulentkjøp i 2025 var IKT-utvikling.
+
+*Hvorfor det betyr noe:* Konsulentbruk er et av de mest omtalte effektiviseringsspørsmålene i staten. Totalen alene skjuler at noen få virksomheter står for mye av veksten.
+
+**Største økning i faste kroner**
+
+| Virksomhet | 2021 | 2025 | Endring i faste kroner | Konsulenter i % av lønn, 2025 |
+|---|---|---|---|---|
+| Forsvarsmateriell | 388 mill. kr | 1,3 mrd. kr | 178 % | 84 % |
+| Politi- og lensmannsetaten | 317 mill. kr | 702 mill. kr | 87 % | 4 % |
+| Forsvarsdepartementet | 460 mill. kr | 811 mill. kr | 48 % | 202 % |
+| Statens kartverk | 86 mill. kr | 270 mill. kr | 164 % | 45 % |
+| Utlendingsdirektoratet | 149 mill. kr | 311 mill. kr | 76 % | 36 % |
+| Norges vassdrags- og energidirektorat (NVE) | 164 mill. kr | 316 mill. kr | 62 % | 45 % |
+| Kriminalomsorgsdirektoratet | 49 mill. kr | 129 mill. kr | 123 % | 3 % |
+| Norsk nukleær dekommisjonering | 151 mill. kr | 246 mill. kr | 38 % | 173 % |
+
+**Største nedgang i faste kroner**
+
+| Virksomhet | 2021 | 2025 | Endring i faste kroner | Konsulenter i % av lønn, 2025 |
+|---|---|---|---|---|
+| Statens vegvesen | 2,8 mrd. kr | 2,3 mrd. kr | −32 % | 52 % |
+| Skatteetaten | 908 mill. kr | 470 mill. kr | −56 % | 9 % |
+| Helsedirektoratet | 410 mill. kr | 295 mill. kr | −39 % | 35 % |
+| Utdanningsdirektoratet | 277 mill. kr | 209 mill. kr | −36 % | 67 % |
+| Direktoratet for forvaltning og økonomistyring (DFØ) | 122 mill. kr | 36 mill. kr | −75 % | 5 % |
+
+**Metode.** Summen av artskontoene 670–673 per organisasjonsnummer i DFØ sine rådata for bevilgningsregnskapet, desember hvert år, alle poster. Lønn er artskontoene 50x–51x. Faste kroner er regnet om med konsumprisindeksen (årsgjennomsnitt). Vekst sammenlignes bare for virksomheter som finnes alle fem årene. Topplistene viser virksomheter som kjøpte for minst 50 mill. kr (2025-kroner) i 2021.
+
+**Forbehold.**
+
+- Bare virksomheter som fører regnskap direkte mot bevilgningen (bruttobudsjetterte) er med. Universiteter, høyskoler og andre nettobudsjetterte virksomheter, helseforetak og statlige selskaper er ikke med.
+- Hvordan kjøp føres (konsulent eller annen fremmed tjeneste, art 675–679) varierer mellom virksomheter. Kjøp av andre fremmede tjenester økte mye mer i perioden, men inneholder også mye som ikke er rådgivning.
+- Omorganiseringer flytter tall mellom virksomheter, for eksempel da Direktoratet for e-helse ble lagt inn i Helsedirektoratet i 2024.
+
+**Mulige legitime forklaringer.**
+
+- Store investerings- og digitaliseringsprosjekter (for eksempel i forsvarssektoren) krever spesialkompetanse i en periode.
+- Det kan være billigere å leie inn kompetanse til en avgrenset oppgave enn å ansette.
+- Økt forsvarsbudsjett etter 2022 gir flere anskaffelser som må planlegges og følges opp.
+
+**Tips til journalister.**
+
+- Forsvarsmateriell: hva kjøpes, og er det en plan for å bygge egen kompetanse?
+- Hvilke virksomheter har klart å redusere konsulentbruken, og hvordan?
+- Sammenlign med regjeringens mål om redusert konsulentbruk i staten.
+
+**Slik etterprøver du.** CSV-en har konsulentkjøp og lønn per virksomhet og år. Åpne DFØ sin rådatafil for desember, filtrer på organisasjonsnummer og artskonto 670–673 og summer kolonnen «Regnskap HIÅ».
+
+**Kilder.**
+
+- [DFØ, statsregnskapet desember 2021: Rådata etter artskonto](https://www.dfo.no/sites/default/files/2022-04/Raadata%20202112%20bevilgningsregnskap.xlsx)
+- [DFØ, statsregnskapet desember 2022: Rådata etter artskonto](https://www.dfo.no/sites/default/files/2023-02/Raadata%20202212%20bevilgningsregnskap.xlsx)
+- … og 4 filer til fra samme kilde (se JSON)
+
+Data: [`data/innsikt/konsulenter-staten.csv`](../data/innsikt/konsulenter-staten.csv) · Skript: [`analyse/konsulenter.py`](../analyse/konsulenter.py) · Generert 2026-12-01

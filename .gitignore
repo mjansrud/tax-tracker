@@ -5,3 +5,4 @@ data/raw/
 public/data/graph.json
 innhenter/.cache/
 __pycache__/
+public/data/innsikt/

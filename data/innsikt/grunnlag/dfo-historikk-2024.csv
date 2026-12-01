@@ -1,0 +1,1174 @@
+aar;kapittel;post;kapittelnavn;postnavn;overfort_1000;saldert_1000;lonnsoppgjor_1000;endringer_1000;antall_endringer;overfores_1000;sum_1000
+2024;100;1;Utenriksdepartementet;Driftsutgifter, kan nyttes under kap. 140, post 1;11709;2835245;0;20003;2;0;2866957
+2024;100;21;Utenriksdepartementet;Spesielle driftsutgifter, kan overføres;45865;34368;0;0;0;0;80233
+2024;100;45;Utenriksdepartementet;Større utstyrsanskaffelser og vedlikehold, kan overføres;35525;43717;0;0;0;0;79242
+2024;100;70;Utenriksdepartementet;Erstatning av skader på utenlandske ambassader;0;1298;0;0;0;0;1298
+2024;100;71;Utenriksdepartementet;Hjelp til norske borgere i utlandet;0;150;0;0;0;0;150
+2024;100;90;Utenriksdepartementet;Lån til norske borgere i utlandet;0;450;0;1900;1;0;2350
+2024;103;1;Regjeringens representasjon;Driftsutgifter;1717;55800;0;3000;1;0;60517
+2024;104;1;Kongefamiliens offisielle reiser til utlandet;Driftsutgifter;299;11255;0;-6000;2;0;5554
+2024;115;21;Næringsfremme, kultur og informasjon;Spesielle driftsutgifter - kulturfremme, kan overføres, kan nyttes under post 70;0;10606;0;0;0;0;10606
+2024;115;22;Næringsfremme, kultur og informasjon;Spesielle driftsutgifter - næringsfremme, kan overføres, kan nyttes under post 71;0;14658;0;0;0;0;14658
+2024;115;70;Næringsfremme, kultur og informasjon;Kultur- og informasjonsformål, kan overføres, kan nyttes under post 21;782;42537;0;2100;1;0;45419
+2024;115;71;Næringsfremme, kultur og informasjon;Næringsfremme, kan overføres, kan nyttes under post 22;5866;15382;0;-2100;1;0;19148
+2024;116;70;Internasjonale organisasjoner;Pliktige bidrag;0;1555390;0;-57750;2;0;1497640
+2024;117;77;EØS-finansieringsordningene;EØS-finansieringsordningen 2014-2021, kan overføres;53124;644000;0;940500;2;0;1637624
+2024;117;78;EØS-finansieringsordningene;Den norske finansieringsordningen 2014-2021, kan overføres;16094;747000;0;1271000;2;0;2034094
+2024;118;21;Utenrikspolitiske satsinger;Spesielle driftsutgifter, kan overføres, kan nyttes under post 70, 71, 72 og 73;0;99736;0;15000;1;0;114736
+2024;118;50;Utenrikspolitiske satsinger;Norges forskningsråd - utenriksområdet;0;51798;0;0;0;0;51798
+2024;118;70;Utenrikspolitiske satsinger;Nordområdene, Russland og atomsikkerhet, kan overføres, kan nyttes under post 21;159361;94634;0;-15000;2;0;238995
+2024;118;71;Utenrikspolitiske satsinger;Globale sikkerhetsspørsmål, kan overføres, kan nyttes under post 21;8783;7300;0;0;0;0;16083
+2024;118;72;Utenrikspolitiske satsinger;Nedrustning, ikke-spredning og kjernefysisk sikkerhet mv., kan overføres, kan nyttes under post 21;9091;24390;0;0;0;0;33481
+2024;118;73;Utenrikspolitiske satsinger;Klima, miljøtiltak og hav mv., kan overføres, kan nyttes under post 21;12671;10943;0;0;0;0;23614
+2024;118;74;Utenrikspolitiske satsinger;Forskning, dialog og menneskerettigheter mv.;0;32161;0;0;0;0;32161
+2024;118;75;Utenrikspolitiske satsinger;Ny søknadsbasert tilskuddsordning for norske organisasjoner som driver informasjons- og påvirkningsarbeid for fred og folkerett;0;0;0;10000;1;0;10000
+2024;140;1;Utenriksdepartementet;Driftsutgifter, kan nyttes under kap. 100, post 1;88649;1978461;0;347;2;0;2067457
+2024;140;21;Utenriksdepartementet;Spesielle driftsutgifter, kan overføres;51854;115494;0;-40046;1;0;127302
+2024;140;45;Utenriksdepartementet;Større utstyrsanskaffelser og vedlikehold, kan overføres;49561;57779;0;-5000;1;0;102340
+2024;141;1;Direktoratet for utviklingssamarbeid (Norad);Driftsutgifter;13801;370360;0;23916;2;0;408077
+2024;141;21;Direktoratet for utviklingssamarbeid (Norad);Spesielle driftsutgifter, kan overføres;11832;40925;0;-2600;1;0;50157
+2024;144;1;Norsk senter for utvekslingssamarbeid (Norec);Driftsutgifter;787;59434;0;3563;1;0;63784
+2024;144;70;Norsk senter for utvekslingssamarbeid (Norec);Utvekslingsordninger, kan overføres;339;133477;0;0;0;0;133816
+2024;144;71;Norsk senter for utvekslingssamarbeid (Norec);Rekruttering til internasjonale organisasjoner, kan overføres;267;50000;0;0;0;0;50267
+2024;150;70;Humanitær bistand;Nødhjelp og humanitær bistand, kan overføres;15778;3901289;0;715000;2;0;4632067
+2024;150;71;Humanitær bistand;Verdens matvareprogram (WFP), kan overføres;0;430000;0;0;0;0;430000
+2024;151;70;Fred, sikkerhet og globalt samarbeid;Fred og forsoning, kan overføres;6455;415260;0;0;0;0;421715
+2024;151;71;Fred, sikkerhet og globalt samarbeid;Globale sikkerhetsspørsmål og nedrustning, kan overføres;11996;144060;0;-1200;2;0;154856
+2024;151;73;Fred, sikkerhet og globalt samarbeid;FN og globale utfordringer, kan overføres;2000;268138;0;30000;2;0;300138
+2024;151;74;Fred, sikkerhet og globalt samarbeid;Pliktige bidrag til FN-organisasjoner mv., kan overføres;223;423819;0;-34257;2;0;389785
+2024;152;70;Menneskerettigheter;Menneskerettigheter, kan overføres;1754;741617;0;-500;1;0;742871
+2024;152;71;Menneskerettigheter;FNs høykommissær for menneskerettigheter (OHCHR), kan overføres;0;197000;0;0;0;0;197000
+2024;153;70;Flyktninger, fordrevne og vertssamfunn;Flyktninger og internt fordrevne, kan overføres;365;1320000;0;0;0;0;1320365
+2024;153;71;Flyktninger, fordrevne og vertssamfunn;FNs høykommissær for flyktninger (UNHCR), kan overføres;0;630000;0;0;0;0;630000
+2024;153;72;Flyktninger, fordrevne og vertssamfunn;Bærekraftige løsninger og vertssamfunn, kan overføres;49933;719504;0;0;2;0;769437
+2024;159;70;Regionbevilgninger;Midtøsten, kan overføres;13340;519311;0;102000;1;0;634651
+2024;159;71;Regionbevilgninger;Europa og Sentral-Asia, kan overføres;86455;467634;0;-86000;1;0;468089
+2024;159;72;Regionbevilgninger;Afghanistan, kan overføres;1417;401241;0;0;2;0;402658
+2024;159;73;Regionbevilgninger;Ukraina og naboland, kan overføres;12149;7448200;0;2250000;2;0;9710349
+2024;159;75;Regionbevilgninger;Afrika, kan overføres;5891;2517022;0;0;2;0;2522913
+2024;159;76;Regionbevilgninger;Asia, kan overføres;11835;476503;0;12000;1;0;500338
+2024;159;77;Regionbevilgninger;Latin-Amerika og Karibia, kan overføres;399;176432;0;11700;1;0;188531
+2024;160;70;Helse;Helse, kan overføres;4;3720797;0;-25000;2;0;3695801
+2024;160;71;Helse;Verdens helseorganisasjon (WHO), kan overføres;0;235500;0;0;0;0;235500
+2024;160;72;Helse;FNs aidsprogram (UNAIDS), kan overføres;0;20000;0;0;0;0;20000
+2024;161;50;Utdanning, forskning og offentlige institusjoner;Norges forskningsråd - utviklingsområdet;0;199650;0;-7500;1;0;192150
+2024;161;70;Utdanning, forskning og offentlige institusjoner;Utdanning, kan overføres;5;996798;0;25000;2;0;1021803
+2024;161;71;Utdanning, forskning og offentlige institusjoner;Forskning, kan overføres;996;67196;0;0;0;0;68192
+2024;161;73;Utdanning, forskning og offentlige institusjoner;Styresett og offentlige institusjoner, kan overføres;271;487423;0;39000;1;0;526694
+2024;162;70;Næringsutvikling, landbruk og fornybar energi;Bærekraftig jobbskaping, næringsutvikling og handel, kan overføres;2;234536;0;-5000;2;0;229538
+2024;162;71;Næringsutvikling, landbruk og fornybar energi;Matsikkerhet, fisk og landbruk, kan overføres;0;1897966;0;-74117;2;0;1823849
+2024;162;72;Næringsutvikling, landbruk og fornybar energi;Fornybar energi, kan overføres;449;1019358;0;-275000;2;0;744807
+2024;162;75;Næringsutvikling, landbruk og fornybar energi;Norfund - risikokapital;0;438288;0;0;0;0;438288
+2024;162;76;Næringsutvikling, landbruk og fornybar energi;Norfund klimainvesteringsfond - risikokapital;0;250000;0;0;0;0;250000
+2024;162;77;Næringsutvikling, landbruk og fornybar energi;Norfund - Ukraina risikokapital;0;0;0;125000;1;0;125000
+2024;162;95;Næringsutvikling, landbruk og fornybar energi;Norfund - grunnfondskapital ved investeringer i utviklingsland;0;1239864;0;0;0;0;1239864
+2024;162;96;Næringsutvikling, landbruk og fornybar energi;Norfund klimainvesteringsfond - kapitalinnskudd;0;750000;0;0;0;0;750000
+2024;162;97;Næringsutvikling, landbruk og fornybar energi;Norfund - Ukraina kapitalinnskudd;0;0;0;125000;1;0;125000
+2024;163;70;Klima, miljø og hav;Miljø og klima, kan overføres;268029;1744431;0;36140;2;0;2048600
+2024;163;71;Klima, miljø og hav;Bærekraftige hav og tiltak mot marin forsøpling, kan overføres;2989;282100;0;0;0;0;285089
+2024;164;70;Likestilling;Likestilling, kan overføres;3;203319;0;0;0;0;203322
+2024;164;71;Likestilling;FNs organisasjon for kvinners rettigheter og likestilling (UN Women), kan overføres;0;100300;0;0;0;0;100300
+2024;164;72;Likestilling;FNs befolkningsfond (UNFPA);0;589600;0;0;0;0;589600
+2024;170;70;Sivilt samfunn;Sivilt samfunn, kan overføres;0;2570665;0;-65000;1;0;2505665
+2024;171;70;FNs utviklingsarbeid;FNs utviklingsprogram (UNDP);0;454400;0;0;0;0;454400
+2024;171;71;FNs utviklingsarbeid;FNs barnefond (UNICEF);0;480600;0;0;0;0;480600
+2024;171;73;FNs utviklingsarbeid;FN og multilateralt samarbeid, kan overføres;69;11099;0;-3600;1;0;7568
+2024;172;70;Multilaterale finansinstitusjoner og gjeldslette;Verdensbanken, kan overføres;18;1169600;0;-2900;1;0;1166718
+2024;172;71;Multilaterale finansinstitusjoner og gjeldslette;Regionale banker og fond, kan overføres;0;1021400;0;-12885;1;0;1008515
+2024;172;72;Multilaterale finansinstitusjoner og gjeldslette;Strategisk samarbeid, kan overføres;4;43300;0;0;0;0;43304
+2024;172;73;Multilaterale finansinstitusjoner og gjeldslette;Gjeldslette, kan overføres;0;396480;0;0;0;0;396480
+2024;179;21;Flyktningtiltak i Norge;Spesielle driftsutgifter;0;3770482;0;241765;2;0;4012247
+2024;200;1;Kunnskapsdepartementet;Driftsutgifter;19456;406777;0;-1536;2;0;424697
+2024;200;21;Kunnskapsdepartementet;Spesielle driftsutgifter;494;12652;0;0;0;0;13146
+2024;200;45;Kunnskapsdepartementet;Større utstyrsanskaffelser og vedlikehold, kan overføres;5431;3498;0;0;0;0;8929
+2024;201;21;Analyse og kunnskapsgrunnlag;Spesielle driftsutgifter;14277;52073;0;-11000;1;0;55350
+2024;201;50;Analyse og kunnskapsgrunnlag;Norges forskningsråd - forskning om utdanning og forskning;0;230600;0;0;0;0;230600
+2024;220;1;Utdanningsdirektoratet;Driftsutgifter;2673;408732;0;7664;1;0;419069
+2024;220;21;Utdanningsdirektoratet;Spesielle driftsutgifter, kan nyttes under post 70;0;217438;0;-1705;1;0;215733
+2024;220;70;Utdanningsdirektoratet;Tilskudd til læremidler mv., kan overføres, kan nyttes under post 21;5;86731;0;0;0;0;86736
+2024;221;1;Foreldreutvalgene for grunnopplæringen og barnehagene;Driftsutgifter;755;17012;0;259;1;0;18026
+2024;222;1;Statlige skoler og fjernundervisningstjenester;Driftsutgifter;0;147146;0;12626;1;0;159772
+2024;222;45;Statlige skoler og fjernundervisningstjenester;Større utstyrsanskaffelser og vedlikehold, kan overføres;0;1900;0;500;1;0;2400
+2024;223;1;Diamanten skole;Driftsutgifter;1407;28603;0;508;1;0;30518
+2024;223;45;Diamanten skole;Større utstyrsanskaffelser og vedlikehold, kan overføres;429;380;0;0;0;0;809
+2024;224;70;Tilskudd til freds- og menneskerettighetssentre;Freds- og menneskerettighetssentre;0;138926;0;2850;1;0;141776
+2024;224;71;Tilskudd til freds- og menneskerettighetssentre;Det europeiske Wergelandsenteret;0;12772;0;475;1;0;13247
+2024;225;1;Tiltak i grunnopplæringen;Driftsutgifter;0;23958;0;5120;2;0;29078
+2024;225;21;Tiltak i grunnopplæringen;Spesielle driftsutgifter;1368;135961;0;0;0;0;137329
+2024;225;60;Tiltak i grunnopplæringen;Tilskudd til landslinjer;0;271989;0;0;0;0;271989
+2024;225;61;Tiltak i grunnopplæringen;Rentekompensasjon for investeringer i læringsarenaer og større utstyr som bidrar til mer praktisk og variert opplæring;0;15000;0;-12000;2;0;3000
+2024;225;63;Tiltak i grunnopplæringen;Tilskudd til samisk i grunnopplæringen, kan overføres;6881;125171;0;29161;2;0;161213
+2024;225;64;Tiltak i grunnopplæringen;Tilskudd til opplæring av barn og unge som søker opphold i Norge;0;368482;0;-86009;2;0;282473
+2024;225;65;Tiltak i grunnopplæringen;Rentekompensasjon for skole- og svømmeanlegg, kan overføres;1755;280000;0;109245;2;0;391000
+2024;225;66;Tiltak i grunnopplæringen;Tilskudd til skoleturer i forbindelse med handlingsplan mot antisemittisme;0;16935;0;0;0;0;16935
+2024;225;67;Tiltak i grunnopplæringen;Tilskudd til opplæring i kvensk eller finsk;0;9846;0;-1168;1;0;8678
+2024;225;68;Tiltak i grunnopplæringen;Tilskudd til opplæring i kriminalomsorgen;0;341241;0;0;0;0;341241
+2024;225;69;Tiltak i grunnopplæringen;Tiltak for fullføring og kvalifisering i videregående opplæring;0;888117;0;0;0;0;888117
+2024;225;74;Tiltak i grunnopplæringen;Prosjekttilskudd;0;10064;0;-3104;1;0;6960
+2024;225;75;Tiltak i grunnopplæringen;Grunntilskudd;0;108316;0;385;1;0;108701
+2024;226;21;Kvalitetsutvikling i grunnopplæringen;Spesielle driftsutgifter, kan overføres;88197;1313639;0;321200;1;0;1723036
+2024;226;22;Kvalitetsutvikling i grunnopplæringen;Videreutdanning for lærere og skoleledere;3000;1648270;0;0;0;0;1651270
+2024;226;61;Kvalitetsutvikling i grunnopplæringen;Tilskuddsordning til veiledning for nyutdannede nytilsatte lærere;0;67748;0;0;0;0;67748
+2024;226;71;Kvalitetsutvikling i grunnopplæringen;Tilskudd til vitensentre;0;115585;0;0;0;0;115585
+2024;227;63;Tilskudd til særskilte skoler;Tilskudd til kommuner og fylkeskommuner;0;44569;0;0;0;0;44569
+2024;227;78;Tilskudd til særskilte skoler;Tilskudd;0;199609;0;0;0;0;199609
+2024;228;70;Tilskudd til private skoler mv.;Private grunnskoler, overslagsbevilgning;0;3818469;0;159794;2;0;3978263
+2024;228;71;Tilskudd til private skoler mv.;Private videregående skoler, overslagsbevilgning;0;2122517;0;28722;2;0;2151239
+2024;228;72;Tilskudd til private skoler mv.;Diverse skoler som gir yrkesrettet opplæring, overslagsbevilgning;0;152104;0;3425;1;0;155529
+2024;228;73;Tilskudd til private skoler mv.;Private grunnskoler i utlandet, overslagsbevilgning;0;153664;0;41;2;0;153705
+2024;228;74;Tilskudd til private skoler mv.;Private videregående skoler i utlandet, overslagsbevilgning;0;23054;0;2638;1;0;25692
+2024;228;75;Tilskudd til private skoler mv.;Private skoler for funksjonshemmede elever, overslagsbevilgning;0;515696;0;56269;1;0;571965
+2024;228;76;Tilskudd til private skoler mv.;Andre private skoler, overslagsbevilgning;0;67320;0;3086;1;0;70406
+2024;228;77;Tilskudd til private skoler mv.;Den tysk-norske skolen i Oslo, overslagsbevilgning;0;34586;0;16068;2;0;50654
+2024;228;78;Tilskudd til private skoler mv.;Kompletterende undervisning;0;26517;0;0;0;0;26517
+2024;228;79;Tilskudd til private skoler mv.;Toppidrett;0;82868;0;0;0;0;82868
+2024;228;80;Tilskudd til private skoler mv.;Distriktstilskudd til private grunnskoler;0;3110;0;0;0;0;3110
+2024;228;81;Tilskudd til private skoler mv.;Elevutveksling til utlandet;0;2345;0;-1917;1;0;428
+2024;228;82;Tilskudd til private skoler mv.;Kapital- og husleietilskudd til private skoler;0;77433;0;0;0;0;77433
+2024;228;83;Tilskudd til private skoler mv.;Særtilskudd til Møbelsnekkerskolen, Plus-skolen og Hjerleid Handverksskole;0;5000;0;0;0;0;5000
+2024;228;84;Tilskudd til private skoler mv.;Redusert foreldrebetaling i skolefritidsordningen ved private skoler;0;108346;0;-15000;1;0;93346
+2024;228;85;Tilskudd til private skoler mv.;Særtilskudd til private kombinerte grunnskoler;0;0;0;30000;1;0;30000
+2024;229;1;22. juli-senteret;Driftsutgifter;1135;23236;0;847;2;0;25218
+2024;229;45;22. juli-senteret;Større utstyrsanskaffelser og vedlikehold, kan overføres, kan nyttes under post 1;32748;27249;0;0;0;0;59997
+2024;230;1;Statlig spesialpedagogisk tjeneste;Driftsutgifter;29032;628299;0;7166;1;0;664497
+2024;230;21;Statlig spesialpedagogisk tjeneste;Spesielle driftsutgifter;0;27200;0;0;0;0;27200
+2024;230;45;Statlig spesialpedagogisk tjeneste;Større utstyrsanskaffelser og vedlikehold, kan overføres;8284;10936;0;0;0;0;19220
+2024;231;21;Barnehager;Spesielle driftsutgifter, kan overføres;49129;835421;0;100000;1;0;984550
+2024;231;63;Barnehager;Tilskudd til tiltak for å styrke språkutviklingen blant minoritetsspråklige barn i barnehage;0;217765;0;0;0;0;217765
+2024;231;66;Barnehager;Tilskudd til økt barnehagedeltakelse for minoritetsspråklige barn;0;23460;0;0;0;0;23460
+2024;231;70;Barnehager;Tilskudd til svømming i barnehagene;0;74889;0;0;0;0;74889
+2024;240;60;Fagskoler;Driftstilskudd til fagskoler;0;1384174;0;0;0;0;1384174
+2024;240;61;Fagskoler;Utviklingsmidler til fagskoler, kan overføres;14880;75148;0;10000;1;0;100028
+2024;241;21;Tiltak for høyere yrkesfaglig utdanning;Spesielle driftsutgifter, kan overføres;11159;24648;0;1500;1;0;37307
+2024;242;1;Norges grønne fagskole - Vea;Driftsutgifter;24;33805;0;779;1;0;34608
+2024;242;45;Norges grønne fagskole - Vea;Større utstyrsanskaffelser og vedlikehold, kan overføres;163;1476;0;0;0;0;1639
+2024;253;70;Folkehøyskoler;Tilskudd til folkehøyskoler;0;1109529;0;-6880;1;0;1102649
+2024;253;71;Folkehøyskoler;Tilskudd til Folkehøgskolerådet;0;6055;0;0;0;0;6055
+2024;253;72;Folkehøyskoler;Tilskudd til Nordiska folkhögskolan;0;795;0;0;0;0;795
+2024;254;70;Studieforbund mv.;Tilskudd til studieforbund;0;73312;0;0;0;0;73312
+2024;254;73;Studieforbund mv.;Tilskudd til voksenopplæringsorganisasjoner;0;1871;0;0;0;0;1871
+2024;256;1;Direktoratet for høyere utdanning og kompetanse;Driftsutgifter;22524;452817;0;23960;2;0;499301
+2024;256;21;Direktoratet for høyere utdanning og kompetanse;Spesielle driftsutgifter;959;14022;0;5135;2;0;20116
+2024;257;21;Kompetanseprogrammet;Spesielle driftsutgifter;380;7898;0;0;0;0;8278
+2024;257;70;Kompetanseprogrammet;Tilskudd, kan overføres;160742;202910;0;-45000;2;0;318652
+2024;258;21;Tiltak for livslang læring;Spesielle driftsutgifter, kan overføres;61837;112836;0;-56902;2;0;117771
+2024;260;50;Universiteter og høyskoler;Statlige universiteter og høyskoler, kan nyttes under post 70;0;43042156;0;86306;2;0;43128462
+2024;260;70;Universiteter og høyskoler;Private høyskoler, kan nyttes under post 50;0;2312516;0;-4090;2;0;2308426
+2024;270;74;Studentvelferd;Tilskudd til velferdsarbeid mv.;0;87305;0;2400;2;0;89705
+2024;270;75;Studentvelferd;Tilskudd til bygging av studentboliger, kan overføres;65548;633604;0;229313;2;0;928465
+2024;271;1;Nasjonalt organ for kvalitet i utdanningen;Driftsutgifter;0;121439;0;1908;1;0;123347
+2024;271;21;Nasjonalt organ for kvalitet i utdanningen;Spesielle driftsutgifter;87;4352;0;0;0;0;4439
+2024;272;51;Tiltak for internasjonalisering og høyere utdanning;Tiltak for internasjonalisering, kan overføres, kan nyttes under post 71;4305;106025;0;-2600;1;0;107730
+2024;272;52;Tiltak for internasjonalisering og høyere utdanning;Tiltak for høyere utdanning, kan overføres, kan nyttes under post 72;3244;147276;0;16000;1;0;166520
+2024;272;71;Tiltak for internasjonalisering og høyere utdanning;Tilskudd til tiltak for internasjonalisering, kan overføres, kan nyttes under post 51;54230;100111;0;-19745;1;0;134596
+2024;272;72;Tiltak for internasjonalisering og høyere utdanning;Tilskudd til tiltak for høyere utdanning, kan overføres, kan nyttes under post 52;33818;52105;0;0;0;0;85923
+2024;273;50;Kunnskapssektorens tjenesteleverandør - Sikt;Virksomhetskostnader;0;425635;0;-7687;1;0;417948
+2024;274;70;Universitetssenteret på Svalbard;Tilskudd til Universitetssenteret på Svalbard;0;168386;0;10000;1;0;178386
+2024;275;21;Tiltak for høyere utdanning og forskning;Spesielle driftsutgifter, kan overføres, kan nyttes under post 70;29062;71062;0;-12340;2;0;87784
+2024;275;70;Tiltak for høyere utdanning og forskning;Tilskudd, kan nyttes under post 21;0;71565;0;-527;1;0;71038
+2024;275;96;Tiltak for høyere utdanning og forskning;Aksjekapital;0;0;0;3067;1;0;3067
+2024;284;1;De nasjonale forskningsetiske komiteene;Driftsutgifter;1045;21206;0;344;1;0;22595
+2024;285;51;Norges forskningsråd;Strategiske forskningsprioriteringer;0;3013973;0;0;0;0;3013973
+2024;285;52;Norges forskningsråd;Langsiktig, grunnleggende forskning;0;1769145;0;0;0;0;1769145
+2024;285;55;Norges forskningsråd;Virksomhetskostnader, kan overføres;0;766873;0;13400;1;0;780273
+2024;287;70;Grunnbevilgning til samfunnsvitenskapelige forskningsinstitutter;Grunnbevilgning til samfunnsvitenskapelige forskningsinstitutter;0;245303;0;0;0;0;245303
+2024;288;21;Internasjonale samarbeidstiltak;Spesielle driftsutgifter;2462;10322;0;0;0;0;12784
+2024;288;72;Internasjonale samarbeidstiltak;Internasjonale grunnforskningsorganisasjoner;0;391034;0;-8379;2;0;382655
+2024;288;73;Internasjonale samarbeidstiltak;EUs rammeprogram for forskning og innovasjon;0;5046781;0;-256067;3;0;4790714
+2024;288;74;Internasjonale samarbeidstiltak;EUs program for utdanning, opplæring, ungdom og idrett;0;1564078;0;-22362;2;0;1541716
+2024;288;75;Internasjonale samarbeidstiltak;UNESCO-kontingent;0;26374;0;-2072;1;0;24302
+2024;288;76;Internasjonale samarbeidstiltak;UNESCO-formål;0;4778;0;0;0;0;4778
+2024;289;51;Vitenskapelige priser;Holbergprisen;0;18633;0;0;0;0;18633
+2024;289;71;Vitenskapelige priser;Abelprisen;0;18093;0;0;0;0;18093
+2024;289;72;Vitenskapelige priser;Kavliprisen;0;12375;0;0;0;0;12375
+2024;2410;1;Statens lånekasse for utdanning;Driftsutgifter;0;440597;0;7580;2;0;448177
+2024;2410;45;Statens lånekasse for utdanning;Større utstyrsanskaffelser og vedlikehold, kan overføres, kan nyttes under post 1;15822;35000;0;0;0;0;50822
+2024;2410;50;Statens lånekasse for utdanning;Avsetning til utdanningsstipend, overslagsbevilgning;0;9079641;0;-181000;2;0;8898641
+2024;2410;70;Statens lånekasse for utdanning;Utdanningsstipend, overslagsbevilgning;0;4139022;0;-190860;1;0;3948162
+2024;2410;71;Statens lånekasse for utdanning;Andre stipend, overslagsbevilgning;0;585756;0;-26954;1;0;558802
+2024;2410;72;Statens lånekasse for utdanning;Rentestøtte, overslagsbevilgning;0;2822961;0;779606;2;0;3602567
+2024;2410;73;Statens lånekasse for utdanning;Avskrivninger, overslagsbevilgning;0;904593;0;137562;2;0;1042155
+2024;2410;74;Statens lånekasse for utdanning;Tap på utlån;0;380500;0;-100000;2;0;280500
+2024;2410;90;Statens lånekasse for utdanning;Økt lån og rentegjeld, overslagsbevilgning;0;39751273;0;1044280;2;0;40795553
+2024;300;1;Kultur- og likestillingsdepartementet;Driftsutgifter;8708;196369;0;3878;1;0;208955
+2024;300;21;Kultur- og likestillingsdepartementet;Spesielle driftsutgifter;60;1210;0;0;0;0;1270
+2024;300;78;Kultur- og likestillingsdepartementet;Tilskudd til priser og konkurranser m.m.;0;12730;0;-500;1;0;12230
+2024;300;79;Kultur- og likestillingsdepartementet;Til disposisjon;0;16290;0;2000;1;0;18290
+2024;315;21;Frivillighetsformål;Forskning, utredning og spesielle driftsutgifter, kan overføres;318;10850;0;1000;2;0;12168
+2024;315;60;Frivillighetsformål;Tilskudd til frivilligsentraler;0;259250;0;0;0;0;259250
+2024;315;70;Frivillighetsformål;Merverdiavgiftskompensasjon til frivillige organisasjoner, kan overføres;0;2440000;0;330000;1;0;2770000
+2024;315;71;Frivillighetsformål;Strømstøtteordning for frivillige organisasjoner, kan overføres;40872;140400;0;-83900;1;0;97372
+2024;315;73;Frivillighetsformål;Tilskudd til studieforbund m.m.;0;191000;0;0;0;0;191000
+2024;315;75;Frivillighetsformål;Aktivitetsstøtta;0;5378;0;0;0;0;5378
+2024;315;78;Frivillighetsformål;Frivillighetstiltak;0;31050;0;127000;2;0;158050
+2024;315;82;Frivillighetsformål;Merverdiavgiftskompensasjon ved bygging av idrettsanlegg;0;389800;0;-80887;2;0;308913
+2024;315;86;Frivillighetsformål;Idrettstiltak;0;43000;0;20000;1;0;63000
+2024;320;1;Kulturdirektoratet og Kulturrådet m.m.;Driftsutgifter;10335;210676;0;3610;1;0;224621
+2024;320;51;Kulturdirektoratet og Kulturrådet m.m.;Fond for lyd og bilde;0;52240;0;0;0;0;52240
+2024;320;55;Kulturdirektoratet og Kulturrådet m.m.;Norsk kulturfond;0;1003160;0;0;0;0;1003160
+2024;320;71;Kulturdirektoratet og Kulturrådet m.m.;Statsstipend;0;7000;0;-518;1;0;6482
+2024;320;72;Kulturdirektoratet og Kulturrådet m.m.;Kunstnerstipend m.m., kan overføres;10045;301170;0;0;0;0;311215
+2024;320;73;Kulturdirektoratet og Kulturrådet m.m.;Garantiinntekter og langvarige stipend, overslagsbevilgning;0;180530;0;0;0;0;180530
+2024;320;74;Kulturdirektoratet og Kulturrådet m.m.;Tilskudd til organisasjoner og kompetansesentre m.m.;0;378495;0;0;0;0;378495
+2024;320;75;Kulturdirektoratet og Kulturrådet m.m.;Tilskudd til litteraturhus, kunstscener og kompanier m.m.;0;310955;0;4000;1;0;314955
+2024;322;1;Bygg og offentlige rom;Driftsutgifter;1374;26073;0;438;1;0;27885
+2024;322;21;Bygg og offentlige rom;Spesielle driftsutgifter, kan overføres;11656;43610;0;0;0;0;55266
+2024;322;50;Bygg og offentlige rom;Kunst i offentlige rom;0;12500;0;0;0;0;12500
+2024;322;70;Bygg og offentlige rom;Nasjonale kulturbygg, kan overføres;402223;398300;0;0;0;0;800523
+2024;323;1;Musikk og scenekunst;Driftsutgifter;1619;105740;0;1655;1;0;109014
+2024;323;21;Musikk og scenekunst;Spesielle driftsutgifter, kan overføres;8611;70000;0;2000;1;0;80611
+2024;323;22;Musikk og scenekunst;Forsvarets musikk;1172;56230;0;0;0;0;57402
+2024;323;60;Musikk og scenekunst;Landsdelsmusikerordningen i Nord-Norge;0;25400;0;0;0;0;25400
+2024;323;70;Musikk og scenekunst;Musikk- og scenekunstinstitusjoner;0;2852495;0;9518;2;0;2862013
+2024;325;1;Allmenne kulturformål;Driftsutgifter;1875;72057;0;1011;1;0;74943
+2024;325;21;Allmenne kulturformål;Forskning, utredning og spesielle driftsutgifter, kan overføres;21190;31500;0;0;0;0;52690
+2024;325;52;Allmenne kulturformål;Norges forskningsråd;0;30510;0;0;0;0;30510
+2024;325;71;Allmenne kulturformål;Kultur som næring;0;21000;0;-21000;1;0;0
+2024;325;72;Allmenne kulturformål;Kultursamarbeid i nordområdene;0;13530;0;0;0;0;13530
+2024;325;73;Allmenne kulturformål;Bodø - Europeisk kulturhovedstad 2024;0;32270;0;0;0;0;32270
+2024;325;75;Allmenne kulturformål;EUs program for kultur og audiovisuell sektor m.m., kan overføres;319;140160;0;0;0;0;140479
+2024;325;78;Allmenne kulturformål;Barne- og ungdomstiltak;0;33940;0;0;0;0;33940
+2024;325;82;Allmenne kulturformål;Nobels Fredssenter;0;37500;0;0;0;0;37500
+2024;325;86;Allmenne kulturformål;Talentutvikling;0;55000;0;0;0;0;55000
+2024;326;1;Språk- og bibliotekformål;Driftsutgifter;14343;817877;0;23342;2;0;855562
+2024;326;21;Språk- og bibliotekformål;Spesielle driftsutgifter, kan overføres;11345;18235;0;0;0;0;29580
+2024;326;45;Språk- og bibliotekformål;Større utstyrsanskaffelser og vedlikehold, kan overføres;41261;60400;0;-8000;1;0;93661
+2024;326;73;Språk- og bibliotekformål;Språktiltak;0;38550;0;0;0;0;38550
+2024;326;74;Språk- og bibliotekformål;Det Norske Samlaget;0;23475;0;0;0;0;23475
+2024;326;75;Språk- og bibliotekformål;Tilskudd til ordboksarbeid;0;14650;0;0;0;0;14650
+2024;326;80;Språk- og bibliotekformål;Bibliotek- og litteraturtiltak;0;102750;0;0;0;0;102750
+2024;327;1;Nidaros domkirkes restaureringsarbeider mv.;Driftsutgifter;0;82732;0;1158;1;0;83890
+2024;327;21;Nidaros domkirkes restaureringsarbeider mv.;Spesielle driftsutgifter;50;4680;0;0;0;0;4730
+2024;327;70;Nidaros domkirkes restaureringsarbeider mv.;Utenlandske krigsgraver i Norge;0;4320;0;0;0;0;4320
+2024;327;71;Nidaros domkirkes restaureringsarbeider mv.;Tilskudd til regionale pilegrimssentre;0;9180;0;0;0;0;9180
+2024;328;70;Museer m.m.;Det nasjonale museumsnettverket;0;2523800;0;8000;2;0;2531800
+2024;328;78;Museer m.m.;Andre museums- og kulturverntiltak;0;93305;0;0;0;0;93305
+2024;329;1;Arkivformål;Driftsutgifter;10058;452315;0;5653;1;0;468026
+2024;329;21;Arkivformål;Spesielle driftsutgifter, kan overføres;473;5270;0;-2000;1;0;3743
+2024;329;45;Arkivformål;Større utstyrsanskaffelser og vedlikehold, kan overføres;85510;19500;0;0;0;0;105010
+2024;329;78;Arkivformål;Arkivtiltak;0;10210;0;0;0;0;10210
+2024;334;1;Film- og dataspillformål;Driftsutgifter;0;135897;0;3506;2;0;139403
+2024;334;21;Film- og dataspillformål;Spesielle driftsutgifter, kan overføres;0;7420;0;1900;1;0;9320
+2024;334;50;Film- og dataspillformål;Filmfondet;0;655000;0;-3000;1;0;652000
+2024;334;72;Film- og dataspillformål;Insentivordningen for film- og serieproduksjoner, kan overføres;78106;42000;0;0;0;0;120106
+2024;334;73;Film- og dataspillformål;Regionale filmvirksomheter, kan overføres;0;145000;0;-1000;1;0;144000
+2024;334;75;Film- og dataspillformål;Internasjonale film- og medieavtaler, kan overføres;4341;21330;0;3000;1;0;28671
+2024;334;78;Film- og dataspillformål;Film- og dataspilltiltak;0;39265;0;0;0;0;39265
+2024;335;1;Medieformål;Driftsutgifter;1625;62113;0;361;1;0;64099
+2024;335;21;Medieformål;Spesielle driftsutgifter;0;3980;0;0;0;0;3980
+2024;335;70;Medieformål;Kompensasjon til kommersiell allmennkringkasting;0;150000;0;0;0;0;150000
+2024;335;71;Medieformål;Mediestøtte;0;490030;0;0;0;0;490030
+2024;335;73;Medieformål;Medietiltak;0;15420;0;0;0;0;15420
+2024;335;74;Medieformål;Tilskudd til lokale lyd- og bildemedier, kan overføres;16027;23000;0;0;0;0;39027
+2024;335;79;Medieformål;Norsk rikskringkasting AS - NRK;0;7216454;0;0;0;0;7216454
+2024;337;70;Kompensasjons- og vederlagsordninger;Kompensasjon for kopiering til privat bruk;0;58090;0;0;0;0;58090
+2024;337;71;Kompensasjons- og vederlagsordninger;Vederlagsordninger mv., kan overføres;4919;299850;0;0;0;0;304769
+2024;339;1;Pengespill, lotterier og stiftelser;Driftsutgifter;1619;101568;0;1815;1;0;105002
+2024;339;21;Pengespill, lotterier og stiftelser;Spesielle driftsutgifter, kan overføres;2;6695;0;0;0;0;6697
+2024;350;1;Sekretariatet for Diskrimineringsnemnda;Driftsutgifter;1375;31393;0;1778;2;0;34546
+2024;351;21;Likestilling;Forskning, utredning og spesielle driftsutgifter, kan overføres, kan nyttes under post 70;5435;37440;0;-3500;2;0;39375
+2024;351;70;Likestilling;Tilskudd til likestilling;0;61030;0;2000;1;0;63030
+2024;351;72;Likestilling;Kjønns- og seksualitetsmangfold;0;38155;0;0;0;0;38155
+2024;351;73;Likestilling;Likestillingssentre;0;23470;0;4000;1;0;27470
+2024;352;21;Nedsatt funksjonsevne;Forskning, utredning og spesielle driftsutgifter, kan overføres, kan nyttes under post 71;5069;28480;0;-3200;1;0;30349
+2024;352;70;Nedsatt funksjonsevne;Funksjonshemmedes organisasjoner;0;269940;0;0;0;0;269940
+2024;352;71;Nedsatt funksjonsevne;Universell utforming og økt tilgjengelighet;0;23000;0;0;0;0;23000
+2024;352;72;Nedsatt funksjonsevne;Funksjonshemmedes levekår og livskvalitet;0;27600;0;0;0;0;27600
+2024;353;50;Likestillings- og diskrimineringsombudet;Basisbevilgning;0;53380;0;0;0;0;53380
+2024;400;1;Justis- og beredskapsdepartementet;Driftsutgifter;3768;529752;0;-6858;2;0;526662
+2024;400;23;Justis- og beredskapsdepartementet;Spesielle driftsutgifter, forskning, evaluering og kunnskapsinnhenting, kan overføres;3359;31309;0;1500;1;0;36168
+2024;400;50;Justis- og beredskapsdepartementet;Norges forskningsråd;0;69092;0;0;0;0;69092
+2024;400;70;Justis- og beredskapsdepartementet;Overføringer til private;0;20014;0;-10100;1;0;9914
+2024;400;71;Justis- og beredskapsdepartementet;Tilskudd til internasjonale organisasjoner;0;18999;0;3300;2;0;22299
+2024;410;1;Domstolene;Driftsutgifter, kan nyttes under kap. 61, post 1 og kap. 411, post 1;56060;3120539;0;210993;2;0;3387592
+2024;410;21;Domstolene;Spesielle driftsutgifter;5176;107544;0;-2544;1;0;110176
+2024;410;22;Domstolene;Vernesaker/sideutgifter, jordskiftedomstoler, kan overføres;2107;3180;0;-1680;1;0;3607
+2024;411;1;Domstoladministrasjonen;Driftsutgifter, kan nyttes under kap. 61, post 1 og kap. 410, post 1;415;89894;0;1602;1;0;91911
+2024;414;1;Forliksråd og andre domsutgifter;Driftsutgifter;16832;352425;0;8329;2;0;377586
+2024;414;21;Forliksråd og andre domsutgifter;Spesielle driftsutgifter;2140;44461;0;488;1;0;47089
+2024;430;1;Kriminalomsorgen;Driftsutgifter, kan nyttes under kap. 431, post 1;27173;5556637;0;164494;2;0;5748304
+2024;430;21;Kriminalomsorgen;Spesielle driftsutgifter, kan overføres, kan nyttes under kap. 430, post 1;5004;120631;0;0;0;0;125635
+2024;430;45;Kriminalomsorgen;Større utstyrsanskaffelser og vedlikehold, kan overføres;42634;82551;0;36500;1;0;161685
+2024;430;60;Kriminalomsorgen;Refusjoner til kommunene, forvaringsdømte mv., kan overføres;10805;133720;0;-19500;1;0;125025
+2024;430;70;Kriminalomsorgen;Tilskudd;0;43385;0;0;0;0;43385
+2024;431;1;Kriminalomsorgsdirektoratet;Driftsutgifter, kan nyttes under kap. 430, post 1;459;161980;0;2713;1;0;165152
+2024;432;1;Kriminalomsorgens høgskole og utdanningssenter;Driftsutgifter;109;238391;0;14887;1;0;253387
+2024;433;1;Konfliktrådet;Driftsutgifter;3949;161378;0;3993;1;0;169320
+2024;433;60;Konfliktrådet;Tilskudd til kommuner, kan overføres;0;11208;0;0;0;0;11208
+2024;433;70;Konfliktrådet;Tilskudd;0;26553;0;0;0;0;26553
+2024;440;1;Politiet;Driftsutgifter, kan nyttes under kap. 441, post 1 og kap. 443, post 1;159071;21244548;0;2124797;2;0;23528416
+2024;440;22;Politiet;Søk etter antatt omkomne, kan overføres;0;7306;0;-2306;1;0;5000
+2024;440;23;Politiet;Sideutgifter i forbindelse med sivile gjøremål;0;28053;0;0;0;0;28053
+2024;440;25;Politiet;Variable utgifter ved ankomst, mottak og retur i politiets utlendingsforvaltning;12626;200184;0;10774;2;0;223584
+2024;440;45;Politiet;Større utstyrsanskaffelser og vedlikehold, kan overføres;28912;12617;0;11000;1;0;52529
+2024;440;46;Politiet;Investeringer i Schengen IT-systemer, kan overføres;87570;195294;0;-99280;1;0;183584
+2024;440;48;Politiet;Tildeling fra EUs grense- og visumfinansieringsordninger, kan overføres;818;209210;0;-43633;2;0;166395
+2024;440;70;Politiet;Tilskudd;0;53853;0;0;0;0;53853
+2024;440;73;Politiet;Internasjonale forpliktelser, mv., kan overføres;87321;713041;0;332000;1;0;1132362
+2024;440;74;Politiet;Midlertidig destruksjonspant for enkelte typer halvautomatiske rifler;0;6000;0;-2000;1;0;4000
+2024;441;1;Politidirektoratet;Driftsutgifter, kan nyttes under kap. 440, post 1;118;382659;0;4135;2;0;386912
+2024;442;1;Politihøgskolen;Driftsutgifter;5800;689124;0;22207;2;0;717131
+2024;443;1;Påtalemyndigheten i politiet;Driftsutgifter, kan nyttes under kap. 440, post 1;0;1508500;0;122088;2;0;1630588
+2024;444;1;Politiets sikkerhetstjeneste (PST);Driftsutgifter;30421;1473022;0;206114;2;0;1709557
+2024;444;45;Politiets sikkerhetstjeneste (PST);Større utstyrsanskaffelser og vedlikehold, kan overføres;28711;61890;0;0;0;0;90601
+2024;445;1;Den høyere påtalemyndighet;Driftsutgifter;605;386124;0;9282;2;0;396011
+2024;446;1;Den militære påtalemyndighet;Driftsutgifter;0;9829;0;-4220;2;0;5609
+2024;448;1;Grensekommissæren;Driftsutgifter;0;6418;0;895;1;0;7313
+2024;451;1;Direktoratet for samfunnssikkerhet og beredskap;Driftsutgifter;25331;1505337;0;64554;2;0;1595222
+2024;451;21;Direktoratet for samfunnssikkerhet og beredskap;Spesielle driftsutgifter;1559;26463;0;0;0;0;28022
+2024;451;22;Direktoratet for samfunnssikkerhet og beredskap;Spesielle driftsutgifter - Nødnett, kan overføres;78695;561410;0;40000;1;0;680105
+2024;451;23;Direktoratet for samfunnssikkerhet og beredskap;Variable utgifter EUs ordning for sivil beredskap;0;50000;0;10000;1;0;60000
+2024;451;45;Direktoratet for samfunnssikkerhet og beredskap;Større utstyrsanskaffelser og vedlikehold, kan overføres;122538;252221;0;-5000;2;0;369759
+2024;451;70;Direktoratet for samfunnssikkerhet og beredskap;Overføringer til private;0;7743;0;0;0;0;7743
+2024;452;1;Sentral krisehåndtering;Driftsutgifter;167;29387;0;505;1;0;30059
+2024;453;1;Sivil klareringsmyndighet;Driftsutgifter;1989;61039;0;1084;1;0;64112
+2024;454;1;Redningshelikoptertjenesten;Driftsutgifter;46210;992173;0;-5547;2;0;1032836
+2024;454;45;Redningshelikoptertjenesten;Større utstyrsanskaffelser og vedlikehold, kan overføres;4141;1511992;0;-208768;2;0;1307365
+2024;455;1;Redningstjenesten;Driftsutgifter;0;155039;0;3661;2;0;158700
+2024;455;21;Redningstjenesten;Spesielle driftsutgifter;0;31755;0;0;0;0;31755
+2024;455;45;Redningstjenesten;Større utstyrsanskaffelser og vedlikehold, kan overføres;905;7056;0;0;0;0;7961
+2024;455;71;Redningstjenesten;Tilskudd til frivillige organisasjoner i redningstjenesten;0;92490;0;-3040;1;0;89450
+2024;455;72;Redningstjenesten;Tilskudd til nød- og sikkerhetstjenester;0;135953;0;0;0;0;135953
+2024;455;73;Redningstjenesten;Tilskudd til Redningsselskapet;0;140098;0;0;0;0;140098
+2024;457;1;Nasjonal sikkerhetsmyndighet;Driftsutgifter;1384;451230;0;97399;2;0;550013
+2024;457;21;Nasjonal sikkerhetsmyndighet;Spesielle driftsutgifter;52747;0;0;0;0;0;52747
+2024;457;45;Nasjonal sikkerhetsmyndighet;Større utstyrsanskaffelser og vedlikehold, kan overføres;13557;5943;0;20000;1;0;39500
+2024;460;1;Spesialenheten for politisaker;Driftsutgifter;0;67132;0;5349;2;0;72481
+2024;466;1;Særskilte straffesaksutgifter m.m.;Driftsutgifter;0;1366567;0;166595;2;0;1533162
+2024;467;1;Norsk Lovtidend;Driftsutgifter;0;8750;0;300;1;0;9050
+2024;468;1;Kommisjonen for gjenopptakelse av straffesaker;Driftsutgifter;694;24100;0;4050;2;0;28844
+2024;470;1;Fri rettshjelp;Driftsutgifter;0;839271;0;12797;1;0;852068
+2024;470;72;Fri rettshjelp;Tilskudd til spesielle rettshjelptiltak;0;69295;0;5000;1;0;74295
+2024;471;71;Statens erstatningsansvar og Stortingets rettferdsvederlagsordning;Erstatningsansvar m.m., overslagsbevilgning;0;131572;0;118428;1;0;250000
+2024;471;72;Statens erstatningsansvar og Stortingets rettferdsvederlagsordning;Erstatning i anledning av straffeforfølging, overslagsbevilgning;0;73727;0;46273;1;0;120000
+2024;471;73;Statens erstatningsansvar og Stortingets rettferdsvederlagsordning;Stortingets rettferdsvederlagsordning;0;32119;0;2881;1;0;35000
+2024;473;1;Statens sivilrettsforvaltning;Driftsutgifter;2851;144259;0;4755;2;0;151865
+2024;473;21;Statens sivilrettsforvaltning;Spesielle driftsutgifter;3145;98355;0;528;1;0;102028
+2024;473;70;Statens sivilrettsforvaltning;Erstatning til voldsofre, overslagsbevilgning;0;459152;0;100848;2;0;560000
+2024;475;1;Bobehandling;Driftsutgifter, overslagsbevilgning;0;130500;0;2676;1;0;133176
+2024;475;21;Bobehandling;Spesielle driftsutgifter, kan overføres;68;8924;0;0;0;0;8992
+2024;480;50;Svalbardbudsjettet;Tilskudd;0;406548;0;169500;2;0;576048
+2024;481;1;Samfunnet Jan Mayen;Driftsutgifter;3000;61175;0;745;1;0;64920
+2024;490;1;Utlendingsdirektoratet;Driftsutgifter;5429;1297957;0;27529;2;0;1330915
+2024;490;21;Utlendingsdirektoratet;Spesielle driftsutgifter, asylmottak;0;2274108;0;741150;2;0;3015258
+2024;490;22;Utlendingsdirektoratet;Spesielle driftsutgifter, tolk og oversettelse;0;31542;0;-10000;2;0;21542
+2024;490;23;Utlendingsdirektoratet;Spesielle driftsutgifter, kunnskapsutvikling, kan overføres;3004;7079;0;0;0;0;10083
+2024;490;45;Utlendingsdirektoratet;Større utstyrsanskaffelser og vedlikehold, kan overføres;8094;45416;0;0;0;0;53510
+2024;490;46;Utlendingsdirektoratet;Investeringer i Schengen IT-systemer, kan overføres;80385;64520;0;4000;1;0;148905
+2024;490;60;Utlendingsdirektoratet;Tilskudd til vertskommuner for asylmottak;0;515463;0;-102804;2;0;412659
+2024;490;70;Utlendingsdirektoratet;Stønader til beboere i asylmottak;0;563887;0;105323;2;0;669210
+2024;490;71;Utlendingsdirektoratet;Tilskudd til aktivitetstilbud for barn i asylmottak, og veiledning for au pairer;0;9519;0;-317;1;0;9202
+2024;490;72;Utlendingsdirektoratet;Assistert retur og reintegrering i hjemlandet, kan overføres;1600;32298;0;17614;2;0;51512
+2024;490;73;Utlendingsdirektoratet;Beskyttelse til flyktninger utenfor Norge mv., støttetiltak;0;14325;0;0;0;0;14325
+2024;490;74;Utlendingsdirektoratet;Internasjonale forpliktelser, kontingenter mv., kan overføres;0;87894;0;-20997;1;0;66897
+2024;490;75;Utlendingsdirektoratet;Reiseutgifter for flyktninger fra utlandet, kan overføres;17441;20313;0;-5884;2;0;31870
+2024;490;76;Utlendingsdirektoratet;Internasjonalt migrasjonsarbeid, kan overføres;2044;27220;0;0;0;0;29264
+2024;491;1;Utlendingsnemnda;Driftsutgifter, kan nyttes under post 21;12113;287951;0;3853;1;0;303917
+2024;491;21;Utlendingsnemnda;Spesielle driftsutgifter, nemndbehandling mv., kan nyttes under post 1;0;7382;0;1300;1;0;8682
+2024;500;1;Kommunal- og distriktsdepartementet;Driftsutgifter;11877;296275;0;5926;1;0;314078
+2024;500;21;Kommunal- og distriktsdepartementet;Spesielle driftsutgifter, kan overføres, kan nyttes under post 70;14613;53144;0;700;1;0;68457
+2024;500;50;Kommunal- og distriktsdepartementet;Forskningsmidler til Norges forskningsråd m.m.;0;73741;0;-1000;1;0;72741
+2024;500;70;Kommunal- og distriktsdepartementet;Diverse formål, kan overføres, kan nyttes under post 21;1859;2293;0;0;0;0;4152
+2024;553;60;Regional- og distriktsutvikling;Kompetanse og arbeidskraft i distriktene;0;62940;0;0;0;0;62940
+2024;553;61;Regional- og distriktsutvikling;Mobiliserende og kvalifiserende næringsutvikling;0;802091;0;0;0;0;802091
+2024;553;63;Regional- og distriktsutvikling;Interreg, Arktis 2030 og det norske Barentssekretariatet;0;145403;0;0;0;0;145403
+2024;553;64;Regional- og distriktsutvikling;Pilot nærtjenestesentre, kan overføres;10000;5000;0;0;0;0;15000
+2024;553;65;Regional- og distriktsutvikling;Omstilling og utvikling i områder med særlige distriktsutfordringer;0;120559;0;0;0;0;120559
+2024;553;66;Regional- og distriktsutvikling;Bygdevekstavtaler, kan overføres;32539;76931;0;-2200;1;0;107270
+2024;553;67;Regional- og distriktsutvikling;Utviklingstiltak i Andøy kommune;0;20000;0;150000;1;0;170000
+2024;553;69;Regional- og distriktsutvikling;Mobilisering til forskningsbasert innovasjon;0;66332;0;0;0;0;66332
+2024;553;71;Regional- og distriktsutvikling;Investeringstilskudd for store grønne investeringer;0;101528;0;0;0;0;101528
+2024;553;74;Regional- og distriktsutvikling;Klynger og innovasjon;0;28322;0;0;0;0;28322
+2024;553;76;Regional- og distriktsutvikling;Nordisk og europeisk samarbeid, kan overføres;11;18659;0;0;0;0;18670
+2024;554;1;Kompetansesenter for distriktsutvikling;Driftsutgifter;49;35599;0;704;1;0;36352
+2024;554;73;Kompetansesenter for distriktsutvikling;Merkur, kan overføres;40925;69531;0;0;0;0;110456
+2024;560;50;Samiske formål;Samisk språk, kultur og samfunnsliv;0;661721;0;5000;1;0;666721
+2024;560;51;Samiske formål;Divvun;0;12919;0;0;0;0;12919
+2024;560;55;Samiske formål;Samisk høgskole;0;8150;0;0;0;0;8150
+2024;563;1;Internasjonalt reindriftssenter;Driftsutgifter;217;6613;0;127;1;0;6957
+2024;563;21;Internasjonalt reindriftssenter;Spesielle driftsutgifter, kan overføres;0;3141;0;0;0;0;3141
+2024;567;60;Nasjonale minoriteter;Romer, kan overføres;1309;6937;0;0;0;0;8246
+2024;567;70;Nasjonale minoriteter;Nasjonale minoriteter, kan overføres;488;10117;0;0;0;0;10605
+2024;567;72;Nasjonale minoriteter;Jødiske samfunn i Norge;0;14806;0;0;0;0;14806
+2024;567;73;Nasjonale minoriteter;Kvensk språk og kvensk/norskfinsk kultur, kan overføres;1367;17679;0;0;0;0;19046
+2024;567;74;Nasjonale minoriteter;Kultur- og ressurssenter for norske romer;0;18266;0;0;0;0;18266
+2024;567;75;Nasjonale minoriteter;Romanifolket/taterne, kan overføres;17367;5825;0;0;0;0;23192
+2024;571;21;Rammetilskudd til kommuner;Spesielle driftsutgifter, kan overføres;2527;23165;0;0;0;0;25692
+2024;571;60;Rammetilskudd til kommuner;Innbyggertilskudd;0;170591756;0;4491400;1;0;175083156
+2024;571;61;Rammetilskudd til kommuner;Distriktstilskudd Sør-Norge;0;874619;0;0;0;0;874619
+2024;571;62;Rammetilskudd til kommuner;Distriktstilskudd Nord-Norge;0;2429852;0;0;0;0;2429852
+2024;571;64;Rammetilskudd til kommuner;Skjønnstilskudd, kan overføres;1133439;1000000;0;-175000;1;0;1958439
+2024;571;65;Rammetilskudd til kommuner;Regionsentertilskudd;0;221555;0;0;0;0;221555
+2024;571;66;Rammetilskudd til kommuner;Veksttilskudd;0;282395;0;0;0;0;282395
+2024;571;67;Rammetilskudd til kommuner;Storbytilskudd;0;671333;0;0;0;0;671333
+2024;572;60;Rammetilskudd til fylkeskommuner;Innbyggertilskudd;0;47936308;0;805000;2;0;48741308
+2024;572;62;Rammetilskudd til fylkeskommuner;Nord-Norge-tilskudd;0;773174;0;0;0;0;773174
+2024;573;62;Kommunestruktur;Delingskostnader;0;213674;0;0;0;0;213674
+2024;575;60;Ressurskrevende tjenester;Toppfinansieringsordning, overslagsbevilgning;0;12983505;0;521006;1;0;13504511
+2024;575;61;Ressurskrevende tjenester;Tilleggskompensasjon;0;88409;0;0;0;0;88409
+2024;577;1;Tilskudd til de politiske partier;Driftsutgifter;383;7891;0;-2000;1;0;6274
+2024;577;70;Tilskudd til de politiske partier;Sentrale organisasjoner;0;364019;0;0;0;0;364019
+2024;577;71;Tilskudd til de politiske partier;Kommunale organisasjoner;0;39201;0;0;0;0;39201
+2024;577;73;Tilskudd til de politiske partier;Fylkesorganisasjoner;0;85668;0;0;0;0;85668
+2024;577;75;Tilskudd til de politiske partier;Fylkesungdomsorganisasjoner;0;31036;0;0;0;0;31036
+2024;577;76;Tilskudd til de politiske partier;Sentrale ungdomsorganisasjoner;0;12349;0;0;0;0;12349
+2024;578;1;Valgdirektoratet;Driftsutgifter;5479;61265;0;2955;1;0;69699
+2024;581;70;Bolig- og bomiljøtiltak;Bostøtte, overslagsbevilgning;0;3968246;0;425754;2;0;4394000
+2024;581;76;Bolig- og bomiljøtiltak;Utleieboliger og forsøk med nye boligmodeller, kan overføres;31601;162720;0;15096;1;0;209417
+2024;581;78;Bolig- og bomiljøtiltak;Boligtiltak, kan overføres;8400;26799;0;0;0;0;35199
+2024;581;79;Bolig- og bomiljøtiltak;Heis og tilstandsvurdering, kan overføres;30000;27810;0;0;0;0;57810
+2024;585;1;Husleietvistutvalget;Driftsutgifter;1962;40150;0;813;1;0;42925
+2024;587;1;Direktoratet for byggkvalitet;Driftsutgifter;3620;127708;0;1010;2;0;132338
+2024;587;22;Direktoratet for byggkvalitet;Kunnskapsutvikling og informasjonsformidling, kan overføres;4958;36370;0;0;0;0;41328
+2024;590;65;Planlegging og byutvikling;Områdesatsing i byer, kan overføres;0;152650;0;0;0;0;152650
+2024;590;71;Planlegging og byutvikling;DOGA;0;43813;0;0;0;0;43813
+2024;590;72;Planlegging og byutvikling;Bolig- og områdeutvikling i byer, kan overføres;1221;20870;0;0;0;0;22091
+2024;590;81;Planlegging og byutvikling;Kompetansetiltak, kan overføres;105;6714;0;0;0;0;6819
+2024;595;1;Statens kartverk;Driftsutgifter, kan nyttes under post 21 og 45;0;967776;0;92158;2;0;1059934
+2024;595;21;Statens kartverk;Spesielle driftsutgifter, kan overføres, kan nyttes under post 1 og 45;11272;360308;0;-572;2;0;371008
+2024;595;30;Statens kartverk;Geodesiobservatoriet, kan overføres;2600;31500;0;0;0;0;34100
+2024;2412;1;Husbanken;Driftsutgifter;13262;382678;0;14084;2;0;410024
+2024;2412;21;Husbanken;Spesielle driftsutgifter, kan overføres;8482;12431;0;0;0;0;20913
+2024;2412;45;Husbanken;Større utstyrsanskaffelser og vedlikehold, kan overføres;32071;83730;0;8000;1;0;123801
+2024;2412;71;Husbanken;Tap på lån;0;30100;0;0;0;0;30100
+2024;2412;72;Husbanken;Rentestøtte;0;400;0;0;0;0;400
+2024;2412;90;Husbanken;Nye lån, overslagsbevilgning;0;24155000;0;291000;2;0;24446000
+2024;600;1;Arbeids- og inkluderingsdepartementet;Driftsutgifter;5335;281755;0;10776;2;0;297866
+2024;601;21;Utredningsvirksomhet, forskning mv.;Spesielle driftsutgifter, kan overføres;24339;121430;0;-6300;1;0;139469
+2024;601;22;Utredningsvirksomhet, forskning mv.;Kunnskapsutvikling i IA-avtalen mv., kan overføres;23339;28200;0;0;0;0;51539
+2024;601;23;Utredningsvirksomhet, forskning mv.;Tiltak for redusert deltid og økt heltidsandel;2091;15090;0;0;0;0;17181
+2024;601;50;Utredningsvirksomhet, forskning mv.;Norges forskningsråd;0;172650;0;-7500;1;0;165150
+2024;601;70;Utredningsvirksomhet, forskning mv.;Tilskudd;0;60815;0;-9800;2;0;51015
+2024;601;71;Utredningsvirksomhet, forskning mv.;Tilskudd til bransjeprogrammer under IA-avtalen mv., kan overføres;0;71495;0;-9127;1;0;62368
+2024;601;72;Utredningsvirksomhet, forskning mv.;Tilskudd til Senter for seniorpolitikk;0;18830;0;0;0;0;18830
+2024;601;73;Utredningsvirksomhet, forskning mv.;Tilskudd til trygderettslig/EØS-rettslig forskning og kompetanseutvikling;0;5625;0;-1579;1;0;4046
+2024;604;21;Utviklingstiltak i arbeids- og velferdsforvaltningen;Spesielle driftsutgifter, kan overføres, kan nyttes under post 45;31504;166930;0;-30000;1;0;168434
+2024;604;45;Utviklingstiltak i arbeids- og velferdsforvaltningen;Større utstyrsanskaffelser og vedlikehold, kan overføres, kan nyttes under post 21;15605;262149;0;-145000;1;0;132754
+2024;605;1;Arbeids- og velferdsetaten;Driftsutgifter;160473;13792750;0;376637;2;0;14329860
+2024;605;22;Arbeids- og velferdsetaten;Forsknings- og utredningsaktiviteter, kan overføres;10281;59935;0;7500;1;0;77716
+2024;605;45;Arbeids- og velferdsetaten;Større utstyrsanskaffelser og vedlikehold, kan overføres;24118;362255;0;-19100;1;0;367273
+2024;606;1;Trygderetten;Driftsutgifter;2415;120530;0;1380;2;0;124325
+2024;611;1;Pensjoner av statskassen;Driftsutgifter, overslagsbevilgning;0;17800;0;500;1;0;18300
+2024;612;1;Tilskudd til Statens pensjonskasse;Driftsutgifter, overslagsbevilgning;0;10228000;0;-2110000;2;0;8118000
+2024;612;70;Tilskudd til Statens pensjonskasse;For andre medlemmer av Statens pensjonskasse, overslagsbevilgning;0;92000;0;-1000;2;0;91000
+2024;613;1;Arbeidsgiveravgift til folketrygden;Driftsutgifter, overslagsbevilgning;0;1000;0;0;0;0;1000
+2024;621;21;Tilskudd til sosiale tjenester og sosial inkludering;Spesielle driftsutgifter;4621;103505;0;0;0;0;108126
+2024;621;63;Tilskudd til sosiale tjenester og sosial inkludering;Sosiale tjenester og tiltak for vanskeligstilte, kan overføres;38682;174790;0;0;0;0;213472
+2024;621;70;Tilskudd til sosiale tjenester og sosial inkludering;Frivillig arbeid, kan overføres;4639;108230;0;0;0;0;112869
+2024;621;74;Tilskudd til sosiale tjenester og sosial inkludering;Tilskudd til pensjonistenes organisasjoner mv.;0;15885;0;0;0;0;15885
+2024;634;1;Arbeidsmarkedstiltak;Driftsutgifter;0;586970;0;12473;1;0;599443
+2024;634;21;Arbeidsmarkedstiltak;Forsøk med tilrettelagt videregående opplæring, kan overføres;8000;50000;0;-6124;1;0;51876
+2024;634;76;Arbeidsmarkedstiltak;Tiltak for arbeidssøkere, kan overføres;158441;7763805;0;74000;2;0;7996246
+2024;634;77;Arbeidsmarkedstiltak;Varig tilrettelagt arbeid, kan overføres;47400;2072020;0;0;0;0;2119420
+2024;634;78;Arbeidsmarkedstiltak;Tilskudd til arbeids- og utdanningsreiser;0;90720;0;16000;1;0;106720
+2024;634;79;Arbeidsmarkedstiltak;Funksjonsassistanse i arbeidslivet, kan overføres;7394;119110;0;5000;1;0;131504
+2024;635;1;Ventelønn;Driftsutgifter, overslagsbevilgning;0;1400;0;-700;2;0;700
+2024;640;1;Arbeidstilsynet;Driftsutgifter;10348;859900;0;12941;1;0;883189
+2024;640;21;Arbeidstilsynet;Spesielle driftsutgifter, regionale verneombud;0;18410;0;-1080;1;0;17330
+2024;643;50;Statens arbeidsmiljøinstitutt;Statstilskudd;0;173450;0;0;0;0;173450
+2024;646;71;Pionerdykkere i Nordsjøen;Oppreisning, kan overføres;264;0;0;0;0;0;264
+2024;646;72;Pionerdykkere i Nordsjøen;Tilskudd, kan overføres;101;1325;0;300;1;0;1726
+2024;648;1;Arbeidsretten, Riksmekleren mv.;Driftsutgifter;0;26745;0;9055;2;0;35800
+2024;648;21;Arbeidsretten, Riksmekleren mv.;Spesielle driftsutgifter, kan overføres, kan nyttes under post 1;0;570;0;-570;1;0;0
+2024;648;70;Arbeidsretten, Riksmekleren mv.;Tilskudd til faglig utvikling;0;2130;0;0;0;0;2130
+2024;660;70;Krigspensjon;Tilskudd, militære, overslagsbevilgning;0;26000;0;-3000;1;0;23000
+2024;660;71;Krigspensjon;Tilskudd, sivile, overslagsbevilgning;0;74000;0;0;2;0;74000
+2024;664;70;Pensjonsordningen for arbeidstakere til sjøs;Tilskudd;0;21000;0;0;0;0;21000
+2024;666;70;Avtalefestet pensjon (AFP);Tilskudd, overslagsbevilgning;0;3990000;0;40000;2;0;4030000
+2024;667;70;Supplerende stønad;Tilskudd til personer over 67 år med kort botid, overslagsbevilgning;0;400000;0;-10000;2;0;390000
+2024;667;71;Supplerende stønad;Tilskudd til uføre flyktninger med kort botid, overslagsbevilgning;0;176000;0;20000;2;0;196000
+2024;670;1;Integrerings- og mangfoldsdirektoratet;Driftsutgifter;17002;377140;0;6506;1;0;400648
+2024;671;45;Bosetting av flyktninger og tiltak for innvandrere;Større utstyrsanskaffelser og vedlikehold, kan overføres;12501;48940;0;0;0;0;61441
+2024;671;60;Bosetting av flyktninger og tiltak for innvandrere;Integreringstilskudd, kan overføres;0;23627135;0;-1631161;2;0;21995974
+2024;671;61;Bosetting av flyktninger og tiltak for innvandrere;Særskilt tilskudd ved bosetting av enslige, mindreårige flyktninger, overslagsbevilgning;0;1788725;0;13841;2;0;1802566
+2024;671;62;Bosetting av flyktninger og tiltak for innvandrere;Kommunale integreringstiltak;0;291393;0;-12742;2;0;278651
+2024;671;70;Bosetting av flyktninger og tiltak for innvandrere;Bosettingsordningen og integreringstilskudd, oppfølging;0;2645;0;0;0;0;2645
+2024;671;71;Bosetting av flyktninger og tiltak for innvandrere;Tilskudd til integreringsarbeid i regi av sivilsamfunn og frivillige organisasjoner;0;217493;0;0;0;0;217493
+2024;671;72;Bosetting av flyktninger og tiltak for innvandrere;Kvalifiseringsordninger for tolker;0;21513;0;0;0;0;21513
+2024;671;73;Bosetting av flyktninger og tiltak for innvandrere;Tilskudd;0;20150;0;0;0;0;20150
+2024;672;21;Opplæring i norsk og samfunnskunnskap for voksne innvandrere;Spesielle driftsutgifter, kan overføres;39753;85665;0;10000;1;0;135418
+2024;672;22;Opplæring i norsk og samfunnskunnskap for voksne innvandrere;Prøver i norsk og samfunnskunnskap for voksne innvandrere;1922;34225;0;0;0;0;36147
+2024;672;45;Opplæring i norsk og samfunnskunnskap for voksne innvandrere;Større utstyrsanskaffelser og vedlikehold, kan overføres;6100;12000;0;0;0;0;18100
+2024;672;60;Opplæring i norsk og samfunnskunnskap for voksne innvandrere;Tilskudd til opplæring i norsk og samfunnskunnskap for voksne innvandrere;0;2262211;0;-156410;2;0;2105801
+2024;672;61;Opplæring i norsk og samfunnskunnskap for voksne innvandrere;Kompetansekartlegging i mottak før bosetting;0;1045;0;21;2;0;1066
+2024;2470;24;Statens pensjonskasse;Driftsresultat:;0;-15000;0;0;1;0;-15000
+2024;2470;45;Statens pensjonskasse;Større utstyrsanskaffelser og vedlikehold, kan overføres;2923;212327;0;-10000;1;0;205250
+2024;2541;70;Dagpenger;Dagpenger, overslagsbevilgning;0;12818000;0;72400;3;0;12890400
+2024;2542;70;Statsgaranti for lønnskrav ved konkurs mv.;Statsgaranti for lønnskrav ved konkurs mv., overslagsbevilgning;0;865000;0;120000;2;0;985000
+2024;2620;70;Stønad til enslig mor eller far;Overgangsstønad, overslagsbevilgning;0;1570000;0;30000;1;0;1600000
+2024;2620;72;Stønad til enslig mor eller far;Stønad til barnetilsyn til enslig mor eller far i arbeid, overslagsbevilgning;0;97000;0;-17000;2;0;80000
+2024;2620;73;Stønad til enslig mor eller far;Tilleggsstønader og stønad til skolepenger, overslagsbevilgning;0;18000;0;-4000;1;0;14000
+2024;2650;70;Sykepenger;Sykepenger for arbeidstakere mv., overslagsbevilgning;0;54350000;0;6220000;2;0;60570000
+2024;2650;71;Sykepenger;Sykepenger for selvstendige, overslagsbevilgning;0;1660000;0;250000;2;0;1910000
+2024;2650;72;Sykepenger;Pleie-, opplærings- og omsorgspenger mv., overslagsbevilgning;0;2890000;0;290000;2;0;3180000
+2024;2650;75;Sykepenger;Feriepenger av sykepenger, overslagsbevilgning;0;3240000;0;-30000;2;0;3210000
+2024;2650;76;Sykepenger;Tilskudd til ekspertbistand og kompetansetiltak for sykmeldte, kan overføres;0;97500;0;-10000;1;0;87500
+2024;2651;70;Arbeidsavklaringspenger;Arbeidsavklaringspenger, overslagsbevilgning;0;44233200;0;2256800;2;0;46490000
+2024;2651;71;Arbeidsavklaringspenger;Tilleggsstønad, overslagsbevilgning;0;145000;0;-15000;2;0;130000
+2024;2651;72;Arbeidsavklaringspenger;Legeerklæringer;0;465000;0;0;0;0;465000
+2024;2655;70;Uførhet;Uføretrygd, overslagsbevilgning;0;125980000;0;-1040000;2;0;124940000
+2024;2655;75;Uførhet;Menerstatning ved yrkesskade, overslagsbevilgning;0;94000;0;-21000;2;0;73000
+2024;2655;76;Uførhet;Yrkesskadetrygd gml. lovgivning, overslagsbevilgning;0;31000;0;0;0;0;31000
+2024;2661;70;Grunn- og hjelpestønad, hjelpemidler mv.;Grunnstønad, overslagsbevilgning;0;1770000;0;30000;2;0;1800000
+2024;2661;71;Grunn- og hjelpestønad, hjelpemidler mv.;Hjelpestønad, overslagsbevilgning;0;2150000;0;140000;2;0;2290000
+2024;2661;72;Grunn- og hjelpestønad, hjelpemidler mv.;Stønad til servicehund;2262;9905;0;0;0;0;12167
+2024;2661;73;Grunn- og hjelpestønad, hjelpemidler mv.;Hjelpemidler mv. under arbeid og utdanning;0;122100;0;-1100;2;0;121000
+2024;2661;74;Grunn- og hjelpestønad, hjelpemidler mv.;Tilskudd til biler;0;815000;0;60000;2;0;875000
+2024;2661;75;Grunn- og hjelpestønad, hjelpemidler mv.;Bedring av funksjonsevnen, hjelpemidler;0;4425000;0;525000;2;0;4950000
+2024;2661;76;Grunn- og hjelpestønad, hjelpemidler mv.;Bedring av funksjonsevnen, hjelpemidler som tjenester;0;417400;0;12600;1;0;430000
+2024;2661;77;Grunn- og hjelpestønad, hjelpemidler mv.;Ortopediske hjelpemidler;0;2370600;0;229400;2;0;2600000
+2024;2661;78;Grunn- og hjelpestønad, hjelpemidler mv.;Høreapparater;0;965000;0;65000;2;0;1030000
+2024;2661;79;Grunn- og hjelpestønad, hjelpemidler mv.;Aktivitetshjelpemidler til personer over 26 år;21932;59945;0;0;0;0;81877
+2024;2670;70;Alderdom;Grunnpensjon, overslagsbevilgning;0;94080000;0;-540000;2;0;93540000
+2024;2670;71;Alderdom;Tilleggspensjon, overslagsbevilgning;0;189940000;0;-600000;2;0;189340000
+2024;2670;72;Alderdom;Inntektspensjon, overslagsbevilgning;0;24480000;0;-300000;2;0;24180000
+2024;2670;73;Alderdom;Særtillegg, pensjonstillegg mv., overslagsbevilgning;0;8240000;0;900000;2;0;9140000
+2024;2680;70;Etterlatte;Omstillingsstønad mv., overslagsbevilgning;0;1730000;0;-40000;1;0;1690000
+2024;2680;71;Etterlatte;Barnepensjon, overslagsbevilgning;0;1596000;0;44000;2;0;1640000
+2024;2680;74;Etterlatte;Tilleggsstønader og stønad til skolepenger, overslagsbevilgning;0;200;0;-100;1;0;100
+2024;2680;75;Etterlatte;Stønad til barnetilsyn til gjenlevende i arbeid, overslagsbevilgning;0;2400;0;-800;1;0;1600
+2024;2686;70;Stønad ved gravferd;Stønad ved gravferd, overslagsbevilgning;0;315000;0;70000;2;0;385000
+2024;700;1;Helse- og omsorgsdepartementet;Driftsutgifter;14371;299351;0;11324;2;0;325046
+2024;701;21;Digitalisering i helse- og omsorgstjenesten;Spesielle driftsutgifter, kan overføres, kan nyttes under post 70;96993;378751;0;10000;1;0;485744
+2024;701;60;Digitalisering i helse- og omsorgstjenesten;Tilskudd til helseteknologi i kommunal helse- og omsorgstjeneste;0;56700;0;0;0;0;56700
+2024;701;70;Digitalisering i helse- og omsorgstjenesten;Norsk Helsenett SF;0;72244;0;0;0;0;72244
+2024;701;73;Digitalisering i helse- og omsorgstjenesten;Tilskudd til innføring av helseteknologi i kommunal sektor, kan overføres;0;43225;0;0;0;0;43225
+2024;702;21;Beredskap;Spesielle driftsutgifter, kan overføres, kan nyttes under post 70;3049;36073;0;0;0;0;39122
+2024;702;22;Beredskap;Beredskapslagring legemidler, kan overføres, kan nyttes under post 71;99962;0;0;-10000;1;0;89962
+2024;702;70;Beredskap;Tilskudd, kan overføres, kan nyttes under post 21;0;4635;0;0;0;0;4635
+2024;702;72;Beredskap;Kompensasjon til legemiddelgrossister;0;74892;0;0;0;0;74892
+2024;703;21;Internasjonalt samarbeid;Spesielle driftsutgifter, kan overføres;0;12813;0;0;0;0;12813
+2024;703;71;Internasjonalt samarbeid;Internasjonale organisasjoner;0;271917;0;67866;2;0;339783
+2024;703;72;Internasjonalt samarbeid;Tilskudd til Verdens helseorganisasjon (WHO);0;22453;0;0;0;0;22453
+2024;704;1;Norsk helsearkiv;Driftsutgifter;86;70924;0;1011;1;0;72021
+2024;704;21;Norsk helsearkiv;Spesielle driftsutgifter, kan overføres;465;9498;0;0;0;0;9963
+2024;709;1;Pasient- og brukerombud;Driftsutgifter;2230;87193;0;1408;1;0;90831
+2024;710;21;Vaksiner mv.;Spesielle driftsutgifter, kan overføres;10000;296402;0;-73000;2;0;233402
+2024;710;22;Vaksiner mv.;Salgs- og beredskapsprodukter m.m., kan overføres;0;221809;0;36200;2;0;258009
+2024;710;23;Vaksiner mv.;Vaksiner og vaksinasjon mot covid-19, kan overføres;597000;115000;0;-115000;2;0;597000
+2024;712;1;Bioteknologirådet;Driftsutgifter;692;14040;0;198;2;0;14930
+2024;714;21;Folkehelse;Spesielle driftsutgifter, kan overføres, kan nyttes under postene 70, 74 og 79;0;120362;0;8600;1;0;128962
+2024;714;22;Folkehelse;Gebyrfinansierte ordninger;0;33041;0;-12800;2;0;20241
+2024;714;60;Folkehelse;Kommunale tiltak, kan overføres, kan nyttes under post 21;0;96118;0;-1000;1;0;95118
+2024;714;70;Folkehelse;Rusmiddeltiltak mv., kan overføres, kan nyttes under post 21;2500;205504;0;-12500;1;0;195504
+2024;714;74;Folkehelse;Skolefrukt mv., kan overføres, kan nyttes under post 21;0;22880;0;0;0;0;22880
+2024;714;79;Folkehelse;Andre tilskudd, kan overføres, kan nyttes under post 21;12860;69372;0;-7900;1;0;74332
+2024;717;21;Legemiddeltiltak;Spesielle driftsutgifter, kan overføres;681;10544;0;-690;1;0;10535
+2024;717;70;Legemiddeltiltak;Tilskudd;0;71610;0;690;1;0;72300
+2024;732;21;Regionale helseforetak;Spesielle driftsutgifter, kan overføres;0;20731;0;50000;1;0;70731
+2024;732;70;Regionale helseforetak;Særskilte tilskudd, kan overføres, kan nyttes under postene 72, 73, 74 og 75;0;2564629;0;1445000;2;0;4009629
+2024;732;71;Regionale helseforetak;Resultatbasert finansiering, kan overføres;0;646145;0;0;0;0;646145
+2024;732;72;Regionale helseforetak;Basisbevilgning Helse Sør-Øst RHF, kan overføres;0;76032508;0;1982360;2;0;78014868
+2024;732;73;Regionale helseforetak;Basisbevilgning Helse Vest RHF, kan overføres;0;26840189;0;699720;2;0;27539909
+2024;732;74;Regionale helseforetak;Basisbevilgning Helse Midt-Norge RHF, kan overføres;0;19922744;0;519380;2;0;20442124
+2024;732;75;Regionale helseforetak;Basisbevilgning Helse Nord RHF, kan overføres;0;17203337;0;448540;2;0;17651877
+2024;732;76;Regionale helseforetak;Innsatsstyrt finansiering, overslagsbevilgning;0;39062601;0;56063;1;0;39118664
+2024;732;77;Regionale helseforetak;Laboratorie- og radiologiske undersøkelser, overslagsbevilgning;0;4187644;0;312000;2;0;4499644
+2024;732;78;Regionale helseforetak;Forskning og nasjonale kompetansetjenester, kan overføres;0;1492468;0;0;0;0;1492468
+2024;732;80;Regionale helseforetak;Kompensasjon for merverdiavgift, overslagsbevilgning;0;9981658;0;168000;1;0;10149658
+2024;732;81;Regionale helseforetak;Protonsenter, kan overføres;0;212563;0;0;0;0;212563
+2024;732;82;Regionale helseforetak;Investeringslån, kan overføres;0;9711108;0;0;0;0;9711108
+2024;732;83;Regionale helseforetak;Byggelånsrenter, overslagsbevilgning;0;1193000;0;589000;1;0;1782000
+2024;732;86;Regionale helseforetak;Driftskreditter;0;6118000;0;-4305000;2;0;1813000
+2024;733;21;Habilitering og rehabilitering;Spesielle driftsutgifter, kan nyttes under post 79;0;3832;0;0;0;0;3832
+2024;733;70;Habilitering og rehabilitering;Behandlingsreiser til utlandet;0;116949;0;0;0;0;116949
+2024;733;79;Habilitering og rehabilitering;Andre tilskudd, kan nyttes under post 21;0;3716;0;0;0;0;3716
+2024;734;1;Særskilte tilskudd til psykisk helse og rustiltak;Driftsutgifter;0;88589;0;19053;1;0;107642
+2024;734;21;Særskilte tilskudd til psykisk helse og rustiltak;Spesielle driftsutgifter;735;15942;0;0;0;0;16677
+2024;734;70;Særskilte tilskudd til psykisk helse og rustiltak;Hjemhenting ved alvorlig psykisk lidelse mv.;0;3327;0;0;0;0;3327
+2024;734;71;Særskilte tilskudd til psykisk helse og rustiltak;Tvungen omsorg for psykisk utviklingshemmede;0;468571;0;-43571;1;0;425000
+2024;734;72;Særskilte tilskudd til psykisk helse og rustiltak;Utviklingsområder innen psykisk helsevern og rus;0;14618;0;0;0;0;14618
+2024;737;70;Historiske pensjonskostnader;Tilskudd, overslagsbevilgning;0;97511;0;32500;1;0;130011
+2024;740;1;Helsedirektoratet;Driftsutgifter;1074;1538891;0;6772;2;0;1546737
+2024;740;21;Helsedirektoratet;Spesielle driftsutgifter, kan overføres;26431;123091;0;20000;2;0;169522
+2024;741;1;Norsk pasientskadeerstatning;Driftsutgifter;0;248422;0;5506;2;0;253928
+2024;741;70;Norsk pasientskadeerstatning;Advokatutgifter;0;54780;0;0;0;0;54780
+2024;741;71;Norsk pasientskadeerstatning;Særskilte tilskudd;0;34931;0;0;0;0;34931
+2024;742;1;Nasjonalt klageorgan for helsetjenesten;Driftsutgifter;3678;188514;0;3609;2;0;195801
+2024;742;21;Nasjonalt klageorgan for helsetjenesten;Spesielle driftsutgifter, kan overføres;3893;16907;0;0;0;0;20800
+2024;745;1;Folkehelseinstituttet;Driftsutgifter;39414;1488121;0;29007;2;0;1556542
+2024;745;21;Folkehelseinstituttet;Spesielle driftsutgifter, kan overføres;34981;173657;0;103800;2;0;312438
+2024;745;45;Folkehelseinstituttet;Større utstyrsanskaffelser og vedlikehold, kan overføres;8658;14856;0;0;0;0;23514
+2024;746;1;Direktoratet for medisinske produkter;Driftsutgifter;1289;429548;0;21988;2;0;452825
+2024;746;21;Direktoratet for medisinske produkter;Spesielle driftsutgifter, kan overføres;0;44434;0;0;0;0;44434
+2024;747;1;Direktoratet for strålevern og atomsikkerhet;Driftsutgifter;0;172686;0;6224;2;0;178910
+2024;747;21;Direktoratet for strålevern og atomsikkerhet;Spesielle driftsutgifter, kan overføres;0;14908;0;0;0;0;14908
+2024;747;45;Direktoratet for strålevern og atomsikkerhet;Større utstyrsanskaffelser og vedlikehold, kan overføres;4507;5350;0;0;0;0;9857
+2024;748;1;Statens helsetilsyn;Driftsutgifter;49;184385;0;3037;2;0;187471
+2024;749;1;Statens undersøkelseskommisjon for helse- og omsorgstjenesten;Driftsutgifter;536;44226;0;734;2;0;45496
+2024;761;21;Omsorgstjeneste;Spesielle driftsutgifter, kan nyttes under post 79;6000;149871;0;-5000;1;0;150871
+2024;761;60;Omsorgstjeneste;Kommunale kompetansetiltak, kan overføres;0;10410;0;0;0;0;10410
+2024;761;61;Omsorgstjeneste;Vertskommuner;0;807853;0;0;0;0;807853
+2024;761;63;Omsorgstjeneste;Investeringstilskudd - rehabilitering, kan overføres, kan nyttes under post 69;1900000;1980235;0;-23000;1;0;3857235
+2024;761;64;Omsorgstjeneste;Kompensasjon for renter og avdrag;0;916600;0;58400;2;0;975000
+2024;761;67;Omsorgstjeneste;Utviklingstiltak;0;90767;0;0;0;0;90767
+2024;761;68;Omsorgstjeneste;Kompetanse og innovasjon;0;455440;0;-9800;1;0;445640
+2024;761;69;Omsorgstjeneste;Investeringstilskudd - netto tilvekst, kan overføres;0;479530;0;0;0;0;479530
+2024;761;71;Omsorgstjeneste;Frivillig arbeid mv.;0;29784;0;0;0;0;29784
+2024;761;72;Omsorgstjeneste;Landsbystiftelsen;0;96365;0;0;0;0;96365
+2024;761;73;Omsorgstjeneste;Særlige omsorgsbehov;0;51359;0;-4000;2;0;47359
+2024;761;75;Omsorgstjeneste;Andre kompetansetiltak;0;15786;0;-200;1;0;15586
+2024;761;79;Omsorgstjeneste;Andre tilskudd, kan nyttes under post 21;0;157868;0;3000;1;0;160868
+2024;762;21;Primærhelsetjeneste;Spesielle driftsutgifter, kan nyttes under post 70;10500;216111;0;0;0;0;226611
+2024;762;60;Primærhelsetjeneste;Forebyggende helsetjenester;0;481355;0;0;0;0;481355
+2024;762;61;Primærhelsetjeneste;Vertskommunetilskudd - Tjenester til innsatte og internerte;0;217202;0;-5400;1;0;211802
+2024;762;63;Primærhelsetjeneste;Allmennlegetjenester;0;715802;0;-23000;1;0;692802
+2024;762;70;Primærhelsetjeneste;Tilskudd, kan nyttes under post 21;0;93869;0;20300;1;0;114169
+2024;762;73;Primærhelsetjeneste;Seksuell helse, kan overføres;0;66267;0;-4000;1;0;62267
+2024;762;74;Primærhelsetjeneste;Stiftelsen Amathea;0;20779;0;0;0;0;20779
+2024;765;21;Psykisk helse, rus og vold;Spesielle driftsutgifter, kan overføres, kan nyttes under post 72;31600;217811;0;-24300;2;0;225111
+2024;765;60;Psykisk helse, rus og vold;Kommunale tjenester, kan overføres;0;363697;0;0;0;0;363697
+2024;765;62;Psykisk helse, rus og vold;Rusarbeid, kan overføres;0;469953;0;0;0;0;469953
+2024;765;71;Psykisk helse, rus og vold;Brukere og pårørende, kan overføres;0;168931;0;0;0;0;168931
+2024;765;72;Psykisk helse, rus og vold;Frivillig arbeid mv., kan overføres, kan nyttes under post 21;0;582957;0;0;0;0;582957
+2024;765;73;Psykisk helse, rus og vold;Utviklingstiltak mv.;0;161930;0;-21500;1;0;140430
+2024;765;74;Psykisk helse, rus og vold;Kompetansesentre, kan overføres;0;388119;0;6000;1;0;394119
+2024;765;75;Psykisk helse, rus og vold;Vold og traumatisk stress, kan overføres;0;299329;0;500;1;0;299829
+2024;770;21;Tannhelsetjenester;Spesielle driftsutgifter, kan overføres, kan nyttes under post 70;2024;37321;0;-1000;1;0;38345
+2024;770;70;Tannhelsetjenester;Tilskudd, kan overføres, kan nyttes under post 21;0;429405;0;-10300;2;0;419105
+2024;780;50;Forskning;Norges forskningsråd mv.;0;413114;0;0;0;0;413114
+2024;781;21;Forsøk og utvikling mv.;Spesielle driftsutgifter, kan overføres, kan nyttes under post 79;0;16653;0;300;1;0;16953
+2024;781;79;Forsøk og utvikling mv.;Tilskudd, kan nyttes under post 21;0;56819;0;0;0;0;56819
+2024;783;21;Personell;Spesielle driftsutgifter, kan nyttes under post 79;0;35049;0;0;0;0;35049
+2024;783;61;Personell;Tilskudd til kommuner;0;243714;0;0;0;0;243714
+2024;783;79;Personell;Andre tilskudd, kan nyttes under post 21;0;47295;0;-13500;1;0;33795
+2024;2711;70;Spesialisthelsetjeneste mv.;Spesialisthjelp;0;2932000;0;18000;2;0;2950000
+2024;2711;71;Spesialisthelsetjeneste mv.;Psykologhjelp;0;467000;0;-42000;2;0;425000
+2024;2711;72;Spesialisthelsetjeneste mv.;Tannbehandling;0;2890000;0;20000;2;0;2910000
+2024;2711;76;Spesialisthelsetjeneste mv.;Private laboratorier og røntgeninstitutt;0;1280600;0;169400;2;0;1450000
+2024;2751;70;Legemidler mv.;Legemidler;0;13875500;0;684500;2;0;14560000
+2024;2751;71;Legemidler mv.;Legeerklæringer;0;20000;0;1000;2;0;21000
+2024;2751;72;Legemidler mv.;Medisinsk forbruksmateriell;0;2350000;0;0;2;0;2350000
+2024;2752;72;Refusjon av egenbetaling;Egenandelstak;0;8390200;0;279800;2;0;8670000
+2024;2755;62;Helsetjenester i kommunene mv.;Fastlønnsordning fysioterapeuter, kan nyttes under post 71;0;545000;0;60000;2;0;605000
+2024;2755;70;Helsetjenester i kommunene mv.;Allmennlegehjelp;0;7235200;0;126300;2;0;7361500
+2024;2755;71;Helsetjenester i kommunene mv.;Fysioterapi, kan nyttes under post 62;0;1637900;0;60600;2;0;1698500
+2024;2755;72;Helsetjenester i kommunene mv.;Jordmorhjelp;0;90000;0;4000;1;0;94000
+2024;2755;73;Helsetjenester i kommunene mv.;Kiropraktorbehandling;0;135000;0;10000;2;0;145000
+2024;2755;75;Helsetjenester i kommunene mv.;Logopedisk og ortoptisk behandling;0;326000;0;29000;2;0;355000
+2024;2756;70;Andre helsetjenester;Helsetjenester i annet EØS-land;0;13000;0;-6000;2;0;7000
+2024;2756;71;Andre helsetjenester;Helsetjenester i utlandet mv.;0;480000;0;270000;2;0;750000
+2024;2756;72;Andre helsetjenester;Helsetjenester til utenlandsboende mv.;0;321000;0;64000;2;0;385000
+2024;2790;70;Andre helsetiltak;Bidrag;0;268000;0;-13000;2;0;255000
+2024;800;1;Barne- og familiedepartementet;Driftsutgifter;8277;167418;0;3474;1;0;179169
+2024;800;21;Barne- og familiedepartementet;Spesielle driftsutgifter;533;10882;0;0;0;0;11415
+2024;800;50;Barne- og familiedepartementet;Norges forskningsråd;0;52821;0;0;0;0;52821
+2024;840;21;Tiltak mot vold og overgrep;Spesielle driftsutgifter, kan nyttes under post 70 og kap. 846, post 62;0;31774;0;-7700;2;0;24074
+2024;840;61;Tiltak mot vold og overgrep;Tilskudd til incest- og voldtektssentre, overslagsbevilgning;0;123250;0;-1300;1;0;121950
+2024;840;70;Tiltak mot vold og overgrep;Tilskudd til voldsforebyggende tiltak mv., kan nyttes under post 21 og post 61 og kap. 858, post 1;0;144720;0;13000;1;0;157720
+2024;840;73;Tiltak mot vold og overgrep;Tilskudd til senter for voldsutsatte barn, kan overføres;0;39232;0;0;0;0;39232
+2024;841;21;Samliv og konfliktløsning;Spesielle driftsutgifter, meklingsgodtgjørelse, overslagsbevilgning;0;13516;0;2500;1;0;16016
+2024;841;22;Samliv og konfliktløsning;Opplæring, forskning, utvikling mv.;370;6698;0;0;0;0;7068
+2024;841;23;Samliv og konfliktløsning;Refusjon av utgifter til DNA-analyser, overslagsbevilgning;0;6001;0;0;0;0;6001
+2024;842;1;Familievern;Driftsutgifter, kan nyttes under post 70;0;405764;0;7674;1;0;413438
+2024;842;21;Familievern;Spesielle driftsutgifter, kan overføres;2750;26809;0;-2900;1;0;26659
+2024;842;70;Familievern;Tilskudd til kirkens familieverntjeneste mv., kan nyttes under post 1;0;265392;0;0;0;0;265392
+2024;843;70;Adopsjonsstøtte;Tilskudd til foreldre som adopterer barn fra utlandet, overslagsbevilgning;0;7900;0;-3900;2;0;4000
+2024;844;70;Kontantstøtte;Tilskudd, overslagsbevilgning;0;913710;0;76290;2;0;990000
+2024;845;70;Barnetrygd;Tilskudd, overslagsbevilgning;0;25731000;0;-131000;3;0;25600000
+2024;846;21;Familie- og oppveksttiltak;Spesielle driftsutgifter, kan overføres, kan nyttes under post 61, post 62 og post 71;9640;54581;0;200;1;0;64421
+2024;846;61;Familie- og oppveksttiltak;Tilskudd til inkludering av barn og unge, kan nyttes under post 71;0;758299;0;0;0;0;758299
+2024;846;62;Familie- og oppveksttiltak;Utvikling i kommunene;0;58740;0;4000;1;0;62740
+2024;846;70;Familie- og oppveksttiltak;Barne- og ungdomsorganisasjoner;0;201318;0;0;0;0;201318
+2024;846;71;Familie- og oppveksttiltak;Utviklings- og opplysningsarbeid mv., kan nyttes under post 21 og post 62;0;77216;0;-200;1;0;77016
+2024;846;79;Familie- og oppveksttiltak;Tilskudd til internasjonalt ungdomssamarbeid mv., kan overføres;6;12015;0;-675;1;0;11346
+2024;847;1;EUs ungdomsprogram;Driftsutgifter, kan overføres;1425;16968;0;297;1;0;18690
+2024;848;1;Barneombudet;Driftsutgifter;1067;24344;0;487;1;0;25898
+2024;853;1;Barneverns- og helsenemndene;Driftsutgifter;2576;256524;0;8725;1;0;267825
+2024;854;21;Tiltak i barne- og ungdomsvernet;Spesielle driftsutgifter;2810;53045;0;1231;2;0;57086
+2024;854;22;Tiltak i barne- og ungdomsvernet;Barnesakkyndig kommisjon;331;15855;0;-2000;1;0;14186
+2024;854;23;Tiltak i barne- og ungdomsvernet;Kompetansehevingstiltak i barnevernet, kan nyttes under post 72;2546;58029;0;-1400;1;0;59175
+2024;854;45;Tiltak i barne- og ungdomsvernet;Større utstyrsanskaffelser og vedlikehold, kan overføres;2252;2164;0;0;0;0;4416
+2024;854;61;Tiltak i barne- og ungdomsvernet;Utvikling i kommunene;0;71264;0;-1291;1;0;69973
+2024;854;62;Tiltak i barne- og ungdomsvernet;Tilskudd til barnevernsfaglig videreutdanning, kan nyttes under post 23;0;29230;0;0;0;0;29230
+2024;854;71;Tiltak i barne- og ungdomsvernet;Utvikling og opplysningsarbeid mv.;0;41712;0;-100;1;0;41612
+2024;854;72;Tiltak i barne- og ungdomsvernet;Tilskudd til forskning og kompetanseutvikling i barnevernet, kan overføres, kan nyttes under post 23;0;134945;0;-2000;1;0;132945
+2024;855;1;Statlig forvaltning av barnevernet;Driftsutgifter, kan nyttes under post 22;6906;4518812;0;99825;2;0;4625543
+2024;855;21;Statlig forvaltning av barnevernet;Spesielle driftsutgifter, kan overføres;6047;28248;0;0;0;0;34295
+2024;855;22;Statlig forvaltning av barnevernet;Kjøp av private barnevernstjenester, kan nyttes under post 1;0;3576857;0;600000;2;0;4176857
+2024;856;1;Barnevernets omsorgssenter for enslige, mindreårige asylsøkere;Driftsutgifter, kan nyttes under post 22;17124;468235;0;-317264;2;0;168095
+2024;856;22;Barnevernets omsorgssenter for enslige, mindreårige asylsøkere;Kjøp av plasser i private omsorgssentre, kan nyttes under post 1;0;0;0;340467;2;0;340467
+2024;858;1;Barne-, ungdoms- og familiedirektoratet og fellesfunksjoner i Barne-, ungdoms- og familieetaten;Driftsutgifter;6168;651388;0;10890;2;0;668446
+2024;858;21;Barne-, ungdoms- og familiedirektoratet og fellesfunksjoner i Barne-, ungdoms- og familieetaten;Spesielle driftsutgifter;198;21846;0;0;0;0;22044
+2024;860;50;Forbrukerrådet;Basisbevilgning;0;92340;0;0;0;0;92340
+2024;860;51;Forbrukerrådet;Markedsportaler;0;32199;0;0;0;0;32199
+2024;862;70;Stiftelsen Miljømerking i Norge;Driftstilskudd;0;16580;0;0;0;0;16580
+2024;865;21;Forbrukerpolitiske tiltak;Spesielle driftsutgifter, kan overføres, kan nyttes under post 50;1972;3129;0;0;0;0;5101
+2024;865;50;Forbrukerpolitiske tiltak;Forskning og undervisning, kan nyttes under post 21;0;8541;0;0;0;0;8541
+2024;865;70;Forbrukerpolitiske tiltak;Tilskudd, kan nyttes under post 21;0;1840;0;0;0;0;1840
+2024;865;79;Forbrukerpolitiske tiltak;EUs rammeprogram for forbrukerpolitikk, kan overføres;4902;7547;0;0;0;0;12449
+2024;868;1;Forbrukertilsynet;Driftsutgifter;3622;134849;0;4271;2;0;142742
+2024;880;70;Den norske kirke;Rammetilskudd til Den norske kirke;0;2567435;0;0;0;0;2567435
+2024;880;71;Den norske kirke;Tilskudd til Sjømannskirken - Norsk kirke i utlandet;0;120143;0;0;0;0;120143
+2024;881;21;Tilskudd til trossamfunn m.m.;Spesielle driftsutgifter;398;2301;0;-700;1;0;1999
+2024;881;70;Tilskudd til trossamfunn m.m.;Tilskudd til tros- og livssynssamfunn, overslagsbevilgning;0;1101231;0;0;0;0;1101231
+2024;881;77;Tilskudd til trossamfunn m.m.;Nasjonaljubileet 2030;0;9479;0;0;0;0;9479
+2024;881;78;Tilskudd til trossamfunn m.m.;Ymse faste tiltak;0;17761;0;1700;2;0;19461
+2024;882;60;Kirkebygg og gravplasser;Rentekompensasjon - kirkebygg, kan overføres;3982;111497;0;13521;2;0;129000
+2024;882;61;Kirkebygg og gravplasser;Tilskudd til fredete og verneverdige kirkebygg, kan overføres;59676;0;0;0;0;0;59676
+2024;882;70;Kirkebygg og gravplasser;Tilskudd til sentrale tiltak for kirkebygg og gravplasser;0;14327;0;0;0;0;14327
+2024;883;1;Kirkebevaringsfondet;Driftsutgifter;0;15636;0;-3465;1;0;12171
+2024;883;60;Kirkebevaringsfondet;Tilskudd til kulturhistorisk verdifulle kirkebygg, kan overføres;0;0;0;90000;2;0;90000
+2024;883;70;Kirkebevaringsfondet;Driftstilskudd bevaringsstrategi;0;5000;0;0;0;0;5000
+2024;2530;70;Foreldrepenger;Foreldrepenger ved fødsel, overslagsbevilgning;0;24250000;0;1700000;2;0;25950000
+2024;2530;71;Foreldrepenger;Engangsstønad ved fødsel og adopsjon, overslagsbevilgning;0;715000;0;-25000;2;0;690000
+2024;2530;72;Foreldrepenger;Feriepenger av foreldrepenger, overslagsbevilgning;0;595000;0;60000;2;0;655000
+2024;2530;73;Foreldrepenger;Foreldrepenger ved adopsjon, overslagsbevilgning;0;41000;0;-17000;2;0;24000
+2024;2531;70;Bidragsforskott;Forskott til utbetaling;0;690000;0;0;0;0;690000
+2024;900;1;Nærings- og fiskeridepartementet;Driftsutgifter;24838;530072;0;-18724;2;0;536186
+2024;900;21;Nærings- og fiskeridepartementet;Spesielle driftsutgifter, kan overføres;94598;71855;0;8300;2;0;174753
+2024;900;22;Nærings- og fiskeridepartementet;Nukleære utredninger og prosjektledelse, kan overføres;5731;7060;0;-7060;1;0;5731
+2024;900;23;Nærings- og fiskeridepartementet;Spesielle driftsutgifter til administrasjon av statlig garantiordning for lån til små og mellomstore bedrifter;0;0;0;5310;1;0;5310
+2024;900;25;Nærings- og fiskeridepartementet;Drift og forvaltning av kompensasjonsordninger;804;16042;0;-4000;1;0;12846
+2024;900;26;Nærings- og fiskeridepartementet;Forvaltning av grunneiendom på Svalbard, kan overføres;25056;9515;0;0;0;0;34571
+2024;900;27;Nærings- og fiskeridepartementet;Etablering av støtteregister;5973;24308;0;-11608;1;0;18673
+2024;900;31;Nærings- og fiskeridepartementet;Miljøtiltak Svea og Lunckefjell, kan overføres;0;48300;0;-14150;1;0;34150
+2024;900;51;Nærings- og fiskeridepartementet;Tilskudd til Senter for hav og Arktis;0;5961;0;0;0;0;5961
+2024;900;70;Nærings- og fiskeridepartementet;Tilskudd til internasjonale organisasjoner;0;48000;0;17000;2;0;65000
+2024;900;71;Nærings- og fiskeridepartementet;Miljøtiltak Raufoss;0;2600;0;4500;1;0;7100
+2024;900;72;Nærings- og fiskeridepartementet;Tilskudd til skipsfartsberedskap;0;4158;0;0;0;0;4158
+2024;900;73;Nærings- og fiskeridepartementet;Tilskudd til entreprenørskapsfremmende aktiviteter for ungdom;0;34472;0;0;0;0;34472
+2024;900;74;Nærings- og fiskeridepartementet;Tilskudd til Visit Svalbard AS;0;3512;0;0;0;0;3512
+2024;900;75;Nærings- og fiskeridepartementet;Tilskudd til særskilte prosjekter, kan overføres;13117;20534;0;-3000;1;0;30651
+2024;900;76;Nærings- og fiskeridepartementet;Tilskudd til Standard Norge;0;47132;0;0;0;0;47132
+2024;900;77;Nærings- og fiskeridepartementet;Tilskudd til tiltak for økt sjømatkonsum, kan overføres;3166;3298;0;0;0;0;6464
+2024;900;81;Nærings- og fiskeridepartementet;Tilskudd til Leverandørutviklingsprogrammet;0;10020;0;0;0;0;10020
+2024;900;85;Nærings- og fiskeridepartementet;Midlertidig kompensasjonsordning for foretak med stort omsetningsfall som følge av koronapandemien, overslagsbevilgning;0;0;0;5000;1;0;5000
+2024;902;1;Justervesenet;Driftsutgifter;6899;141900;0;2213;1;0;151012
+2024;902;21;Justervesenet;Spesielle driftsutgifter;5;105;0;0;0;0;110
+2024;902;45;Justervesenet;Større utstyrsanskaffelser og vedlikehold, kan overføres;17585;10603;0;0;0;0;28188
+2024;903;1;Norsk akkreditering;Driftsutgifter;977;65050;0;6899;2;0;72926
+2024;904;1;Brønnøysundregistrene;Driftsutgifter;15395;508000;0;12278;2;0;535673
+2024;904;21;Brønnøysundregistrene;Spesielle driftsutgifter, kan overføres;2724;77700;0;14271;1;0;94695
+2024;904;45;Brønnøysundregistrene;Større utstyrsanskaffelser og vedlikehold, kan overføres;22478;243563;0;-72600;2;0;193441
+2024;905;1;Norges geologiske undersøkelse;Driftsutgifter;11001;223400;0;4108;1;0;238509
+2024;905;21;Norges geologiske undersøkelse;Spesielle driftsutgifter, kan overføres;11638;78031;0;0;0;0;89669
+2024;905;80;Norges geologiske undersøkelse;Geoparker;0;4000;0;0;0;0;4000
+2024;906;1;Direktoratet for mineralforvaltning med Bergmesteren for Svalbard;Driftsutgifter;2258;70200;0;1050;1;0;73508
+2024;906;30;Direktoratet for mineralforvaltning med Bergmesteren for Svalbard;Sikrings- og miljøtiltak, kan overføres;664;12009;0;-9000;1;0;3673
+2024;906;31;Direktoratet for mineralforvaltning med Bergmesteren for Svalbard;Miljøtiltak Løkken, kan overføres;2042;4838;0;0;0;0;6880
+2024;906;32;Direktoratet for mineralforvaltning med Bergmesteren for Svalbard;Miljøtiltak Folldal, kan overføres;6482;11240;0;0;0;0;17722
+2024;907;1;Norsk nukleær dekommisjonering;Driftsutgifter, kan nyttes under kap. 908, post 70;5569;166500;0;-8185;1;0;163884
+2024;907;21;Norsk nukleær dekommisjonering;Spesielle driftsutgifter, kan overføres;87978;504200;0;-190000;2;0;402178
+2024;907;30;Norsk nukleær dekommisjonering;Opprydding Søve;0;35000;0;-15000;1;0;20000
+2024;907;60;Norsk nukleær dekommisjonering;Tilskudd til kommuner;0;5400;0;0;0;0;5400
+2024;907;70;Norsk nukleær dekommisjonering;Tilskudd til organisasjoner;0;1600;0;0;0;0;1600
+2024;908;70;Institutt for energiteknikk;Tilskudd til drift av atomanlegg;0;415395;0;5000;1;0;420395
+2024;908;71;Institutt for energiteknikk;Tilskudd til sikring av atomanlegg;0;49259;0;8000;1;0;57259
+2024;908;72;Institutt for energiteknikk;Lån til flytting av laboratorier og infrastruktur;0;80000;0;-66000;2;0;14000
+2024;909;73;Tiltak for sysselsetting av sjøfolk;Tilskudd til sysselsetting av sjøfolk, overslagsbevilgning;0;2410000;0;-44000;1;0;2366000
+2024;910;1;Sjøfartsdirektoratet;Driftsutgifter;15357;481950;0;10283;1;0;507590
+2024;911;1;Konkurransetilsynet;Driftsutgifter;3708;136600;0;2684;1;0;142992
+2024;911;70;Konkurransetilsynet;Tilskudd til konkurransefaglig forskning, kan overføres;3576;2233;0;0;0;0;5809
+2024;912;1;Klagenemndssekretariatet;Driftsutgifter;1879;38150;0;739;1;0;40768
+2024;912;21;Klagenemndssekretariatet;Spesielle driftsutgifter;0;0;0;24400;2;0;24400
+2024;913;1;Dagligvaretilsynet;Driftsutgifter;514;10450;0;158;1;0;11122
+2024;915;1;Regelrådet;Driftsutgifter;593;12000;0;258;1;0;12851
+2024;916;1;Kystverket;Driftsutgifter, kan nyttes under post 45;0;1155600;0;77842;2;0;1233442
+2024;916;21;Kystverket;Spesielle driftsutgifter, kan overføres;0;36100;0;10000;1;0;46100
+2024;916;22;Kystverket;Driftsutgifter brukerfinansierte tjenester, kan overføres, kan nyttes under post 46;0;1050434;0;104150;2;0;1154584
+2024;916;30;Kystverket;Nyanlegg og større vedlikehold, kan overføres;463438;903778;0;-51000;2;0;1316216
+2024;916;45;Kystverket;Større utstyrsanskaffelser og vedlikehold, kan overføres, kan nyttes under post 1;44075;191479;0;9800;1;0;245354
+2024;916;46;Kystverket;Større utstyrsanskaffelser og brukerfinansierte tjenester, kan overføres, kan nyttes under post 22;0;21329;0;0;0;0;21329
+2024;916;60;Kystverket;Tilskudd til fiskerihavneanlegg, kan overføres;1038;77492;0;0;0;0;78530
+2024;916;71;Kystverket;Tilskudd til effektive og miljøvennlige havner, kan overføres;135764;123950;0;0;0;0;259714
+2024;917;1;Fiskeridirektoratet;Driftsutgifter;19311;499900;0;14008;2;0;533219
+2024;917;22;Fiskeridirektoratet;Fiskeriforskning og -overvåking, kan overføres;55767;127900;0;6600;1;0;190267
+2024;917;23;Fiskeridirektoratet;Prisråd for havbruk;0;0;0;12000;2;0;12000
+2024;919;60;Diverse fiskeriformål;Tilskudd til kommuner og fylkeskommuner, kan overføres;0;1197000;0;3498403;2;0;4695403
+2024;919;61;Diverse fiskeriformål;Tilskudd til kommunale ungdomsfiskeprosjekt;0;2131;0;0;0;0;2131
+2024;919;71;Diverse fiskeriformål;Tilskudd til velferdsstasjoner;0;2659;0;0;0;0;2659
+2024;919;73;Diverse fiskeriformål;Tilskudd til kompensasjon for CO2-avgift;0;346800;0;0;0;0;346800
+2024;919;74;Diverse fiskeriformål;Erstatninger, kan overføres;1900;1896;0;0;0;0;3796
+2024;919;75;Diverse fiskeriformål;Tilskudd til næringstiltak i fiskeriene, kan overføres;26281;22105;0;18000;1;0;66386
+2024;919;76;Diverse fiskeriformål;Tilskudd til fiskeriforskning, kan overføres;9158;7300;0;400;1;0;16858
+2024;919;77;Diverse fiskeriformål;Tilskudd til kystrekeflåten;0;22343;0;0;0;0;22343
+2024;920;50;Norges forskningsråd;Tilskudd til næringsrettet forskning og grunnbevilgning til teknisk-industrielle institutter mv.;0;1652000;0;-7200;1;0;1644800
+2024;920;51;Norges forskningsråd;Tilskudd til marin og maritim forskning og grunnbevilgning til primærnæringsinstitutter mv.;0;611500;0;-2800;1;0;608700
+2024;922;50;Romvirksomhet;Norsk Romsenter;0;99000;0;0;0;0;99000
+2024;922;51;Romvirksomhet;Egenkapital Andøya Space, kan overføres;102600;0;0;0;0;0;102600
+2024;922;70;Romvirksomhet;Kontingent i European Space Agency (ESA);0;291400;0;-24070;2;0;267330
+2024;922;71;Romvirksomhet;Internasjonal romvirksomhet;0;642400;0;-141008;2;0;501392
+2024;922;72;Romvirksomhet;Nasjonale følgemidler, kan overføres;0;23059;0;0;0;0;23059
+2024;922;73;Romvirksomhet;EUs romprogrammer;0;886700;0;-35205;2;0;851495
+2024;922;74;Romvirksomhet;Nasjonal infrastruktur og tekniske aktiviteter, kan overføres;0;133221;0;-5000;1;0;128221
+2024;922;75;Romvirksomhet;Tilskuddsordning tilknyttet nasjonalt senter for jordobservasjon i Tromsø, kan overføres;0;0;0;5000;1;0;5000
+2024;922;76;Romvirksomhet;Tilskudd Andøya Space, kan overføres;26500;0;0;0;0;0;26500
+2024;923;1;Havforskningsinstituttet;Driftsutgifter, kan nyttes under post 21;0;632650;0;19488;1;0;652138
+2024;923;21;Havforskningsinstituttet;Spesielle driftsutgifter, kan overføres;0;457492;0;0;0;0;457492
+2024;923;22;Havforskningsinstituttet;Fiskeriforskning og -overvåking, kan overføres;8991;230200;0;11800;1;0;250991
+2024;923;45;Havforskningsinstituttet;Større utstyrsanskaffelser og vedlikehold, kan overføres;20878;20763;0;0;0;0;41641
+2024;924;70;Internasjonale samarbeidsprogrammer;Tilskudd;0;371700;0;-15600;1;0;356100
+2024;926;1;Havforskningsinstituttet, forskningsfartøy;Driftsutgifter;0;210750;0;5638;1;0;216388
+2024;926;21;Havforskningsinstituttet, forskningsfartøy;Spesielle driftsutgifter, kan overføres;0;203683;0;0;0;0;203683
+2024;926;45;Havforskningsinstituttet, forskningsfartøy;Større utstyrsanskaffelser og vedlikehold, kan overføres;0;0;0;4100;1;0;4100
+2024;928;21;Annen marin forskning og utvikling;Spesielle driftsutgifter, kan overføres;502;38100;0;5000;1;0;43602
+2024;928;50;Annen marin forskning og utvikling;Tilskudd til Veterinærinstituttet;0;77200;0;0;0;0;77200
+2024;928;72;Annen marin forskning og utvikling;Tilskudd til Nofima AS;0;100500;0;0;0;0;100500
+2024;930;70;Design og arkitektur Norge;Tilskudd;0;27800;0;0;0;0;27800
+2024;935;1;Patentstyret;Driftsutgifter;2343;338500;0;14393;2;0;355236
+2024;936;1;Klagenemnda for industrielle rettigheter;Driftsutgifter;432;8750;0;477;1;0;9659
+2024;940;21;Internasjonaliseringstiltak;Spesielle driftsutgifter, kan overføres;1760;26130;0;-3000;1;0;24890
+2024;940;70;Internasjonaliseringstiltak;Eksportfremmetiltak;80697;94700;0;-54900;1;0;120497
+2024;950;21;Forvaltning av statlig eierskap;Spesielle driftsutgifter;0;33100;0;0;0;0;33100
+2024;950;96;Forvaltning av statlig eierskap;Aksjer, kan overføres;0;0;0;250000;1;0;250000
+2024;951;71;Store Norske Spitsbergen Kulkompani AS;Tilskudd til utredninger knyttet til energisystemet i Longyearbyen;0;0;0;14000;1;0;14000
+2024;951;90;Store Norske Spitsbergen Kulkompani AS;Lån;0;0;0;130000;1;0;130000
+2024;952;50;Investinor AS;Risikokapital;0;52500;0;20700;1;0;73200
+2024;952;51;Investinor AS;Tapsfond såkornkapital;0;0;0;182300;1;0;182300
+2024;952;70;Investinor AS;Forvaltningskostnader for særskilte oppdrag;0;8159;0;0;0;0;8159
+2024;952;95;Investinor AS;Kapitalinnskudd;0;97500;0;38400;1;0;135900
+2024;954;70;Petoro AS;Tilskudd til administrasjon;0;396108;0;3000;1;0;399108
+2024;2421;50;Innovasjon Norge;Tilskudd til etablerere og bedrifter, inkl. tapsavsetninger;0;1105800;0;6000;1;0;1111800
+2024;2421;55;Innovasjon Norge;Grønn industrifinansiering;0;0;0;1750000;1;0;1750000
+2024;2421;70;Innovasjon Norge;Basiskostnader;0;176336;0;84000;1;0;260336
+2024;2421;71;Innovasjon Norge;Innovative næringsmiljøer, kan overføres;0;126320;0;35000;1;0;161320
+2024;2421;74;Innovasjon Norge;Reiseliv, profilering og kompetanse, kan overføres;66332;574429;0;2000;1;0;642761
+2024;2421;75;Innovasjon Norge;Grønn plattform, kan overføres, kan nyttes under post 50, 71 og 76;46121;245795;0;0;0;0;291916
+2024;2421;76;Innovasjon Norge;Miljøteknologi, kan overføres;183500;415900;0;0;0;0;599400
+2024;2421;90;Innovasjon Norge;Lån fra statskassen til utlånsvirksomhet, overslagsbevilgning;0;64400000;0;-2510000;1;0;61890000
+2024;2426;70;Siva SF;Tilskudd;0;48063;0;2000;1;0;50063
+2024;2426;71;Siva SF;Tilskudd til testfasiliteter;0;214342;0;-2000;1;0;212342
+2024;2426;90;Siva SF;Lån, overslagsbevilgning;0;55000;0;0;0;0;55000
+2024;2429;90;Eksportkredittordningen;Utlån;0;7000000;0;5000000;1;0;12000000
+2024;2440;30;Statens direkte økonomiske engasjement i petroleumsvirksomheten;Investeringer;0;26000000;0;10000000;2;0;36000000
+2024;2440;31;Statens direkte økonomiske engasjement i petroleumsvirksomheten;Kjøp av eiendeler;0;0;0;11900000;1;0;11900000
+2024;2460;24;Eksportfinansiering Norge;Driftsresultat:;0;102500;0;0;0;0;102500
+2024;2460;58;Eksportfinansiering Norge;Grønn industrifinansiering;0;1750000;0;-1750000;1;0;0
+2024;2460;90;Eksportfinansiering Norge;Utbetaling ifølge trekkfullmakt - Alminnelig garantiordning;0;1100000;0;-1100000;1;0;0
+2024;2540;70;Stønad under arbeidsledighet til fiskere og fangstmenn;Tilskudd, overslagsbevilgning;0;80000;0;0;0;0;80000
+2024;1100;1;Landbruks- og matdepartementet;Driftsutgifter;8885;179724;0;3578;1;0;192187
+2024;1100;21;Landbruks- og matdepartementet;Spesielle driftsutgifter, kan overføres;4922;15988;0;2000;1;0;22910
+2024;1100;45;Landbruks- og matdepartementet;Større utstyrsanskaffelser og vedlikehold - ordinære forvaltningsorganer, kan overføres, kan nyttes under post 50;3553;2928;0;0;0;0;6481
+2024;1100;50;Landbruks- og matdepartementet;Større utstyrsanskaffelser og vedlikehold - forvaltningsorganer med særskilte fullmakter;0;302;0;0;0;0;302
+2024;1112;50;Veterinærinstituttet;Kunnskapsutvikling, formidling og beredskap;0;113008;0;0;0;0;113008
+2024;1115;1;Mattilsynet;Driftsutgifter;4765;1570528;0;36817;2;0;1612110
+2024;1115;22;Mattilsynet;Reguleringspremie til kommunale og fylkeskommunale pensjonskasser;642;13986;0;0;0;0;14628
+2024;1115;71;Mattilsynet;Tilskudd til erstatninger, overslagsbevilgning;0;4193;0;0;0;0;4193
+2024;1136;50;Norsk institutt for bioøkonomi;Kunnskapsutvikling, formidling og beredskap;0;271785;0;1000;1;0;272785
+2024;1137;50;Forskning og innovasjon;Forskningsaktivitet - Norges forskningsråd;0;184156;0;0;0;0;184156
+2024;1137;51;Forskning og innovasjon;Grunnbevilgninger til forskningsinstitutt - Norges forskningsråd;0;207760;0;0;0;0;207760
+2024;1137;54;Forskning og innovasjon;Næringsrettet matforskning m.m.;0;225000;0;17000;1;0;242000
+2024;1137;70;Forskning og innovasjon;Innovasjonsaktivitet m.m., kan overføres;0;2920;0;0;0;0;2920
+2024;1138;70;Støtte til organisasjoner m.m.;Støtte til organisasjoner;0;53462;0;3000;1;0;56462
+2024;1138;71;Støtte til organisasjoner m.m.;Internasjonalt skogpolitisk samarbeid - organisasjoner og prosesser, kan overføres;403;1415;0;0;0;0;1818
+2024;1138;72;Støtte til organisasjoner m.m.;Stiftelsen Norsk senter for økologisk landbruk;0;9715;0;0;0;0;9715
+2024;1138;73;Støtte til organisasjoner m.m.;Nasjonalt senter for fjellandbruk;0;4246;0;0;0;0;4246
+2024;1138;74;Støtte til organisasjoner m.m.;Opplysningstiltak landbruket;0;1000;0;0;0;0;1000
+2024;1139;21;Genressurser, miljø- og ressursregistreringer;Spesielle driftsutgifter - Svalbard globale frøhvelv;575;11934;0;0;0;0;12509
+2024;1139;50;Genressurser, miljø- og ressursregistreringer;Miljøregistreringer i skog;0;4824;0;0;0;0;4824
+2024;1139;70;Genressurser, miljø- og ressursregistreringer;Tilskudd til bevaring og bærekraftig bruk av husdyr-, plante- og skogtregenetiske ressurser, kan overføres;0;7457;0;0;0;0;7457
+2024;1139;71;Genressurser, miljø- og ressursregistreringer;Tilskudd til genressursforvaltning og miljøtiltak, kan overføres;1752;9140;0;0;0;0;10892
+2024;1140;1;Høstbare viltressurser - forvaltning og tilskudd til viltformål (Viltfondet) m.m.;Driftsutgifter;251;13129;0;0;0;0;13380
+2024;1140;21;Høstbare viltressurser - forvaltning og tilskudd til viltformål (Viltfondet) m.m.;Spesielle driftsutgifter, kan overføres;1541;32683;0;-7400;2;0;26824
+2024;1140;71;Høstbare viltressurser - forvaltning og tilskudd til viltformål (Viltfondet) m.m.;Tilskudd til viltformål, kan overføres;231;39778;0;-2100;2;0;37909
+2024;1141;23;Høstbare viltressurser - jegerprøve, tilskudd til organisasjoner m.m.;Jegerprøve m.m., kan overføres;614;4071;0;0;0;0;4685
+2024;1141;75;Høstbare viltressurser - jegerprøve, tilskudd til organisasjoner m.m.;Organisasjoner - høstbare viltressurser;0;8404;0;0;0;0;8404
+2024;1142;1;Landbruksdirektoratet;Driftsutgifter;8883;272544;0;15882;2;0;297309
+2024;1142;21;Landbruksdirektoratet;Spesielle driftsutgifter - Beredskapslagring av korn;130;63409;0;0;0;0;63539
+2024;1142;45;Landbruksdirektoratet;Større utstyrsanskaffelser og vedlikehold, kan overføres;1323;12976;0;-800;1;0;13499
+2024;1142;50;Landbruksdirektoratet;Arealressurskart;0;8039;0;0;0;0;8039
+2024;1142;60;Landbruksdirektoratet;Tilskudd til veterinærdekning;0;196392;0;0;0;0;196392
+2024;1142;70;Landbruksdirektoratet;Tilskudd til fjellstuer;0;862;0;0;0;0;862
+2024;1142;71;Landbruksdirektoratet;Tiltak for bærekraftig reindrift, kan overføres;1746;5286;0;500;1;0;7532
+2024;1142;72;Landbruksdirektoratet;Erstatninger ved ekspropriasjon og leie av rett til reinbeite, overslagsbevilgning;0;600;0;0;0;0;600
+2024;1142;73;Landbruksdirektoratet;Tilskudd til erstatninger m.m. etter offentlige pålegg i plante- og husdyrproduksjon, overslagsbevilgning;0;55610;0;0;0;0;55610
+2024;1142;74;Landbruksdirektoratet;Kompensasjon til dyreeiere som blir pålagt beitenekt;0;1000;0;0;0;0;1000
+2024;1142;75;Landbruksdirektoratet;Stønad til jordbruks- og veksthusnæringen for ekstraordinære strømutgifter, overslagsbevilgning;0;102300;0;-37500;1;0;64800
+2024;1142;77;Landbruksdirektoratet;Tilskudd til kompensasjon ved avvikling av pelsdyrhold, kan overføres;1323274;250000;0;-145000;1;0;1428274
+2024;1142;78;Landbruksdirektoratet;Tilskudd til omstilling ved avvikling av pelsdyrhold, kan overføres;15520;34000;0;0;0;0;49520
+2024;1142;79;Landbruksdirektoratet;Tilskudd til reindriften for andel av verdiskaping fra vindkraft;0;0;0;10000;1;0;10000
+2024;1148;71;Naturskade - erstatninger;Naturskade - erstatninger, overslagsbevilgning;0;140400;0;-37100;1;0;103300
+2024;1148;72;Naturskade - erstatninger;Tilskudd til opprydding av avfall etter flomhendelsene i Sør-Norge høsten 2023, kan overføres;10000;0;0;0;0;0;10000
+2024;1149;51;Verdiskapings- og utviklingstiltak i landbruket;Tilskudd til Utviklingsfondet for skogbruket;0;3571;0;0;0;0;3571
+2024;1149;52;Verdiskapings- og utviklingstiltak i landbruket;Forsøk fleralderskogbruk;0;0;0;5000;1;0;5000
+2024;1149;71;Verdiskapings- og utviklingstiltak i landbruket;Tilskudd til verdiskapingstiltak i skogbruket, kan overføres;33;54223;0;0;0;0;54256
+2024;1149;73;Verdiskapings- og utviklingstiltak i landbruket;Tilskudd til skog-, klima- og energitiltak, kan overføres;22620;55852;0;-10000;1;0;68472
+2024;1149;75;Verdiskapings- og utviklingstiltak i landbruket;Kurs i fleralderskogbruk, kan overføres;0;0;0;5000;1;0;5000
+2024;1150;21;Til gjennomføring av jordbruksavtalen m.m.;Spesielle driftsutgifter, kan overføres;4938;10200;0;-1527;1;0;13611
+2024;1150;50;Til gjennomføring av jordbruksavtalen m.m.;Tilskudd til Landbrukets utviklingsfond;0;2331553;0;58000;1;0;2389553
+2024;1150;70;Til gjennomføring av jordbruksavtalen m.m.;Markedstiltak, kan overføres;27626;341140;0;-46366;1;0;322400
+2024;1150;71;Til gjennomføring av jordbruksavtalen m.m.;Tilskudd ved produksjonssvikt, overslagsbevilgning;0;102400;0;499700;2;0;602100
+2024;1150;73;Til gjennomføring av jordbruksavtalen m.m.;Pristilskudd, overslagsbevilgning;0;5529918;0;367301;2;0;5897219
+2024;1150;74;Til gjennomføring av jordbruksavtalen m.m.;Direkte tilskudd, kan overføres;14247;16139630;0;-27577;1;0;16126300
+2024;1150;77;Til gjennomføring av jordbruksavtalen m.m.;Utviklingstiltak, kan overføres;2631;346470;0;9514;1;0;358615
+2024;1150;78;Til gjennomføring av jordbruksavtalen m.m.;Velferdsordninger, kan overføres;19572;1914969;0;-24408;1;0;1910133
+2024;1151;51;Til gjennomføring av reindriftsavtalen;Tilskudd til Reindriftens utviklingsfond;0;65750;0;3500;1;0;69250
+2024;1151;72;Til gjennomføring av reindriftsavtalen;Tilskudd til organisasjonsarbeid;0;8100;0;0;0;0;8100
+2024;1151;75;Til gjennomføring av reindriftsavtalen;Kostnadssenkende og direkte tilskudd, kan overføres;5954;121850;0;-666;1;0;127138
+2024;1151;79;Til gjennomføring av reindriftsavtalen;Velferdsordninger, kan overføres;834;4300;0;-834;1;0;4300
+2024;1152;70;Bionova;Tilskudd til bioøkonomi og klimatiltak i jordbruket, kan overføres;62026;171184;0;0;0;0;233210
+2024;1161;70;Myndighetsoppgaver og sektorpolitiske oppgaver på statsgrunn;Tilskudd til Statskog SFs myndighetsoppgaver og sektorpolitiske oppgaver;0;15831;0;0;0;0;15831
+2024;1161;75;Myndighetsoppgaver og sektorpolitiske oppgaver på statsgrunn;Tilskudd til oppsyn i statsallmenninger;0;17969;0;0;0;0;17969
+2024;1300;1;Samferdselsdepartementet;Driftsutgifter;6420;182900;0;10245;2;0;199565
+2024;1300;70;Samferdselsdepartementet;Tilskudd til internasjonale organisasjoner;0;37000;0;4600;1;0;41600
+2024;1300;71;Samferdselsdepartementet;Tilskudd til trafikksikkerhetsformål mv.;0;81800;0;0;0;0;81800
+2024;1301;21;Forskning og utvikling mv.;Utredninger vedrørende miljø, trafikksikkerhet mv.;372;11900;0;-2000;1;0;10272
+2024;1301;50;Forskning og utvikling mv.;Norges forskningsråd mv., kan overføres;0;145200;0;-2000;1;0;143200
+2024;1301;70;Forskning og utvikling mv.;Pilotprosjekter for utslippsfrie anleggsplasser, kan overføres;26191;30000;0;0;0;0;56191
+2024;1310;70;Flytransport;Kjøp av innenlandske flyruter, kan overføres;56789;1934600;0;72100;2;0;2063489
+2024;1313;1;Luftfartstilsynet;Driftsutgifter;7368;305500;0;5656;1;0;318524
+2024;1314;1;Statens havarikommisjon;Driftsutgifter;0;99000;0;4748;2;0;103748
+2024;1315;71;Tilskudd til Avinor AS;Tilskudd til pålagte oppgaver, kan overføres;93956;2887300;0;-520400;2;0;2460856
+2024;1320;1;Statens vegvesen;Driftsutgifter;45413;4566100;0;87385;2;0;4698898
+2024;1320;22;Statens vegvesen;Drift og vedlikehold av riksveier, kan overføres, kan nyttes under post 29 og post 30;0;9720700;0;640600;1;0;10361300
+2024;1320;28;Statens vegvesen;Trafikant- og kjøretøytilsyn, kan overføres;81243;2429600;0;-95000;2;0;2415843
+2024;1320;29;Statens vegvesen;OPS-prosjekter, kan overføres, kan nyttes under post 22 og post 30;157444;4619000;0;0;0;0;4776444
+2024;1320;30;Statens vegvesen;Riksveiinvesteringer, kan overføres, kan nyttes under post 22 og post 29 og kap. 1332, post 66;0;10349700;0;20400;1;0;10370100
+2024;1320;61;Statens vegvesen;Rentekompensasjon for transporttiltak i fylkene;0;376000;0;125300;1;0;501300
+2024;1320;64;Statens vegvesen;Utbedring på fylkesveier for tømmertransport, kan overføres;11600;22400;0;-4600;1;0;29400
+2024;1320;65;Statens vegvesen;Tilskudd til fylkesveier, kan overføres;23667;415300;0;95100;1;0;534067
+2024;1320;66;Statens vegvesen;Tilskudd til tryggere skoleveier og nærmiljøer, kan overføres;3700;23600;0;0;0;0;27300
+2024;1320;72;Statens vegvesen;Tilskudd til riksveiferjedriften, kan overføres;154774;3284000;0;-68000;2;0;3370774
+2024;1320;73;Statens vegvesen;Tilskudd for reduserte bompengetakster utenfor byområdene;0;740000;0;0;0;0;740000
+2024;1321;70;Nye Veier AS;Tilskudd til Nye Veier AS;0;6507700;0;0;0;0;6507700
+2024;1323;1;Vegtilsynet;Driftsutgifter;801;20400;0;328;1;0;21529
+2024;1330;60;Særskilte transporttiltak;Utvidet TT-ordning for brukere med særskilte behov, kan overføres;20000;337400;0;0;0;0;357400
+2024;1330;70;Særskilte transporttiltak;Kjøp av sjøtransporttjenester på strekningen Bergen-Kirkenes;0;1240300;0;0;0;0;1240300
+2024;1330;71;Særskilte transporttiltak;Tilskudd til kommersielle buss- og båtruter som følge av smitteverntiltak;0;0;0;3700;1;0;3700
+2024;1330;76;Særskilte transporttiltak;Reiseplanlegger og elektronisk billettering, kan overføres;11017;138100;0;0;0;0;149117
+2024;1330;77;Særskilte transporttiltak;Kjøp av tjenester fra Entur AS;0;21300;0;0;0;0;21300
+2024;1330;78;Særskilte transporttiltak;Tettere samarbeid om data;0;32300;0;0;0;0;32300
+2024;1332;63;Transport i byområder mv.;Særskilt tilskudd til store kollektivprosjekter, kan overføres;263909;2571500;0;-440000;1;0;2395409
+2024;1332;66;Transport i byområder mv.;Tilskudd til byområder, kan overføres;224251;3907900;0;9600;1;0;4141751
+2024;1352;1;Jernbanedirektoratet;Driftsutgifter;4071;386400;0;6250;1;0;396721
+2024;1352;21;Jernbanedirektoratet;Spesielle driftsutgifter - utredninger, kan overføres;10000;144200;0;-35000;1;0;119200
+2024;1352;70;Jernbanedirektoratet;Kjøp av persontransport med tog, kan overføres, kan nyttes under post 71;227000;5368800;0;-272700;2;0;5323100
+2024;1352;71;Jernbanedirektoratet;Kjøp av infrastrukturtjenester - drift og vedlikehold, kan nyttes under post 70;0;8930100;0;400000;1;0;9330100
+2024;1352;73;Jernbanedirektoratet;Kjøp av infrastrukturtjenester - investeringer, kan nyttes under post 74;0;17366100;0;-688000;1;0;16678100
+2024;1352;74;Jernbanedirektoratet;Tilskudd til togmateriell mv., kan overføres;0;10600;0;-10600;1;0;0
+2024;1352;75;Jernbanedirektoratet;Tilskudd til godsoverføring fra vei til jernbane;0;101000;0;0;0;0;101000
+2024;1352;76;Jernbanedirektoratet;Tilskudd til kulturminner i jernbanesektoren;0;39400;0;0;0;0;39400
+2024;1352;77;Jernbanedirektoratet;Tilskudd til godstogselskaper etter ekstremværet «Hans», kan overføres;46694;150000;0;-33800;1;0;162894
+2024;1354;1;Statens jernbanetilsyn;Driftsutgifter;0;109700;0;1955;1;0;111655
+2024;1370;70;Posttjenester;Kjøp av posttjenester, kan overføres;15791;1680600;0;76050;2;0;1772441
+2024;1400;1;Klima- og miljødepartementet;Driftsutgifter;8492;326316;0;2437;2;0;337245
+2024;1400;21;Klima- og miljødepartementet;Spesielle driftsutgifter;151;87156;0;6850;2;0;94157
+2024;1400;71;Klima- og miljødepartementet;Internasjonale organisasjoner;0;94355;0;18056;1;0;112411
+2024;1400;74;Klima- og miljødepartementet;Tilskudd til AMAP, kan overføres;0;5796;0;0;0;0;5796
+2024;1400;76;Klima- og miljødepartementet;Støtte til nasjonale og internasjonale miljøtiltak, kan overføres;6454;103744;0;1650;2;0;111848
+2024;1410;21;Kunnskap om klima og miljø;Miljødata;381;445396;0;-5760;2;0;440017
+2024;1410;23;Kunnskap om klima og miljø;Mareano, kan overføres;8131;68037;0;0;0;0;76168
+2024;1410;50;Kunnskap om klima og miljø;Grunnbevilgninger til miljøinstituttene under Norges forskningsråd;0;242217;0;0;0;0;242217
+2024;1410;51;Kunnskap om klima og miljø;Forskningsprogrammer under Norges forskningsråd;0;408877;0;0;0;0;408877
+2024;1410;70;Kunnskap om klima og miljø;Nasjonale oppgaver ved miljøinstituttene;0;55883;0;760;2;0;56643
+2024;1411;1;Artsdatabanken;Driftsutgifter;1140;40350;0;830;1;0;42320
+2024;1411;21;Artsdatabanken;Spesielle driftsutgifter, kan overføres, kan nyttes under post 70;0;11606;0;0;0;0;11606
+2024;1411;70;Artsdatabanken;Tilskudd til å styrke kunnskap om og formidling av naturmangfoldet, kan overføres, kan nyttes under post 21;3012;32906;0;0;0;0;35918
+2024;1412;50;Meteorologiformål;Meteorologisk institutt;0;387914;0;-260;1;0;387654
+2024;1412;70;Meteorologiformål;Internasjonale samarbeidsprosjekter;0;159464;0;-20323;2;0;139141
+2024;1420;1;Miljødirektoratet;Driftsutgifter;17956;862670;0;42747;2;0;923373
+2024;1420;21;Miljødirektoratet;Spesielle driftsutgifter;24763;635824;0;-750;2;0;659837
+2024;1420;23;Miljødirektoratet;Oppdrags- og gebyrrelatert virksomhet, kan overføres;5768;161801;0;63965;2;0;231534
+2024;1420;30;Miljødirektoratet;Statlige erverv, bevaring av viktige friluftslivsområder, kan overføres;8390;23054;0;0;0;0;31444
+2024;1420;31;Miljødirektoratet;Tiltak i verneområder og naturrestaurering, kan overføres;44691;145452;0;-4000;1;0;186143
+2024;1420;32;Miljødirektoratet;Statlige erverv, vern av naturområder, kan overføres;15077;815265;0;267500;2;0;1097842
+2024;1420;39;Miljødirektoratet;Oppryddingstiltak, kan overføres, kan nyttes under postene 69 og 79;11244;8645;0;0;0;0;19889
+2024;1420;60;Miljødirektoratet;Tilskudd til ivaretakelse av naturmangfold i kommuneplanlegging, kan overføres;0;53226;0;15000;1;0;68226
+2024;1420;61;Miljødirektoratet;Tilskudd til klimatiltak og klimatilpasning, kan overføres;39567;283800;0;-133800;2;0;189567
+2024;1420;62;Miljødirektoratet;Tilskudd til grønn skipsfart, kan overføres;21883;56625;0;-26000;2;0;52508
+2024;1420;63;Miljødirektoratet;Returordning for kasserte fritidsbåter;0;340;0;0;0;0;340
+2024;1420;64;Miljødirektoratet;Skrantesykeprøver fra fallvilt;0;1279;0;0;0;0;1279
+2024;1420;66;Miljødirektoratet;Tilskudd til kommuner for å bedre tilgangen til strandsonen langs Oslofjorden, kan overføres;0;3199;0;3200;1;0;6399
+2024;1420;69;Miljødirektoratet;Oppryddingstiltak, kan overføres, kan nyttes under postene 39 og 79;52083;45632;0;51700;2;0;149415
+2024;1420;71;Miljødirektoratet;Marin forsøpling, kan overføres;8452;27363;0;0;0;0;35815
+2024;1420;72;Miljødirektoratet;Erstatning for beitedyr tatt av rovvilt, overslagsbevilgning;0;148878;0;0;0;0;148878
+2024;1420;73;Miljødirektoratet;Tilskudd til rovvilttiltak, kan overføres;3484;73898;0;0;0;0;77382
+2024;1420;74;Miljødirektoratet;CO2-kompensasjonsordning for industrien;0;6446997;0;-228200;2;0;6218797
+2024;1420;75;Miljødirektoratet;Utbetaling for vrakpant til kjøretøy og tilskudd til kassering av fritidsbåter, overslagsbevilgning;0;416350;0;-15000;1;0;401350
+2024;1420;76;Miljødirektoratet;Refusjonsordninger, overslagsbevilgning;0;247800;0;0;0;0;247800
+2024;1420;77;Miljødirektoratet;Diverse organisasjoner og stiftelser m.m.;0;15276;0;0;0;0;15276
+2024;1420;78;Miljødirektoratet;Friluftslivsformål, kan overføres;9325;210896;0;0;0;0;220221
+2024;1420;79;Miljødirektoratet;Oppryddingstiltak, kan overføres, kan nyttes under postene 39 og 69;482;492;0;0;0;0;974
+2024;1420;80;Miljødirektoratet;Tilskudd til tiltak for å ta vare på natur, kan overføres;1518;165942;0;17500;2;0;184960
+2024;1420;81;Miljødirektoratet;Verdiskaping basert på naturarven, kan overføres;1114;13192;0;0;0;0;14306
+2024;1420;84;Miljødirektoratet;Internasjonalt samarbeid;0;8753;0;0;0;0;8753
+2024;1420;85;Miljødirektoratet;Besøkssenter for natur og verdensarv, kan overføres;1513;112135;0;0;0;0;113648
+2024;1420;86;Miljødirektoratet;Frivillige klima- og miljøorganisasjoner samt klima- og miljøstiftelser;0;57354;0;5000;1;0;62354
+2024;1420;87;Miljødirektoratet;Tilskudd til natur og friluftsliv i områder berørt av landbaserte vindkraftverk, kan overføres;0;0;0;15000;1;0;15000
+2024;1422;21;Miljøvennlig skipsfart;Spesielle driftsutgifter;248;9005;0;0;0;0;9253
+2024;1422;70;Miljøvennlig skipsfart;Tilskudd til private, kan nyttes under post 21;0;39135;0;0;0;0;39135
+2024;1423;1;Radioaktiv forurensning i det ytre miljø;Driftsutgifter;141;39667;0;549;1;0;40357
+2024;1425;21;Fisketiltak;Spesielle driftsutgifter;15;300;0;0;0;0;315
+2024;1425;70;Fisketiltak;Tilskudd til fiskeformål, kan overføres;4;16386;0;0;0;0;16390
+2024;1428;50;Enova SF;Overføring til Klima- og energifondet;0;7481669;0;0;0;0;7481669
+2024;1429;1;Riksantikvaren;Driftsutgifter;6399;161243;0;4796;2;0;172438
+2024;1429;21;Riksantikvaren;Spesielle driftsutgifter;1572;31777;0;0;0;0;33349
+2024;1429;22;Riksantikvaren;Flerårige prosjekter kulturminneforvaltning, kan overføres;10726;32185;0;-3000;1;0;39911
+2024;1429;60;Riksantikvaren;Kulturminnekompetanse i kommunene, kan overføres;0;9406;0;5000;1;0;14406
+2024;1429;70;Riksantikvaren;Tilskudd til automatisk fredete og andre arkeologiske kulturminner, kan overføres;24;41522;0;2000;1;0;43546
+2024;1429;71;Riksantikvaren;Tilskudd til fredete kulturminner i privat eie, kulturmiljøer og kulturlandskap, kan overføres;3671;151889;0;-2000;1;0;153560
+2024;1429;72;Riksantikvaren;Tilskudd til tekniske og industrielle kulturminner, kan overføres;1020;62298;0;0;0;0;63318
+2024;1429;73;Riksantikvaren;Tilskudd til bygninger og anlegg fra middelalderen og brannsikring, kan overføres;22909;57850;0;0;0;0;80759
+2024;1429;74;Riksantikvaren;Tilskudd til fartøyvern, kan overføres;5;75120;0;0;0;0;75125
+2024;1429;75;Riksantikvaren;Tilskudd til fartøyvernsentrene, kan overføres;4237;18552;0;0;0;0;22789
+2024;1429;77;Riksantikvaren;Tilskudd til verdiskapningsarbeid på kulturminneområdet, kan overføres;2253;7986;0;0;0;0;10239
+2024;1429;79;Riksantikvaren;Tilskudd til verdensarven, kan overføres;1223;56785;0;0;0;0;58008
+2024;1432;50;Norsk kulturminnefond;Til disposisjon for kulturminnetiltak;0;132298;0;-5000;1;0;127298
+2024;1471;1;Norsk Polarinstitutt;Driftsutgifter;0;254830;0;73437;2;0;328267
+2024;1471;21;Norsk Polarinstitutt;Spesielle driftsutgifter, kan overføres;425;145706;0;-21600;2;0;124531
+2024;1471;50;Norsk Polarinstitutt;Stipend;0;597;0;0;0;0;597
+2024;1472;50;Svalbards miljøvernfond;Overføringer til Svalbards miljøvernfond;0;15000;0;0;0;0;15000
+2024;1473;70;Kings Bay AS;Tilskudd;0;79152;0;0;0;0;79152
+2024;1474;1;Fram - Nordområdesenter for klima- og miljøforskning;Driftsutgifter, kan nyttes under postene 50 og 70;0;266;0;7;1;0;273
+2024;1474;50;Fram - Nordområdesenter for klima- og miljøforskning;Tilskudd til statlige mottakere, kan overføres, kan nyttes under post 70;0;26633;0;0;0;0;26633
+2024;1474;70;Fram - Nordområdesenter for klima- og miljøforskning;Tilskudd til private mottakere, kan overføres, kan nyttes under post 50;920;30856;0;0;0;0;31776
+2024;1481;1;Klimakvoter;Driftsutgifter, kan overføres;0;2798;0;-1300;1;0;1498
+2024;1481;22;Klimakvoter;Internasjonalt samarbeid under Parisavtalens artikkel 6, kan overføres;9770;120000;0;-20000;1;0;109770
+2024;1482;1;Internasjonale klima- og utviklingstiltak;Driftsutgifter;1707;67459;0;3461;1;0;72627
+2024;1482;73;Internasjonale klima- og utviklingstiltak;Klima- og skogsatsingen, kan overføres;92912;4100835;0;-62100;2;0;4131647
+2024;1500;1;Digitaliserings- og forvaltningsdepartementet;Driftsutgifter;10418;251356;0;5027;1;0;266801
+2024;1500;21;Digitaliserings- og forvaltningsdepartementet;Spesielle driftsutgifter, kan overføres, kan nyttes under post 70;18100;24251;0;8810;1;0;51161
+2024;1500;45;Digitaliserings- og forvaltningsdepartementet;Større utstyrsanskaffelser og vedlikehold, kan overføres;2188;0;0;0;0;0;2188
+2024;1500;50;Digitaliserings- og forvaltningsdepartementet;Forskningsmidler til Norges forskningsråd m.m.;0;101700;0;-500;1;0;101200
+2024;1500;51;Digitaliserings- og forvaltningsdepartementet;Gjennomstrømmingsmidler til forskningsinstitutter;0;48437;0;0;0;0;48437
+2024;1500;70;Digitaliserings- og forvaltningsdepartementet;Diverse formål, kan overføres, kan nyttes under post 21;0;600;0;400;1;0;1000
+2024;1510;1;Departementenes sikkerhets- og serviceorganisasjon;Driftsutgifter;17833;762891;0;160974;2;0;941698
+2024;1510;21;Departementenes sikkerhets- og serviceorganisasjon;Spesielle driftsutgifter, kan overføres;69;76066;0;0;0;0;76135
+2024;1510;22;Departementenes sikkerhets- og serviceorganisasjon;Fellesutgifter;11;151491;0;-18200;1;0;133302
+2024;1510;45;Departementenes sikkerhets- og serviceorganisasjon;Større utstyrsanskaffelser og vedlikehold, kan overføres;51859;66510;0;128186;1;0;246555
+2024;1510;46;Departementenes sikkerhets- og serviceorganisasjon;Sikringsanlegg og sperresystemer, kan overføres;2113;12958;0;0;0;0;15071
+2024;1511;25;Prosjekter tilknyttet nytt regjeringskvartal;Prosjektstyring, kan overføres;1797;4520;0;0;0;0;6317
+2024;1511;30;Prosjekter tilknyttet nytt regjeringskvartal;Ombygging av Ring 1, kan overføres;63874;545000;0;60000;1;0;668874
+2024;1512;23;Diverse fellestjenester;Husleie for fellesarealer m.m.;6332;129809;0;0;0;0;136141
+2024;1512;27;Diverse fellestjenester;Sak- og arkivløsning, kan overføres;1293;66447;0;-23300;1;0;44440
+2024;1520;1;Statsforvalterne;Driftsutgifter;4218;2271829;0;57291;2;0;2333338
+2024;1520;21;Statsforvalterne;Spesielle driftsutgifter, kan overføres;13941;89047;0;0;0;0;102988
+2024;1530;30;Byggeprosjekter utenfor husleieordningen;Prosjektering av bygg, kan overføres;11720;0;0;10000;1;0;21720
+2024;1530;31;Byggeprosjekter utenfor husleieordningen;Igangsetting av byggeprosjekter, kan overføres;0;169000;0;0;0;0;169000
+2024;1530;33;Byggeprosjekter utenfor husleieordningen;Videreføring av byggeprosjekter, kan overføres;51719;4385000;0;-260000;2;0;4176719
+2024;1530;36;Byggeprosjekter utenfor husleieordningen;Kunstnerisk utsmykking, kan overføres;8896;59081;0;-20000;1;0;47977
+2024;1530;45;Byggeprosjekter utenfor husleieordningen;Større utstyrsanskaffelser og vedlikehold, kan overføres;133348;1146900;0;-135000;2;0;1145248
+2024;1531;1;Eiendommer til kongelige formål;Driftsutgifter;1556;31788;0;270;1;0;33614
+2024;1531;45;Eiendommer til kongelige formål;Større utstyrsanskaffelser og vedlikehold, kan overføres;8627;42523;0;0;0;0;51150
+2024;1533;1;Eiendommer utenfor husleieordningen;Driftsutgifter;737;27947;0;91;1;0;28775
+2024;1533;45;Eiendommer utenfor husleieordningen;Større utstyrsanskaffelser og vedlikehold, kan overføres;40223;35000;0;10800;1;0;86023
+2024;1540;1;Digitaliseringsdirektoratet;Driftsutgifter;0;159610;0;3789;1;0;163399
+2024;1540;21;Digitaliseringsdirektoratet;Spesielle driftsutgifter, kan overføres;1399;11370;0;5450;1;0;18219
+2024;1540;22;Digitaliseringsdirektoratet;Bruk av nasjonale fellesløsninger;1481;179000;0;0;0;0;180481
+2024;1540;23;Digitaliseringsdirektoratet;Utvikling og forvaltning av nasjonale fellesløsninger, kan overføres;4094;422308;0;108448;1;0;534850
+2024;1540;25;Digitaliseringsdirektoratet;Medfinansieringsordning for digitaliseringsprosjekter, kan overføres;79584;136329;0;-6200;1;0;209713
+2024;1540;26;Digitaliseringsdirektoratet;Stimulab, kan overføres;3316;5202;0;0;0;0;8518
+2024;1540;27;Digitaliseringsdirektoratet;Tilsyn for universell utforming av ikt, kan overføres;0;19133;0;0;0;0;19133
+2024;1540;29;Digitaliseringsdirektoratet;Tjenesteeierfinansiert drift av Altinn, kan overføres;1894;137500;0;0;0;0;139394
+2024;1540;71;Digitaliseringsdirektoratet;IT-tilskudd;0;8922;0;0;0;0;8922
+2024;1541;22;IT- og ekompolitikk;Utvikling, gjennomføring og samordning av IT- og ekompolitikken, kan overføres, kan nyttes under post 70;45194;15924;0;5600;1;0;66718
+2024;1541;60;IT- og ekompolitikk;Bredbåndsutbygging;0;400031;0;0;0;0;400031
+2024;1541;61;IT- og ekompolitikk;Forebygging og håndtering av digitale hendelser, kan overføres, kan nyttes under post 22;10000;0;0;0;0;0;10000
+2024;1541;70;IT- og ekompolitikk;Forvaltningsutvikling, IT- og ekompolitikk, kan nyttes under post 22;0;34908;0;1565;2;0;36473
+2024;1542;1;Internasjonalt samarbeid;Driftsutgifter;3;5100;0;-1410;2;0;3693
+2024;1542;70;Internasjonalt samarbeid;Internasjonale program, kan overføres;19998;476782;0;-32787;1;0;463993
+2024;1543;1;Nasjonal kommunikasjonsmyndighet;Driftsutgifter, kan overføres;10779;260092;0;760;3;0;271631
+2024;1543;45;Nasjonal kommunikasjonsmyndighet;Større utstyrsanskaffelser og vedlikehold, kan overføres;12090;16886;0;0;0;0;28976
+2024;1543;70;Nasjonal kommunikasjonsmyndighet;Telesikkerhet og -beredskap, kan overføres;130443;187992;0;50000;1;0;368435
+2024;1543;71;Nasjonal kommunikasjonsmyndighet;Funksjonell internettilgang til alle, kan overføres;20504;10573;0;-10000;1;0;21077
+2024;1550;1;Datatilsynet;Driftsutgifter;3433;82241;0;1643;1;0;87317
+2024;1551;1;Personvernnemnda;Driftsutgifter, kan overføres;133;2778;0;3880;1;0;6791
+2024;1560;21;Tariffavtalte avsetninger mv.;Spesielle driftsutgifter, kan overføres, kan nyttes under post 70;205;1000;0;0;0;0;1205
+2024;1560;70;Tariffavtalte avsetninger mv.;Kompetanseutvikling mv., kan overføres, kan nyttes under post 21;9350;1000;0;0;0;0;10350
+2024;1560;71;Tariffavtalte avsetninger mv.;Opplæring og utvikling av tillitsvalgte, kan overføres;0;233100;0;14200;1;0;247300
+2024;1560;72;Tariffavtalte avsetninger mv.;Pensjonskostnader tjenestemannsorganisasjonene;0;43000;0;8500;2;0;51500
+2024;1565;1;Boliglånsordningen i Statens pensjonskasse;Driftsutgifter;0;52000;0;16000;2;0;68000
+2024;1565;70;Boliglånsordningen i Statens pensjonskasse;Tap/avskrivninger;0;2000;0;0;0;0;2000
+2024;1565;90;Boliglånsordningen i Statens pensjonskasse;Utlån, overslagsbevilgning;0;19400000;0;12900000;2;0;32300000
+2024;1566;1;Yrkesskadeforsikring;Driftsutgifter, overslagsbevilgning;0;95000;0;0;0;0;95000
+2024;1567;1;Gruppelivsforsikring;Driftsutgifter, overslagsbevilgning;0;240000;0;16000;1;0;256000
+2024;2445;24;Statsbygg;Driftsresultat:;0;-334642;0;0;0;0;-334642
+2024;2445;30;Statsbygg;Prosjektering av bygg, kan overføres;94902;439000;0;18000;1;0;551902
+2024;2445;31;Statsbygg;Igangsetting av ordinære byggeprosjekter, kan overføres;0;100000;0;239800;2;0;339800
+2024;2445;32;Statsbygg;Prosjektering og igangsetting av brukerfinansierte byggeprosjekter, kan overføres;0;277000;0;0;0;0;277000
+2024;2445;33;Statsbygg;Videreføring av ordinære byggeprosjekter, kan overføres;67738;5306140;0;155000;1;0;5528878
+2024;2445;34;Statsbygg;Videreføring av brukerfinansierte byggeprosjekter, kan overføres;292876;850000;0;-245000;2;0;897876
+2024;2445;39;Statsbygg;Byggelånsrenter, kan overføres;8125;667000;0;38875;1;0;714000
+2024;2445;45;Statsbygg;Større utstyrsanskaffelser og vedlikehold, kan overføres;174240;352985;0;-170000;1;0;357225
+2024;2445;49;Statsbygg;Kjøp av eiendommer, kan overføres;0;77019;0;-55700;1;0;21319
+2024;1600;1;Finansdepartementet;Driftsutgifter;21698;449401;0;4376;1;0;475475
+2024;1600;21;Finansdepartementet;Spesielle driftsutgifter, kan overføres;29551;70821;0;-1300;1;0;99072
+2024;1600;50;Finansdepartementet;Forskning og allmennopplysning - Norges forskningsråd;0;40747;0;-1300;1;0;39447
+2024;1600;95;Finansdepartementet;Kapitalinnskudd Statens fond i Tromsø;0;0;0;15000000;1;0;15000000
+2024;1602;1;Finanstilsynet;Driftsutgifter;6879;518898;0;9917;1;0;535694
+2024;1602;45;Finanstilsynet;Større utstyrsanskaffelser og vedlikehold, kan overføres;11625;36148;0;0;0;0;47773
+2024;1605;1;Direktoratet for forvaltning og økonomistyring;Driftsutgifter;38360;973804;0;139045;2;0;1151209
+2024;1605;22;Direktoratet for forvaltning og økonomistyring;Opplæringskontoret OK stat;44;12809;0;0;0;0;12853
+2024;1605;45;Direktoratet for forvaltning og økonomistyring;Større utstyrsanskaffelser og vedlikehold, kan overføres;7620;19366;0;0;0;0;26986
+2024;1610;1;Tolletaten;Driftsutgifter;39309;1872504;0;113291;2;0;2025104
+2024;1610;45;Tolletaten;Større utstyrsanskaffelser og vedlikehold, kan overføres;138736;124292;0;50000;1;0;313028
+2024;1618;1;Skatteetaten;Driftsutgifter;252775;7856709;0;231137;2;0;8340621
+2024;1618;21;Skatteetaten;Spesielle driftsutgifter;6738;178563;0;-65563;1;0;119738
+2024;1618;22;Skatteetaten;Større IT-prosjekter, kan overføres;185012;522100;0;37861;2;0;744973
+2024;1618;23;Skatteetaten;Spesielle driftsutgifter, a-ordningen;2776;106100;0;0;0;0;108876
+2024;1618;45;Skatteetaten;Større utstyrsanskaffelser og vedlikehold, kan overføres;6982;158281;0;0;0;0;165263
+2024;1618;50;Skatteetaten;Skatte- og avgiftsforskning;0;6824;0;-700;1;0;6124
+2024;1619;1;Skatteklagenemnda;Driftsutgifter;1717;77979;0;6912;1;0;86608
+2024;1620;1;Statistisk sentralbyrå;Driftsutgifter;9487;751006;0;24856;2;0;785349
+2024;1620;21;Statistisk sentralbyrå;Spesielle driftsutgifter, kan overføres;15611;233625;0;0;0;0;249236
+2024;1620;45;Statistisk sentralbyrå;Større utstyrsanskaffelser og vedlikehold, kan overføres;427;4003;0;0;0;0;4430
+2024;1632;61;Kompensasjon for merverdiavgift;Tilskudd til kommuner og fylkeskommuner, overslagsbevilgning;0;33700000;0;100000;1;0;33800000
+2024;1632;72;Kompensasjon for merverdiavgift;Tilskudd til private og ideelle virksomheter, overslagsbevilgning;0;2700000;0;-50000;1;0;2650000
+2024;1633;1;Nettoordning, statlig betalt merverdiavgift;Driftsutgifter, overslagsbevilgning;0;10000000;0;500000;1;0;10500000
+2024;1635;70;Forskuttering av erstatningskrav;Utbetaling av erstatning, kan overføres;0;90000;0;0;0;0;90000
+2024;1645;23;Statlig garantiordning for lån til små og mellomstore bedrifter;Spesielle driftsutgifter til administrasjon av statlig garantiordning for små og mellomstore bedrifter;0;5310;0;-5310;1;0;0
+2024;1650;89;Statsgjeld, renter mv.;Renter og provisjon mv. på innenlandsk statsgjeld, overslagsbevilgning;0;12454300;0;1117600;2;0;13571900
+2024;1651;98;Statsgjeld, avdrag og innløsning;Avdrag på innenlandsk statsgjeld, overslagsbevilgning;0;68000000;0;-4875000;2;0;63125000
+2024;2800;50;Statens pensjonsfond utland;Overføring til fondet;0;832165500;0;-131111800;1;0;701053700
+2024;2800;96;Statens pensjonsfond utland;Finansposter overført til fondet;0;0;0;42800640;1;0;42800640
+2024;1700;1;Forsvarsdepartementet;Driftsutgifter;595;719231;0;98690;2;0;818516
+2024;1700;21;Forsvarsdepartementet;Spesielle driftsutgifter, overslagsbevilgning;0;154550;0;0;0;0;154550
+2024;1700;22;Forsvarsdepartementet;IKT-virksomhet, kan overføres;56744;881024;0;-91409;2;0;846359
+2024;1700;43;Forsvarsdepartementet;Til disposisjon for Forsvarsdepartementet, kan overføres;524;6402;0;-5200;2;0;1726
+2024;1700;52;Forsvarsdepartementet;Overføringer til statlige forvaltningsorganer;0;25585;0;1500;1;0;27085
+2024;1700;53;Forsvarsdepartementet;Risikokapital, NATOs innovasjonsfond;0;14995;0;0;0;0;14995
+2024;1700;60;Forsvarsdepartementet;Overføringer til kommuner og fylkeskommuner;0;1906;0;0;0;0;1906
+2024;1700;71;Forsvarsdepartementet;Overføringer til andre, kan overføres;5475;91517;0;5730;2;0;102722
+2024;1700;73;Forsvarsdepartementet;Forskning og utvikling, kan overføres;28532;125958;0;1612;1;0;156102
+2024;1700;78;Forsvarsdepartementet;Norges tilskudd til NATOs og internasjonale driftsbudsjetter, kan overføres;36155;1068330;0;905500;2;0;2009985
+2024;1700;79;Forsvarsdepartementet;Militær støtte til Ukraina, kan overføres, kan nyttes under kap. 1710, post 1 og 47, kap. 1720, post 1 og kap. 1760, post 1 og 45;776278;4450000;0;5103876;2;0;10330154
+2024;1700;90;Forsvarsdepartementet;Kapitalinnskudd, NATOs innovasjonsfond;0;27848;0;0;0;0;27848
+2024;1710;1;Forsvarsbygg og nybygg og nyanlegg;Driftsutgifter, kan overføres;153691;6236577;0;937550;2;0;7327818
+2024;1710;47;Forsvarsbygg og nybygg og nyanlegg;Nybygg og nyanlegg, kan overføres;712964;4736401;0;668500;2;0;6117865
+2024;1716;51;Forsvarets forskningsinstitutt;Tilskudd til Forsvarets forskningsinstitutt;0;273357;0;25800;1;0;299157
+2024;1720;1;Forsvaret;Driftsutgifter;636616;40164620;0;3511630;2;0;44312866
+2024;1720;71;Forsvaret;Overføringer til andre, kan overføres;5058;48237;0;0;0;0;53295
+2024;1735;21;Etterretningstjenesten;Spesielle driftsutgifter;0;3345180;0;61840;2;0;3407020
+2024;1760;1;Forsvarsmateriell og større anskaffelser og vedlikehold;Driftsutgifter, kan nyttes under kap. 1760, post 45;90197;2308484;0;341600;2;0;2740281
+2024;1760;44;Forsvarsmateriell og større anskaffelser og vedlikehold;Fellesfinansierte investeringer, nasjonalfinansiert andel, kan overføres;41807;165312;0;15000;1;0;222119
+2024;1760;45;Forsvarsmateriell og større anskaffelser og vedlikehold;Større utstyrsanskaffelser og vedlikehold, kan overføres;356144;24812572;0;6905607;2;0;32074323
+2024;1760;48;Forsvarsmateriell og større anskaffelser og vedlikehold;Fellesfinansierte investeringer, fellesfinansiert andel, kan overføres;0;390000;0;160000;2;0;550000
+2024;1760;75;Forsvarsmateriell og større anskaffelser og vedlikehold;Fellesfinansierte investeringer, Norges tilskudd til NATOs investeringsprogram for sikkerhet, kan overføres, kan nyttes under kap. 1760, post 44;1;158165;0;42560;2;0;200726
+2024;1791;1;Redningshelikoptertjenesten;Driftsutgifter;0;643151;0;73307;2;0;716458
+2024;1800;1;Energidepartementet;Driftsutgifter;11375;246100;0;5203;1;0;262678
+2024;1800;21;Energidepartementet;Spesielle driftsutgifter, kan overføres, kan nyttes under postene 50, 71 og 72;25480;33000;0;-5000;1;0;53480
+2024;1800;50;Energidepartementet;Overføring til andre forvaltningsorganer, kan overføres;650;1500;0;0;0;0;2150
+2024;1800;70;Energidepartementet;Tilskudd til internasjonale organisasjoner mv.;0;11700;0;0;0;0;11700
+2024;1800;71;Energidepartementet;Norsk Oljemuseum;0;16200;0;0;0;0;16200
+2024;1800;72;Energidepartementet;Tilskudd til petroleums- og energiformål, kan overføres, kan nyttes under post 21;0;14000;0;0;0;0;14000
+2024;1810;1;Sokkeldirektoratet;Driftsutgifter;7231;346800;0;6100;1;0;360131
+2024;1810;21;Sokkeldirektoratet;Spesielle driftsutgifter, kan overføres;38296;102500;0;-15400;2;0;125396
+2024;1810;23;Sokkeldirektoratet;Oppdrags- og samarbeidsvirksomhet, kan overføres;0;57500;0;0;0;0;57500
+2024;1820;1;Norges vassdrags- og energidirektorat;Driftsutgifter;5647;899000;0;17525;1;0;922172
+2024;1820;21;Norges vassdrags- og energidirektorat;Spesielle driftsutgifter, kan overføres;24508;91000;0;18500;1;0;134008
+2024;1820;22;Norges vassdrags- og energidirektorat;Flom- og skredforebygging, kan overføres, kan nyttes under postene 45, 60 og 72;12209;332000;0;0;0;0;344209
+2024;1820;23;Norges vassdrags- og energidirektorat;Oppdrags- og samarbeidsvirksomhet, kan overføres;9076;70000;0;-11000;1;0;68076
+2024;1820;25;Norges vassdrags- og energidirektorat;Krise- og hastetiltak i forbindelse med flom- og skredhendelser, kan overføres, kan nyttes under post 61;32537;200000;0;-100000;1;0;132537
+2024;1820;26;Norges vassdrags- og energidirektorat;Reguleringsmyndigheten for energi;3325;81200;0;2030;1;0;86555
+2024;1820;45;Norges vassdrags- og energidirektorat;Større utstyrsanskaffelser og vedlikehold, kan overføres, kan nyttes under post 22;9283;29000;0;0;0;0;38283
+2024;1820;60;Norges vassdrags- og energidirektorat;Tilskudd til flom- og skredforebygging, kan overføres, kan nyttes under postene 22 og 72;84459;105000;0;0;0;0;189459
+2024;1820;61;Norges vassdrags- og energidirektorat;Tilskudd til krise- og hastetiltak i forbindelse med flom- og skredhendelser, kan overføres, kan nyttes under post 25;0;0;0;100000;1;0;100000
+2024;1820;62;Norges vassdrags- og energidirektorat;Tilbakeføring av produksjonsavgift fra landbasert vindkraft;0;338000;0;-59370;1;0;278630
+2024;1820;72;Norges vassdrags- og energidirektorat;Tilskudd til flom- og skredforebygging, kan overføres, kan nyttes under postene 22 og 60;6414;6000;0;0;0;0;12414
+2024;1820;73;Norges vassdrags- og energidirektorat;Tilskudd til utjevning av overføringstariffer;0;18000;0;0;0;0;18000
+2024;1820;74;Norges vassdrags- og energidirektorat;Tilskudd til museums- og kulturminnetiltak, kan overføres;0;7100;0;0;0;0;7100
+2024;1820;75;Norges vassdrags- og energidirektorat;Stønad til husholdninger for ekstraordinære strømutgifter, overslagsbevilgning;0;9750000;0;-4950000;1;0;4800000
+2024;1820;76;Norges vassdrags- og energidirektorat;Stønad til husholdningskunder av nærvarmeanlegg, kan overføres;0;22500;0;-14500;2;0;8000
+2024;1825;21;Energieffektivisering og -omlegging;Spesielle driftsutgifter, kan overføres;0;15000;0;0;0;0;15000
+2024;1825;50;Energieffektivisering og -omlegging;Overføring til Klima- og energifondet til tiltak for mer effektiv energibruk og et mer fleksibelt energisystem;0;880000;0;250000;1;0;1130000
+2024;1825;60;Energieffektivisering og -omlegging;Tilskudd til energitiltak i kommunale bygg, kan overføres;96041;300000;0;50000;1;0;446041
+2024;1850;21;Klima, industri og teknologi;Spesielle driftsutgifter, kan overføres;0;131000;0;0;0;0;131000
+2024;1850;50;Klima, industri og teknologi;Norges forskningsråd og Gassnova - forskning og teknologiutvikling for fremtidens energisystem;0;1008200;0;-20000;1;0;988200
+2024;1850;70;Klima, industri og teknologi;Gassnova SF;0;106800;0;-12500;1;0;94300
+2024;1850;71;Klima, industri og teknologi;Teknologisenter Mongstad;0;90000;0;-24000;1;0;66000
+2024;1850;72;Klima, industri og teknologi;Langskip - fangst og lagring av CO2, kan overføres;996525;2600000;0;-1200000;2;0;2396525
+2024;1850;75;Klima, industri og teknologi;Norwegian Energy Partners;0;26400;0;2500;1;0;28900
+2024;1860;1;Havindustritilsynet;Driftsutgifter, kan nyttes under post 21;17163;349324;0;10988;1;0;377475
+2024;1860;21;Havindustritilsynet;Spesielle driftsutgifter, kan overføres;765;34400;0;0;0;0;35165
+2024;2309;1;Tilfeldige utgifter;Driftsutgifter;0;6950000;0;-6900000;2;0;50000
