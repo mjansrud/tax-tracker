@@ -79,6 +79,7 @@ export interface Graph {
   direktorer: Direktorer[];
   virksomheter: Virksomhet[];
   stotte: Stotte | null;
+  ytelser?: Ytelser | null;
 }
 
 export interface Leder { org: string; orgnr?: string; sektor?: string; rolle: string; navn: string; aar: number; helaar?: boolean;
@@ -101,3 +102,5 @@ export interface StotteGiver { orgnr: string; navn: string; sum: number; antall:
   mottakere: { orgnr: string; navn: string; sum: number; antall: number; formaal: string | null; person?: boolean; fylke?: string }[]; resten: { antall: number; sum: number };
   node: string | null; merknad: string | null; skatt: boolean; kilde?: string; aar?: number }
 export interface Stotte { aar: number; kilde: string; tildelinger: number; givere: StotteGiver[] }
+export interface Ytelse { kode: string; navn: string; node: string | null; personer: number; sum: number; forrige: { personer: number; sum: number } | null; merknad: string | null }
+export interface Ytelser { aar: number; kilde: string; befolkning: number | null; rader: Ytelse[] }

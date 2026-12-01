@@ -164,3 +164,4 @@ footer{border-top:1px solid var(--line)}
 .sec3{font:600 22px/1.2 Outfit,sans-serif;margin:48px 0 8px}
 .ptable td.hot{color:var(--acc);font-weight:600}
 .ktab td.hot,.ktab td.hot b{color:var(--acc)}
+.ktab.tight{font-size:14px}.ktab.tight td,.ktab.tight th{padding-left:4px;padding-right:4px}.ktab.tight td:first-child{padding-left:0}

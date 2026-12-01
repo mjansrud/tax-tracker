@@ -101,3 +101,11 @@ test('Kulturrådet: Norsk kulturfond følges til navngitte mottakere med faktisk
   assert.ok(g.noder['kultur-post-320-55'] === undefined);
   assert.ok(g.stotte.givere.some((x: any) => x.kilde === 'kultur' && x.node === 'post-320-55'));
 });
+
+test('Ytelser: antall mottakere per trygd er koblet til riktig kapittel', () => {
+  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  const ap = g.ytelser.rader.find((r: any) => r.navn === 'Alderspensjon');
+  assert.equal(ap.node, 'kap-2670');
+  assert.ok(ap.personer > 900000 && ap.sum / ap.personer > 200000);
+  assert.ok(g.ytelser.rader.every((r: any) => r.node && g.noder[r.node]));
+});

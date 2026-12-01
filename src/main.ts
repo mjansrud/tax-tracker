@@ -198,6 +198,7 @@ function panelNode(n: RNode) {
     ${history(n)}
     ${spent(n)}
     ${helsePanel(n)}
+    ${ytelsePanel(n.id)}
     ${pgBar(n.id)}
     ${arterPanel(n)}
     ${n.merknad ? `<p class="sub">${esc(n.merknad)}</p>` : ''}
@@ -542,6 +543,25 @@ function setupStotte() {
   draw();
 }
 
+// ---------- Trygd og stønader: hvem får pengene (SSB 07778) ----------
+function ytelsePanel(id: string) {
+  const Y = G.ytelser; if (!Y) return '';
+  const k = G.kilder[Y.kilde];
+  const src = `<p class="src">Kilde: <a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a>, ${Y.aar}. Bosatte personer, så ytelser til personer i utlandet er ikke med. Én person kan få flere ytelser.</p>`;
+  const n = (x: number) => Math.round(x).toLocaleString('nb-NO');
+  if (id === 'omrade-folketrygden') {
+    return `<h3>Hvor mange som får ytelsene (${Y.aar})</h3><p class="sub">Antall personer som fikk hver ytelse i løpet av året, og hvor mye de fikk i snitt.</p>
+      <table class="ktab tight"><thead><tr><th>Ytelse</th><th class="num">Personer</th><th class="num">Snitt, kr</th></tr></thead><tbody>${Y.rader.map((r) => `<tr><td>${r.node ? `<a href="#n-${esc(r.node)}">${esc(r.navn)}</a>` : esc(r.navn)}</td><td class="num">${n(r.personer)}</td><td class="num">${n(r.sum / r.personer)}</td></tr>`).join('')}</tbody></table>${src}`;
+  }
+  const r = Y.rader.find((x) => x.node === id); if (!r) return '';
+  const snitt = r.sum / r.personer;
+  const endr = r.forrige ? (() => { const d = r.personer - r.forrige.personer; return ` Det er ${d >= 0 ? n(d) + ' flere' : n(-d) + ' færre'} enn året før.`; })() : '';
+  const andel = Y.befolkning ? ` Det er ${pct(r.personer / Y.befolkning)} av alle bosatte.` : '';
+  return `<h3>Hvor mange som får ${esc(r.navn.toLowerCase())} (${Y.aar})</h3>
+    <p><b>${n(r.personer)} personer</b> fikk ${esc(r.navn.toLowerCase())}, i snitt <b>${kr(snitt)}</b> hver i løpet av året. Til sammen ${fmtKr(r.sum)}.${andel}${endr}</p>
+    ${r.merknad ? `<p class="sub">${esc(r.merknad)}</p>` : ''}${src}`;
+}
+
 // ---------- Helseforetak (SSB 14022) ----------
 const HK: Record<string, [string, string]> = {
   K05: ['Lønn', '#10223a'], K06: ['Pensjon', '#285380'], K01: ['Legemidler og medisinsk forbruk', '#4583b8'], K03: ['Kjøp fra private', '#ff7a1a'],
@@ -726,7 +746,7 @@ async function main() {
   setupSpent();
   setupConsultants();
   setupStotte();
-  const used = new Set<string>([...G.flyt.map((f) => f.kilde), ...Object.values(G.noder).map((n) => n.kilde ?? ''), ...Object.keys(G.kilder).filter((k) => /^(regnskap|raadata|saldert20|kostra|stotte|helse|forskning|kultur)/.test(k))]);
+  const used = new Set<string>([...G.flyt.map((f) => f.kilde), ...Object.values(G.noder).map((n) => n.kilde ?? ''), ...Object.keys(G.kilder).filter((k) => /^(regnskap|raadata|saldert20|kostra|stotte|helse|forskning|kultur|ytelser)/.test(k))]);
   const srcs = [...Object.entries(G.kilder).filter(([k]) => used.has(k)).map(([, k]) => k), ...new Map(G.signaler.flatMap((s) => s.kilder).map((k) => [k.url, k])).values()];
   const ted = srcs.filter((k) => /ted\.europa\.eu/.test(k.url)), other = srcs.filter((k) => !ted.includes(k));
   const li = (k: { url: string; tittel: string }) => `<li><a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a></li>`;

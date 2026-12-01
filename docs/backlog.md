@@ -7,7 +7,7 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 ## Neste
 - [ ] Tilskudd (post 70–89) til navngitte mottakere: Landbruksdirektoratet, Norad (bistandstråden). Kulturrådet er ferdig. Én kilde om gangen, med kontrollsum mot posten.
 - [ ] Bistand (kap. 150–172) ned til organisasjon og land (egen tråd, Norads statistikk).
-- [ ] Folketrygden: antall mottakere og snittutbetaling per ordning (Nav-statistikk).
+- [ ] Folketrygden: foreldrepenger og fordeling på alder og kommune (antall og snitt for de store ytelsene er ferdig, fra SSB 07778).
 - [ ] Statens kjøp fra leverandører: Doffin/TED-kontrakter koblet til kapitlet som betaler.
 - [ ] Kommune: vis utvikling over flere år i KOSTRA og rammetilskudd per innbygger mot landet.
 - [ ] Fylkeskommunene: KOSTRA-tjenester (videregående, fylkesvei, kollektiv).
@@ -19,6 +19,7 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 - [ ] Kontroll: regnskap mot bevilgning per kapittel, varsle om kapitler som mangler kobling.
 
 ## Ferdig
+- [x] Hvor mange som får alderspensjon, uføretrygd, AAP, sykepenger, dagpenger, barnetrygd m.fl., og snittet per person (SSB 07778)
 - [x] Kulturrådet (Norsk kulturfond) og Fond for lyd og bilde ned til hver mottaker, med faktiske vedtak fra Kulturdirektoratets vedtaksliste
 - [x] Forskningsrådet → sektor → institusjon (Prosjektbanken), med egen drift skilt ut.
 - [x] Selskapssider (#o-orgnr): søk etter selskap, se støtte og kontrakter med strøm fra giverne.

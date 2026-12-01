@@ -14,6 +14,7 @@ Tallene ligger i `data/seed/`, og `scripts/build-graph.ts` kontrollerer alle sum
 | Helseforetakenes regnskap (kostnader etter type og tjeneste, årsresultat) | SSB tabell 14022, hentet med `scripts/fetch-helse.ts` til `data/seed/helse.json`. Hvilket RHF hvert foretak hører til står i `data/seed/helseforetak.csv` | kr |
 | Hvem som fikk Forskningsrådets midler (sektor og institusjon) | Forskningsrådets Prosjektbanken (REST-tjenesten bak nettsiden), hentet med `scripts/fetch-forskning.ts` til `data/seed/forskning-YYYY.json` | kr |
 | Hvem som fikk tilskudd fra Kulturrådet (Norsk kulturfond), Fond for lyd og bilde, Statens kunstnerstipend og Kulturdirektoratet | Kulturdirektoratets vedtaksliste (kulturdirektoratet.no/vedtak, «Last ned vedtakene som CSV»), hentet med `scripts/fetch-kultur.ts` til `data/seed/kultur-YYYY.json` | kr |
+| Hvor mange som får hver trygd og stønad, og snittet per person | SSB 07778 (inntektsregnskap for personer), hentet med `scripts/fetch-ytelser.ts` til `data/seed/ytelser.json` | personer, kr |
 | Hva kommunene bruker penger på, per kommune og tjeneste | SSB, KOSTRA tabell 12362 (netto driftsutgifter, kommunekonsern), hentet med `scripts/fetch-kostra.ts` til `data/seed/kostra.json` | 1000 kr og kr per innbygger |
 
 ## Kontrollsummer (alle stemmer til kronen)
@@ -53,6 +54,12 @@ Tallene ligger i `data/seed/`, og `scripts/build-graph.ts` kontrollerer alle sum
 - Vedtak fattes gjennom året. For inneværende år er summen derfor det som er vedtatt så langt.
 - Vedtakslisten er offentlig og har navn på personer som har fått stipend og tilskudd. Personer vises bare i listene, ikke som egne noder i pengestrømmen.
 - Spillemidler i listen kommer fra Norsk Tipping og går ikke gjennom statsbudsjettet. De vises i listen over mottakere, men ikke i pengestrømmen.
+
+## Trygd og stønader
+- SSB 07778 gir antall bosatte personer som fikk hver ytelse i løpet av året, og samlet beløp. Snittet er sum delt på antall personer.
+- Tallene gjelder bosatte personer, så pensjon til personer bosatt i utlandet er ikke med. Én person kan få flere ytelser.
+- Sykepenger hos SSB tar med det arbeidsgiveren betaler de første 16 dagene, mens budsjettet bare har folketrygdens del.
+- Foreldrepenger finnes ikke i tabellen og mangler foreløpig.
 
 ## Støtteregisteret
 - Alle tildelinger med tildelingsdato i fjoråret hentes (rundt 6 000) og summeres per giver og mottaker (org.nr.). De 150 største mottakerne per giver lagres med navn; resten summeres.

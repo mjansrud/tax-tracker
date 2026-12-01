@@ -1,0 +1,215 @@
+{
+ "hentet": "2026-12-01",
+ "sist": "2024",
+ "kilde": {
+  "tittel": "SSB 07778: Inntektsregnskap for personer. Sum i millioner kroner og antall bosatte personer med beløp",
+  "url": "https://www.ssb.no/statbank/table/07778",
+  "data": "https://data.ssb.no/api/v0/no/table/07778"
+ },
+ "ytelser": {
+  "12": {
+   "navn": "Alderspensjonar",
+   "aar": {
+    "2022": {
+     "personer": 963808,
+     "sum": 260634800000
+    },
+    "2023": {
+     "personer": 983150,
+     "sum": 284113500000
+    },
+    "2024": {
+     "personer": 1001282,
+     "sum": 303063700000
+    }
+   }
+  },
+  "13": {
+   "navn": "Uførepensjon m.v.",
+   "aar": {
+    "2022": {
+     "personer": 375395,
+     "sum": 107309800000
+    },
+    "2023": {
+     "personer": 377448,
+     "sum": 114682000000
+    },
+    "2024": {
+     "personer": 383181,
+     "sum": 122286400000
+    }
+   }
+  },
+  "16": {
+   "navn": "Dagpengar ved arbeidsløyse",
+   "aar": {
+    "2022": {
+     "personer": 247692,
+     "sum": 12063000000
+    },
+    "2023": {
+     "personer": 141642,
+     "sum": 9820900000
+    },
+    "2024": {
+     "personer": 123525,
+     "sum": 11860900000
+    }
+   }
+  },
+  "17": {
+   "navn": "Sjukepengar",
+   "aar": {
+    "2022": {
+     "personer": 900709,
+     "sum": 50257100000
+    },
+    "2023": {
+     "personer": 889790,
+     "sum": 58240400000
+    },
+    "2024": {
+     "personer": 853492,
+     "sum": 63290400000
+    }
+   }
+  },
+  "20": {
+   "navn": "Barnetrygd",
+   "aar": {
+    "2022": {
+     "personer": 692407,
+     "sum": 17926100000
+    },
+    "2023": {
+     "personer": 697802,
+     "sum": 21109100000
+    },
+    "2024": {
+     "personer": 702546,
+     "sum": 25264700000
+    }
+   }
+  },
+  "21": {
+   "navn": "Bostøtte",
+   "aar": {
+    "2022": {
+     "personer": 137909,
+     "sum": 3215200000
+    },
+    "2023": {
+     "personer": 152208,
+     "sum": 3568800000
+    },
+    "2024": {
+     "personer": 154491,
+     "sum": 3732600000
+    }
+   }
+  },
+  "22": {
+   "navn": "Studiestipend",
+   "aar": {
+    "2022": {
+     "personer": 440787,
+     "sum": 9879800000
+    },
+    "2023": {
+     "personer": 411779,
+     "sum": 9327400000
+    },
+    "2024": {
+     "personer": 402752,
+     "sum": 9842600000
+    }
+   }
+  },
+  "23": {
+   "navn": "Sosialhjelp",
+   "aar": {
+    "2022": {
+     "personer": 127991,
+     "sum": 7275100000
+    },
+    "2023": {
+     "personer": 148517,
+     "sum": 9555400000
+    },
+    "2024": {
+     "personer": 161569,
+     "sum": 11668500000
+    }
+   }
+  },
+  "24": {
+   "navn": "Grunn-og hjelpestønad",
+   "aar": {
+    "2022": {
+     "personer": 173323,
+     "sum": 3266300000
+    },
+    "2023": {
+     "personer": 178946,
+     "sum": 3578300000
+    },
+    "2024": {
+     "personer": 187651,
+     "sum": 4075500000
+    }
+   }
+  },
+  "25": {
+   "navn": "Kontantstøtte",
+   "aar": {
+    "2022": {
+     "personer": 32451,
+     "sum": 1100700000
+    },
+    "2023": {
+     "personer": 29970,
+     "sum": 1027599999.9999999
+    },
+    "2024": {
+     "personer": 28729,
+     "sum": 939200000
+    }
+   }
+  },
+  "32": {
+   "navn": "TALET PÅ PERSONAR",
+   "aar": {
+    "2022": {
+     "personer": 5488984,
+     "sum": 0
+    },
+    "2023": {
+     "personer": 5550203,
+     "sum": 0
+    },
+    "2024": {
+     "personer": 5594340,
+     "sum": 0
+    }
+   }
+  },
+  "13B": {
+   "navn": "Arbeidsavklaringspengar",
+   "aar": {
+    "2022": {
+     "personer": 182310,
+     "sum": 35496000000
+    },
+    "2023": {
+     "personer": 190287,
+     "sum": 39935000000
+    },
+    "2024": {
+     "personer": 203818,
+     "sum": 45957800000
+    }
+   }
+  }
+ }
+}

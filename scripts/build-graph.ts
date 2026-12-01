@@ -329,6 +329,33 @@ let kultur: any = null;
   }
 }
 
+// 5g. Trygd og stønader: hvor mange personer som får hver ytelse, og hvor mye i snitt (SSB 07778)
+let ytelser: any = null;
+if (existsSync(join(ROOT, 'data/seed/ytelser.json'))) {
+  const d = readJson<any>('data/seed/ytelser.json');
+  kilder.ytelser = { tittel: d.kilde.tittel, url: d.kilde.url, data: d.kilde.data, type: 'offentlig_primær', hentet: d.hentet,
+    tabell: `Tabell 07778, begge kjønn, år ${d.sist}: «Millionar kroner for busette personar» og «Busette personar med beløp»`, beregning: 'Snitt = sum / antall personer med beløp. Gjelder bosatte personer, så ytelser til personer bosatt i utlandet er ikke med.' };
+  const Y: [string, string, string, string][] = [
+    ['12', 'Alderspensjon', 'kap-2670', ''],
+    ['13', 'Uføretrygd', 'kap-2655', ''],
+    ['13B', 'Arbeidsavklaringspenger', 'kap-2651', ''],
+    ['17', 'Sykepenger', 'kap-2650', 'Tallet fra SSB tar med sykepenger arbeidsgiveren betaler de første 16 dagene. Budsjettet har bare det folketrygden betaler.'],
+    ['16', 'Dagpenger', 'kap-2541', ''],
+    ['20', 'Barnetrygd', 'kap-845', 'Utbetales til en av foreldrene, så antallet er mottakere, ikke barn.'],
+    ['22', 'Studiestipend', 'kap-2410', 'Med lån som er gjort om til stipend.'],
+    ['24', 'Grunn- og hjelpestønad', 'kap-2661', ''],
+    ['21', 'Bostøtte', 'post-581-70', ''],
+    ['25', 'Kontantstøtte', 'kap-844', ''],
+    ['23', 'Sosialhjelp', 'mottaker-kommunene', 'Sosialhjelp betales av kommunene, ikke over statsbudsjettet.'],
+  ];
+  const s = d.sist, f = String(Number(s) - 1);
+  ytelser = { aar: Number(s), kilde: 'ytelser', befolkning: d.ytelser['32']?.aar[s]?.personer ?? null, rader: Y.filter(([k]) => d.ytelser[k]?.aar[s]).map(([k, navn, node, merknad]) => {
+    const a = d.ytelser[k].aar[s], p = d.ytelser[k].aar[f];
+    if (!noder[node]) feil.push(`Ytelse ${navn}: fant ikke noden ${node}`);
+    return { kode: k, navn, node: noder[node] ? node : null, personer: a.personer, sum: a.sum, forrige: p ? { personer: p.personer, sum: p.sum } : null, merknad: merknad || null };
+  }) };
+}
+
 // 5c. Støtteregisteret: hvem fikk støtte fra Enova, Innovasjon Norge osv. (data/seed/stotte-YYYY.json)
 let stotte: any = null;
 {
@@ -468,7 +495,7 @@ if (feil.length) {
 
 const graph: Graph = {
   meta: { aar: AAR, generert: new Date().toISOString(), budsjett: 'Saldert budsjett 2026', total: ut, forbruk, versjon: '0.2' },
-  kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, direktorer, kostra, virksomheter, stotte,
+  kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, direktorer, kostra, virksomheter, stotte, ytelser,
 };
 mkdirSync(join(ROOT, 'public/data'), { recursive: true });
 writeFileSync(join(ROOT, 'public/data/graph.json'), JSON.stringify(graph));
