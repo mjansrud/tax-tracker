@@ -17,6 +17,7 @@ Tallene ligger i `data/seed/`, og `scripts/build-graph.ts` kontrollerer alle sum
 | Hvor mange som får hver trygd og stønad, og snittet per person | SSB 07778 (inntektsregnskap for personer), hentet med `scripts/fetch-ytelser.ts` til `data/seed/ytelser.json` | personer, kr |
 | Største leverandører per statlig innkjøper | Kontraktskunngjøringer i TED, samlet i `data/kjopere/` av innhenteren (se innhenter.md) | kr (kontraktsverdi) |
 | Hvem som får produksjons- og avløsertilskudd i jordbruket | Landbruksdirektoratets åpne data på GitHub (ett beløp per foretak), hentet med `scripts/fetch-landbruk.ts` til `data/seed/landbruk-YYYY.json` | kr |
+| Universiteter og høyskoler: bevilgning fra KD per institusjon | DBH (HK-dir) tabell 700, saldobalanse, hentet med `scripts/fetch-uh.ts` til `data/seed/uh-YYYY.json` | kr |
 | Hva kommunene bruker penger på, per kommune og tjeneste | SSB, KOSTRA tabell 12362 (netto driftsutgifter, kommunekonsern), hentet med `scripts/fetch-kostra.ts` til `data/seed/kostra.json` | 1000 kr og kr per innbygger |
 
 ## Kontrollsummer (alle stemmer til kronen)
@@ -82,6 +83,11 @@ Oljefondet og statsbankenes utlån holdes utenfor. Klassifiseringen summerer til
 - Landbruksdirektoratet publiserer produksjons- og avløsertilskudd per jordbruksforetak med org.nr., kommune og beløp per ordning. Utbetalte søknader har godkjente verdier, søknader under behandling har omsøkte verdier.
 - Post 1150.74 (Direkte tilskudd) fordeles på fylkene og deretter på de 20 største foretakene i hvert fylke etter andelene i søknadsåret. Strømmen er merket «beregnet», mens panelet viser de faktiske beløpene.
 - Pristilskudd (post 73) og velferdsordninger (post 78) er ikke fordelt ennå.
+
+## Universiteter og høyskoler
+- DBH-tabell 700 har saldobalansen til de statlige institusjonene. Konto 3900, 3901, 3902 og 3905 er inntekt fra bevilgning fra Kunnskapsdepartementet. Videreformidling (3903, 3908) er holdt utenfor.
+- Post 260.50 fordeles på universitetene og høyskolene etter denne andelen, merket «beregnet». Direktorater i samme tabell (HK-dir, Sikt, NOKUT og andre) er holdt utenfor.
+- Den faktiske fordelingen står i Prop. 1 S og tildelingsbrevene, men regjeringen.no stenger for automatiske kall.
 
 ## Støtteregisteret
 - Alle tildelinger med tildelingsdato i fjoråret hentes (rundt 6 000) og summeres per giver og mottaker (org.nr.). De 150 største mottakerne per giver lagres med navn; resten summeres.

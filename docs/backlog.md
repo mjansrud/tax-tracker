@@ -5,7 +5,7 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 ## Pågår
 
 ## Neste
-- [ ] De største postene som ikke er fulgt til mottaker (vises under «Hvor langt kan pengene følges?»): universiteter og høyskoler (kap. 260.50, tildeling per institusjon står i Prop. 1 S, men regjeringen.no er sperret for automatiske kall), innsatsstyrt finansiering per RHF, momskompensasjon per kommune, integreringstilskudd per kommune.
+- [ ] De største postene som ikke er fulgt til mottaker (vises under «Hvor langt kan pengene følges?»): innsatsstyrt finansiering per RHF, momskompensasjon per kommune, integreringstilskudd per kommune.
 - [ ] Tilskudd (post 70–89) til navngitte mottakere: pristilskudd i jordbruket (post 1150.73), Norad (bistandstråden). Kulturrådet og direkte tilskudd i jordbruket er ferdig. Én kilde om gangen, med kontrollsum mot posten.
 - [ ] Bistand (kap. 150–172) ned til organisasjon og land (egen tråd, Norads statistikk).
 - [ ] Folketrygden: foreldrepenger og fordeling på alder og kommune (antall og snitt for de store ytelsene er ferdig, fra SSB 07778).
@@ -20,6 +20,8 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 - [ ] Kontroll: varsle når regnskapet avviker kraftig fra bevilgningen (alle kapitler har regnskapskobling i dag).
 
 ## Ferdig
+- [x] Røyktest i CI (scripts/smoke.sh): siden åpnes i headless Chrome på flere ruter før publisering, så en krasj stopper deployen
+- [x] Universiteter og høyskoler: post 260.50 fordelt på institusjonene etter bevilgningsinntekten fra KD (DBH tabell 700)
 - [x] «Hvor langt kan pengene følges?»: hele forbruket klassifisert, med de største postene som mangler mottaker. NRK, Bane NOR og långivere til staten lagt til som mottakere.
 - [x] Inn = ut-kontroll for hvert ledd i strømmen (550 kontroller), vist på siden; negative poster forklart i kapittelpanelet
 - [x] Jordbruket: direkte tilskudd ned til fylke og de største foretakene (Landbruksdirektoratet), med median og konsentrasjon
