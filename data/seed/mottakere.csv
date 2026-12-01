@@ -22,3 +22,6 @@ nye-veier;Nye Veier AS;selskap;1321:70;Statens tilskudd til det statlige veisels
 enova;Enova SF (Klima- og energifondet);selskap;1428:50;Overføring til fondet som Enova forvalter. Hvem Enova gir støtte til, står i Støtteregisteret.
 ukraina-militaer;Ukraina (militær støtte);stat;1750:79;Tilskudd til militær støtte for Ukraina gjennom Nansen-programmet. Mye går via fond og innkjøpsordninger med allierte.
 afp;Pensjonister med avtalefestet pensjon (AFP) i privat sektor;gruppe;666:70;Statens tilskudd til AFP-ordningen i privat sektor. Utbetales av Fellesordningen for AFP.
+norgespris;Husholdninger med Norgespris på strøm;gruppe;1820:77;Staten dekker forskjellen mellom markedsprisen og fastprisen for husholdninger som har valgt Norgespris. Beløpet følger strømprisen.
+ressurskrevende;Kommuner med ressurskrevende tjenester;gruppe;575:60;Toppfinansiering til kommunene for tjenester til personer med svært store hjelpebehov. Fordelingen per kommune er ikke hentet ennå.
+co2-kompensasjon;Industribedrifter med CO2-kompensasjon;gruppe;1420:74;Kompensasjon for høyere strømpris på grunn av kvoteprisen, til kraftkrevende industri. Miljødirektoratet publiserer hvem som får.
