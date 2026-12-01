@@ -1,0 +1,8 @@
+id,omrade,virksomhet,tidspunkt,ansatte_med_direktor_i_tittel,regnskapsfort_bruttolonn,betalt_til_spk,kilde_id,merknad
+sd-dep,Samferdsel,Samferdselsdepartementet,2024-12-31,40,40179000,5296000,dok15-358-2025-26,Eksklusive overtid og konstitueringstillegg
+sd-svv,Samferdsel,Statens vegvesen,2024-12-31,92,114808000,12629000,dok15-358-2025-26,
+sd-jdir,Samferdsel,Jernbanedirektoratet og Norsk jernbanemuseum,2024-12-31,11,15648000,1659000,dok15-358-2025-26,
+sd-lt,Samferdsel,Luftfartstilsynet,2024-12-31,6,8455000,851000,dok15-358-2025-26,
+sd-sjt,Samferdsel,Statens jernbanetilsyn,2024-12-31,6,7712000,840000,dok15-358-2025-26,
+sd-havk,Samferdsel,Statens havarikommisjon,2024-12-31,5,7902000,1122000,dok15-358-2025-26,
+sd-vt,Samferdsel,Vegtilsynet,2024-12-31,1,1054000,99000,dok15-358-2025-26,
