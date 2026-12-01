@@ -148,3 +148,10 @@ test('Dekning: utgiftene er klassifisert etter hvor langt de kan følges, og sum
   assert.ok(g.dekning.navngitt > 4e11);
   assert.ok(g.noder['mottaker-nrk'] && g.noder['mottaker-bane-nor']);
 });
+
+test('Alle navn som vises er tekst (ingen null fra kildene)', () => {
+  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  for (const k of g.kjopere ?? []) for (const l of k.topp) assert.equal(typeof l.navn, 'string', `${k.id} ${l.orgnr}`);
+  for (const gi of g.stotte?.givere ?? []) for (const m of gi.mottakere) assert.equal(typeof m.navn, 'string', `${gi.navn} ${m.orgnr}`);
+  for (const n of Object.values<any>(g.noder)) assert.equal(typeof n.navn, 'string', n.id);
+});

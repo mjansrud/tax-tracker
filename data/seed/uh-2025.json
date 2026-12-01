@@ -1,0 +1,153 @@
+{
+ "aar": 2025,
+ "hentet": "2026-12-01",
+ "konti": [
+  "3900",
+  "3901",
+  "3902",
+  "3905"
+ ],
+ "total": 46446966330,
+ "kilde": {
+  "tittel": "DBH (HK-dir) tabell 700: Saldobalanse for statlige universiteter og høyskoler, årsregnskap 2025",
+  "url": "https://dbh.hkdir.no/",
+  "data": "https://dbh-data.dataporten-api.no/Tabeller/hentJSONTabellData"
+ },
+ "institusjoner": [
+  {
+   "orgnr": "974767880",
+   "navn": "NORGES TEKNISK-NATURVITENSKAPELIGE UNIVERSITET NTNU",
+   "bevilgning": 8273064000
+  },
+  {
+   "orgnr": "971035854",
+   "navn": "UNIVERSITETET I OSLO",
+   "bevilgning": 6559144560
+  },
+  {
+   "orgnr": "874789542",
+   "navn": "UNIVERSITETET I BERGEN",
+   "bevilgning": 4476493000
+  },
+  {
+   "orgnr": "970422528",
+   "navn": "UNIVERSITETET I TROMSØ - NORGES ARKTISKE UNIVERSITET",
+   "bevilgning": 4185221000
+  },
+  {
+   "orgnr": "997058925",
+   "navn": "OSLOMET - STORBYUNIVERSITETET",
+   "bevilgning": 3194047000
+  },
+  {
+   "orgnr": "917641404",
+   "navn": "HØGSKULEN PÅ VESTLANDET",
+   "bevilgning": 2532011000
+  },
+  {
+   "orgnr": "911770709",
+   "navn": "UNIVERSITETET I SØRØST-NORGE",
+   "bevilgning": 2340774000
+  },
+  {
+   "orgnr": "971564679",
+   "navn": "UNIVERSITETET I STAVANGER",
+   "bevilgning": 2206543134
+  },
+  {
+   "orgnr": "970546200",
+   "navn": "UNIVERSITETET I AGDER",
+   "bevilgning": 1932975000
+  },
+  {
+   "orgnr": "970940243",
+   "navn": "NORD UNIVERSITET",
+   "bevilgning": 1889321412
+  },
+  {
+   "orgnr": "969159570",
+   "navn": "NORGES MILJØ- OG BIOVITENSKAPELIGE UNIVERSITET (NMBU)",
+   "bevilgning": 1596251480
+  },
+  {
+   "orgnr": "918108467",
+   "navn": "UNIVERSITETET I INNLANDET",
+   "bevilgning": 1488370185
+  },
+  {
+   "orgnr": "971567376",
+   "navn": "HØGSKOLEN I ØSTFOLD",
+   "bevilgning": 885459749
+  },
+  {
+   "orgnr": "970141669",
+   "navn": "NORGES FORSKNINGSRÅD",
+   "bevilgning": 845162185
+  },
+  {
+   "orgnr": "974788985",
+   "navn": "DIREKTORATET FOR HØYERE UTDANNING OG KOMPETANSE",
+   "bevilgning": 719989438
+  },
+  {
+   "orgnr": "974789523",
+   "navn": "NORGES HANDELSHØYSKOLE",
+   "bevilgning": 646218000
+  },
+  {
+   "orgnr": "974809672",
+   "navn": "HØGSKULEN I VOLDA",
+   "bevilgning": 452332000
+  },
+  {
+   "orgnr": "977027233",
+   "navn": "KUNSTHØGSKOLEN I OSLO",
+   "bevilgning": 430088000
+  },
+  {
+   "orgnr": "971555483",
+   "navn": "HØGSKOLEN I MOLDE",
+   "bevilgning": 359897156
+  },
+  {
+   "orgnr": "974761106",
+   "navn": "NORGES MUSIKKHØGSKOLE",
+   "bevilgning": 339718000
+  },
+  {
+   "orgnr": "971526033",
+   "navn": "NORGES IDRETTSHØGSKOLE",
+   "bevilgning": 305339994
+  },
+  {
+   "orgnr": "971526378",
+   "navn": "ARKITEKTUR- OG DESIGNHØGSKOLEN I OSLO",
+   "bevilgning": 270566000
+  },
+  {
+   "orgnr": "919477822",
+   "navn": "SIKT - KUNNSKAPSSEKTORENS TJENESTELEVERANDØR",
+   "bevilgning": 195386895
+  },
+  {
+   "orgnr": "985042667",
+   "navn": "NASJONALT ORGAN FOR KVALITET I UTDANNINGEN NOKUT",
+   "bevilgning": 138500097
+  },
+  {
+   "orgnr": "971519363",
+   "navn": "SÁMI ALLASKUVLA SAMISK HØGSKOLE",
+   "bevilgning": 132262804
+  },
+  {
+   "orgnr": "970955992",
+   "navn": "NORSK UTENRIKSPOLITISK INSTITUTT",
+   "bevilgning": 27740378
+  },
+  {
+   "orgnr": "999148603",
+   "navn": "DE NASJONALE FORSKNINGSETISKE KOMITEENE",
+   "bevilgning": 24089863
+  }
+ ]
+}
