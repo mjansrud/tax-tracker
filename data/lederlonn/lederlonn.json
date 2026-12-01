@@ -3,8 +3,8 @@
  "generert": "2026-12-01",
  "valuta": "NOK (hele kroner; kilder i 1000 kr er multiplisert opp)",
  "antall": {
-  "registreringer": 79,
-  "organisasjoner": 30
+  "registreringer": 98,
+  "organisasjoner": 37
  },
  "kilder": [
   {
@@ -197,6 +197,70 @@
    "utgiver": "Norfund",
    "tittel": "Årsrapport 2025, note om godtgjørelse til ledergruppen",
    "url": "https://www.norfund.no/wp-content/uploads/2026/06/Norfund-arsrapport-2025.pdf",
+   "type": "primær",
+   "enhet": "kr"
+  },
+  {
+   "id": "entur-ar-2025",
+   "utgiver": "Entur AS",
+   "tittel": "Årsrapport 2025 (kopi i Sikts Forvaltningsdatabase)",
+   "url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_57597.pdf",
+   "type": "primær",
+   "enhet": "kr"
+  },
+  {
+   "id": "avinor-ar-2025",
+   "utgiver": "Avinor AS",
+   "tittel": "Årsrapport 2025 (kopi i Sikts Forvaltningsdatabase)",
+   "url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_8009.pdf",
+   "type": "primær",
+   "enhet": "kr"
+  },
+  {
+   "id": "statskog-ar-2025",
+   "utgiver": "Statskog SF",
+   "tittel": "Årsrapport 2025 (kopi i Sikts Forvaltningsdatabase)",
+   "url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_19801.pdf",
+   "type": "primær",
+   "enhet": "1000 kr"
+  },
+  {
+   "id": "banenor-ar-2025",
+   "utgiver": "Bane NOR SF",
+   "tittel": "Årsrapport 2025, lønnsrapport tabell 1–2 (kopi i Sikts Forvaltningsdatabase)",
+   "url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_57487.pdf",
+   "type": "primær",
+   "enhet": "kr"
+  },
+  {
+   "id": "norsktipping-ar-2025",
+   "utgiver": "Norsk Tipping AS",
+   "tittel": "Årsrapport 2025 (kopi i Sikts Forvaltningsdatabase)",
+   "url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_7624.pdf",
+   "type": "primær",
+   "enhet": "1000 kr"
+  },
+  {
+   "id": "enova-ar-2024",
+   "utgiver": "Enova SF",
+   "tittel": "Årsrapport 2024 (kopi i Sikts Forvaltningsdatabase)",
+   "url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2024_31600.pdf",
+   "type": "primær",
+   "enhet": "kr"
+  },
+  {
+   "id": "vy-ar-2024",
+   "utgiver": "Vygruppen AS",
+   "tittel": "Års- og bærekraftsrapport 2024, note 31 (kopi i Sikts Forvaltningsdatabase)",
+   "url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2024_8809.pdf",
+   "type": "primær",
+   "enhet": "1000 kr"
+  },
+  {
+   "id": "spacenorway-ar-2025",
+   "utgiver": "Space Norway AS",
+   "tittel": "Årsrapport 2025, note 6 (kopi i Sikts Forvaltningsdatabase)",
+   "url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_28807.pdf",
    "type": "primær",
    "enhet": "kr"
   }
@@ -3045,6 +3109,690 @@
     "kjort": "2026-12-01"
    },
    "merknad": "Andre ytelser = forsikring og naturalytelser. 2024: lønn 3 299 051 / total 3 561 425."
+  },
+  {
+   "id": "entur-2025-ad",
+   "sektor": "statlig_selskap",
+   "organisasjon": "Entur AS",
+   "orgnr": "917422575",
+   "eier": "Staten v/Samferdselsdepartementet",
+   "rolle": "Administrerende direktør",
+   "rolle_niva": "toppleder",
+   "navn": "Christel Borge",
+   "aar": 2025,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 3125872,
+    "variabel_lonn": 0,
+    "pensjon": null,
+    "andre_ytelser": 6368,
+    "total_godtgjorelse": 3132240,
+    "total_type": "oppgitt",
+    "fast_pluss_variabel": 3125872
+   },
+   "org_storrelse": {
+    "antall_ansatte": 449,
+    "driftsinntekter": 840055398,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "entur-ar-2025",
+   "kilde_url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_57597.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Andre ytelser = naturalytelser. Pensjon ikke oppgitt i tabellen."
+  },
+  {
+   "id": "avinor-2025-ks",
+   "sektor": "statlig_selskap",
+   "organisasjon": "Avinor AS",
+   "orgnr": "985198292",
+   "eier": "Staten v/Samferdselsdepartementet",
+   "rolle": "Konsernsjef",
+   "rolle_niva": "toppleder",
+   "navn": "Abraham Foss",
+   "aar": 2025,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 3440885,
+    "variabel_lonn": 0,
+    "pensjon": 162460,
+    "andre_ytelser": 671498,
+    "total_godtgjorelse": 4274843,
+    "total_type": "oppgitt",
+    "fast_pluss_variabel": 3440885
+   },
+   "org_storrelse": {
+    "antall_ansatte": 2623,
+    "driftsinntekter": 13912399104,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "avinor-ar-2025",
+   "kilde_url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_8009.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Note Ytelser til ledende ansatte og styret 2025. Andre ytelser = annen godtgjørelse. Ingen bonusordning."
+  },
+  {
+   "id": "statskog-2025-ad",
+   "sektor": "statlig_selskap",
+   "organisasjon": "Statskog SF",
+   "orgnr": "966056258",
+   "eier": "Staten v/Landbruks- og matdepartementet",
+   "rolle": "Administrerende direktør",
+   "rolle_niva": "toppleder",
+   "navn": "Gunnar Lien",
+   "aar": 2025,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 2187000,
+    "variabel_lonn": 0,
+    "pensjon": 180000,
+    "andre_ytelser": 20000,
+    "total_godtgjorelse": 2387000,
+    "total_type": "oppgitt",
+    "fast_pluss_variabel": 2187000
+   },
+   "org_storrelse": {
+    "antall_ansatte": 133,
+    "driftsinntekter": 618755000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "statskog-ar-2025",
+   "kilde_url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_19801.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Kilde i 1000 kr. Andre ytelser = naturalytelser."
+  },
+  {
+   "id": "statskog-2024-ad",
+   "sektor": "statlig_selskap",
+   "organisasjon": "Statskog SF",
+   "orgnr": "966056258",
+   "eier": "Staten v/Landbruks- og matdepartementet",
+   "rolle": "Administrerende direktør",
+   "rolle_niva": "toppleder",
+   "navn": "Gunnar Lien",
+   "aar": 2024,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 2100000,
+    "variabel_lonn": 0,
+    "pensjon": 169000,
+    "andre_ytelser": 23000,
+    "total_godtgjorelse": 2292000,
+    "total_type": "oppgitt",
+    "fast_pluss_variabel": 2100000
+   },
+   "org_storrelse": {
+    "antall_ansatte": 133,
+    "driftsinntekter": 618755000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "statskog-ar-2025",
+   "kilde_url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_19801.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Kilde i 1000 kr. Sammenligningstall i årsrapport 2025."
+  },
+  {
+   "id": "banenor-2025-ks1",
+   "sektor": "statlig_selskap",
+   "organisasjon": "Bane NOR SF",
+   "orgnr": "917082308",
+   "eier": "Staten v/Samferdselsdepartementet",
+   "rolle": "Konsernsjef",
+   "rolle_niva": "toppleder",
+   "navn": "Thor Gjermund Eriksen",
+   "aar": 2025,
+   "periode_merknad": "01.01-26.02",
+   "helaar": false,
+   "belop_kr": {
+    "fast_lonn": 2413333,
+    "variabel_lonn": 0,
+    "pensjon": 33181,
+    "andre_ytelser": 4603,
+    "total_godtgjorelse": 2451117,
+    "total_type": "oppgitt",
+    "fast_pluss_variabel": 2413333
+   },
+   "org_storrelse": {
+    "antall_ansatte": 5640,
+    "driftsinntekter": 20692000000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "banenor-ar-2025",
+   "kilde_url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_57487.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Lønnsrapport tabell 1. Andre ytelser = naturalytelser. Ingen variabel godtgjørelse i Bane NOR."
+  },
+  {
+   "id": "banenor-2025-ks2",
+   "sektor": "statlig_selskap",
+   "organisasjon": "Bane NOR SF",
+   "orgnr": "917082308",
+   "eier": "Staten v/Samferdselsdepartementet",
+   "rolle": "Konsernsjef",
+   "rolle_niva": "toppleder",
+   "navn": "Agnete Johnsgaard-Lewis",
+   "aar": 2025,
+   "periode_merknad": "01.09-31.12",
+   "helaar": false,
+   "belop_kr": {
+    "fast_lonn": 1400000,
+    "variabel_lonn": 0,
+    "pensjon": 74853,
+    "andre_ytelser": 837,
+    "total_godtgjorelse": 1475690,
+    "total_type": "oppgitt",
+    "fast_pluss_variabel": 1400000
+   },
+   "org_storrelse": {
+    "antall_ansatte": 5640,
+    "driftsinntekter": 20692000000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "banenor-ar-2025",
+   "kilde_url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_57487.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Lønnsrapport tabell 1. Tiltrådte 1.9.2025."
+  },
+  {
+   "id": "banenor-2024-ks",
+   "sektor": "statlig_selskap",
+   "organisasjon": "Bane NOR SF",
+   "orgnr": "917082308",
+   "eier": "Staten v/Samferdselsdepartementet",
+   "rolle": "Konsernsjef",
+   "rolle_niva": "toppleder",
+   "navn": "Thor Gjermund Eriksen",
+   "aar": 2024,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 3577500,
+    "variabel_lonn": 0,
+    "pensjon": 208379,
+    "andre_ytelser": 6372,
+    "total_godtgjorelse": 3792251,
+    "total_type": "oppgitt",
+    "fast_pluss_variabel": 3577500
+   },
+   "org_storrelse": {
+    "antall_ansatte": 5640,
+    "driftsinntekter": 20692000000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "banenor-ar-2025",
+   "kilde_url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_57487.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Lønnsrapport tabell 2 (2024) i årsrapport 2025."
+  },
+  {
+   "id": "banenor-2025-okonomi",
+   "sektor": "statlig_selskap",
+   "organisasjon": "Bane NOR SF",
+   "orgnr": "917082308",
+   "eier": "Staten v/Samferdselsdepartementet",
+   "rolle": "Konserndirektør Økonomi og finans",
+   "rolle_niva": "ledergruppe",
+   "navn": "Anders Riiber",
+   "aar": 2025,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 2371249,
+    "variabel_lonn": 0,
+    "pensjon": 210870,
+    "andre_ytelser": 6909,
+    "total_godtgjorelse": 2589028,
+    "total_type": "oppgitt",
+    "fast_pluss_variabel": 2371249
+   },
+   "org_storrelse": {
+    "antall_ansatte": 5640,
+    "driftsinntekter": 20692000000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "banenor-ar-2025",
+   "kilde_url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_57487.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Lønnsrapport tabell 1."
+  },
+  {
+   "id": "banenor-2025-utbygging",
+   "sektor": "statlig_selskap",
+   "organisasjon": "Bane NOR SF",
+   "orgnr": "917082308",
+   "eier": "Staten v/Samferdselsdepartementet",
+   "rolle": "Konserndirektør Utbygging",
+   "rolle_niva": "ledergruppe",
+   "navn": "Bettina Sandvin",
+   "aar": 2025,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 2866786,
+    "variabel_lonn": 0,
+    "pensjon": 224447,
+    "andre_ytelser": 6905,
+    "total_godtgjorelse": 3098138,
+    "total_type": "oppgitt",
+    "fast_pluss_variabel": 2866786
+   },
+   "org_storrelse": {
+    "antall_ansatte": 5640,
+    "driftsinntekter": 20692000000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "banenor-ar-2025",
+   "kilde_url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_57487.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Lønnsrapport tabell 1."
+  },
+  {
+   "id": "banenor-2025-strategi",
+   "sektor": "statlig_selskap",
+   "organisasjon": "Bane NOR SF",
+   "orgnr": "917082308",
+   "eier": "Staten v/Samferdselsdepartementet",
+   "rolle": "Konserndirektør Strategi og bærekraft",
+   "rolle_niva": "ledergruppe",
+   "navn": "Vibeke Røise Warholm",
+   "aar": 2025,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 2371249,
+    "variabel_lonn": 0,
+    "pensjon": 210483,
+    "andre_ytelser": 6905,
+    "total_godtgjorelse": 2588637,
+    "total_type": "oppgitt",
+    "fast_pluss_variabel": 2371249
+   },
+   "org_storrelse": {
+    "antall_ansatte": 5640,
+    "driftsinntekter": 20692000000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "banenor-ar-2025",
+   "kilde_url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_57487.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Lønnsrapport tabell 1."
+  },
+  {
+   "id": "banenor-2025-sikkerhet",
+   "sektor": "statlig_selskap",
+   "organisasjon": "Bane NOR SF",
+   "orgnr": "917082308",
+   "eier": "Staten v/Samferdselsdepartementet",
+   "rolle": "Konserndirektør Etterlevelse og sikkerhet",
+   "rolle_niva": "ledergruppe",
+   "navn": "Gunhild Synnestvedt",
+   "aar": 2025,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 2268174,
+    "variabel_lonn": 0,
+    "pensjon": 225238,
+    "andre_ytelser": 6905,
+    "total_godtgjorelse": 2500317,
+    "total_type": "oppgitt",
+    "fast_pluss_variabel": 2268174
+   },
+   "org_storrelse": {
+    "antall_ansatte": 5640,
+    "driftsinntekter": 20692000000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "banenor-ar-2025",
+   "kilde_url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_57487.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Lønnsrapport tabell 1."
+  },
+  {
+   "id": "banenor-2025-trafikk",
+   "sektor": "statlig_selskap",
+   "organisasjon": "Bane NOR SF",
+   "orgnr": "917082308",
+   "eier": "Staten v/Samferdselsdepartementet",
+   "rolle": "Konserndirektør Trafikk",
+   "rolle_niva": "ledergruppe",
+   "navn": "Tonje Frislid Wikstrøm",
+   "aar": 2025,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 2577475,
+    "variabel_lonn": 0,
+    "pensjon": 216277,
+    "andre_ytelser": 6905,
+    "total_godtgjorelse": 2800657,
+    "total_type": "oppgitt",
+    "fast_pluss_variabel": 2577475
+   },
+   "org_storrelse": {
+    "antall_ansatte": 5640,
+    "driftsinntekter": 20692000000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "banenor-ar-2025",
+   "kilde_url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_57487.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Lønnsrapport tabell 1."
+  },
+  {
+   "id": "banenor-2025-drift",
+   "sektor": "statlig_selskap",
+   "organisasjon": "Bane NOR SF",
+   "orgnr": "917082308",
+   "eier": "Staten v/Samferdselsdepartementet",
+   "rolle": "Konserndirektør Drift og vedlikehold",
+   "rolle_niva": "ledergruppe",
+   "navn": "Henning Bråtebæk",
+   "aar": 2025,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 3029060,
+    "variabel_lonn": 0,
+    "pensjon": 216216,
+    "andre_ytelser": 6905,
+    "total_godtgjorelse": 3252181,
+    "total_type": "oppgitt",
+    "fast_pluss_variabel": 3029060
+   },
+   "org_storrelse": {
+    "antall_ansatte": 5640,
+    "driftsinntekter": 20692000000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "banenor-ar-2025",
+   "kilde_url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_57487.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Lønnsrapport tabell 1."
+  },
+  {
+   "id": "norsktipping-2025-ad1",
+   "sektor": "statlig_selskap",
+   "organisasjon": "Norsk Tipping AS",
+   "orgnr": "925836613",
+   "eier": "Staten v/Kultur- og likestillingsdepartementet",
+   "rolle": "Administrerende direktør",
+   "rolle_niva": "toppleder",
+   "navn": "Tonje Sagstuen",
+   "aar": 2025,
+   "periode_merknad": "til 28.6",
+   "helaar": false,
+   "belop_kr": {
+    "fast_lonn": 3396000,
+    "variabel_lonn": 0,
+    "pensjon": 525000,
+    "andre_ytelser": 34000,
+    "total_godtgjorelse": 3955000,
+    "total_type": "oppgitt",
+    "fast_pluss_variabel": 3396000
+   },
+   "org_storrelse": {
+    "antall_ansatte": 463,
+    "driftsinntekter": 57581000000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "norsktipping-ar-2025",
+   "kilde_url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_7624.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Kilde i 1000 kr. Andre ytelser = andre godtgjørelser. Ingen bonusordninger."
+  },
+  {
+   "id": "norsktipping-2025-ad2",
+   "sektor": "statlig_selskap",
+   "organisasjon": "Norsk Tipping AS",
+   "orgnr": "925836613",
+   "eier": "Staten v/Kultur- og likestillingsdepartementet",
+   "rolle": "Direktør strategi / konst. adm. dir. fra 28.6",
+   "rolle_niva": "toppleder",
+   "navn": "Vegar Strand",
+   "aar": 2025,
+   "periode_merknad": "konst. fra 28.6",
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 2286000,
+    "variabel_lonn": 0,
+    "pensjon": 352000,
+    "andre_ytelser": 45000,
+    "total_godtgjorelse": 2683000,
+    "total_type": "oppgitt",
+    "fast_pluss_variabel": 2286000
+   },
+   "org_storrelse": {
+    "antall_ansatte": 463,
+    "driftsinntekter": 57581000000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "norsktipping-ar-2025",
+   "kilde_url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_7624.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Kilde i 1000 kr. Helårsbeløp for begge roller samlet."
+  },
+  {
+   "id": "norsktipping-2025-okonomi",
+   "sektor": "statlig_selskap",
+   "organisasjon": "Norsk Tipping AS",
+   "orgnr": "925836613",
+   "eier": "Staten v/Kultur- og likestillingsdepartementet",
+   "rolle": "Direktør økonomi og virksomhetsstyring",
+   "rolle_niva": "ledergruppe",
+   "navn": "Stein Willy Andreassen",
+   "aar": 2025,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 2518000,
+    "variabel_lonn": 0,
+    "pensjon": 590000,
+    "andre_ytelser": 25000,
+    "total_godtgjorelse": 3133000,
+    "total_type": "oppgitt",
+    "fast_pluss_variabel": 2518000
+   },
+   "org_storrelse": {
+    "antall_ansatte": 463,
+    "driftsinntekter": 57581000000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "norsktipping-ar-2025",
+   "kilde_url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_7624.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Kilde i 1000 kr."
+  },
+  {
+   "id": "enova-2024-ad",
+   "sektor": "statlig_selskap",
+   "organisasjon": "Enova SF",
+   "orgnr": "983609155",
+   "eier": "Staten v/Klima- og miljødepartementet",
+   "rolle": "Administrerende direktør",
+   "rolle_niva": "toppleder",
+   "navn": "Nils Kristian Nakstad",
+   "aar": 2024,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 2588591,
+    "variabel_lonn": 0,
+    "pensjon": 422830,
+    "andre_ytelser": 18485,
+    "total_godtgjorelse": 3029906,
+    "total_type": "oppgitt",
+    "fast_pluss_variabel": 2588591
+   },
+   "org_storrelse": {
+    "antall_ansatte": 142,
+    "driftsinntekter": 243607628,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "enova-ar-2024",
+   "kilde_url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2024_31600.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Andre ytelser = annen godtgjørelse."
+  },
+  {
+   "id": "vy-2024-ks",
+   "sektor": "statlig_selskap",
+   "organisasjon": "Vygruppen AS",
+   "orgnr": "984661177",
+   "eier": "Staten v/Samferdselsdepartementet",
+   "rolle": "Konsernsjef",
+   "rolle_niva": "toppleder",
+   "navn": "Gro Bakstad",
+   "aar": 2024,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 4216000,
+    "variabel_lonn": 0,
+    "pensjon": 140000,
+    "andre_ytelser": 618000,
+    "total_godtgjorelse": 4974000,
+    "total_type": "beregnet",
+    "fast_pluss_variabel": 4216000
+   },
+   "org_storrelse": {
+    "antall_ansatte": 2491,
+    "driftsinntekter": 20827000000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "vy-ar-2024",
+   "kilde_url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2024_8809.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Kilde i 1000 kr (note 31). Fast lønn = utbetalt lønn (fastlønn 4 141). Kildens sum betalte ytelser uten pensjon: 4 834."
+  },
+  {
+   "id": "spacenorway-2025-ad",
+   "sektor": "statlig_selskap",
+   "organisasjon": "Space Norway AS",
+   "orgnr": "975963233",
+   "eier": "Staten v/Nærings- og fiskeridepartementet",
+   "rolle": "Administrerende direktør",
+   "rolle_niva": "toppleder",
+   "navn": "Morten Tengs",
+   "aar": 2025,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 3014000,
+    "variabel_lonn": 0,
+    "pensjon": 627000,
+    "andre_ytelser": 1158000,
+    "total_godtgjorelse": 4799000,
+    "total_type": "beregnet",
+    "fast_pluss_variabel": 3014000
+   },
+   "org_storrelse": {
+    "antall_ansatte": 61,
+    "driftsinntekter": 1356584004,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "spacenorway-ar-2025",
+   "kilde_url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_28807.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Note 6 oppgir kun stilling; navnet er fra styrets signatur i samme rapport. Pensjon = innbetalt pensjonsordning."
   }
  ],
  "aggregater": [
