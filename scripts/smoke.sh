@@ -3,8 +3,8 @@
 set -euo pipefail
 PORT=4399
 CHROME=$(command -v google-chrome || command -v chromium || command -v chromium-browser)
-(cd dist && python3 -m http.server $PORT >/dev/null 2>&1) & SERVER=$!
-trap 'kill $SERVER' EXIT
+python3 -m http.server $PORT --directory dist >/dev/null 2>&1 & SERVER=$!
+trap "kill $SERVER 2>/dev/null || true" EXIT
 sleep 1
 for r in "" "#n-omrade-folketrygden" "#n-post-320-55" "#n-post-1150-74" "#n-kap-1320" "#o-948061937"; do
   html=$("$CHROME" --headless=new --no-sandbox --disable-gpu --virtual-time-budget=8000 --dump-dom "http://localhost:$PORT/$r" 2>/dev/null)
