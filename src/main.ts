@@ -622,6 +622,7 @@ function setupDekning() {
     ['personer', 'Til personer gjennom trygd og stønader, med antall mottakere og snitt', '#4583b8'],
     ['drift', 'Statens egen drift, med lønn, konsulenter og kjøp per virksomhet', '#8fb8da'],
     ['gruppe', 'Til en samlet gruppe, for eksempel enkeltpersoner med stipend eller långivere til staten', '#9aa9ba'],
+    ['lan', 'Lån og avdrag på statsgjelden (post 90–99), som staten får tilbake eller låner nytt til', '#d5dde6'],
     ['ikkeFordelt', 'Ikke fulgt til mottaker ennå', '#ff7a1a'],
   ];
   const tot = C.reduce((s, [k]) => s + (D[k] ?? 0), 0);
