@@ -164,14 +164,14 @@ export function buildStories(c: Ctx): Story[] {
     if (S?.givere?.length) {
       const tot = S.givere.reduce((a: number, g: any) => a + g.sum, 0);
       const skatt = S.givere.filter((g: any) => /skatteetaten/i.test(g.navn)).reduce((a: number, g: any) => a + g.sum, 0);
-      const m = new Map<string, { navn: string; sum: number }>();
-      for (const g of S.givere) for (const r of g.mottakere ?? []) { const x = m.get(r.orgnr) ?? { navn: r.navn, sum: 0 }; x.sum += r.sum; m.set(r.orgnr, x); }
+      const m = new Map<string, { navn: string; sum: number; orgnr: string }>();
+      for (const g of S.givere) for (const r of g.mottakere ?? []) { const x = m.get(r.orgnr) ?? { navn: r.navn, sum: 0, orgnr: r.orgnr }; x.sum += r.sum; m.set(r.orgnr, x); }
       const top = [...m.values()].sort((a, b) => b.sum - a.sum).slice(0, 3);
       const cap = (t: string) => t.toLowerCase().replace(/(^|\s|-)(\p{L})/gu, (_, a, b) => a + b.toUpperCase()).replace(/\b(As|Asa|Sf|Nuf|Bmw|Ks|Da|Ab)\b/g, (x) => x.toUpperCase());
       if (tot > 1e9) out.push({
         id: 'bedriftsstotte', tag: 'Støtte til bedrifter', big: `${mrd(tot / 1e9)} mrd kr`,
         title: `i statsstøtte til bedrifter ble registrert i ${S.aar}`,
-        scale: `${skatt ? `${pct(skatt / tot)} er skattefordeler og avgiftsfritak. ` : ''}Mest fikk ${top.map((t) => `${esc(cap(t.navn))} (${fmtKr(t.sum)})`).join(', ')}. Til sammen ${S.tildelinger.toLocaleString('nb-NO')} tildelinger.`,
+        scale: `${skatt ? `${pct(skatt / tot)} er skattefordeler og avgiftsfritak. ` : ''}Mest fikk ${top.map((t) => `<a href="#o-${esc(t.orgnr)}">${esc(cap(t.navn))}</a> (${fmtKr(t.sum)})`).join(', ')}. Til sammen ${S.tildelinger.toLocaleString('nb-NO')} tildelinger.`,
         why: 'Mye av støtten er vedtatt politikk, som avgiftsfritak for elbiler og støtte til ny klimateknologi. Beløpet er det som er tildelt, ikke nødvendigvis utbetalt samme år.',
         calc: `Summen av alle tildelinger med tildelingsdato i ${S.aar} i Støtteregisteret, fra ${S.givere.length} givere: ${fmtKr(tot)}.${skatt ? `<br>Herav Skatteetaten: ${fmtKr(skatt)}.` : ''}<br>Mottakere er summert per organisasjonsnummer på tvers av givere.`,
         kilder: [G.kilder[S.kilde]].filter(Boolean) as Kilde[], href: '#stotte', goText: 'Se hvem som fikk støtte',

@@ -13,6 +13,7 @@ export interface GNode {
   id: string;
   type: NodeType;
   navn: string;
+  orgnr?: string;
   kort?: string;
   /** Beløp i kroner for budsjettåret. Avledes av flyten om det mangler. */
   belop?: number;
@@ -97,6 +98,6 @@ export interface Virksomhet { orgnr: string; navn: string; node: string | null;
   aar: Record<string, { drift: number; lonn: number; konsulenter: number; ikt: number; vikarer: number }> }
 
 export interface StotteGiver { orgnr: string; navn: string; sum: number; antall: number; antallMottakere: number; instrument: Record<string, number>;
-  mottakere: { orgnr: string; navn: string; sum: number; antall: number; formaal: string | null }[]; resten: { antall: number; sum: number };
-  node: string | null; merknad: string | null; skatt: boolean }
+  mottakere: { orgnr: string; navn: string; sum: number; antall: number; formaal: string | null; person?: boolean; fylke?: string }[]; resten: { antall: number; sum: number };
+  node: string | null; merknad: string | null; skatt: boolean; kilde?: string; aar?: number }
 export interface Stotte { aar: number; kilde: string; tildelinger: number; givere: StotteGiver[] }

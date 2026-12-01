@@ -314,5 +314,89 @@
  "norfund-2025-ad": {
   "status": "funnet_i_kilde",
   "kjort": "2026-12-01"
+ },
+ "entur-2025-ad": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "avinor-2025-ks": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "statskog-2025-ad": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "statskog-2024-ad": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "banenor-2025-ks1": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "banenor-2025-ks2": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "banenor-2024-ks": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "banenor-2025-okonomi": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "banenor-2025-utbygging": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "banenor-2025-strategi": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "banenor-2025-sikkerhet": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "banenor-2025-trafikk": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "banenor-2025-drift": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "norsktipping-2025-ad1": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "norsktipping-2025-ad2": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "norsktipping-2025-okonomi": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "enova-2024-ad": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "vy-2024-ks": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "spacenorway-2025-ad": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "argentum-2025-ad": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
+ },
+ "storenorske-2025-ad": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01"
  }
 }

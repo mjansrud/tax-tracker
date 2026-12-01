@@ -81,3 +81,23 @@ test('Helseforetakene: hvert RHF fordeles på sine foretak, og summen stemmer', 
   }
   assert.ok(g.noder['hf-993467049']?.helse?.aar);
 });
+
+test('Forskningsrådet: pengene kan følges til navngitte institusjoner, og summen stemmer', () => {
+  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  const sum = (fra: string) => g.flyt.filter((f: any) => f.fra === fra).reduce((s: number, f: any) => s + f.belop, 0);
+  const inn = (til: string) => g.flyt.filter((f: any) => f.til === til).reduce((s: number, f: any) => s + f.belop, 0);
+  assert.equal(sum('mottaker-forskningsradet'), inn('mottaker-forskningsradet'));
+  assert.equal(sum('forsk-uoh-sektor'), inn('forsk-uoh-sektor'));
+  assert.ok(g.noder['forsk-universitetet-i-oslo'], 'UiO mangler');
+});
+
+test('Kulturrådet: Norsk kulturfond følges til navngitte mottakere med faktiske vedtak', () => {
+  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  const ut = g.flyt.filter((f: any) => f.fra === 'post-320-55');
+  const inn = g.flyt.filter((f: any) => f.til === 'post-320-55').reduce((s: number, f: any) => s + f.belop, 0);
+  assert.equal(ut.reduce((s: number, f: any) => s + f.belop, 0), inn);
+  assert.ok(ut.every((f: any) => f.kilde === 'kultur'));
+  assert.ok(ut.filter((f: any) => g.noder[f.til].orgnr).length >= 20, 'for få navngitte organisasjoner');
+  assert.ok(g.noder['kultur-post-320-55'] === undefined);
+  assert.ok(g.stotte.givere.some((x: any) => x.kilde === 'kultur' && x.node === 'post-320-55'));
+});

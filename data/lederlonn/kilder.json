@@ -191,5 +191,85 @@
     "url": "https://www.norfund.no/wp-content/uploads/2026/06/Norfund-arsrapport-2025.pdf",
     "type": "primær",
     "enhet": "kr"
+  },
+  {
+    "id": "entur-ar-2025",
+    "utgiver": "Entur AS",
+    "tittel": "Årsrapport 2025 (kopi i Sikts Forvaltningsdatabase)",
+    "url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_57597.pdf",
+    "type": "primær",
+    "enhet": "kr"
+  },
+  {
+    "id": "avinor-ar-2025",
+    "utgiver": "Avinor AS",
+    "tittel": "Årsrapport 2025 (kopi i Sikts Forvaltningsdatabase)",
+    "url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_8009.pdf",
+    "type": "primær",
+    "enhet": "kr"
+  },
+  {
+    "id": "statskog-ar-2025",
+    "utgiver": "Statskog SF",
+    "tittel": "Årsrapport 2025 (kopi i Sikts Forvaltningsdatabase)",
+    "url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_19801.pdf",
+    "type": "primær",
+    "enhet": "1000 kr"
+  },
+  {
+    "id": "banenor-ar-2025",
+    "utgiver": "Bane NOR SF",
+    "tittel": "Årsrapport 2025, lønnsrapport tabell 1–2 (kopi i Sikts Forvaltningsdatabase)",
+    "url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_57487.pdf",
+    "type": "primær",
+    "enhet": "kr"
+  },
+  {
+    "id": "norsktipping-ar-2025",
+    "utgiver": "Norsk Tipping AS",
+    "tittel": "Årsrapport 2025 (kopi i Sikts Forvaltningsdatabase)",
+    "url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_7624.pdf",
+    "type": "primær",
+    "enhet": "1000 kr"
+  },
+  {
+    "id": "enova-ar-2024",
+    "utgiver": "Enova SF",
+    "tittel": "Årsrapport 2024 (kopi i Sikts Forvaltningsdatabase)",
+    "url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2024_31600.pdf",
+    "type": "primær",
+    "enhet": "kr"
+  },
+  {
+    "id": "vy-ar-2024",
+    "utgiver": "Vygruppen AS",
+    "tittel": "Års- og bærekraftsrapport 2024, note 31 (kopi i Sikts Forvaltningsdatabase)",
+    "url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2024_8809.pdf",
+    "type": "primær",
+    "enhet": "1000 kr"
+  },
+  {
+    "id": "spacenorway-ar-2025",
+    "utgiver": "Space Norway AS",
+    "tittel": "Årsrapport 2025, note 6 (kopi i Sikts Forvaltningsdatabase)",
+    "url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_28807.pdf",
+    "type": "primær",
+    "enhet": "kr"
+  },
+  {
+    "id": "argentum-ar-2025",
+    "utgiver": "Argentum Fondsinvesteringer AS",
+    "tittel": "Årsrapport 2025 (kopi i Sikts Forvaltningsdatabase)",
+    "url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_28803.pdf",
+    "type": "primær",
+    "enhet": "1000 kr"
+  },
+  {
+    "id": "storenorske-ar-2025",
+    "utgiver": "Store Norske Spitsbergen Kulkompani AS",
+    "tittel": "Årsrapport 2025 (kopi i Sikts Forvaltningsdatabase)",
+    "url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_52912.pdf",
+    "type": "primær",
+    "enhet": "kr"
   }
 ]
