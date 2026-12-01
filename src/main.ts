@@ -865,6 +865,22 @@ function drawWhatIf(d: HTMLElement) {
 document.addEventListener('input', (e) => { const d = (e.target as Element).closest('.whatif') as HTMLElement | null; if (d) drawWhatIf(d); });
 document.addEventListener('toggle', (e) => { const d = e.target as HTMLElement; if (d.classList?.contains('whatif')) drawWhatIf(d); }, true);
 
+// ---------- Innholdsmeny ----------
+/** Markerer seksjonen du er i, og skjuler lenker til seksjoner som er skjult. */
+function setupToc() {
+  const links = [...document.querySelectorAll<HTMLAnchorElement>('.toc a')];
+  const sync = () => links.forEach((a) => { const t = document.getElementById(a.hash.slice(1)); a.parentElement!.hidden = !t || t.hidden; });
+  sync(); setTimeout(sync, 1500);
+  const io = new IntersectionObserver((es) => {
+    for (const e of es) if (e.isIntersecting) {
+      links.forEach((a) => a.toggleAttribute('aria-current', a.hash === '#' + e.target.id));
+      const cur = links.find((a) => a.hash === '#' + e.target.id);
+      cur?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    }
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  links.forEach((a) => { const t = document.getElementById(a.hash.slice(1)); if (t) io.observe(t); });
+}
+
 // ---------- Visste du at ----------
 function setupStories() {
   const st = buildStories({ G, byId, value, label });
@@ -884,7 +900,7 @@ function setupProjects() {
   $('ptab').innerHTML = `<thead><tr><th>Prosjekt</th><th class="num">Endring i kroner</th><th class="num">Prisjustert (KPI)</th><th class="num">Første ramme</th><th class="num">Siste ramme</th><th class="num">Signaler</th></tr></thead><tbody>${gr.map((g) => `<tr>
     <td><button class="lnk" data-go="${esc(g.id)}">${esc(g.navn)}</button></td>
     <td class="num"><b>+${pct(g.last.belop_mrd / g.first.belop_mrd - 1)}</b><div class="sure">+${nf(g.last.belop_mrd - g.first.belop_mrd)} mrd</div></td>
-    <td class="num">${g.firstReal ? `${g.lastNominal ? 'under ' : 'ca. '}+${pct(g.last.belop_mrd / g.firstReal - 1)}<div class="sure">første ramme = ${nf(g.firstReal)} mrd i ${g.realTo}-kr</div>` : '–'}</td>
+    <td class="num">${g.firstReal ? `${((r) => Math.abs(r) < 0.005 ? 'ca. 0 %' : `${g.lastNominal ? 'under ' : 'ca. '}${r > 0 ? '+' : '−'}${pct(Math.abs(r))}`)(g.last.belop_mrd / g.firstReal - 1)}<div class="sure">første ramme = ${nf(g.firstReal)} mrd i ${g.realTo}-kr</div>` : '–'}</td>
     <td class="num">${nf(g.first.belop_mrd)} mrd<div class="sure">${esc(String(g.first.dato).replace(/\s*\(.*\)/, ''))}, ${esc(g.first.prisniva)}</div></td>
     <td class="num">${nf(g.last.belop_mrd)} mrd<div class="sure">${esc(String(g.last.dato).replace(/\s*\(.*\)/, ''))}, ${esc(g.last.prisniva)}</div></td>
     <td class="num">${nsig(g.id) || '–'}${one(g.id) ? `<div class="sure warn">${one(g.id)} med ett tilbud</div>` : ''}</td></tr>`).join('')}</tbody>`;
@@ -916,6 +932,7 @@ async function main() {
   buildOrgs();
   setupStories();
   setupInnsikt();
+  setupToc();
   setupSearch();
   setupProjects();
   setupShare();
