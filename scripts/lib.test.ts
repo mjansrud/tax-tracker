@@ -59,3 +59,45 @@ test('Rammetilskuddet kan følges helt ned til hver kommune, og summen stemmer',
   assert.equal(ut.reduce((s: number, f: any) => s + f.belop, 0), inn);
   assert.ok(g.noder['kommune-4601']?.kommune?.innbyggere > 0);
 });
+
+test('Støtteregisteret: Enova har navngitte mottakere og summen stemmer', () => {
+  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  const e = g.stotte?.givere.find((x: any) => x.navn === 'ENOVA SF');
+  assert.ok(e, 'Enova mangler');
+  assert.equal(e.node, 'kap-1428');
+  assert.ok(e.mottakere.length > 50);
+  const s = e.mottakere.reduce((a: number, m: any) => a + m.sum, 0) + e.resten.sum;
+  assert.ok(Math.abs(s - e.sum) < 1000, `${s} ≠ ${e.sum}`);
+});
+
+test('Helseforetakene: hvert RHF fordeles på sine foretak, og summen stemmer', () => {
+  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  for (const rhf of ['helse-sor-ost', 'helse-vest', 'helse-midt-norge', 'helse-nord']) {
+    const id = 'mottaker-' + rhf;
+    const inn = g.flyt.filter((f: any) => f.til === id).reduce((s: number, f: any) => s + f.belop, 0);
+    const ut = g.flyt.filter((f: any) => f.fra === id);
+    assert.ok(ut.length >= 5, `${rhf} har bare ${ut.length} foretak`);
+    assert.equal(ut.reduce((s: number, f: any) => s + f.belop, 0), inn);
+  }
+  assert.ok(g.noder['hf-993467049']?.helse?.aar);
+});
+
+test('Forskningsrådet: pengene kan følges til navngitte institusjoner, og summen stemmer', () => {
+  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  const sum = (fra: string) => g.flyt.filter((f: any) => f.fra === fra).reduce((s: number, f: any) => s + f.belop, 0);
+  const inn = (til: string) => g.flyt.filter((f: any) => f.til === til).reduce((s: number, f: any) => s + f.belop, 0);
+  assert.equal(sum('mottaker-forskningsradet'), inn('mottaker-forskningsradet'));
+  assert.equal(sum('forsk-uoh-sektor'), inn('forsk-uoh-sektor'));
+  assert.ok(g.noder['forsk-universitetet-i-oslo'], 'UiO mangler');
+});
+
+test('Kulturrådet: Norsk kulturfond følges til navngitte mottakere med faktiske vedtak', () => {
+  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  const ut = g.flyt.filter((f: any) => f.fra === 'post-320-55');
+  const inn = g.flyt.filter((f: any) => f.til === 'post-320-55').reduce((s: number, f: any) => s + f.belop, 0);
+  assert.equal(ut.reduce((s: number, f: any) => s + f.belop, 0), inn);
+  assert.ok(ut.every((f: any) => f.kilde === 'kultur'));
+  assert.ok(ut.filter((f: any) => g.noder[f.til].orgnr).length >= 20, 'for få navngitte organisasjoner');
+  assert.ok(g.noder['kultur-post-320-55'] === undefined);
+  assert.ok(g.stotte.givere.some((x: any) => x.kilde === 'kultur' && x.node === 'post-320-55'));
+});

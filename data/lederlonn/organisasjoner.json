@@ -16,6 +16,23 @@
   },
   "hentet": "2026-12-01"
  },
+ "879554802": {
+  "organisasjon": "Norfund",
+  "orgnr": "879554802",
+  "navn_brreg": "NORFUND",
+  "organisasjonsform": "SÆR",
+  "antall_ansatte": 136,
+  "ansatte_registrert": "2026-11-10",
+  "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/879554802",
+  "regnskap": {
+   "periode_til": "2025-12-31",
+   "driftsinntekter": 2252603000,
+   "driftskostnader": 3621079000,
+   "valuta": "NOK",
+   "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/879554802"
+  },
+  "hentet": "2026-12-01"
+ },
  "883658752": {
   "organisasjon": "Helse Nord RHF",
   "orgnr": "883658752",
@@ -101,6 +118,40 @@
   },
   "hentet": "2026-12-01"
  },
+ "917082308": {
+  "organisasjon": "Bane NOR SF",
+  "orgnr": "917082308",
+  "navn_brreg": "BANE NOR SF",
+  "organisasjonsform": "SF",
+  "antall_ansatte": 5640,
+  "ansatte_registrert": "2026-11-10",
+  "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/917082308",
+  "regnskap": {
+   "periode_til": "2025-12-31",
+   "driftsinntekter": 20692000000,
+   "driftskostnader": 20672000000,
+   "valuta": "NOK",
+   "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/917082308"
+  },
+  "hentet": "2026-12-01"
+ },
+ "917422575": {
+  "organisasjon": "Entur AS",
+  "orgnr": "917422575",
+  "navn_brreg": "ENTUR AS",
+  "organisasjonsform": "AS",
+  "antall_ansatte": 449,
+  "ansatte_registrert": "2026-11-10",
+  "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/917422575",
+  "regnskap": {
+   "periode_til": "2025-12-31",
+   "driftsinntekter": 840055398,
+   "driftskostnader": 812743539,
+   "valuta": "NOK",
+   "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/917422575"
+  },
+  "hentet": "2026-12-01"
+ },
  "920312039": {
   "organisasjon": "Nysnø Klimainvesteringer AS",
   "orgnr": "920312039",
@@ -132,6 +183,23 @@
    "driftskostnader": 524153353,
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/921995121"
+  },
+  "hentet": "2026-12-01"
+ },
+ "925836613": {
+  "organisasjon": "Norsk Tipping AS",
+  "orgnr": "925836613",
+  "navn_brreg": "NORSK TIPPING AS",
+  "organisasjonsform": "AS",
+  "antall_ansatte": 463,
+  "ansatte_registrert": "2026-10-10",
+  "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/925836613",
+  "regnskap": {
+   "periode_til": "2025-12-31",
+   "driftsinntekter": 57581000000,
+   "driftskostnader": 50131000000,
+   "valuta": "NOK",
+   "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/925836613"
   },
   "hentet": "2026-12-01"
  },
@@ -183,6 +251,23 @@
    "driftskostnader": 17137000000,
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/962986633"
+  },
+  "hentet": "2026-12-01"
+ },
+ "966056258": {
+  "organisasjon": "Statskog SF",
+  "orgnr": "966056258",
+  "navn_brreg": "STATSKOG SF",
+  "organisasjonsform": "SF",
+  "antall_ansatte": 133,
+  "ansatte_registrert": "2026-10-10",
+  "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/966056258",
+  "regnskap": {
+   "periode_til": "2025-12-31",
+   "driftsinntekter": 618755000,
+   "driftskostnader": 478001000,
+   "valuta": "NOK",
+   "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/966056258"
   },
   "hentet": "2026-12-01"
  },
@@ -254,6 +339,23 @@
   },
   "hentet": "2026-12-01"
  },
+ "983609155": {
+  "organisasjon": "Enova SF",
+  "orgnr": "983609155",
+  "navn_brreg": "ENOVA SF",
+  "organisasjonsform": "SF",
+  "antall_ansatte": 142,
+  "ansatte_registrert": "2026-11-10",
+  "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/983609155",
+  "regnskap": {
+   "periode_til": "2025-12-31",
+   "driftsinntekter": 243607628,
+   "driftskostnader": 237917042,
+   "valuta": "NOK",
+   "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/983609155"
+  },
+  "hentet": "2026-12-01"
+ },
  "983658776": {
   "organisasjon": "Helse Midt-Norge RHF",
   "orgnr": "983658776",
@@ -285,6 +387,23 @@
    "driftskostnader": 125439000,
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/983790739"
+  },
+  "hentet": "2026-12-01"
+ },
+ "983974880": {
+  "organisasjon": "Finnmarkssykehuset HF",
+  "orgnr": "983974880",
+  "navn_brreg": "FINNMARKSSYKEHUSET HF",
+  "organisasjonsform": "SÆR",
+  "antall_ansatte": 2790,
+  "ansatte_registrert": "2026-11-10",
+  "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/983974880",
+  "regnskap": {
+   "periode_til": "2025-12-31",
+   "driftsinntekter": 3470483000,
+   "driftskostnader": 3287361000,
+   "valuta": "NOK",
+   "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/983974880"
   },
   "hentet": "2026-12-01"
  },
@@ -339,6 +458,23 @@
   },
   "hentet": "2026-12-01"
  },
+ "984661177": {
+  "organisasjon": "Vygruppen AS",
+  "orgnr": "984661177",
+  "navn_brreg": "VYGRUPPEN AS",
+  "organisasjonsform": "AS",
+  "antall_ansatte": 2491,
+  "ansatte_registrert": "2026-11-10",
+  "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/984661177",
+  "regnskap": {
+   "periode_til": "2025-12-31",
+   "driftsinntekter": 20827000000,
+   "driftskostnader": 19719000000,
+   "valuta": "NOK",
+   "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/984661177"
+  },
+  "hentet": "2026-12-01"
+ },
  "984661185": {
   "organisasjon": "Posten Bring AS",
   "orgnr": "984661185",
@@ -353,6 +489,23 @@
    "driftskostnader": 24053000000,
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/984661185"
+  },
+  "hentet": "2026-12-01"
+ },
+ "985198292": {
+  "organisasjon": "Avinor AS",
+  "orgnr": "985198292",
+  "navn_brreg": "AVINOR AS",
+  "organisasjonsform": "AS",
+  "antall_ansatte": 2623,
+  "ansatte_registrert": "2026-11-10",
+  "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/985198292",
+  "regnskap": {
+   "periode_til": "2025-12-31",
+   "driftsinntekter": 13912399104,
+   "driftskostnader": 11109118099,
+   "valuta": "NOK",
+   "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/985198292"
   },
   "hentet": "2026-12-01"
  },
