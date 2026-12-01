@@ -1,7 +1,7 @@
 {
  "skjema": "skatteflyt/leverandorer v0.1",
  "generert": "2026-12-01",
- "merknad": "Tildelt kontraktsverdi fra TED-kunngjøringer (over EØS-terskelverdi) siden november 2023, samlet på tvers av innkjøperne i data/kjopere. Felles anskaffelser er telt én gang. sum_delt_nok er verdien av rammeavtaler leverandøren deler med andre, og kan ikke fordeles. Ikke utbetalte beløp.",
+ "merknad": "Tildelt kontraktsverdi fra TED-kunngjøringer (over EØS-terskelverdi) siden november 2023, samlet på tvers av innkjøperne i samme mappe. Felles anskaffelser er telt én gang. sum_delt_nok er verdien av rammeavtaler leverandøren deler med andre, og kan ikke fordeles. Ikke utbetalte beløp.",
  "antall_innkjopere": 50,
  "antall_leverandorer": 2927,
  "sum_alene_nok": 141007466141.49,
@@ -10359,7 +10359,7 @@
  ],
  "kilder": {
   "ted-sok": {
-   "tittel": "TED Search API, via data/kjopere/<id>.json",
+   "tittel": "TED Search API, via <mappe>/<id>.json fra kjopere.py",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
    "hentet": "2026-12-01"

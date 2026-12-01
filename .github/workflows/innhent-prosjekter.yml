@@ -46,6 +46,8 @@ jobs:
         run: |
           python3 -I innhenter/kjopere.py
           python3 -I innhenter/leverandorer.py
+          python3 -I innhenter/kjopere.py --mappe data/kommunale-kjopere
+          python3 -I innhenter/leverandorer.py --mappe data/kommunale-kjopere
       - name: Logg
         if: always()
         run: cat innhenter/siste-kjoring.log || true
@@ -67,3 +69,4 @@ jobs:
           add-paths: |
             data/prosjekter/**
             data/kjopere/**
+            data/kommunale-kjopere/**
