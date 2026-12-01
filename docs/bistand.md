@@ -41,6 +41,23 @@ Bistand regnes etter OECDs regler, så tallene omfatter også bistand over andre
 | Norske og andre frivillige organisasjoner | Gjennomførende partner fra Norad | Organisasjonene rapporterer til Norad, men videre tildelinger til lokale partnere publiseres ikke som åpne data |
 | Myndigheter i mottakerland | | Pengene blir en del av landets budsjett |
 
+## Hvor langt kan pengene følges? (beregnet)
+
+Hver avtale plasseres i én kategori, i denne rekkefølgen (første som passer). Kategoriene summerer til totalen, ellers stopper bygget. Vises på alle oversiktssider og som oppdeling (`g=spor`) og filter (`sp=<id>`).
+
+| Kategori | Regel | 2025 |
+|---|---|---|
+| `norge` Brukt i Norge | Sektor «Flyktninger i giverland» eller bistandsform «Administrasjon» | 5,8 mrd |
+| `fulgt` Neste ledd vises med åpne data | Avtalen er koblet til et OCHA-landfond, eller en IATI-aktivitet oppgir avtalenummeret | 0,6 mrd |
+| `kjerne` Kjernestøtte | Bistandsform kjernestøtte | 11,7 mrd |
+| `fnprosjekt` Mottakeren publiserer, men ikke koblet | Partneren har IATI-aktiviteter med Norge som giver, eller er Norfund | 15,0 mrd |
+| `org` Frivillige organisasjoner | Partnergruppe med «organisasjoner» eller nettverk | 12,3 mrd |
+| `myndighet` Myndigheter i mottakerland | Myndigheter eller offentlig sektor i mottakerland | 1,8 mrd |
+| `multi` Øremerket til FN, banker og fond uten koblede data | Øvrige i gruppen FN og multilaterale | 8,3 mrd |
+| `annet` Norske etater og andre | Resten | 3,3 mrd |
+
+Flyktninghjelpen, Norsk Folkehjelp og Kirkens Nødhjelp publiserer til IATI, men ikke de norskfinansierte prosjektene (sjekket desember 2026), så de havner i `org`.
+
 ## Landsider
 
 `#b/l=<land>` viser i tillegg FNs humanitære landfond for landet (når det finnes) og de største IATI-aktivitetene i landet der Norge er oppført som giver. Norads engelske landnavn kobles til ISO-koder i `koder`-steget (`data/seed/bistand/iso.json`). Lange lister over gjennomførere i IATI kortes ned til de tre første i datafilen.

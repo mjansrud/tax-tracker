@@ -25,7 +25,7 @@ const ORD: Record<string, string> = {
   'Private sector in developing countries': 'Næringsliv i mottakerland', 'Public sector other donor countries': 'Offentlig sektor i andre giverland',
   'Private sector in other donor countries': 'Næringsliv i andre giverland', 'Public-private partnerships': 'Offentlig-private partnerskap', 'Network': 'Nettverk',
   Bilateral: 'Bilateral (via norske avtaler)', 'Earmarked to multilaterals': 'Øremerket gjennom multilaterale', 'Core contributions to multilaterals': 'Kjernestøtte til multilaterale',
-  Administration: 'Administrasjon', 'Triangular co-operation': 'Trekantsamarbeid',
+  Administration: 'Administrasjon', '910 - Administration costs/multilateral': 'Administrasjon', 'Administration costs/multilateral': 'Administrasjon', 'Triangular co-operation': 'Trekantsamarbeid',
   'Sts. Ex-Yugoslavia Unspecified': 'Tidligere Jugoslavia, uspesifisert', 'Eastern Africa, regional': 'Øst-Afrika regional', 'Far East Asia Regional': 'Øst-Asia regional',
   'Caribbean, regional': 'Karibia regional', 'Caribbean & Central America, regional': 'Karibia og Mellom-Amerika regional', Multilateral: 'Multilateral (ikke fordelt på land)',
   'South Asia Regional': 'Sør-Asia regional', Turkey: 'Tyrkia',
@@ -46,7 +46,10 @@ const partner = (navn: string, gruppe: string) => {
   const k = navn.trim();
   if (!k) return -1;
   if (!pIdx.has(k)) pIdx.set(k, partnere.push({ navn: k, gruppe }) - 1);
-  return pIdx.get(k)!;
+  const i = pIdx.get(k)!;
+  // En partner kan først dukke opp som gjennomfører (uten gruppe) og senere som avtalepartner.
+  if (gruppe && !partnere[i].gruppe) partnere[i].gruppe = gruppe;
+  return i;
 };
 const kapitler: Record<string, { navn: string; poster: Record<string, string> }> = {};
 type Avtale = { nr: string; tittel: string; p: number; g: number; kap: number; post: number; kr: number; land: [string, number][]; region: string; omrade: string; sektor: string; type: string; forvalter: string };
@@ -219,8 +222,37 @@ const KILDER: Record<string, { tittel: string; url: string; hentet?: string; typ
 const strenger: string[] = [];
 const sIdx = new Map<string, number>();
 const S = (x: string) => { if (!sIdx.has(x)) sIdx.set(x, strenger.push(x) - 1); return sIdx.get(x)!; };
-const AFELT = ['nr', 'tittel', 'p', 'g', 'kap', 'post', 'kr', 'land', 'region', 'omrade', 'sektor', 'type', 'forvalter'];
-const avtalerKompakt = liste.map((a) => [a.nr, a.tittel, a.p, a.g, a.kap, a.post, a.kr, a.land.map(([l, k]) => [S(l), k]), S(a.region), S(a.omrade), S(a.sektor), S(a.type), S(a.forvalter)]);
+// ---------- Hvor langt kan pengene følges? Én kategori per avtale, første som passer ----------
+const SPOR = [
+  { id: 'norge', tittel: 'Brukt i Norge', forklaring: 'Utgifter til flyktninger i Norge og administrasjon. Pengene forlater ikke Norge, og følges i statsregnskapet.' },
+  { id: 'fulgt', tittel: 'Neste ledd vises med åpne data', forklaring: 'FNs humanitære landfond, der vi ser hvilke organisasjoner som fikk pengene, og FN-prosjekter som oppgir Norads avtalenummer.' },
+  { id: 'kjerne', tittel: 'Kjernestøtte: inn i felles budsjett', forklaring: 'Blandes med andre lands bidrag hos FN, Verdensbanken og fondene. Organisasjonens egne regnskaper viser bruken.' },
+  { id: 'fnprosjekt', tittel: 'Mottakeren publiserer hva den finansierer, men ikke koblet til avtalen', forklaring: 'FN-organisasjoner og Verdensbanken rapporterer prosjekter til IATI, og Norfund publiserer investeringene sine. Men de oppgir ikke hvilke prosjekter akkurat disse pengene gikk til.' },
+  { id: 'org', tittel: 'Frivillige organisasjoner: rapporteres til Norad', forklaring: 'Organisasjonene rapporterer til Norad, men rapportene og videre tildelinger til lokale partnere er ikke åpne data.' },
+  { id: 'myndighet', tittel: 'Myndigheter i mottakerland', forklaring: 'Pengene blir en del av mottakerlandets budsjett og følges i landets egne regnskaper.' },
+  { id: 'multi', tittel: 'Øremerket til FN, banker og fond uten koblede data', forklaring: 'Pengene er øremerket et formål, men vi har ikke koblet organisasjonens egne prosjektdata. Organisasjonen rapporterer til Norad.' },
+  { id: 'annet', tittel: 'Norske etater og andre mottakere', forklaring: 'Norske etater, forskning, næringsliv og offentlig sektor i andre giverland.' },
+];
+const ochaNr = new Set(Object.values(fondTilAvtaler).flat());
+const spor = (a: (typeof liste)[number]) => {
+  const P = partnere[a.p];
+  if (a.sektor === 'Flyktninger i giverland' || a.type === 'Administrasjon') return 0;
+  const base = (kobling[a.nr] ?? a.nr).replace(/-\d+$/, '');
+  if (ochaNr.has(a.nr) || iatiPerAvtale[base]) return 1;
+  if (/Kjernestøtte/.test(a.type)) return 2;
+  if (iatiPerPartner[a.p] || P.navn === 'Norfund') return 3;
+  if (/organisasjoner|Nettverk/i.test(P.gruppe) && !/FN og multilaterale/.test(P.gruppe)) return 4;
+  if (/Myndigheter i mottakerland|Offentlig sektor i mottakerland/.test(P.gruppe)) return 5;
+  if (/FN og multilaterale/.test(P.gruppe)) return 6;
+  return 7;
+};
+const sporSum = SPOR.map(() => 0);
+for (const a of liste) sporSum[spor(a)] += a.kr;
+if (Math.abs(sporSum.reduce((t, x) => t + x, 0) - sumListe) > 1) feil.push('Sporkategoriene summerer ikke til totalen');
+console.log('Spor: ' + SPOR.map((x, i) => `${x.id} ${(sporSum[i] / 1e9).toFixed(1)}`).join(', '));
+
+const AFELT = ['nr', 'tittel', 'p', 'g', 'kap', 'post', 'kr', 'land', 'region', 'omrade', 'sektor', 'type', 'forvalter', 'spor'];
+const avtalerKompakt = liste.map((a) => [a.nr, a.tittel, a.p, a.g, a.kap, a.post, a.kr, a.land.map(([l, k]) => [S(l), k]), S(a.region), S(a.omrade), S(a.sektor), S(a.type), S(a.forvalter), spor(a)]);
 
 // ---------- Tidligere år (data/seed/bistand/historikk.json) ----------
 const histFil = `${DIR}/historikk.json`;
@@ -246,6 +278,7 @@ const ut = {
   partnere,
   avtaler: avtalerKompakt,
   afelt: AFELT,
+  spor: SPOR,
   strenger,
   historikk,
   // Avtaledetaljer lagres én gang per (ramme)avtale; kobling sier hvilken rammeavtale et underavtalenummer hører til.

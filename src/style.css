@@ -190,3 +190,7 @@ footer{border-top:1px solid var(--line)}
 .mob{display:none}
 @media (max-width:600px){td.fm,th.fm{display:none}.mob{display:block}}
 @media (max-width:600px){#sttab{min-width:0}#sttab .mob{white-space:normal}}
+.bspor { display: flex; height: 14px; border-radius: 7px; overflow: hidden; margin: 6px 0 4px; gap: 1px; }
+.bspor i { display: block; min-width: 2px; }
+.bsporl b { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: baseline; }
+.bsporl small { display: inline-block; width: 100%; text-decoration: none; }

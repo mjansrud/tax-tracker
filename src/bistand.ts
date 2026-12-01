@@ -5,7 +5,7 @@ import type { Flow, VLink, VNode } from './flow.ts';
 import { fmtKr, pct, esc } from './format.ts';
 
 interface Avtale { nr: string; tittel: string; p: number; g: number; kap: number; post: number; kr: number; land: [string, number][];
-  region: string; omrade: string; sektor: string; type: string; forvalter: string }
+  region: string; omrade: string; sektor: string; type: string; forvalter: string; spor: number }
 interface Detalj { type?: string; fra?: number; til?: number; avtalt?: number; totalt?: number; underavtaler?: number; aar?: Record<string, number>; ramme?: string; partner?: string; oppdatert?: string }
 interface Fond { navn: string; land: string; innbetalt_usd: number; norge_usd: number; norge_nok: number; givere: number; adm_usd: number; tildelt_usd: number;
   norad_kr: number; stemmer: boolean; region?: boolean; avtaler: string[]; org: { navn: string; type: string; usd: number; prosjekter: number }[] }
@@ -23,6 +23,7 @@ export interface Bistand {
   ocha: Record<string, Fond>;
   iati: { perPartner: Record<string, Iati[]>; perAvtale: Record<string, Iati[]>; perLand?: Record<string, Iati[]> };
   iso?: Record<string, string>;
+  spor: { id: string; tittel: string; forklaring: string }[];
   norfund: Norfund | null;
   strenger: string[];
   historikk: { aar: number[]; rader: number[][] } | null;
@@ -50,7 +51,7 @@ export function load(): Promise<Bistand> {
       // Avtalene er lagret som rader med en strengtabell for å holde filen liten.
       const st: string[] = d.strenger;
       d.avtaler = d.avtaler.map((r: any[]) => ({ nr: r[0], tittel: r[1], p: r[2], g: r[3], kap: r[4], post: r[5], kr: r[6],
-        land: r[7].map(([l, k]: [number, number]) => [st[l], k]), region: st[r[8]], omrade: st[r[9]], sektor: st[r[10]], type: st[r[11]], forvalter: st[r[12]] }));
+        land: r[7].map(([l, k]: [number, number]) => [st[l], k]), region: st[r[8]], omrade: st[r[9]], sektor: st[r[10]], type: st[r[11]], forvalter: st[r[12]], spor: r[13] ?? 0 }));
       const k: Record<string, string> = d.kobling ?? {}, rå = d.detaljer;
       d.detaljer = {};
       for (const a of d.avtaler) { const base = k[a.nr] ?? a.nr; if (rå[base]) d.detaljer[a.nr] = { ...rå[base], ramme: base !== a.nr ? base : undefined }; }
@@ -67,9 +68,9 @@ const slug = (s: string) => s.toLowerCase().replace(/æ/g, 'ae').replace(/ø/g, 
 const USDNOK = (b: Bistand) => b.meta.usdnok ?? 10.5;
 
 // ---------- Tilstand og ruter ----------
-type Dim = 'kap' | 'post' | 'partner' | 'gruppe' | 'land' | 'omrade' | 'type' | 'gjennomforer' | 'avtale';
-interface State { k?: number; po?: number; p?: string; l?: string; gr?: string; om?: string; ty?: string; gj?: string; a?: string; g?: Dim; ledd?: boolean; neg?: boolean; over?: boolean }
-const DIM: Record<Dim, string> = { kap: 'Kapittel', post: 'Post', partner: 'Avtalepartner', gruppe: 'Type partner', land: 'Land', omrade: 'Formål', type: 'Bistandsform', gjennomforer: 'Gjennomfører', avtale: 'Avtale' };
+type Dim = 'kap' | 'post' | 'partner' | 'gruppe' | 'land' | 'omrade' | 'type' | 'gjennomforer' | 'spor' | 'avtale';
+interface State { k?: number; po?: number; p?: string; l?: string; gr?: string; om?: string; ty?: string; gj?: string; sp?: string; a?: string; g?: Dim; ledd?: boolean; neg?: boolean; over?: boolean }
+const DIM: Record<Dim, string> = { kap: 'Kapittel', post: 'Post', partner: 'Avtalepartner', gruppe: 'Type partner', land: 'Land', omrade: 'Formål', type: 'Bistandsform', gjennomforer: 'Gjennomfører', spor: 'Hvor langt kan følges', avtale: 'Avtale' };
 
 export function parse(h: string): State {
   const s: State = {};
@@ -77,7 +78,7 @@ export function parse(h: string): State {
     const [k, ...rest] = part.split('='); const v = decodeURIComponent(rest.join('='));
     if (k === 'k') { const [a, b] = v.split('.'); s.k = Number(a); if (b) s.po = Number(b); }
     else if (k === 'p') s.p = v; else if (k === 'l') s.l = v; else if (k === 'gr') s.gr = v; else if (k === 'om') s.om = v;
-    else if (k === 'ty') s.ty = v; else if (k === 'gj') s.gj = v; else if (k === 'a') s.a = v; else if (k === 'g') s.g = v as Dim;
+    else if (k === 'ty') s.ty = v; else if (k === 'sp') s.sp = v; else if (k === 'gj') s.gj = v; else if (k === 'a') s.a = v; else if (k === 'g') s.g = v as Dim;
     else if (k === 'ledd') s.ledd = true; else if (k === 'neg') s.neg = true; else if (k === 'over') s.over = true;
   }
   return s;
@@ -85,7 +86,7 @@ export function parse(h: string): State {
 export function hash(s: State): string {
   const p: string[] = [];
   if (s.k) p.push(`k=${s.k}${s.po != null ? '.' + s.po : ''}`);
-  for (const [k, v] of [['gr', s.gr], ['om', s.om], ['ty', s.ty], ['p', s.p], ['gj', s.gj], ['l', s.l], ['a', s.a]] as const) if (v) p.push(`${k}=${encodeURIComponent(v)}`);
+  for (const [k, v] of [['gr', s.gr], ['om', s.om], ['ty', s.ty], ['sp', s.sp], ['p', s.p], ['gj', s.gj], ['l', s.l], ['a', s.a]] as const) if (v) p.push(`${k}=${encodeURIComponent(v)}`);
   if (s.ledd) p.push('ledd'); if (s.neg) p.push('neg'); if (s.over) p.push('over');
   if (s.g) p.push(`g=${s.g}`);
   return 'b' + (p.length ? '/' + p.join('/') : '');
@@ -100,7 +101,7 @@ function utvalg(b: Bistand, s: State): Avtale[] {
   return b.avtaler.filter((a) =>
     (!s.k || a.kap === s.k) && (s.po == null || a.post === s.po) &&
     (!s.p || slug(b.partnere[a.p].navn) === s.p) && (!s.gj || (a.g >= 0 && slug(b.partnere[a.g].navn) === s.gj)) &&
-    (!s.gr || slug(b.partnere[a.p].gruppe) === s.gr) && (!s.om || slug(a.omrade) === s.om) && (!s.ty || slug(a.type) === s.ty) &&
+    (!s.gr || slug(b.partnere[a.p].gruppe) === s.gr) && (!s.om || slug(a.omrade) === s.om) && (!s.ty || slug(a.type) === s.ty) && (!s.sp || b.spor?.[a.spor]?.id === s.sp) &&
     (!s.l || a.land.some(([l]) => slug(l) === s.l)) && (!s.a || a.nr === s.a) &&
     (!s.ledd || a.g >= 0) && (!s.neg || a.kr < 0) &&
     (!s.over || ((det(a)?.avtalt ?? 0) > 0 && det(a)!.totalt! > det(a)!.avtalt! * 1.05 && det(a)!.totalt! - det(a)!.avtalt! > 1e6)));
@@ -123,6 +124,7 @@ function grupper(b: Bistand, s: State, as: Avtale[], d: Dim): Grp[] {
     else if (d === 'gruppe') add(slug(P.gruppe), P.gruppe, v, { gr: slug(P.gruppe) });
     else if (d === 'omrade') add(slug(a.omrade), a.omrade, v, { om: slug(a.omrade) });
     else if (d === 'type') add(slug(a.type), a.type, v, { ty: slug(a.type) });
+    else if (d === 'spor') { const x = b.spor[a.spor]; add(x.id, x.tittel, v, { sp: x.id }); }
     else if (d === 'gjennomforer') { const g = a.g >= 0 ? b.partnere[a.g].navn : P.navn; add(slug(g), g, v, { gj: a.g >= 0 ? slug(g) : undefined, p: a.g >= 0 ? undefined : slug(g) }, a.g >= 0 ? `via ${P.navn}` : 'gjennomfører selv'); }
     else if (d === 'land') for (const [l, k] of a.land) { if (!s.l || slug(l) === s.l) add(slug(l), l, k, { l: slug(l) }); }
     else add(key(a), a.tittel, v, { a: a.nr }, `${P.navn} · ${a.nr}`);
@@ -131,7 +133,7 @@ function grupper(b: Bistand, s: State, as: Avtale[], d: Dim): Grp[] {
 }
 function nesteDim(b: Bistand, s: State, as: Avtale[]): Dim {
   if (s.g) return s.g;
-  if (!s.k && !s.p && !s.gr && !s.l && !s.om && !s.ty && !s.gj && !s.ledd && !s.neg && !s.over) return 'kap';
+  if (!s.k && !s.p && !s.gr && !s.l && !s.om && !s.ty && !s.sp && !s.gj && !s.ledd && !s.neg && !s.over) return 'kap';
   if (s.k && s.po == null && new Set(as.map((a) => a.post)).size > 1) return 'post';
   if (!s.p && new Set(as.map((a) => a.p)).size > 1) return 'partner';
   if (!s.l && new Set(as.flatMap((a) => a.land.map(([l]) => l))).size > 1 && as.length > 1) return 'land';
@@ -146,6 +148,7 @@ const tittelFor = (b: Bistand, s: State): string[] => {
   if (s.gr) t.push(b.partnere.find((p) => slug(p.gruppe) === s.gr)?.gruppe ?? s.gr);
   if (s.om) t.push(b.avtaler.find((a) => slug(a.omrade) === s.om)?.omrade ?? s.om);
   if (s.ty) t.push(b.avtaler.find((a) => slug(a.type) === s.ty)?.type ?? s.ty);
+  if (s.sp) t.push(b.spor?.find((x) => x.id === s.sp)?.tittel ?? s.sp);
   if (s.p) t.push(fra(s.p, (n) => slug(n) === s.p) ?? s.p);
   if (s.gj) t.push('Gjennomført av ' + (fra(s.gj, (n) => slug(n) === s.gj) ?? s.gj));
   if (s.l) t.push(b.avtaler.flatMap((a) => a.land).find(([l]) => slug(l) === s.l)?.[0] ?? s.l);
@@ -159,7 +162,7 @@ function crumbs(b: Bistand, s: State) {
   const push = (patch: Partial<State>, navn: string) => { Object.assign(acc, patch); steg.push({ navn, h: hash(acc) }); };
   if (s.k) push({ k: s.k }, `Kap. ${s.k}`);
   if (s.po != null) push({ po: s.po }, `Post ${s.po}`);
-  for (const [k, v] of [['gr', s.gr], ['om', s.om], ['ty', s.ty], ['p', s.p], ['gj', s.gj], ['l', s.l]] as const) if (v) push({ [k]: v }, tittelFor(b, { [k]: v } as State)[0]);
+  for (const [k, v] of [['gr', s.gr], ['om', s.om], ['ty', s.ty], ['sp', s.sp], ['p', s.p], ['gj', s.gj], ['l', s.l]] as const) if (v) push({ [k]: v }, tittelFor(b, { [k]: v } as State)[0]);
   if (s.ledd) push({ ledd: true }, 'Mellomledd'); if (s.neg) push({ neg: true }, 'Tilbakebetalt'); if (s.over) push({ over: true }, 'Mer enn avtalt');
   if (s.a) {
     const x = b.avtaler.find((a) => a.nr === s.a);
@@ -196,7 +199,7 @@ function flowView(b: Bistand, s: State, as: Avtale[], d: Dim, gs: Grp[], total: 
   const left: VLink[] = [];
   if (t.length) {
     const opp: State = { ...s, g: undefined };
-    if (s.l) delete opp.l; else if (s.gj) delete opp.gj; else if (s.p) delete opp.p; else if (s.ty) delete opp.ty; else if (s.om) delete opp.om; else if (s.gr) delete opp.gr;
+    if (s.l) delete opp.l; else if (s.gj) delete opp.gj; else if (s.p) delete opp.p; else if (s.ty) delete opp.ty; else if (s.sp) delete opp.sp; else if (s.om) delete opp.om; else if (s.gr) delete opp.gr;
     else if (s.po != null) delete opp.po; else if (s.k) delete opp.k; else { delete opp.ledd; delete opp.neg; delete opp.over; }
     const tt = tittelFor(b, opp);
     left.push({ node: { id: '#' + hash(opp), label: tt[tt.length - 1] ?? `Norsk bistand ${b.meta.aar}`, value: total, clickable: true }, value: Math.max(total, 1) });
@@ -239,7 +242,7 @@ function budsjettLenke(b: Bistand, s: State, ctx: Ctx) {
 /** Utbetalt per år for samme utvalg (Norads tall for tidligere år). Ikke for filtre som tidligere år mangler. */
 function utvikling(b: Bistand, s: State, total: number) {
   const h = b.historikk;
-  if (!h || s.a || s.gj || s.ty || s.ledd || s.neg || s.over) return '';
+  if (!h || s.a || s.gj || s.ty || s.sp || s.ledd || s.neg || s.over) return '';
   const st = b.strenger;
   const sum = h.aar.map(() => 0);
   for (const r of h.rader) {
@@ -262,7 +265,7 @@ function utvikling(b: Bistand, s: State, total: number) {
 function panelOversikt(b: Bistand, s: State, as: Avtale[], d: Dim, gs: Grp[], total: number, ctx: Ctx) {
   const t = tittelFor(b, s);
   const np = new Set(as.map((a) => a.p)).size;
-  const chips = (Object.keys(DIM) as Dim[]).filter((x) => !(x === 'kap' && s.k) && !(x === 'post' && s.po != null) && !(x === 'partner' && s.p) && !(x === 'land' && s.l))
+  const chips = (Object.keys(DIM) as Dim[]).filter((x) => !(x === 'kap' && s.k) && !(x === 'post' && s.po != null) && !(x === 'partner' && s.p) && !(x === 'land' && s.l) && !(x === 'spor' && s.sp))
     .map((x) => `<button aria-pressed="${x === d}" data-bh="${esc(hash({ ...s, g: x }))}">${DIM[x]}</button>`).join('');
   const partner = s.p ? b.partnere.find((p) => slug(p.navn) === s.p) : undefined;
   const sigs = !t.length ? b.signaler : [];
@@ -273,6 +276,8 @@ function panelOversikt(b: Bistand, s: State, as: Avtale[], d: Dim, gs: Grp[], to
     ${!t.length ? `<p>Dette er alle utbetalinger av norsk bistand i ${b.meta.aar}, avtale for avtale, slik Norad publiserer dem. Klikk deg ned fra budsjettkapittel og post til organisasjonen som fikk pengene, landet og selve avtalen. Der det finnes offentlige data om neste ledd, viser vi hvem som fikk pengene videre.</p>` : ''}
     ${budsjettLenke(b, s, ctx)}
     ${utvikling(b, s, total)}
+    ${!s.sp && as.length > 1 ? sporHtml(b, s, as, total) : ''}
+    ${s.sp ? `<p class="sub">${esc(b.spor.find((x) => x.id === s.sp)?.forklaring ?? '')}</p>` : ''}
     ${s.k ? (() => { const h = ctx.signaler(s.po != null ? `post-${s.k}-${s.po}` : `kap-${s.k}`); return h ? `<h3>Signaler</h3>${h}` : ''; })() : ''}
     ${partner ? partnerInfo(b, partner, as, s) : ''}
     ${s.l && !s.p ? landInfo(b, s) : ''}
@@ -297,6 +302,18 @@ function partnerInfo(b: Bistand, p: { navn: string; gruppe: string }, as: Avtale
     ${fond.length ? `<h3>Videre fra FNs landfond</h3><ul class="lst">${fond.sort((a, b) => b[1].norge_nok - a[1].norge_nok).map(([id, f]) => `<li><a href="#${esc(hash({ ...s, a: f.avtaler[0] }))}" style="flex:1;padding:9px 0">${esc(f.navn)}</a><span>${fmtKr(f.norge_nok)} · ${f.org.length} org.</span></li>`).join('')}</ul>` : ''}
     ${iati.length ? iatiListe(b, iati, p.navn) : ''}
     ${p.navn === 'Norfund' ? norfundHtml(b) : ''}`;
+}
+
+const SPORFARGE = ['#8a8f98', '#1f8a5b', '#c9792b', '#5b8fd1', '#9b6bc4', '#c4566b', '#3aa6a6', '#b0a27a'];
+function sporHtml(b: Bistand, s: State, as: Avtale[], total: number) {
+  if (!b.spor?.length || total <= 0) return '';
+  const sum = b.spor.map(() => 0);
+  for (const a of as) sum[a.spor] += beløp(a, s);
+  const rader = b.spor.map((x, i) => ({ ...x, i, kr: sum[i] })).filter((x) => x.kr > 0);
+  return `<h3>Hvor langt kan pengene følges?</h3>
+    <div class="bspor" role="img" aria-label="Fordeling etter hvor langt pengene kan følges">${rader.map((x) => `<i style="flex:${Math.max(0, x.kr)};background:${SPORFARGE[x.i]}" title="${esc(x.tittel)}"></i>`).join('')}</div>
+    <ul class="lst bsporl">${rader.map((x) => `<li><a href="#${esc(hash({ ...s, sp: x.id, g: undefined }))}" style="flex:1;padding:9px 0;white-space:normal"><b style="background:${SPORFARGE[x.i]}"></b>${esc(x.tittel)}<small class="sure">${esc(x.forklaring)}</small></a><span>${fmtKr(x.kr)} · ${pct(x.kr / total)}</span></li>`).join('')}</ul>
+    <p class="sub">Beregnet: hver avtale er plassert i én kategori ut fra avtalepartner, bistandsform og hvilke åpne data vi har koblet til den.</p>`;
 }
 
 function landInfo(b: Bistand, s: State) {
