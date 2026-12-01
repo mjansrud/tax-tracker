@@ -66,6 +66,7 @@ export interface Graph {
   /** node-id → indekser i lederlonn */
   ledere: Record<string, number[]>;
   kostra: Kostra | null;
+  direktorer: Direktorer[];
 }
 
 export interface Leder { org: string; orgnr?: string; sektor?: string; rolle: string; navn: string; aar: number; helaar?: boolean;
@@ -77,3 +78,6 @@ export interface Kostra {
   median: (number | null)[];
   kommuner: Record<string, { navn: string; v: (number | null)[] }>;
 }
+
+export interface Direktorer { virksomhet: string; omrade?: string; tidspunkt?: string; antall: number; lonn: number | null; snitt: number | null;
+  ansatte: number | null; andel: number | null; merknad: string | null; kilde: string; node: string | null }

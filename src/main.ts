@@ -204,6 +204,7 @@ function panelNode(n: RNode) {
     ${rel.length ? `<h3>Prosjekter med penger herfra</h3><ul class="lst">${rel.map((r) => `<li><button data-go="${esc(r.til)}">${esc(byId.get(r.til)!.navn)}</button><span>flerårig</span></li>`).join('')}</ul><p class="sub">${esc(rel[0].tekst)}</p>` : ''}
     ${(G.ledere?.[n.id] ?? []).length ? `<h3>Lederlønn</h3><ul class="lst">${G.ledere[n.id].map((i) => G.lederlonn[i]).sort((a, b) => (b.total ?? 0) - (a.total ?? 0)).map((l) => `<li><span style="flex:1;color:inherit;white-space:normal">${esc(l.rolle)}, ${esc(l.navn)} (${l.aar})</span><span>${l.total ? `<a href="${esc(l.kilde)}" rel="noopener">${fmtKr(l.total)}</a>` : '–'}</span></li>`).join('')}</ul>` : ''}
     ${n.id === 'mottaker-kommunene' ? kostraPanel() : ''}
+    ${dirPanel(n.id)}
     ${list('Pengene går til', outF.get(n.id) ?? [], 'til')}
     ${list('Pengene kommer fra', inF.get(n.id) ?? [], 'fra', 5)}
     ${kilde ? `<p class="src">Kilde: <a href="${esc(kilde.url)}" rel="noopener">${esc(kilde.tittel)}</a></p>` : ''}`;
@@ -464,6 +465,25 @@ function setupLeaders() {
   draw();
 }
 
+function setupDirectors() {
+  const rows = (G.direktorer ?? []).slice().sort((a, b) => (b.lonn ?? 0) - (a.lonn ?? 0));
+  if (!rows.length) { $('dirwrap').hidden = true; return; }
+  let all = false;
+  const draw = () => {
+    const show = all ? rows : rows.slice(0, 10);
+    $('dirtab').innerHTML = `<thead><tr><th>Virksomhet</th><th class="num">Direktører</th><th class="num">Lønn til sammen</th><th class="num">Snitt</th><th class="num">Andel av lønnskostnader</th></tr></thead><tbody>${show.map((d) => `<tr><td>${d.node ? `<a href="#n-${esc(d.node)}">${esc(d.virksomhet)}</a>` : esc(d.virksomhet)}${d.merknad ? `<div class="sure">${esc(d.merknad)}</div>` : ''}</td><td class="num">${d.antall}${d.ansatte ? `<div class="sure">av ${d.ansatte.toLocaleString('nb-NO')}</div>` : ''}</td><td class="num">${d.lonn ? `<a href="${esc(d.kilde)}" rel="noopener">${fmtKr(d.lonn)}</a>` : '–'}</td><td class="num">${d.snitt ? kr(d.snitt) : '–'}</td><td class="num">${d.andel != null ? pct(d.andel) : '–'}</td></tr>`).join('')}</tbody>`;
+    const b = $('dirmore'); b.hidden = rows.length <= 10; b.textContent = all ? 'Vis færre' : `Vis alle ${rows.length}`;
+  };
+  $('dirmore').addEventListener('click', () => { all = !all; draw(); });
+  draw();
+}
+function dirPanel(id: string) {
+  const ds = (G.direktorer ?? []).filter((d) => d.node === id);
+  if (!ds.length) return '';
+  const sumL = ds.reduce((s, d) => s + (d.lonn ?? 0), 0), sumA = ds.reduce((s, d) => s + d.antall, 0);
+  return `<h3>Ansatte med «direktør» i tittelen</h3><p class="sub">${ds.length > 1 ? `${ds.length} virksomheter, ` : ''}${sumA} personer, ${fmtKr(sumL)} i lønn til sammen. <a href="#lederlonn">Se tabellen</a> · <a href="${esc(ds[0].kilde)}" rel="noopener">Kilde</a></p>`;
+}
+
 // ---------- Oppstart ----------
 async function main() {
   $('panel').innerHTML = '<p class="sub">Laster budsjettdata …</p>';
@@ -488,12 +508,15 @@ async function main() {
   setupSignals();
   hundred();
   setupLeaders();
+  setupDirectors();
   setupChanges();
   setupKommune();
   setupSpent();
-  const used = new Set<string>([...G.flyt.map((f) => f.kilde), ...Object.values(G.noder).map((n) => n.kilde ?? '')]);
-  $('sources').innerHTML = Object.entries(G.kilder).filter(([k]) => used.has(k)).map(([, k]) => `<li><a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a></li>`).join('')
-    + [...new Map(G.signaler.flatMap((s) => s.kilder).map((k) => [k.url, k])).values()].map((k) => `<li><a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a></li>`).join('');
+  const used = new Set<string>([...G.flyt.map((f) => f.kilde), ...Object.values(G.noder).map((n) => n.kilde ?? ''), ...Object.keys(G.kilder).filter((k) => /^(regnskap|saldert20|kostra)/.test(k))]);
+  const srcs = [...Object.entries(G.kilder).filter(([k]) => used.has(k)).map(([, k]) => k), ...new Map(G.signaler.flatMap((s) => s.kilder).map((k) => [k.url, k])).values()];
+  const ted = srcs.filter((k) => /ted\.europa\.eu/.test(k.url)), other = srcs.filter((k) => !ted.includes(k));
+  const li = (k: { url: string; tittel: string }) => `<li><a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a></li>`;
+  $('sources').innerHTML = other.map(li).join('') + (ted.length ? `<li><details><summary>${ted.length} kunngjøringer fra TED (EUs database for offentlige anskaffelser)</summary><ul>${ted.map(li).join('')}</ul></details></li>` : '');
   $('meta').textContent = `${G.meta.budsjett}. Data bygget ${new Date(G.meta.generert).toLocaleDateString('nb-NO')}. ${Object.keys(G.noder).length} noder og ${G.signaler.length} signaler.`;
   addEventListener('hashchange', route);
   route();

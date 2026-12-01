@@ -232,6 +232,7 @@ for (const f of listJson('data/prosjekter').filter((f) => !/(index|register)\.js
 // 7b. Lederlønn (data/lederlonn/lederlonn.json, se docs/lederlonn.md). Kobles til noder med samme navn.
 const lederlonn: any[] = [];
 const ledere: Record<string, number[]> = {};
+const direktorer: any[] = [];
 {
   const f = 'data/lederlonn/lederlonn.json';
   if (existsSync(join(ROOT, f))) {
@@ -248,6 +249,14 @@ const ledere: Record<string, number[]> = {};
         ansatte: r.org_storrelse?.antall_ansatte ?? null, kilde: r.kilde_url, kontroll: r.verifisering?.status ?? r.kontroll }) - 1;
       const node = navnTilNode.get(norm(r.organisasjon));
       if (node) (ledere[node] ??= []).push(i);
+    }
+    // Aggregater: antall ansatte med «direktør» i tittelen og deres samlede lønn, per virksomhet
+    const hf = new Map(readCsv('data/seed/hf-rhf.csv').map((r) => [r.helseforetak, 'mottaker-' + r.rhf]));
+    for (const a of readJson<any>(f).aggregater ?? []) {
+      if (!a.kilde_url || !a.ansatte_med_direktor_i_tittel) continue;
+      direktorer.push({ virksomhet: a.virksomhet, omrade: a.omrade, tidspunkt: a.tidspunkt, antall: a.ansatte_med_direktor_i_tittel,
+        lonn: a.regnskapsfort_bruttolonn ?? null, snitt: a.snitt_per_direktor ?? null, ansatte: a.totalt_ansatte ?? null,
+        andel: a.direktorandel_av_lonnskostnader ?? null, merknad: a.merknad ?? null, kilde: a.kilde_url, node: navnTilNode.get(norm(a.virksomhet)) ?? (noder[hf.get(a.virksomhet) ?? ''] ? hf.get(a.virksomhet) : null) });
     }
   }
 }
@@ -277,7 +286,7 @@ if (feil.length) {
 
 const graph: Graph = {
   meta: { aar: AAR, generert: new Date().toISOString(), budsjett: 'Saldert budsjett 2026', total: ut, forbruk, versjon: '0.2' },
-  kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, kostra,
+  kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, direktorer, kostra,
 };
 mkdirSync(join(ROOT, 'public/data'), { recursive: true });
 writeFileSync(join(ROOT, 'public/data/graph.json'), JSON.stringify(graph));
