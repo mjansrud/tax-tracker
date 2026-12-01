@@ -294,6 +294,7 @@ function panelOversikt(b: Bistand, s: State, as: Avtale[], d: Dim, gs: Grp[], to
     <h3>Del opp etter</h3><div class="chips bchips">${chips}</div>
     ${gruppeListe(gs, s, total)}
     ${d !== 'avtale' && as.length > 1 ? `<h3>Største avtaler</h3>${gruppeListe(grupper(b, s, as, 'avtale'), s, total, 8)}` : ''}
+    ${!t.length ? (() => { const h = ctx.signaler('omrade-utenriks'); return h ? `<h3>Funn fra Riksrevisjonen</h3>${h}` : ''; })() : ''}
     ${sigs.length ? `<h3>Verdt å se nærmere på</h3>${sigs.map((x) => sigHtml(b, x, s)).join('')}` : ''}
     ${kilder(b, ['norad', ...(b.kilder.kontroll && !t.length ? ['kontroll'] : [])])}
     ${!t.length ? `<p class="sub">Summen (${fmtKr(b.meta.total)}) er kontrollert mot Norads publiserte totaltall. Bistand regnes etter OECDs regler, så den omfatter også for eksempel utgifter til flyktninger i Norge og bistand over andre departementer, og den følger utbetalingsåret.</p>` : ''}`;
