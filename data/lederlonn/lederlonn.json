@@ -3,8 +3,8 @@
  "generert": "2026-12-01",
  "valuta": "NOK (hele kroner; kilder i 1000 kr er multiplisert opp)",
  "antall": {
-  "registreringer": 122,
-  "organisasjoner": 53
+  "registreringer": 125,
+  "organisasjoner": 54
  },
  "kilder": [
   {
@@ -325,6 +325,22 @@
    "utgiver": "Helse Møre og Romsdal HF",
    "tittel": "Rapport om godtgjørelse til ledende personer (2021–2022)",
    "url": "https://helse-mr.no/49f18d/siteassets/documents/om-oss/rapport_om_godtgjorelse_til_ledende_personer.pdf",
+   "type": "primær",
+   "enhet": "1000 kr"
+  },
+  {
+   "id": "hafslund-ar-2024",
+   "utgiver": "Hafslund AS",
+   "tittel": "Annual report 2024, note 7.1 Remuneration to senior executives (børsmelding)",
+   "url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/04/03/642976_Annual%20report%202024%20-%20Hafslund.pdf",
+   "type": "primær",
+   "enhet": "kr"
+  },
+  {
+   "id": "bir-regnskap-2025",
+   "utgiver": "BIR AS",
+   "tittel": "Regnskap 2025, note 5 Ytelser til ledende personer",
+   "url": "https://bir.no/media/13497/regnskap-2025_sider.pdf",
    "type": "primær",
    "enhet": "1000 kr"
   }
@@ -3936,35 +3952,35 @@
    "organisasjon": "Hafslund AS",
    "orgnr": "920596509",
    "eier": "Oslo kommune",
-   "rolle": "Daglig leder",
+   "rolle": "Konsernsjef",
    "rolle_niva": "toppleder",
-   "navn": null,
+   "navn": "Finn Bjørn Ruyter",
    "aar": 2024,
    "periode_merknad": null,
    "helaar": true,
    "belop_kr": {
-    "fast_lonn": 5445006,
-    "variabel_lonn": null,
-    "pensjon": 816424,
-    "andre_ytelser": 382098,
-    "total_godtgjorelse": 6643528,
-    "total_type": "oppgitt",
-    "fast_pluss_variabel": 5445006
+    "fast_lonn": 5590886,
+    "variabel_lonn": 0,
+    "pensjon": 839234,
+    "andre_ytelser": 380735,
+    "total_godtgjorelse": 6810855,
+    "total_type": "beregnet",
+    "fast_pluss_variabel": 5590886
    },
    "org_storrelse": {
     "antall_ansatte": 120,
     "driftsinntekter": 16706000000,
     "regnskapsaar": "2025"
    },
-   "kilde_id": "oslo-krev-6-2025",
-   "kilde_url": "https://www.oslo.kommune.no/get-file/1130238/f9941ab439568d45219f093889de0332142585f66a1f77a902633ae1de6db141",
+   "kilde_id": "hafslund-ar-2024",
+   "kilde_url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/04/03/642976_Annual%20report%202024%20-%20Hafslund.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
     "kjort": "2026-12-01"
    },
-   "merknad": "Kommunerevisjonen tabell 13 (fra note 7.1 i årsregnskapet). Andre = forsikringer og elektronisk kommunikasjon m.m. Navn ikke oppgitt i rapporten."
+   "merknad": "Note 7.1. Andre ytelser = naturalytelser. Ingen bonus. Kommunerevisjonen (rapport 6/2025 tabell 13) oppgir brutto årslønn 5 445 006 og sum 6 643 528 for samme år."
   },
   {
    "id": "oslo-hafslund-2023",
@@ -3972,15 +3988,15 @@
    "organisasjon": "Hafslund AS",
    "orgnr": "920596509",
    "eier": "Oslo kommune",
-   "rolle": "Daglig leder",
+   "rolle": "Konsernsjef",
    "rolle_niva": "toppleder",
-   "navn": null,
+   "navn": "Finn Bjørn Ruyter",
    "aar": 2023,
    "periode_merknad": null,
    "helaar": true,
    "belop_kr": {
     "fast_lonn": 5364283,
-    "variabel_lonn": null,
+    "variabel_lonn": 0,
     "pensjon": 808117,
     "andre_ytelser": 479554,
     "total_godtgjorelse": 6651954,
@@ -4000,7 +4016,7 @@
     "status": "funnet_i_kilde",
     "kjort": "2026-12-01"
    },
-   "merknad": "Kommunerevisjonen tabell 13. Navn ikke oppgitt i rapporten."
+   "merknad": "Kommunerevisjonen tabell 13. Navn og samme tall i Hafslunds årsrapport 2024 note 7.1."
   },
   {
    "id": "oslo-opf-2024",
@@ -4717,6 +4733,114 @@
     "kjort": "2026-12-01"
    },
    "merknad": "Kilde i 1000 kr. Nyeste rapport som var tilgjengelig herfra."
+  },
+  {
+   "id": "hafslund-2024-kraft",
+   "sektor": "kommunalt_selskap",
+   "organisasjon": "Hafslund AS",
+   "orgnr": "920596509",
+   "eier": "Oslo kommune",
+   "rolle": "Konsernsjef Hafslund Kraft",
+   "rolle_niva": "ledergruppe",
+   "navn": "Kristin Lian",
+   "aar": 2024,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 4280012,
+    "variabel_lonn": 0,
+    "pensjon": 626787,
+    "andre_ytelser": 318693,
+    "total_godtgjorelse": 5225492,
+    "total_type": "beregnet",
+    "fast_pluss_variabel": 4280012
+   },
+   "org_storrelse": {
+    "antall_ansatte": 120,
+    "driftsinntekter": 16706000000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "hafslund-ar-2024",
+   "kilde_url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/04/03/642976_Annual%20report%202024%20-%20Hafslund.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Note 7.1."
+  },
+  {
+   "id": "hafslund-2024-cfo",
+   "sektor": "kommunalt_selskap",
+   "organisasjon": "Hafslund AS",
+   "orgnr": "920596509",
+   "eier": "Oslo kommune",
+   "rolle": "Finansdirektør (CFO)",
+   "rolle_niva": "ledergruppe",
+   "navn": "Berit Sande",
+   "aar": 2024,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 2699198,
+    "variabel_lonn": 0,
+    "pensjon": 377286,
+    "andre_ytelser": 137624,
+    "total_godtgjorelse": 3214108,
+    "total_type": "beregnet",
+    "fast_pluss_variabel": 2699198
+   },
+   "org_storrelse": {
+    "antall_ansatte": 120,
+    "driftsinntekter": 16706000000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "hafslund-ar-2024",
+   "kilde_url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/04/03/642976_Annual%20report%202024%20-%20Hafslund.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Note 7.1."
+  },
+  {
+   "id": "bir-2025-ks",
+   "sektor": "kommunalt_selskap",
+   "organisasjon": "BIR AS",
+   "orgnr": "983495400",
+   "eier": "Bergen kommune og andre eierkommuner",
+   "rolle": "Konsernsjef",
+   "rolle_niva": "toppleder",
+   "navn": "Borghild Lekve",
+   "aar": 2025,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 2213000,
+    "variabel_lonn": 0,
+    "pensjon": 352000,
+    "andre_ytelser": 10000,
+    "total_godtgjorelse": 2575000,
+    "total_type": "beregnet",
+    "fast_pluss_variabel": 2213000
+   },
+   "org_storrelse": {
+    "antall_ansatte": 53,
+    "driftsinntekter": 1464060000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "bir-regnskap-2025",
+   "kilde_url": "https://bir.no/media/13497/regnskap-2025_sider.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_uten_navn",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Kilde i 1000 kr (note 5). Navnet er fra styrets beretning 2025 (signatur). Pensjon inkl. arbeidsgiveravgift på pensjonskostnaden. Ingen bonus."
   }
  ],
  "aggregater": [
