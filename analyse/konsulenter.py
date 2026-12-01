@@ -87,7 +87,8 @@ def main():
                     f"men prisene steg {prosent(fast[ÅR[0]] - 1)}, så i faste kroner er det en endring på {prosent(real)}. Lønnskostnadene i de samme "
                     f"virksomhetene økte {prosent(lonn_vekst)} i samme periode. Bak gjennomsnittet skjuler det seg store forskjeller: "
                     f"{topp['virksomhet']} kjøpte for {nok(topp['konsulent_2025_kr'])} i 2025 mot {nok(topp['konsulent_2021_kr'])} i 2021. "
-                    f"{prosent(ikt_andel)} av alle konsulentkjøp i 2025 var IKT-utvikling."),
+                    f"{prosent(ikt_andel)} av alle konsulentkjøp i 2025 var IKT-utvikling. Andre kjøpte tjenester, som ikke regnes som "
+                    f"konsulenter, økte samtidig {prosent(andre_real)} i faste kroner, til {nok(andre_tot[ÅR[-1]])}."),
         'hvorfor_viktig': ("Konsulentbruk er et av de mest omtalte effektiviseringsspørsmålene i staten. Totalen alene skjuler at "
                            "noen få virksomheter står for mye av veksten."),
         'metode': ("Summen av artskontoene 670–673 per organisasjonsnummer i DFØ sine rådata for bevilgningsregnskapet, desember "
