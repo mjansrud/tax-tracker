@@ -26,6 +26,15 @@ Tallene ligger i `data/seed/`, og `scripts/build-graph.ts` kontrollerer alle sum
 - For hvert av de 14 departementene med kapitler: sum kapitler = departementets «Sum …».
 - Differansen 95 715 506 (1000 kr) vises som «Lån og kontantbeholdning».
 
+## Hvor langt kan pengene følges?
+Hvert sted strømmen slutter, klassifiseres i build-graph.ts (`dekning`):
+- **Navngitt mottaker**: en mottakernode med navn (virksomhet, kommune, helseforetak, selskap, organisasjon, jordbruksforetak).
+- **Samlet gruppe**: «andre», «enkeltpersoner», «ikke fordelt» og mottakere av typen gruppe (for eksempel långivere til staten).
+- **Personer gjennom trygd**: poster under folketrygden og under kapitlene som har tall for antall mottakere (SSB 07778).
+- **Statens egen drift**: driftsposter (01–29), som vises med artskonto per virksomhet.
+- **Ikke fulgt ennå**: alt annet. De største postene her vises på siden og er arbeidslisten for neste kilder.
+Oljefondet og statsbankenes utlån holdes utenfor. Klassifiseringen summerer til utgiftene, og det er en egen kontroll.
+
 ## Forbehold
 - Kapitler og poster leses automatisk fra PDF-en med `scripts/parse-saldert.ts` (365 kapitler og 1 185 poster). Parseren stopper hvis postene i et kapittel ikke summerer til kapittelsummen, eller kapitlene i et område ikke summerer til områdets sum. De manuelt hentede tallene fra første versjon stemte med parseren for alle 254 kapitler.
 - Negative poster (fratrekk, f.eks. sluttoppgjør) vises i panelet, men ikke som strømmer.

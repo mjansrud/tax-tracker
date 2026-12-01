@@ -608,6 +608,24 @@ function landbrukPanel(id: string) {
     <p>${n(f.antall)} foretak fikk til sammen ${fmtKr(f.sum)}, i snitt ${kr(f.sum / f.antall)}.</p>${rows(f.topp.slice(0, 10))}${src}`;
 }
 
+// ---------- Hvor langt kan pengene følges? ----------
+function setupDekning() {
+  const D = G.dekning; if (!D) return;
+  const C: [string, string, string][] = [
+    ['navngitt', 'Til en navngitt mottaker: virksomhet, kommune, helseforetak, selskap eller organisasjon', '#10223a'],
+    ['personer', 'Til personer gjennom trygd og stønader, med antall mottakere og snitt', '#4583b8'],
+    ['drift', 'Statens egen drift, med lønn, konsulenter og kjøp per virksomhet', '#8fb8da'],
+    ['gruppe', 'Til en samlet gruppe, for eksempel enkeltpersoner med stipend eller långivere til staten', '#9aa9ba'],
+    ['ikkeFordelt', 'Ikke fulgt til mottaker ennå', '#ff7a1a'],
+  ];
+  const tot = C.reduce((s, [k]) => s + (D[k] ?? 0), 0);
+  $('dekning').innerHTML = `<h3>Hvor langt kan pengene følges?</h3>
+    <p class="sub">Av ${fmtKr(tot)} i forbruk (uten oljefondet og statsbankenes utlån) ender pengene her, der strømmen slutter i dag:</p>
+    <div style="display:flex;gap:0;height:14px;border-radius:7px;overflow:hidden;margin:8px 0">${C.map(([k, , c]) => `<i style="flex:${D[k] ?? 0};background:${c}"></i>`).join('')}</div>
+    <ul class="lst">${C.map(([k, t, c]) => `<li><span style="flex:1;color:inherit;white-space:normal"><b style="display:inline-block;width:10px;height:10px;border-radius:2px;background:${c};margin-right:8px"></b>${esc(t)}</span><span>${pct((D[k] ?? 0) / tot)}</span></li>`).join('')}</ul>
+    ${G.ufulgt?.length ? `<p class="sub" style="margin-top:14px">De største postene vi ikke har fulgt til mottaker ennå:</p><ul class="lst">${G.ufulgt.slice(0, 8).map((u) => { const n = byId.get(u.id); const k = n?.kap ? byId.get('kap-' + n.kap) : undefined; return n ? `<li><button data-go="${esc(u.id)}">${k ? esc(k.kort ?? k.navn) + ': ' : ''}${esc(n.kort ?? n.navn)}</button><span>${fmtKr(u.belop)}</span></li>` : ''; }).join('')}</ul>` : ''}`;
+}
+
 // ---------- Helseforetak (SSB 14022) ----------
 const HK: Record<string, [string, string]> = {
   K05: ['Lønn', '#10223a'], K06: ['Pensjon', '#285380'], K01: ['Legemidler og medisinsk forbruk', '#4583b8'], K03: ['Kjøp fra private', '#ff7a1a'],
@@ -794,6 +812,7 @@ async function main() {
   setupSpent();
   setupConsultants();
   setupStotte();
+  setupDekning();
   if (G.kontroll) $("kontroll").textContent = `Ved siste oppdatering (${new Date(G.kontroll.bygget).toLocaleDateString("nb-NO", { day: "numeric", month: "long", year: "numeric" })}) stemte alle ${G.kontroll.antall.toLocaleString("nb-NO")} kontrollsummene til kronen. Blant annet sender hvert ledd i pengestrømmen videre nøyaktig det det får inn.`;
   const used = new Set<string>([...G.flyt.map((f) => f.kilde), ...Object.values(G.noder).map((n) => n.kilde ?? ''), ...Object.keys(G.kilder).filter((k) => /^(regnskap|raadata|saldert20|kostra|stotte|helse|forskning|kultur|ytelser|kjoper-|landbruk)/.test(k))]);
   const srcs = [...Object.entries(G.kilder).filter(([k]) => used.has(k)).map(([, k]) => k), ...new Map(G.signaler.flatMap((s) => s.kilder).map((k) => [k.url, k])).values()];

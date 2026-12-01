@@ -542,6 +542,31 @@ const merk = (id: string) => { noder[id].ikkeForbruk = true; flyt.filter((f) => 
 ['omrade-spu', 'omrade-statsbankene'].forEach(merk);
 const forbruk = ut - flyt.filter((f) => f.fra === 'statskassen' && noder[f.til].ikkeForbruk).reduce((s, f) => s + f.belop, 0);
 
+// Hvor langt kan pengene følges? Hvert blad i strømmen klassifiseres etter hvor konkret mottakeren er.
+const dekning: Record<string, number> = { navngitt: 0, gruppe: 0, personer: 0, drift: 0, ikkeFordelt: 0, ikkeForbruk: 0 };
+const ufulgt: { id: string; belop: number }[] = [];
+{
+  const harUt = new Set(flyt.map((f) => f.fra));
+  const forelder = new Map<string, string>(); for (const f of flyt) if (!forelder.has(f.til)) forelder.set(f.til, f.fra);
+  const under = (id: string, rot: string) => { for (let x: string | undefined = id; x; x = forelder.get(x)) if (x === rot) return true; return false; };
+  const trygd = new Set<string>((ytelser?.rader ?? []).map((r: any) => r.node).filter(Boolean));
+  const iTrygd = (id: string) => { for (let x: string | undefined = id; x; x = forelder.get(x)) if (trygd.has(x)) return true; return under(id, 'omrade-folketrygden'); };
+  for (const f of flyt) {
+    if (harUt.has(f.til)) continue;
+    const n = noder[f.til];
+    const k = n.ikkeForbruk ? 'ikkeForbruk'
+      : n.type === 'mottaker' ? (/-andre$|-personer$|-ufordelt$|^forsk-drift$/.test(n.id) || n.orgType === 'gruppe' ? 'gruppe' : 'navngitt')
+      : n.type === 'post' && n.postgruppe === 'drift' ? 'drift'
+      : iTrygd(n.id) ? 'personer' : 'ikkeFordelt';
+    dekning[k] += f.belop;
+    if (k === 'ikkeFordelt') ufulgt.push({ id: f.til, belop: f.belop });
+  }
+  // Negative poster trekkes fra kapitlene, så bladene summerer til utgiftene pluss disse fradragene
+  const negSum = Object.values(noder).filter((n) => n.type === 'post' && (n.belop ?? 0) < 0).reduce((a, n) => a + (n.belop ?? 0), 0);
+  dekning.negativePoster = negSum;
+  check('Dekning summerer til utgiftene', Object.values(dekning).reduce((a, b) => a + b, 0), ut);
+}
+
 if (feil.length) {
   console.error('Kontroll feilet:\n - ' + feil.join('\n - '));
   process.exit(1);
@@ -549,7 +574,7 @@ if (feil.length) {
 
 const graph: Graph = {
   meta: { aar: AAR, generert: new Date().toISOString(), budsjett: 'Saldert budsjett 2026', total: ut, forbruk, versjon: '0.2' },
-  kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, direktorer, kostra, virksomheter, stotte, ytelser, kjopere, landbruk, kontroll: { antall: kontroller, bygget: new Date().toISOString().slice(0, 10) },
+  kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, direktorer, kostra, virksomheter, stotte, ytelser, kjopere, landbruk, dekning, ufulgt: ufulgt.sort((a, b) => b.belop - a.belop).slice(0, 20), kontroll: { antall: kontroller, bygget: new Date().toISOString().slice(0, 10) },
 };
 mkdirSync(join(ROOT, 'public/data'), { recursive: true });
 writeFileSync(join(ROOT, 'public/data/graph.json'), JSON.stringify(graph));

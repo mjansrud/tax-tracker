@@ -83,6 +83,8 @@ export interface Graph {
   kjopere?: Kjoper[];
   landbruk?: Landbruk | null;
   kontroll?: { antall: number; bygget: string };
+  dekning?: Record<string, number>;
+  ufulgt?: { id: string; belop: number }[];
 }
 
 export interface Leder { org: string; orgnr?: string; sektor?: string; rolle: string; navn: string; aar: number; helaar?: boolean;

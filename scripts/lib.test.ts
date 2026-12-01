@@ -139,3 +139,12 @@ test('Kontroll: hvert ledd sender videre det det får inn, og antallet kontrolle
   const neg = (id: string) => Object.values<any>(g.noder).filter((n) => n.type === 'post' && `kap-${n.kap}` === id && n.belop < 0).reduce((s, n) => s + n.belop, 0);
   for (const [id, u] of ut) if (id !== 'statskassen' && inn.has(id)) assert.equal(inn.get(id), u + neg(id), id);
 });
+
+test('Dekning: utgiftene er klassifisert etter hvor langt de kan følges, og summen stemmer', () => {
+  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  const sum = Object.values<number>(g.dekning).reduce((a, b) => a + b, 0);
+  const ut = g.flyt.filter((f: any) => f.fra === 'statskassen').reduce((s: number, f: any) => s + f.belop, 0);
+  assert.equal(sum, ut);
+  assert.ok(g.dekning.navngitt > 4e11);
+  assert.ok(g.noder['mottaker-nrk'] && g.noder['mottaker-bane-nor']);
+});
