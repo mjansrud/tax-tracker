@@ -217,7 +217,87 @@ def uten_konkurranse(kunngj):
     }, rader)
 
 
+
+
+CPV4 = {'7971': 'Vakttjenester', '7100': 'Arkitekt-, ingeniør- og inspeksjonstjenester (generelt)',
+        '7962': 'Bemanning og vikartjenester', '9050': 'Avfallstjenester', '9831': 'Vaskeri og rens',
+        '7124': 'Prosjektering og design', '7130': 'Ingeniørtjenester', '7132': 'Prosjektering av anlegg'}
+
+
+def leverandører(kunngj):
+    """Hvem vinner, på tvers av oppdragsgivere og innen hvert marked (CPV, fire første sifre)."""
+    tildelt = [r for r in kunngj if r['type'] != 'veat' and r['vinnere_id']]
+    brreg = {r['orgnr']: r['navn'] for r in les('brreg-leverandorer.csv') if r['navn']}
+    navn, kjøpere, antall = {}, defaultdict(set), Counter()
+    marked, marked_tot = defaultdict(Counter), Counter()
+    for r in tildelt:
+        ids = [x for x in dict.fromkeys(r['vinnere_id'].split('|')) if x]
+        # Navnelisten i TED kan ikke kobles sikkert til numrene, så vi bruker Enhetsregisteret, og TED-navnet bare når det er én vinner.
+        for i in ids:
+            if i in brreg:
+                navn[i] = brreg[i]
+            elif len(ids) == 1 and len(r['vinnere'].split('|')) == 1:
+                navn.setdefault(i, r['vinnere'])
+        c = r['cpv'][:4]
+        marked_tot[c] += 1
+        for i in ids:
+            kjøpere[i].add(r['nøkkel'])
+            antall[i] += 1
+            marked[c][i] += 1
+    MIN = 30
+    rader = []
+    for c, t in sorted(marked_tot.items()):
+        i, n = marked[c].most_common(1)[0]
+        rader.append({'cpv4': c, 'marked': CPV4.get(c, CPV.get(c[:2], '')), 'kunngjoringer': t, 'storste_leverandor': navn.get(i, i),
+                      'leverandor_id': i, 'vunnet': n, 'andel_pst': round(n / t * 100, 1),
+                      'antall_ulike_vinnere': len(marked[c])})
+    store = sorted([r for r in rader if r['kunngjoringer'] >= MIN], key=lambda r: -r['andel_pst'])
+    bred = sorted(kjøpere, key=lambda i: (-len(kjøpere[i]), -antall[i]))[:10]
+    topp = store[0]
+    skriv_funn({
+        'id': 'dominerende-leverandorer',
+        'tema': 'Konkurranse',
+        'tittel': f"I enkelte markeder vinner én leverandør nesten halvparten av de offentlige konkurransene",
+        'tall': {'verdi': topp['andel_pst'], 'enhet': '%', 'tekst': f"{topp['storste_leverandor']} vant {topp['vunnet']} av {topp['kunngjoringer']} tildelinger av {topp['marked'].lower()}"},
+        'ingress': (f"Av {len(tildelt)} tildelingskunngjøringer over EØS-terskelen i 2024–2025 har vi sett på hvem som vinner innen hvert marked. "
+                    f"I markeder med minst {MIN} tildelinger er det størst konsentrasjon innen {topp['marked'].lower()}, der {topp['storste_leverandor']} "
+                    f"vant {topp['vunnet']} av {topp['kunngjoringer']} ({prosent(topp['andel_pst'] / 100)}). På tvers av markeder er det de store "
+                    f"rådgivings- og IT-selskapene som vinner hos flest ulike oppdragsgivere: {navn.get(bred[0], bred[0])} hos {len(kjøpere[bred[0]])} "
+                    f"og {navn.get(bred[1], bred[1])} hos {len(kjøpere[bred[1]])}."),
+        'hvorfor_viktig': ("Når én leverandør vinner en stor del av konkurransene i et marked, kan det bety at leverandøren er best og billigst, "
+                           "men også at markedet har få aktører. Over tid kan det gi høyere priser for det offentlige."),
+        'metode': ("Tildelingskunngjøringer i TED 2024–2025 med norsk oppdragsgiver og oppgitt vinner. Marked er de fire første sifrene i "
+                   "hovedkategorien (CPV). En leverandør telles én gang per kunngjøring, også når den vinner flere delkontrakter. "
+                   "Leverandører identifiseres med organisasjonsnummeret oppgitt i kunngjøringen, og navnet hentes fra Enhetsregisteret. Rammeavtaler med flere leverandører "
+                   f"gir flere vinnere på samme kunngjøring. Tabellen viser markeder med minst {MIN} kunngjøringer."),
+        'tabell': [{'Marked (CPV)': f"{r['marked']} ({r['cpv4']})", 'Største leverandør': r['storste_leverandor'],
+                    'Vunnet': f"{r['vunnet']} av {r['kunngjoringer']}", 'Andel': prosent(r['andel_pst'] / 100)} for r in store[:8]],
+        'tabell_tittel': f'Markeder med høyest andel til én leverandør (minst {MIN} tildelinger)',
+        'tabell_under': [{'Leverandør': navn.get(i, i), 'Ulike oppdragsgivere': len(kjøpere[i]), 'Tildelinger': antall[i]} for i in bred],
+        'tabell_under_tittel': 'Leverandører som vinner hos flest ulike oppdragsgivere',
+        'kilder': [TED, BRREG],
+        'forbehold': [
+            "Bare kontrakter over EØS-terskelen er med. Markedsandel her er andel av kunngjøringer, ikke av kroner.",
+            "CPV-kodene velges av oppdragsgiveren og kan være upresise, så markedene er grove.",
+            "Samme selskap kan ha flere organisasjonsnumre (for eksempel hovedenhet og datterselskap) og telles da hver for seg.",
+        ],
+        'legitime_forklaringer': [
+            "Noen leverandører har landsdekkende kapasitet som få andre kan tilby (for eksempel vakt og vaskeri for sykehus).",
+            "Rammeavtaler gjennom innkjøpssamarbeid gjør at samme leverandør vinner hos mange.",
+            "En leverandør kan vinne mye fordi den faktisk er billigst og best.",
+        ],
+        'vinkler_for_presse': [
+            "Hvor mange tilbydere var det i konkurransene den største leverandøren vant? Koble med funnet om ett tilbud.",
+            "Har prisene i markedet utviklet seg annerledes enn i markeder med flere aktører?",
+            "Konkurransetilsynet kan ha vurdert enkelte av markedene.",
+        ],
+        'etterprov': "CSV-en har ett marked per rad med største leverandør og andel. Grunnlaget (ted-tildelinger-*.csv) har vinnerne per kunngjøring.",
+        'skript': SKRIPT,
+    }, rader)
+
+
 if __name__ == '__main__':
     lots, kunngj = last()
     ett_tilbud(lots, kunngj)
     uten_konkurranse(kunngj)
+    leverandører(kunngj)

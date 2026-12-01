@@ -19,20 +19,20 @@
   },
   {
    "Sektor": "Kommuner",
-   "Delkontrakter": 1735,
+   "Delkontrakter": 1719,
    "Med ett tilbud": 340,
    "Andel": "20 %"
   },
   {
-   "Sektor": "Selskaper og andre",
-   "Delkontrakter": 522,
-   "Med ett tilbud": 95,
-   "Andel": "18 %"
+   "Sektor": "Staten",
+   "Delkontrakter": 2201,
+   "Med ett tilbud": 383,
+   "Andel": "17 %"
   },
   {
-   "Sektor": "Staten",
-   "Delkontrakter": 2260,
-   "Med ett tilbud": 390,
+   "Sektor": "Selskaper og andre",
+   "Delkontrakter": 612,
+   "Med ett tilbud": 105,
    "Andel": "17 %"
   },
   {
@@ -43,8 +43,8 @@
   },
   {
    "Sektor": "Fylkeskommuner",
-   "Delkontrakter": 256,
-   "Med ett tilbud": 36,
+   "Delkontrakter": 241,
+   "Med ett tilbud": 33,
    "Andel": "14 %"
   }
  ],

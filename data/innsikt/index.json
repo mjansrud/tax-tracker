@@ -73,6 +73,20 @@
    "skript": "analyse/konkurranse.py"
   },
   {
+   "id": "dominerende-leverandorer",
+   "tema": "Konkurranse",
+   "tittel": "I enkelte markeder vinner én leverandør nesten halvparten av de offentlige konkurransene",
+   "tall": {
+    "verdi": 51.4,
+    "enhet": "%",
+    "tekst": "AVARN SECURITY AS vant 18 av 35 tildelinger av vakttjenester"
+   },
+   "ingress": "Av 5572 tildelingskunngjøringer over EØS-terskelen i 2024–2025 har vi sett på hvem som vinner innen hvert marked. I markeder med minst 30 tildelinger er det størst konsentrasjon innen vakttjenester, der AVARN SECURITY AS vant 18 av 35 (51 %). På tvers av markeder er det de store rådgivings- og IT-selskapene som vinner hos flest ulike oppdragsgivere: NORCONSULT NORGE AS hos 65 og HRP AS hos 64.",
+   "fil": "data/innsikt/dominerende-leverandorer.json",
+   "csv": "data/innsikt/dominerende-leverandorer.csv",
+   "skript": "analyse/konkurranse.py"
+  },
+  {
    "id": "staten-vokser",
    "tema": "Statens drift",
    "tittel": "Lønnskostnadene i staten har vokst 9 % mer enn lønnsveksten siden 2021, og 55 % av økningen er i forsvarssektoren",

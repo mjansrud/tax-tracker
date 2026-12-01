@@ -18,7 +18,7 @@ Bane NOR SF;917082308;Staten;63;12;19.0
 Bergen kommune - Innkjøp konsern;964338531;Kommuner;61;7;11.5
 Sandnes kommune;964965137;Kommuner;57;8;14.0
 Norsk Helsenett SF;994598759;Staten;56;10;17.9
-Oslo kommune v/ Utviklings- og kompetanseetaten;971183675;Staten;56;6;10.7
+Oslo kommune v/ Utviklings- og kompetanseetaten;971183675;Selskaper og andre;56;6;10.7
 AVINOR AS;985198292;Selskaper og andre;56;9;16.1
 Anskaffelser i Akershus, Buskerud og Østfold KO;932593688;Selskaper og andre;54;7;13.0
 Ålesund kommune;929911709;Kommuner;52;11;21.2
@@ -112,7 +112,7 @@ Statsforvalterens fellestjenester;921627009;Staten;13;3;23.1
 Horten kommune;964951284;Kommuner;13;2;15.4
 VOIS - Vestfold Offentlige Innkjøpssamarbeid;916882807;Kommuner;13;3;23.1
 Helse Midt-Norge RHF;983658776;Staten;13;7;53.8
-GAMMEL Ålesund kommune;920415288;Kommuner;12;0;0.0
+GAMMEL Ålesund kommune;920415288;Selskaper og andre;12;0;0.0
 Norsk nukleær dekommisjonering (NND);920440754;Staten;12;4;33.3
 Volda Kommune;939760946;Kommuner;12;1;8.3
 DRAMMEN KOMMUNE;921234554;Kommuner;12;0;0.0
@@ -175,7 +175,7 @@ Oslo kommune v/ Oslo Havn KF;987592567;Kommunale foretak og samarbeid;7;2;28.6
 Sør-Fron Kommune;941827195;Kommuner;7;0;0.0
 Oppdal Kommune;964983003;Kommuner;6;3;50.0
 Eksportfinansiering Norge;926718304;Staten;6;0;0.0
-Vestfold og Telemark fylkeskommune;821227062;Fylkeskommuner;6;0;0.0
+Vestfold og Telemark fylkeskommune;821227062;Selskaper og andre;6;0;0.0
 UNIVERSITETET I INNLANDET;918108467;Staten;6;1;16.7
 Søndre Helgeland Miljøverk IKS (SHMIL);975824845;Kommunale foretak og samarbeid;6;0;0.0
 Trondheim Havn IKS;945510552;Kommunale foretak og samarbeid;6;0;0.0
@@ -204,7 +204,7 @@ Hadsel Kommune;958501420;Kommuner;5;2;40.0
 Setesdal Miljø og Gjenvinning IKS;988575941;Kommunale foretak og samarbeid;5;0;0.0
 KINECT ENERGY AS AVD OSLO;979134851;Selskaper og andre;5;0;0.0
 GASSCO AS;983452841;Selskaper og andre;5;1;20.0
-Viken fylkeskommune;921693230;Fylkeskommuner;5;0;0.0
+Viken fylkeskommune;921693230;Selskaper og andre;5;0;0.0
 The National Archives of Norway;961181399;Staten;5;1;20.0
 Ørland kommune;921806027;Kommuner;5;0;0.0
 Namsos Kommune;942875967;Kommuner;5;2;40.0
@@ -227,7 +227,7 @@ Husbanken;942114184;Staten;4;2;50.0
 Den norske kirke;818066872;Staten;4;0;0.0
 Inventura AS;983351417;Selskaper og andre;4;4;100.0
 Kultur- og likestillingsdepartementet;972417866;Staten;4;0;0.0
-Holmestrand kommune;838500382;Kommuner;4;0;0.0
+Holmestrand kommune;838500382;Selskaper og andre;4;0;0.0
 Institutt for Energiteknikk;959432538;Selskaper og andre;4;0;0.0
 Sirdal kommune;964964165;Kommuner;4;3;75.0
 Frogn kommune;963999089;Kommuner;4;1;25.0
@@ -321,7 +321,7 @@ Aurskog-Høland kommune;948164256;Kommuner;2;0;0.0
 Lillesand kommune;964965404;Kommuner;2;0;0.0
 Rakkestad kommune;945372281;Kommuner;2;0;0.0
 Tokke kommune;964964521;Kommuner;2;0;0.0
-Østfold Fylkeskommune;842952972;Fylkeskommuner;2;2;100.0
+Østfold Fylkeskommune;842952972;Selskaper og andre;2;2;100.0
 Lom kommune;959377677;Kommuner;2;1;50.0
 Drangedal Kommune;933277461;Kommuner;2;1;50.0
 Finansdepartementet;972417807;Staten;2;0;0.0
@@ -341,7 +341,7 @@ Barne- og familiedepartementet;972417793;Staten;2;0;0.0
 Hålogaland Ressursselskap IKS;959019126;Kommunale foretak og samarbeid;2;1;50.0
 Averøy kommune;962378064;Kommuner;2;1;50.0
 Lnett AS;980038408;Selskaper og andre;2;0;0.0
-Ålesundregionens Havnevesen;987673524;Staten;2;0;0.0
+Ålesundregionens Havnevesen;987673524;Selskaper og andre;2;0;0.0
 Solør Renovasjon IKS;970961747;Kommunale foretak og samarbeid;2;1;50.0
 Norsk Polarinstitutt;971022264;Staten;2;1;50.0
 Bjørnafjorden kommune;844458312;Kommuner;2;0;0.0
@@ -365,7 +365,7 @@ THE NORWEGIAN BANKS' GUARANTEE FUND (BANKENES SIKRINGSFOND);940231531;Selskaper 
 Avfall Sør AS;995646137;Selskaper og andre;2;0;0.0
 MOSS KOMMUNALE EIENDOMSSELSKAP KF;981548183;Kommunale foretak og samarbeid;2;0;0.0
 HRP AS;988889245;Selskaper og andre;2;1;50.0
-NDLA;938626367;Fylkeskommuner;2;1;50.0
+NDLA;938626367;Selskaper og andre;2;1;50.0
 Bjerkreim Kommune;970490361;Kommuner;2;0;0.0
 Agder kollektivtrafikk AS;991776524;Kommunale foretak og samarbeid;2;0;0.0
 VEGFINANS AS;983149499;Staten;2;0;0.0
@@ -421,7 +421,7 @@ Sigma2 AS;814864332;Selskaper og andre;1;0;0.0
 22. JULI-SENTERET;922727457;Staten;1;1;100.0
 Oslo kommune v/Bydel Ullern;971022051;Kommunale foretak og samarbeid;1;0;0.0
 KINECT ENERGY AS AVD OSLO;961743982;Selskaper og andre;1;0;0.0
-Haram kommune;926723200;Staten;1;1;100.0
+Haram kommune;926723200;Selskaper og andre;1;1;100.0
 Grieghallen Utbygging AS;926477307;Selskaper og andre;1;0;0.0
 Multiconsult Norge AS;918836519;Selskaper og andre;1;0;0.0
 Midtre Namdal Avfallsselskap IKS;957387969;Kommunale foretak og samarbeid;1;0;0.0

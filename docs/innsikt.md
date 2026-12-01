@@ -23,6 +23,7 @@ Stabile adresser på nettsiden: `data/innsikt/index.json`, `data/innsikt/<id>.js
 - [5 budsjettkapitler brukte minst 10 % mindre enn Stortinget vedtok, fem år på rad](#brukt-mindre-enn-vedtatt)
 - [Nesten hver femte offentlige kontrakt over EØS-terskelen fikk bare ett tilbud](#ett-tilbud)
 - [Offentlige oppdragsgivere varslet 860 kjøp uten konkurranse over EØS-terskelen i 2024–2025](#uten-konkurranse)
+- [I enkelte markeder vinner én leverandør nesten halvparten av de offentlige konkurransene](#dominerende-leverandorer)
 - [Lønnskostnadene i staten har vokst 9 % mer enn lønnsveksten siden 2021, og 55 % av økningen er i forsvarssektoren](#staten-vokser)
 - [Statens konsulentkjøp har falt 5 % i faste kroner siden 2021, mens Forsvarsmateriell har mer enn tredoblet sine](#konsulenter-staten)
 
@@ -215,11 +216,11 @@ I 2024 og 2025 ble 5795 delkontrakter over EØS-terskelverdiene tildelt etter ko
 | Sektor | Delkontrakter | Med ett tilbud | Andel |
 |---|---|---|---|
 | Helseforetak | 442 | 119 | 27 % |
-| Kommuner | 1735 | 340 | 20 % |
-| Selskaper og andre | 522 | 95 | 18 % |
-| Staten | 2260 | 390 | 17 % |
+| Kommuner | 1719 | 340 | 20 % |
+| Staten | 2201 | 383 | 17 % |
+| Selskaper og andre | 612 | 105 | 17 % |
 | Kommunale foretak og samarbeid | 580 | 87 | 15 % |
-| Fylkeskommuner | 256 | 36 | 14 % |
+| Fylkeskommuner | 241 | 33 | 14 % |
 
 **Oppdragsgivere med høyest andel (minst 25 delkontrakter)**
 
@@ -307,11 +308,11 @@ Når en offentlig oppdragsgiver vil kjøpe noe over EØS-terskelen uten konkurra
 | Sektor | Direkte tildelinger | Andel av sektorens kunngjøringer |
 |---|---|---|
 | Helseforetak | 310 | 39 % |
-| Staten | 213 | 8 % |
+| Staten | 212 | 8 % |
 | Kommuner | 207 | 10 % |
-| Selskaper og andre | 69 | 9 % |
+| Selskaper og andre | 72 | 8 % |
 | Kommunale foretak og samarbeid | 35 | 5 % |
-| Fylkeskommuner | 26 | 7 % |
+| Fylkeskommuner | 24 | 7 % |
 
 **Metode.** Intensjonskunngjøringer (VEAT) i TED med prosedyretype «negotiated without prior call for competition» (neg-wo-call), publisert 2024–2025 med norsk oppdragsgiver. Tildelingskunngjøringer med samme prosedyre er med i CSV-en (kolonnen type), men telles ikke, fordi de ofte gjelder samme kjøp som en VEAT. Sektor fra Enhetsregisteret. Andelen per sektor er VEAT delt på alle tildelings- og intensjonskunngjøringer fra sektoren.
 
@@ -342,6 +343,72 @@ Når en offentlig oppdragsgiver vil kjøpe noe over EØS-terskelen uten konkurra
 - [Enhetsregisteret (Brønnøysundregistrene): organisasjonsform og sektor for oppdragsgiverne](https://data.brreg.no/enhetsregisteret/api/docs/index.html)
 
 Data: [`data/innsikt/uten-konkurranse.csv`](../data/innsikt/uten-konkurranse.csv) · Skript: [`analyse/konkurranse.py`](../analyse/konkurranse.py) · Generert 2026-12-01
+
+<a id="dominerende-leverandorer"></a>
+### I enkelte markeder vinner én leverandør nesten halvparten av de offentlige konkurransene
+
+**AVARN SECURITY AS vant 18 av 35 tildelinger av vakttjenester**
+
+Av 5572 tildelingskunngjøringer over EØS-terskelen i 2024–2025 har vi sett på hvem som vinner innen hvert marked. I markeder med minst 30 tildelinger er det størst konsentrasjon innen vakttjenester, der AVARN SECURITY AS vant 18 av 35 (51 %). På tvers av markeder er det de store rådgivings- og IT-selskapene som vinner hos flest ulike oppdragsgivere: NORCONSULT NORGE AS hos 65 og HRP AS hos 64.
+
+*Hvorfor det betyr noe:* Når én leverandør vinner en stor del av konkurransene i et marked, kan det bety at leverandøren er best og billigst, men også at markedet har få aktører. Over tid kan det gi høyere priser for det offentlige.
+
+**Markeder med høyest andel til én leverandør (minst 30 tildelinger)**
+
+| Marked (CPV) | Største leverandør | Vunnet | Andel |
+|---|---|---|---|
+| Vakttjenester (7971) | AVARN SECURITY AS | 18 av 35 | 51 % |
+| Arkitekt-, ingeniør- og inspeksjonstjenester (generelt) (7100) | ASPLAN VIAK AS | 39 av 93 | 42 % |
+| Bemanning og vikartjenester (7962) | BONLIVA AS | 19 av 49 | 39 % |
+| Kjøretøy og transportutstyr (3410) | AYVENS NORGE AS | 11 av 30 | 37 % |
+| Avfallstjenester (9050) | NORSK GJENVINNING AS | 14 av 43 | 33 % |
+| Medisinsk utstyr og legemidler (3314) | MEDIPLAST AS | 9 av 30 | 30 % |
+| Forretningstjenester og rådgivning (7960) | ADECCO NORGE AS | 11 av 37 | 30 % |
+| Avløp, avfall, renhold og miljø (9091) | 4SERVICE EIR RENHOLD AS | 22 av 76 | 29 % |
+
+**Leverandører som vinner hos flest ulike oppdragsgivere**
+
+| Leverandør | Ulike oppdragsgivere | Tildelinger |
+|---|---|---|
+| NORCONSULT NORGE AS | 65 | 114 |
+| HRP AS | 64 | 98 |
+| ASPLAN VIAK AS | 62 | 93 |
+| ATEA AS | 57 | 83 |
+| MULTICONSULT NORGE AS | 47 | 68 |
+| SWECO NORGE AS | 41 | 76 |
+| SOFTWAREONE AS | 40 | 57 |
+| BRAVIDA NORGE AS | 39 | 54 |
+| PRICEWATERHOUSECOOPERS AS | 38 | 51 |
+| AFRY NORWAY ADVISORY AS | 37 | 66 |
+
+**Metode.** Tildelingskunngjøringer i TED 2024–2025 med norsk oppdragsgiver og oppgitt vinner. Marked er de fire første sifrene i hovedkategorien (CPV). En leverandør telles én gang per kunngjøring, også når den vinner flere delkontrakter. Leverandører identifiseres med organisasjonsnummeret oppgitt i kunngjøringen, og navnet hentes fra Enhetsregisteret. Rammeavtaler med flere leverandører gir flere vinnere på samme kunngjøring. Tabellen viser markeder med minst 30 kunngjøringer.
+
+**Forbehold.**
+
+- Bare kontrakter over EØS-terskelen er med. Markedsandel her er andel av kunngjøringer, ikke av kroner.
+- CPV-kodene velges av oppdragsgiveren og kan være upresise, så markedene er grove.
+- Samme selskap kan ha flere organisasjonsnumre (for eksempel hovedenhet og datterselskap) og telles da hver for seg.
+
+**Mulige legitime forklaringer.**
+
+- Noen leverandører har landsdekkende kapasitet som få andre kan tilby (for eksempel vakt og vaskeri for sykehus).
+- Rammeavtaler gjennom innkjøpssamarbeid gjør at samme leverandør vinner hos mange.
+- En leverandør kan vinne mye fordi den faktisk er billigst og best.
+
+**Tips til journalister.**
+
+- Hvor mange tilbydere var det i konkurransene den største leverandøren vant? Koble med funnet om ett tilbud.
+- Har prisene i markedet utviklet seg annerledes enn i markeder med flere aktører?
+- Konkurransetilsynet kan ha vurdert enkelte av markedene.
+
+**Slik etterprøver du.** CSV-en har ett marked per rad med største leverandør og andel. Grunnlaget (ted-tildelinger-*.csv) har vinnerne per kunngjøring.
+
+**Kilder.**
+
+- [TED (Tenders Electronic Daily), Search API v3: norske tildelingskunngjøringer](https://docs.ted.europa.eu/api/latest/search.html)
+- [Enhetsregisteret (Brønnøysundregistrene): organisasjonsform og sektor for oppdragsgiverne](https://data.brreg.no/enhetsregisteret/api/docs/index.html)
+
+Data: [`data/innsikt/dominerende-leverandorer.csv`](../data/innsikt/dominerende-leverandorer.csv) · Skript: [`analyse/konkurranse.py`](../analyse/konkurranse.py) · Generert 2026-12-01
 
 <a id="staten-vokser"></a>
 ### Lønnskostnadene i staten har vokst 9 % mer enn lønnsveksten siden 2021, og 55 % av økningen er i forsvarssektoren
