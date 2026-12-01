@@ -804,144 +804,104 @@
  },
  "roller": [
   {
-   "enhet": "943049467",
+   "enhet": "883889762",
    "rolle": "Daglig leder",
    "rollekode": "DAGL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Stein Ivar Hellestad"
+    "person": "Per Johan Åkerman"
    }
   },
   {
-   "enhet": "943049467",
+   "enhet": "883889762",
    "rolle": "Styrets leder",
    "rollekode": "LEDE",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Ståle Rød"
+    "person": "Richard John Beard"
    }
   },
   {
-   "enhet": "943049467",
+   "enhet": "883889762",
    "rolle": "Styremedlem",
    "rollekode": "MEDL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Frank Heine Jensen"
+    "person": "Nils Elon Hägg"
    }
   },
   {
-   "enhet": "943049467",
+   "enhet": "883889762",
    "rolle": "Styremedlem",
    "rollekode": "MEDL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Gunnar Lauritz Garred"
+    "person": "Nicholas Aleksander Oksanen"
    }
   },
   {
-   "enhet": "943049467",
+   "enhet": "883889762",
    "rolle": "Styremedlem",
    "rollekode": "MEDL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Kristin Holthe"
+    "person": "Anne Elisabeth Kinnander"
    }
   },
   {
-   "enhet": "943049467",
+   "enhet": "883889762",
    "rolle": "Styremedlem",
    "rollekode": "MEDL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Olav Inge Beisland"
+    "person": "Cecilia Eva Maria Ekdahl Krohn"
    }
   },
   {
-   "enhet": "943049467",
+   "enhet": "883889762",
    "rolle": "Styremedlem",
    "rollekode": "MEDL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Linn Rålien Westersø"
+    "person": "Ole Andreas Rasmussen"
    }
   },
   {
-   "enhet": "943049467",
+   "enhet": "883889762",
    "rolle": "Styremedlem",
    "rollekode": "MEDL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Anja Fjeld Lycke"
+    "person": "Vanja Almåsbro Formo"
    }
   },
   {
-   "enhet": "943049467",
-   "rolle": "Varamedlem",
-   "rollekode": "VARA",
+   "enhet": "883889762",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Nils Erlend Jørgensen"
+    "person": "Odd Magne Toresen Altrichter"
    }
   },
   {
-   "enhet": "943049467",
-   "rolle": "Varamedlem",
-   "rollekode": "VARA",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Haakon Ruud"
-   }
-  },
-  {
-   "enhet": "943049467",
-   "rolle": "Varamedlem",
-   "rollekode": "VARA",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Mariann Engestøl"
-   }
-  },
-  {
-   "enhet": "943049467",
-   "rolle": "Varamedlem",
-   "rollekode": "VARA",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Åse Helen Tangen"
-   }
-  },
-  {
-   "enhet": "943049467",
-   "rolle": "Varamedlem",
-   "rollekode": "VARA",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Hennie Barstrand Stornes"
-   }
-  },
-  {
-   "enhet": "943049467",
+   "enhet": "883889762",
    "rolle": "Revisor",
    "rollekode": "REVI",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "orgnr": "976389387",
-    "navn": "ERNST & YOUNG AS"
+    "orgnr": "980211282",
+    "navn": "DELOITTE AS"
    }
   },
   {
@@ -1137,104 +1097,144 @@
    }
   },
   {
-   "enhet": "883889762",
+   "enhet": "943049467",
    "rolle": "Daglig leder",
    "rollekode": "DAGL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Per Johan Åkerman"
+    "person": "Stein Ivar Hellestad"
    }
   },
   {
-   "enhet": "883889762",
+   "enhet": "943049467",
    "rolle": "Styrets leder",
    "rollekode": "LEDE",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Richard John Beard"
+    "person": "Ståle Rød"
    }
   },
   {
-   "enhet": "883889762",
+   "enhet": "943049467",
    "rolle": "Styremedlem",
    "rollekode": "MEDL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Nils Elon Hägg"
+    "person": "Frank Heine Jensen"
    }
   },
   {
-   "enhet": "883889762",
+   "enhet": "943049467",
    "rolle": "Styremedlem",
    "rollekode": "MEDL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Nicholas Aleksander Oksanen"
+    "person": "Gunnar Lauritz Garred"
    }
   },
   {
-   "enhet": "883889762",
+   "enhet": "943049467",
    "rolle": "Styremedlem",
    "rollekode": "MEDL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Anne Elisabeth Kinnander"
+    "person": "Kristin Holthe"
    }
   },
   {
-   "enhet": "883889762",
+   "enhet": "943049467",
    "rolle": "Styremedlem",
    "rollekode": "MEDL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Cecilia Eva Maria Ekdahl Krohn"
+    "person": "Olav Inge Beisland"
    }
   },
   {
-   "enhet": "883889762",
+   "enhet": "943049467",
    "rolle": "Styremedlem",
    "rollekode": "MEDL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Ole Andreas Rasmussen"
+    "person": "Linn Rålien Westersø"
    }
   },
   {
-   "enhet": "883889762",
+   "enhet": "943049467",
    "rolle": "Styremedlem",
    "rollekode": "MEDL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Vanja Almåsbro Formo"
+    "person": "Anja Fjeld Lycke"
    }
   },
   {
-   "enhet": "883889762",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
+   "enhet": "943049467",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Odd Magne Toresen Altrichter"
+    "person": "Nils Erlend Jørgensen"
    }
   },
   {
-   "enhet": "883889762",
+   "enhet": "943049467",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Haakon Ruud"
+   }
+  },
+  {
+   "enhet": "943049467",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Mariann Engestøl"
+   }
+  },
+  {
+   "enhet": "943049467",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Åse Helen Tangen"
+   }
+  },
+  {
+   "enhet": "943049467",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Hennie Barstrand Stornes"
+   }
+  },
+  {
+   "enhet": "943049467",
    "rolle": "Revisor",
    "rollekode": "REVI",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "orgnr": "980211282",
-    "navn": "DELOITTE AS"
+    "orgnr": "976389387",
+    "navn": "ERNST & YOUNG AS"
    }
   },
   {
@@ -1290,97 +1290,107 @@
    }
   },
   {
-   "enhet": "995146126",
+   "enhet": "881894742",
    "rolle": "Daglig leder",
    "rollekode": "DAGL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Morten Leikvoll"
+    "person": "Håkon Dragsund"
    }
   },
   {
-   "enhet": "995146126",
+   "enhet": "881894742",
    "rolle": "Styrets leder",
    "rollekode": "LEDE",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Nils Erik Haukeland"
+    "person": "Håkon Dragsund"
    }
   },
   {
-   "enhet": "995146126",
+   "enhet": "881894742",
    "rolle": "Styremedlem",
    "rollekode": "MEDL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Morten Leikvoll"
+    "person": "Azib Mohammad Banaras"
    }
   },
   {
-   "enhet": "995146126",
+   "enhet": "881894742",
    "rolle": "Styremedlem",
    "rollekode": "MEDL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Anders Lunde"
+    "person": "Christine Biørnstad Wiig"
    }
   },
   {
-   "enhet": "995146126",
+   "enhet": "881894742",
    "rolle": "Styremedlem",
    "rollekode": "MEDL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Merethe Roulund Pallesen"
+    "person": "Øyvind Bjørnson Lunke"
    }
   },
   {
-   "enhet": "995146126",
+   "enhet": "881894742",
    "rolle": "Styremedlem",
    "rollekode": "MEDL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Kristin Alfsvåg Tysse"
+    "person": "Kristina Gyrid Egdetveit Esposito"
    }
   },
   {
-   "enhet": "995146126",
+   "enhet": "881894742",
    "rolle": "Styremedlem",
    "rollekode": "MEDL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Christine Flataker Johannessen"
+    "person": "Espen Myhr Grandalsmo"
    }
   },
   {
-   "enhet": "995146126",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
+   "enhet": "881894742",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Jon Haugervåg"
+    "person": "Trym Haatuft"
    }
   },
   {
-   "enhet": "995146126",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
+   "enhet": "881894742",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Øystein Bøe"
+    "person": "Kirsti Løtveit"
    }
   },
   {
-   "enhet": "995146126",
+   "enhet": "881894742",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Martine Firing"
+   }
+  },
+  {
+   "enhet": "881894742",
    "rolle": "Revisor",
    "rollekode": "REVI",
    "kilde": "brreg",
@@ -1388,6 +1398,17 @@
    "innehaver": {
     "orgnr": "987009713",
     "navn": "PRICEWATERHOUSECOOPERS AS"
+   }
+  },
+  {
+   "enhet": "881894742",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "935701430",
+    "navn": "ENORA AS"
    }
   },
   {
@@ -1571,107 +1592,97 @@
    }
   },
   {
-   "enhet": "881894742",
+   "enhet": "995146126",
    "rolle": "Daglig leder",
    "rollekode": "DAGL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Håkon Dragsund"
+    "person": "Morten Leikvoll"
    }
   },
   {
-   "enhet": "881894742",
+   "enhet": "995146126",
    "rolle": "Styrets leder",
    "rollekode": "LEDE",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Håkon Dragsund"
+    "person": "Nils Erik Haukeland"
    }
   },
   {
-   "enhet": "881894742",
+   "enhet": "995146126",
    "rolle": "Styremedlem",
    "rollekode": "MEDL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Azib Mohammad Banaras"
+    "person": "Morten Leikvoll"
    }
   },
   {
-   "enhet": "881894742",
+   "enhet": "995146126",
    "rolle": "Styremedlem",
    "rollekode": "MEDL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Christine Biørnstad Wiig"
+    "person": "Anders Lunde"
    }
   },
   {
-   "enhet": "881894742",
+   "enhet": "995146126",
    "rolle": "Styremedlem",
    "rollekode": "MEDL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Øyvind Bjørnson Lunke"
+    "person": "Merethe Roulund Pallesen"
    }
   },
   {
-   "enhet": "881894742",
+   "enhet": "995146126",
    "rolle": "Styremedlem",
    "rollekode": "MEDL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Kristina Gyrid Egdetveit Esposito"
+    "person": "Kristin Alfsvåg Tysse"
    }
   },
   {
-   "enhet": "881894742",
+   "enhet": "995146126",
    "rolle": "Styremedlem",
    "rollekode": "MEDL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Espen Myhr Grandalsmo"
+    "person": "Christine Flataker Johannessen"
    }
   },
   {
-   "enhet": "881894742",
-   "rolle": "Varamedlem",
-   "rollekode": "VARA",
+   "enhet": "995146126",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Trym Haatuft"
+    "person": "Jon Haugervåg"
    }
   },
   {
-   "enhet": "881894742",
-   "rolle": "Varamedlem",
-   "rollekode": "VARA",
+   "enhet": "995146126",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Kirsti Løtveit"
+    "person": "Øystein Bøe"
    }
   },
   {
-   "enhet": "881894742",
-   "rolle": "Varamedlem",
-   "rollekode": "VARA",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Martine Firing"
-   }
-  },
-  {
-   "enhet": "881894742",
+   "enhet": "995146126",
    "rolle": "Revisor",
    "rollekode": "REVI",
    "kilde": "brreg",
@@ -1679,17 +1690,6 @@
    "innehaver": {
     "orgnr": "987009713",
     "navn": "PRICEWATERHOUSECOOPERS AS"
-   }
-  },
-  {
-   "enhet": "881894742",
-   "rolle": "Regnskapsfører",
-   "rollekode": "REGN",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "935701430",
-    "navn": "ENORA AS"
    }
   }
  ],
