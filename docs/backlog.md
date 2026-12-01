@@ -7,21 +7,23 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 ## Neste
 - [ ] Innsikt: kommuner som skiller seg ut når utgiftsbehovet (kostnadsnøkkelen) er tatt med.
 - [ ] Innsikt: kostnadsvekst i statlige investeringsprosjekter (styringsramme mot prognose i Prop. 1 S).
-- [ ] De største postene som ikke er fulgt til mottaker (vises under «Hvor langt kan pengene følges?»): innsatsstyrt finansiering per RHF, momskompensasjon per kommune, integreringstilskudd per kommune.
+- [ ] De største postene som ikke er fulgt til mottaker (vises under «Hvor langt kan pengene følges?»): integreringstilskudd per kommune.
 - [ ] Tilskudd (post 70–89) til navngitte mottakere: pristilskudd i jordbruket (post 1150.73), Norad (bistandstråden). Kulturrådet og direkte tilskudd i jordbruket er ferdig. Én kilde om gangen, med kontrollsum mot posten.
 - [ ] Bistand (kap. 150–172) ned til organisasjon og land (egen tråd, Norads statistikk).
 - [ ] Folketrygden: foreldrepenger og fordeling på alder og kommune (antall og snitt for de store ytelsene er ferdig, fra SSB 07778).
 - [ ] Statens kjøp fra leverandører: flere innkjøpere og Doffin under EØS-terskelen.
 - [ ] Kommune: vis utvikling over flere år i KOSTRA og rammetilskudd per innbygger mot landet.
-- [ ] Fylkeskommunene: KOSTRA-tjenester (videregående, fylkesvei, kollektiv).
 
 ## Kvalitet og ytelse
-- [ ] graph.json er stor (2,2 MB rå): del opp (kjerne + lazy-lastede detaljer per område).
+- [ ] graph.json er 2,3 MB rå og 370 kB gzip: del opp (kjerne + lazy-lastede detaljer per område).
 - [ ] Mobil: gjennomgått på 390 px (lister med to linjer, støttetabellen uten formålskolonne). Gjenstår: konsulenttabellen og kommunetabellen.
-- [ ] Tilgjengelighet: tastaturnavigasjon i flyten, kontrast i mørk modus.
+- [ ] Tilgjengelighet: flyten har tastaturnavigasjon. Siden har ikke mørk modus; vurder om det trengs.
 - [ ] Kontroll: varsle når regnskapet avviker kraftig fra bevilgningen (alle kapitler har regnskapskobling i dag).
 
 ## Ferdig
+- [x] Fylkeskommunene: netto driftsutgifter per tjenesteområde mot typisk fylkeskommune (KOSTRA 12163)
+- [x] Momskompensasjon (kap. 1632.61) fordelt på kommunene og fylkeskommunene etter KOSTRA art 729
+- [x] Innsatsstyrt finansiering og momskompensasjon i helse fordelt på RHF-ene (beregnet etter SSB 14022), og videre til helseforetakene
 - [x] Innsikt: ti kildebelagte funn med metode, forbehold, CSV og presseinngang (`data/innsikt/`, `docs/innsikt.md`).
 - [x] Røyktest i CI (scripts/smoke.sh): siden åpnes i headless Chrome på flere ruter før publisering, så en krasj stopper deployen
 - [x] Universiteter og høyskoler: post 260.50 fordelt på institusjonene etter bevilgningsinntekten fra KD (DBH tabell 700)
@@ -45,4 +47,7 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 - [x] Prosjekter med TED-kontrakter, antall tilbud og prosedyre.
 
 ## Notater
+- Integreringstilskudd per kommune (kap. 671.60): IMDi publiserer bare i PDF-rapporter, og SSB har ikke flyktninger per kommune med botid. Utsatt.
+- Pristilskudd i jordbruket (kap. 1150.73): Landbruksdirektoratet har data per jordbruksforetak for 2024 på GitHub, men filnavnet er ukjent og GitHub-sidene er sperret herfra. Industriforetak 2025 finnes (raw.githubusercontent.com/.../pristilskudd/industriforetak2025/dataset.csv).
+- DBH: dbh-data.dataporten-api.no virker uten nøkkel, dbh.hkdir.no/api krever innlogging. Tabelloversikt: /Tabeller/bulk-csv?rptNr=001.
 - Nav sine statistikkfiler (mottakere per ordning) er Excel med varierende oppsett per ordning. Antall mottakere og snittutbetaling for folketrygden krever en egen parser per fil; utsatt.

@@ -82,6 +82,7 @@ export interface Graph {
   ytelser?: Ytelser | null;
   kjopere?: Kjoper[];
   landbruk?: Landbruk | null;
+  fylker?: { aar: number; kilde: string; omrader: { kode: string; navn: string }[]; fylker: Record<string, { navn: string; belop: Record<string, number | null>; perInnbygger: Record<string, number | null> }> } | null;
   uh?: { aar: number; kilde: string; institusjoner: { orgnr: string; navn: string; bevilgning: number }[] } | null;
   kontroll?: { antall: number; bygget: string };
   dekning?: Record<string, number>;

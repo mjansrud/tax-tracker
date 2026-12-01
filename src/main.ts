@@ -211,6 +211,7 @@ function panelNode(n: RNode) {
     ${(G.ledere?.[n.id] ?? []).length ? `<h3>Lederlønn${G.ledere[n.id].length > 5 ? ` (${G.ledere[n.id].length} ledere, de 5 høyeste)` : ''}</h3><ul class="lst">${G.ledere[n.id].map((i) => G.lederlonn[i]).sort((a, b) => (b.total ?? 0) - (a.total ?? 0)).slice(0, 5).map((l) => `<li><span style="flex:1;color:inherit;white-space:normal">${esc(l.rolle)}, ${esc(l.navn)} (${l.aar})</span><span>${l.total ? `<a href="${esc(l.kilde)}" rel="noopener">${fmtKr(l.total)}</a>` : '–'}</span></li>`).join('')}</ul>${G.ledere[n.id].length > 5 ? '<p class="sub"><a href="#lederlonn">Se alle i lederlønnstabellen</a></p>' : ''}` : ''}
     ${n.id === 'mottaker-kommunene' ? kostraPanel() : ''}
     ${kommunePanel(n)}
+    ${fylkePanel(n.id)}
     ${stottePanel(n.id)}
     ${kjoperPanel(n.id)}
     ${n.orgnr && orgs.has(n.orgnr) ? `<p class="sub"><a href="#o-${n.orgnr}">Se alt ${esc(titleCase(n.navn))} har fått</a> · <a href="${brreg(n.orgnr)}" rel="noopener">Brønnøysundregistrene</a></p>` : ""}
@@ -724,10 +725,27 @@ function kommunePanel(n: RNode) {
     ${k.innbyggere ? `<li><span style="flex:1;color:inherit">Innbyggere</span><span>${k.innbyggere.toLocaleString('nb-NO')}</span></li>` : ''}</ul>
     ${(() => { const L = G.landbruk, l = L?.kommuner[k.kode]; if (!L || !l) return ''; const fy = `landbruk-${k.kode.slice(0, 2)}`;
       return `<p class="sub">I tillegg fikk ${l.antall.toLocaleString('nb-NO')} jordbruksforetak i kommunen ${fmtKr(l.sum)} i produksjons- og avløsertilskudd fra staten (søknadsår ${L.aar}, <a href="${esc(G.kilder[L.kilde]?.url ?? '')}" rel="noopener">Landbruksdirektoratet</a>).${byId.has(fy) ? ` <a href="#n-${fy}">Se foretakene i fylket</a>.` : ''}</p>`; })()}
-    <p class="sub">Rammetilskudd${per(k.ramme)}. Beløpet øverst er ${G.meta.aar}-budsjettet fordelt etter kommunens andel i ${y}, så det er et anslag. Tallene i denne lista er fra kommuneregnskapet.</p>
+    <p class="sub">Rammetilskudd${per(k.ramme)}. Beløpet øverst er rammetilskuddet og momskompensasjonen i ${G.meta.aar}-budsjettet, fordelt etter mottakerens andel i ${y}, så det er et anslag. Se «Pengene kommer fra» under. Tallene i denne lista er fra kommuneregnskapet.</p>
     ${n.type === 'mottaker' && n.id.startsWith('kommune-') ? kommuneHtml(k.kode, true) : ''}`;
 }
 
+function fylkePanel(id: string) {
+  const F = G.fylker, f = F?.fylker[id]; if (!F || !f) return '';
+  const alle = Object.values(F.fylker);
+  const med = (k: string) => { const v = alle.map((x) => x.perInnbygger[k]).filter((x): x is number => x != null).sort((a, b) => a - b); return v.length ? v[Math.floor(v.length / 2)] : null; };
+  const sub = F.omrader.filter((o) => /^\d+$/.test(o.kode));
+  const ordnet = F.omrader.filter((o) => !/^\d+$/.test(o.kode)).flatMap((o) => o.kode === 'FGF4' ? [o, ...sub] : [o]);
+  const rows = ordnet.map((o) => {
+    const v = f.perInnbygger[o.kode], m = med(o.kode); if (v == null || m == null || m <= 0) return '';
+    const sub = /^\d+$/.test(o.kode);
+    return `<tr><td>${sub ? '&nbsp;&nbsp;– ' : ''}${esc(o.navn)}</td><td class="num${v >= m * 1.5 ? ' hot' : ''}"><b>${nok(v)}</b></td><td class="num">${nok(m)}</td></tr>`;
+  }).join('');
+  const k = G.kilder[F.kilde];
+  return `<h3>Hva fylkeskommunen bruker pengene på (${F.aar})</h3><p class="sub">Netto driftsutgifter per innbygger, mot typisk fylkeskommune (medianen). Oransje er minst 50 % over.</p>
+    <table class="ktab tight"><thead><tr><th>Tjeneste</th><th class="num">Fylket</th><th class="num">Typisk</th></tr></thead><tbody>${rows}</tbody></table>
+    <p class="sub"><b>Kan ha en god grunn:</b> Spredt bosetting, lange avstander, ferjer og båtruter gir høyere kostnader per innbygger.</p>
+    <p class="src">Kilde: <a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a>.</p>`;
+}
 function setupKommune() {
   const K = G.kostra; if (!K) { $('kommune').hidden = true; return; }
   const list = Object.entries(K.kommuner).sort((a, b) => a[1].navn.localeCompare(b[1].navn, 'nb'));
@@ -819,7 +837,7 @@ async function main() {
   setupStotte();
   setupDekning();
   if (G.kontroll) $("kontroll").textContent = `Ved siste oppdatering (${new Date(G.kontroll.bygget).toLocaleDateString("nb-NO", { day: "numeric", month: "long", year: "numeric" })}) stemte alle ${G.kontroll.antall.toLocaleString("nb-NO")} kontrollsummene til kronen. Blant annet sender hvert ledd i pengestrømmen videre nøyaktig det det får inn.`;
-  const used = new Set<string>([...G.flyt.map((f) => f.kilde), ...Object.values(G.noder).map((n) => n.kilde ?? ''), ...Object.keys(G.kilder).filter((k) => /^(regnskap|raadata|saldert20|kostra|stotte|helse|forskning|kultur|ytelser|kjoper-|landbruk)/.test(k))]);
+  const used = new Set<string>([...G.flyt.map((f) => f.kilde), ...Object.values(G.noder).map((n) => n.kilde ?? ''), ...Object.keys(G.kilder).filter((k) => /^(regnskap|raadata|saldert20|kostra|stotte|helse|forskning|kultur|ytelser|kjoper-|landbruk|uh|moms|fylker)/.test(k))]);
   const srcs = [...Object.entries(G.kilder).filter(([k]) => used.has(k)).map(([, k]) => k), ...new Map(G.signaler.flatMap((s) => s.kilder).map((k) => [k.url, k])).values()];
   const ted = srcs.filter((k) => /ted\.europa\.eu/.test(k.url)), other = srcs.filter((k) => !ted.includes(k));
   const li = (k: { url: string; tittel: string }) => `<li><a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a></li>`;

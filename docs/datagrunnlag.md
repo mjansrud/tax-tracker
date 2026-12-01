@@ -18,6 +18,8 @@ Tallene ligger i `data/seed/`, og `scripts/build-graph.ts` kontrollerer alle sum
 | Største leverandører per statlig innkjøper | Kontraktskunngjøringer i TED, samlet i `data/kjopere/` av innhenteren (se innhenter.md) | kr (kontraktsverdi) |
 | Hvem som får produksjons- og avløsertilskudd i jordbruket | Landbruksdirektoratets åpne data på GitHub (ett beløp per foretak), hentet med `scripts/fetch-landbruk.ts` til `data/seed/landbruk-YYYY.json` | kr |
 | Universiteter og høyskoler: bevilgning fra KD per institusjon | DBH (HK-dir) tabell 700, saldobalanse, hentet med `scripts/fetch-uh.ts` til `data/seed/uh-YYYY.json` | kr |
+| Hva fylkeskommunene bruker pengene på | SSB KOSTRA 12163, hentet med `scripts/fetch-fylker.ts` til `data/seed/fylker.json` | kr per innbygger |
+| Momskompensasjon per kommune og fylkeskommune | SSB KOSTRA 12367, 12368, 13552 og 13548 (art 729), hentet med `scripts/fetch-moms.ts` til `data/seed/moms.json` | kr |
 | Hva kommunene bruker penger på, per kommune og tjeneste | SSB, KOSTRA tabell 12362 (netto driftsutgifter, kommunekonsern), hentet med `scripts/fetch-kostra.ts` til `data/seed/kostra.json` | 1000 kr og kr per innbygger |
 
 ## Kontrollsummer (alle stemmer til kronen)
@@ -55,6 +57,8 @@ Oljefondet og statsbankenes utlån holdes utenfor. Klassifiseringen summerer til
 - Foretakene kjøper tjenester av hverandre (f.eks. IKT fra Sykehuspartner), så summen av driftskostnadene er høyere enn regionens netto kostnader. Andelene er likevel den beste åpne indikatoren på hvor pengene ender.
 - Private ideelle sykehus med driftsavtale (Lovisenberg, Diakonhjemmet, Haraldsplass m.fl.) er med under sitt RHF. Felleseide foretak (Sykehusinnkjøp, Luftambulansetjenesten, Pasientreiser, Sykehusbygg) er ikke fordelt.
 
+- Innsatsstyrt finansiering (post 732.76) og momskompensasjon (post 732.80) fordeles på RHF-ene etter regionens kostnader til somatikk og totale driftskostnader (SSB 14022), merket «beregnet». Derfra følger de basisbevilgningen ned til helseforetakene.
+
 ## Forskningsrådet
 - Prosjektbanken gir bevilget beløp per år fordelt på sektor, type institusjon og institusjon. Vi henter fjoråret og kontrollerer at sektorene summerer til totalen.
 - Forskningsrådets driftsposter går til noden «Forskningsrådets egen drift». Resten fordeles på sektorene og institusjonene etter andelene i Prosjektbanken, og er merket «beregnet».
@@ -88,6 +92,10 @@ Oljefondet og statsbankenes utlån holdes utenfor. Klassifiseringen summerer til
 - DBH-tabell 700 har saldobalansen til de statlige institusjonene. Konto 3900, 3901, 3902 og 3905 er inntekt fra bevilgning fra Kunnskapsdepartementet. Videreformidling (3903, 3908) er holdt utenfor.
 - Post 260.50 fordeles på universitetene og høyskolene etter denne andelen, merket «beregnet». Direktorater i samme tabell (HK-dir, Sikt, NOKUT og andre) er holdt utenfor.
 - Den faktiske fordelingen står i Prop. 1 S og tildelingsbrevene, men regjeringen.no stenger for automatiske kall.
+
+## Momskompensasjon
+- Kommunene og fylkeskommunene får tilbake merverdiavgift gjennom kap. 1632 post 61. KOSTRA art 729 viser hvor mye hver mottaker fikk i drift (tabell 12367 og 12368) og investering (13552 og 13548).
+- Posten fordeles etter denne andelen og er merket «beregnet». Oslo kommune og Oslo fylke er slått sammen.
 
 ## Støtteregisteret
 - Alle tildelinger med tildelingsdato i fjoråret hentes (rundt 6 000) og summeres per giver og mottaker (org.nr.). De 150 største mottakerne per giver lagres med navn; resten summeres.
