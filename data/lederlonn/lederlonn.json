@@ -369,6 +369,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 78,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 359208000,
     "regnskapsaar": "2025"
    },
@@ -405,6 +406,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 190,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 8961000000,
     "regnskapsaar": "2025"
    },
@@ -441,6 +443,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 2471,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 20205000000,
     "regnskapsaar": "2025"
    },
@@ -477,6 +480,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 10103,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 25289000000,
     "regnskapsaar": "2025"
    },
@@ -513,6 +517,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": null,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 1192440000,
     "regnskapsaar": "2025"
    },
@@ -549,6 +554,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": null,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 1192440000,
     "regnskapsaar": "2025"
    },
@@ -585,6 +591,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 666,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 2422196000,
     "regnskapsaar": "2025"
    },
@@ -621,6 +628,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 666,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 2422196000,
     "regnskapsaar": "2025"
    },
@@ -657,6 +665,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 25,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 544751404,
     "regnskapsaar": "2025"
    },
@@ -693,6 +702,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 25,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 544751404,
     "regnskapsaar": "2025"
    },
@@ -729,6 +739,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 31,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 398159000,
     "regnskapsaar": "2025"
    },
@@ -765,6 +776,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 31,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 398159000,
     "regnskapsaar": "2025"
    },
@@ -801,6 +813,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 563,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": null,
     "regnskapsaar": null
    },
@@ -837,6 +850,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 563,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": null,
     "regnskapsaar": null
    },
@@ -873,6 +887,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 533,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 1786806000,
     "regnskapsaar": "2025"
    },
@@ -909,6 +924,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 533,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 1786806000,
     "regnskapsaar": "2025"
    },
@@ -945,6 +961,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 1514,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 6253000000,
     "regnskapsaar": "2025"
    },
@@ -981,6 +998,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 1514,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 6253000000,
     "regnskapsaar": "2025"
    },
@@ -1017,6 +1035,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 72,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 686133000,
     "regnskapsaar": "2025"
    },
@@ -1053,6 +1072,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 72,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 686133000,
     "regnskapsaar": "2025"
    },
@@ -1089,6 +1109,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 21,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 155227225,
     "regnskapsaar": "2025"
    },
@@ -1125,6 +1146,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 21,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 155227225,
     "regnskapsaar": "2025"
    },
@@ -1161,6 +1183,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 10103,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 25289000000,
     "regnskapsaar": "2025"
    },
@@ -1197,6 +1220,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 10103,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 25289000000,
     "regnskapsaar": "2025"
    },
@@ -1233,6 +1257,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 41,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 561279000,
     "regnskapsaar": "2025"
    },
@@ -1269,6 +1294,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 41,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 561279000,
     "regnskapsaar": "2025"
    },
@@ -1305,6 +1331,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 61,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 1356584004,
     "regnskapsaar": "2025"
    },
@@ -1341,6 +1368,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 61,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 1356584004,
     "regnskapsaar": "2025"
    },
@@ -1377,6 +1405,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": null,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 47228000000,
     "regnskapsaar": "2025"
    },
@@ -1413,6 +1442,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": null,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 47228000000,
     "regnskapsaar": "2025"
    },
@@ -1449,6 +1479,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 7,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 322052000,
     "regnskapsaar": "2025"
    },
@@ -1485,6 +1516,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 7,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 322052000,
     "regnskapsaar": "2025"
    },
@@ -1521,6 +1553,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 100,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 448992000,
     "regnskapsaar": "2025"
    },
@@ -1557,6 +1590,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 1072,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 5974670000,
     "regnskapsaar": "2025"
    },
@@ -1593,6 +1627,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -1629,6 +1664,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -1665,6 +1701,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -1701,6 +1738,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -1737,6 +1775,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -1773,6 +1812,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -1809,6 +1849,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -1845,6 +1886,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -1881,6 +1923,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -1917,6 +1960,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -1953,6 +1997,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -1989,6 +2034,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -2025,6 +2071,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -2061,6 +2108,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -2097,6 +2145,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -2133,6 +2182,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -2169,6 +2219,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -2205,6 +2256,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -2241,6 +2293,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -2277,6 +2330,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -2313,6 +2367,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -2349,6 +2404,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -2385,6 +2441,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 8941,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 10757716000,
     "regnskapsaar": "2025"
    },
@@ -2421,6 +2478,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 4767,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 6212063000,
     "regnskapsaar": "2025"
    },
@@ -2457,6 +2515,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 100,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 33806909789,
     "regnskapsaar": "2025"
    },
@@ -2493,6 +2552,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 100,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 33806909789,
     "regnskapsaar": "2025"
    },
@@ -2529,6 +2589,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 100,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 33806909789,
     "regnskapsaar": "2025"
    },
@@ -2565,6 +2626,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 100,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 33806909789,
     "regnskapsaar": "2025"
    },
@@ -2601,6 +2663,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 100,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 33806909789,
     "regnskapsaar": "2025"
    },
@@ -2637,6 +2700,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 100,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 33806909789,
     "regnskapsaar": "2025"
    },
@@ -2673,6 +2737,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 100,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 33806909789,
     "regnskapsaar": "2025"
    },
@@ -2709,6 +2774,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 8941,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 10757716000,
     "regnskapsaar": "2025"
    },
@@ -2745,6 +2811,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 150,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 27442339000,
     "regnskapsaar": "2025"
    },
@@ -2781,6 +2848,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 150,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 27442339000,
     "regnskapsaar": "2025"
    },
@@ -2817,6 +2885,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 150,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 27442339000,
     "regnskapsaar": "2025"
    },
@@ -2853,6 +2922,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 2056,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 7054135000,
     "regnskapsaar": "2025"
    },
@@ -2889,6 +2959,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 1014,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 2195934829,
     "regnskapsaar": "2025"
    },
@@ -2925,6 +2996,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 2976,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 18707000000,
     "regnskapsaar": "2025"
    },
@@ -2961,6 +3033,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 255,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": null,
     "regnskapsaar": "2025"
    },
@@ -2997,6 +3070,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 533,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 1786806000,
     "regnskapsaar": "2025"
    },
@@ -3033,6 +3107,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 2790,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 3470483000,
     "regnskapsaar": "2025"
    },
@@ -3069,6 +3144,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 41,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 561279000,
     "regnskapsaar": "2025"
    },
@@ -3105,6 +3181,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 31,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 398159000,
     "regnskapsaar": "2025"
    },
@@ -3141,6 +3218,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": null,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 47228000000,
     "regnskapsaar": "2025"
    },
@@ -3177,6 +3255,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 136,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 2252603000,
     "regnskapsaar": "2025"
    },
@@ -3213,6 +3292,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 449,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 840055398,
     "regnskapsaar": "2025"
    },
@@ -3249,6 +3329,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 2623,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 13912399104,
     "regnskapsaar": "2025"
    },
@@ -3285,6 +3366,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 133,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 618755000,
     "regnskapsaar": "2025"
    },
@@ -3321,6 +3403,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 133,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 618755000,
     "regnskapsaar": "2025"
    },
@@ -3357,6 +3440,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 5640,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 20692000000,
     "regnskapsaar": "2025"
    },
@@ -3393,6 +3477,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 5640,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 20692000000,
     "regnskapsaar": "2025"
    },
@@ -3429,6 +3514,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 5640,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 20692000000,
     "regnskapsaar": "2025"
    },
@@ -3465,6 +3551,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 5640,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 20692000000,
     "regnskapsaar": "2025"
    },
@@ -3501,6 +3588,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 5640,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 20692000000,
     "regnskapsaar": "2025"
    },
@@ -3537,6 +3625,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 5640,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 20692000000,
     "regnskapsaar": "2025"
    },
@@ -3573,6 +3662,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 5640,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 20692000000,
     "regnskapsaar": "2025"
    },
@@ -3609,6 +3699,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 5640,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 20692000000,
     "regnskapsaar": "2025"
    },
@@ -3645,6 +3736,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 5640,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 20692000000,
     "regnskapsaar": "2025"
    },
@@ -3681,6 +3773,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 463,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 57581000000,
     "regnskapsaar": "2025"
    },
@@ -3717,6 +3810,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 463,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 57581000000,
     "regnskapsaar": "2025"
    },
@@ -3753,6 +3847,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 463,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 57581000000,
     "regnskapsaar": "2025"
    },
@@ -3789,6 +3884,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 142,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 243607628,
     "regnskapsaar": "2025"
    },
@@ -3825,6 +3921,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 2491,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 20827000000,
     "regnskapsaar": "2025"
    },
@@ -3861,6 +3958,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 61,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 1356584004,
     "regnskapsaar": "2025"
    },
@@ -3897,6 +3995,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": null,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 1192440000,
     "regnskapsaar": "2025"
    },
@@ -3933,6 +4032,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 7,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 322052000,
     "regnskapsaar": "2025"
    },
@@ -3969,6 +4069,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 120,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 16706000000,
     "regnskapsaar": "2025"
    },
@@ -4005,6 +4106,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 120,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 16706000000,
     "regnskapsaar": "2025"
    },
@@ -4041,6 +4143,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 124,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 18864000000,
     "regnskapsaar": "2025"
    },
@@ -4077,6 +4180,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 124,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 18864000000,
     "regnskapsaar": "2025"
    },
@@ -4113,6 +4217,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 30,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 5014371000,
     "regnskapsaar": "2025"
    },
@@ -4149,6 +4254,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 14,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 161101668,
     "regnskapsaar": "2025"
    },
@@ -4217,6 +4323,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": null,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 13500725,
     "regnskapsaar": "2025"
    },
@@ -4253,6 +4360,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 45,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 85887226,
     "regnskapsaar": "2025"
    },
@@ -4289,6 +4397,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 127,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 91932160,
     "regnskapsaar": "2025"
    },
@@ -4325,6 +4434,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 105,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 111636971,
     "regnskapsaar": "2025"
    },
@@ -4361,6 +4471,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 30,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 96279000,
     "regnskapsaar": "2025"
    },
@@ -4397,6 +4508,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 426,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 13787510000,
     "regnskapsaar": "2025"
    },
@@ -4433,6 +4545,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 202,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 26658522000,
     "regnskapsaar": "2025"
    },
@@ -4469,6 +4582,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 202,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 26658522000,
     "regnskapsaar": "2025"
    },
@@ -4505,6 +4619,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 101,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 10213000000,
     "regnskapsaar": "2025"
    },
@@ -4541,6 +4656,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 101,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 10213000000,
     "regnskapsaar": "2025"
    },
@@ -4577,6 +4693,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 190,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 129434612000,
     "regnskapsaar": "2025"
    },
@@ -4613,6 +4730,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 190,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 129434612000,
     "regnskapsaar": "2025"
    },
@@ -4649,6 +4767,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 14709,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 19055531000,
     "regnskapsaar": "2025"
    },
@@ -4685,6 +4804,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 14709,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 19055531000,
     "regnskapsaar": "2025"
    },
@@ -4721,6 +4841,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 7421,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 9705852055,
     "regnskapsaar": "2025"
    },
@@ -4757,6 +4878,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 120,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 16706000000,
     "regnskapsaar": "2025"
    },
@@ -4793,6 +4915,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 120,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 16706000000,
     "regnskapsaar": "2025"
    },
@@ -4829,6 +4952,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 53,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 1464060000,
     "regnskapsaar": "2025"
    },
