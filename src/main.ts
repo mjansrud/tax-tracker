@@ -135,7 +135,7 @@ function list(title: string, flows: Flyt[], key: 'fra' | 'til', max = 8) {
 function panelNode(n: RNode) {
   const sigs = deepSignals(n.id);
   const direct = sigBy.get(n.id) ?? [];
-  const below = sigs.filter((s) => !direct.includes(s));
+  const below = sigs.filter((s) => !direct.includes(s) && s.styrke !== 'ukjent');
   const rel = G.relasjoner.filter((r) => r.fra === n.id);
   const kilde = n.kilde ? G.kilder[n.kilde] : undefined;
   const typ = n.type === 'kapittel' && n.kap ? `Budsjettkapittel ${n.kap}` : n.type === 'mottaker' && n.orgType ? `Mottaker · ${n.orgType}` : TYPE[n.type];
@@ -147,7 +147,7 @@ function panelNode(n: RNode) {
     ${n.forklaring ? `<p>${esc(n.forklaring)}</p>` : ''}
     ${n.merknad ? `<p class="sub">${esc(n.merknad)}</p>` : ''}
     ${direct.length ? `<h3>Signaler</h3>${direct.map((s) => sigCard(s)).join('')}` : ''}
-    ${below.length ? `<h3>Signaler lenger ned (${below.length})</h3><ul class="lst">${below.map((s) => `<li><button data-go="${esc(s.noder[0])}">${esc(s.tittel)}</button><span>${esc(SIGTYPE[s.type] ?? '')}</span></li>`).join('')}</ul>` : ''}
+    ${below.length ? `<h3>Signaler lenger ned (${below.length})</h3><ul class="lst">${below.slice(0, 6).map((s) => `<li><button data-go="${esc(s.noder[0])}">${esc(s.tittel)}</button><span>${esc(SIGTYPE[s.type] ?? '')}</span></li>`).join('')}${below.length > 6 ? `<li><a href="#signaler" style="padding:9px 0">Se alle ${below.length} signaler</a></li>` : ''}</ul>` : ''}
     ${rel.length ? `<h3>Prosjekter med penger herfra</h3><ul class="lst">${rel.map((r) => `<li><button data-go="${esc(r.til)}">${esc(byId.get(r.til)!.navn)}</button><span>flerårig</span></li>`).join('')}</ul><p class="sub">${esc(rel[0].tekst)}</p>` : ''}
     ${list('Pengene går til', outF.get(n.id) ?? [], 'til')}
     ${list('Pengene kommer fra', inF.get(n.id) ?? [], 'fra', 5)}
@@ -275,6 +275,20 @@ function setupSignals() {
   draw();
 }
 
+// ---------- Hundrelappen ----------
+function hundred() {
+  const flows = (outF.get('statskassen') ?? []).filter((f) => !byId.get(f.til)!.ikkeForbruk);
+  const top = flows.slice(0, 6);
+  const rest = G.meta.forbruk - sum(top);
+  const shades = ['#10223a', '#1c3a5e', '#285380', '#356b9f', '#4583b8', '#5b9ccc', '#7b8a9c'];
+  const seg = (id: string | null, name: string, v: number, i: number) => {
+    const kr = (v / G.meta.forbruk) * 100;
+    return `<button ${id ? `data-go="${esc(id)}"` : 'data-go="statskassen"'} style="flex:${kr.toFixed(2)};--seg:${shades[i]}" title="${esc(name)}: ${kr.toFixed(0)} kr av 100"><b>${Math.round(kr)} kr</b><span>${esc(name)}</span></button>`;
+  };
+  $('hundred').innerHTML = `<p class="cap">Av hver hundrelapp staten bruker i ${G.meta.aar}, går</p><div class="hbar">${top.map((f, i) => seg(f.til, label(byId.get(f.til)!), f.belop, i)).join('')}${seg(null, 'Alt annet', rest, 6)}</div>
+    <p class="hnote">Uten innskudd i oljefondet og utlån i statsbankene, som er sparing og lån, ikke forbruk. Klikk på en del for å se hva pengene går til.</p>`;
+}
+
 // ---------- Oppstart ----------
 async function main() {
   $('panel').innerHTML = '<p class="sub">Laster budsjettdata …</p>';
@@ -297,6 +311,7 @@ async function main() {
   });
   setupSearch();
   setupSignals();
+  hundred();
   const used = new Set<string>([...G.flyt.map((f) => f.kilde), ...Object.values(G.noder).map((n) => n.kilde ?? '')]);
   $('sources').innerHTML = Object.entries(G.kilder).filter(([k]) => used.has(k)).map(([, k]) => `<li><a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a></li>`).join('')
     + [...new Map(G.signaler.flatMap((s) => s.kilder).map((k) => [k.url, k])).values()].map((k) => `<li><a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a></li>`).join('');

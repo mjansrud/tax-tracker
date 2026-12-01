@@ -10,7 +10,8 @@
     "preview": "vite preview",
     "data:fetch": "node scripts/fetch-all.ts",
     "data:build": "node scripts/build-graph.ts",
-    "test": "node --test scripts/*.test.ts"
+    "test": "node --test scripts/*.test.ts",
+    "shots": "bash scripts/shots.sh"
   },
   "engines": {
     "node": ">=22.18"

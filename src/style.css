@@ -40,6 +40,16 @@ button,input{font:inherit}
 .hero{padding-block:8px clamp(24px,3vw,40px)}
 .hero p{max-width:70ch;margin:0;font-size:17px}
 
+/* Hundrelappen */
+.hundred{margin:4px 0 22px}
+.hundred .cap{font-size:15px;margin:0 0 8px;font-weight:600}
+.hbar{display:flex;gap:3px;height:58px;border-radius:10px;overflow:hidden}
+.hbar button{all:unset;cursor:pointer;background:var(--seg,#10223a);color:#fff;display:flex;flex-direction:column;justify-content:center;padding:0 10px;min-width:0;overflow:hidden;white-space:nowrap}
+.hbar button b{font:600 20px/1 Outfit,sans-serif}.hbar button span{font-size:12px;overflow:hidden;text-overflow:ellipsis}
+.hbar button:hover,.hbar button:focus-visible{filter:brightness(1.25);outline:2px solid var(--acc);outline-offset:-2px}
+.hnote{font-size:13px;margin:6px 0 0;opacity:.85}
+@media(max-width:600px){.hbar{height:64px}.hbar button{padding:0 6px}.hbar button span{display:none}.hbar button b{font-size:16px}}
+
 /* Arbeidsflate */
 .work{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:28px;padding-block:28px 40px;align-items:start}
 .crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:2px 6px;font-size:15px;min-height:44px}
