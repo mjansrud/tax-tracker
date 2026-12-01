@@ -373,7 +373,7 @@ if (existsSync(join(ROOT, 'data/kjopere/index.json'))) {
       tabell: ted?.tittel, beregning: 'Summert per leverandør. Kontrakter delt mellom flere vinnere er holdt utenfor «alene»-summen. Tildelt kontraktsverdi, ikke utbetalinger. Rammeavtaler oppgis ofte med maksimal verdi.' };
     kjopere.push({ id: d.id, navn: d.navn, node, kilde: kid, fra: d.periode_fra, sum: d.sum_kjent_kontraktsverdi_nok, kunngjoringer: d.antall_kunngjoringer,
       leverandorer: d.leverandorer.length, merknad: d.budsjett?.merknad ?? null, signaler: (d.signaler ?? []).map((s: any) => ({ type: s.type, tekst: s.tekst })),
-      topp: d.leverandorer.slice(0, 25).map((l: any) => ({ orgnr: /^\d{9}$/.test(l.orgnr ?? '') ? l.orgnr : '', navn: l.navn, land: l.land, sum: l.sum_alene_nok, antall: l.antall_kontrakter, delt: l.sum_delt_nok, ettTilbud: l.ett_tilbud, utenKonk: l.uten_konkurranse })) });
+      topp: d.leverandorer.slice(0, 25).map((l: any) => ({ orgnr: /^\d{9}$/.test(l.orgnr ?? '') ? l.orgnr : '', navn: l.navn ?? d.aktorer?.[l.orgnr]?.navn ?? `Org.nr. ${l.orgnr}`, land: l.land, sum: l.sum_alene_nok, antall: l.antall_kontrakter, delt: l.sum_delt_nok, ettTilbud: l.ett_tilbud, utenKonk: l.uten_konkurranse })) });
   }
 }
 
@@ -398,6 +398,26 @@ let landbruk: any = null;
     }
     landbruk = { aar: d.aar, kilde: 'landbruk', total: d.total, antall: d.antall, median: d.median, p90: d.p90, topp10andel: d.topp10andel, ordninger: d.ordninger,
       fylker: Object.fromEntries(fylker.map(([k, v]) => [`landbruk-${k}`, { navn: fy(k), sum: v.sum, antall: v.antall, topp: v.topp }])), topp: d.topp.slice(0, 25), kommuner: d.kommuner };
+  }
+}
+
+// 5j. Universiteter og høyskoler: post 260.50 fordelt på institusjonene etter bevilgningsinntekten fra KD (DBH)
+let uh: any = null;
+{
+  const f = listJson('data/seed').filter((x) => /uh-\d{4}\.json$/.test(x)).sort().pop();
+  if (f && noder['post-260-50']) {
+    const d = readJson<any>(f);
+    // Saldobalansen har også direktorater og andre virksomheter under KD; bare utdanningsinstitusjonene får post 50.
+    const inst = d.institusjoner.filter((i: any) => /UNIVERSITET|HØGSKOL|HØYSKOL|HØGSKULE|ALLASKUVLA|NTNU|OSLOMET/i.test(i.navn));
+    kilder.uh = { tittel: d.kilde.tittel, url: d.kilde.url, data: d.kilde.data, type: 'offentlig_primær', hentet: d.hentet,
+      tabell: `Tabell 700, årsregnskap ${d.aar}, konto ${d.konti.join(', ')} (inntekt fra bevilgning fra Kunnskapsdepartementet)`, beregning: 'Summert per organisasjonsnummer. Videreformidlet bevilgning er holdt utenfor.' };
+    kilder['uh-fordeling'] = { tittel: `Beregnet: post 260.50 i ${AAR} fordelt etter institusjonenes bevilgning fra KD i ${d.aar} (DBH)`, url: d.kilde.url, type: 'beregning',
+      beregning: `Beløp = post 260.50 i saldert budsjett ${AAR} × institusjonens andel av bevilgningsinntekten fra KD i årsregnskapet ${d.aar}. Den faktiske fordelingen står i Prop. 1 S og tildelingsbrevene.` };
+    fordel('post-260-50', inst.map((i: any) => [`uh-${i.orgnr}`, titleCaseNo(i.navn).replace(/^Norges Teknisk-Naturvitenskapelige Universitet NTNU$/, 'NTNU'), i.bevilgning, { orgType: 'universitet', orgnr: i.orgnr }]), 'universitet', 'uh-fordeling', 'uh');
+    uh = { aar: d.aar, kilde: 'uh', institusjoner: inst };
+    // Innkjøperne UiO, NTNU, UiB og UiT kobles til institusjonsnoden i stedet for kapitlet
+    const UHK: Record<string, string> = { uio: '971035854', ntnu: '974767880', uib: '874789542', uit: '970422528' };
+    for (const k of kjopere) if (UHK[k.id] && noder[`uh-${UHK[k.id]}`]) k.node = `uh-${UHK[k.id]}`;
   }
 }
 
@@ -574,7 +594,7 @@ if (feil.length) {
 
 const graph: Graph = {
   meta: { aar: AAR, generert: new Date().toISOString(), budsjett: 'Saldert budsjett 2026', total: ut, forbruk, versjon: '0.2' },
-  kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, direktorer, kostra, virksomheter, stotte, ytelser, kjopere, landbruk, dekning, ufulgt: ufulgt.sort((a, b) => b.belop - a.belop).slice(0, 20), kontroll: { antall: kontroller, bygget: new Date().toISOString().slice(0, 10) },
+  kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, direktorer, kostra, virksomheter, stotte, ytelser, kjopere, landbruk, uh, dekning, ufulgt: ufulgt.sort((a, b) => b.belop - a.belop).slice(0, 20), kontroll: { antall: kontroller, bygget: new Date().toISOString().slice(0, 10) },
 };
 mkdirSync(join(ROOT, 'public/data'), { recursive: true });
 writeFileSync(join(ROOT, 'public/data/graph.json'), JSON.stringify(graph));
