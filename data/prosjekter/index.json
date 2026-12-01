@@ -118,13 +118,21 @@
     "kapittel": 2445
    },
    "byggherre": "971278374",
-   "siste_ramme": null,
+   "siste_ramme": {
+    "dato": "2022-06-22",
+    "type": "anslått kostnadsramme (foreslått økt med 700 mill.)",
+    "belop_mrd": 3.1,
+    "prisniva": "ikke oppgitt",
+    "hoved": true,
+    "kilde": "kud-2022-06-22"
+   },
    "kjent_kontraktsverdi_nok": 68000000.0,
    "antall_kontrakter": 4,
    "antall_kontrakter_med_belop": 4,
    "antall_leverandorer": 4,
    "signaler": [
-    "lav_konkurranse"
+    "lav_konkurranse",
+    "rammevekst"
    ],
    "sist_innhentet": "2026-12-01",
    "fil": "vikingtidsmuseet.json"
@@ -167,7 +175,14 @@
     "kapittel": 732
    },
    "byggherre": "983974678",
-   "siste_ramme": null,
+   "siste_ramme": {
+    "dato": "2023-12-06",
+    "type": "kostnadsramme for lånesøknad, byggetrinn 2 fase 1",
+    "belop_mrd": 1.7,
+    "prisniva": "ikke oppgitt",
+    "merknad": "Lån 1,2 mrd.",
+    "kilde": "hv-sak-120-2023"
+   },
    "kjent_kontraktsverdi_nok": 3000000.0,
    "antall_kontrakter": 1,
    "antall_kontrakter_med_belop": 1,
