@@ -105,7 +105,9 @@
    "antall_kontrakter": 2,
    "antall_kontrakter_med_belop": 2,
    "antall_leverandorer": 1,
-   "signaler": [],
+   "signaler": [
+    "rammevekst"
+   ],
    "sist_innhentet": "2026-12-01",
    "fil": "ocean-space-centre.json"
   },
@@ -378,7 +380,14 @@
     "merknad": "Avinor AS er statseid; koblingen til statsbudsjettet er ikke kartlagt ennå"
    },
    "byggherre": "985198292",
-   "siste_ramme": null,
+   "siste_ramme": {
+    "dato": "2021-12 (statsbudsjett 2022)",
+    "type": "kostnadsramme",
+    "belop_mrd": 6.293,
+    "prisniva": "ikke oppgitt; Samferdselsdepartementet kan prisjustere i senere år",
+    "kilde": "inns13-2022",
+    "hoved": true
+   },
    "kjent_kontraktsverdi_nok": 0,
    "antall_kontrakter": 0,
    "antall_kontrakter_med_belop": 0,

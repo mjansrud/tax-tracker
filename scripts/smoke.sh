@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# Røyktest: åpner den bygde siden i headless Chrome på noen ruter og feiler hvis siden krasjer.
+set -euo pipefail
+PORT=4399
+CHROME=$(command -v google-chrome || command -v chromium || command -v chromium-browser)
+python3 -m http.server $PORT --directory dist >/dev/null 2>&1 & SERVER=$!
+trap "kill $SERVER 2>/dev/null || true" EXIT
+sleep 1
+for r in "" "#n-omrade-folketrygden" "#n-post-320-55" "#n-post-1150-74" "#n-kap-1320" "#o-948061937"; do
+  html=$("$CHROME" --headless=new --no-sandbox --disable-gpu --virtual-time-budget=8000 --dump-dom "http://localhost:$PORT/$r" 2>/dev/null)
+  if grep -q "Noe gikk galt" <<<"$html"; then echo "Krasj på /$r: $(grep -o 'Noe gikk galt[^<]*' <<<"$html")"; exit 1; fi
+  if ! grep -q 'class="amount"' <<<"$html"; then echo "Panelet ble ikke tegnet på /$r"; exit 1; fi
+  echo "ok /$r"
+done

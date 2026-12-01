@@ -200,6 +200,8 @@ function panelNode(n: RNode) {
     ${helsePanel(n)}
     ${ytelsePanel(n.id)}
     ${landbrukPanel(n.id)}
+    ${(() => { const U = G.uh; const i = U && n.id.startsWith('uh-') ? U.institusjoner.find((x) => 'uh-' + x.orgnr === n.id) : null; const k = U ? G.kilder[U.kilde] : null;
+      return i && k ? `<h3>Bevilgning i regnskapet (${U!.aar})</h3><p>${esc(n.navn)} førte ${fmtKr(i.bevilgning)} som inntekt fra bevilgning fra Kunnskapsdepartementet i ${U!.aar}. Beløpet over er årets post 260.50 fordelt etter denne andelen.</p><p class="src">Kilde: <a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a>. Org.nr. <a href="${brreg(i.orgnr)}" rel="noopener">${i.orgnr}</a>.</p>` : ''; })()}
     ${pgBar(n.id)}
     ${arterPanel(n)}
     ${n.merknad ? `<p class="sub">${esc(n.merknad)}</p>` : ''}
@@ -228,9 +230,11 @@ function projectStage(p: any) {
   const W = stage.clientWidth, H = 400;
   stage.style.height = H + 'px';
   svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
-  const r = (p.rammer ?? []).filter((x: any) => x.belop_mrd != null);
+  // Rammer for én delstrekning er ikke rammen for hele prosjektet, så de vises som tekst og ikke som stolper
+  const del = (p.rammer ?? []).filter((x: any) => x.belop_mrd != null && x.delprosjekt);
+  const r = (p.rammer ?? []).filter((x: any) => x.belop_mrd != null && !x.delprosjekt);
   if (!r.length) {
-    svg.innerHTML = `<text class="big" x="0" y="24">${esc(p.navn)}</text><text class="v" x="0" y="48">Kostnadsrammer er ikke hentet for dette prosjektet ennå. De legges inn av den ukentlige innhentingen.</text>`;
+    svg.innerHTML = `<text class="big" x="0" y="24">${esc(p.navn)}</text><text class="v" x="0" y="48">${del.length ? 'Vi har bare funnet kostnadsrammer for enkelte delstrekninger, ikke for hele prosjektet.' : 'Kostnadsrammer er ikke hentet for dette prosjektet ennå. De legges inn av den ukentlige innhentingen.'}</text>${del.map((x: any, i: number) => `<text class="v" x="0" y="${72 + i * 20}">Delstrekning ${esc(String(x.type).replace(/^kostnadsramme delprosjekt\s*/i, ''))}: ${String(x.belop_mrd).replace('.', ',')} mrd (${esc(String(x.dato).replace(/\s*\(.*\)/, ''))})</text>`).join('')}`;
     stage.style.height = '120px';
     return;
   }
@@ -253,6 +257,7 @@ function projectStage(p: any) {
     const pn = raw.length * 6.2 > slotW - 8 ? raw.slice(0, Math.max(4, Math.floor((slotW - 8) / 6.2) - 1)) + '…' : raw;
     s += `<text x="${cx}" y="${H - 48}" text-anchor="middle">${esc(String(d).replace(/\s*\(.*\)/, ''))}</text><text class="v" x="${cx}" y="${H - 30}" text-anchor="middle">${esc(pn)}<title>${esc(raw)}</title></text>`;
   });
+  if (del.length) s += `<text class="v" x="0" y="56">Delstrekning (ikke med i stolpene): ${del.map((x: any) => `${esc(String(x.type).replace(/^kostnadsramme delprosjekt\s*/i, ''))} ${String(x.belop_mrd).replace('.', ',')} mrd`).join(', ')}</text>`;
   svg.innerHTML = s;
   const ctx = ($('particles') as HTMLCanvasElement).getContext('2d')!;
   ctx.clearRect(0, 0, 9999, 9999);
@@ -513,7 +518,7 @@ function arterPanel(n: RNode) {
 
 // ---------- Støtteregisteret: hvem fikk støtte ----------
 const brreg = (orgnr: string) => `https://virksomhet.brreg.no/nb/oppslag/enheter/${orgnr}`;
-const titleCase = (s: string) => s.toLowerCase().replace(/(^|[\s\-(/])(\p{L})/gu, (m, a, b) => a + b.toUpperCase()).replace(/\b(As|Asa|Sf|Hf|Ks|Da|Ans|Sa|Iks)\b/g, (m) => m.toUpperCase()).replace(/(?<=\s)(I|Og|For|På|Av|Til|Med|Under|Fra|Ved)(?=\s)/g, (m) => m.toLowerCase());
+const titleCase = (s: string | null | undefined) => String(s ?? '').toLowerCase().replace(/(^|[\s\-(/])(\p{L})/gu, (m, a, b) => a + b.toUpperCase()).replace(/\b(As|Asa|Sf|Hf|Ks|Da|Ans|Sa|Iks)\b/g, (m) => m.toUpperCase()).replace(/(?<=\s)(I|Og|For|På|Av|Til|Med|Under|Fra|Ved)(?=\s)/g, (m) => m.toLowerCase());
 const mLink = (m: { orgnr: string; navn: string; person?: boolean; fylke?: string }, st = '') => m.orgnr
   ? `<a href="#o-${m.orgnr}"${st}>${esc(titleCase(m.navn))}</a>`
   : `<span${st}>${esc(titleCase(m.navn))}<span class="sure">${m.person ? 'privatperson' : 'uten org.nr.'}${m.fylke ? ', ' + esc(m.fylke) : ''}</span></span>`;
