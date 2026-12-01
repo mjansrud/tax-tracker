@@ -230,9 +230,11 @@ function projectStage(p: any) {
   const W = stage.clientWidth, H = 400;
   stage.style.height = H + 'px';
   svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
-  const r = (p.rammer ?? []).filter((x: any) => x.belop_mrd != null);
+  // Rammer for én delstrekning er ikke rammen for hele prosjektet, så de vises som tekst og ikke som stolper
+  const del = (p.rammer ?? []).filter((x: any) => x.belop_mrd != null && x.delprosjekt);
+  const r = (p.rammer ?? []).filter((x: any) => x.belop_mrd != null && !x.delprosjekt);
   if (!r.length) {
-    svg.innerHTML = `<text class="big" x="0" y="24">${esc(p.navn)}</text><text class="v" x="0" y="48">Kostnadsrammer er ikke hentet for dette prosjektet ennå. De legges inn av den ukentlige innhentingen.</text>`;
+    svg.innerHTML = `<text class="big" x="0" y="24">${esc(p.navn)}</text><text class="v" x="0" y="48">${del.length ? 'Vi har bare funnet kostnadsrammer for enkelte delstrekninger, ikke for hele prosjektet.' : 'Kostnadsrammer er ikke hentet for dette prosjektet ennå. De legges inn av den ukentlige innhentingen.'}</text>${del.map((x: any, i: number) => `<text class="v" x="0" y="${72 + i * 20}">Delstrekning ${esc(String(x.type).replace(/^kostnadsramme delprosjekt\s*/i, ''))}: ${String(x.belop_mrd).replace('.', ',')} mrd (${esc(String(x.dato).replace(/\s*\(.*\)/, ''))})</text>`).join('')}`;
     stage.style.height = '120px';
     return;
   }
@@ -255,6 +257,7 @@ function projectStage(p: any) {
     const pn = raw.length * 6.2 > slotW - 8 ? raw.slice(0, Math.max(4, Math.floor((slotW - 8) / 6.2) - 1)) + '…' : raw;
     s += `<text x="${cx}" y="${H - 48}" text-anchor="middle">${esc(String(d).replace(/\s*\(.*\)/, ''))}</text><text class="v" x="${cx}" y="${H - 30}" text-anchor="middle">${esc(pn)}<title>${esc(raw)}</title></text>`;
   });
+  if (del.length) s += `<text class="v" x="0" y="56">Delstrekning (ikke med i stolpene): ${del.map((x: any) => `${esc(String(x.type).replace(/^kostnadsramme delprosjekt\s*/i, ''))} ${String(x.belop_mrd).replace('.', ',')} mrd`).join(', ')}</text>`;
   svg.innerHTML = s;
   const ctx = ($('particles') as HTMLCanvasElement).getContext('2d')!;
   ctx.clearRect(0, 0, 9999, 9999);
