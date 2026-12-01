@@ -37,6 +37,11 @@ Rammer, finansiering og revisjonsfunn ligger i prosjektfilene og legges inn for 
 - `data/kjopere/index.json`: oppsummering med de 10 største leverandørene per innkjøper.
 - `data/kjopere/leverandorer.json` (fra `innhenter/leverandorer.py`, uten nettverkskall): de 300 største leverandørene samlet på tvers av alle innkjøperne, med `kjopere[]` per leverandør, antall tildelinger med ett tilbud og uten konkurranse, og `status_brreg` når selskapet er konkurs eller under avvikling i Enhetsregisteret. Felles anskaffelser er telt én gang.
 - Felles anskaffelser (for eksempel politiet, kriminalomsorgen og Tolletaten, eller Helse Sør-Øst og Sykehusbygg) står hos hver innkjøper som er oppført i kunngjøringen. Summer derfor ikke beløp på tvers av innkjøpere uten å fjerne like `kunngjoring`-numre først.
+
+### Kommuner og fylkeskommuner
+`python3 -I innhenter/kjopere.py --mappe data/kommunale-kjopere` gjør det samme for de tolv største kommunene og alle fylkeskommunene (`data/kommunale-kjopere/register.json`), og `innhenter/leverandorer.py --mappe data/kommunale-kjopere` samler dem per leverandør. De holdes i en egen mappe fordi de ikke er statlige innkjøpere og ikke har budsjettkapittel. `budsjett.kommunenummer` eller `budsjett.fylkesnummer` kobler dem til KOSTRA. Store rammeavtaler med mange leverandører (for eksempel Oslo kommunes avlastningstjenester, 20,4 mrd. kr fordelt på 27 leverandører) oppgis med maksimal verdi og står i `sum_delt_nok`, ikke i summen for den enkelte leverandøren. Kjøp under EØS-terskelverdien (Doffin) er ikke med, fordi Doffins API krever nøkkel.
+
+Endringskunngjøringer (`can-modif`) er vurdert. TED har bare 26 norske endringskunngjøringer fra november 2023 til desember 2026, så de er ikke hentet egen vei ennå.
 - Beløpene er **tildelt kontraktsverdi** fra kunngjøringen. For rammeavtaler er det ofte maksimal verdi. Det er ikke utbetalinger. Kontrakter under EØS-terskelen (bare i Doffin) er ikke med.
 - Samme tildeling som er kunngjort flere ganger (rettelser) telles én gang. «0 tilbud» behandles som ikke oppgitt.
 

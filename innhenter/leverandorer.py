@@ -37,7 +37,8 @@ def samle(docs):
                 "sum_alene_nok": 0, "sum_delt_nok": 0, "antall_kontrakter": 0,
                 "ett_tilbud": 0, "uten_konkurranse": 0, "kjopere": {}})
             kj = L["kjopere"].setdefault(doc["id"], {"id": doc["id"], "navn": doc["navn"],
-                                                     "kapittel": (doc.get("budsjett") or {}).get("kapittel"),
+                                                     **{n: v for n, v in (doc.get("budsjett") or {}).items()
+                                                        if n in ("kapittel", "kommunenummer", "fylkesnummer")},
                                                      "sum_alene_nok": 0, "antall_kontrakter": 0})
             kj["antall_kontrakter"] += 1
             kj["sum_alene_nok"] += k.get("belop_nok") or 0
@@ -69,7 +70,7 @@ def samle(docs):
         "skjema": "skatteflyt/leverandorer v0.1",
         "generert": I.IDAG,
         "merknad": "Tildelt kontraktsverdi fra TED-kunngjøringer (over EØS-terskelverdi) siden november 2023, "
-                   "samlet på tvers av innkjøperne i data/kjopere. Felles anskaffelser er telt én gang. "
+                   "samlet på tvers av innkjøperne i samme mappe. Felles anskaffelser er telt én gang. "
                    "sum_delt_nok er verdien av rammeavtaler leverandøren deler med andre, og kan ikke fordeles. "
                    "Ikke utbetalte beløp.",
         "antall_innkjopere": len(docs),
@@ -77,7 +78,7 @@ def samle(docs):
         "sum_alene_nok": total,
         "andel_topp10": round(topp10 / total, 4) if total else None,
         "leverandorer": ut[:TOPP],
-        "kilder": {"ted-sok": {"tittel": "TED Search API, via data/kjopere/<id>.json", "url": I.TED_SEARCH,
+        "kilder": {"ted-sok": {"tittel": "TED Search API, via <mappe>/<id>.json fra kjopere.py", "url": I.TED_SEARCH,
                                "type": "offentlig_primær", "hentet": I.IDAG},
                    "brreg": {"tittel": "Enhetsregisteret åpent API", "url": I.BRREG,
                              "type": "offentlig_primær", "hentet": I.IDAG}},
@@ -85,14 +86,19 @@ def samle(docs):
 
 
 def main():
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--mappe", default=DATA)
+    mappe = ap.parse_args().mappe
+    mappe = mappe if os.path.isabs(mappe) else os.path.join(I.ROT, mappe)
     docs = []
-    for f in sorted(glob.glob(os.path.join(DATA, "*.json"))):
+    for f in sorted(glob.glob(os.path.join(mappe, "*.json"))):
         if os.path.basename(f) in ("index.json", "register.json", "leverandorer.json"):
             continue
         with open(f, encoding="utf-8") as fh:
             docs.append(json.load(fh))
     doc = samle(docs)
-    with open(os.path.join(DATA, "leverandorer.json"), "w", encoding="utf-8") as fh:
+    with open(os.path.join(mappe, "leverandorer.json"), "w", encoding="utf-8") as fh:
         json.dump(doc, fh, ensure_ascii=False, indent=1)
         fh.write("\n")
     I.logg(f"{doc['antall_leverandorer']} leverandører fra {doc['antall_innkjopere']} innkjøpere, "

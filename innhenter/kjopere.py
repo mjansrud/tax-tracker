@@ -12,6 +12,7 @@ maksimal verdi for rammeavtaler. Det er ikke utbetalte beløp.
 Bruk:
   python3 -I innhenter/kjopere.py              # alle
   python3 -I innhenter/kjopere.py --kjoper statens-vegvesen
+  python3 -I innhenter/kjopere.py --mappe data/kommunale-kjopere   # kommuner og fylkeskommuner
 """
 import argparse
 import json
@@ -162,22 +163,24 @@ def oppsummer(doc):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--kjoper")
+    ap.add_argument("--mappe", default=DATA, help="mappe med register.json, f.eks. data/kommunale-kjopere")
     a = ap.parse_args()
-    with open(os.path.join(DATA, "register.json"), encoding="utf-8") as f:
+    mappe = os.path.join(ROT, a.mappe) if not os.path.isabs(a.mappe) else a.mappe
+    with open(os.path.join(mappe, "register.json"), encoding="utf-8") as f:
         register = json.load(f)["kjopere"]
     for reg in register:
         if a.kjoper and reg["id"] != a.kjoper:
             continue
         doc = kjor(reg)
-        with open(os.path.join(DATA, f"{reg['id']}.json"), "w", encoding="utf-8") as f:
+        with open(os.path.join(mappe, f"{reg['id']}.json"), "w", encoding="utf-8") as f:
             json.dump(doc, f, ensure_ascii=False, indent=1)
     idx = []
     for reg in register:
-        p = os.path.join(DATA, f"{reg['id']}.json")
+        p = os.path.join(mappe, f"{reg['id']}.json")
         if os.path.exists(p):
             with open(p, encoding="utf-8") as f:
                 idx.append(oppsummer(json.load(f)))
-    with open(os.path.join(DATA, "index.json"), "w", encoding="utf-8") as f:
+    with open(os.path.join(mappe, "index.json"), "w", encoding="utf-8") as f:
         json.dump({"generert": I.IDAG, "merknad": "Tildelt kontraktsverdi fra TED, ikke utbetalinger.", "kjopere": idx},
                   f, ensure_ascii=False, indent=1)
 

@@ -1,0 +1,2000 @@
+{
+ "generert": "2026-12-01",
+ "merknad": "Tildelt kontraktsverdi fra TED, ikke utbetalinger.",
+ "kjopere": [
+  {
+   "id": "oslo",
+   "navn": "Oslo kommune",
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "0301"
+   },
+   "sum_kjent_kontraktsverdi_nok": 73506775962.52,
+   "antall_kunngjoringer": 384,
+   "antall_leverandorer": 538,
+   "storste_leverandorer": [
+    {
+     "orgnr": "979139268",
+     "navn": "ISHAVSKRAFT AS",
+     "sum_alene_nok": 6275500000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "990749655",
+     "navn": "HENT AS",
+     "sum_alene_nok": 2314447420.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "953424894",
+     "navn": "ONEMED AS",
+     "sum_alene_nok": 2250000000.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "943049467",
+     "navn": "SKANSKA NORGE AS",
+     "sum_alene_nok": 1700957590.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "919562390",
+     "navn": "CGI NORGE AS",
+     "sum_alene_nok": 1250000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "983830196",
+     "navn": "RUTA ENTREPRENØR AS",
+     "sum_alene_nok": 1060492019.0,
+     "antall_kontrakter": 3
+    },
+    {
+     "orgnr": "983044778",
+     "navn": "APOTEK 1 GRUPPEN AS",
+     "sum_alene_nok": 1013000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "971272643",
+     "navn": "STIFTELSEN KANVAS",
+     "sum_alene_nok": 830000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "975872378",
+     "navn": "MASKE AS",
+     "sum_alene_nok": 720000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "991124810",
+     "navn": "SOFTWAREONE AS",
+     "sum_alene_nok": 640000000.0,
+     "antall_kontrakter": 1
+    }
+   ],
+   "signaler": [
+    "lav_konkurranse",
+    "direkte_anskaffelse"
+   ],
+   "sist_innhentet": "2026-12-01",
+   "fil": "oslo.json"
+  },
+  {
+   "id": "bergen",
+   "navn": "Bergen kommune",
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4601"
+   },
+   "sum_kjent_kontraktsverdi_nok": 9307407496.0,
+   "antall_kunngjoringer": 114,
+   "antall_leverandorer": 146,
+   "storste_leverandorer": [
+    {
+     "orgnr": "965336796",
+     "navn": "NORSK MEDISINALDEPOT AS",
+     "sum_alene_nok": 1020000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "892436452",
+     "navn": "MATVAREEXPRESSEN AS",
+     "sum_alene_nok": 880000000.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "990749655",
+     "navn": "HENT AS",
+     "sum_alene_nok": 659461446.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "941920020",
+     "navn": "INPUT INTERIOR NORWAY AS",
+     "sum_alene_nok": 225000000.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "990269068",
+     "navn": "BRØDRENE ULVESETH AS",
+     "sum_alene_nok": 215990606.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "989639722",
+     "navn": "LÆRE AS",
+     "sum_alene_nok": 200000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "931190628",
+     "navn": "VIVICTA AS",
+     "sum_alene_nok": 196000000.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "933444724",
+     "navn": "SERVICEGROSSISTENE AS",
+     "sum_alene_nok": 176000000.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "948617919",
+     "navn": "K J BRUSDAL AS",
+     "sum_alene_nok": 165000000.0,
+     "antall_kontrakter": 4
+    },
+    {
+     "orgnr": "962116663",
+     "navn": "ÅSANE BYGGMESTERFORRETNING AS",
+     "sum_alene_nok": 163286596.0,
+     "antall_kontrakter": 3
+    }
+   ],
+   "signaler": [
+    "lav_konkurranse"
+   ],
+   "sist_innhentet": "2026-12-01",
+   "fil": "bergen.json"
+  },
+  {
+   "id": "trondheim",
+   "navn": "Trondheim kommune",
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5001"
+   },
+   "sum_kjent_kontraktsverdi_nok": 15633283221.2,
+   "antall_kunngjoringer": 64,
+   "antall_leverandorer": 95,
+   "storste_leverandorer": [
+    {
+     "orgnr": "965336796",
+     "navn": "NORSK MEDISINALDEPOT AS",
+     "sum_alene_nok": 1020000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "945098775",
+     "navn": "AYVENS NORGE AS",
+     "sum_alene_nok": 700000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "921231849",
+     "navn": "SØBSTAD AS",
+     "sum_alene_nok": 366707295.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "990749655",
+     "navn": "HENT AS",
+     "sum_alene_nok": 281136071.9,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "918093079",
+     "navn": "TROMEK SERVICE AS",
+     "sum_alene_nok": 160000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "999327869",
+     "navn": "SOLBERG MASKIN AS",
+     "sum_alene_nok": 141557326.3,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "938498318",
+     "navn": "FRELSESARMEEN",
+     "sum_alene_nok": 120000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "984884176",
+     "navn": "NCC INDUSTRY AS",
+     "sum_alene_nok": 92000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "943068593",
+     "navn": "DOVRE ENTREPRENØR AS",
+     "sum_alene_nok": 58924455.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "947942638",
+     "navn": "TINE SA",
+     "sum_alene_nok": 58800000.0,
+     "antall_kontrakter": 1
+    }
+   ],
+   "signaler": [
+    "lav_konkurranse",
+    "konsentrasjon"
+   ],
+   "sist_innhentet": "2026-12-01",
+   "fil": "trondheim.json"
+  },
+  {
+   "id": "stavanger",
+   "navn": "Stavanger kommune",
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1103"
+   },
+   "sum_kjent_kontraktsverdi_nok": 2752886212.0,
+   "antall_kunngjoringer": 29,
+   "antall_leverandorer": 41,
+   "storste_leverandorer": [
+    {
+     "orgnr": "965336796",
+     "navn": "NORSK MEDISINALDEPOT AS",
+     "sum_alene_nok": 1020000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "992352612",
+     "navn": "BACKE ROGALAND AS",
+     "sum_alene_nok": 550000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "884205662",
+     "navn": "KJOSAVIK AS",
+     "sum_alene_nok": 140000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "931190628",
+     "navn": "VIVICTA AS",
+     "sum_alene_nok": 129694612.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "961284252",
+     "navn": "NAMDAL RESSURS AS",
+     "sum_alene_nok": 100000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "935861330",
+     "navn": "STANGELAND MASKIN AS",
+     "sum_alene_nok": 90000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "980656616",
+     "navn": "BYGGMAKKER HANDEL AS",
+     "sum_alene_nok": 58000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "988676772",
+     "navn": "VSP AS",
+     "sum_alene_nok": 40000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "923238395",
+     "navn": "SYKKEL SERVICE AS",
+     "sum_alene_nok": 20000000.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "996362337",
+     "navn": "DIGNIO AS",
+     "sum_alene_nok": 18771600.0,
+     "antall_kontrakter": 1
+    }
+   ],
+   "signaler": [
+    "lav_konkurranse",
+    "direkte_anskaffelse",
+    "konsentrasjon"
+   ],
+   "sist_innhentet": "2026-12-01",
+   "fil": "stavanger.json"
+  },
+  {
+   "id": "baerum",
+   "navn": "Bærum kommune",
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3201"
+   },
+   "sum_kjent_kontraktsverdi_nok": 6663155579.72,
+   "antall_kunngjoringer": 82,
+   "antall_leverandorer": 120,
+   "storste_leverandorer": [
+    {
+     "orgnr": "979139268",
+     "navn": "ISHAVSKRAFT AS",
+     "sum_alene_nok": 2000000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "983044778",
+     "navn": "APOTEK 1 GRUPPEN AS",
+     "sum_alene_nok": 1013000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "976239997",
+     "navn": "ATEA AS",
+     "sum_alene_nok": 800000000.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "966907916",
+     "navn": "NORDREN AS",
+     "sum_alene_nok": 370049493.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "975872378",
+     "navn": "MASKE AS",
+     "sum_alene_nok": 343000000.0,
+     "antall_kontrakter": 3
+    },
+    {
+     "orgnr": "981929055",
+     "navn": "TELIA NORGE AS",
+     "sum_alene_nok": 150000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "984522738",
+     "navn": "CULLIGAN NORGE AS",
+     "sum_alene_nok": 130000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "931190628",
+     "navn": "VIVICTA AS",
+     "sum_alene_nok": 103000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "892436452",
+     "navn": "MATVAREEXPRESSEN AS",
+     "sum_alene_nok": 80000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "925383112",
+     "navn": "F. BACHE AS",
+     "sum_alene_nok": 50000000.0,
+     "antall_kontrakter": 1
+    }
+   ],
+   "signaler": [
+    "lav_konkurranse",
+    "direkte_anskaffelse",
+    "konsentrasjon"
+   ],
+   "sist_innhentet": "2026-12-01",
+   "fil": "baerum.json"
+  },
+  {
+   "id": "kristiansand",
+   "navn": "Kristiansand kommune",
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4204"
+   },
+   "sum_kjent_kontraktsverdi_nok": 5108805086.0,
+   "antall_kunngjoringer": 65,
+   "antall_leverandorer": 139,
+   "storste_leverandorer": [
+    {
+     "orgnr": "965336796",
+     "navn": "NORSK MEDISINALDEPOT AS",
+     "sum_alene_nok": 1020000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "915684092",
+     "navn": "NORVA24 SØRMILJØ AS",
+     "sum_alene_nok": 230000000.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "892436452",
+     "navn": "MATVAREEXPRESSEN AS",
+     "sum_alene_nok": 180000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "991124810",
+     "navn": "SOFTWAREONE AS",
+     "sum_alene_nok": 160000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": null,
+     "navn": "Kemira Oyj",
+     "sum_alene_nok": 150000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "963958099",
+     "navn": "AGDER TAXI AS",
+     "sum_alene_nok": 85000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "933370631",
+     "navn": "AKTIV RØRTEKNIKK AS",
+     "sum_alene_nok": 85000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "920144950",
+     "navn": "SECURITAS AS",
+     "sum_alene_nok": 80000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "915372201",
+     "navn": "REPSTAD ANLEGG AS",
+     "sum_alene_nok": 57600000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "914791723",
+     "navn": "ISS FACILITY SERVICES AS",
+     "sum_alene_nok": 52500000.0,
+     "antall_kontrakter": 1
+    }
+   ],
+   "signaler": [
+    "lav_konkurranse",
+    "konsentrasjon"
+   ],
+   "sist_innhentet": "2026-12-01",
+   "fil": "kristiansand.json"
+  },
+  {
+   "id": "drammen",
+   "navn": "Drammen kommune",
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3301"
+   },
+   "sum_kjent_kontraktsverdi_nok": 4925131000.0,
+   "antall_kunngjoringer": 33,
+   "antall_leverandorer": 65,
+   "storste_leverandorer": [
+    {
+     "orgnr": "979139268",
+     "navn": "ISHAVSKRAFT AS",
+     "sum_alene_nok": 2000000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "983044778",
+     "navn": "APOTEK 1 GRUPPEN AS",
+     "sum_alene_nok": 1013000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "975872378",
+     "navn": "MASKE AS",
+     "sum_alene_nok": 790000000.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "892436452",
+     "navn": "MATVAREEXPRESSEN AS",
+     "sum_alene_nok": 200500000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "977070260",
+     "navn": "TRIGONOR AS",
+     "sum_alene_nok": 136620000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "942545258",
+     "navn": "SERVICEGROSSISTEN ØST AS",
+     "sum_alene_nok": 25000000.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "976948394",
+     "navn": "VY BUSS AS",
+     "sum_alene_nok": 22000000.0,
+     "antall_kontrakter": 3
+    },
+    {
+     "orgnr": "977047838",
+     "navn": "POWER NORGE AS",
+     "sum_alene_nok": 16000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "917038724",
+     "navn": "LEKEPLASSKONTROLLEN AS",
+     "sum_alene_nok": 8000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "970540636",
+     "navn": "NÆRINGSFORENINGEN I DRAMMENSREGIONEN CHAMBER OF COMMERCE",
+     "sum_alene_nok": 7260000.0,
+     "antall_kontrakter": 1
+    }
+   ],
+   "signaler": [
+    "lav_konkurranse",
+    "konsentrasjon"
+   ],
+   "sist_innhentet": "2026-12-01",
+   "fil": "drammen.json"
+  },
+  {
+   "id": "asker",
+   "navn": "Asker kommune",
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3203"
+   },
+   "sum_kjent_kontraktsverdi_nok": 8345598130.0,
+   "antall_kunngjoringer": 80,
+   "antall_leverandorer": 284,
+   "storste_leverandorer": [
+    {
+     "orgnr": "979139268",
+     "navn": "ISHAVSKRAFT AS",
+     "sum_alene_nok": 2000000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "983044778",
+     "navn": "APOTEK 1 GRUPPEN AS",
+     "sum_alene_nok": 1013000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "977189888",
+     "navn": "TECHSTEP NORWAY AS",
+     "sum_alene_nok": 252000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "921064802",
+     "navn": "ECIT SOLUTIONS AS",
+     "sum_alene_nok": 200000000.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "934763505",
+     "navn": "JR ANLEGG AS",
+     "sum_alene_nok": 100000000.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "984959524",
+     "navn": "KAMSTRUP AS",
+     "sum_alene_nok": 40000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "919151137",
+     "navn": "ØWRE-JOHNSEN AS",
+     "sum_alene_nok": 25000000.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "947054600",
+     "navn": "ELKJØP NORGE AS",
+     "sum_alene_nok": 18000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "981929055",
+     "navn": "TELIA NORGE AS",
+     "sum_alene_nok": 10000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "914664292",
+     "navn": "CANON NORGE AS",
+     "sum_alene_nok": 5000000.0,
+     "antall_kontrakter": 1
+    }
+   ],
+   "signaler": [
+    "lav_konkurranse",
+    "konsentrasjon"
+   ],
+   "sist_innhentet": "2026-12-01",
+   "fil": "asker.json"
+  },
+  {
+   "id": "lillestrom",
+   "navn": "Lillestrøm kommune",
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3205"
+   },
+   "sum_kjent_kontraktsverdi_nok": 3430920675.7,
+   "antall_kunngjoringer": 43,
+   "antall_leverandorer": 160,
+   "storste_leverandorer": [
+    {
+     "orgnr": "947942638",
+     "navn": "TINE SA",
+     "sum_alene_nok": 43950000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "914806828",
+     "navn": "GC RIEBER MINERALS AS",
+     "sum_alene_nok": 9850000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "945772042",
+     "navn": "NIPPON SANSO NORGE AS",
+     "sum_alene_nok": 3948000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "918836519",
+     "navn": "MULTICONSULT NORGE AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "988889245",
+     "navn": "HRP AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 3
+    },
+    {
+     "orgnr": null,
+     "navn": "HRP AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "835751252",
+     "navn": "BACKE ROMERIKE AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 3
+    },
+    {
+     "orgnr": "993925314",
+     "navn": "BETONMAST ROMERIKE AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 4
+    },
+    {
+     "orgnr": "988106542",
+     "navn": "KLIMA OG BYGG AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "911669668",
+     "navn": "ØMF ROMERIKE KONGSVINGER AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 3
+    }
+   ],
+   "signaler": [
+    "lav_konkurranse",
+    "konsentrasjon"
+   ],
+   "sist_innhentet": "2026-12-01",
+   "fil": "lillestrom.json"
+  },
+  {
+   "id": "fredrikstad",
+   "navn": "Fredrikstad kommune",
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3107"
+   },
+   "sum_kjent_kontraktsverdi_nok": 858866332.0,
+   "antall_kunngjoringer": 30,
+   "antall_leverandorer": 39,
+   "storste_leverandorer": [
+    {
+     "orgnr": "912015238",
+     "navn": "ASKO ØST AS",
+     "sum_alene_nok": 218000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "945288507",
+     "navn": "TAXISENTRALEN AS",
+     "sum_alene_nok": 84000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "832516902",
+     "navn": "LEIF GRIMSRUD AS",
+     "sum_alene_nok": 73245018.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "923861335",
+     "navn": "GASUM AS",
+     "sum_alene_nok": 38000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "983044778",
+     "navn": "APOTEK 1 GRUPPEN AS",
+     "sum_alene_nok": 33800000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "983352979",
+     "navn": "TOTAL PACKAGING AS",
+     "sum_alene_nok": 24000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "885719392",
+     "navn": "ADVOKATFIRMAET FØYEN AS",
+     "sum_alene_nok": 18000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "953424894",
+     "navn": "ONEMED AS",
+     "sum_alene_nok": 16200000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "980656616",
+     "navn": "BYGGMAKKER HANDEL AS",
+     "sum_alene_nok": 16000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "927901196",
+     "navn": "ØSTFOLD ENØK OG VENTILASJON AS",
+     "sum_alene_nok": 14000000.0,
+     "antall_kontrakter": 1
+    }
+   ],
+   "signaler": [
+    "lav_konkurranse",
+    "konsentrasjon"
+   ],
+   "sist_innhentet": "2026-12-01",
+   "fil": "fredrikstad.json"
+  },
+  {
+   "id": "sandnes",
+   "navn": "Sandnes kommune",
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1108"
+   },
+   "sum_kjent_kontraktsverdi_nok": 4232097350.0,
+   "antall_kunngjoringer": 69,
+   "antall_leverandorer": 140,
+   "storste_leverandorer": [
+    {
+     "orgnr": "983044778",
+     "navn": "APOTEK 1 GRUPPEN AS",
+     "sum_alene_nok": 1013000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "992352612",
+     "navn": "BACKE ROGALAND AS",
+     "sum_alene_nok": 574302946.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "992604956",
+     "navn": "BRG ENTREPRENØR AS",
+     "sum_alene_nok": 210403296.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "992009241",
+     "navn": "ADVANIA NORGE AS",
+     "sum_alene_nok": 192000000.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "884205662",
+     "navn": "KJOSAVIK AS",
+     "sum_alene_nok": 154950000.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "910478656",
+     "navn": "AHLSELL NORGE AS",
+     "sum_alene_nok": 120000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "919525894",
+     "navn": "SR-ENTREPRENØR AS",
+     "sum_alene_nok": 108000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "961284252",
+     "navn": "NAMDAL RESSURS AS",
+     "sum_alene_nok": 100000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "967056189",
+     "navn": "DRIVALIA LEASE NORGE AS",
+     "sum_alene_nok": 91860312.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "980656616",
+     "navn": "BYGGMAKKER HANDEL AS",
+     "sum_alene_nok": 58000000.0,
+     "antall_kontrakter": 1
+    }
+   ],
+   "signaler": [
+    "lav_konkurranse",
+    "direkte_anskaffelse",
+    "konsentrasjon"
+   ],
+   "sist_innhentet": "2026-12-01",
+   "fil": "sandnes.json"
+  },
+  {
+   "id": "tromso",
+   "navn": "Tromsø kommune",
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5501"
+   },
+   "sum_kjent_kontraktsverdi_nok": 2014013938.0,
+   "antall_kunngjoringer": 113,
+   "antall_leverandorer": 230,
+   "storste_leverandorer": [
+    {
+     "orgnr": "927384302",
+     "navn": "AIDN AS",
+     "sum_alene_nok": 250000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "979759096",
+     "navn": "NOR DIESEL AS",
+     "sum_alene_nok": 56000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "988023868",
+     "navn": "NOR TEKSTIL AS",
+     "sum_alene_nok": 48000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "983044778",
+     "navn": "APOTEK 1 GRUPPEN AS",
+     "sum_alene_nok": 32000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "917719993",
+     "navn": "4SERVICE EIR RENHOLD AS",
+     "sum_alene_nok": 27600000.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "984464045",
+     "navn": "PERPETUUM AS",
+     "sum_alene_nok": 16000000.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "912854892",
+     "navn": "C&M BRANNSIKRING AS",
+     "sum_alene_nok": 13000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "930362506",
+     "navn": "TOFTEN MASKIN AS",
+     "sum_alene_nok": 8970000.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "958914083",
+     "navn": "TRANSPORTSENTRALEN TROMSØ SA",
+     "sum_alene_nok": 8000000.0,
+     "antall_kontrakter": 22
+    },
+    {
+     "orgnr": "918088067",
+     "navn": "XYLEM WATER SOLUTIONS NORGE AS",
+     "sum_alene_nok": 5500000.0,
+     "antall_kontrakter": 1
+    }
+   ],
+   "signaler": [
+    "lav_konkurranse",
+    "konsentrasjon"
+   ],
+   "sist_innhentet": "2026-12-01",
+   "fil": "tromso.json"
+  },
+  {
+   "id": "rogaland-fk",
+   "navn": "Rogaland fylkeskommune",
+   "budsjett": {
+    "nivaa": "fylkeskommune",
+    "fylkesnummer": "1100"
+   },
+   "sum_kjent_kontraktsverdi_nok": 6024317195.0,
+   "antall_kunngjoringer": 88,
+   "antall_leverandorer": 248,
+   "storste_leverandorer": [
+    {
+     "orgnr": "990749655",
+     "navn": "HENT AS",
+     "sum_alene_nok": 300000000.0,
+     "antall_kontrakter": 3
+    },
+    {
+     "orgnr": "992009241",
+     "navn": "ADVANIA NORGE AS",
+     "sum_alene_nok": 184000000.0,
+     "antall_kontrakter": 3
+    },
+    {
+     "orgnr": "983669409",
+     "navn": "XLEDGER OFFENTLIG AS",
+     "sum_alene_nok": 111000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "998613353",
+     "navn": "CONSCIA NORGE AS",
+     "sum_alene_nok": 54000000.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "916981880",
+     "navn": "FALKOR AS",
+     "sum_alene_nok": 5030000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "925710482",
+     "navn": "FRONT PAYMENT AS",
+     "sum_alene_nok": 4331600.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "982146011",
+     "navn": "RISANGER & SØNN AS",
+     "sum_alene_nok": 1466129.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "975941337",
+     "navn": "TRUCKNOR HAUGESUND AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "993309680",
+     "navn": "WATHNE LAST OG BUSS AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "879263662",
+     "navn": "NORSK SCANIA AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    }
+   ],
+   "signaler": [
+    "lav_konkurranse",
+    "konsentrasjon"
+   ],
+   "sist_innhentet": "2026-12-01",
+   "fil": "rogaland-fk.json"
+  },
+  {
+   "id": "more-og-romsdal-fk",
+   "navn": "Møre og Romsdal fylkeskommune",
+   "budsjett": {
+    "nivaa": "fylkeskommune",
+    "fylkesnummer": "1500"
+   },
+   "sum_kjent_kontraktsverdi_nok": 6598385104.0,
+   "antall_kunngjoringer": 27,
+   "antall_leverandorer": 27,
+   "storste_leverandorer": [
+    {
+     "orgnr": "976948394",
+     "navn": "VY BUSS AS",
+     "sum_alene_nok": 4392446771.0,
+     "antall_kontrakter": 3
+    },
+    {
+     "orgnr": "915768237",
+     "navn": "NOBINA AS",
+     "sum_alene_nok": 1834816677.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "976239997",
+     "navn": "ATEA AS",
+     "sum_alene_nok": 49730620.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "976485750",
+     "navn": "ØDEGAARD ENGROS AS",
+     "sum_alene_nok": 26000000.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "984704828",
+     "navn": "NORSK BIBLIOTEKTRANSPORT AS",
+     "sum_alene_nok": 15000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "917719993",
+     "navn": "4SERVICE EIR RENHOLD AS",
+     "sum_alene_nok": 12782153.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "815369122",
+     "navn": "DATEC AS",
+     "sum_alene_nok": 6416923.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "966553685",
+     "navn": "SMART MARINE AS",
+     "sum_alene_nok": 6128928.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "942405847",
+     "navn": "BB SERVICESYSTEM SOGN OG FJORDANE AS",
+     "sum_alene_nok": 6000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "932808013",
+     "navn": "HYYR AS",
+     "sum_alene_nok": 5976000.0,
+     "antall_kontrakter": 1
+    }
+   ],
+   "signaler": [
+    "lav_konkurranse",
+    "konsentrasjon"
+   ],
+   "sist_innhentet": "2026-12-01",
+   "fil": "more-og-romsdal-fk.json"
+  },
+  {
+   "id": "nordland-fk",
+   "navn": "Nordland fylkeskommune",
+   "budsjett": {
+    "nivaa": "fylkeskommune",
+    "fylkesnummer": "1800"
+   },
+   "sum_kjent_kontraktsverdi_nok": 395523652.0,
+   "antall_kunngjoringer": 3,
+   "antall_leverandorer": 4,
+   "storste_leverandorer": [
+    {
+     "orgnr": "995288621",
+     "navn": "BMO TUNNELSIKRING AS",
+     "sum_alene_nok": 240343060.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "981933311",
+     "navn": "KLERI 1 AS",
+     "sum_alene_nok": 180592.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "985815534",
+     "navn": "KANTEGA AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "996756246",
+     "navn": "BOUVET NORGE AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    }
+   ],
+   "signaler": [
+    "lav_konkurranse",
+    "konsentrasjon"
+   ],
+   "sist_innhentet": "2026-12-01",
+   "fil": "nordland-fk.json"
+  },
+  {
+   "id": "ostfold-fk",
+   "navn": "Østfold fylkeskommune",
+   "budsjett": {
+    "nivaa": "fylkeskommune",
+    "fylkesnummer": "3100"
+   },
+   "sum_kjent_kontraktsverdi_nok": 1140337391.0,
+   "antall_kunngjoringer": 7,
+   "antall_leverandorer": 33,
+   "storste_leverandorer": [
+    {
+     "orgnr": "976200373",
+     "navn": "HALDEN TAXI AS",
+     "sum_alene_nok": 110000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "917719993",
+     "navn": "4SERVICE EIR RENHOLD AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": null,
+     "navn": "4Service Eir Renhold AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "995098210",
+     "navn": "EXPANDIA MODULER AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "985729220",
+     "navn": "ALGECO NORWAY AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "920954278",
+     "navn": "ADAPTEO AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": null,
+     "navn": "Expandia moduler AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": null,
+     "navn": "ALGECO NORWAY AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": null,
+     "navn": "Adapteo AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "927456214",
+     "navn": "NORD EIENDOMSTJENESTER AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    }
+   ],
+   "signaler": [
+    "lav_konkurranse",
+    "konsentrasjon"
+   ],
+   "sist_innhentet": "2026-12-01",
+   "fil": "ostfold-fk.json"
+  },
+  {
+   "id": "akershus-fk",
+   "navn": "Akershus fylkeskommune",
+   "budsjett": {
+    "nivaa": "fylkeskommune",
+    "fylkesnummer": "3200"
+   },
+   "sum_kjent_kontraktsverdi_nok": 1871383824.94,
+   "antall_kunngjoringer": 8,
+   "antall_leverandorer": 40,
+   "storste_leverandorer": [
+    {
+     "orgnr": "984024290",
+     "navn": "VEIDEKKE ENTREPRENØR AS",
+     "sum_alene_nok": 79000000.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "995098210",
+     "navn": "EXPANDIA MODULER AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "985729220",
+     "navn": "ALGECO NORWAY AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "920954278",
+     "navn": "ADAPTEO AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": null,
+     "navn": "Expandia moduler AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": null,
+     "navn": "ALGECO NORWAY AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": null,
+     "navn": "Adapteo AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "927456214",
+     "navn": "NORD EIENDOMSTJENESTER AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "976878949",
+     "navn": "RVS AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "987195401",
+     "navn": "MESTERBYGG SARPSBORG AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    }
+   ],
+   "signaler": [
+    "lav_konkurranse",
+    "konsentrasjon"
+   ],
+   "sist_innhentet": "2026-12-01",
+   "fil": "akershus-fk.json"
+  },
+  {
+   "id": "buskerud-fk",
+   "navn": "Buskerud fylkeskommune",
+   "budsjett": {
+    "nivaa": "fylkeskommune",
+    "fylkesnummer": "3300"
+   },
+   "sum_kjent_kontraktsverdi_nok": 1029003940.0,
+   "antall_kunngjoringer": 7,
+   "antall_leverandorer": 39,
+   "storste_leverandorer": [
+    {
+     "orgnr": "987009713",
+     "navn": "PRICEWATERHOUSECOOPERS AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "993606650",
+     "navn": "BDO AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 3
+    },
+    {
+     "orgnr": "976389387",
+     "navn": "ERNST & YOUNG AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 3
+    },
+    {
+     "orgnr": "968938525",
+     "navn": "AGENDA KAUPANG AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "995098210",
+     "navn": "EXPANDIA MODULER AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "985729220",
+     "navn": "ALGECO NORWAY AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "920954278",
+     "navn": "ADAPTEO AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": null,
+     "navn": "Expandia moduler AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": null,
+     "navn": "ALGECO NORWAY AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": null,
+     "navn": "Adapteo AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    }
+   ],
+   "signaler": [
+    "lav_konkurranse"
+   ],
+   "sist_innhentet": "2026-12-01",
+   "fil": "buskerud-fk.json"
+  },
+  {
+   "id": "innlandet-fk",
+   "navn": "Innlandet fylkeskommune",
+   "budsjett": {
+    "nivaa": "fylkeskommune",
+    "fylkesnummer": "3400"
+   },
+   "sum_kjent_kontraktsverdi_nok": 7180211134.0,
+   "antall_kunngjoringer": 24,
+   "antall_leverandorer": 23,
+   "storste_leverandorer": [
+    {
+     "orgnr": "971654007",
+     "navn": "CONNECT BUS NORGE AS",
+     "sum_alene_nok": 3108077364.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "976948394",
+     "navn": "VY BUSS AS",
+     "sum_alene_nok": 2410000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "970904735",
+     "navn": "TAXI 03650 AS",
+     "sum_alene_nok": 604000000.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "910401017",
+     "navn": "MARTIN M BAKKEN AS",
+     "sum_alene_nok": 223444000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "907904735",
+     "navn": "Taxi 03650 AS",
+     "sum_alene_nok": 171000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "976239997",
+     "navn": "ATEA AS",
+     "sum_alene_nok": 120000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "981420896",
+     "navn": "VIANOVA AS",
+     "sum_alene_nok": 90000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "913536770",
+     "navn": "VEIDEKKE INDUSTRI AS",
+     "sum_alene_nok": 88659770.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "911866773",
+     "navn": "ANLEGG ØST ENTREPRENØR AS",
+     "sum_alene_nok": 76400000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "991124810",
+     "navn": "SOFTWAREONE AS",
+     "sum_alene_nok": 75000000.0,
+     "antall_kontrakter": 1
+    }
+   ],
+   "signaler": [
+    "lav_konkurranse",
+    "konsentrasjon"
+   ],
+   "sist_innhentet": "2026-12-01",
+   "fil": "innlandet-fk.json"
+  },
+  {
+   "id": "vestfold-fk",
+   "navn": "Vestfold fylkeskommune",
+   "budsjett": {
+    "nivaa": "fylkeskommune",
+    "fylkesnummer": "3900"
+   },
+   "sum_kjent_kontraktsverdi_nok": 8562487614.0,
+   "antall_kunngjoringer": 28,
+   "antall_leverandorer": 119,
+   "storste_leverandorer": [
+    {
+     "orgnr": "965336796",
+     "navn": "NORSK MEDISINALDEPOT AS",
+     "sum_alene_nok": 3000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "925710482",
+     "navn": "FRONT PAYMENT AS",
+     "sum_alene_nok": 1730560.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "913536770",
+     "navn": "VEIDEKKE INDUSTRI AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "984884176",
+     "navn": "NCC INDUSTRY AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "912469271",
+     "navn": "SOLIDROCK AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "931892126",
+     "navn": "NORSK LANDBRUKSRÅDGIVING SA",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "915188931",
+     "navn": "PERITI AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "962392687",
+     "navn": "NORCONSULT NORGE AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 4
+    },
+    {
+     "orgnr": "946944483",
+     "navn": "BIBLIOTEK-SYSTEMER A/S",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "945851910",
+     "navn": "AXIELL NORGE AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    }
+   ],
+   "signaler": [
+    "lav_konkurranse",
+    "konsentrasjon"
+   ],
+   "sist_innhentet": "2026-12-01",
+   "fil": "vestfold-fk.json"
+  },
+  {
+   "id": "telemark-fk",
+   "navn": "Telemark fylkeskommune",
+   "budsjett": {
+    "nivaa": "fylkeskommune",
+    "fylkesnummer": "4000"
+   },
+   "sum_kjent_kontraktsverdi_nok": 4802654160.0,
+   "antall_kunngjoringer": 27,
+   "antall_leverandorer": 86,
+   "storste_leverandorer": [
+    {
+     "orgnr": "944357866",
+     "navn": "BEDRIFTSHELSEN AS",
+     "sum_alene_nok": 16000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "925710482",
+     "navn": "FRONT PAYMENT AS",
+     "sum_alene_nok": 1730560.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "931892126",
+     "navn": "NORSK LANDBRUKSRÅDGIVING SA",
+     "sum_alene_nok": 1600000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "944294198",
+     "navn": "SKILTMAKER HAUGEN AS",
+     "sum_alene_nok": 1000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "982410339",
+     "navn": "VISMA ENTERPRISE AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "933012867",
+     "navn": "TIETO NORWAY AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "983669409",
+     "navn": "XLEDGER OFFENTLIG AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "982313821",
+     "navn": "LINDBAK OFFICE AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "923758917",
+     "navn": "PALETT AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "917578087",
+     "navn": "SENAB EIKELAND ØST AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    }
+   ],
+   "signaler": [
+    "lav_konkurranse",
+    "konsentrasjon"
+   ],
+   "sist_innhentet": "2026-12-01",
+   "fil": "telemark-fk.json"
+  },
+  {
+   "id": "agder-fk",
+   "navn": "Agder fylkeskommune",
+   "budsjett": {
+    "nivaa": "fylkeskommune",
+    "fylkesnummer": "4200"
+   },
+   "sum_kjent_kontraktsverdi_nok": 93416812.0,
+   "antall_kunngjoringer": 6,
+   "antall_leverandorer": 13,
+   "storste_leverandorer": [
+    {
+     "orgnr": "989639722",
+     "navn": "LÆRE AS",
+     "sum_alene_nok": 80000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "916570392",
+     "navn": "COMTE BUREAU AS",
+     "sum_alene_nok": 5000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "879263662",
+     "navn": "NORSK SCANIA AS",
+     "sum_alene_nok": 2160000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "937416407",
+     "navn": "REJLERS INDUSTRY AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": null,
+     "navn": "SWS Engineering SpA",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "979364857",
+     "navn": "COWI AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "815369122",
+     "navn": "DATEC AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": null,
+     "navn": "Datec AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "997993381",
+     "navn": "ARCHITECTOPIA AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "988889245",
+     "navn": "HRP AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    }
+   ],
+   "signaler": [
+    "lav_konkurranse",
+    "konsentrasjon"
+   ],
+   "sist_innhentet": "2026-12-01",
+   "fil": "agder-fk.json"
+  },
+  {
+   "id": "vestland-fk",
+   "navn": "Vestland fylkeskommune",
+   "budsjett": {
+    "nivaa": "fylkeskommune",
+    "fylkesnummer": "4600"
+   },
+   "sum_kjent_kontraktsverdi_nok": 7230751717.0,
+   "antall_kunngjoringer": 76,
+   "antall_leverandorer": 222,
+   "storste_leverandorer": [
+    {
+     "orgnr": "995312069",
+     "navn": "VEGMERKING VEST AS",
+     "sum_alene_nok": 167637820.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "986400265",
+     "navn": "OSTERØY FERJESELSKAP AS",
+     "sum_alene_nok": 108000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "989639722",
+     "navn": "LÆRE AS",
+     "sum_alene_nok": 72000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "954877930",
+     "navn": "VEITEKNISK INSTITUTT",
+     "sum_alene_nok": 22000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "971058676",
+     "navn": "OPUS SYSTEMER AS",
+     "sum_alene_nok": 11000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "974690039",
+     "navn": "N3 NORGE AS",
+     "sum_alene_nok": 10000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "922156301",
+     "navn": "IFAS AS",
+     "sum_alene_nok": 3465000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "976967631",
+     "navn": "TELENOR NORGE AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 3
+    },
+    {
+     "orgnr": "976239997",
+     "navn": "ATEA AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 4
+    },
+    {
+     "orgnr": "976140265",
+     "navn": "IT-KOM AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    }
+   ],
+   "signaler": [
+    "lav_konkurranse",
+    "konsentrasjon"
+   ],
+   "sist_innhentet": "2026-12-01",
+   "fil": "vestland-fk.json"
+  },
+  {
+   "id": "trondelag-fk",
+   "navn": "Trøndelag fylkeskommune",
+   "budsjett": {
+    "nivaa": "fylkeskommune",
+    "fylkesnummer": "5000"
+   },
+   "sum_kjent_kontraktsverdi_nok": 2848733370.0,
+   "antall_kunngjoringer": 34,
+   "antall_leverandorer": 84,
+   "storste_leverandorer": [
+    {
+     "orgnr": "992804440",
+     "navn": "MESTA AS",
+     "sum_alene_nok": 400000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "996630749",
+     "navn": "SVEVIA NORGE AS",
+     "sum_alene_nok": 400000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "992421541",
+     "navn": "NÆRØYSUND ENTREPRENØR AS",
+     "sum_alene_nok": 285000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "922043973",
+     "navn": "WINSNES AS",
+     "sum_alene_nok": 246357770.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "819449392",
+     "navn": "ENTELIOS AS",
+     "sum_alene_nok": 223000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "950420103",
+     "navn": "ZE BRA VEI AS",
+     "sum_alene_nok": 205000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "913536770",
+     "navn": "VEIDEKKE INDUSTRI AS",
+     "sum_alene_nok": 186250000.0,
+     "antall_kontrakter": 3
+    },
+    {
+     "orgnr": "939696636",
+     "navn": "BERG-HANSEN REISEBUREAU TRONDHEIM AS",
+     "sum_alene_nok": 140000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "983669409",
+     "navn": "XLEDGER OFFENTLIG AS",
+     "sum_alene_nok": 111000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "939483969",
+     "navn": "DUSTIN NORWAY AS",
+     "sum_alene_nok": 75000000.0,
+     "antall_kontrakter": 1
+    }
+   ],
+   "signaler": [
+    "lav_konkurranse"
+   ],
+   "sist_innhentet": "2026-12-01",
+   "fil": "trondelag-fk.json"
+  },
+  {
+   "id": "troms-fk",
+   "navn": "Troms fylkeskommune",
+   "budsjett": {
+    "nivaa": "fylkeskommune",
+    "fylkesnummer": "5500"
+   },
+   "sum_kjent_kontraktsverdi_nok": 2142245754.0,
+   "antall_kunngjoringer": 35,
+   "antall_leverandorer": 46,
+   "storste_leverandorer": [
+    {
+     "orgnr": "974208849",
+     "navn": "BOREAL SJØ AS",
+     "sum_alene_nok": 1300000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "916819927",
+     "navn": "TORGHATTEN AS",
+     "sum_alene_nok": 200000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "933908348",
+     "navn": "LINDBAK INTERIØR AS",
+     "sum_alene_nok": 75000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "914329671",
+     "navn": "HARSTAD MASKIN AS",
+     "sum_alene_nok": 73362466.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "919642564",
+     "navn": "MHM ENTREPRENØR & SERVICE AS",
+     "sum_alene_nok": 72320562.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "960799410",
+     "navn": "SELFA ARCTIC AS",
+     "sum_alene_nok": 50000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "947942638",
+     "navn": "TINE SA",
+     "sum_alene_nok": 20350000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "975872378",
+     "navn": "MASKE AS",
+     "sum_alene_nok": 19000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "983060072",
+     "navn": "KINNARPS AS",
+     "sum_alene_nok": 15000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "983707874",
+     "navn": "TROMSØ TAXI AS",
+     "sum_alene_nok": 12700000.0,
+     "antall_kontrakter": 1
+    }
+   ],
+   "signaler": [
+    "lav_konkurranse",
+    "konsentrasjon"
+   ],
+   "sist_innhentet": "2026-12-01",
+   "fil": "troms-fk.json"
+  },
+  {
+   "id": "finnmark-fk",
+   "navn": "Finnmark fylkeskommune",
+   "budsjett": {
+    "nivaa": "fylkeskommune",
+    "fylkesnummer": "5600"
+   },
+   "sum_kjent_kontraktsverdi_nok": 1129400000.0,
+   "antall_kunngjoringer": 3,
+   "antall_leverandorer": 6,
+   "storste_leverandorer": [
+    {
+     "orgnr": "974208849",
+     "navn": "BOREAL SJØ AS",
+     "sum_alene_nok": 975000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "985041954",
+     "navn": "HALOGEN AS",
+     "sum_alene_nok": 4400000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "967032271",
+     "navn": "SWECO NORGE AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "979364857",
+     "navn": "COWI AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "959115621",
+     "navn": "DR ING A AAS-JAKOBSEN TRONDHEIM AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "918836519",
+     "navn": "MULTICONSULT NORGE AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    }
+   ],
+   "signaler": [
+    "lav_konkurranse",
+    "konsentrasjon"
+   ],
+   "sist_innhentet": "2026-12-01",
+   "fil": "finnmark-fk.json"
+  }
+ ]
+}
