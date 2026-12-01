@@ -157,6 +157,37 @@ function share(n: RNode) {
   return `${pct(v / G.meta.total)} av statens utgifter i ${G.meta.aar}`;
 }
 
+// ---------- Hva betyr et kutt eller en økning? ----------
+// Et mekanisk regnestykke: beløpet endres med valgt prosent, og alle ledd under endres like mye i prosent.
+function endring(n: RNode) {
+  if (n.id === 'statskassen' || n.ikkeForbruk || n.side !== 'ut' || n.type === 'prosjekt' || value(n) < 1e7) return '';
+  return `<details class="endr" data-node="${esc(n.id)}"><summary>Hva betyr et kutt eller en økning?</summary>
+    <label class="endrl"><span>Endring: <b id="endpct">−5 %</b></span><input type="range" id="endsl" min="-30" max="30" step="1" value="-5" aria-label="Endring i prosent"></label>
+    <div id="endut">${endringTekst(n, -5)}</div></details>`;
+}
+function endringTekst(n: RNode, p: number) {
+  const v = value(n), d = v * p / 100;
+  if (!p) return '<p class="sub">Flytt glidebryteren for å se hva en endring betyr.</p>';
+  const ord = d < 0 ? 'mindre' : 'mer';
+  const befolkning = G.ytelser?.befolkning;
+  // Hva er omtrent like stort? Det kapitlet som ligger nærmest beløpet, utenom kapitlet selv og det som ligger over
+  const tr = new Set(trail(n.id).map((x) => x.id));
+  let lik: RNode | undefined, best = Infinity;
+  for (const k of byId.values()) if (k.type === 'kapittel' && !k.ikkeForbruk && !tr.has(k.id)) { const e = Math.abs(Math.log(value(k) / Math.abs(d))); if (e < best) { best = e; lik = k; } }
+  const ut = (outF.get(n.id) ?? []).filter((f) => !byId.get(f.til)?.synth).slice(0, 5);
+  const Y = G.ytelser?.rader.find((r) => r.node === n.id);
+  const lov = trail(n.id).some((x) => x.id === 'omrade-folketrygden') || !!Y;
+  return `<ul class="lst">
+      <li><span style="flex:1;color:inherit">${d < 0 ? 'Kutt' : 'Økning'}</span><span><b>${fmtKr(Math.abs(d))}</b></span></li>
+      ${befolkning ? `<li><span style="flex:1;color:inherit">Per innbygger</span><span>${kr(Math.abs(d) / befolkning)} ${ord} i året</span></li>` : ''}
+      ${tax ? `<li><span style="flex:1;color:inherit">For deg, med skatten du skrev inn</span><span>${kr(Math.abs(d) / G.meta.forbruk * tax)} ${ord} i året</span></li>` : ''}
+      ${Y ? `<li><span style="flex:1;color:inherit;white-space:normal">Per mottaker, hvis alle ${Math.round(Y.personer).toLocaleString('nb-NO')} får like mye ${d < 0 ? 'mindre' : 'mer'}</span><span>${kr(Math.abs(d) / Y.personer)} i året</span></li>` : ''}
+      ${lik && best < 0.7 ? `<li><span style="flex:1;color:inherit;white-space:normal">Omtrent like mye som hele</span><span><button data-go="${esc(lik.id)}">kap. ${esc(String(lik.kap ?? ''))} ${esc(lik.navn)}</button> (${fmtKr(value(lik))})</span></li>` : ''}
+    </ul>
+    ${ut.length ? `<p class="sub" style="margin-top:10px">Hvis endringen fordeles likt i prosent på dem som får pengene:</p><ul class="lst">${ut.map((f) => { const t = byId.get(f.til)!; return `<li><button data-go="${esc(t.id)}">${esc(t.kort ?? t.navn)}</button><span>${d < 0 ? '−' : '+'}${fmtKr(Math.abs(f.belop * p / 100))}</span></li>`; }).join('')}</ul>` : ''}
+    <p class="sub">Dette er et mekanisk regnestykke med årets bevilgning. Stortinget bestemmer selv hvordan en endring fordeles.${lov ? ' Utgiftene her følger av regelverket (rettigheter), så beløpet endres først når satsene eller vilkårene endres.' : ''}</p>`;
+}
+
 function yours(n: RNode) {
   if (n.side !== 'ut' || n.type === 'prosjekt') return '';
   if (n.ikkeForbruk) return `<div class="yours">Ikke forbruk: dette er sparing i oljefondet eller utlån som betales tilbake, så det regnes ikke inn i din skatt.</div>`;
@@ -196,6 +227,7 @@ function panelNode(n: RNode) {
     ${yours(n)}
     ${n.forklaring ? `<p>${esc(n.forklaring)}</p>` : n.type === 'post' && n.postgruppe ? `<p>${esc(PG[n.postgruppe][1])}</p>` : ''}
     ${history(n)}
+    ${endring(n)}
     ${spent(n)}
     ${helsePanel(n)}
     ${ytelsePanel(n.id)}
@@ -871,6 +903,13 @@ async function main() {
   if (!r.ok) throw new Error('Fikk ikke lastet data');
   index(await r.json());
   flow = new Flow($('flow') as unknown as SVGSVGElement, $('particles') as HTMLCanvasElement, $('stage'), go);
+  $('panel').addEventListener('input', (e) => {
+    const t = e.target as HTMLInputElement; if (t.id !== 'endsl') return;
+    const n = byId.get((t.closest('.endr') as HTMLElement).dataset.node!); if (!n) return;
+    const p = Number(t.value);
+    $('endpct').textContent = `${p > 0 ? '+' : p < 0 ? '−' : ''}${Math.abs(p)} %`;
+    $('endut').innerHTML = endringTekst(n, p);
+  });
   document.addEventListener('click', (e) => {
     const b = (e.target as Element).closest('[data-go]') as HTMLElement | null;
     if (b && !b.closest('#hits')) { go(b.dataset.go!); if (b.closest('#cards')) $('crumbs').scrollIntoView({ behavior: 'smooth' }); }
