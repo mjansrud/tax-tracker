@@ -10,7 +10,7 @@
  "periode_fra": "2023-11",
  "sist_innhentet": "2026-12-01",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 2848733370.0,
+ "sum_kjent_kontraktsverdi_nok": 2848732770.0,
  "antall_kunngjoringer": 34,
  "leverandorer": [
   {
@@ -337,19 +337,6 @@
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
    "andel_av_sum_alene": 0.0003
-  },
-  {
-   "orgnr": "933287335",
-   "navn": "VISMA FLYT AS",
-   "land": "NOR",
-   "sum_alene_nok": 600.0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 1,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0
   },
   {
    "orgnr": "933444724",
@@ -1070,6 +1057,19 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "FLI",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "933287335",
+   "navn": "VISMA FLYT AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
    "andel_av_sum_alene": 0.0
   },
   {
@@ -2832,12 +2832,13 @@
    "navn": "Service contract for trade system PPT",
    "dato": "2025-04-01",
    "leverandor": "933287335",
-   "belop_nok": 600.0,
+   "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 600.0
   },
   {
    "kunngjoring": "212429-2025",

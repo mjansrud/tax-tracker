@@ -10,7 +10,7 @@
  "periode_fra": "2023-11",
  "sist_innhentet": "2026-12-01",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 2014013938.0,
+ "sum_kjent_kontraktsverdi_nok": 2165173203.0,
  "antall_kunngjoringer": 113,
  "leverandorer": [
   {
@@ -475,7 +475,7 @@
    "sum_alene_nok": 0,
    "antall_kontrakter": 1,
    "antall_delte": 1,
-   "sum_delt_nok": -151159265.0,
+   "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "ASA",
@@ -488,7 +488,7 @@
    "sum_alene_nok": 0,
    "antall_kontrakter": 1,
    "antall_delte": 1,
-   "sum_delt_nok": -151159265.0,
+   "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "SPA",
@@ -501,7 +501,7 @@
    "sum_alene_nok": 0,
    "antall_kontrakter": 4,
    "antall_delte": 4,
-   "sum_delt_nok": -604637060.0,
+   "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "andel_av_sum_alene": 0.0
@@ -3197,11 +3197,12 @@
    "dato": "2024-03-11",
    "leverandor": "984851006",
    "belop_nok": null,
-   "delt_verdi_nok": -151159265.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 6,
    "antall_tilbud": null,
    "prosedyre": "open",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": -151159265.0
   },
   {
    "kunngjoring": "146014-2024",
@@ -3209,11 +3210,12 @@
    "dato": "2024-03-11",
    "leverandor": "952706365",
    "belop_nok": null,
-   "delt_verdi_nok": -151159265.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 6,
    "antall_tilbud": null,
    "prosedyre": "open",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": -151159265.0
   },
   {
    "kunngjoring": "146014-2024",
@@ -3221,11 +3223,12 @@
    "dato": "2024-03-11",
    "leverandor": "DNB BANK ASA",
    "belop_nok": null,
-   "delt_verdi_nok": -151159265.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 6,
    "antall_tilbud": null,
    "prosedyre": "open",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": -151159265.0
   },
   {
    "kunngjoring": "146014-2024",
@@ -3233,11 +3236,12 @@
    "dato": "2024-03-11",
    "leverandor": "DNB BANK ASA",
    "belop_nok": null,
-   "delt_verdi_nok": -151159265.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 6,
    "antall_tilbud": null,
    "prosedyre": "open",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": -151159265.0
   },
   {
    "kunngjoring": "146014-2024",
@@ -3245,11 +3249,12 @@
    "dato": "2024-03-11",
    "leverandor": "DNB BANK ASA",
    "belop_nok": null,
-   "delt_verdi_nok": -151159265.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 6,
    "antall_tilbud": null,
    "prosedyre": "open",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": -151159265.0
   },
   {
    "kunngjoring": "146014-2024",
@@ -3257,11 +3262,12 @@
    "dato": "2024-03-11",
    "leverandor": "DNB BANK ASA",
    "belop_nok": null,
-   "delt_verdi_nok": -151159265.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 6,
    "antall_tilbud": null,
    "prosedyre": "open",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": -151159265.0
   },
   {
    "kunngjoring": "166265-2024",
@@ -5704,7 +5710,7 @@
    "navn": "Snow clearing Tromsø harbour - the area in the centre (large machine)",
    "dato": "2025-09-03",
    "leverandor": "958914083",
-   "belop_nok": 0.0,
+   "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
    "antall_tilbud": 1,
@@ -5716,7 +5722,7 @@
    "navn": "Snow clearing Tromsø Harbour - The area down town (small machinery and shovelling of hands)",
    "dato": "2025-09-03",
    "leverandor": "958914083",
-   "belop_nok": 0.0,
+   "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
    "antall_tilbud": 1,

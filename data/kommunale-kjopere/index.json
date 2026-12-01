@@ -9,7 +9,7 @@
     "nivaa": "kommune",
     "kommunenummer": "0301"
    },
-   "sum_kjent_kontraktsverdi_nok": 73506775962.52,
+   "sum_kjent_kontraktsverdi_nok": 73506663943.52,
    "antall_kunngjoringer": 384,
    "antall_leverandorer": 538,
    "storste_leverandorer": [
@@ -88,7 +88,7 @@
     "nivaa": "kommune",
     "kommunenummer": "4601"
    },
-   "sum_kjent_kontraktsverdi_nok": 9307407496.0,
+   "sum_kjent_kontraktsverdi_nok": 9307397496.0,
    "antall_kunngjoringer": 114,
    "antall_leverandorer": 146,
    "storste_leverandorer": [
@@ -563,7 +563,7 @@
     "nivaa": "kommune",
     "kommunenummer": "3203"
    },
-   "sum_kjent_kontraktsverdi_nok": 8345598130.0,
+   "sum_kjent_kontraktsverdi_nok": 8345597900.0,
    "antall_kunngjoringer": 80,
    "antall_leverandorer": 284,
    "storste_leverandorer": [
@@ -642,7 +642,7 @@
     "nivaa": "kommune",
     "kommunenummer": "3205"
    },
-   "sum_kjent_kontraktsverdi_nok": 3430920675.7,
+   "sum_kjent_kontraktsverdi_nok": 3430920674.7,
    "antall_kunngjoringer": 43,
    "antall_leverandorer": 160,
    "storste_leverandorer": [
@@ -880,7 +880,7 @@
     "nivaa": "kommune",
     "kommunenummer": "5501"
    },
-   "sum_kjent_kontraktsverdi_nok": 2014013938.0,
+   "sum_kjent_kontraktsverdi_nok": 2165173203.0,
    "antall_kunngjoringer": 113,
    "antall_leverandorer": 230,
    "storste_leverandorer": [
@@ -959,7 +959,7 @@
     "nivaa": "fylkeskommune",
     "fylkesnummer": "1100"
    },
-   "sum_kjent_kontraktsverdi_nok": 6024317195.0,
+   "sum_kjent_kontraktsverdi_nok": 6024297181.0,
    "antall_kunngjoringer": 88,
    "antall_leverandorer": 248,
    "storste_leverandorer": [
@@ -1318,7 +1318,7 @@
     "nivaa": "fylkeskommune",
     "fylkesnummer": "3300"
    },
-   "sum_kjent_kontraktsverdi_nok": 1029003940.0,
+   "sum_kjent_kontraktsverdi_nok": 1029001490.0,
    "antall_kunngjoringer": 7,
    "antall_leverandorer": 39,
    "storste_leverandorer": [
@@ -1791,7 +1791,7 @@
     "nivaa": "fylkeskommune",
     "fylkesnummer": "5000"
    },
-   "sum_kjent_kontraktsverdi_nok": 2848733370.0,
+   "sum_kjent_kontraktsverdi_nok": 2848732770.0,
    "antall_kunngjoringer": 34,
    "antall_leverandorer": 84,
    "storste_leverandorer": [
@@ -1869,7 +1869,7 @@
     "nivaa": "fylkeskommune",
     "fylkesnummer": "5500"
    },
-   "sum_kjent_kontraktsverdi_nok": 2142245754.0,
+   "sum_kjent_kontraktsverdi_nok": 2142245753.0,
    "antall_kunngjoringer": 35,
    "antall_leverandorer": 46,
    "storste_leverandorer": [

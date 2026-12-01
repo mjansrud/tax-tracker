@@ -3932,7 +3932,7 @@
    "navn": "Assistance with DFØ ́s work with making public procurements more efficient.",
    "dato": "2026-11-17",
    "leverandor": "993924741",
-   "belop_nok": 0.0,
+   "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
    "antall_tilbud": 5,

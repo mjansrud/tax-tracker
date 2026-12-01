@@ -21,7 +21,7 @@
     "belop_nok": 2200000000.0,
     "belop_type": "kontraktsverdi i kunngjøring (TED)",
     "dato": "2025-02-04",
-    "antall_tilbud": 0,
+    "antall_tilbud": null,
     "prosedyre": "comp-tend",
     "kunngjoringstype": "can-standard",
     "endring": false,
@@ -32,7 +32,7 @@
     "opprinnelse": "ted"
    },
    {
-    "delt_verdi_nok": 0.0,
+    "delt_verdi_nok": null,
     "antall_vinnere": 6,
     "id": "ted-716025-2025-1",
     "navn": "Barracks for the joint project Arna - Stanghelle",
@@ -53,7 +53,7 @@
     "opprinnelse": "ted"
    },
    {
-    "delt_verdi_nok": 0.0,
+    "delt_verdi_nok": null,
     "antall_vinnere": 6,
     "id": "ted-716025-2025-2",
     "navn": "Barracks for the joint project Arna - Stanghelle",
@@ -74,7 +74,7 @@
     "opprinnelse": "ted"
    },
    {
-    "delt_verdi_nok": 0.0,
+    "delt_verdi_nok": null,
     "antall_vinnere": 6,
     "id": "ted-716025-2025-3",
     "navn": "Barracks for the joint project Arna - Stanghelle",
@@ -95,7 +95,7 @@
     "opprinnelse": "ted"
    },
    {
-    "delt_verdi_nok": 0.0,
+    "delt_verdi_nok": null,
     "antall_vinnere": 6,
     "id": "ted-716025-2025-4",
     "navn": "Barracks for the joint project Arna - Stanghelle",
@@ -116,7 +116,7 @@
     "opprinnelse": "ted"
    },
    {
-    "delt_verdi_nok": 0.0,
+    "delt_verdi_nok": null,
     "antall_vinnere": 6,
     "id": "ted-716025-2025-5",
     "navn": "Barracks for the joint project Arna - Stanghelle",
@@ -137,7 +137,7 @@
     "opprinnelse": "ted"
    },
    {
-    "delt_verdi_nok": 0.0,
+    "delt_verdi_nok": null,
     "antall_vinnere": 6,
     "id": "ted-716025-2025-6",
     "navn": "Barracks for the joint project Arna - Stanghelle",
@@ -177,18 +177,7 @@
     "opprinnelse": "ted"
    }
   ],
-  "signaler": [
-   {
-    "type": "lav_konkurranse",
-    "kontrakt": "ted-76191-2025",
-    "tekst": "«Framework agreement for consultancy and engineering design services for the Joint Project Arna-Stanghelle.» fikk 0 tilbud.",
-    "kilder": [
-     "ted-76191-2025"
-    ],
-    "opprinnelse": "auto",
-    "sikkerhet": "verifisert"
-   }
-  ],
+  "signaler": [],
   "status_innhenting": "skjelett: rammer og kontrakter ikke hentet ennå",
   "byggherre": {
    "orgnr": "917082308",
@@ -322,6 +311,212 @@
  },
  "roller": [
   {
+   "enhet": "920954278",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Odd Gunnholt Sund"
+   }
+  },
+  {
+   "enhet": "920954278",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Teemu Arvo Sakari Saarela"
+   }
+  },
+  {
+   "enhet": "920954278",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Johanna Marianne Lundberg"
+   }
+  },
+  {
+   "enhet": "920954278",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "John Ola Skogö"
+   }
+  },
+  {
+   "enhet": "920954278",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "923792457",
+    "navn": "ASPIA NORGE AS"
+   }
+  },
+  {
+   "enhet": "920954278",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "992886625",
+    "navn": "COMPLÉR ACCOUNTING AS"
+   }
+  },
+  {
+   "enhet": "920954278",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "935416779",
+    "navn": "CEDRA NORGE AS"
+   }
+  },
+  {
+   "enhet": "941809219",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Trond Skjellerud"
+   }
+  },
+  {
+   "enhet": "941809219",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Vera Therese Flatebø"
+   }
+  },
+  {
+   "enhet": "941809219",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Bente Skogstad Grønland"
+   }
+  },
+  {
+   "enhet": "941809219",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Lars Ivar Pedersen"
+   }
+  },
+  {
+   "enhet": "941809219",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Trond Sønes"
+   }
+  },
+  {
+   "enhet": "941809219",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Yngve Andreassen"
+   }
+  },
+  {
+   "enhet": "941809219",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "935174627",
+    "navn": "KPMG AS"
+   }
+  },
+  {
+   "enhet": "941809219",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Trond Bjørtomt"
+   }
+  },
+  {
+   "enhet": "960418034",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Robert Birkeland Djønne"
+   }
+  },
+  {
+   "enhet": "960418034",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "John Djønne"
+   }
+  },
+  {
+   "enhet": "960418034",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Robert Birkeland Djønne"
+   }
+  },
+  {
+   "enhet": "960418034",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "999054463",
+    "navn": "PARADIS REGNSKAP AS"
+   }
+  },
+  {
+   "enhet": "960418034",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "935416779",
+    "navn": "CEDRA NORGE AS"
+   }
+  },
+  {
    "enhet": "962392687",
    "rolle": "Daglig leder",
    "rollekode": "DAGL",
@@ -358,17 +553,7 @@
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Sverre Åvangen Hødnebø"
-   }
-  },
-  {
-   "enhet": "962392687",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Sylvia Teige"
+    "person": "Helge Hesjedal Wiberg"
    }
   },
   {
@@ -398,7 +583,38 @@
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Helge Hesjedal Wiberg"
+    "person": "Sverre Åvangen Hødnebø"
+   }
+  },
+  {
+   "enhet": "962392687",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Sylvia Teige"
+   }
+  },
+  {
+   "enhet": "962392687",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "976389387",
+    "navn": "ERNST & YOUNG AS"
+   }
+  },
+  {
+   "enhet": "962392687",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Marie Caroline Solberg-Johansen"
    }
   },
   {
@@ -428,16 +644,6 @@
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Vebjørn Hagerupsen Joakimsen"
-   }
-  },
-  {
-   "enhet": "962392687",
-   "rolle": "Varamedlem",
-   "rollekode": "VARA",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
     "person": "Vebjørn Fjeld Engh"
    }
   },
@@ -448,18 +654,7 @@
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Marie Caroline Solberg-Johansen"
-   }
-  },
-  {
-   "enhet": "962392687",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "976389387",
-    "navn": "ERNST & YOUNG AS"
+    "person": "Vebjørn Hagerupsen Joakimsen"
    }
   },
   {
@@ -514,12 +709,13 @@
   },
   {
    "enhet": "977085551",
-   "rolle": "Varamedlem",
-   "rollekode": "VARA",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Stein Ivar Hellestad"
+    "orgnr": "976389387",
+    "navn": "ERNST & YOUNG AS"
    }
   },
   {
@@ -530,16 +726,6 @@
    "sikkerhet": "verifisert",
    "innehaver": {
     "person": "Einar Magne Engelin Bolås"
-   }
-  },
-  {
-   "enhet": "977085551",
-   "rolle": "Varamedlem",
-   "rollekode": "VARA",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Kristoffer Haug Johnsen"
    }
   },
   {
@@ -564,86 +750,22 @@
   },
   {
    "enhet": "977085551",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "orgnr": "976389387",
-    "navn": "ERNST & YOUNG AS"
+    "person": "Kristoffer Haug Johnsen"
    }
   },
   {
-   "enhet": "920954278",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
+   "enhet": "977085551",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Odd Gunnholt Sund"
-   }
-  },
-  {
-   "enhet": "920954278",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Teemu Arvo Sakari Saarela"
-   }
-  },
-  {
-   "enhet": "920954278",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "John Ola Skogö"
-   }
-  },
-  {
-   "enhet": "920954278",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Johanna Marianne Lundberg"
-   }
-  },
-  {
-   "enhet": "920954278",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "935416779",
-    "navn": "CEDRA NORGE AS"
-   }
-  },
-  {
-   "enhet": "920954278",
-   "rolle": "Regnskapsfører",
-   "rollekode": "REGN",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "923792457",
-    "navn": "ASPIA NORGE AS"
-   }
-  },
-  {
-   "enhet": "920954278",
-   "rolle": "Regnskapsfører",
-   "rollekode": "REGN",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "992886625",
-    "navn": "COMPLÉR ACCOUNTING AS"
+    "person": "Stein Ivar Hellestad"
    }
   },
   {
@@ -724,7 +846,7 @@
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Ian Michael Ratcliffe"
+    "person": "Elisha Siobhan Mc Auliffe Murphy"
    }
   },
   {
@@ -734,7 +856,7 @@
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Elisha Siobhan Mc Auliffe Murphy"
+    "person": "Ian Michael Ratcliffe"
    }
   },
   {
@@ -759,17 +881,6 @@
   },
   {
    "enhet": "985729220",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "976389387",
-    "navn": "ERNST & YOUNG AS"
-   }
-  },
-  {
-   "enhet": "985729220",
    "rolle": "Regnskapsfører",
    "rollekode": "REGN",
    "kilde": "brreg",
@@ -780,136 +891,14 @@
    }
   },
   {
-   "enhet": "941809219",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Trond Skjellerud"
-   }
-  },
-  {
-   "enhet": "941809219",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Vera Therese Flatebø"
-   }
-  },
-  {
-   "enhet": "941809219",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Trond Sønes"
-   }
-  },
-  {
-   "enhet": "941809219",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Yngve Andreassen"
-   }
-  },
-  {
-   "enhet": "941809219",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Lars Ivar Pedersen"
-   }
-  },
-  {
-   "enhet": "941809219",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Bente Skogstad Grønland"
-   }
-  },
-  {
-   "enhet": "941809219",
-   "rolle": "Varamedlem",
-   "rollekode": "VARA",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Trond Bjørtomt"
-   }
-  },
-  {
-   "enhet": "941809219",
+   "enhet": "985729220",
    "rolle": "Revisor",
    "rollekode": "REVI",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "orgnr": "935174627",
-    "navn": "KPMG AS"
-   }
-  },
-  {
-   "enhet": "960418034",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Robert Birkeland Djønne"
-   }
-  },
-  {
-   "enhet": "960418034",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "John Djønne"
-   }
-  },
-  {
-   "enhet": "960418034",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Robert Birkeland Djønne"
-   }
-  },
-  {
-   "enhet": "960418034",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "935416779",
-    "navn": "CEDRA NORGE AS"
-   }
-  },
-  {
-   "enhet": "960418034",
-   "rolle": "Regnskapsfører",
-   "rollekode": "REGN",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "999054463",
-    "navn": "PARADIS REGNSKAP AS"
+    "orgnr": "976389387",
+    "navn": "ERNST & YOUNG AS"
    }
   }
  ],

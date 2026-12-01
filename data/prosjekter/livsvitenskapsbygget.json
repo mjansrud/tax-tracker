@@ -2880,912 +2880,6 @@
  },
  "roller": [
   {
-   "enhet": "981059794",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Ørjan Espeseth"
-   }
-  },
-  {
-   "enhet": "981059794",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "John David Wennerström"
-   }
-  },
-  {
-   "enhet": "981059794",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Sølvi Holmefjord"
-   }
-  },
-  {
-   "enhet": "981059794",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Håkon Løvset Glad"
-   }
-  },
-  {
-   "enhet": "981059794",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Katarina Marie Alenäs"
-   }
-  },
-  {
-   "enhet": "981059794",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Petter Bentsen Lassen"
-   }
-  },
-  {
-   "enhet": "981059794",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "914658314",
-    "navn": "NITSCHKE AS"
-   }
-  },
-  {
-   "enhet": "981059794",
-   "rolle": "Regnskapsfører",
-   "rollekode": "REGN",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "987260335",
-    "navn": "VIEW GROUP AS"
-   }
-  },
-  {
-   "enhet": "955671678",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Max Arvid Leif Pihlqvist"
-   }
-  },
-  {
-   "enhet": "955671678",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Max Arvid Leif Pihlqvist"
-   }
-  },
-  {
-   "enhet": "955671678",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Johan Erny Erlandsson"
-   }
-  },
-  {
-   "enhet": "955671678",
-   "rolle": "Varamedlem",
-   "rollekode": "VARA",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Madeleine Ulla Tove Lång"
-   }
-  },
-  {
-   "enhet": "955671678",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "979605994",
-    "navn": "FORVIS MAZARS AS"
-   }
-  },
-  {
-   "enhet": "955671678",
-   "rolle": "Regnskapsfører",
-   "rollekode": "REGN",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "996414353",
-    "navn": "PEDERSEN & SKOGHOLT REGNSKAP AS"
-   }
-  },
-  {
-   "enhet": "980183793",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Øystein Haukelidsæter"
-   }
-  },
-  {
-   "enhet": "980183793",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Knut Erik Haukelidsæter"
-   }
-  },
-  {
-   "enhet": "980183793",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Øystein Haukelidsæter"
-   }
-  },
-  {
-   "enhet": "980183793",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Ingar Haukelidsæter"
-   }
-  },
-  {
-   "enhet": "980183793",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Terje Haukelidsæter"
-   }
-  },
-  {
-   "enhet": "980183793",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "987593636",
-    "navn": "REVISORKOLLEGIET AS"
-   }
-  },
-  {
-   "enhet": "980183793",
-   "rolle": "Regnskapsfører",
-   "rollekode": "REGN",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "922633452",
-    "navn": "AIDER AS"
-   }
-  },
-  {
-   "enhet": "916404409",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Anita Kristin Hagen"
-   }
-  },
-  {
-   "enhet": "916404409",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Henrik Møllgaard Bjerre"
-   }
-  },
-  {
-   "enhet": "916404409",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "972412112",
-    "navn": "SLM REVISJON AS"
-   }
-  },
-  {
-   "enhet": "916404409",
-   "rolle": "Regnskapsfører",
-   "rollekode": "REGN",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "967661643",
-    "navn": "SPAREBANK 1 FORRETNINGSPARTNER ØSTLANDET AS"
-   }
-  },
-  {
-   "enhet": "958931344",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Øyvind Hansen Billing"
-   }
-  },
-  {
-   "enhet": "958931344",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Sami Sinan Busch"
-   }
-  },
-  {
-   "enhet": "958931344",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Attila Kaya Busch"
-   }
-  },
-  {
-   "enhet": "958931344",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Jørgen Wittendorf Lorentsen"
-   }
-  },
-  {
-   "enhet": "958931344",
-   "rolle": "Varamedlem",
-   "rollekode": "VARA",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Øyvind Hansen Billing"
-   }
-  },
-  {
-   "enhet": "958931344",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "935174627",
-    "navn": "KPMG AS"
-   }
-  },
-  {
-   "enhet": "967289965",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Petter Sævik"
-   }
-  },
-  {
-   "enhet": "967289965",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Henrik Gustav Perbeck"
-   }
-  },
-  {
-   "enhet": "967289965",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Christian Brikt Andersen"
-   }
-  },
-  {
-   "enhet": "967289965",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "993606650",
-    "navn": "BDO AS"
-   }
-  },
-  {
-   "enhet": "967289965",
-   "rolle": "Regnskapsfører",
-   "rollekode": "REGN",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "987260335",
-    "navn": "VIEW GROUP AS"
-   }
-  },
-  {
-   "enhet": "922567573",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Marius Tunstad"
-   }
-  },
-  {
-   "enhet": "922567573",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Knut Hegge"
-   }
-  },
-  {
-   "enhet": "922567573",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Lars Pettersvold"
-   }
-  },
-  {
-   "enhet": "922567573",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Julie Kirkemo Forseth"
-   }
-  },
-  {
-   "enhet": "922567573",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "922829845",
-    "navn": "CROWE PARTNER REVISJON AS"
-   }
-  },
-  {
-   "enhet": "922567573",
-   "rolle": "Regnskapsfører",
-   "rollekode": "REGN",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "993800139",
-    "navn": "ECIT SERVICES AS"
-   }
-  },
-  {
-   "enhet": "880818392",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Salla Emilia Paajanen"
-   }
-  },
-  {
-   "enhet": "880818392",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Salla Emilia Paajanen"
-   }
-  },
-  {
-   "enhet": "880818392",
-   "rolle": "Varamedlem",
-   "rollekode": "VARA",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Odd Arne Jonasmo"
-   }
-  },
-  {
-   "enhet": "880818392",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "936106439",
-    "navn": "VIDI REVISJON AS"
-   }
-  },
-  {
-   "enhet": "880818392",
-   "rolle": "Regnskapsfører",
-   "rollekode": "REGN",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "980995151",
-    "navn": "BDT VIKEN AS"
-   }
-  },
-  {
-   "enhet": "938998582",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Thormod Dønås"
-   }
-  },
-  {
-   "enhet": "938998582",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "John Giverholt"
-   }
-  },
-  {
-   "enhet": "938998582",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Thormod Dønås"
-   }
-  },
-  {
-   "enhet": "938998582",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Kjell Thygesen"
-   }
-  },
-  {
-   "enhet": "938998582",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Christian Bryn"
-   }
-  },
-  {
-   "enhet": "938998582",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Chirsti Erichsen Hurlen"
-   }
-  },
-  {
-   "enhet": "938998582",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Lise Merete Von Tangen-Jordan"
-   }
-  },
-  {
-   "enhet": "938998582",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Cecilie Steenhoff Lind"
-   }
-  },
-  {
-   "enhet": "938998582",
-   "rolle": "Varamedlem",
-   "rollekode": "VARA",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Georg Kervel"
-   }
-  },
-  {
-   "enhet": "938998582",
-   "rolle": "Varamedlem",
-   "rollekode": "VARA",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Kristine Riis"
-   }
-  },
-  {
-   "enhet": "938998582",
-   "rolle": "Varamedlem",
-   "rollekode": "VARA",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Grete Josefine Fivel"
-   }
-  },
-  {
-   "enhet": "938998582",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "935650798",
-    "navn": "BHL AS"
-   }
-  },
-  {
-   "enhet": "959569452",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Morten Mathiesen"
-   }
-  },
-  {
-   "enhet": "959569452",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Bernardus Hendricus Johannes Dijk"
-   }
-  },
-  {
-   "enhet": "959569452",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "993606650",
-    "navn": "BDO AS"
-   }
-  },
-  {
-   "enhet": "912533662",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Jon Guren"
-   }
-  },
-  {
-   "enhet": "912533662",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Per Buus"
-   }
-  },
-  {
-   "enhet": "912533662",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Poul Erik Jensen"
-   }
-  },
-  {
-   "enhet": "912533662",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "993606650",
-    "navn": "BDO AS"
-   }
-  },
-  {
-   "enhet": "965612246",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Christopher James Hughes"
-   }
-  },
-  {
-   "enhet": "965612246",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "John Leo Healy"
-   }
-  },
-  {
-   "enhet": "965612246",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Christopher James Hughes"
-   }
-  },
-  {
-   "enhet": "965612246",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "935416779",
-    "navn": "CEDRA NORGE AS"
-   }
-  },
-  {
-   "enhet": "965612246",
-   "rolle": "Regnskapsfører",
-   "rollekode": "REGN",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "828044702",
-    "navn": "FORVIS MAZARS OUTSOURCING AS"
-   }
-  },
-  {
-   "enhet": "984238096",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Tommy Modøl"
-   }
-  },
-  {
-   "enhet": "984238096",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Tommy Modøl"
-   }
-  },
-  {
-   "enhet": "984238096",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "936032249",
-    "navn": "CEDRA NORGE MOMENTUM AS"
-   }
-  },
-  {
-   "enhet": "984238096",
-   "rolle": "Regnskapsfører",
-   "rollekode": "REGN",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "957170005",
-    "navn": "AMESTO ACCOUNTHOUSE AS"
-   }
-  },
-  {
-   "enhet": "860964732",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Maria Berg Stenseth"
-   }
-  },
-  {
-   "enhet": "860964732",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Ian Soellaart"
-   }
-  },
-  {
-   "enhet": "860964732",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Anette Rokne"
-   }
-  },
-  {
-   "enhet": "860964732",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Maria Berg Stenseth"
-   }
-  },
-  {
-   "enhet": "860964732",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "980211282",
-    "navn": "DELOITTE AS"
-   }
-  },
-  {
-   "enhet": "860964732",
-   "rolle": "Regnskapsfører",
-   "rollekode": "REGN",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "957170005",
-    "navn": "AMESTO ACCOUNTHOUSE AS"
-   }
-  },
-  {
-   "enhet": "989730282",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Bjørn Philip Parrinder Platou"
-   }
-  },
-  {
-   "enhet": "989730282",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Hallvard Thonstad"
-   }
-  },
-  {
-   "enhet": "989730282",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Thor Bendik Weider"
-   }
-  },
-  {
-   "enhet": "989730282",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Bjørn Philip Parrinder Platou"
-   }
-  },
-  {
-   "enhet": "989730282",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Lars Tormodsgard"
-   }
-  },
-  {
-   "enhet": "989730282",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "823389272",
-    "navn": "MOORE AS"
-   }
-  },
-  {
-   "enhet": "989730282",
-   "rolle": "Regnskapsfører",
-   "rollekode": "REGN",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "919273615",
-    "navn": "HAGASETH CONSULT AS"
-   }
-  },
-  {
    "enhet": "829220032",
    "rolle": "Daglig leder",
    "rollekode": "DAGL",
@@ -3837,6 +2931,221 @@
    }
   },
   {
+   "enhet": "860964732",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Maria Berg Stenseth"
+   }
+  },
+  {
+   "enhet": "860964732",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Ian Soellaart"
+   }
+  },
+  {
+   "enhet": "860964732",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Anette Rokne"
+   }
+  },
+  {
+   "enhet": "860964732",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Maria Berg Stenseth"
+   }
+  },
+  {
+   "enhet": "860964732",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "957170005",
+    "navn": "AMESTO ACCOUNTHOUSE AS"
+   }
+  },
+  {
+   "enhet": "860964732",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "980211282",
+    "navn": "DELOITTE AS"
+   }
+  },
+  {
+   "enhet": "880818392",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Salla Emilia Paajanen"
+   }
+  },
+  {
+   "enhet": "880818392",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Salla Emilia Paajanen"
+   }
+  },
+  {
+   "enhet": "880818392",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "980995151",
+    "navn": "BDT VIKEN AS"
+   }
+  },
+  {
+   "enhet": "880818392",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "936106439",
+    "navn": "VIDI REVISJON AS"
+   }
+  },
+  {
+   "enhet": "880818392",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Odd Arne Jonasmo"
+   }
+  },
+  {
+   "enhet": "883889762",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Per Johan Åkerman"
+   }
+  },
+  {
+   "enhet": "883889762",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Richard John Beard"
+   }
+  },
+  {
+   "enhet": "883889762",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Anne Elisabeth Kinnander"
+   }
+  },
+  {
+   "enhet": "883889762",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Cecilia Eva Maria Ekdahl Krohn"
+   }
+  },
+  {
+   "enhet": "883889762",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Nicholas Aleksander Oksanen"
+   }
+  },
+  {
+   "enhet": "883889762",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Nils Elon Hägg"
+   }
+  },
+  {
+   "enhet": "883889762",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Odd Magne Toresen Altrichter"
+   }
+  },
+  {
+   "enhet": "883889762",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Ole Andreas Rasmussen"
+   }
+  },
+  {
+   "enhet": "883889762",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Vanja Almåsbro Formo"
+   }
+  },
+  {
+   "enhet": "883889762",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "980211282",
+    "navn": "DELOITTE AS"
+   }
+  },
+  {
    "enhet": "912040216",
    "rolle": "Daglig leder",
    "rollekode": "DAGL",
@@ -3878,46 +3187,250 @@
    }
   },
   {
-   "enhet": "968146092",
+   "enhet": "912533662",
    "rolle": "Daglig leder",
    "rollekode": "DAGL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Carol Eve Beatrice Issalene"
+    "person": "Jon Guren"
    }
   },
   {
-   "enhet": "968146092",
+   "enhet": "912533662",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Per Buus"
+   }
+  },
+  {
+   "enhet": "912533662",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Poul Erik Jensen"
+   }
+  },
+  {
+   "enhet": "912533662",
    "rolle": "Revisor",
    "rollekode": "REVI",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "orgnr": "976389387",
-    "navn": "ERNST & YOUNG AS"
+    "orgnr": "993606650",
+    "navn": "BDO AS"
    }
   },
   {
-   "enhet": "968146092",
+   "enhet": "912722570",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Jon Terje Heimdal"
+   }
+  },
+  {
+   "enhet": "912722570",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Asbjørn Joar Jacobsen"
+   }
+  },
+  {
+   "enhet": "912722570",
    "rolle": "Regnskapsfører",
    "rollekode": "REGN",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "orgnr": "962066321",
-    "navn": "PWC TAX SERVICES AS"
+    "orgnr": "922633452",
+    "navn": "AIDER AS"
    }
   },
   {
-   "enhet": "968146092",
-   "rolle": "Oppl om foretaket i hjemlandet",
-   "rollekode": "HFOR",
+   "enhet": "912722570",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "orgnr": "868146362",
-    "navn": "CYTIVA EUROPE GMBH"
+    "orgnr": "888048472",
+    "navn": "SOLVANG REVISJON AS"
+   }
+  },
+  {
+   "enhet": "912722570",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Marianne Heimdal"
+   }
+  },
+  {
+   "enhet": "913698967",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Knut Wielechowski"
+   }
+  },
+  {
+   "enhet": "913698967",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Knut Wielechowski"
+   }
+  },
+  {
+   "enhet": "913698967",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Astrid Halina Thomseth Wielechowski"
+   }
+  },
+  {
+   "enhet": "913698967",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Henrik Austevoll Wielechowski"
+   }
+  },
+  {
+   "enhet": "913698967",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Julie Kyllingstad Wielechowski"
+   }
+  },
+  {
+   "enhet": "913698967",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Karina Maria Thomseth Wielechowski"
+   }
+  },
+  {
+   "enhet": "913698967",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "983338917",
+    "navn": "AZETS INSIGHT AS"
+   }
+  },
+  {
+   "enhet": "913698967",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "913094751",
+    "navn": "ABACUS REVISJON AS"
+   }
+  },
+  {
+   "enhet": "914553695",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Nina Nielsen Bjerke"
+   }
+  },
+  {
+   "enhet": "914553695",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Joacim Rød Christiansen"
+   }
+  },
+  {
+   "enhet": "914553695",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Ghazal Rahmani Monfared Fogeby"
+   }
+  },
+  {
+   "enhet": "914553695",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Morten Sandell"
+   }
+  },
+  {
+   "enhet": "914553695",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "967661643",
+    "navn": "SPAREBANK 1 FORRETNINGSPARTNER ØSTLANDET AS"
+   }
+  },
+  {
+   "enhet": "914553695",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "980211282",
+    "navn": "DELOITTE AS"
+   }
+  },
+  {
+   "enhet": "914553695",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Christine Rindal Ibra"
    }
   },
   {
@@ -3962,27 +3475,6 @@
   },
   {
    "enhet": "914761026",
-   "rolle": "Varamedlem",
-   "rollekode": "VARA",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Gunnar Lauritz Bøe"
-   }
-  },
-  {
-   "enhet": "914761026",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "987009713",
-    "navn": "PRICEWATERHOUSECOOPERS AS"
-   }
-  },
-  {
-   "enhet": "914761026",
    "rolle": "Regnskapsfører",
    "rollekode": "REGN",
    "kilde": "brreg",
@@ -3993,436 +3485,7 @@
    }
   },
   {
-   "enhet": "963538952",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Gøran Lysø-Jakobsen"
-   }
-  },
-  {
-   "enhet": "963538952",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Kai Tapani Rantanen"
-   }
-  },
-  {
-   "enhet": "963538952",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Göran Fredrik Brandt"
-   }
-  },
-  {
-   "enhet": "963538952",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "834836912",
-    "navn": "TELL NORGE AS"
-   }
-  },
-  {
-   "enhet": "923685561",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Einar Olav Nilsen"
-   }
-  },
-  {
-   "enhet": "923685561",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Einar Olav Nilsen"
-   }
-  },
-  {
-   "enhet": "923685561",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "938063109",
-    "navn": "REVISIONSBUREAUET AS"
-   }
-  },
-  {
-   "enhet": "923685561",
-   "rolle": "Regnskapsfører",
-   "rollekode": "REGN",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "921235380",
-    "navn": "KL ØKONOMI OG HR AS"
-   }
-  },
-  {
-   "enhet": "914553695",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Nina Nielsen Bjerke"
-   }
-  },
-  {
-   "enhet": "914553695",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Joacim Rød Christiansen"
-   }
-  },
-  {
-   "enhet": "914553695",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Morten Sandell"
-   }
-  },
-  {
-   "enhet": "914553695",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Ghazal Rahmani Monfared Fogeby"
-   }
-  },
-  {
-   "enhet": "914553695",
-   "rolle": "Varamedlem",
-   "rollekode": "VARA",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Christine Rindal Ibra"
-   }
-  },
-  {
-   "enhet": "914553695",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "980211282",
-    "navn": "DELOITTE AS"
-   }
-  },
-  {
-   "enhet": "914553695",
-   "rolle": "Regnskapsfører",
-   "rollekode": "REGN",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "967661643",
-    "navn": "SPAREBANK 1 FORRETNINGSPARTNER ØSTLANDET AS"
-   }
-  },
-  {
-   "enhet": "923939512",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Sten Johan Bivren"
-   }
-  },
-  {
-   "enhet": "923939512",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Nicolas Rolf Berner"
-   }
-  },
-  {
-   "enhet": "923939512",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Sten Johan Bivren"
-   }
-  },
-  {
-   "enhet": "923939512",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Anna Gabriella Älverstad"
-   }
-  },
-  {
-   "enhet": "923939512",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "976389387",
-    "navn": "ERNST & YOUNG AS"
-   }
-  },
-  {
-   "enhet": "913698967",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Knut Wielechowski"
-   }
-  },
-  {
-   "enhet": "913698967",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Knut Wielechowski"
-   }
-  },
-  {
-   "enhet": "913698967",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Henrik Austevoll Wielechowski"
-   }
-  },
-  {
-   "enhet": "913698967",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Astrid Halina Thomseth Wielechowski"
-   }
-  },
-  {
-   "enhet": "913698967",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Julie Kyllingstad Wielechowski"
-   }
-  },
-  {
-   "enhet": "913698967",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Karina Maria Thomseth Wielechowski"
-   }
-  },
-  {
-   "enhet": "913698967",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "913094751",
-    "navn": "ABACUS REVISJON AS"
-   }
-  },
-  {
-   "enhet": "913698967",
-   "rolle": "Regnskapsfører",
-   "rollekode": "REGN",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "983338917",
-    "navn": "AZETS INSIGHT AS"
-   }
-  },
-  {
-   "enhet": "988662690",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Tom Beckman"
-   }
-  },
-  {
-   "enhet": "988662690",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Tom Beckman"
-   }
-  },
-  {
-   "enhet": "988662690",
-   "rolle": "Varamedlem",
-   "rollekode": "VARA",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Hans Nobel Coucheron-Aamot"
-   }
-  },
-  {
-   "enhet": "988662690",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "943708428",
-    "navn": "REVISJON SØR AS"
-   }
-  },
-  {
-   "enhet": "941218555",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Anne Haugland"
-   }
-  },
-  {
-   "enhet": "941218555",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Petrus Thomas Adrianus Van Der Zande"
-   }
-  },
-  {
-   "enhet": "941218555",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Kari Hafskjær"
-   }
-  },
-  {
-   "enhet": "941218555",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Anne Haugland"
-   }
-  },
-  {
-   "enhet": "941218555",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Geir Hetland"
-   }
-  },
-  {
-   "enhet": "941218555",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Siobhan Lisa Anton Moroney"
-   }
-  },
-  {
-   "enhet": "941218555",
-   "rolle": "Varamedlem",
-   "rollekode": "VARA",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Thomas Nordbø Solvi"
-   }
-  },
-  {
-   "enhet": "941218555",
-   "rolle": "Varamedlem",
-   "rollekode": "VARA",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Ingrid Oddhild Finseth Manger"
-   }
-  },
-  {
-   "enhet": "941218555",
-   "rolle": "Varamedlem",
-   "rollekode": "VARA",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Lars Emil Andersen"
-   }
-  },
-  {
-   "enhet": "941218555",
-   "rolle": "Varamedlem",
-   "rollekode": "VARA",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Maren Teresa Johansen"
-   }
-  },
-  {
-   "enhet": "941218555",
+   "enhet": "914761026",
    "rolle": "Revisor",
    "rollekode": "REVI",
    "kilde": "brreg",
@@ -4433,25 +3496,166 @@
    }
   },
   {
-   "enhet": "941218555",
-   "rolle": "Regnskapsfører",
-   "rollekode": "REGN",
+   "enhet": "914761026",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "orgnr": "983338917",
-    "navn": "AZETS INSIGHT AS"
+    "person": "Gunnar Lauritz Bøe"
    }
   },
   {
-   "enhet": "941218555",
+   "enhet": "916404409",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Anita Kristin Hagen"
+   }
+  },
+  {
+   "enhet": "916404409",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Henrik Møllgaard Bjerre"
+   }
+  },
+  {
+   "enhet": "916404409",
    "rolle": "Regnskapsfører",
    "rollekode": "REGN",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "orgnr": "989987429",
-    "navn": "TMF NORWAY AS"
+    "orgnr": "967661643",
+    "navn": "SPAREBANK 1 FORRETNINGSPARTNER ØSTLANDET AS"
+   }
+  },
+  {
+   "enhet": "916404409",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "972412112",
+    "navn": "SLM REVISJON AS"
+   }
+  },
+  {
+   "enhet": "917807590",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Halvard Schie Kilde"
+   }
+  },
+  {
+   "enhet": "917807590",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Egil Olav Hogna"
+   }
+  },
+  {
+   "enhet": "917807590",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Aashild Baasen"
+   }
+  },
+  {
+   "enhet": "917807590",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Caroline Marie Sandberg Landmark"
+   }
+  },
+  {
+   "enhet": "917807590",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Espen Yoon Grubbmo"
+   }
+  },
+  {
+   "enhet": "917807590",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Kathrine Duun Moen"
+   }
+  },
+  {
+   "enhet": "917807590",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Maria Erika Carlsten"
+   }
+  },
+  {
+   "enhet": "917807590",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "976389387",
+    "navn": "ERNST & YOUNG AS"
+   }
+  },
+  {
+   "enhet": "917807590",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Anders Tellefsen"
+   }
+  },
+  {
+   "enhet": "917807590",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Anna Birgitte Ørnehaug"
+   }
+  },
+  {
+   "enhet": "917807590",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Petter Sverre Møller"
    }
   },
   {
@@ -4486,17 +3690,6 @@
   },
   {
    "enhet": "919981210",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "935174627",
-    "navn": "KPMG AS"
-   }
-  },
-  {
-   "enhet": "919981210",
    "rolle": "Regnskapsfører",
    "rollekode": "REGN",
    "kilde": "brreg",
@@ -4507,55 +3700,631 @@
    }
   },
   {
-   "enhet": "970972730",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Bjørg Hagen"
-   }
-  },
-  {
-   "enhet": "970972730",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Rune Evensen"
-   }
-  },
-  {
-   "enhet": "970972730",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Ragnar Evensen"
-   }
-  },
-  {
-   "enhet": "970972730",
+   "enhet": "919981210",
    "rolle": "Revisor",
    "rollekode": "REVI",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "orgnr": "913801415",
-    "navn": "REVISJONSFORUM AS"
+    "orgnr": "935174627",
+    "navn": "KPMG AS"
    }
   },
   {
-   "enhet": "970972730",
+   "enhet": "922567573",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Marius Tunstad"
+   }
+  },
+  {
+   "enhet": "922567573",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Knut Hegge"
+   }
+  },
+  {
+   "enhet": "922567573",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Julie Kirkemo Forseth"
+   }
+  },
+  {
+   "enhet": "922567573",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Lars Pettersvold"
+   }
+  },
+  {
+   "enhet": "922567573",
    "rolle": "Regnskapsfører",
    "rollekode": "REGN",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "orgnr": "991606823",
-    "navn": "FRISIKT VEST AS"
+    "orgnr": "993800139",
+    "navn": "ECIT SERVICES AS"
+   }
+  },
+  {
+   "enhet": "922567573",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "922829845",
+    "navn": "CROWE PARTNER REVISJON AS"
+   }
+  },
+  {
+   "enhet": "923685561",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Einar Olav Nilsen"
+   }
+  },
+  {
+   "enhet": "923685561",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Einar Olav Nilsen"
+   }
+  },
+  {
+   "enhet": "923685561",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "921235380",
+    "navn": "KL ØKONOMI OG HR AS"
+   }
+  },
+  {
+   "enhet": "923685561",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "938063109",
+    "navn": "REVISIONSBUREAUET AS"
+   }
+  },
+  {
+   "enhet": "923939512",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Sten Johan Bivren"
+   }
+  },
+  {
+   "enhet": "923939512",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Nicolas Rolf Berner"
+   }
+  },
+  {
+   "enhet": "923939512",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Anna Gabriella Älverstad"
+   }
+  },
+  {
+   "enhet": "923939512",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Sten Johan Bivren"
+   }
+  },
+  {
+   "enhet": "923939512",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "976389387",
+    "navn": "ERNST & YOUNG AS"
+   }
+  },
+  {
+   "enhet": "926087398",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Lage Morten Thaning"
+   }
+  },
+  {
+   "enhet": "926087398",
+   "rolle": "Oppl om foretaket i hjemlandet",
+   "rollekode": "HFOR",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "926439391",
+    "navn": "SHIMADZU EUROPA GMBH"
+   }
+  },
+  {
+   "enhet": "926087398",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "980289648",
+    "navn": "SPAREBANK 1 REGNSKAPSHUSET VALHALL AS"
+   }
+  },
+  {
+   "enhet": "926087398",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "922829845",
+    "navn": "CROWE PARTNER REVISJON AS"
+   }
+  },
+  {
+   "enhet": "928653382",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Pascal Mørch"
+   }
+  },
+  {
+   "enhet": "928653382",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Frode Rangset"
+   }
+  },
+  {
+   "enhet": "928653382",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Pascal Mørch"
+   }
+  },
+  {
+   "enhet": "928653382",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "922885435",
+    "navn": "RUBIX ØKONOMI AS"
+   }
+  },
+  {
+   "enhet": "928653382",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "935650798",
+    "navn": "BHL AS"
+   }
+  },
+  {
+   "enhet": "929578376",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Jan Schäffer"
+   }
+  },
+  {
+   "enhet": "929578376",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Philip Bailli Nergaard Mørch"
+   }
+  },
+  {
+   "enhet": "929578376",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Cathinka Yvonne Mørch-Raastad"
+   }
+  },
+  {
+   "enhet": "929578376",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Cato Mørch"
+   }
+  },
+  {
+   "enhet": "929578376",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "935650798",
+    "navn": "BHL AS"
+   }
+  },
+  {
+   "enhet": "936711707",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Lars Magnus Mikkelsen"
+   }
+  },
+  {
+   "enhet": "936711707",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Christopher Hellebust"
+   }
+  },
+  {
+   "enhet": "936711707",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Siri Lilholt Hellebust"
+   }
+  },
+  {
+   "enhet": "936711707",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "924505036",
+    "navn": "WEFILE AS"
+   }
+  },
+  {
+   "enhet": "936711707",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "993606650",
+    "navn": "BDO AS"
+   }
+  },
+  {
+   "enhet": "936711707",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Solveig Lilholt"
+   }
+  },
+  {
+   "enhet": "938998582",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Thormod Dønås"
+   }
+  },
+  {
+   "enhet": "938998582",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "John Giverholt"
+   }
+  },
+  {
+   "enhet": "938998582",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Cecilie Steenhoff Lind"
+   }
+  },
+  {
+   "enhet": "938998582",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Chirsti Erichsen Hurlen"
+   }
+  },
+  {
+   "enhet": "938998582",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Christian Bryn"
+   }
+  },
+  {
+   "enhet": "938998582",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Kjell Thygesen"
+   }
+  },
+  {
+   "enhet": "938998582",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Lise Merete Von Tangen-Jordan"
+   }
+  },
+  {
+   "enhet": "938998582",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Thormod Dønås"
+   }
+  },
+  {
+   "enhet": "938998582",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "935650798",
+    "navn": "BHL AS"
+   }
+  },
+  {
+   "enhet": "938998582",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Georg Kervel"
+   }
+  },
+  {
+   "enhet": "938998582",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Grete Josefine Fivel"
+   }
+  },
+  {
+   "enhet": "938998582",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Kristine Riis"
+   }
+  },
+  {
+   "enhet": "941218555",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Anne Haugland"
+   }
+  },
+  {
+   "enhet": "941218555",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Petrus Thomas Adrianus Van Der Zande"
+   }
+  },
+  {
+   "enhet": "941218555",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Anne Haugland"
+   }
+  },
+  {
+   "enhet": "941218555",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Geir Hetland"
+   }
+  },
+  {
+   "enhet": "941218555",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Kari Hafskjær"
+   }
+  },
+  {
+   "enhet": "941218555",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Siobhan Lisa Anton Moroney"
+   }
+  },
+  {
+   "enhet": "941218555",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "983338917",
+    "navn": "AZETS INSIGHT AS"
+   }
+  },
+  {
+   "enhet": "941218555",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "989987429",
+    "navn": "TMF NORWAY AS"
+   }
+  },
+  {
+   "enhet": "941218555",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "987009713",
+    "navn": "PRICEWATERHOUSECOOPERS AS"
+   }
+  },
+  {
+   "enhet": "941218555",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Ingrid Oddhild Finseth Manger"
+   }
+  },
+  {
+   "enhet": "941218555",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Lars Emil Andersen"
+   }
+  },
+  {
+   "enhet": "941218555",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Maren Teresa Johansen"
+   }
+  },
+  {
+   "enhet": "941218555",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Thomas Nordbø Solvi"
    }
   },
   {
@@ -4611,17 +4380,6 @@
   },
   {
    "enhet": "953968886",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "972412112",
-    "navn": "SLM REVISJON AS"
-   }
-  },
-  {
-   "enhet": "953968886",
    "rolle": "Regnskapsfører",
    "rollekode": "REGN",
    "kilde": "brreg",
@@ -4632,98 +4390,161 @@
    }
   },
   {
-   "enhet": "929578376",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Jan Schäffer"
-   }
-  },
-  {
-   "enhet": "929578376",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Philip Bailli Nergaard Mørch"
-   }
-  },
-  {
-   "enhet": "929578376",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Cato Mørch"
-   }
-  },
-  {
-   "enhet": "929578376",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Cathinka Yvonne Mørch-Raastad"
-   }
-  },
-  {
-   "enhet": "929578376",
+   "enhet": "953968886",
    "rolle": "Revisor",
    "rollekode": "REVI",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "orgnr": "935650798",
-    "navn": "BHL AS"
+    "orgnr": "972412112",
+    "navn": "SLM REVISJON AS"
    }
   },
   {
-   "enhet": "936711707",
+   "enhet": "955671678",
    "rolle": "Daglig leder",
    "rollekode": "DAGL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Lars Magnus Mikkelsen"
+    "person": "Max Arvid Leif Pihlqvist"
    }
   },
   {
-   "enhet": "936711707",
+   "enhet": "955671678",
    "rolle": "Styrets leder",
    "rollekode": "LEDE",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Christopher Hellebust"
+    "person": "Max Arvid Leif Pihlqvist"
    }
   },
   {
-   "enhet": "936711707",
+   "enhet": "955671678",
    "rolle": "Styremedlem",
    "rollekode": "MEDL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Siri Lilholt Hellebust"
+    "person": "Johan Erny Erlandsson"
    }
   },
   {
-   "enhet": "936711707",
+   "enhet": "955671678",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "996414353",
+    "navn": "PEDERSEN & SKOGHOLT REGNSKAP AS"
+   }
+  },
+  {
+   "enhet": "955671678",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "979605994",
+    "navn": "FORVIS MAZARS AS"
+   }
+  },
+  {
+   "enhet": "955671678",
    "rolle": "Varamedlem",
    "rollekode": "VARA",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Solveig Lilholt"
+    "person": "Madeleine Ulla Tove Lång"
    }
   },
   {
-   "enhet": "936711707",
+   "enhet": "958931344",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Øyvind Hansen Billing"
+   }
+  },
+  {
+   "enhet": "958931344",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Sami Sinan Busch"
+   }
+  },
+  {
+   "enhet": "958931344",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Attila Kaya Busch"
+   }
+  },
+  {
+   "enhet": "958931344",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Jørgen Wittendorf Lorentsen"
+   }
+  },
+  {
+   "enhet": "958931344",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "935174627",
+    "navn": "KPMG AS"
+   }
+  },
+  {
+   "enhet": "958931344",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Øyvind Hansen Billing"
+   }
+  },
+  {
+   "enhet": "959569452",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Morten Mathiesen"
+   }
+  },
+  {
+   "enhet": "959569452",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Bernardus Hendricus Johannes Dijk"
+   }
+  },
+  {
+   "enhet": "959569452",
    "rolle": "Revisor",
    "rollekode": "REVI",
    "kilde": "brreg",
@@ -4734,59 +4555,297 @@
    }
   },
   {
-   "enhet": "936711707",
-   "rolle": "Regnskapsfører",
-   "rollekode": "REGN",
+   "enhet": "963538952",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "orgnr": "924505036",
-    "navn": "WEFILE AS"
+    "person": "Gøran Lysø-Jakobsen"
    }
   },
   {
-   "enhet": "912722570",
+   "enhet": "963538952",
    "rolle": "Styrets leder",
    "rollekode": "LEDE",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Jon Terje Heimdal"
+    "person": "Kai Tapani Rantanen"
    }
   },
   {
-   "enhet": "912722570",
+   "enhet": "963538952",
    "rolle": "Styremedlem",
    "rollekode": "MEDL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Asbjørn Joar Jacobsen"
+    "person": "Göran Fredrik Brandt"
    }
   },
   {
-   "enhet": "912722570",
-   "rolle": "Varamedlem",
-   "rollekode": "VARA",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Marianne Heimdal"
-   }
-  },
-  {
-   "enhet": "912722570",
+   "enhet": "963538952",
    "rolle": "Revisor",
    "rollekode": "REVI",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "orgnr": "888048472",
-    "navn": "SOLVANG REVISJON AS"
+    "orgnr": "834836912",
+    "navn": "TELL NORGE AS"
    }
   },
   {
-   "enhet": "912722570",
+   "enhet": "965612246",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Christopher James Hughes"
+   }
+  },
+  {
+   "enhet": "965612246",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "John Leo Healy"
+   }
+  },
+  {
+   "enhet": "965612246",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Christopher James Hughes"
+   }
+  },
+  {
+   "enhet": "965612246",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "828044702",
+    "navn": "FORVIS MAZARS OUTSOURCING AS"
+   }
+  },
+  {
+   "enhet": "965612246",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "935416779",
+    "navn": "CEDRA NORGE AS"
+   }
+  },
+  {
+   "enhet": "967289965",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Petter Sævik"
+   }
+  },
+  {
+   "enhet": "967289965",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Henrik Gustav Perbeck"
+   }
+  },
+  {
+   "enhet": "967289965",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Christian Brikt Andersen"
+   }
+  },
+  {
+   "enhet": "967289965",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "987260335",
+    "navn": "VIEW GROUP AS"
+   }
+  },
+  {
+   "enhet": "967289965",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "993606650",
+    "navn": "BDO AS"
+   }
+  },
+  {
+   "enhet": "968146092",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Carol Eve Beatrice Issalene"
+   }
+  },
+  {
+   "enhet": "968146092",
+   "rolle": "Oppl om foretaket i hjemlandet",
+   "rollekode": "HFOR",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "868146362",
+    "navn": "CYTIVA EUROPE GMBH"
+   }
+  },
+  {
+   "enhet": "968146092",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "962066321",
+    "navn": "PWC TAX SERVICES AS"
+   }
+  },
+  {
+   "enhet": "968146092",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "976389387",
+    "navn": "ERNST & YOUNG AS"
+   }
+  },
+  {
+   "enhet": "970972730",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Bjørg Hagen"
+   }
+  },
+  {
+   "enhet": "970972730",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Rune Evensen"
+   }
+  },
+  {
+   "enhet": "970972730",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Ragnar Evensen"
+   }
+  },
+  {
+   "enhet": "970972730",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "991606823",
+    "navn": "FRISIKT VEST AS"
+   }
+  },
+  {
+   "enhet": "970972730",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "913801415",
+    "navn": "REVISJONSFORUM AS"
+   }
+  },
+  {
+   "enhet": "980183793",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Øystein Haukelidsæter"
+   }
+  },
+  {
+   "enhet": "980183793",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Knut Erik Haukelidsæter"
+   }
+  },
+  {
+   "enhet": "980183793",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Ingar Haukelidsæter"
+   }
+  },
+  {
+   "enhet": "980183793",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Terje Haukelidsæter"
+   }
+  },
+  {
+   "enhet": "980183793",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Øystein Haukelidsæter"
+   }
+  },
+  {
+   "enhet": "980183793",
    "rolle": "Regnskapsfører",
    "rollekode": "REGN",
    "kilde": "brreg",
@@ -4797,114 +4856,138 @@
    }
   },
   {
-   "enhet": "917807590",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Halvard Schie Kilde"
-   }
-  },
-  {
-   "enhet": "917807590",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Egil Olav Hogna"
-   }
-  },
-  {
-   "enhet": "917807590",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Espen Yoon Grubbmo"
-   }
-  },
-  {
-   "enhet": "917807590",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Aashild Baasen"
-   }
-  },
-  {
-   "enhet": "917807590",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Maria Erika Carlsten"
-   }
-  },
-  {
-   "enhet": "917807590",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Kathrine Duun Moen"
-   }
-  },
-  {
-   "enhet": "917807590",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Caroline Marie Sandberg Landmark"
-   }
-  },
-  {
-   "enhet": "917807590",
-   "rolle": "Varamedlem",
-   "rollekode": "VARA",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Anders Tellefsen"
-   }
-  },
-  {
-   "enhet": "917807590",
-   "rolle": "Varamedlem",
-   "rollekode": "VARA",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Petter Sverre Møller"
-   }
-  },
-  {
-   "enhet": "917807590",
-   "rolle": "Varamedlem",
-   "rollekode": "VARA",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Anna Birgitte Ørnehaug"
-   }
-  },
-  {
-   "enhet": "917807590",
+   "enhet": "980183793",
    "rolle": "Revisor",
    "rollekode": "REVI",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "orgnr": "976389387",
-    "navn": "ERNST & YOUNG AS"
+    "orgnr": "987593636",
+    "navn": "REVISORKOLLEGIET AS"
+   }
+  },
+  {
+   "enhet": "981059794",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Ørjan Espeseth"
+   }
+  },
+  {
+   "enhet": "981059794",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "John David Wennerström"
+   }
+  },
+  {
+   "enhet": "981059794",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Håkon Løvset Glad"
+   }
+  },
+  {
+   "enhet": "981059794",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Katarina Marie Alenäs"
+   }
+  },
+  {
+   "enhet": "981059794",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Petter Bentsen Lassen"
+   }
+  },
+  {
+   "enhet": "981059794",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Sølvi Holmefjord"
+   }
+  },
+  {
+   "enhet": "981059794",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "987260335",
+    "navn": "VIEW GROUP AS"
+   }
+  },
+  {
+   "enhet": "981059794",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "914658314",
+    "navn": "NITSCHKE AS"
+   }
+  },
+  {
+   "enhet": "984238096",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Tommy Modøl"
+   }
+  },
+  {
+   "enhet": "984238096",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Tommy Modøl"
+   }
+  },
+  {
+   "enhet": "984238096",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "957170005",
+    "navn": "AMESTO ACCOUNTHOUSE AS"
+   }
+  },
+  {
+   "enhet": "984238096",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "936032249",
+    "navn": "CEDRA NORGE MOMENTUM AS"
    }
   },
   {
@@ -4949,199 +5032,116 @@
    }
   },
   {
-   "enhet": "926087398",
+   "enhet": "988662690",
    "rolle": "Daglig leder",
    "rollekode": "DAGL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Lage Morten Thaning"
+    "person": "Tom Beckman"
    }
   },
   {
-   "enhet": "926087398",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "922829845",
-    "navn": "CROWE PARTNER REVISJON AS"
-   }
-  },
-  {
-   "enhet": "926087398",
-   "rolle": "Regnskapsfører",
-   "rollekode": "REGN",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "980289648",
-    "navn": "SPAREBANK 1 REGNSKAPSHUSET VALHALL AS"
-   }
-  },
-  {
-   "enhet": "926087398",
-   "rolle": "Oppl om foretaket i hjemlandet",
-   "rollekode": "HFOR",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "926439391",
-    "navn": "SHIMADZU EUROPA GMBH"
-   }
-  },
-  {
-   "enhet": "928653382",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Pascal Mørch"
-   }
-  },
-  {
-   "enhet": "928653382",
+   "enhet": "988662690",
    "rolle": "Styrets leder",
    "rollekode": "LEDE",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Frode Rangset"
+    "person": "Tom Beckman"
    }
   },
   {
-   "enhet": "928653382",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Pascal Mørch"
-   }
-  },
-  {
-   "enhet": "928653382",
+   "enhet": "988662690",
    "rolle": "Revisor",
    "rollekode": "REVI",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "orgnr": "935650798",
-    "navn": "BHL AS"
+    "orgnr": "943708428",
+    "navn": "REVISJON SØR AS"
    }
   },
   {
-   "enhet": "928653382",
-   "rolle": "Regnskapsfører",
-   "rollekode": "REGN",
+   "enhet": "988662690",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "orgnr": "922885435",
-    "navn": "RUBIX ØKONOMI AS"
+    "person": "Hans Nobel Coucheron-Aamot"
    }
   },
   {
-   "enhet": "883889762",
+   "enhet": "989730282",
    "rolle": "Daglig leder",
    "rollekode": "DAGL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Per Johan Åkerman"
+    "person": "Bjørn Philip Parrinder Platou"
    }
   },
   {
-   "enhet": "883889762",
+   "enhet": "989730282",
    "rolle": "Styrets leder",
    "rollekode": "LEDE",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Richard John Beard"
+    "person": "Hallvard Thonstad"
    }
   },
   {
-   "enhet": "883889762",
+   "enhet": "989730282",
    "rolle": "Styremedlem",
    "rollekode": "MEDL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Nils Elon Hägg"
+    "person": "Bjørn Philip Parrinder Platou"
    }
   },
   {
-   "enhet": "883889762",
+   "enhet": "989730282",
    "rolle": "Styremedlem",
    "rollekode": "MEDL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Nicholas Aleksander Oksanen"
+    "person": "Lars Tormodsgard"
    }
   },
   {
-   "enhet": "883889762",
+   "enhet": "989730282",
    "rolle": "Styremedlem",
    "rollekode": "MEDL",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Anne Elisabeth Kinnander"
+    "person": "Thor Bendik Weider"
    }
   },
   {
-   "enhet": "883889762",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
+   "enhet": "989730282",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Cecilia Eva Maria Ekdahl Krohn"
+    "orgnr": "919273615",
+    "navn": "HAGASETH CONSULT AS"
    }
   },
   {
-   "enhet": "883889762",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Ole Andreas Rasmussen"
-   }
-  },
-  {
-   "enhet": "883889762",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Vanja Almåsbro Formo"
-   }
-  },
-  {
-   "enhet": "883889762",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Odd Magne Toresen Altrichter"
-   }
-  },
-  {
-   "enhet": "883889762",
+   "enhet": "989730282",
    "rolle": "Revisor",
    "rollekode": "REVI",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "orgnr": "980211282",
-    "navn": "DELOITTE AS"
+    "orgnr": "823389272",
+    "navn": "MOORE AS"
    }
   }
  ],

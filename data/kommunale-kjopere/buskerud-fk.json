@@ -10,7 +10,7 @@
  "periode_fra": "2023-11",
  "sist_innhentet": "2026-12-01",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 1029003940.0,
+ "sum_kjent_kontraktsverdi_nok": 1029001490.0,
  "antall_kunngjoringer": 7,
  "leverandorer": [
   {
@@ -33,7 +33,7 @@
    "sum_alene_nok": 0,
    "antall_kontrakter": 3,
    "antall_delte": 3,
-   "sum_delt_nok": 4192870.0,
+   "sum_delt_nok": 4190420.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -46,7 +46,7 @@
    "sum_alene_nok": 0,
    "antall_kontrakter": 3,
    "antall_delte": 3,
-   "sum_delt_nok": 4192870.0,
+   "sum_delt_nok": 4190420.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -394,7 +394,7 @@
    "sum_alene_nok": 0,
    "antall_kontrakter": 1,
    "antall_delte": 1,
-   "sum_delt_nok": 2450.0,
+   "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -909,11 +909,12 @@
    "dato": "2025-03-04",
    "leverandor": "993606650",
    "belop_nok": null,
-   "delt_verdi_nok": 2450.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 3,
    "antall_tilbud": 3,
    "prosedyre": "oth-single",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 2450.0
   },
   {
    "kunngjoring": "142605-2025",
@@ -921,11 +922,12 @@
    "dato": "2025-03-04",
    "leverandor": "988889245",
    "belop_nok": null,
-   "delt_verdi_nok": 2450.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 3,
    "antall_tilbud": 3,
    "prosedyre": "oth-single",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 2450.0
   },
   {
    "kunngjoring": "142605-2025",
@@ -933,11 +935,12 @@
    "dato": "2025-03-04",
    "leverandor": "976389387",
    "belop_nok": null,
-   "delt_verdi_nok": 2450.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 3,
    "antall_tilbud": 3,
    "prosedyre": "oth-single",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 2450.0
   },
   {
    "kunngjoring": "273365-2025",

@@ -10,7 +10,7 @@
  "periode_fra": "2023-11",
  "sist_innhentet": "2026-12-01",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 837884232.0,
+ "sum_kjent_kontraktsverdi_nok": 837884228.0,
  "antall_kunngjoringer": 45,
  "leverandorer": [
   {
@@ -649,7 +649,7 @@
    "sum_alene_nok": 0,
    "antall_kontrakter": 1,
    "antall_delte": 1,
-   "sum_delt_nok": 4.0,
+   "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -662,7 +662,7 @@
    "sum_alene_nok": 0,
    "antall_kontrakter": 1,
    "antall_delte": 1,
-   "sum_delt_nok": 4.0,
+   "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -2435,11 +2435,12 @@
    "dato": "2025-03-05",
    "leverandor": "916885903",
    "belop_nok": null,
-   "delt_verdi_nok": 4.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 4,
    "antall_tilbud": 4,
    "prosedyre": "open",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 4.0
   },
   {
    "kunngjoring": "144347-2025",
@@ -2447,11 +2448,12 @@
    "dato": "2025-03-05",
    "leverandor": "920148808",
    "belop_nok": null,
-   "delt_verdi_nok": 4.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 4,
    "antall_tilbud": 4,
    "prosedyre": "open",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 4.0
   },
   {
    "kunngjoring": "164619-2025",
