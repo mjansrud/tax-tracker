@@ -10,11 +10,191 @@
   },
   "rammer": [],
   "finansiering": [],
-  "kontrakter": [],
-  "signaler": [],
-  "status_innhenting": "skjelett: rammer og kontrakter ikke hentet ennå"
+  "kontrakter": [
+   {
+    "id": "ted-406421-2025",
+    "navn": "New Stavanger University Hospital - IO-9854 Fully automatic PCR, Quick test, bacteriology.",
+    "leverandor": null,
+    "merknad": "Eldre kunngjøring: leverandøren står bare i kunngjøringsteksten (se lenke).",
+    "belop_nok": 3000000.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2025-06-25",
+    "antall_tilbud": null,
+    "prosedyre": "neg-wo-call",
+    "kunngjoringstype": "veat",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-406421-2025",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   }
+  ],
+  "signaler": [
+   {
+    "type": "direkte_anskaffelse",
+    "kontrakt": "ted-406421-2025",
+    "tekst": "«New Stavanger University Hospital - IO-9854 Fully automatic PCR, Quick test, bacteriology.» ble tildelt uten forutgående konkurranse (prosedyre: neg-wo-call).",
+    "kilder": [
+     "ted-406421-2025"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   }
+  ],
+  "status_innhenting": "skjelett: rammer og kontrakter ikke hentet ennå",
+  "byggherre": {
+   "orgnr": "983974678",
+   "kilde": "brreg"
+  },
+  "kunngjoringer_uten_detaljer": [
+   {
+    "kunngjoring": "352748-2024",
+    "type": "veat",
+    "dato": "2024-06-14",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/352748-2024/pdf"
+   },
+   {
+    "kunngjoring": "556412-2024",
+    "type": "veat",
+    "dato": "2024-09-17",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/556412-2024/pdf"
+   },
+   {
+    "kunngjoring": "623954-2024",
+    "type": "veat",
+    "dato": "2024-10-16",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/623954-2024/pdf"
+   },
+   {
+    "kunngjoring": "624163-2024",
+    "type": "veat",
+    "dato": "2024-10-16",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/624163-2024/pdf"
+   },
+   {
+    "kunngjoring": "624599-2024",
+    "type": "veat",
+    "dato": "2024-10-16",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/624599-2024/pdf"
+   },
+   {
+    "kunngjoring": "625023-2024",
+    "type": "veat",
+    "dato": "2024-10-16",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/625023-2024/pdf"
+   },
+   {
+    "kunngjoring": "625279-2024",
+    "type": "veat",
+    "dato": "2024-10-16",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/625279-2024/pdf"
+   },
+   {
+    "kunngjoring": "626470-2024",
+    "type": "veat",
+    "dato": "2024-10-16",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/626470-2024/pdf"
+   },
+   {
+    "kunngjoring": "626545-2024",
+    "type": "veat",
+    "dato": "2024-10-16",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/626545-2024/pdf"
+   },
+   {
+    "kunngjoring": "627526-2024",
+    "type": "veat",
+    "dato": "2024-10-17",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/627526-2024/pdf"
+   },
+   {
+    "kunngjoring": "707707-2024",
+    "type": "veat",
+    "dato": "2024-11-20",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/707707-2024/pdf"
+   },
+   {
+    "kunngjoring": "708535-2024",
+    "type": "can-standard",
+    "dato": "2024-11-20",
+    "prosedyre": "open",
+    "url": "https://ted.europa.eu/en/notice/708535-2024/pdf"
+   },
+   {
+    "kunngjoring": "713314-2024",
+    "type": "veat",
+    "dato": "2024-11-22",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/713314-2024/pdf"
+   },
+   {
+    "kunngjoring": "18404-2025",
+    "type": "veat",
+    "dato": "2025-01-13",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/18404-2025/pdf"
+   },
+   {
+    "kunngjoring": "24924-2025",
+    "type": "veat",
+    "dato": "2025-01-14",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/24924-2025/pdf"
+   },
+   {
+    "kunngjoring": "126514-2025",
+    "type": "veat",
+    "dato": "2025-02-26",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/126514-2025/pdf"
+   }
+  ],
+  "sist_innhentet": "2026-12-01"
  },
- "aktorer": {},
+ "aktorer": {
+  "983974678": {
+   "navn": "HELSE STAVANGER HF",
+   "type": "SÆR",
+   "overordnet": null,
+   "stiftet": "2001-12-05",
+   "kommune": "STAVANGER",
+   "naering": "Somatiske sykehustjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
  "roller": [],
- "kilder": {}
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED søk: buyer-name ~ (\"Helse Stavanger\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101 | buyer-name ~ (\"Sykehusbygg\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-406421-2025": {
+   "tittel": "TED 406421-2025: New Stavanger University Hospital - IO-9854 Fully automatic PCR, Quick test, bacteriology.",
+   "url": "https://ted.europa.eu/en/notice/406421-2025/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  }
+ }
 }

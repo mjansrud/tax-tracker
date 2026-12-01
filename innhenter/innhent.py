@@ -161,39 +161,96 @@ def brreg_roller(orgnr):
 
 
 # ---------------------------------------------------------------- TED
+SOKEFELT = ["publication-number", "notice-type", "publication-date", "notice-title", "buyer-name", "links",
+            "title-proc", "procedure-type", "winner-name", "winner-identifier", "winner-country",
+            "organisation-name-tenderer", "organisation-identifier-tenderer", "total-value", "total-value-cur",
+            "result-value-notice", "received-submissions-type-val", "received-submissions-type-code",
+            "contract-conclusion-date", "modification-previous-notice-identifier"]
+
+
+def liste(v):
+    if v is None:
+        return []
+    if isinstance(v, dict):
+        v = flerspraklig_liste(v)
+    return v if isinstance(v, list) else [v]
+
+
+def flerspraklig_liste(v, foretrukket=("nor", "nob", "eng")):
+    for s in foretrukket:
+        if v.get(s):
+            return v[s] if isinstance(v[s], list) else [v[s]]
+    x = next(iter(v.values()), [])
+    return x if isinstance(x, list) else [x]
+
+
+def fra_sokefelt(n):
+    """Tolker kunngjøringen direkte fra søkesvaret (eForms-felt, fra ca. 2023). Returnerer None
+    hvis søkesvaret mangler vinner og verdi (typisk eldre kunngjøringer)."""
+    ider = liste(n.get("winner-identifier"))
+    navn = liste(n.get("winner-name"))
+    land = liste(n.get("winner-country"))
+    if not navn and ider:  # slå opp navn via tenderer-listene, som har samme rekkefølge
+        tid, tnavn = liste(n.get("organisation-identifier-tenderer")), liste(n.get("organisation-name-tenderer"))
+        kart = dict(zip(tid, tnavn)) if len(tid) == len(tnavn) else {}
+        navn = [kart.get(i) for i in ider]
+    vinnere = []
+    for i in range(max(len(ider), len(navn))):
+        l = land[i] if i < len(land) else None
+        vinnere.append({"navn": navn[i] if i < len(navn) else None,
+                        "orgnr": orgnr_rens(ider[i]) if i < len(ider) and l in (None, "NOR") else None,
+                        "land": l, "belop": None})
+    valuta = (liste(n.get("total-value-cur")) or [None])[0]
+    verdi = tall(str(n.get("total-value"))) if n.get("total-value") is not None else tall(n.get("result-value-notice"))
+    koder, verdier = liste(n.get("received-submissions-type-code")), liste(n.get("received-submissions-type-val"))
+    tilbud = [int(tall(v)) for k, v in zip(koder, verdier) if k in ("tenders", "t-esubm") and tall(v) is not None]
+    if not vinnere and verdi is None:
+        return None
+    return {"skjema": "ted-api", "tittel": flerspraklig(n.get("title-proc")) or flerspraklig(n.get("notice-title")),
+            "prosedyre": n.get("procedure-type"), "vinnere": vinnere,
+            "verdi": verdi if valuta in (None, "NOK") else None, "valuta": valuta,
+            "verdi_annen_valuta": verdi if valuta not in (None, "NOK") else None,
+            "antall_tilbud": min(tilbud) if tilbud else None,
+            "kontraktsdato": (liste(n.get("contract-conclusion-date")) or [None])[0],
+            "endring": n.get("notice-type") == "can-modif",
+            "endrer": (liste(n.get("modification-previous-notice-identifier")) or [None])[0]}
+
+
 def ted_sok(sokeord, fra_dato="20150101"):
-    """Søker tildelings-/endringskunngjøringer. Prøver flere spørringsformer fordi
-    TEDs ekspertsøk har endret seg over tid; første som gir svar brukes."""
-    ord_ = " OR ".join(f'"{s}"' for s in sokeord)
-    maler = [
-        f"buyer-name ~ ({ord_}) AND notice-type IN ({TILDELINGSTYPER}) AND publication-date>={fra_dato}",
-        f"FT ~ ({ord_}) AND buyer-country IN (NOR) AND notice-type IN ({TILDELINGSTYPER}) AND publication-date>={fra_dato}",
-        f"FT ~ ({ord_}) AND buyer-country IN (NOR)",
-    ]
-    felt = ["publication-number", "notice-type", "publication-date", "notice-title", "buyer-name", "links"]
-    for q in maler:
-        body = {"query": q, "fields": felt, "limit": 250, "scope": "ALL",
-                "onlyLatestVersions": False, "paginationMode": "ITERATION"}
-        alle, ok = [], True
-        while True:
-            kode, raw = http(TED_SEARCH, data=json.dumps(body).encode(),
-                             headers={"Content-Type": "application/json"})
-            if kode != 200:
-                logg(f"  TED-spørring avvist ({kode}): {q[:90]} … {raw[:200]!r}")
-                ok = False
+    """Søker tildelings-/endringskunngjøringer, ett søkeord om gangen (TED gir 0 treff på
+    sammensatte OR-uttrykk med flere ord). Prøver først kjøpernavn, så fritekst.
+    Returnerer (treff, spørringer, brukte_fritekst)."""
+    alle, brukt, fritekst = {}, [], False
+    for ord_ in sokeord:
+        maler = [
+            (f'buyer-name ~ ("{ord_}") AND notice-type IN ({TILDELINGSTYPER}) AND publication-date>={fra_dato}', False),
+            (f'FT ~ ("{ord_}") AND buyer-country IN (NOR) AND notice-type IN ({TILDELINGSTYPER}) AND publication-date>={fra_dato}', True),
+        ]
+        for q, er_fritekst in maler:
+            body = {"query": q, "fields": SOKEFELT, "limit": 250, "scope": "ALL",
+                    "onlyLatestVersions": False, "paginationMode": "ITERATION"}
+            treff, ok = [], True
+            while True:
+                kode, raw = http(TED_SEARCH, data=json.dumps(body).encode(),
+                                 headers={"Content-Type": "application/json"})
+                if kode != 200:
+                    logg(f"  TED-spørring avvist ({kode}): {q[:90]} … {raw[:200]!r}")
+                    ok = False
+                    break
+                side = json.loads(raw)
+                treff += side.get("notices", [])
+                tok = side.get("iterationNextToken")
+                if not tok or not side.get("notices"):
+                    break
+                body["iterationNextToken"] = tok
+            logg(f"  TED: {len(treff)} treff: {q[:100]}")
+            if ok and treff:
+                for n in treff:
+                    alle.setdefault(n.get("publication-number"), n)
+                brukt.append(q)
+                fritekst = fritekst or er_fritekst
                 break
-            side = json.loads(raw)
-            alle += side.get("notices", [])
-            tok = side.get("iterationNextToken")
-            if not tok or not side.get("notices"):
-                break
-            body["iterationNextToken"] = tok
-        if ok:
-            logg(f"  TED: {len(alle)} treff med spørring: {q[:110]}")
-            if alle:
-                logg(f"  Lenker i første treff: {json.dumps(alle[0].get('links'), ensure_ascii=False)[:400]}")
-            return alle, q
-    return [], None
+    return list(alle.values()), brukt, fritekst
 
 
 def eller(a, b):
@@ -328,11 +385,7 @@ def _unik(vinnere):
     return ut
 
 
-TED_XML_ALT = [
-    "https://ted.europa.eu/en/notice/{pub}/xml",
-    "https://ted.europa.eu/udl?uri=TED:NOTICE:{pub}:DATA:EN:XML",
-    "https://ted.europa.eu/en/notice/{pub}/xml?format=xml",
-]
+TED_XML_ALT = ["https://ted.europa.eu/en/notice/{pub}/xml"]
 
 
 def xml_kandidater(pub, lenker):
@@ -352,12 +405,24 @@ def xml_kandidater(pub, lenker):
     return unike
 
 
+XML_TILGJENGELIG = [True]
+
+
 def ted_kunngjoring(pub, lenker=None):
+    """Reserve for eldre kunngjøringer: leser notice-XML. TED beskytter XML-nedlasting med en
+    bot-sjekk (AWS WAF, svar 202 uten innhold). Vi omgår den ikke; ved første slike svar slås
+    XML-henting av for resten av kjøringen."""
+    if not XML_TILGJENGELIG[0]:
+        return None
     forsok = []
     for url in xml_kandidater(pub, lenker):
         kode, raw = http(url, headers={"Accept": "application/xml, text/xml;q=0.9, */*;q=0.1"})
         info = STATUS.get(url)
         forsok.append(f"{url} -> {kode} {info[1] if info else ''} {len(raw)} byte")
+        if kode == 204:
+            XML_TILGJENGELIG[0] = False
+            logg("  TED-XML er bak en bot-sjekk (tomt svar). Hopper over XML resten av kjøringen.")
+            return None
         if kode != 200 or not raw.lstrip().startswith(b"<") or b"<html" in raw[:1000].lower():
             continue
         try:
@@ -453,18 +518,26 @@ def kjør_prosjekt(reg, datadir, maks=None):
             P["byggherre_alle"] = byggherrer
 
     # 2–3. TED
-    treff, q = ted_sok(reg.get("ted_sok") or [reg["navn"]], reg.get("fra_dato", "20150101"))
+    sokeord = reg.get("ted_sok") or [reg["navn"]]
+    treff, sporringer, fritekst = ted_sok(sokeord, reg.get("fra_dato", "20150101"))
+    q = " | ".join(sporringer)
     filter_ord = [o.lower() for o in reg.get("filter_ord", [])]
-    nye = []
+    if fritekst and not filter_ord:
+        filter_ord = [o.lower() for o in sokeord]  # fritekst treffer også omtale i andre prosjekter
+    nye, uten_detaljer = [], []
     for n in treff[: maks or None]:
         pub = n.get("publication-number")
         tittel_sok = flerspraklig(n.get("notice-title")) or ""
-        alle_titler = json.dumps(n.get("notice-title") or "", ensure_ascii=False).lower()
+        # «notice-title» er bare «Land-By: CPV-kategori», så vi matcher på prosedyretittel og kjøpernavn
+        alle_titler = json.dumps([n.get("title-proc"), n.get("buyer-name")], ensure_ascii=False).lower()
         if filter_ord and not any(o in alle_titler for o in filter_ord):
             continue  # store byggherrer (Statsbygg, Vegvesenet …): sjekk tittel før vi henter XML
-        d = ted_kunngjoring(pub, n.get("links"))
+        d = fra_sokefelt(n) or ted_kunngjoring(pub, n.get("links"))
         if not d:
+            uten_detaljer.append({"kunngjoring": pub, "type": n.get("notice-type"), "dato": (n.get("publication-date") or "")[:10],
+                                  "prosedyre": n.get("procedure-type"), "url": f"https://ted.europa.eu/en/notice/{pub}/pdf"})
             continue
+        d.setdefault("url", f"https://ted.europa.eu/en/notice/{pub}/pdf")
         helhet = f"{tittel_sok} {d.get('tittel') or ''}".lower()
         if filter_ord and not any(o in helhet for o in filter_ord):
             continue
@@ -474,10 +547,16 @@ def kjør_prosjekt(reg, datadir, maks=None):
         vinnere = d["vinnere"] or [{}]
         for i, v in enumerate(vinnere):
             belop = v.get("belop") if len(vinnere) > 1 else (v.get("belop") or d.get("verdi"))
-            nye.append({
+            ekstra = {"delt_verdi_nok": d.get("verdi"), "antall_vinnere": len(vinnere)} if len(vinnere) > 1 and not v.get("belop") else {}
+            if d.get("verdi_annen_valuta"):
+                ekstra.update({"verdi_annen_valuta": d["verdi_annen_valuta"], "valuta": d.get("valuta")})
+            if d.get("endrer"):
+                ekstra["endrer_kunngjoring"] = d["endrer"]
+            nye.append({**ekstra, 
                 "id": f"ted-{pub}" + (f"-{i + 1}" if len(vinnere) > 1 else ""),
                 "navn": d.get("tittel") or tittel_sok,
                 "leverandor": {"orgnr": v["orgnr"]} if v.get("orgnr") else ({"navn": v.get("navn"), "land": v.get("land")} if v.get("navn") else None),
+                **({} if v else {"merknad": "Eldre kunngjøring: leverandøren står bare i kunngjøringsteksten (se lenke)."}),
                 "belop_nok": belop,
                 "belop_type": "kontraktsverdi i kunngjøring (TED)" if belop else None,
                 "dato": d.get("kontraktsdato") or n.get("publication-date", "")[:10],
@@ -502,12 +581,13 @@ def kjør_prosjekt(reg, datadir, maks=None):
             if m.get("antall_tilbud") is None and k.get("antall_tilbud") is not None:
                 m["antall_tilbud"] = k["antall_tilbud"]
     P["kontrakter"] = manuelle + [k for k in nye if k["kilde"] not in koblet]
+    P["kunngjoringer_uten_detaljer"] = uten_detaljer
     if q:
         doc["kilder"]["ted-sok"] = {"tittel": f"TED søk: {q}", "url": TED_SEARCH, "type": "offentlig_primær", "hentet": IDAG}
 
     # 4. roller for leverandører (og ANS/DA-deltakere ett nivå ned)
     lev = {(k.get("leverandor") or {}).get("orgnr") for k in P["kontrakter"]} - {None}
-    roller = [r for r in doc.get("roller", []) if r.get("enhet") not in lev]
+    roller = [r for r in doc.get("roller", []) if r.get("kilde") != "brreg"]
     sett = set()
     ko = list(lev)
     while ko:
@@ -524,7 +604,13 @@ def kjør_prosjekt(reg, datadir, maks=None):
             inn = r["innehaver"].get("orgnr")
             if inn and r.get("rollekode") in ("DTSO", "DTPR", "KOMP", "INNH") and o in lev:
                 ko.append(inn)
-    doc["roller"] = roller
+    unike, sett_r = [], set()
+    for r in roller:
+        k = (r.get("enhet"), r.get("rollekode") or r.get("rolle"), json.dumps(r.get("innehaver"), sort_keys=True, ensure_ascii=False))
+        if k not in sett_r:
+            sett_r.add(k)
+            unike.append(r)
+    doc["roller"] = unike
     doc["kilder"]["brreg"] = {"tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)", "url": BRREG,
                               "type": "offentlig_primær", "hentet": IDAG}
 
@@ -549,9 +635,10 @@ def oppsummer(doc):
         "id": P["id"], "navn": P["navn"], "kategori": P.get("kategori"), "budsjett": P.get("budsjett"),
         "byggherre": (P.get("byggherre") or {}).get("orgnr"),
         "siste_ramme": siste,
-        "kjent_kontraktsverdi_nok": sum(x.get("belop_nok") or 0 for x in k),
+        "kjent_kontraktsverdi_nok": sum(x.get("belop_nok") or 0 for x in k)
+        + sum({x["kilde"]: x.get("delt_verdi_nok") or 0 for x in k if x.get("delt_verdi_nok")}.values()),
         "antall_kontrakter": len(k),
-        "antall_kontrakter_med_belop": sum(1 for x in k if x.get("belop_nok")),
+        "antall_kontrakter_med_belop": sum(1 for x in k if x.get("belop_nok") or x.get("delt_verdi_nok")),
         "antall_leverandorer": len({(x.get("leverandor") or {}).get("orgnr") or (x.get("leverandor") or {}).get("navn") for x in k} - {None}),
         "signaler": sorted({s["type"] for s in P.get("signaler", [])}),
         "sist_innhentet": P.get("sist_innhentet"),

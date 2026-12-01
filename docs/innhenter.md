@@ -14,7 +14,8 @@ GitHub Actions (`.github/workflows/innhent-prosjekter.yml`) kjører den hver man
 | Kilde | Hva | Nøkkel |
 |---|---|---|
 | TED Search API v3 (`api.ted.europa.eu`) | Tildelings-, endrings- og direktekunngjøringer over EØS-terskel | Ingen |
-| TED notice-XML (`ted.europa.eu/en/notice/<nr>/xml`) | Leverandør + orgnr, verdi, antall tilbud, prosedyre, kontraktsdato. Både eForms (2023–) og eldre skjema | Ingen |
+| TED søke-API-ets eForms-felt (`winner-identifier`, `winner-name`, `total-value`, `received-submissions-type-val`, `procedure-type`, `contract-conclusion-date`, `title-proc`) | Leverandør + orgnr, verdi, antall tilbud, prosedyre og kontraktsdato for kunngjøringer fra ca. 2023 | Ingen |
+| TED notice-XML (`ted.europa.eu/en/notice/<nr>/xml`) | Reserve for eldre kunngjøringer. Ligger bak en bot-sjekk (AWS WAF) som vi ikke omgår, så den brukes bare hvis den svarer | Ingen |
 | Enhetsregisteret (`data.brreg.no`) | Selskapsinfo, roller, deltakere i ANS/DA | Ingen |
 | Doffin API | Kunngjøringer under EØS-terskel | Krever gratis nøkkel (ikke i bruk ennå) |
 
@@ -22,7 +23,9 @@ GitHub Actions (`.github/workflows/innhent-prosjekter.yml`) kjører den hver man
 Rammer, finansiering og revisjonsfunn ligger i prosjektfilene og legges inn for hånd med kilde, fordi de står i PDF-er (Prop. 1 S, styresaker, revisjonsrapporter). Innhenteren rører aldri rader uten `opprinnelse: "ted"`/`"auto"`.
 
 ## Kjente begrensninger
-- TEDs ekspertsøk har endret syntaks over tid. Innhenteren prøver flere spørringsformer og logger hvilken som virket (vises i Actions-loggen).
+- Innhenteren søker ett søkeord om gangen, først på kjøpernavn og så i fritekst. TED gir 0 treff på OR-uttrykk med flere ord.
+- Kunngjøringer før ca. 2023 har ofte bare verdi og prosedyre i søke-API-et, ikke leverandør. De vises med lenke til kunngjøringen. Prosjekter som InterCity og Nye Bodø lufthavn har derfor få eller ingen treff ennå.
+- Treff filtreres på prosedyretittel og kjøpernavn, ikke på «notice-title», som bare er «Land-By: kategori».
 - For store byggherrer (Statsbygg, Statens vegvesen, Bane NOR, helseforetak) filtreres treff på prosjektord i tittelen. Kontrakter med generiske titler kan derfor bli oversett.
 - Kontrakter under EØS-terskelen og rammeavtaler med avrop vises ikke før Doffin er koblet på.
 - Aksjonærer og utbetalinger per leverandør er ikke åpne data.

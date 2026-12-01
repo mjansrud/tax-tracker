@@ -56,7 +56,104 @@
     "sikkerhet": "verifisert (garanti), beløp bompengeandel ikke hentet"
    }
   ],
-  "kontrakter": [],
+  "kontrakter": [
+   {
+    "id": "ted-124240-2024",
+    "navn": "Climate and sustainability consultant - Project E39 Rogfast",
+    "leverandor": {
+     "orgnr": "962392687"
+    },
+    "belop_nok": 1275000.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2024-02-29",
+    "antall_tilbud": null,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-124240-2024",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-264084-2024",
+    "navn": "E39 Rogfast - Procurement of consultancy services electro and automation.",
+    "leverandor": {
+     "navn": "RAGE PROSJEKT SERVICE",
+     "land": "NOR"
+    },
+    "belop_nok": 4800000.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2024-05-03",
+    "antall_tilbud": 9,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-264084-2024",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-354073-2024",
+    "navn": "E39 Rogfast. Contract E02. The middle part of the Boknafjord tunnel, completing the Kvitsøy tunnel.",
+    "leverandor": {
+     "orgnr": "980332977"
+    },
+    "belop_nok": 6238016052.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2024-06-14",
+    "antall_tilbud": 2,
+    "prosedyre": "neg-w-call",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-354073-2024",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-195005-2025",
+    "navn": "Procurement of control engineer electro automation for E39 Rogfast",
+    "leverandor": {
+     "orgnr": "991356959"
+    },
+    "belop_nok": 1612500.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2025-03-26",
+    "antall_tilbud": 4,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-195005-2025",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-186267-2026",
+    "navn": "E39 Rogfast - clearing plastic 2026-2029",
+    "leverandor": {
+     "orgnr": "996441083"
+    },
+    "belop_nok": 1876597.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2026-03-13Z",
+    "antall_tilbud": 3,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-186267-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   }
+  ],
   "signaler": [
    {
     "type": "rammevekst",
@@ -73,12 +170,419 @@
      "dok15-238-2025"
     ],
     "sikkerhet": "usikker"
+   },
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-354073-2024",
+    "tekst": "«E39 Rogfast. Contract E02. The middle part of the Boknafjord tunnel, completing the Kvitsøy tunnel.» fikk 2 tilbud.",
+    "kilder": [
+     "ted-354073-2024"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "konsentrasjon",
+    "tekst": "Én leverandør (980332977) har 100% av kjent kontraktsverdi.",
+    "kilder": [
+     "ted-354073-2024"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
    }
   ],
-  "status_innhenting": "rammer og revisjonsfunn lagt inn for hånd; kontrakter hentes av innhenteren"
+  "status_innhenting": "rammer og revisjonsfunn lagt inn for hånd; kontrakter hentes av innhenteren",
+  "byggherre": {
+   "orgnr": "971032081",
+   "kilde": "brreg"
+  },
+  "kunngjoringer_uten_detaljer": [],
+  "sist_innhentet": "2026-12-01"
  },
- "aktorer": {},
- "roller": [],
+ "aktorer": {
+  "971032081": {
+   "navn": "STATENS VEGVESEN",
+   "type": "ORGL",
+   "overordnet": "972417904",
+   "stiftet": null,
+   "kommune": "OSLO",
+   "naering": "Offentlig administrasjon tilknyttet næringsvirksomhet og arbeidsmarked",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "962392687": {
+   "navn": "NORCONSULT NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1991-11-13",
+   "kommune": "BÆRUM",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "980332977": {
+   "navn": "IMPLENIA NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1998-11-12",
+   "kommune": "BÆRUM",
+   "naering": "Bygging av broer og tunneler",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "991356959": {
+   "navn": "NOVAFORM AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2007-05-22",
+   "kommune": "SANDNES",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "996441083": {
+   "navn": "KVITSØY SJØTJENESTER AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2011-01-03",
+   "kommune": "KVITSØY",
+   "naering": "Fiske og fangst i sjø",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "roller": [
+  {
+   "enhet": "996441083",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Bjarte Espevik"
+   }
+  },
+  {
+   "enhet": "996441083",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Petter Aanonsen"
+   }
+  },
+  {
+   "enhet": "996441083",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Bjarte Espevik"
+   }
+  },
+  {
+   "enhet": "996441083",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Thorvald Ydstebø"
+   }
+  },
+  {
+   "enhet": "996441083",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Tore Brekke Ydstebø"
+   }
+  },
+  {
+   "enhet": "996441083",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "982519411",
+    "navn": "REVISJON VEST AS"
+   }
+  },
+  {
+   "enhet": "996441083",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "983898033",
+    "navn": "PRO-SJEKT REGNSKAP AS"
+   }
+  },
+  {
+   "enhet": "980332977",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Berger Brehmer Johannessen"
+   }
+  },
+  {
+   "enhet": "980332977",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Rene Fischer"
+   }
+  },
+  {
+   "enhet": "980332977",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Kenneth Jensen"
+   }
+  },
+  {
+   "enhet": "980332977",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Ketil Myklebost"
+   }
+  },
+  {
+   "enhet": "980332977",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Christoph Roger Steiner"
+   }
+  },
+  {
+   "enhet": "980332977",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "987009713",
+    "navn": "PRICEWATERHOUSECOOPERS AS"
+   }
+  },
+  {
+   "enhet": "991356959",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Christian Becker"
+   }
+  },
+  {
+   "enhet": "991356959",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Carl Filip Martin Dahlgren"
+   }
+  },
+  {
+   "enhet": "991356959",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Marianne Kvamstrø Lindahl"
+   }
+  },
+  {
+   "enhet": "991356959",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Linda Maria Årsköld"
+   }
+  },
+  {
+   "enhet": "991356959",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "935416779",
+    "navn": "CEDRA NORGE AS"
+   }
+  },
+  {
+   "enhet": "962392687",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Bård Sverre Hernes"
+   }
+  },
+  {
+   "enhet": "962392687",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Egil Olav Hogna"
+   }
+  },
+  {
+   "enhet": "962392687",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Anne Jenny Bergseth"
+   }
+  },
+  {
+   "enhet": "962392687",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Sverre Åvangen Hødnebø"
+   }
+  },
+  {
+   "enhet": "962392687",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Sylvia Teige"
+   }
+  },
+  {
+   "enhet": "962392687",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Maria Luisa Ruiz Retamar"
+   }
+  },
+  {
+   "enhet": "962392687",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Oskar Hove Zimmer"
+   }
+  },
+  {
+   "enhet": "962392687",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Helge Hesjedal Wiberg"
+   }
+  },
+  {
+   "enhet": "962392687",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Sigrid Bergseng Lakså"
+   }
+  },
+  {
+   "enhet": "962392687",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Tone Bueng Skaldebø"
+   }
+  },
+  {
+   "enhet": "962392687",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Vebjørn Hagerupsen Joakimsen"
+   }
+  },
+  {
+   "enhet": "962392687",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Vebjørn Fjeld Engh"
+   }
+  },
+  {
+   "enhet": "962392687",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Marie Caroline Solberg-Johansen"
+   }
+  },
+  {
+   "enhet": "962392687",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "976389387",
+    "navn": "ERNST & YOUNG AS"
+   }
+  }
+ ],
  "kilder": {
   "innst-150s-2020": {
    "tittel": "Innst. 150 S (2020–2021) til Prop. 54 S (2020–2021), E39 Rogfast, 11.12.2020",
@@ -89,6 +593,108 @@
   "dok15-238-2025": {
    "tittel": "Skriftlig spørsmål 238 (2025–2026), svar fra samferdselsministeren 05.11.2025: status store vegprosjekter",
    "url": "https://www.stortinget.no/globalassets/pdf/dokumentserien/2025-2026/dok15-202526-0238-vedlegg.pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-483139-2017": {
+   "tittel": "TED 483139-2017: Norway-Leikanger: Subsurface surveying services",
+   "url": "https://ted.europa.eu/en/notice/483139-2017/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-483141-2017": {
+   "tittel": "TED 483141-2017: Norway-Leikanger: Prefabricated buildings",
+   "url": "https://ted.europa.eu/en/notice/483141-2017/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-483143-2017": {
+   "tittel": "TED 483143-2017: Norway-Leikanger: Architectural, construction, engineering and inspection services",
+   "url": "https://ted.europa.eu/en/notice/483143-2017/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-495220-2017": {
+   "tittel": "TED 495220-2017: Norway-Leikanger: Construction work",
+   "url": "https://ted.europa.eu/en/notice/495220-2017/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-495249-2017": {
+   "tittel": "TED 495249-2017: Norway-Leikanger: Unmanned aerial vehicles",
+   "url": "https://ted.europa.eu/en/notice/495249-2017/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-39845-2019": {
+   "tittel": "TED 39845-2019: Norway-Oslo: Engineering design services",
+   "url": "https://ted.europa.eu/en/notice/39845-2019/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-528902-2021": {
+   "tittel": "TED 528902-2021: Norway-Lillehammer: Construction work",
+   "url": "https://ted.europa.eu/en/notice/528902-2021/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-699106-2022": {
+   "tittel": "TED 699106-2022: Norway-Moss: Construction work",
+   "url": "https://ted.europa.eu/en/notice/699106-2022/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-67250-2023": {
+   "tittel": "TED 67250-2023: Norway-Moss: Construction work",
+   "url": "https://ted.europa.eu/en/notice/67250-2023/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-735993-2023": {
+   "tittel": "TED 735993-2023: Norway-Moss: Engineering services",
+   "url": "https://ted.europa.eu/en/notice/735993-2023/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-124240-2024": {
+   "tittel": "TED 124240-2024: Climate and sustainability consultant - Project E39 Rogfast",
+   "url": "https://ted.europa.eu/en/notice/124240-2024/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-264084-2024": {
+   "tittel": "TED 264084-2024: E39 Rogfast - Procurement of consultancy services electro and automation.",
+   "url": "https://ted.europa.eu/en/notice/264084-2024/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-354073-2024": {
+   "tittel": "TED 354073-2024: E39 Rogfast. Contract E02. The middle part of the Boknafjord tunnel, completing the Kvitsøy tunnel.",
+   "url": "https://ted.europa.eu/en/notice/354073-2024/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-195005-2025": {
+   "tittel": "TED 195005-2025: Procurement of control engineer electro automation for E39 Rogfast",
+   "url": "https://ted.europa.eu/en/notice/195005-2025/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-186267-2026": {
+   "tittel": "TED 186267-2026: E39 Rogfast - clearing plastic 2026-2029",
+   "url": "https://ted.europa.eu/en/notice/186267-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-sok": {
+   "tittel": "TED søk: FT ~ (\"Rogfast\") AND buyer-country IN (NOR) AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
    "hentet": "2026-12-01"
   }

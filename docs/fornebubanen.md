@@ -19,11 +19,13 @@ Fornebubanen er en 7,7 km T-banetunnel fra Majorstuen til Fornebu. Byggherre er 
 | Lysaker stasjon | Veidekke | 1,773 mrd. | Presse |
 | K5A Råbygg Fornebu stasjon og base (2024) | HAB-Dragados ANS | 2,247 mrd. | Verifisert (fylkeskommunens notat) |
 | K6 Fornebuporten og Flytårnet | HENT | 2,2 mrd. | Presse |
-| K10 Skøyen stasjon (2025) | Skanska | ca. 1,7 mrd. | Presse |
-| K5B Teknisk installasjon | ingen | ingen | Konkurranse avlyst |
+| K10 Skøyen stasjon (2025) | Skanska Norge AS | 1,701 mrd. | Verifisert (TED 363338-2025, 5 tilbud) |
+| K5B Teknisk installasjon (2026) | HENT AS | 2,314 mrd. | Verifisert (TED 765207-2026, 3 tilbud). Første konkurranse ble avlyst i 2025 |
 | Vækerø stasjon, Volvat, drenering, riving m.fl. | Veidekke, NRC Group, Skaaret Landskap, Norsk Saneringsservice, Marthinsen & Duvholt | ukjent | Part kjent |
 
 **Eksempel på eierkjede:** K5A-leverandøren HAB-Dragados ANS ble stiftet 15.01.2024, samme dag som kontrakten ble signert. Selskapet eies av HAB Construction AS og Dragados SA NUF (deltakere med fullt ansvar). Styreleder og styremedlem står i Enhetsregisteret.
+
+Innhenteren har i tillegg funnet 13 kunngjøringer i TED, blant annet K1A Majorstuen (NRC Norge AS, 282 mill., 6 tilbud), en rammeavtale for K5A (HAB-Dragados, 224,8 mill.), rådgivning (WSP, AFRY, Head Energy) og to kjøp uten konkurranse (en bro for 9,1 mill. i 2022 og programvare for 0,6 mill. i 2023). Se `fornebubanen.json`.
 
 ## Signaler (nøytrale, med kilde)
 - Rammevekst over tre vedtak (2019, 2022, 2024).

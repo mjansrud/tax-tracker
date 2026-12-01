@@ -34,7 +34,141 @@
    }
   ],
   "finansiering": [],
-  "kontrakter": [],
+  "kontrakter": [
+   {
+    "id": "ted-283874-2024",
+    "navn": "Contract 6501 Fabric and waste suction - New Aker",
+    "leverandor": {
+     "orgnr": "982368634"
+    },
+    "belop_nok": 43728750.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2024-04-28Z",
+    "antall_tilbud": 2,
+    "prosedyre": "neg-w-call",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-283874-2024",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-138155-2026",
+    "navn": "Contract Contract 2410 Casting, Masonry and Core Drilling - New Aker",
+    "leverandor": {
+     "orgnr": "988417319"
+    },
+    "belop_nok": 89063692.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2025-11-19Z",
+    "antall_tilbud": 3,
+    "prosedyre": "neg-w-call",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-138155-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-170849-2026",
+    "navn": "Contract Contract 3301 Fire Extinguishing - New Aker",
+    "leverandor": {
+     "orgnr": "912695573"
+    },
+    "belop_nok": 236802043.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2025-11-20Z",
+    "antall_tilbud": 2,
+    "prosedyre": "neg-w-call",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-170849-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-221988-2026",
+    "navn": "Contract Contract 2414 Locks and fittings - New Aker",
+    "leverandor": {
+     "orgnr": "929633504"
+    },
+    "belop_nok": 112483510.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2026-03-11Z",
+    "antall_tilbud": 1,
+    "prosedyre": "neg-w-call",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-221988-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-226582-2026",
+    "navn": "Contract Contract 6301 Plumbing Post - New Aker",
+    "leverandor": {
+     "orgnr": "821876982"
+    },
+    "belop_nok": 14429578.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2026-03-24Z",
+    "antall_tilbud": 4,
+    "prosedyre": "neg-w-call",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-226582-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-438772-2026",
+    "navn": "Contract 2421 Joinery work 1 - New Aker",
+    "leverandor": {
+     "orgnr": "922693471"
+    },
+    "belop_nok": 116881000.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2026-06-15Z",
+    "antall_tilbud": 7,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-438772-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-701899-2026",
+    "navn": "Contract Contract 2461 Painting work 1 - New Aker",
+    "leverandor": {
+     "orgnr": "960992482"
+    },
+    "belop_nok": 66075000.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2026-09-22Z",
+    "antall_tilbud": 4,
+    "prosedyre": "open",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-701899-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
+   }
+  ],
   "signaler": [
    {
     "type": "forsinkelse",
@@ -43,16 +177,676 @@
      "hso-t3-2025"
     ],
     "sikkerhet": "verifisert"
+   },
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-283874-2024",
+    "tekst": "«Contract 6501 Fabric and waste suction - New Aker» fikk 2 tilbud.",
+    "kilder": [
+     "ted-283874-2024"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-170849-2026",
+    "tekst": "«Contract Contract 3301 Fire Extinguishing - New Aker» fikk 2 tilbud.",
+    "kilder": [
+     "ted-170849-2026"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
+   },
+   {
+    "type": "lav_konkurranse",
+    "kontrakt": "ted-221988-2026",
+    "tekst": "«Contract Contract 2414 Locks and fittings - New Aker» fikk 1 tilbud.",
+    "kilder": [
+     "ted-221988-2026"
+    ],
+    "opprinnelse": "auto",
+    "sikkerhet": "verifisert"
    }
   ],
-  "status_innhenting": "rammer og revisjonsfunn lagt inn for hånd; kontrakter hentes av innhenteren"
+  "status_innhenting": "rammer og revisjonsfunn lagt inn for hånd; kontrakter hentes av innhenteren",
+  "byggherre": {
+   "orgnr": "993467049",
+   "kilde": "brreg"
+  },
+  "byggherre_alle": [
+   "993467049",
+   "991324968"
+  ],
+  "kunngjoringer_uten_detaljer": [],
+  "sist_innhentet": "2026-12-01"
  },
- "aktorer": {},
- "roller": [],
+ "aktorer": {
+  "993467049": {
+   "navn": "OSLO UNIVERSITETSSYKEHUS HF",
+   "type": "SÆR",
+   "overordnet": null,
+   "stiftet": "2008-12-01",
+   "kommune": "OSLO",
+   "naering": "Somatiske sykehustjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "991324968": {
+   "navn": "HELSE SØR-ØST RHF",
+   "type": "SÆR",
+   "overordnet": null,
+   "stiftet": "2007-05-11",
+   "kommune": "HAMAR",
+   "naering": "Offentlig administrasjon tilknyttet helsestell, undervisning, kultur og annen sosial virksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "958625820": {
+   "navn": "GETINGE NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1990-08-07",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med apotekvarer og medisinske varer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "982368634": {
+   "navn": "ENVAC NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2000-08-29",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med maskiner og utstyr ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "988417319": {
+   "navn": "VIKING ENTREPRENØR AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2005-05-01",
+   "kommune": "OSLO",
+   "naering": "Oppføring av bygninger",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "912695573": {
+   "navn": "SPRINKLER NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2013-10-31",
+   "kommune": "KRISTIANSAND",
+   "naering": "Ventilasjonsarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "929633504": {
+   "navn": "DORMAKABA NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1980-09-24",
+   "kommune": "DRAMMEN",
+   "naering": "Engroshandel med jernvarer, rørleggerartikler og oppvarmingsutstyr",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "821876982": {
+   "navn": "SWISSLOG HEALTHCARE AG NUF",
+   "type": "NUF",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": "BERGEN",
+   "naering": "Engroshandel med maskiner og utstyr ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "922693471": {
+   "navn": "F8 ENTREPRENØR AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2019-04-04",
+   "kommune": "OSLO",
+   "naering": "Oppføring av bygninger",
+   "konkurs": true,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "960992482": {
+   "navn": "MALERCOMPAGNIET OSLO AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1991-04-01",
+   "kommune": "OSLO",
+   "naering": "Maler- og glassarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "roller": [
+  {
+   "enhet": "988417319",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Søren Elkiær Christensen"
+   }
+  },
+  {
+   "enhet": "988417319",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Anders Lennart Johansson"
+   }
+  },
+  {
+   "enhet": "988417319",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Søren Elkiær Christensen"
+   }
+  },
+  {
+   "enhet": "988417319",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Ingrid Helene Tegenkvist"
+   }
+  },
+  {
+   "enhet": "988417319",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "987009713",
+    "navn": "PRICEWATERHOUSECOOPERS AS"
+   }
+  },
+  {
+   "enhet": "988417319",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "923792457",
+    "navn": "ASPIA NORGE AS"
+   }
+  },
+  {
+   "enhet": "988417319",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "982741076",
+    "navn": "ABACUS ØKONOMITJENESTER AS"
+   }
+  },
+  {
+   "enhet": "821876982",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Frank Reidar Daltveit"
+   }
+  },
+  {
+   "enhet": "821876982",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "834836912",
+    "navn": "TELL NORGE AS"
+   }
+  },
+  {
+   "enhet": "821876982",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "958466013",
+    "navn": "ACCOUNTOR VAT-SERVICE AS"
+   }
+  },
+  {
+   "enhet": "821876982",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "994021389",
+    "navn": "MOORE CONSULTING AS"
+   }
+  },
+  {
+   "enhet": "821876982",
+   "rolle": "Oppl om foretaket i hjemlandet",
+   "rollekode": "HFOR",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "922178003",
+    "navn": "SWISSLOG HEALTHCARE AG"
+   }
+  },
+  {
+   "enhet": "922693471",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Kristoffer Cæsar Krogsrud"
+   }
+  },
+  {
+   "enhet": "922693471",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Ole-Kristian Bjørnstad"
+   }
+  },
+  {
+   "enhet": "922693471",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Kristoffer Cæsar Krogsrud"
+   }
+  },
+  {
+   "enhet": "922693471",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Gøran Hågensen"
+   }
+  },
+  {
+   "enhet": "922693471",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "917835810",
+    "navn": "INSIGNIS AS"
+   }
+  },
+  {
+   "enhet": "922693471",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "994511076",
+    "navn": "SANDUM INVEST & REGNSKAP AS"
+   }
+  },
+  {
+   "enhet": "982368634",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Petter Mellquist"
+   }
+  },
+  {
+   "enhet": "982368634",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Göran Niklas Karlsson"
+   }
+  },
+  {
+   "enhet": "982368634",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Petter Mellquist"
+   }
+  },
+  {
+   "enhet": "982368634",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "937363850",
+    "navn": "GRANT THORNTON NORWAY AS"
+   }
+  },
+  {
+   "enhet": "982368634",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "993800139",
+    "navn": "ECIT SERVICES AS"
+   }
+  },
+  {
+   "enhet": "912695573",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Gunnar Løken"
+   }
+  },
+  {
+   "enhet": "912695573",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Erik Samuel Johannes Asarnoj"
+   }
+  },
+  {
+   "enhet": "912695573",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Gunnar Løken"
+   }
+  },
+  {
+   "enhet": "912695573",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Tommy Skagestad"
+   }
+  },
+  {
+   "enhet": "912695573",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Åsa Viktoria Skarbrandt"
+   }
+  },
+  {
+   "enhet": "912695573",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Anna Viktoria Crona"
+   }
+  },
+  {
+   "enhet": "912695573",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "915380875",
+    "navn": "REVISJONSFIRMA ELIASSEN AS"
+   }
+  },
+  {
+   "enhet": "912695573",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "921836929",
+    "navn": "XACT REGNSKAP AS"
+   }
+  },
+  {
+   "enhet": "960992482",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Gisle Grave"
+   }
+  },
+  {
+   "enhet": "960992482",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Jan Roger Strømsrud"
+   }
+  },
+  {
+   "enhet": "960992482",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Martin Björn Bernhard Jacobsson"
+   }
+  },
+  {
+   "enhet": "960992482",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "935416779",
+    "navn": "CEDRA NORGE AS"
+   }
+  },
+  {
+   "enhet": "929633504",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Rutger In 't Hof"
+   }
+  },
+  {
+   "enhet": "929633504",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Stephen Alfred Bewick"
+   }
+  },
+  {
+   "enhet": "929633504",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Karin Wanner"
+   }
+  },
+  {
+   "enhet": "929633504",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Kenth Roland Granljung"
+   }
+  },
+  {
+   "enhet": "929633504",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "976389387",
+    "navn": "ERNST & YOUNG AS"
+   }
+  },
+  {
+   "enhet": "929633504",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "923792457",
+    "navn": "ASPIA NORGE AS"
+   }
+  },
+  {
+   "enhet": "929633504",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "935416779",
+    "navn": "CEDRA NORGE AS"
+   }
+  },
+  {
+   "enhet": "929633504",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "983338917",
+    "navn": "AZETS INSIGHT AS"
+   }
+  }
+ ],
  "kilder": {
   "hso-t3-2025": {
    "tittel": "Helse Sør-Øst RHF styresak 025-2026: Tertialrapport T3 2025 for regionale byggeprosjekter (26.02.2026)",
    "url": "https://www.helse-sorost.no/499f30/siteassets/documents/styret/styremoter/2026/0305/025-2026-tertialrapport-t3-2025-for-regionale-byggeprosjekter.pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-435464-2024": {
+   "tittel": "TED 435464-2024: 74842 OUS HF Aker hospital trolley washing decontaminator the emergency clinic sterile central.",
+   "url": "https://ted.europa.eu/en/notice/435464-2024/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-283874-2024": {
+   "tittel": "TED 283874-2024: Contract 6501 Fabric and waste suction - New Aker",
+   "url": "https://ted.europa.eu/en/notice/283874-2024/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-138155-2026": {
+   "tittel": "TED 138155-2026: Contract Contract 2410 Casting, Masonry and Core Drilling - New Aker",
+   "url": "https://ted.europa.eu/en/notice/138155-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-170849-2026": {
+   "tittel": "TED 170849-2026: Contract Contract 3301 Fire Extinguishing - New Aker",
+   "url": "https://ted.europa.eu/en/notice/170849-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-221988-2026": {
+   "tittel": "TED 221988-2026: Contract Contract 2414 Locks and fittings - New Aker",
+   "url": "https://ted.europa.eu/en/notice/221988-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-226582-2026": {
+   "tittel": "TED 226582-2026: Contract Contract 6301 Plumbing Post - New Aker",
+   "url": "https://ted.europa.eu/en/notice/226582-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-438772-2026": {
+   "tittel": "TED 438772-2026: Contract 2421 Joinery work 1 - New Aker",
+   "url": "https://ted.europa.eu/en/notice/438772-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-701899-2026": {
+   "tittel": "TED 701899-2026: Contract Contract 2461 Painting work 1 - New Aker",
+   "url": "https://ted.europa.eu/en/notice/701899-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-sok": {
+   "tittel": "TED søk: buyer-name ~ (\"Oslo universitetssykehus\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101 | buyer-name ~ (\"Sykehusbygg\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
    "hentet": "2026-12-01"
   }

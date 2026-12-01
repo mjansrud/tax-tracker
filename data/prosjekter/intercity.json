@@ -12,9 +12,557 @@
   "finansiering": [],
   "kontrakter": [],
   "signaler": [],
-  "status_innhenting": "skjelett: rammer og kontrakter ikke hentet ennå"
+  "status_innhenting": "skjelett: rammer og kontrakter ikke hentet ennå",
+  "byggherre": {
+   "orgnr": "917082308",
+   "kilde": "brreg"
+  },
+  "kunngjoringer_uten_detaljer": [],
+  "sist_innhentet": "2026-12-01"
  },
- "aktorer": {},
+ "aktorer": {
+  "917082308": {
+   "navn": "BANE NOR SF",
+   "type": "SF",
+   "overordnet": null,
+   "stiftet": "2016-02-05",
+   "kommune": "OSLO",
+   "naering": "Bygging av jernbaner og undergrunnsbaner",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "962392687": {
+   "navn": "NORCONSULT NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1991-11-13",
+   "kommune": "BÆRUM",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "967032271": {
+   "navn": "SWECO NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1993-07-01",
+   "kommune": "OSLO",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "918836519": {
+   "navn": "MULTICONSULT NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2017-03-20",
+   "kommune": "OSLO",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "979364857": {
+   "navn": "COWI AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1997-10-29",
+   "kommune": "OSLO",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "915251293": {
+   "navn": "RAMBØLL NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1957-02-12",
+   "kommune": "OSLO",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
  "roller": [],
- "kilder": {}
+ "kilder": {
+  "ted-209018-2017": {
+   "tittel": "TED 209018-2017: Norway-Drammen: Railway-track maintenance services",
+   "url": "https://ted.europa.eu/en/notice/209018-2017/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-275898-2017": {
+   "tittel": "TED 275898-2017: Norway-Hamar: Site preparation work",
+   "url": "https://ted.europa.eu/en/notice/275898-2017/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-476368-2017": {
+   "tittel": "TED 476368-2017: Norway-Hamar: Railway traffic control software package",
+   "url": "https://ted.europa.eu/en/notice/476368-2017/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-71042-2018": {
+   "tittel": "TED 71042-2018: Norway-Hamar: Data network support services",
+   "url": "https://ted.europa.eu/en/notice/71042-2018/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-225113-2018": {
+   "tittel": "TED 225113-2018: Norway-Hamar: Surveying services",
+   "url": "https://ted.europa.eu/en/notice/225113-2018/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-383763-2018": {
+   "tittel": "TED 383763-2018: Norway-Hamar: Railway construction works",
+   "url": "https://ted.europa.eu/en/notice/383763-2018/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-440461-2018": {
+   "tittel": "TED 440461-2018: Norway-Hamar: Railway construction works",
+   "url": "https://ted.europa.eu/en/notice/440461-2018/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-453401-2018": {
+   "tittel": "TED 453401-2018: Norway-Hamar: Railway station construction work",
+   "url": "https://ted.europa.eu/en/notice/453401-2018/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-461065-2018": {
+   "tittel": "TED 461065-2018: Norway-Hamar: Building demolition and wrecking work and earthmoving work",
+   "url": "https://ted.europa.eu/en/notice/461065-2018/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-467030-2018": {
+   "tittel": "TED 467030-2018: Norway-Hamar: Railway tunnel construction work",
+   "url": "https://ted.europa.eu/en/notice/467030-2018/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-536367-2018": {
+   "tittel": "TED 536367-2018: Norway-Hamar: Engineering design services",
+   "url": "https://ted.europa.eu/en/notice/536367-2018/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-4454-2019": {
+   "tittel": "TED 4454-2019: Norway-Hamar: Railway engineering services",
+   "url": "https://ted.europa.eu/en/notice/4454-2019/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-54172-2019": {
+   "tittel": "TED 54172-2019: Norway-Hamar: Engineering services",
+   "url": "https://ted.europa.eu/en/notice/54172-2019/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-89160-2019": {
+   "tittel": "TED 89160-2019: Norway-Hamar: Data services",
+   "url": "https://ted.europa.eu/en/notice/89160-2019/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-217415-2019": {
+   "tittel": "TED 217415-2019: Norway-Hamar: Engineering services",
+   "url": "https://ted.europa.eu/en/notice/217415-2019/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-315161-2019": {
+   "tittel": "TED 315161-2019: Norway-Hamar: Construction work",
+   "url": "https://ted.europa.eu/en/notice/315161-2019/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-391828-2019": {
+   "tittel": "TED 391828-2019: Norway-Hamar: Cargo handling and storage services",
+   "url": "https://ted.europa.eu/en/notice/391828-2019/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-444656-2019": {
+   "tittel": "TED 444656-2019: Norway-Hamar: Consultative engineering and construction services",
+   "url": "https://ted.europa.eu/en/notice/444656-2019/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-453321-2019": {
+   "tittel": "TED 453321-2019: Norway-Hamar: Construction work",
+   "url": "https://ted.europa.eu/en/notice/453321-2019/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-458471-2019": {
+   "tittel": "TED 458471-2019: Norway-Hamar: Construction work",
+   "url": "https://ted.europa.eu/en/notice/458471-2019/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-489981-2019": {
+   "tittel": "TED 489981-2019: Norway-Hamar: Power supply accessories",
+   "url": "https://ted.europa.eu/en/notice/489981-2019/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-489985-2019": {
+   "tittel": "TED 489985-2019: Norway-Hamar: Verification of load-bearing structure design services",
+   "url": "https://ted.europa.eu/en/notice/489985-2019/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-503446-2019": {
+   "tittel": "TED 503446-2019: Norway-Hamar: Construction work",
+   "url": "https://ted.europa.eu/en/notice/503446-2019/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-552972-2019": {
+   "tittel": "TED 552972-2019: Norway-Hamar: Engineering services",
+   "url": "https://ted.europa.eu/en/notice/552972-2019/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-567973-2019": {
+   "tittel": "TED 567973-2019: Norway-Hamar: Engineering design services",
+   "url": "https://ted.europa.eu/en/notice/567973-2019/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-25310-2020": {
+   "tittel": "TED 25310-2020: Norway-Hamar: Refuse disposal and treatment",
+   "url": "https://ted.europa.eu/en/notice/25310-2020/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-35182-2020": {
+   "tittel": "TED 35182-2020: Norway-Hamar: Refuse disposal and treatment",
+   "url": "https://ted.europa.eu/en/notice/35182-2020/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-43456-2020": {
+   "tittel": "TED 43456-2020: Norway-Hamar: Refuse disposal and treatment",
+   "url": "https://ted.europa.eu/en/notice/43456-2020/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-65742-2020": {
+   "tittel": "TED 65742-2020: Norway-Hamar: Surveying services",
+   "url": "https://ted.europa.eu/en/notice/65742-2020/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-78616-2020": {
+   "tittel": "TED 78616-2020: Norway-Hamar: Geographic information systems (GIS or equivalent)",
+   "url": "https://ted.europa.eu/en/notice/78616-2020/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-81628-2020": {
+   "tittel": "TED 81628-2020: Norway-Hamar: Geographic information systems (GIS or equivalent)",
+   "url": "https://ted.europa.eu/en/notice/81628-2020/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-162807-2020": {
+   "tittel": "TED 162807-2020: Norway-Hamar: Engineering-related scientific and technical services",
+   "url": "https://ted.europa.eu/en/notice/162807-2020/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-187527-2020": {
+   "tittel": "TED 187527-2020: Norway-Hamar: Accommodation, building and window cleaning services",
+   "url": "https://ted.europa.eu/en/notice/187527-2020/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-192390-2020": {
+   "tittel": "TED 192390-2020: Norway-Hamar: Energy and related services",
+   "url": "https://ted.europa.eu/en/notice/192390-2020/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-197785-2020": {
+   "tittel": "TED 197785-2020: Norway-Hamar: Guard services",
+   "url": "https://ted.europa.eu/en/notice/197785-2020/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-218436-2020": {
+   "tittel": "TED 218436-2020: Norway-Hamar: Construction consultancy services",
+   "url": "https://ted.europa.eu/en/notice/218436-2020/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-238490-2020": {
+   "tittel": "TED 238490-2020: Norway-Hamar: Electricity distribution and control apparatus",
+   "url": "https://ted.europa.eu/en/notice/238490-2020/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-335790-2020": {
+   "tittel": "TED 335790-2020: Norway-Hamar: Mechanical and electrical engineering services",
+   "url": "https://ted.europa.eu/en/notice/335790-2020/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-350759-2020": {
+   "tittel": "TED 350759-2020: Norway-Hamar: Geotechnical engineering services",
+   "url": "https://ted.europa.eu/en/notice/350759-2020/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-352886-2020": {
+   "tittel": "TED 352886-2020: Norway-Hamar: Bridge construction work",
+   "url": "https://ted.europa.eu/en/notice/352886-2020/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-384595-2020": {
+   "tittel": "TED 384595-2020: Norway-Hamar: Engineering design services",
+   "url": "https://ted.europa.eu/en/notice/384595-2020/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-386765-2020": {
+   "tittel": "TED 386765-2020: Norway-Hamar: Repair, maintenance and associated services related to railways and other equipment",
+   "url": "https://ted.europa.eu/en/notice/386765-2020/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-465048-2020": {
+   "tittel": "TED 465048-2020: Norway-Hamar: Sound insulation work",
+   "url": "https://ted.europa.eu/en/notice/465048-2020/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-547278-2020": {
+   "tittel": "TED 547278-2020: Norway-Hamar: Installation services of electricity distribution equipment",
+   "url": "https://ted.europa.eu/en/notice/547278-2020/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-29304-2021": {
+   "tittel": "TED 29304-2021: Norway-Hamar: IT services: consulting, software development, Internet and support",
+   "url": "https://ted.europa.eu/en/notice/29304-2021/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-103758-2021": {
+   "tittel": "TED 103758-2021: Norway-Hamar: Computer tables",
+   "url": "https://ted.europa.eu/en/notice/103758-2021/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-119335-2021": {
+   "tittel": "TED 119335-2021: Norway-Hamar: Architectural, construction, engineering and inspection services",
+   "url": "https://ted.europa.eu/en/notice/119335-2021/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-184860-2021": {
+   "tittel": "TED 184860-2021: Norway-Hamar: Railway construction works",
+   "url": "https://ted.europa.eu/en/notice/184860-2021/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-338381-2021": {
+   "tittel": "TED 338381-2021: Norway-Hamar: Consultative engineering and construction services",
+   "url": "https://ted.europa.eu/en/notice/338381-2021/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-398407-2021": {
+   "tittel": "TED 398407-2021: Norway-Hamar: Railway engineering services",
+   "url": "https://ted.europa.eu/en/notice/398407-2021/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-472339-2021": {
+   "tittel": "TED 472339-2021: Norway-Hamar: Switch blades, crossing frogs, point rods and crossing pieces",
+   "url": "https://ted.europa.eu/en/notice/472339-2021/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-517834-2021": {
+   "tittel": "TED 517834-2021: Norway-Hamar: Access control system",
+   "url": "https://ted.europa.eu/en/notice/517834-2021/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-526331-2021": {
+   "tittel": "TED 526331-2021: Norway-Hamar: Railway equipment",
+   "url": "https://ted.europa.eu/en/notice/526331-2021/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-540295-2021": {
+   "tittel": "TED 540295-2021: Norway-Hamar: Demolition, site preparation and clearance work",
+   "url": "https://ted.europa.eu/en/notice/540295-2021/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-543081-2021": {
+   "tittel": "TED 543081-2021: Norway-Hamar: Construction work for railways and cable transport systems",
+   "url": "https://ted.europa.eu/en/notice/543081-2021/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-615087-2021": {
+   "tittel": "TED 615087-2021: Norway-Hamar: Railway engineering services",
+   "url": "https://ted.europa.eu/en/notice/615087-2021/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-22528-2022": {
+   "tittel": "TED 22528-2022: Norway-Hamar: Railway construction works",
+   "url": "https://ted.europa.eu/en/notice/22528-2022/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-59367-2022": {
+   "tittel": "TED 59367-2022: Norway-Hamar: Railway engineering services",
+   "url": "https://ted.europa.eu/en/notice/59367-2022/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-72868-2022": {
+   "tittel": "TED 72868-2022: Norway-Hamar: Construction work",
+   "url": "https://ted.europa.eu/en/notice/72868-2022/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-131524-2022": {
+   "tittel": "TED 131524-2022: Norway-Hamar: Architectural, engineering and surveying services",
+   "url": "https://ted.europa.eu/en/notice/131524-2022/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-153472-2022": {
+   "tittel": "TED 153472-2022: Norway-Hamar: Horticultural services",
+   "url": "https://ted.europa.eu/en/notice/153472-2022/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-167272-2022": {
+   "tittel": "TED 167272-2022: Norway-Hamar: Systems and technical consultancy services",
+   "url": "https://ted.europa.eu/en/notice/167272-2022/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-258144-2022": {
+   "tittel": "TED 258144-2022: Norway-Hamar: Railway construction works",
+   "url": "https://ted.europa.eu/en/notice/258144-2022/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-287517-2022": {
+   "tittel": "TED 287517-2022: Norway-Hamar: Engineering works and construction works",
+   "url": "https://ted.europa.eu/en/notice/287517-2022/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-586313-2022": {
+   "tittel": "TED 586313-2022: Norway-Hamar: Consultative engineering and construction services",
+   "url": "https://ted.europa.eu/en/notice/586313-2022/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-693481-2022": {
+   "tittel": "TED 693481-2022: Norway-Hamar: Geographic information systems (GIS or equivalent)",
+   "url": "https://ted.europa.eu/en/notice/693481-2022/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-708240-2022": {
+   "tittel": "TED 708240-2022: Norway-Hamar: Construction work for buildings relating to railway transport",
+   "url": "https://ted.europa.eu/en/notice/708240-2022/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-3457-2023": {
+   "tittel": "TED 3457-2023: Norway-Hamar: Railway construction works",
+   "url": "https://ted.europa.eu/en/notice/3457-2023/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-76521-2023": {
+   "tittel": "TED 76521-2023: Norway-Hamar: Construction work for tunnels",
+   "url": "https://ted.europa.eu/en/notice/76521-2023/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-179773-2023": {
+   "tittel": "TED 179773-2023: Norway-Hamar: Modular and portable buildings",
+   "url": "https://ted.europa.eu/en/notice/179773-2023/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-345558-2023": {
+   "tittel": "TED 345558-2023: Norway-Hamar: Railway equipment",
+   "url": "https://ted.europa.eu/en/notice/345558-2023/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-350197-2023": {
+   "tittel": "TED 350197-2023: Norway-Hamar: Railway construction works",
+   "url": "https://ted.europa.eu/en/notice/350197-2023/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-357026-2023": {
+   "tittel": "TED 357026-2023: Norway-Hamar: Graphic design services",
+   "url": "https://ted.europa.eu/en/notice/357026-2023/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-623426-2023": {
+   "tittel": "TED 623426-2023: Norway-Hamar: Personnel-training services",
+   "url": "https://ted.europa.eu/en/notice/623426-2023/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-699005-2023": {
+   "tittel": "TED 699005-2023: Norway-Hamar: Snow-clearing services",
+   "url": "https://ted.europa.eu/en/notice/699005-2023/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-741365-2023": {
+   "tittel": "TED 741365-2023: Norway-Hamar: Radio telephones",
+   "url": "https://ted.europa.eu/en/notice/741365-2023/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-773628-2024": {
+   "tittel": "TED 773628-2024: Train parking Moss - procurement of consultant",
+   "url": "https://ted.europa.eu/en/notice/773628-2024/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-sok": {
+   "tittel": "TED søk: buyer-name ~ (\"Bane NOR\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  }
+ }
 }

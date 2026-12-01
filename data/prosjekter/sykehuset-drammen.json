@@ -28,14 +28,59 @@
   "finansiering": [],
   "kontrakter": [],
   "signaler": [],
-  "status_innhenting": "rammer og revisjonsfunn lagt inn for hånd; kontrakter hentes av innhenteren"
+  "status_innhenting": "rammer og revisjonsfunn lagt inn for hånd; kontrakter hentes av innhenteren",
+  "byggherre": {
+   "orgnr": "894166762",
+   "kilde": "brreg"
+  },
+  "kunngjoringer_uten_detaljer": [
+   {
+    "kunngjoring": "101403-2024",
+    "type": "veat",
+    "dato": "2024-02-19",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/101403-2024/pdf"
+   },
+   {
+    "kunngjoring": "102285-2024",
+    "type": "veat",
+    "dato": "2024-02-19",
+    "prosedyre": "neg-wo-call",
+    "url": "https://ted.europa.eu/en/notice/102285-2024/pdf"
+   }
+  ],
+  "sist_innhentet": "2026-12-01"
  },
- "aktorer": {},
+ "aktorer": {
+  "894166762": {
+   "navn": "VESTRE VIKEN HF",
+   "type": "SÆR",
+   "overordnet": null,
+   "stiftet": "2009-03-30",
+   "kommune": "DRAMMEN",
+   "naering": "Somatiske sykehustjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
  "roller": [],
  "kilder": {
   "hso-t3-2025": {
    "tittel": "Helse Sør-Øst RHF styresak 025-2026: Tertialrapport T3 2025 for regionale byggeprosjekter (26.02.2026)",
    "url": "https://www.helse-sorost.no/499f30/siteassets/documents/styret/styremoter/2026/0305/025-2026-tertialrapport-t3-2025-for-regionale-byggeprosjekter.pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "ted-sok": {
+   "tittel": "TED søk: buyer-name ~ (\"Vestre Viken\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101 | buyer-name ~ (\"Sykehusbygg\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
    "hentet": "2026-12-01"
   }
