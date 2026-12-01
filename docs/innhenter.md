@@ -35,6 +35,7 @@ Rammer, finansiering og revisjonsfunn ligger i prosjektfilene og legges inn for 
 
 - `data/kjopere/<id>.json`: `leverandorer[]` (sum alene, sum i delte rammeavtaler, antall kontrakter, antall med ett tilbud, antall uten konkurranse), `kontrakter[]`, `signaler[]`, `aktorer`, `kilder`.
 - `data/kjopere/index.json`: oppsummering med de 10 største leverandørene per innkjøper.
+- `data/kjopere/leverandorer.json` (fra `innhenter/leverandorer.py`, uten nettverkskall): de 300 største leverandørene samlet på tvers av alle innkjøperne, med `kjopere[]` per leverandør, antall tildelinger med ett tilbud og uten konkurranse, og `status_brreg` når selskapet er konkurs eller under avvikling i Enhetsregisteret. Felles anskaffelser er telt én gang.
 - Felles anskaffelser (for eksempel politiet, kriminalomsorgen og Tolletaten, eller Helse Sør-Øst og Sykehusbygg) står hos hver innkjøper som er oppført i kunngjøringen. Summer derfor ikke beløp på tvers av innkjøpere uten å fjerne like `kunngjoring`-numre først.
 - Beløpene er **tildelt kontraktsverdi** fra kunngjøringen. For rammeavtaler er det ofte maksimal verdi. Det er ikke utbetalinger. Kontrakter under EØS-terskelen (bare i Doffin) er ikke med.
 - Samme tildeling som er kunngjort flere ganger (rettelser) telles én gang. «0 tilbud» behandles som ikke oppgitt.
