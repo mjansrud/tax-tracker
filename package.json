@@ -8,7 +8,7 @@
     "dev": "vite",
     "build": "npm run data:build && tsc --noEmit && vite build",
     "preview": "vite preview",
-    "data:fetch": "node scripts/fetch-all.ts && node scripts/fetch-kostra.ts && node scripts/fetch-statsregnskap.ts && node scripts/fetch-stotte.ts",
+    "data:fetch": "node scripts/fetch-all.ts && node scripts/fetch-kostra.ts && node scripts/fetch-statsregnskap.ts && node scripts/fetch-stotte.ts && node scripts/fetch-helse.ts",
     "data:build": "node scripts/build-graph.ts",
     "data:parse": "pdftotext -layout data/raw/saldert.pdf data/raw/saldert.txt && node scripts/parse-saldert.ts data/raw/saldert.txt",
     "test": "node --test scripts/*.test.ts",

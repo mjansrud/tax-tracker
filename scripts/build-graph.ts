@@ -214,6 +214,21 @@ for (const r of readCsv('data/seed/mottakere.csv')) {
   }
 }
 
+// Fordeler alt som går inn i `fra` videre på en liste mottakere etter andeler (beregnet, med kontrollsum).
+function fordel(fra: string, liste: [string, string, number, any][], type: string, kilde: string, nodeKilde: string) {
+  const tot = flyt.filter((f) => f.til === fra).reduce((s, f) => s + f.belop, 0);
+  const sum = liste.reduce((s, x) => s + x[2], 0);
+  if (!tot || !sum) return;
+  let rest = tot;
+  liste.sort((a, b) => b[2] - a[2]).forEach(([id, navn, v, ekstra], i) => {
+    const b = i === liste.length - 1 ? rest : Math.round(tot * v / sum);
+    rest -= b;
+    add({ id, type: 'mottaker', navn, orgType: ekstra?.orgType ?? type, side: 'ut', kilde: nodeKilde, beregnet: true, ...ekstra });
+    if (b > 0) flow(fra, id, b, kilde);
+  });
+  check(`Fordeling fra ${fra}`, flyt.filter((f) => f.fra === fra).reduce((s, f) => s + f.belop, 0), tot);
+}
+
 // 5b. KOSTRA: hva kommunene bruker frie inntekter på (data/seed/kostra.json, scripts/fetch-kostra.ts)
 const kostra = existsSync(join(ROOT, 'data/seed/kostra.json')) ? readJson<any>('data/seed/kostra.json') : null;
 if (kostra) kilder.kostra = { tittel: kostra.kilde.tittel, url: kostra.kilde.url, type: 'offentlig_primær', hentet: String(kostra.oppdatert ?? '').slice(0, 10),
@@ -223,23 +238,30 @@ if (kostra) kilder.kostra = { tittel: kostra.kilde.tittel, url: kostra.kilde.url
 if (kostra) {
   kilder['kostra-fordeling'] = { tittel: `Beregnet: årets rammetilskudd fordelt etter hver mottakers andel i ${kostra.aar} (SSB KOSTRA 13553 og 13549)`, url: 'https://www.ssb.no/statbank/table/13553', type: 'beregning',
     beregning: `Beløp = rammetilskuddet i saldert budsjett ${AAR} × kommunens rammetilskudd i ${kostra.aar} / alle kommuners rammetilskudd i ${kostra.aar}. Avrundingsresten legges på den minste.` };
-  const fordel = (fra: string, liste: [string, string, number, any][], type: string) => {
-    const tot = flyt.filter((f) => f.til === fra).reduce((s, f) => s + f.belop, 0);
-    const sum = liste.reduce((s, x) => s + x[2], 0);
-    if (!tot || !sum) return;
-    let rest = tot;
-    liste.sort((a, b) => b[2] - a[2]).forEach(([id, navn, v, ekstra], i) => {
-      const b = i === liste.length - 1 ? rest : Math.round(tot * v / sum);
-      rest -= b;
-      add({ id, type: 'mottaker', navn, orgType: type, side: 'ut', kilde: 'kostra', beregnet: true, ...ekstra });
-      flow(fra, id, b, 'kostra-fordeling');
-    });
-    check(`Fordeling fra ${fra}`, flyt.filter((f) => f.fra === fra).reduce((s, f) => s + f.belop, 0), tot);
-  };
   fordel('mottaker-kommunene', Object.entries<any>(kostra.kommuner).filter(([, k]) => k.ramme1000 > 0)
-    .map(([kode, k]) => [`kommune-${kode}`, k.navn.replace(/^Oslo - Oslove$/, 'Oslo'), k.ramme1000, { kommune: { kode, ramme: k.ramme1000 * 1000, skatt: (k.skatt1000 ?? 0) * 1000, innbyggere: k.innbyggere ?? null } }]), 'kommune');
+    .map(([kode, k]) => [`kommune-${kode}`, k.navn.replace(/^Oslo - Oslove$/, 'Oslo'), k.ramme1000, { kommune: { kode, ramme: k.ramme1000 * 1000, skatt: (k.skatt1000 ?? 0) * 1000, innbyggere: k.innbyggere ?? null } }]), 'kommune', 'kostra-fordeling', 'kostra');
   fordel('mottaker-fylkeskommunene', Object.entries<any>(kostra.fylker ?? {}).filter(([kode]) => kode !== '0300')
-    .map(([kode, f]) => [`fylke-${kode}`, f.navn, f.ramme1000, { kommune: { kode, ramme: f.ramme1000 * 1000, skatt: null, innbyggere: null } }]), 'fylkeskommune');
+    .map(([kode, f]) => [`fylke-${kode}`, f.navn, f.ramme1000, { kommune: { kode, ramme: f.ramme1000 * 1000, skatt: null, innbyggere: null } }]), 'fylkeskommune', 'kostra-fordeling', 'kostra');
+}
+
+// 5d. Helseforetak: RHF-enes penger fordelt på helseforetakene etter driftskostnader (SSB 14022)
+if (existsSync(join(ROOT, 'data/seed/helse.json'))) {
+  const h = readJson<any>('data/seed/helse.json');
+  kilder.helse = { tittel: h.kilde.tittel, url: h.kilde.url, type: 'offentlig_primær', hentet: String(h.oppdatert ?? '').slice(0, 10),
+    tabell: `Tjenesteområde «I alt» og per område, kostnads- og inntektstyper, løpende priser, ${h.forrige}–${h.aar}` };
+  kilder['helse-fordeling'] = { tittel: `Beregnet: RHF-ets bevilgning ${AAR} fordelt etter hvert foretaks driftskostnader i ${h.aar} (SSB 14022)`, url: h.kilde.url, type: 'beregning',
+    beregning: `Beløp = det RHF-et får i saldert budsjett ${AAR} × foretakets totale driftskostnader i ${h.aar} / summen for alle foretak i regionen. Foretakene har også andre inntekter, og kjøper tjenester av hverandre, så dette er en fordeling, ikke en utbetaling.` };
+  const rader = readCsv('data/seed/helseforetak.csv');
+  for (const rhf of ['helse-sor-ost', 'helse-vest', 'helse-midt-norge', 'helse-nord']) {
+    const fra = 'mottaker-' + rhf;
+    if (!noder[fra]) { feil.push(`Fant ikke ${fra}`); continue; }
+    const liste = rader.filter((r) => r.rhf === rhf).map((r) => {
+      const f = h.foretak[r.orgnr];
+      if (!f?.aar?.[h.aar]?.K00) { feil.push(`Helseforetak ${r.navn} (${r.orgnr}) mangler tall for ${h.aar}`); return null; }
+      return [`hf-${r.orgnr}`, r.navn, f.aar[h.aar].K00, { orgType: r.type, helse: { orgnr: r.orgnr, aar: f.aar, tjenester: f.tjenester } }] as [string, string, number, any];
+    }).filter(Boolean) as [string, string, number, any][];
+    fordel(fra, liste, 'helseforetak', 'helse-fordeling', 'helse');
+  }
 }
 
 // 5c. Støtteregisteret: hvem fikk støtte fra Enova, Innovasjon Norge osv. (data/seed/stotte-YYYY.json)

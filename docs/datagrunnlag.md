@@ -11,6 +11,7 @@ Tallene ligger i `data/seed/`, og `scripts/build-graph.ts` kontrollerer alle sum
 | Utvikling 2024 og 2025 per kapittel og post | Stortinget, *Bevilgningsvedtak i saldert budsjett 2024/2025*, samme parser, lagret i `data/seed/historikk/` | kr |
 | Hva som faktisk ble brukt per kapittel og post (2025 hele året, 2026 hittil i år) | DFØ, månedlige rapporter fra statsregnskapet (Excel, NLOD), hentet med `scripts/fetch-statsregnskap.ts` til `data/seed/regnskap/` | 1000 kr |
 | Navngitte mottakere av statsstøtte (Enova, Innovasjon Norge, Forskningsrådet m.fl.) | Brønnøysundregistrene, Støtteregisteret (åpent API), hentet med `scripts/fetch-stotte.ts` til `data/seed/stotte-YYYY.json`. Giver kobles til budsjettnode i `data/seed/stottegivere.csv` | kr |
+| Helseforetakenes regnskap (kostnader etter type og tjeneste, årsresultat) | SSB tabell 14022, hentet med `scripts/fetch-helse.ts` til `data/seed/helse.json`. Hvilket RHF hvert foretak hører til står i `data/seed/helseforetak.csv` | kr |
 | Hva kommunene bruker penger på, per kommune og tjeneste | SSB, KOSTRA tabell 12362 (netto driftsutgifter, kommunekonsern), hentet med `scripts/fetch-kostra.ts` til `data/seed/kostra.json` | 1000 kr og kr per innbygger |
 
 ## Kontrollsummer (alle stemmer til kronen)
@@ -32,6 +33,11 @@ Tallene ligger i `data/seed/`, og `scripts/build-graph.ts` kontrollerer alle sum
 - «Samlet bevilgning» inkluderer endringer Stortinget gjør gjennom året og penger overført fra året før. Den er derfor ofte høyere enn saldert budsjett.
 - Mer brukt enn bevilget skjer på overslagsbevilgninger (regelstyrte ordninger som trygd og renter). Ubrukte penger på poster merket «kan overføres» kan tas med til neste år, så de er ikke nødvendigvis spart.
 - Lese-scriptet `scripts/xlsx.ts` bruker `unzip` og har ingen avhengigheter.
+
+## Helseforetakene
+- RHF-enes bevilgning i saldert budsjett fordeles på foretakene i regionen etter hvert foretaks andel av driftskostnadene i siste regnskapsår (SSB 14022). Fordelingen er merket «beregnet».
+- Foretakene kjøper tjenester av hverandre (f.eks. IKT fra Sykehuspartner), så summen av driftskostnadene er høyere enn regionens netto kostnader. Andelene er likevel den beste åpne indikatoren på hvor pengene ender.
+- Private ideelle sykehus med driftsavtale (Lovisenberg, Diakonhjemmet, Haraldsplass m.fl.) er med under sitt RHF. Felleseide foretak (Sykehusinnkjøp, Luftambulansetjenesten, Pasientreiser, Sykehusbygg) er ikke fordelt.
 
 ## Støtteregisteret
 - Alle tildelinger med tildelingsdato i fjoråret hentes (rundt 6 000) og summeres per giver og mottaker (org.nr.). De 150 største mottakerne per giver lagres med navn; resten summeres.

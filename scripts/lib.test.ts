@@ -69,3 +69,15 @@ test('Støtteregisteret: Enova har navngitte mottakere og summen stemmer', () =>
   const s = e.mottakere.reduce((a: number, m: any) => a + m.sum, 0) + e.resten.sum;
   assert.ok(Math.abs(s - e.sum) < 1000, `${s} ≠ ${e.sum}`);
 });
+
+test('Helseforetakene: hvert RHF fordeles på sine foretak, og summen stemmer', () => {
+  const g = JSON.parse(readFileSync('public/data/graph.json', 'utf8'));
+  for (const rhf of ['helse-sor-ost', 'helse-vest', 'helse-midt-norge', 'helse-nord']) {
+    const id = 'mottaker-' + rhf;
+    const inn = g.flyt.filter((f: any) => f.til === id).reduce((s: number, f: any) => s + f.belop, 0);
+    const ut = g.flyt.filter((f: any) => f.fra === id);
+    assert.ok(ut.length >= 5, `${rhf} har bare ${ut.length} foretak`);
+    assert.equal(ut.reduce((s: number, f: any) => s + f.belop, 0), inn);
+  }
+  assert.ok(g.noder['hf-993467049']?.helse?.aar);
+});

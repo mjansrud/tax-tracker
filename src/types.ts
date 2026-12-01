@@ -26,6 +26,8 @@ export interface GNode {
   /** Kommune/fylkeskommune: faktiske tall fra siste KOSTRA-år (kroner) */
   /** Driftsutgifter (post 01–29) per år og utgiftstype, fra DFØ rådata (kroner) */
   arter?: Record<string, Record<string, number>>;
+  /** Helseforetak: regnskap per år (SSB 14022-koder, kroner) og kostnader per tjenesteområde */
+  helse?: { orgnr: string; aar: Record<string, Record<string, number>>; tjenester: Record<string, number> };
   kommune?: { kode: string; ramme: number; skatt: number | null; innbyggere: number | null };
   /** Sant for utlån og sparing i oljefondet, som ikke er forbruk. */
   ikkeForbruk?: boolean;
