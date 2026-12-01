@@ -25,6 +25,9 @@ export interface GNode {
   side?: 'inn' | 'ut' | 'midt';
   orgType?: string;
   merknad?: string;
+  /** Saldert budsjett tidligere år, kroner */
+  historikk?: Record<string, number>;
+  tidligereNavn?: Record<string, string>;
 }
 
 /** Penger som flyter i budsjettåret. Summerbar. */

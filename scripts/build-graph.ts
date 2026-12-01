@@ -118,6 +118,26 @@ for (const r of readCsv('data/seed/omrader.csv')) {
 flow('statskassen', 'omrade-statsstyre', statsstyre, 'blaa');
 check('Sum utgifter', utSum, TOTAL_1000 * 1000);
 
+// 4. Historikk: saldert budsjett tidligere år (data/seed/historikk/), koblet på kapittel- og postnummer
+for (const aar of [2024, 2025]) {
+  const kf = `data/seed/historikk/kapitler-${aar}.csv`, pf = `data/seed/historikk/poster-${aar}.csv`;
+  if (!existsSync(join(ROOT, kf))) continue;
+  kilder[`saldert${aar}`] = { tittel: `Stortinget: Bevilgningsvedtak i saldert budsjett ${aar}`, url: `https://stortinget.no/globalassets/pdf/budsjettsiden/statsbudsjettet-${aar}/bevilgningsvedtak-i-saldert-budsjett-${aar}.pdf`, type: 'offentlig_primær' };
+  const depSum: Record<string, number> = {};
+  for (const k of readCsv(kf)) {
+    depSum[k.departement] = (depSum[k.departement] ?? 0) + num(k.kroner);
+    const n = noder['kap-' + k.kapittel];
+    if (!n) continue;
+    (n.historikk ??= {})[aar] = num(k.kroner);
+    if (slug(n.navn) !== slug(k.navn)) (n.tidligereNavn ??= {})[aar] = k.navn;
+  }
+  for (const p of readCsv(pf)) {
+    const n = noder[`post-${p.kapittel}-${p.post}`];
+    if (n && slug(n.navn).slice(0, 12) === slug(p.navn).slice(0, 12)) (n.historikk ??= {})[aar] = num(p.kroner);
+  }
+  for (const n of Object.values(noder)) if (n.type === 'omrade' && depSum[n.navn] !== undefined) (n.historikk ??= {})[aar] = depSum[n.navn];
+}
+
 // 5. Mottakere: kapitler som i sin helhet går til én virksomhet eller ett selskap
 for (const r of readCsv('data/seed/mottakere.csv')) {
   const id = 'mottaker-' + slug(r.id);

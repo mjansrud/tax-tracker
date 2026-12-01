@@ -46,6 +46,21 @@ function byPostgroup(id: string): Record<string, number> {
   pgMemo.set(id, acc);
   return acc;
 }
+function history(n: RNode) {
+  const h = n.historikk;
+  if (!h || n.type === 'statskasse') return '';
+  const now = value(n);
+  const years = [...Object.keys(h).sort(), String(G.meta.aar)];
+  const vals = years.map((y) => (y === String(G.meta.aar) ? now : h[y]));
+  const max = Math.max(...vals);
+  const prev = h[String(G.meta.aar - 1)];
+  const ch = prev ? (now - prev) / prev : null;
+  const navn = n.tidligereNavn ? Object.entries(n.tidligereNavn).map(([y, s]) => `${y}: «${esc(s)}»`).join(', ') : '';
+  return `<h3>Utvikling</h3><div class="hist">${years.map((y, i) => `<div><i style="height:${Math.max(2, (vals[i] / max) * 54)}px"></i><span>${fmtKr(vals[i])}</span><b>${y}</b></div>`).join('')}</div>
+    ${ch !== null ? `<p class="sub">${ch >= 0 ? 'Økt' : 'Redusert'} med ${pct(Math.abs(ch))} (${ch >= 0 ? '+' : '−'}${fmtKr(Math.abs(now - prev))}) fra ${G.meta.aar - 1}, i løpende kroner. Prisstigningen er typisk 3–4 % i året. Omorganiseringer kan gi store hopp.</p>` : ''}
+    ${navn ? `<p class="sub">Tidligere navn: ${navn}</p>` : ''}`;
+}
+
 function pgBar(id: string) {
   const g = byPostgroup(id);
   const tot = Object.values(g).reduce((a, b) => a + b, 0);
@@ -180,6 +195,7 @@ function panelNode(n: RNode) {
     <p class="amount">${fmtKr(value(n))}</p><p class="sub">${share(n)}</p>
     ${yours(n)}
     ${n.forklaring ? `<p>${esc(n.forklaring)}</p>` : n.type === 'post' && n.postgruppe ? `<p>${esc(PG[n.postgruppe][1])}</p>` : ''}
+    ${history(n)}
     ${pgBar(n.id)}
     ${n.merknad ? `<p class="sub">${esc(n.merknad)}</p>` : ''}
     ${direct.length ? `<h3>Signaler</h3>${direct.map((s) => sigCard(s)).join('')}` : ''}
@@ -335,6 +351,18 @@ function hundred() {
     <p class="hnote">Uten innskudd i oljefondet og utlån i statsbankene, som er sparing og lån, ikke forbruk. Klikk på en del for å se hva pengene går til.</p>`;
 }
 
+// ---------- Størst endring ----------
+function setupChanges() {
+  const prevY = String(G.meta.aar - 1);
+  const rows = [...byId.values()].filter((n) => n.type === 'kapittel' && n.historikk?.[prevY] && !n.ikkeForbruk)
+    .map((n) => ({ n, prev: n.historikk![prevY], now: value(n) }))
+    .filter((r) => r.prev >= 2e8 && !r.n.tidligereNavn?.[prevY]);
+  const byKr = rows.slice().sort((a, b) => (b.now - b.prev) - (a.now - a.prev)).slice(0, 10);
+  const byPct = rows.filter((r) => r.now >= 1e9).sort((a, b) => b.now / b.prev - a.now / a.prev).slice(0, 10);
+  const li = (r: typeof rows[number]) => `<li><button data-go="${esc(r.n.id)}">${esc(label(r.n))}</button><span>${r.now >= r.prev ? '+' : '−'}${fmtKr(Math.abs(r.now - r.prev))} · ${r.now >= r.prev ? '+' : '−'}${pct(Math.abs(r.now / r.prev - 1))}</span></li>`;
+  $('changes').innerHTML = `<div><h3>Mest økning i kroner</h3><ul class="lst">${byKr.map(li).join('')}</ul></div><div><h3>Mest økning i prosent (kapitler over 1 mrd)</h3><ul class="lst">${byPct.map(li).join('')}</ul></div>`;
+}
+
 // ---------- Lederlønn ----------
 function setupLeaders() {
   const rows = (G.lederlonn ?? []).filter((l) => l.total).sort((a, b) => b.total! - a.total!);
@@ -378,6 +406,7 @@ async function main() {
   setupSignals();
   hundred();
   setupLeaders();
+  setupChanges();
   const used = new Set<string>([...G.flyt.map((f) => f.kilde), ...Object.values(G.noder).map((n) => n.kilde ?? '')]);
   $('sources').innerHTML = Object.entries(G.kilder).filter(([k]) => used.has(k)).map(([, k]) => `<li><a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a></li>`).join('')
     + [...new Map(G.signaler.flatMap((s) => s.kilder).map((k) => [k.url, k])).values()].map((k) => `<li><a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a></li>`).join('');
