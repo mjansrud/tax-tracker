@@ -13,6 +13,7 @@ Tallene ligger i `data/seed/`, og `scripts/build-graph.ts` kontrollerer alle sum
 | Navngitte mottakere av statsstøtte (Enova, Innovasjon Norge, Forskningsrådet m.fl.) | Brønnøysundregistrene, Støtteregisteret (åpent API), hentet med `scripts/fetch-stotte.ts` til `data/seed/stotte-YYYY.json`. Giver kobles til budsjettnode i `data/seed/stottegivere.csv` | kr |
 | Helseforetakenes regnskap (kostnader etter type og tjeneste, årsresultat) | SSB tabell 14022, hentet med `scripts/fetch-helse.ts` til `data/seed/helse.json`. Hvilket RHF hvert foretak hører til står i `data/seed/helseforetak.csv` | kr |
 | Hvem som fikk Forskningsrådets midler (sektor og institusjon) | Forskningsrådets Prosjektbanken (REST-tjenesten bak nettsiden), hentet med `scripts/fetch-forskning.ts` til `data/seed/forskning-YYYY.json` | kr |
+| Hvem som fikk tilskudd fra Kulturrådet (Norsk kulturfond), Fond for lyd og bilde, Statens kunstnerstipend og Kulturdirektoratet | Kulturdirektoratets vedtaksliste (kulturdirektoratet.no/vedtak, «Last ned vedtakene som CSV»), hentet med `scripts/fetch-kultur.ts` til `data/seed/kultur-YYYY.json` | kr |
 | Hva kommunene bruker penger på, per kommune og tjeneste | SSB, KOSTRA tabell 12362 (netto driftsutgifter, kommunekonsern), hentet med `scripts/fetch-kostra.ts` til `data/seed/kostra.json` | 1000 kr og kr per innbygger |
 
 ## Kontrollsummer (alle stemmer til kronen)
@@ -44,6 +45,14 @@ Tallene ligger i `data/seed/`, og `scripts/build-graph.ts` kontrollerer alle sum
 - Prosjektbanken gir bevilget beløp per år fordelt på sektor, type institusjon og institusjon. Vi henter fjoråret og kontrollerer at sektorene summerer til totalen.
 - Forskningsrådets driftsposter går til noden «Forskningsrådets egen drift». Resten fordeles på sektorene og institusjonene etter andelene i Prosjektbanken, og er merket «beregnet».
 - For næringslivet viser Prosjektbanken de største mottakerne; resten samles i «Andre mottakere».
+
+## Kulturrådet og Fond for lyd og bilde
+- Vedtakslisten har hvert innvilget vedtak med søker, org.nr. (for organisasjoner), ordning, bevilgningsår og innvilget beløp. Vi henter vedtak fra de fire siste årene og tar med beløpene som har bevilgningsår lik budsjettåret, så flerårige tilsagn telles i riktig år.
+- Bare verditypene «Beløp» og «Innkjøp» er kroner. «Stipendår» (arbeidsstipend og garantiinntekter) er utelatt, så Statens kunstnerstipend er bare delvis med.
+- Norsk kulturfond (kap. 320 post 55) og Fond for lyd og bilde (post 51) følges med faktiske beløp, ikke beregnet: de 40 største organisasjonene som egne noder, enkeltpersoner samlet, resten av organisasjonene samlet, og forskjellen mot bevilgningen som «Ikke fordelt i vedtakene (ennå)». Kontrollsummen mot posten stemmer til kronen.
+- Vedtak fattes gjennom året. For inneværende år er summen derfor det som er vedtatt så langt.
+- Vedtakslisten er offentlig og har navn på personer som har fått stipend og tilskudd. Personer vises bare i listene, ikke som egne noder i pengestrømmen.
+- Spillemidler i listen kommer fra Norsk Tipping og går ikke gjennom statsbudsjettet. De vises i listen over mottakere, men ikke i pengestrømmen.
 
 ## Støtteregisteret
 - Alle tildelinger med tildelingsdato i fjoråret hentes (rundt 6 000) og summeres per giver og mottaker (org.nr.). De 150 største mottakerne per giver lagres med navn; resten summeres.
