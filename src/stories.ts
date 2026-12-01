@@ -83,9 +83,9 @@ export function buildStories(c: Ctx): Story[] {
     out.push({
       id: 'kostnadsvekst', tag: 'Kostnadsvekst', big: `${mrd(g.first.belop_mrd)} → ${mrd(g.last.belop_mrd)} mrd`,
       title: `er kostnadsrammen for ${esc(g.navn)} økt fra ${esc(String(g.first.dato).slice(0, 4))} til ${esc(String(g.last.dato).slice(0, 4))}`,
-      scale: `Det er ${fmtKr(diff)} kr mer, eller ${perCapTxt(G, diff)}. ${real}${others.length ? ` Også ${others.join(' og ')} har fått rammen økt.` : ''}`,
+      scale: `Det er ${fmtKr(diff)} kr mer, eller ${perCapTxt(G, diff)}.${g.firstReal ? ` Justert for prisstigning er økningen ${g.lastNominal ? 'trolig under' : 'ca.'} ${pct(g.last.belop_mrd / g.firstReal - 1)}.` : ''}`,
       why: 'Kostnadsrammer økes ofte når prosjektet endres, når markedet for bygg og anlegg blir dyrere, eller når anslagene var for lave fra start. Byggekostnadene har i noen år steget mer enn KPI.',
-      calc: `${esc(g.first.type)}, ${esc(g.first.dato)}: ${nf(g.first.belop_mrd)} mrd (${esc(g.first.prisniva)}).<br>${esc(g.last.type)}, ${esc(g.last.dato)}: ${nf(g.last.belop_mrd)} mrd (${esc(g.last.prisniva)}).<br>Økning i kroner: ${nf(g.last.belop_mrd)} − ${nf(g.first.belop_mrd)} = ${nf(g.last.belop_mrd - g.first.belop_mrd)} mrd, ikke prisjustert.${g.firstReal ? `<br>Prisjustert: ${nf(g.first.belop_mrd)} × KPI ${g.realTo} (${kpi(g.realTo)}) ÷ KPI ${priceYear(g.first.prisniva)} (${kpi(priceYear(g.first.prisniva)!)}) = ${nf(g.firstReal)} mrd.` : ''}<br><a href="#prosjekter">Se alle prosjektene</a>.`,
+      calc: `${esc(g.first.type)}, ${esc(g.first.dato)}: ${nf(g.first.belop_mrd)} mrd (${esc(g.first.prisniva)}).<br>${esc(g.last.type)}, ${esc(g.last.dato)}: ${nf(g.last.belop_mrd)} mrd (${esc(g.last.prisniva)}).<br>Økning i kroner: ${nf(g.last.belop_mrd)} − ${nf(g.first.belop_mrd)} = ${nf(g.last.belop_mrd - g.first.belop_mrd)} mrd, ikke prisjustert.${g.firstReal ? `<br>Prisjustert: ${nf(g.first.belop_mrd)} × KPI ${g.realTo} (${kpi(g.realTo)}) ÷ KPI ${priceYear(g.first.prisniva)} (${kpi(priceYear(g.first.prisniva)!)}) = ${nf(g.firstReal)} mrd.` : ''}<br>${real}${others.length ? `<br>Også ${others.join(' og ')} har fått rammen økt.` : ''}<br><a href="#prosjekter">Se alle prosjektene</a>.`,
       kilder: [g.firstK, g.lastK, g.firstReal ? KPI_KILDE : undefined].filter(Boolean) as Kilde[], go: g.id, goText: 'Se rammer og kontrakter',
     });
   }

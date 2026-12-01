@@ -297,7 +297,7 @@ function panelProject(id: string) {
 // ---------- Ruting ----------
 let current = '';
 function go(id: string) {
-  if (id.startsWith('#')) { location.hash = id.slice(1); document.getElementById(id.slice(1))?.scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
+  if (id.startsWith('#')) { const el = document.getElementById(id.slice(1)); if (el?.hidden) el.hidden = false; location.hash = id.slice(1); el?.scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
   location.hash = id.startsWith('org-') ? 'o-' + id.slice(4) : (id.startsWith('prosjekt-') ? 'p-' : 'n-') + id;
 }
 
@@ -901,8 +901,14 @@ function setupToc() {
 
 // ---------- Visste du at ----------
 function setupStories() {
-  const st = buildStories({ G, byId, value, label });
-  $('stories').innerHTML = st.map(storyCard).join('');
+  const ORDER = ['per-innbygger', 'nav-forbehold', 'kostnadsvekst', 'ubrukt', 'konsulenter', 'bedriftsstotte', 'ett-tilbud', 'helseplattformen', 'lederlonn'];
+  const st = buildStories({ G, byId, value, label }).sort((a, b) => (ORDER.indexOf(a.id) + 99) % 99 - (ORDER.indexOf(b.id) + 99) % 99);
+  // Seks kort først, så siden ikke blir en vegg for den som har to minutter. Et delt kort vises alltid.
+  const want = location.hash.slice(1);
+  const many = st.length > 6 && !st.slice(6).some((s) => 's-' + s.id === want);
+  $('stories').innerHTML = st.map((s, i) => storyCard(s).replace('<article class="story"', `<article class="story"${many && i >= 6 ? ' hidden' : ''}`)).join('')
+    + (many ? `<button class="more smore" id="smore">Vis ${st.length - 6} funn til</button>` : '');
+  $('smore')?.addEventListener('click', (e) => { $('stories').querySelectorAll<HTMLElement>('.story[hidden]').forEach((x) => (x.hidden = false)); (e.target as HTMLElement).remove(); });
   const per = Math.round(G.meta.forbruk / population(G).n / 1000) * 1000;
   $('lead').innerHTML = `Staten bruker <b>${kr(per)} per innbygger</b> i ${G.meta.aar}. Her kan du følge hver krone ned til hvem som får den, og se hvor Riksrevisjonen og andre har funnet noe som bør sjekkes. Alle tall har kilde og utregning.`;
 }

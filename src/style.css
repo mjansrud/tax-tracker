@@ -227,3 +227,6 @@ code{font-size:.92em;background:var(--soft);padding:1px 5px;border-radius:4px}
 html{scroll-padding-top:64px}
 .panel{top:64px;max-height:calc(100vh - 80px)}
 .toc li{flex:none}
+.smore{grid-column:1/-1;justify-self:start}
+.story[hidden]{display:none}
+@media(min-width:900px){.toc a{padding:8px 10px}}
