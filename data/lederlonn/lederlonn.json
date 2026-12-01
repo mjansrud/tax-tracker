@@ -137,21 +137,23 @@
    },
    "org_storrelse": {
     "antall_ansatte": 78,
-    "driftsinntekter": null,
-    "regnskapsaar": null
+    "driftsinntekter": 359208000,
+    "regnskapsaar": "2025"
    },
    "kilde_id": "petoro-llr-2025",
    "kilde_url": "https://petoro.no/wp-content/uploads/Petoro-Lederlonnsrapport2025.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": "Kilde i 1000 kr. Variabel = kontantgodtgjørelse (9 % av fastlønn). 2024: fastlønn 5 282 / variabel 390 / total 6 080 (1000 kr)."
   },
   {
    "id": "nyeveier-2025-ad",
    "sektor": "statlig_selskap",
    "organisasjon": "Nye Veier AS",
-   "orgnr": null,
+   "orgnr": "915488099",
    "eier": "Staten v/Samferdselsdepartementet",
    "rolle": "Administrerende direktør",
    "rolle_niva": "toppleder",
@@ -168,19 +170,25 @@
     "total_type": "oppgitt",
     "fast_pluss_variabel": 2902000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 190,
+    "driftsinntekter": 8961000000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "nyeveier-llr-2025",
    "kilde_url": "https://www.nyeveier.no/media/dowp03kv/lederloennsrapport-2025_til-publisering.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": "Kilde i 1000 kr. Ingen incentivordninger."
   },
   {
    "id": "statnett-2025-ks",
    "sektor": "statlig_selskap",
    "organisasjon": "Statnett SF",
-   "orgnr": null,
+   "orgnr": "962986633",
    "eier": "Staten v/Energidepartementet",
    "rolle": "Konsernsjef",
    "rolle_niva": "toppleder",
@@ -197,19 +205,26 @@
     "total_type": "oppgitt",
     "fast_pluss_variabel": 4209000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 2471,
+    "driftsinntekter": 20205000000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "statnett-ggr-2025",
    "kilde_url": "https://www.statnett.no/globalassets/om-statnett/styre-og-ledelse/godtgjorelsesrapport-2025-styrevedtatt.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "ikke_lest",
+    "feil": "HTTP 404"
+   },
    "merknad": "Kilde i 1000 kr. 100 % fast godtgjørelse. Konsernsjef fra 1.6.2024."
   },
   {
    "id": "posten-2025-ks",
    "sektor": "statlig_selskap",
    "organisasjon": "Posten Bring AS",
-   "orgnr": null,
+   "orgnr": "984661185",
    "eier": "Staten v/Nærings- og fiskeridepartementet",
    "rolle": "Konsernsjef",
    "rolle_niva": "toppleder",
@@ -226,19 +241,25 @@
     "total_type": "oppgitt",
     "fast_pluss_variabel": 6663000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 10103,
+    "driftsinntekter": 25289000000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "posten-llr-2025",
    "kilde_url": "https://www.postenbring.no/finansiell-informasjon/rapporter/_/attachment/inline/7d80ff6b-9b8f-4bc9-a44f-28d2099ee23e:bb8824665d3b18447810657fcc8851ffb36d51a7/Lederl%C3%B8nnsrapport%202025.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": "Kilde i 1000 kr. Fast_lonn er utbetalt grunnlønn inkl. feriepenger; avtalt grunnlønn er 6 865. Ingen bonusordning."
   },
   {
    "id": "nfd-2024-argentum",
    "sektor": "statlig_selskap",
    "organisasjon": "Argentum Fondsinvesteringer AS",
-   "orgnr": null,
+   "orgnr": "983790739",
    "eier": "Staten v/Nærings- og fiskeridepartementet",
    "rolle": "Administrerende direktør",
    "rolle_niva": "toppleder",
@@ -255,19 +276,25 @@
     "total_type": null,
     "fast_pluss_variabel": 6677000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": null,
+    "driftsinntekter": 1192440000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "dagsavisen-2025-10-15",
    "kilde_url": "https://www.dagsavisen.no/nyheter/statens-aksjeselskaper-disse-topplederne-tjente-mest/10007859",
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": "Kun fastlønn og bonus oppgitt."
   },
   {
    "id": "nfd-2023-argentum",
    "sektor": "statlig_selskap",
    "organisasjon": "Argentum Fondsinvesteringer AS",
-   "orgnr": null,
+   "orgnr": "983790739",
    "eier": "Staten v/Nærings- og fiskeridepartementet",
    "rolle": "Administrerende direktør",
    "rolle_niva": "toppleder",
@@ -284,19 +311,25 @@
     "total_type": null,
     "fast_pluss_variabel": 6088000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": null,
+    "driftsinntekter": 1192440000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "dagsavisen-2025-10-15",
    "kilde_url": "https://www.dagsavisen.no/nyheter/statens-aksjeselskaper-disse-topplederne-tjente-mest/10007859",
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "nfd-2024-baneservice",
    "sektor": "statlig_selskap",
    "organisasjon": "Baneservice AS",
-   "orgnr": null,
+   "orgnr": "986392912",
    "eier": "Staten v/Nærings- og fiskeridepartementet",
    "rolle": "Administrerende direktør",
    "rolle_niva": "toppleder",
@@ -313,19 +346,25 @@
     "total_type": null,
     "fast_pluss_variabel": 3590000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 666,
+    "driftsinntekter": 2422196000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "dagsavisen-2025-10-15",
    "kilde_url": "https://www.dagsavisen.no/nyheter/statens-aksjeselskaper-disse-topplederne-tjente-mest/10007859",
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "nfd-2023-baneservice",
    "sektor": "statlig_selskap",
    "organisasjon": "Baneservice AS",
-   "orgnr": null,
+   "orgnr": "986392912",
    "eier": "Staten v/Nærings- og fiskeridepartementet",
    "rolle": "Administrerende direktør",
    "rolle_niva": "toppleder",
@@ -342,19 +381,25 @@
     "total_type": null,
     "fast_pluss_variabel": 3603000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 666,
+    "driftsinntekter": 2422196000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "dagsavisen-2025-10-15",
    "kilde_url": "https://www.dagsavisen.no/nyheter/statens-aksjeselskaper-disse-topplederne-tjente-mest/10007859",
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "nfd-2024-fhf",
    "sektor": "statlig_selskap",
    "organisasjon": "Fiskeri- og havbruksnæringens forskningsfinansiering AS",
-   "orgnr": null,
+   "orgnr": "921995121",
    "eier": "Staten v/Nærings- og fiskeridepartementet",
    "rolle": "Administrerende direktør",
    "rolle_niva": "toppleder",
@@ -371,19 +416,25 @@
     "total_type": null,
     "fast_pluss_variabel": 1808000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 25,
+    "driftsinntekter": 544751404,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "dagsavisen-2025-10-15",
    "kilde_url": "https://www.dagsavisen.no/nyheter/statens-aksjeselskaper-disse-topplederne-tjente-mest/10007859",
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "nfd-2023-fhf",
    "sektor": "statlig_selskap",
    "organisasjon": "Fiskeri- og havbruksnæringens forskningsfinansiering AS",
-   "orgnr": null,
+   "orgnr": "921995121",
    "eier": "Staten v/Nærings- og fiskeridepartementet",
    "rolle": "Administrerende direktør",
    "rolle_niva": "toppleder",
@@ -400,19 +451,25 @@
     "total_type": null,
     "fast_pluss_variabel": 1728000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 25,
+    "driftsinntekter": 544751404,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "dagsavisen-2025-10-15",
    "kilde_url": "https://www.dagsavisen.no/nyheter/statens-aksjeselskaper-disse-topplederne-tjente-mest/10007859",
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "nfd-2024-investinor",
    "sektor": "statlig_selskap",
    "organisasjon": "Investinor AS",
-   "orgnr": null,
+   "orgnr": "992447141",
    "eier": "Staten v/Nærings- og fiskeridepartementet",
    "rolle": "Administrerende direktør",
    "rolle_niva": "toppleder",
@@ -429,19 +486,25 @@
     "total_type": null,
     "fast_pluss_variabel": 3208000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 31,
+    "driftsinntekter": 398159000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "dagsavisen-2025-10-15",
    "kilde_url": "https://www.dagsavisen.no/nyheter/statens-aksjeselskaper-disse-topplederne-tjente-mest/10007859",
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "nfd-2023-investinor",
    "sektor": "statlig_selskap",
    "organisasjon": "Investinor AS",
-   "orgnr": null,
+   "orgnr": "992447141",
    "eier": "Staten v/Nærings- og fiskeridepartementet",
    "rolle": "Administrerende direktør",
    "rolle_niva": "toppleder",
@@ -458,19 +521,25 @@
     "total_type": null,
     "fast_pluss_variabel": 3110000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 31,
+    "driftsinntekter": 398159000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "dagsavisen-2025-10-15",
    "kilde_url": "https://www.dagsavisen.no/nyheter/statens-aksjeselskaper-disse-topplederne-tjente-mest/10007859",
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "nfd-2024-innovasjonnorge",
    "sektor": "statlig_selskap",
    "organisasjon": "Innovasjon Norge",
-   "orgnr": null,
+   "orgnr": "986399445",
    "eier": "Staten v/Nærings- og fiskeridepartementet",
    "rolle": "Administrerende direktør",
    "rolle_niva": "toppleder",
@@ -487,19 +556,25 @@
     "total_type": null,
     "fast_pluss_variabel": 2660000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 563,
+    "driftsinntekter": null,
+    "regnskapsaar": null
+   },
    "kilde_id": "dagsavisen-2025-10-15",
    "kilde_url": "https://www.dagsavisen.no/nyheter/statens-aksjeselskaper-disse-topplederne-tjente-mest/10007859",
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "nfd-2023-innovasjonnorge",
    "sektor": "statlig_selskap",
    "organisasjon": "Innovasjon Norge",
-   "orgnr": null,
+   "orgnr": "986399445",
    "eier": "Staten v/Nærings- og fiskeridepartementet",
    "rolle": "Administrerende direktør",
    "rolle_niva": "toppleder",
@@ -516,19 +591,25 @@
     "total_type": null,
     "fast_pluss_variabel": 2527000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 563,
+    "driftsinntekter": null,
+    "regnskapsaar": null
+   },
    "kilde_id": "dagsavisen-2025-10-15",
    "kilde_url": "https://www.dagsavisen.no/nyheter/statens-aksjeselskaper-disse-topplederne-tjente-mest/10007859",
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "nfd-2024-mantena",
    "sektor": "statlig_selskap",
    "organisasjon": "Mantena AS",
-   "orgnr": null,
+   "orgnr": "984040849",
    "eier": "Staten v/Nærings- og fiskeridepartementet",
    "rolle": "Administrerende direktør",
    "rolle_niva": "toppleder",
@@ -545,19 +626,25 @@
     "total_type": null,
     "fast_pluss_variabel": 2065000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 533,
+    "driftsinntekter": 1786806000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "dagsavisen-2025-10-15",
    "kilde_url": "https://www.dagsavisen.no/nyheter/statens-aksjeselskaper-disse-topplederne-tjente-mest/10007859",
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": "Nedgang fra 2023 kan skyldes lederbytte; ikke kontrollert."
   },
   {
    "id": "nfd-2023-mantena",
    "sektor": "statlig_selskap",
    "organisasjon": "Mantena AS",
-   "orgnr": null,
+   "orgnr": "984040849",
    "eier": "Staten v/Nærings- og fiskeridepartementet",
    "rolle": "Administrerende direktør",
    "rolle_niva": "toppleder",
@@ -574,19 +661,25 @@
     "total_type": null,
     "fast_pluss_variabel": 3034000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 533,
+    "driftsinntekter": 1786806000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "dagsavisen-2025-10-15",
    "kilde_url": "https://www.dagsavisen.no/nyheter/statens-aksjeselskaper-disse-topplederne-tjente-mest/10007859",
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "nfd-2024-mesta",
    "sektor": "statlig_selskap",
    "organisasjon": "Mesta AS",
-   "orgnr": null,
+   "orgnr": "992804440",
    "eier": "Staten v/Nærings- og fiskeridepartementet",
    "rolle": "Administrerende direktør",
    "rolle_niva": "toppleder",
@@ -603,19 +696,25 @@
     "total_type": null,
     "fast_pluss_variabel": 4813000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 1514,
+    "driftsinntekter": 6253000000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "dagsavisen-2025-10-15",
    "kilde_url": "https://www.dagsavisen.no/nyheter/statens-aksjeselskaper-disse-topplederne-tjente-mest/10007859",
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "nfd-2023-mesta",
    "sektor": "statlig_selskap",
    "organisasjon": "Mesta AS",
-   "orgnr": null,
+   "orgnr": "992804440",
    "eier": "Staten v/Nærings- og fiskeridepartementet",
    "rolle": "Administrerende direktør",
    "rolle_niva": "toppleder",
@@ -632,19 +731,25 @@
     "total_type": null,
     "fast_pluss_variabel": 4203000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 1514,
+    "driftsinntekter": 6253000000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "dagsavisen-2025-10-15",
    "kilde_url": "https://www.dagsavisen.no/nyheter/statens-aksjeselskaper-disse-topplederne-tjente-mest/10007859",
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "nfd-2024-sjomatradet",
    "sektor": "statlig_selskap",
    "organisasjon": "Norges sjømatråd AS",
-   "orgnr": null,
+   "orgnr": "988597627",
    "eier": "Staten v/Nærings- og fiskeridepartementet",
    "rolle": "Administrerende direktør",
    "rolle_niva": "toppleder",
@@ -661,19 +766,25 @@
     "total_type": null,
     "fast_pluss_variabel": 2525000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 72,
+    "driftsinntekter": 686133000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "dagsavisen-2025-10-15",
    "kilde_url": "https://www.dagsavisen.no/nyheter/statens-aksjeselskaper-disse-topplederne-tjente-mest/10007859",
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "nfd-2023-sjomatradet",
    "sektor": "statlig_selskap",
    "organisasjon": "Norges sjømatråd AS",
-   "orgnr": null,
+   "orgnr": "988597627",
    "eier": "Staten v/Nærings- og fiskeridepartementet",
    "rolle": "Administrerende direktør",
    "rolle_niva": "toppleder",
@@ -690,19 +801,25 @@
     "total_type": null,
     "fast_pluss_variabel": 2400000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 72,
+    "driftsinntekter": 686133000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "dagsavisen-2025-10-15",
    "kilde_url": "https://www.dagsavisen.no/nyheter/statens-aksjeselskaper-disse-topplederne-tjente-mest/10007859",
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "nfd-2024-nysno",
    "sektor": "statlig_selskap",
    "organisasjon": "Nysnø Klimainvesteringer AS",
-   "orgnr": null,
+   "orgnr": "920312039",
    "eier": "Staten v/Nærings- og fiskeridepartementet",
    "rolle": "Administrerende direktør",
    "rolle_niva": "toppleder",
@@ -719,19 +836,25 @@
     "total_type": null,
     "fast_pluss_variabel": 3015000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 21,
+    "driftsinntekter": 155227225,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "dagsavisen-2025-10-15",
    "kilde_url": "https://www.dagsavisen.no/nyheter/statens-aksjeselskaper-disse-topplederne-tjente-mest/10007859",
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "nfd-2023-nysno",
    "sektor": "statlig_selskap",
    "organisasjon": "Nysnø Klimainvesteringer AS",
-   "orgnr": null,
+   "orgnr": "920312039",
    "eier": "Staten v/Nærings- og fiskeridepartementet",
    "rolle": "Administrerende direktør",
    "rolle_niva": "toppleder",
@@ -748,19 +871,25 @@
     "total_type": null,
     "fast_pluss_variabel": 3010000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 21,
+    "driftsinntekter": 155227225,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "dagsavisen-2025-10-15",
    "kilde_url": "https://www.dagsavisen.no/nyheter/statens-aksjeselskaper-disse-topplederne-tjente-mest/10007859",
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "nfd-2024-posten",
    "sektor": "statlig_selskap",
    "organisasjon": "Posten Bring AS",
-   "orgnr": null,
+   "orgnr": "984661185",
    "eier": "Staten v/Nærings- og fiskeridepartementet",
    "rolle": "Konsernsjef",
    "rolle_niva": "toppleder",
@@ -777,19 +906,25 @@
     "total_type": null,
     "fast_pluss_variabel": 2688000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 10103,
+    "driftsinntekter": 25289000000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "dagsavisen-2025-10-15",
    "kilde_url": "https://www.dagsavisen.no/nyheter/statens-aksjeselskaper-disse-topplederne-tjente-mest/10007859",
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "nfd-2023-posten",
    "sektor": "statlig_selskap",
    "organisasjon": "Posten Bring AS",
-   "orgnr": null,
+   "orgnr": "984661185",
    "eier": "Staten v/Nærings- og fiskeridepartementet",
    "rolle": "Konsernsjef",
    "rolle_niva": "toppleder",
@@ -806,19 +941,25 @@
     "total_type": null,
     "fast_pluss_variabel": 6223000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 10103,
+    "driftsinntekter": 25289000000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "dagsavisen-2025-10-15",
    "kilde_url": "https://www.dagsavisen.no/nyheter/statens-aksjeselskaper-disse-topplederne-tjente-mest/10007859",
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "nfd-2024-siva",
    "sektor": "statlig_selskap",
    "organisasjon": "Siva – Selskapet for Industrivekst SF",
-   "orgnr": null,
+   "orgnr": "966703032",
    "eier": "Staten v/Nærings- og fiskeridepartementet",
    "rolle": "Administrerende direktør",
    "rolle_niva": "toppleder",
@@ -835,19 +976,25 @@
     "total_type": null,
     "fast_pluss_variabel": 2043000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 41,
+    "driftsinntekter": 561279000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "dagsavisen-2025-10-15",
    "kilde_url": "https://www.dagsavisen.no/nyheter/statens-aksjeselskaper-disse-topplederne-tjente-mest/10007859",
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "nfd-2023-siva",
    "sektor": "statlig_selskap",
    "organisasjon": "Siva – Selskapet for Industrivekst SF",
-   "orgnr": null,
+   "orgnr": "966703032",
    "eier": "Staten v/Nærings- og fiskeridepartementet",
    "rolle": "Administrerende direktør",
    "rolle_niva": "toppleder",
@@ -864,19 +1011,25 @@
     "total_type": null,
     "fast_pluss_variabel": 1667000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 41,
+    "driftsinntekter": 561279000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "dagsavisen-2025-10-15",
    "kilde_url": "https://www.dagsavisen.no/nyheter/statens-aksjeselskaper-disse-topplederne-tjente-mest/10007859",
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "nfd-2024-spacenorway",
    "sektor": "statlig_selskap",
    "organisasjon": "Space Norway AS",
-   "orgnr": null,
+   "orgnr": "975963233",
    "eier": "Staten v/Nærings- og fiskeridepartementet",
    "rolle": "Administrerende direktør",
    "rolle_niva": "toppleder",
@@ -893,19 +1046,25 @@
     "total_type": null,
     "fast_pluss_variabel": 2262000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 61,
+    "driftsinntekter": 1356584004,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "dagsavisen-2025-10-15",
    "kilde_url": "https://www.dagsavisen.no/nyheter/statens-aksjeselskaper-disse-topplederne-tjente-mest/10007859",
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "nfd-2023-spacenorway",
    "sektor": "statlig_selskap",
    "organisasjon": "Space Norway AS",
-   "orgnr": null,
+   "orgnr": "975963233",
    "eier": "Staten v/Nærings- og fiskeridepartementet",
    "rolle": "Administrerende direktør",
    "rolle_niva": "toppleder",
@@ -922,19 +1081,25 @@
     "total_type": null,
     "fast_pluss_variabel": 1633000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 61,
+    "driftsinntekter": 1356584004,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "dagsavisen-2025-10-15",
    "kilde_url": "https://www.dagsavisen.no/nyheter/statens-aksjeselskaper-disse-topplederne-tjente-mest/10007859",
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "nfd-2024-statkraft",
    "sektor": "statlig_selskap",
    "organisasjon": "Statkraft SF",
-   "orgnr": null,
+   "orgnr": "962986277",
    "eier": "Staten v/Nærings- og fiskeridepartementet",
    "rolle": "Konsernsjef",
    "rolle_niva": "toppleder",
@@ -951,19 +1116,25 @@
     "total_type": null,
     "fast_pluss_variabel": 7560000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": null,
+    "driftsinntekter": 47228000000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "dagsavisen-2025-10-15",
    "kilde_url": "https://www.dagsavisen.no/nyheter/statens-aksjeselskaper-disse-topplederne-tjente-mest/10007859",
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "nfd-2023-statkraft",
    "sektor": "statlig_selskap",
    "organisasjon": "Statkraft SF",
-   "orgnr": null,
+   "orgnr": "962986277",
    "eier": "Staten v/Nærings- og fiskeridepartementet",
    "rolle": "Konsernsjef",
    "rolle_niva": "toppleder",
@@ -980,19 +1151,25 @@
     "total_type": null,
     "fast_pluss_variabel": 7337000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": null,
+    "driftsinntekter": 47228000000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "dagsavisen-2025-10-15",
    "kilde_url": "https://www.dagsavisen.no/nyheter/statens-aksjeselskaper-disse-topplederne-tjente-mest/10007859",
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "nfd-2024-snsk",
    "sektor": "statlig_selskap",
    "organisasjon": "Store Norske Spitsbergen Kulkompani AS",
-   "orgnr": null,
+   "orgnr": "916300395",
    "eier": "Staten v/Nærings- og fiskeridepartementet",
    "rolle": "Administrerende direktør",
    "rolle_niva": "toppleder",
@@ -1009,19 +1186,25 @@
     "total_type": null,
     "fast_pluss_variabel": 2078000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 7,
+    "driftsinntekter": 322052000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "dagsavisen-2025-10-15",
    "kilde_url": "https://www.dagsavisen.no/nyheter/statens-aksjeselskaper-disse-topplederne-tjente-mest/10007859",
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "nfd-2023-snsk",
    "sektor": "statlig_selskap",
    "organisasjon": "Store Norske Spitsbergen Kulkompani AS",
-   "orgnr": null,
+   "orgnr": "916300395",
    "eier": "Staten v/Nærings- og fiskeridepartementet",
    "rolle": "Administrerende direktør",
    "rolle_niva": "toppleder",
@@ -1038,19 +1221,25 @@
     "total_type": null,
     "fast_pluss_variabel": 2202000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 7,
+    "driftsinntekter": 322052000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "dagsavisen-2025-10-15",
    "kilde_url": "https://www.dagsavisen.no/nyheter/statens-aksjeselskaper-disse-topplederne-tjente-mest/10007859",
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "nfd-2024-allstad",
    "sektor": "statlig_selskap",
    "organisasjon": "Allstad AS",
-   "orgnr": null,
+   "orgnr": "934006127",
    "eier": "Staten v/Nærings- og fiskeridepartementet",
    "rolle": "Administrerende direktør",
    "rolle_niva": "toppleder",
@@ -1067,19 +1256,25 @@
     "total_type": null,
     "fast_pluss_variabel": 2475000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 100,
+    "driftsinntekter": 448992000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "dagsavisen-2025-10-15",
    "kilde_url": "https://www.dagsavisen.no/nyheter/statens-aksjeselskaper-disse-topplederne-tjente-mest/10007859",
    "kildetype": "sekundær",
    "kontroll": "sekundærkilde",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "sporveien-2025-ks",
    "sektor": "kommunalt_selskap",
    "organisasjon": "Sporveien AS",
-   "orgnr": null,
+   "orgnr": "915070434",
    "eier": "Oslo kommune",
    "rolle": "Konsernsjef",
    "rolle_niva": "toppleder",
@@ -1096,19 +1291,25 @@
     "total_type": "oppgitt",
     "fast_pluss_variabel": 3250352
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 1072,
+    "driftsinntekter": 5974670000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "sporveien-llr-2025",
    "kilde_url": "https://www.sporveien.no/globalassets/03_vedlegg/lederlonnsrapport-sporveien-2025.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": "Fast_lonn er utbetalt bruttolønn og inkluderer kompensasjon for pensjonsendring 133 292; årslønn ved årsslutt er 3 090 575. Pensjon = innbetaling inkl. AFP. Ingen bonusordninger."
   },
   {
    "id": "ous-2025-ad",
    "sektor": "helseforetak",
    "organisasjon": "Oslo universitetssykehus HF",
-   "orgnr": null,
+   "orgnr": "993467049",
    "eier": "Helse Sør-Øst RHF",
    "rolle": "Administrerende direktør",
    "rolle_niva": "toppleder",
@@ -1125,19 +1326,25 @@
     "total_type": "oppgitt",
     "fast_pluss_variabel": 2625048
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 26474,
+    "driftsinntekter": 35471086000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "ous-lonnsrapport-2025",
    "kilde_url": "https://www.oslo-universitetssykehus.no/495183/contentassets/ee0d4a5350ce4c7b891a83ada70650ce/styresaker/styremoter-2026/26.-mars-2026/styresak-2026-018-04-lonnsrapport-2025-for-ledende-ansatte.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "ous-2025-viseadm",
    "sektor": "helseforetak",
    "organisasjon": "Oslo universitetssykehus HF",
-   "orgnr": null,
+   "orgnr": "993467049",
    "eier": "Helse Sør-Øst RHF",
    "rolle": "Viseadministrerende direktør",
    "rolle_niva": "ledergruppe",
@@ -1154,19 +1361,25 @@
     "total_type": "oppgitt",
     "fast_pluss_variabel": 2399422
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 26474,
+    "driftsinntekter": 35471086000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "ous-lonnsrapport-2025",
    "kilde_url": "https://www.oslo-universitetssykehus.no/495183/contentassets/ee0d4a5350ce4c7b891a83ada70650ce/styresaker/styremoter-2026/26.-mars-2026/styresak-2026-018-04-lonnsrapport-2025-for-ledende-ansatte.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "ous-2025-forskdir",
    "sektor": "helseforetak",
    "organisasjon": "Oslo universitetssykehus HF",
-   "orgnr": null,
+   "orgnr": "993467049",
    "eier": "Helse Sør-Øst RHF",
    "rolle": "Forskningsdirektør",
    "rolle_niva": "ledergruppe",
@@ -1183,19 +1396,25 @@
     "total_type": "oppgitt",
     "fast_pluss_variabel": 2265143
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 26474,
+    "driftsinntekter": 35471086000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "ous-lonnsrapport-2025",
    "kilde_url": "https://www.oslo-universitetssykehus.no/495183/contentassets/ee0d4a5350ce4c7b891a83ada70650ce/styresaker/styremoter-2026/26.-mars-2026/styresak-2026-018-04-lonnsrapport-2025-for-ledende-ansatte.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "ous-2025-lieng",
    "sektor": "helseforetak",
    "organisasjon": "Oslo universitetssykehus HF",
-   "orgnr": null,
+   "orgnr": "993467049",
    "eier": "Helse Sør-Øst RHF",
    "rolle": "Klinikkleder / forskningsdirektør fra 1.11.2025",
    "rolle_niva": "ledergruppe",
@@ -1212,19 +1431,25 @@
     "total_type": "oppgitt",
     "fast_pluss_variabel": 2373738
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 26474,
+    "driftsinntekter": 35471086000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "ous-lonnsrapport-2025",
    "kilde_url": "https://www.oslo-universitetssykehus.no/495183/contentassets/ee0d4a5350ce4c7b891a83ada70650ce/styresaker/styremoter-2026/26.-mars-2026/styresak-2026-018-04-lonnsrapport-2025-for-ledende-ansatte.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "ous-2025-virksomhetsstyring",
    "sektor": "helseforetak",
    "organisasjon": "Oslo universitetssykehus HF",
-   "orgnr": null,
+   "orgnr": "993467049",
    "eier": "Helse Sør-Øst RHF",
    "rolle": "Direktør stab virksomhetsstyring",
    "rolle_niva": "ledergruppe",
@@ -1241,19 +1466,25 @@
     "total_type": "oppgitt",
     "fast_pluss_variabel": 2153462
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 26474,
+    "driftsinntekter": 35471086000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "ous-lonnsrapport-2025",
    "kilde_url": "https://www.oslo-universitetssykehus.no/495183/contentassets/ee0d4a5350ce4c7b891a83ada70650ce/styresaker/styremoter-2026/26.-mars-2026/styresak-2026-018-04-lonnsrapport-2025-for-ledende-ansatte.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "ous-2025-utvikling",
    "sektor": "helseforetak",
    "organisasjon": "Oslo universitetssykehus HF",
-   "orgnr": null,
+   "orgnr": "993467049",
    "eier": "Helse Sør-Øst RHF",
    "rolle": "Direktør stab utvikling",
    "rolle_niva": "ledergruppe",
@@ -1270,19 +1501,25 @@
     "total_type": "oppgitt",
     "fast_pluss_variabel": 2083861
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 26474,
+    "driftsinntekter": 35471086000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "ous-lonnsrapport-2025",
    "kilde_url": "https://www.oslo-universitetssykehus.no/495183/contentassets/ee0d4a5350ce4c7b891a83ada70650ce/styresaker/styremoter-2026/26.-mars-2026/styresak-2026-018-04-lonnsrapport-2025-for-ledende-ansatte.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "ous-2025-tonseth",
    "sektor": "helseforetak",
    "organisasjon": "Oslo universitetssykehus HF",
-   "orgnr": null,
+   "orgnr": "993467049",
    "eier": "Helse Sør-Øst RHF",
    "rolle": "Klinikkleder",
    "rolle_niva": "ledergruppe",
@@ -1299,19 +1536,25 @@
     "total_type": "oppgitt",
     "fast_pluss_variabel": 3158994
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 26474,
+    "driftsinntekter": 35471086000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "ous-lonnsrapport-2025",
    "kilde_url": "https://www.oslo-universitetssykehus.no/495183/contentassets/ee0d4a5350ce4c7b891a83ada70650ce/styresaker/styremoter-2026/26.-mars-2026/styresak-2026-018-04-lonnsrapport-2025-for-ledende-ansatte.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": "Variabel lønn kan omfatte klinisk merarbeid; ikke spesifisert i uttrekket."
   },
   {
    "id": "ous-2025-bjorstad",
    "sektor": "helseforetak",
    "organisasjon": "Oslo universitetssykehus HF",
-   "orgnr": null,
+   "orgnr": "993467049",
    "eier": "Helse Sør-Øst RHF",
    "rolle": "Klinikkleder",
    "rolle_niva": "ledergruppe",
@@ -1328,19 +1571,25 @@
     "total_type": "oppgitt",
     "fast_pluss_variabel": 2253563
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 26474,
+    "driftsinntekter": 35471086000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "ous-lonnsrapport-2025",
    "kilde_url": "https://www.oslo-universitetssykehus.no/495183/contentassets/ee0d4a5350ce4c7b891a83ada70650ce/styresaker/styremoter-2026/26.-mars-2026/styresak-2026-018-04-lonnsrapport-2025-for-ledende-ansatte.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "ous-2025-duetonnessen",
    "sektor": "helseforetak",
    "organisasjon": "Oslo universitetssykehus HF",
-   "orgnr": null,
+   "orgnr": "993467049",
    "eier": "Helse Sør-Øst RHF",
    "rolle": "Klinikkleder",
    "rolle_niva": "ledergruppe",
@@ -1357,19 +1606,25 @@
     "total_type": "oppgitt",
     "fast_pluss_variabel": 2287389
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 26474,
+    "driftsinntekter": 35471086000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "ous-lonnsrapport-2025",
    "kilde_url": "https://www.oslo-universitetssykehus.no/495183/contentassets/ee0d4a5350ce4c7b891a83ada70650ce/styresaker/styremoter-2026/26.-mars-2026/styresak-2026-018-04-lonnsrapport-2025-for-ledende-ansatte.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "ous-2025-ssmeland",
    "sektor": "helseforetak",
    "organisasjon": "Oslo universitetssykehus HF",
-   "orgnr": null,
+   "orgnr": "993467049",
    "eier": "Helse Sør-Øst RHF",
    "rolle": "Klinikkleder",
    "rolle_niva": "ledergruppe",
@@ -1386,19 +1641,25 @@
     "total_type": "oppgitt",
     "fast_pluss_variabel": 2340970
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 26474,
+    "driftsinntekter": 35471086000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "ous-lonnsrapport-2025",
    "kilde_url": "https://www.oslo-universitetssykehus.no/495183/contentassets/ee0d4a5350ce4c7b891a83ada70650ce/styresaker/styremoter-2026/26.-mars-2026/styresak-2026-018-04-lonnsrapport-2025-for-ledende-ansatte.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "ous-2025-skraastad",
    "sektor": "helseforetak",
    "organisasjon": "Oslo universitetssykehus HF",
-   "orgnr": null,
+   "orgnr": "993467049",
    "eier": "Helse Sør-Øst RHF",
    "rolle": "Klinikkleder",
    "rolle_niva": "ledergruppe",
@@ -1415,19 +1676,25 @@
     "total_type": "oppgitt",
     "fast_pluss_variabel": 2671556
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 26474,
+    "driftsinntekter": 35471086000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "ous-lonnsrapport-2025",
    "kilde_url": "https://www.oslo-universitetssykehus.no/495183/contentassets/ee0d4a5350ce4c7b891a83ada70650ce/styresaker/styremoter-2026/26.-mars-2026/styresak-2026-018-04-lonnsrapport-2025-for-ledende-ansatte.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "ous-2025-teigstad",
    "sektor": "helseforetak",
    "organisasjon": "Oslo universitetssykehus HF",
-   "orgnr": null,
+   "orgnr": "993467049",
    "eier": "Helse Sør-Øst RHF",
    "rolle": "Direktør OSS",
    "rolle_niva": "ledergruppe",
@@ -1444,19 +1711,25 @@
     "total_type": "oppgitt",
     "fast_pluss_variabel": 2187122
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 26474,
+    "driftsinntekter": 35471086000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "ous-lonnsrapport-2025",
    "kilde_url": "https://www.oslo-universitetssykehus.no/495183/contentassets/ee0d4a5350ce4c7b891a83ada70650ce/styresaker/styremoter-2026/26.-mars-2026/styresak-2026-018-04-lonnsrapport-2025-for-ledende-ansatte.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "ous-2025-bendz",
    "sektor": "helseforetak",
    "organisasjon": "Oslo universitetssykehus HF",
-   "orgnr": null,
+   "orgnr": "993467049",
    "eier": "Helse Sør-Øst RHF",
    "rolle": "Klinikkleder",
    "rolle_niva": "ledergruppe",
@@ -1473,19 +1746,25 @@
     "total_type": "oppgitt",
     "fast_pluss_variabel": 2674222
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 26474,
+    "driftsinntekter": 35471086000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "ous-lonnsrapport-2025",
    "kilde_url": "https://www.oslo-universitetssykehus.no/495183/contentassets/ee0d4a5350ce4c7b891a83ada70650ce/styresaker/styremoter-2026/26.-mars-2026/styresak-2026-018-04-lonnsrapport-2025-for-ledende-ansatte.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "ous-2025-matussek",
    "sektor": "helseforetak",
    "organisasjon": "Oslo universitetssykehus HF",
-   "orgnr": null,
+   "orgnr": "993467049",
    "eier": "Helse Sør-Øst RHF",
    "rolle": "Klinikkleder",
    "rolle_niva": "ledergruppe",
@@ -1502,19 +1781,25 @@
     "total_type": "oppgitt",
     "fast_pluss_variabel": 2251902
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 26474,
+    "driftsinntekter": 35471086000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "ous-lonnsrapport-2025",
    "kilde_url": "https://www.oslo-universitetssykehus.no/495183/contentassets/ee0d4a5350ce4c7b891a83ada70650ce/styresaker/styremoter-2026/26.-mars-2026/styresak-2026-018-04-lonnsrapport-2025-for-ledende-ansatte.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "ous-2025-hogetveit",
    "sektor": "helseforetak",
    "organisasjon": "Oslo universitetssykehus HF",
-   "orgnr": null,
+   "orgnr": "993467049",
    "eier": "Helse Sør-Øst RHF",
    "rolle": "Klinikkleder",
    "rolle_niva": "ledergruppe",
@@ -1531,19 +1816,25 @@
     "total_type": "oppgitt",
     "fast_pluss_variabel": 2112875
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 26474,
+    "driftsinntekter": 35471086000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "ous-lonnsrapport-2025",
    "kilde_url": "https://www.oslo-universitetssykehus.no/495183/contentassets/ee0d4a5350ce4c7b891a83ada70650ce/styresaker/styremoter-2026/26.-mars-2026/styresak-2026-018-04-lonnsrapport-2025-for-ledende-ansatte.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "ous-2025-ruud",
    "sektor": "helseforetak",
    "organisasjon": "Oslo universitetssykehus HF",
-   "orgnr": null,
+   "orgnr": "993467049",
    "eier": "Helse Sør-Øst RHF",
    "rolle": "Klinikkleder",
    "rolle_niva": "ledergruppe",
@@ -1560,19 +1851,25 @@
     "total_type": "oppgitt",
     "fast_pluss_variabel": 2043116
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 26474,
+    "driftsinntekter": 35471086000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "ous-lonnsrapport-2025",
    "kilde_url": "https://www.oslo-universitetssykehus.no/495183/contentassets/ee0d4a5350ce4c7b891a83ada70650ce/styresaker/styremoter-2026/26.-mars-2026/styresak-2026-018-04-lonnsrapport-2025-for-ledende-ansatte.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "ous-2025-ringen",
    "sektor": "helseforetak",
    "organisasjon": "Oslo universitetssykehus HF",
-   "orgnr": null,
+   "orgnr": "993467049",
    "eier": "Helse Sør-Øst RHF",
    "rolle": "Klinikkleder",
    "rolle_niva": "ledergruppe",
@@ -1589,19 +1886,25 @@
     "total_type": "oppgitt",
     "fast_pluss_variabel": 2329478
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 26474,
+    "driftsinntekter": 35471086000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "ous-lonnsrapport-2025",
    "kilde_url": "https://www.oslo-universitetssykehus.no/495183/contentassets/ee0d4a5350ce4c7b891a83ada70650ce/styresaker/styremoter-2026/26.-mars-2026/styresak-2026-018-04-lonnsrapport-2025-for-ledende-ansatte.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "ous-2025-medhus",
    "sektor": "helseforetak",
    "organisasjon": "Oslo universitetssykehus HF",
-   "orgnr": null,
+   "orgnr": "993467049",
    "eier": "Helse Sør-Øst RHF",
    "rolle": "Klinikkleder",
    "rolle_niva": "ledergruppe",
@@ -1618,19 +1921,25 @@
     "total_type": "oppgitt",
     "fast_pluss_variabel": 2399422
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 26474,
+    "driftsinntekter": 35471086000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "ous-lonnsrapport-2025",
    "kilde_url": "https://www.oslo-universitetssykehus.no/495183/contentassets/ee0d4a5350ce4c7b891a83ada70650ce/styresaker/styremoter-2026/26.-mars-2026/styresak-2026-018-04-lonnsrapport-2025-for-ledende-ansatte.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "ous-2025-figved",
    "sektor": "helseforetak",
    "organisasjon": "Oslo universitetssykehus HF",
-   "orgnr": null,
+   "orgnr": "993467049",
    "eier": "Helse Sør-Øst RHF",
    "rolle": "Klinikkleder",
    "rolle_niva": "ledergruppe",
@@ -1647,19 +1956,25 @@
     "total_type": "oppgitt",
     "fast_pluss_variabel": 2098309
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 26474,
+    "driftsinntekter": 35471086000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "ous-lonnsrapport-2025",
    "kilde_url": "https://www.oslo-universitetssykehus.no/495183/contentassets/ee0d4a5350ce4c7b891a83ada70650ce/styresaker/styremoter-2026/26.-mars-2026/styresak-2026-018-04-lonnsrapport-2025-for-ledende-ansatte.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "ous-2025-olsen",
    "sektor": "helseforetak",
    "organisasjon": "Oslo universitetssykehus HF",
-   "orgnr": null,
+   "orgnr": "993467049",
    "eier": "Helse Sør-Øst RHF",
    "rolle": "Klinikkleder",
    "rolle_niva": "ledergruppe",
@@ -1676,19 +1991,25 @@
     "total_type": "oppgitt",
     "fast_pluss_variabel": 2060777
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 26474,
+    "driftsinntekter": 35471086000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "ous-lonnsrapport-2025",
    "kilde_url": "https://www.oslo-universitetssykehus.no/495183/contentassets/ee0d4a5350ce4c7b891a83ada70650ce/styresaker/styremoter-2026/26.-mars-2026/styresak-2026-018-04-lonnsrapport-2025-for-ledende-ansatte.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "ous-2025-nyberg",
    "sektor": "helseforetak",
    "organisasjon": "Oslo universitetssykehus HF",
-   "orgnr": null,
+   "orgnr": "993467049",
    "eier": "Helse Sør-Øst RHF",
    "rolle": "Klinikkleder",
    "rolle_niva": "ledergruppe",
@@ -1705,19 +2026,25 @@
     "total_type": "oppgitt",
     "fast_pluss_variabel": 1852371
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 26474,
+    "driftsinntekter": 35471086000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "ous-lonnsrapport-2025",
    "kilde_url": "https://www.oslo-universitetssykehus.no/495183/contentassets/ee0d4a5350ce4c7b891a83ada70650ce/styresaker/styremoter-2026/26.-mars-2026/styresak-2026-018-04-lonnsrapport-2025-for-ledende-ansatte.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "ous-2025-ugreninov",
    "sektor": "helseforetak",
    "organisasjon": "Oslo universitetssykehus HF",
-   "orgnr": null,
+   "orgnr": "993467049",
    "eier": "Helse Sør-Øst RHF",
    "rolle": "Klinikkleder",
    "rolle_niva": "ledergruppe",
@@ -1734,19 +2061,25 @@
     "total_type": "oppgitt",
     "fast_pluss_variabel": 2286929
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 26474,
+    "driftsinntekter": 35471086000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "ous-lonnsrapport-2025",
    "kilde_url": "https://www.oslo-universitetssykehus.no/495183/contentassets/ee0d4a5350ce4c7b891a83ada70650ce/styresaker/styremoter-2026/26.-mars-2026/styresak-2026-018-04-lonnsrapport-2025-for-ledende-ansatte.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "sshf-2024-ad",
    "sektor": "helseforetak",
    "organisasjon": "Sørlandet sykehus HF",
-   "orgnr": null,
+   "orgnr": "983975240",
    "eier": "Helse Sør-Øst RHF",
    "rolle": "Administrerende direktør",
    "rolle_niva": "toppleder",
@@ -1763,19 +2096,26 @@
     "total_type": "oppgitt",
     "fast_pluss_variabel": 2266557
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 8941,
+    "driftsinntekter": 10757716000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "sshf-llr-2024",
    "kilde_url": "https://www.sshf.no/4a828f/contentassets/76d79c5b87f449de8c239e3f0bf12588/015-2025-vedl-1-lederlonnsrapport-2024.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "ikke_lest",
+    "feil": "HTTP 404"
+   },
    "merknad": null
   },
   {
    "id": "sthf-2024-ad",
    "sektor": "helseforetak",
    "organisasjon": "Sykehuset Telemark HF",
-   "orgnr": null,
+   "orgnr": "983975267",
    "eier": "Helse Sør-Øst RHF",
    "rolle": "Administrerende direktør",
    "rolle_niva": "toppleder",
@@ -1792,19 +2132,25 @@
     "total_type": "oppgitt",
     "fast_pluss_variabel": 2190054
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 4767,
+    "driftsinntekter": 6212063000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "sthf-ggr-2024",
    "kilde_url": "https://www.sthf.no/4968fc/siteassets/dokumenter-felles/rapporter-og-planverk/godtgjorelsesrapport-2024--sykehuset-telemark-hf.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": null
   },
   {
    "id": "hmn-2024-ad-frich",
    "sektor": "helseforetak",
    "organisasjon": "Helse Midt-Norge RHF",
-   "orgnr": null,
+   "orgnr": "983658776",
    "eier": "Staten v/Helse- og omsorgsdepartementet",
    "rolle": "Administrerende direktør",
    "rolle_niva": "toppleder",
@@ -1821,19 +2167,25 @@
     "total_type": "oppgitt",
     "fast_pluss_variabel": 797000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 100,
+    "driftsinntekter": 33806909789,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "hmn-ggr-2024",
    "kilde_url": "https://www.helse-midt.no/4a8852/siteassets/documents/2025/lederlonnserklaring-godtgjorelsesrapport---2024.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "funnet_i_kilde"
+   },
    "merknad": "Kilde i 1000 kr."
   },
   {
    "id": "hmn-2024-ad-slordahl",
    "sektor": "helseforetak",
    "organisasjon": "Helse Midt-Norge RHF",
-   "orgnr": null,
+   "orgnr": "983658776",
    "eier": "Staten v/Helse- og omsorgsdepartementet",
    "rolle": "Administrerende direktør",
    "rolle_niva": "toppleder",
@@ -1850,19 +2202,28 @@
     "total_type": "oppgitt",
     "fast_pluss_variabel": 1372000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 100,
+    "driftsinntekter": 33806909789,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "hmn-ggr-2024",
    "kilde_url": "https://www.helse-midt.no/4a8852/siteassets/documents/2025/lederlonnserklaring-godtgjorelsesrapport---2024.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "avvik",
+    "mangler": [
+     "andre_ytelser"
+    ]
+   },
    "merknad": "Kilde i 1000 kr."
   },
   {
    "id": "hmn-2024-konst-ad",
    "sektor": "helseforetak",
    "organisasjon": "Helse Midt-Norge RHF",
-   "orgnr": null,
+   "orgnr": "983658776",
    "eier": "Staten v/Helse- og omsorgsdepartementet",
    "rolle": "Fagdirektør og konstituert adm. direktør 1.8–15.9.2024",
    "rolle_niva": "ledergruppe",
@@ -1879,19 +2240,28 @@
     "total_type": "oppgitt",
     "fast_pluss_variabel": 1523000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 100,
+    "driftsinntekter": 33806909789,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "hmn-ggr-2024",
    "kilde_url": "https://www.helse-midt.no/4a8852/siteassets/documents/2025/lederlonnserklaring-godtgjorelsesrapport---2024.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "avvik",
+    "mangler": [
+     "andre_ytelser"
+    ]
+   },
    "merknad": "Kilde i 1000 kr."
   },
   {
    "id": "hmn-2024-okonomi",
    "sektor": "helseforetak",
    "organisasjon": "Helse Midt-Norge RHF",
-   "orgnr": null,
+   "orgnr": "983658776",
    "eier": "Staten v/Helse- og omsorgsdepartementet",
    "rolle": "Økonomidirektør",
    "rolle_niva": "ledergruppe",
@@ -1908,19 +2278,28 @@
     "total_type": "oppgitt",
     "fast_pluss_variabel": 1696000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 100,
+    "driftsinntekter": 33806909789,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "hmn-ggr-2024",
    "kilde_url": "https://www.helse-midt.no/4a8852/siteassets/documents/2025/lederlonnserklaring-godtgjorelsesrapport---2024.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "avvik",
+    "mangler": [
+     "andre_ytelser"
+    ]
+   },
    "merknad": "Kilde i 1000 kr."
   },
   {
    "id": "hmn-2024-org",
    "sektor": "helseforetak",
    "organisasjon": "Helse Midt-Norge RHF",
-   "orgnr": null,
+   "orgnr": "983658776",
    "eier": "Staten v/Helse- og omsorgsdepartementet",
    "rolle": "Direktør for organisasjon",
    "rolle_niva": "ledergruppe",
@@ -1937,19 +2316,28 @@
     "total_type": "oppgitt",
     "fast_pluss_variabel": 1658000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 100,
+    "driftsinntekter": 33806909789,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "hmn-ggr-2024",
    "kilde_url": "https://www.helse-midt.no/4a8852/siteassets/documents/2025/lederlonnserklaring-godtgjorelsesrapport---2024.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "avvik",
+    "mangler": [
+     "andre_ytelser"
+    ]
+   },
    "merknad": "Kilde i 1000 kr."
   },
   {
    "id": "hmn-2024-komm",
    "sektor": "helseforetak",
    "organisasjon": "Helse Midt-Norge RHF",
-   "orgnr": null,
+   "orgnr": "983658776",
    "eier": "Staten v/Helse- og omsorgsdepartementet",
    "rolle": "Kommunikasjonsdirektør",
    "rolle_niva": "ledergruppe",
@@ -1966,19 +2354,28 @@
     "total_type": "oppgitt",
     "fast_pluss_variabel": 1536000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 100,
+    "driftsinntekter": 33806909789,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "hmn-ggr-2024",
    "kilde_url": "https://www.helse-midt.no/4a8852/siteassets/documents/2025/lederlonnserklaring-godtgjorelsesrapport---2024.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "avvik",
+    "mangler": [
+     "andre_ytelser"
+    ]
+   },
    "merknad": "Kilde i 1000 kr."
   },
   {
    "id": "hmn-2024-eier",
    "sektor": "helseforetak",
    "organisasjon": "Helse Midt-Norge RHF",
-   "orgnr": null,
+   "orgnr": "983658776",
    "eier": "Staten v/Helse- og omsorgsdepartementet",
    "rolle": "Direktør for eierstyring",
    "rolle_niva": "ledergruppe",
@@ -1995,19 +2392,28 @@
     "total_type": "oppgitt",
     "fast_pluss_variabel": 1434000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 100,
+    "driftsinntekter": 33806909789,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "hmn-ggr-2024",
    "kilde_url": "https://www.helse-midt.no/4a8852/siteassets/documents/2025/lederlonnserklaring-godtgjorelsesrapport---2024.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "avvik",
+    "mangler": [
+     "andre_ytelser"
+    ]
+   },
    "merknad": "Kilde i 1000 kr."
   },
   {
    "id": "hn-2023-ad",
    "sektor": "helseforetak",
    "organisasjon": "Helse Nord RHF",
-   "orgnr": null,
+   "orgnr": "883658752",
    "eier": "Staten v/Helse- og omsorgsdepartementet",
    "rolle": "Administrerende direktør",
    "rolle_niva": "toppleder",
@@ -2024,12 +2430,19 @@
     "total_type": null,
     "fast_pluss_variabel": 2300000
    },
-   "org_storrelse": null,
+   "org_storrelse": {
+    "antall_ansatte": 150,
+    "driftsinntekter": 27442339000,
+    "regnskapsaar": "2025"
+   },
    "kilde_id": "hn-styresak-130-2024",
    "kilde_url": "https://helse-nord.no/4aa62d/siteassets/dokumenter-og-blokker/styret/styremoter/styremoter-2024/20241030/styresak-1302024-lonnsjustering-2024---adm.-direktor.pdf",
    "kildetype": "primær",
    "kontroll": "primærkilde lest",
-   "verifisering": null,
+   "verifisering": {
+    "status": "ikke_lest",
+    "feil": "HTTP 404"
+   },
    "merknad": "Kun årslønn; pensjon og andre ytelser ikke oppgitt i kilden."
   }
  ],
