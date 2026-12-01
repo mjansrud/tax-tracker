@@ -113,6 +113,12 @@ svg .grid{stroke:var(--line)}svg .p50{stroke:var(--sky);stroke-width:3;fill:none
 .chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));gap:4px 20px;align-items:start}
 
+/* Lederlønn */
+.scroll{overflow-x:auto}
+.ll{min-width:560px;font-size:15px}.ll th{text-align:left;font-size:13px;color:var(--mut);font-weight:600;padding:8px 4px;border-bottom:1px solid var(--line)}
+.ll th.num{text-align:right}
+.more{margin-top:12px;min-height:44px;padding:8px 18px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+
 /* Prosjekt */
 .ptable{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}
 .ptable td{padding:7px 4px;border-bottom:1px solid var(--line);vertical-align:top}

@@ -185,6 +185,7 @@ function panelNode(n: RNode) {
     ${direct.length ? `<h3>Signaler</h3>${direct.map((s) => sigCard(s)).join('')}` : ''}
     ${below.length ? `<h3>Signaler lenger ned (${below.length})</h3><ul class="lst">${below.slice(0, 6).map((s) => `<li><button data-go="${esc(s.noder[0])}">${esc(s.tittel)}</button><span>${esc(SIGTYPE[s.type] ?? '')}</span></li>`).join('')}${below.length > 6 ? `<li><a href="#signaler" style="padding:9px 0">Se alle ${below.length} signaler</a></li>` : ''}</ul>` : ''}
     ${rel.length ? `<h3>Prosjekter med penger herfra</h3><ul class="lst">${rel.map((r) => `<li><button data-go="${esc(r.til)}">${esc(byId.get(r.til)!.navn)}</button><span>flerårig</span></li>`).join('')}</ul><p class="sub">${esc(rel[0].tekst)}</p>` : ''}
+    ${(G.ledere?.[n.id] ?? []).length ? `<h3>Lederlønn</h3><ul class="lst">${G.ledere[n.id].map((i) => G.lederlonn[i]).sort((a, b) => (b.total ?? 0) - (a.total ?? 0)).map((l) => `<li><span style="flex:1;color:inherit;white-space:normal">${esc(l.rolle)}, ${esc(l.navn)} (${l.aar})</span><span>${l.total ? `<a href="${esc(l.kilde)}" rel="noopener">${fmtKr(l.total)}</a>` : '–'}</span></li>`).join('')}</ul>` : ''}
     ${list('Pengene går til', outF.get(n.id) ?? [], 'til')}
     ${list('Pengene kommer fra', inF.get(n.id) ?? [], 'fra', 5)}
     ${kilde ? `<p class="src">Kilde: <a href="${esc(kilde.url)}" rel="noopener">${esc(kilde.tittel)}</a></p>` : ''}`;
@@ -307,13 +308,15 @@ function setupSearch() {
 // ---------- Signaloversikt ----------
 function setupSignals() {
   const types = ['alle', ...new Set(G.signaler.filter((s) => s.styrke !== 'ukjent').map((s) => s.type))];
-  let f = 'alle';
+  let f = 'alle', all = false;
   const draw = () => {
     $('chips').innerHTML = types.map((t) => `<button data-t="${t}" aria-pressed="${t === f}">${t === 'alle' ? 'Alle' : SIGTYPE[t]}</button>`).join('');
     const order = { hoy: 0, middels: 1, lav: 2, ukjent: 3 };
     $('cards').innerHTML = G.signaler.filter((s) => s.styrke !== 'ukjent' && (f === 'alle' || s.type === f))
-      .sort((a, b) => order[a.styrke] - order[b.styrke]).map((s) => sigCard(s, true)).join('');
+      .sort((a, b) => order[a.styrke] - order[b.styrke]).slice(0, all ? 999 : 9).map((s) => sigCard(s, true)).join('')
+      + (!all && G.signaler.filter((s) => s.styrke !== 'ukjent' && (f === 'alle' || s.type === f)).length > 9 ? '<button class="more" id="sigmore">Vis alle signaler</button>' : '');
   };
+  $('cards').addEventListener('click', (e) => { if ((e.target as Element).id === 'sigmore') { all = true; draw(); } });
   $('chips').addEventListener('click', (e) => { const b = (e.target as Element).closest('button'); if (b) { f = b.dataset.t!; draw(); } });
   draw();
 }
@@ -330,6 +333,25 @@ function hundred() {
   };
   $('hundred').innerHTML = `<p class="cap">Av hver hundrelapp staten bruker i ${G.meta.aar}, går</p><div class="hbar">${top.map((f, i) => seg(f.til, label(byId.get(f.til)!), f.belop, i)).join('')}${seg(null, 'Alt annet', rest, 6)}</div>
     <p class="hnote">Uten innskudd i oljefondet og utlån i statsbankene, som er sparing og lån, ikke forbruk. Klikk på en del for å se hva pengene går til.</p>`;
+}
+
+// ---------- Lederlønn ----------
+function setupLeaders() {
+  const rows = (G.lederlonn ?? []).filter((l) => l.total).sort((a, b) => b.total! - a.total!);
+  if (!rows.length) { $('lederlonn').hidden = true; return; }
+  let all = false;
+  const nodeFor = new Map<number, string>();
+  for (const [id, ix] of Object.entries(G.ledere ?? {})) ix.forEach((i) => nodeFor.set(i, id));
+  const draw = () => {
+    const show = all ? rows : rows.slice(0, 12);
+    $('lltab').innerHTML = `<thead><tr><th>Virksomhet</th><th>Leder</th><th class="num">Ansatte</th><th class="num">Samlet godtgjørelse</th></tr></thead><tbody>${show.map((l) => {
+      const i = G.lederlonn.indexOf(l), nid = nodeFor.get(i);
+      return `<tr><td>${nid ? `<a href="#n-${esc(nid)}">${esc(l.org)}</a>` : esc(l.org)}</td><td>${esc(l.rolle)}<div class="sure">${esc(l.navn)}, ${l.aar}${l.helaar === false ? ', ikke helt år' : ''}</div></td><td class="num">${l.ansatte ? l.ansatte.toLocaleString('nb-NO') : '–'}</td><td class="num"><a href="${esc(l.kilde)}" rel="noopener">${kr(l.total!)}</a>${l.totalType && l.totalType !== 'oppgitt' ? `<div class="sure">${esc(l.totalType)}</div>` : ''}</td></tr>`;
+    }).join('')}</tbody>`;
+    const b = $('llmore'); b.hidden = rows.length <= 12; b.textContent = all ? 'Vis færre' : `Vis alle ${rows.length}`;
+  };
+  $('llmore').addEventListener('click', () => { all = !all; draw(); });
+  draw();
 }
 
 // ---------- Oppstart ----------
@@ -355,6 +377,7 @@ async function main() {
   setupSearch();
   setupSignals();
   hundred();
+  setupLeaders();
   const used = new Set<string>([...G.flyt.map((f) => f.kilde), ...Object.values(G.noder).map((n) => n.kilde ?? '')]);
   $('sources').innerHTML = Object.entries(G.kilder).filter(([k]) => used.has(k)).map(([, k]) => `<li><a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a></li>`).join('')
     + [...new Map(G.signaler.flatMap((s) => s.kilder).map((k) => [k.url, k])).values()].map((k) => `<li><a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a></li>`).join('');

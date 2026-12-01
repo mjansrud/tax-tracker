@@ -57,4 +57,10 @@ export interface Graph {
   relasjoner: Relasjon[];
   signaler: Signal[];
   prosjekter: Record<string, any>;
+  lederlonn: Leder[];
+  /** node-id → indekser i lederlonn */
+  ledere: Record<string, number[]>;
 }
+
+export interface Leder { org: string; orgnr?: string; sektor?: string; rolle: string; navn: string; aar: number; helaar?: boolean;
+  total: number | null; totalType?: string; fast: number | null; ansatte: number | null; kilde: string; kontroll?: string }

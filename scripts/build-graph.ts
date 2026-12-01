@@ -178,6 +178,29 @@ for (const f of listJson('data/prosjekter').filter((f) => !/(index|register)\.js
   });
 }
 
+// 7b. Lederlønn (data/lederlonn/lederlonn.json, se docs/lederlonn.md). Kobles til noder med samme navn.
+const lederlonn: any[] = [];
+const ledere: Record<string, number[]> = {};
+{
+  const f = 'data/lederlonn/lederlonn.json';
+  if (existsSync(join(ROOT, f))) {
+    const norm = (s: string) => slug(s.replace(/\b(AS|SF|HF|RHF|ASA)\b/g, (m) => m));
+    const navnTilNode = new Map<string, string>();
+    const pri = { mottaker: 0, kapittel: 1, post: 2 } as Record<string, number>;
+    for (const n of Object.values(noder).filter((n) => n.type in pri).sort((a, b) => pri[a.type] - pri[b.type])) {
+      for (const s of [n.navn, n.kort]) if (s && !navnTilNode.has(norm(s))) navnTilNode.set(norm(s), n.id);
+    }
+    for (const r of readJson<any>(f).registreringer ?? []) {
+      if (!r.kilde_url) continue; // aldri tall uten kilde
+      const i = lederlonn.push({ org: r.organisasjon, orgnr: r.orgnr, sektor: r.sektor, rolle: r.rolle, navn: r.navn, aar: r.aar, helaar: r.helaar,
+        total: r.belop_kr?.total_godtgjorelse ?? null, totalType: r.belop_kr?.total_type, fast: r.belop_kr?.fast_lonn ?? null,
+        ansatte: r.org_storrelse?.antall_ansatte ?? null, kilde: r.kilde_url, kontroll: r.verifisering?.status ?? r.kontroll }) - 1;
+      const node = navnTilNode.get(norm(r.organisasjon));
+      if (node) (ledere[node] ??= []).push(i);
+    }
+  }
+}
+
 // 8. Kontroller
 for (const s of signaler) {
   for (const n of s.noder) if (!noder[n]) feil.push(`Signal ${s.id} peker på ukjent node ${n}`);
@@ -203,7 +226,7 @@ if (feil.length) {
 
 const graph: Graph = {
   meta: { aar: AAR, generert: new Date().toISOString(), budsjett: 'Saldert budsjett 2026', total: ut, forbruk, versjon: '0.2' },
-  kilder, noder, flyt, relasjoner, signaler, prosjekter,
+  kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere,
 };
 mkdirSync(join(ROOT, 'public/data'), { recursive: true });
 writeFileSync(join(ROOT, 'public/data/graph.json'), JSON.stringify(graph));
