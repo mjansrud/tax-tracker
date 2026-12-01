@@ -2,7 +2,7 @@
 // Stopper med feil hvis summene ikke stemmer med Norads publiserte totaltall. Se docs/bistand.md.
 import { writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { ROOT, readJson, slug } from './lib.ts';
+import { ROOT, readJson } from './lib.ts';
 
 const DIR = 'data/seed/bistand';
 const meta = readJson<any>(`${DIR}/meta.json`);
@@ -146,6 +146,24 @@ for (const x of iati) for (const id of String(x.norskId).split(',')) {
   if (m) (iatiPerAvtale[m[1].replace(/-\d+$/, '')] ??= []).push(x);
 }
 
+// ---------- Norfund: hvilke selskaper og fond statens kapital er investert i ----------
+const nfFil = `${DIR}/norfund.json`;
+const norfund = existsSync(join(ROOT, nfFil)) ? (() => {
+  const d = readJson<any>(nfFil);
+  const per = new Map<string, any>();
+  for (const x of d.investeringer.filter((x: any) => x.status === 'Active' && x.nok > 0)) {
+    const e = per.get(x.navn) ?? { navn: x.navn, sektor: x.sektor, under: x.under, mandat: x.mandat, land: x.land, nok: 0, forste: x.dato };
+    e.nok += x.nok; if (x.dato && (!e.forste || x.dato < e.forste)) e.forste = x.dato; per.set(x.navn, e);
+  }
+  const aktive = [...per.values()].sort((a, b) => b.nok - a.nok);
+  const nye = d.investeringer.filter((x: any) => x.dato?.startsWith(String(AAR)) && x.nok > 0).sort((a: any, b: any) => b.nok - a.nok)
+    .map((x: any) => ({ navn: x.navn, sektor: x.sektor, under: x.under, mandat: x.mandat, instrument: x.instrument, dato: x.dato, nok: x.nok, land: x.land, beskr: d.beskrivelse[x.navn] }));
+  const SEK: Record<string, string> = { 'Renewable Energy': 'Fornybar energi', 'Financial Inclusion': 'Finansiell inkludering', 'Scalable enterprises': 'Skalerbare bedrifter', 'Scalable Enterprises': 'Skalerbare bedrifter', 'Green Infrastructure': 'Grønn infrastruktur', 'Green infrastructure': 'Grønn infrastruktur' };
+  const MAN: Record<string, string> = { DIM: 'Utviklingsmandatet', CIM: 'Klimainvesteringsfondet', '@Norfund Ukraine Fund': 'Ukraina-fondet', 'Frontier Facility': 'Frontier Facility' };
+  for (const x of [...aktive, ...nye]) { x.sektor = SEK[x.sektor] ?? x.sektor; x.mandat = MAN[x.mandat] ?? x.mandat; x.land = (x.land ?? []).map(([l, a]: [string, number]) => [no(l), a]); }
+  return { url: d.side, fil: d.url, aktiveSum: aktive.reduce((t, a) => t + a.nok, 0), antallAktive: aktive.length, aktive: aktive.slice(0, 120), nye };
+})() : null;
+
 // ---------- Beregnede, nøytrale signaler ----------
 const kr = (x: number) => x >= 1e9 ? `${(x / 1e9).toFixed(1).replace('.', ',')} mrd kr` : `${Math.round(x / 1e6).toLocaleString('nb-NO')} mill. kr`;
 const signaler: any[] = [];
@@ -183,6 +201,7 @@ const KILDER: Record<string, { tittel: string; url: string; hentet?: string; typ
   avtaler: { tittel: 'Norad: avtaledetaljer (avtalt beløp, periode og utbetalinger per år)', url: 'https://resultater.norad.no/', hentet: meta.avtaler?.hentet, type: 'offentlig_primær' },
   ocha: { tittel: `UN OCHA: Country-Based Pooled Funds, bidrag og tildelinger ${AAR}`, url: 'https://cbpf.data.unocha.org/', hentet: meta.ocha?.hentet, type: 'offentlig_primær' },
   iati: { tittel: 'IATI via d-portal.org: aktiviteter der Norge er oppført som giver', url: 'https://d-portal.org/', hentet: meta.iati?.hentet, type: 'offentlig_sekundær' },
+  norfund: { tittel: 'Norfund: Investment overview (alle investeringer, forpliktet beløp)', url: 'https://www.norfund.no/investment-overview/', hentet: meta.norfund?.hentet, type: 'offentlig_primær' },
   ...(k ? { kontroll: { ...k.kilde, type: 'offentlig_primær' } } : {}),
 };
 
@@ -196,9 +215,9 @@ const ut = {
   detaljer: Object.fromEntries(Object.entries(kobling).map(([n, b]) => [n, { ...det[b], ramme: b !== n ? b : undefined }])),
   ocha: Object.fromEntries(Object.entries<any>(ocha).map(([id, f]) => [id, { ...f, avtaler: fondTilAvtaler[id] ?? [] }])),
   iati: { perPartner: iatiPerPartner, perAvtale: iatiPerAvtale },
+  norfund,
   signaler,
 };
 mkdirSync(join(ROOT, 'public/data'), { recursive: true });
 writeFileSync(join(ROOT, 'public/data/bistand.json'), JSON.stringify(ut));
 console.log(`bistand.json: ${liste.length} avtaler, ${partnere.length} partnere, ${(total / 1e9).toFixed(2)} mrd kr i ${AAR}. ${Object.keys(ocha).length} OCHA-fond, ${iati.length} IATI-aktiviteter. Kontroller OK.`);
-export { slug };

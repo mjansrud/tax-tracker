@@ -3,10 +3,15 @@
 //  2. Norad, avtaledetaljer: avtalt beløp, periode og utbetalinger per år for hver avtale.
 //  3. OCHA, landbaserte humanitære fond (CBPF): Norges innskudd og hvilke organisasjoner fondene ga penger til.
 //  4. IATI (via d-portal.org): aktiviteter der Norge står som giver, med gjennomførende organisasjoner.
+//  5. Norfund: investeringsoversikten, hvilke selskaper og fond statens kapital er investert i.
 // Resultatet lagres i data/seed/bistand/. Bygget (scripts/build-bistand.ts) kontrollerer summene.
 import { writeFileSync, mkdirSync, existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT } from './lib.ts';
+import { readXlsx } from './xlsx.ts';
+import { parseCsv } from './csv.ts';
+import { mkdtempSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 
 const API = 'https://apim-br-online-prod.azure-api.net/resultatportal-prod-api-dotnet';
 const CBPF = 'https://cbpfapi.unocha.org/vo2/odata';
@@ -30,22 +35,6 @@ async function get(url: string, tries = 4): Promise<Response> {
   }
 }
 
-/** Enkel CSV-leser (RFC 4180) som tåler komma, anførselstegn og linjeskift i felter. */
-export function parseCsv(t: string, sep = ','): string[][] {
-  const rows: string[][] = [];
-  let row: string[] = [], cell = '', q = false;
-  for (let i = 0; i < t.length; i++) {
-    const c = t[i];
-    if (q) {
-      if (c === '"') { if (t[i + 1] === '"') { cell += '"'; i++; } else q = false; } else cell += c;
-    } else if (c === '"') q = true;
-    else if (c === sep) { row.push(cell); cell = ''; }
-    else if (c === '\n' || c === '\r') { if (c === '\r' && t[i + 1] === '\n') i++; row.push(cell); rows.push(row); row = []; cell = ''; }
-    else cell += c;
-  }
-  if (cell || row.length) { row.push(cell); rows.push(row); }
-  return rows.filter((r) => r.length > 1 || r[0]);
-}
 const objects = (rows: string[][]) => rows.slice(1).map((r) => Object.fromEntries(rows[0].map((h, i) => [h.trim(), (r[i] ?? '').trim()])));
 
 const meta: any = existsSync(join(DIR, 'meta.json')) ? JSON.parse(readFileSync(join(DIR, 'meta.json'), 'utf8')) : {};
@@ -186,6 +175,39 @@ if (skal('iati')) {
     gjennomforer: x.gjennomforer || '', givere: Number(x.givere) || 1, norskId: x.norsk_id || '' }))));
   console.log(`IATI ${aar}: ${rows.length} aktiviteter der Norge står som giver`);
   meta.iati = { url: 'https://d-portal.org/', hentet: idag };
+}
+
+// ---------- 5. Norfund: investeringsoversikten (statens kapital videre til selskaper og fond) ----------
+if (skal('norfund')) {
+  const side = 'https://www.norfund.no/investment-overview/';
+  const html = await (await get(side)).text();
+  const url = /href="([^"]+Investment-Overview[^"]*\.xlsx)"/i.exec(html)?.[1];
+  if (!url) throw new Error('Norfund: fant ikke regnearket');
+  const tmp = join(mkdtempSync(join(tmpdir(), 'norfund-')), 'nf.xlsx');
+  writeFileSync(tmp, Buffer.from(await (await get(url)).arrayBuffer()));
+  const rows = readXlsx(tmp, 1), land = readXlsx(tmp, 2), klima = readXlsx(tmp, 3);
+  const ix = (h: any[], n: string) => { const i = h.findIndex((x) => String(x ?? '').trim() === n); if (i < 0) throw new Error(`Norfund: mangler kolonnen ${n}`); return i; };
+  const h = rows[0];
+  const [cS, cI, cSe, cSu, cM, cD, cIn, cN, cX] = ['Status', 'Investee', 'Sector', 'Sub-Sector', 'Mandate', 'Committed Date', 'Instrument', 'Committment (NOK)', 'Invested (NOK) - Exits only'].map((n) => ix(h, n));
+  const dato = (v: any) => (typeof v === 'number' ? new Date(Date.UTC(1899, 11, 30) + v * 864e5).toISOString().slice(0, 10) : null);
+  const inv = new Map<string, any>();
+  for (const r of rows.slice(1)) {
+    if (!r[cI]) continue;
+    const k = `${r[cI]}|${r[cD]}|${r[cIn]}`;
+    const x = inv.get(k) ?? { navn: String(r[cI]).trim(), status: r[cS], sektor: r[cSe], under: r[cSu], mandat: r[cM], dato: dato(r[cD]), instrument: r[cIn], nok: 0, exit: 0 };
+    x.nok += Number(r[cN] || 0); x.exit += Number(r[cX] || 0); inv.set(k, x);
+  }
+  const hl = land[0];
+  const [lI, lA, lL] = ['Investee', 'Country share', 'Country of operations'].map((n) => ix(hl, n));
+  const landPer: Record<string, Record<string, number>> = {};
+  for (const r of land.slice(1)) if (r[lI] && r[lL]) { const m = (landPer[String(r[lI]).trim()] ??= {}); m[String(r[lL])] = Math.max(m[String(r[lL])] ?? 0, Number(r[lA] || 0)); }
+  const beskr: Record<string, string> = {};
+  for (const r of klima.slice(1)) if (r[1] && r[5]) beskr[String(r[1]).trim()] = String(r[5]).replace(/\s+/g, ' ').trim().slice(0, 500);
+  const ut = [...inv.values()].map((x) => ({ ...x, nok: Math.round(x.nok), exit: Math.round(x.exit),
+    land: Object.entries(landPer[x.navn] ?? {}).sort((a, b) => b[1] - a[1]).slice(0, 6).map(([l, a]) => [l, Math.round(a * 1000) / 1000]) }));
+  writeFileSync(join(DIR, 'norfund.json'), JSON.stringify({ url, side, investeringer: ut, beskrivelse: beskr }));
+  console.log(`Norfund: ${ut.length} investeringer, ${ut.filter((x) => x.dato?.startsWith(String(aar))).length} forpliktet i ${aar}`);
+  meta.norfund = { url: side, fil: url, hentet: idag };
 }
 
 writeFileSync(join(DIR, 'meta.json'), JSON.stringify(meta, null, 2) + '\n');

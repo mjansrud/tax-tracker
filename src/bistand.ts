@@ -10,6 +10,8 @@ interface Detalj { type?: string; fra?: number; til?: number; avtalt?: number; t
 interface Fond { navn: string; land: string; innbetalt_usd: number; norge_usd: number; norge_nok: number; givere: number; adm_usd: number; tildelt_usd: number;
   norad_kr: number; stemmer: boolean; region?: boolean; avtaler: string[]; org: { navn: string; type: string; usd: number; prosjekter: number }[] }
 interface Iati { id: string; rapportor: string; tittel: string; usd: number; land: string; gjennomforer: string; givere: number; norskId: string }
+interface NfInv { navn: string; sektor: string; under: string; mandat: string; instrument?: string; dato?: string; forste?: string; nok: number; land: [string, number][]; beskr?: string }
+interface Norfund { url: string; fil: string; aktiveSum: number; antallAktive: number; aktive: NfInv[]; nye: NfInv[] }
 interface Sig { id: string; type: string; tittel: string; tekst: string; forklaring?: string; filter?: Record<string, unknown>; kilde?: string }
 export interface Bistand {
   meta: { aar: number; total: number; usdnok?: number; avtaler: number; partnere: number; generert: string };
@@ -21,6 +23,7 @@ export interface Bistand {
   detaljer: Record<string, Detalj>;
   ocha: Record<string, Fond>;
   iati: { perPartner: Record<string, Iati[]>; perAvtale: Record<string, Iati[]> };
+  norfund: Norfund | null;
   signaler: Sig[];
 }
 
@@ -123,7 +126,7 @@ function nesteDim(b: Bistand, s: State, as: Avtale[]): Dim {
 // ---------- Visning ----------
 const tittelFor = (b: Bistand, s: State): string[] => {
   const t: string[] = [];
-  if (s.k) t.push(s.po != null ? `Post ${s.k}.${s.po} ${b.kapitler[s.k]?.poster[s.po] ?? ''}` : `Kap. ${s.k} ${b.kapitler[s.k]?.navn ?? ''}`);
+  if (s.k) t.push(s.po != null ? `Post ${s.po}: ${b.kapitler[s.k]?.poster[s.po] ?? ''}` : `Kap. ${s.k}: ${b.kapitler[s.k]?.navn ?? ''}`);
   const fra = (id: string | undefined, f: (x: string) => boolean) => (id ? b.partnere.find((p) => f(p.navn))?.navn : undefined);
   if (s.gr) t.push(b.partnere.find((p) => slug(p.gruppe) === s.gr)?.gruppe ?? s.gr);
   if (s.om) t.push(b.avtaler.find((a) => slug(a.omrade) === s.om)?.omrade ?? s.om);
@@ -143,7 +146,14 @@ function crumbs(b: Bistand, s: State) {
   if (s.po != null) push({ po: s.po }, `Post ${s.po}`);
   for (const [k, v] of [['gr', s.gr], ['om', s.om], ['ty', s.ty], ['p', s.p], ['gj', s.gj], ['l', s.l]] as const) if (v) push({ [k]: v }, tittelFor(b, { [k]: v } as State)[0]);
   if (s.ledd) push({ ledd: true }, 'Mellomledd'); if (s.neg) push({ neg: true }, 'Tilbakebetalt'); if (s.over) push({ over: true }, 'Mer enn avtalt');
-  if (s.a) push({ a: s.a }, s.a);
+  if (s.a) {
+    const x = b.avtaler.find((a) => a.nr === s.a);
+    if (x && Object.keys(s).length === 1) {
+      steg.push({ navn: `Kap. ${x.kap}`, h: hash({ k: x.kap }) }, { navn: `Post ${x.post}`, h: hash({ k: x.kap, po: x.post }) },
+        { navn: b.partnere[x.p].navn, h: hash({ k: x.kap, po: x.post, p: slug(b.partnere[x.p].navn) }) });
+    }
+    push({ a: s.a }, s.a);
+  }
   return steg.map((x, i) => `<button data-bh="${esc(x.h)}" ${i === steg.length - 1 ? 'aria-current="page"' : ''}>${esc(x.navn)}</button>`).join('<i>›</i>');
 }
 
@@ -159,7 +169,7 @@ function bind(el: Element) {
 const bar = (v: number, max: number) => `<i class="bbar" style="width:${Math.max(1, Math.round((Math.max(0, v) / (max || 1)) * 100))}%"></i>`;
 function gruppeListe(gs: Grp[], s: State, total: number, max = 40) {
   const top = gs[0]?.kr ?? 1;
-  const rows = gs.slice(0, max).map((g) => `<li><a href="#${esc(hash({ ...s, ...g.patch, g: undefined }))}" class="bl"><span class="bn">${esc(g.navn)}${g.sub ? `<small>${esc(g.sub)}</small>` : ''}</span>${bar(g.kr, top)}</a><span>${fmtKr(g.kr)}<small>${total > 0 && g.kr > 0 ? pct(g.kr / total) : g.n > 1 ? g.n + ' avtaler' : ''}</small></span></li>`).join('');
+  const rows = gs.slice(0, max).map((g) => `<li><a href="#${esc(hash({ ...s, ...g.patch, g: undefined }))}" class="bl"><span class="bn">${esc(g.navn)}</span>${g.sub ? `<small>${esc(g.sub)}</small>` : ''}${bar(g.kr, top)}</a><span>${fmtKr(g.kr)}<small>${total > 0 && g.kr > 0 ? pct(g.kr / total) : g.n > 1 ? g.n + ' avtaler' : ''}</small></span></li>`).join('');
   const more = gs.length > max ? `<li><span>og ${gs.length - max} til, til sammen ${fmtKr(gs.slice(max).reduce((t, g) => t + g.kr, 0))}</span><span></span></li>` : '';
   return `<ul class="lst blst">${rows}${more}</ul>`;
 }
@@ -218,10 +228,10 @@ function panelOversikt(b: Bistand, s: State, as: Avtale[], d: Dim, gs: Grp[], to
     .map((x) => `<button aria-pressed="${x === d}" data-bh="${esc(hash({ ...s, g: x }))}">${DIM[x]}</button>`).join('');
   const partner = s.p ? b.partnere.find((p) => slug(p.navn) === s.p) : undefined;
   const sigs = !t.length ? b.signaler : [];
-  return `<p class="type">Bistand · utbetalt i ${b.meta.aar}</p>
+  return `<p class="type">Bistand · utbetalt i ${b.meta.aar}${s.k ? ` · kap. ${s.k}${s.po != null ? ` post ${s.po}` : ''}` : ''}</p>
     <h2>${esc(t[t.length - 1] ?? `Norsk bistand ${b.meta.aar}`)}</h2>
     <p class="amount">${fmtKr(total)}</p>
-    <p class="sub">${t.length ? `${pct(total / b.meta.total)} av norsk bistand i ${b.meta.aar}. ` : ''}${as.length.toLocaleString('nb-NO')} avtaler med ${np.toLocaleString('nb-NO')} partnere.</p>
+    <p class="sub">${t.length ? `${pct(total / b.meta.total)} av norsk bistand i ${b.meta.aar}. ` : ''}${as.length.toLocaleString('nb-NO')} ${as.length === 1 ? 'avtale' : 'avtaler'}${np > 1 ? ` med ${np.toLocaleString('nb-NO')} partnere` : ''}.</p>
     ${!t.length ? `<p>Dette er alle utbetalinger av norsk bistand i ${b.meta.aar}, avtale for avtale, slik Norad publiserer dem. Klikk deg ned fra budsjettkapittel og post til organisasjonen som fikk pengene, landet og selve avtalen. Der det finnes offentlige data om neste ledd, viser vi hvem som fikk pengene videre.</p>` : ''}
     ${budsjettLenke(b, s, ctx)}
     ${partner ? partnerInfo(b, partner, as, s) : ''}
@@ -238,25 +248,42 @@ function partnerInfo(b: Bistand, p: { navn: string; gruppe: string }, as: Avtale
   const via = as.filter((a) => a.g >= 0);
   const iati = b.iati.perPartner[idx] ?? [];
   const fond = /^UNOCHA/.test(p.navn) ? Object.entries(b.ocha) : [];
-  return `<p class="sub">${esc(p.gruppe)}</p>
+  const alle = b.avtaler.filter((a) => a.p === idx || a.g === idx);
+  const sumAlle = alle.reduce((t, a) => t + a.kr, 0);
+  const filtrert = Object.keys(s).some((k) => k !== 'p' && k !== 'g');
+  return `<p class="sub">${esc(p.gruppe)}${filtrert ? `. Totalt i ${b.meta.aar}, alle poster: <a href="#${esc(hash({ p: s.p }))}">${fmtKr(sumAlle)}</a>` : ''}</p>
     ${via.length ? `<p class="sub">${via.length} av avtalene gjennomføres av en annen organisasjon. <a href="#${esc(hash({ ...s, g: 'gjennomforer' }))}">Se hvem</a>.</p>` : ''}
     ${fond.length ? `<h3>Videre fra FNs landfond</h3><ul class="lst">${fond.sort((a, b) => b[1].norge_nok - a[1].norge_nok).map(([id, f]) => `<li><a href="#${esc(hash({ ...s, a: f.avtaler[0] }))}" style="flex:1;padding:9px 0">${esc(f.navn)}</a><span>${fmtKr(f.norge_nok)} · ${f.org.length} org.</span></li>`).join('')}</ul>` : ''}
-    ${iati.length ? iatiListe(b, iati, p.navn) : ''}`;
+    ${iati.length ? iatiListe(b, iati, p.navn) : ''}
+    ${p.navn === 'Norfund' ? norfundHtml(b) : ''}`;
 }
 
+const kort = (s: string) => { const l = s.split(' | '); return l.length > 3 ? `${l.slice(0, 3).join(', ')} og ${l.length - 3} til` : l.join(', '); };
 function iatiListe(b: Bistand, xs: Iati[], navn: string, max = 10) {
   const kurs = USDNOK(b);
   return `<h3>Neste ledd: prosjekter der Norge er giver</h3>
     <p class="sub">${esc(navn)} rapporterer til den internasjonale åpenhetsstandarden IATI. Her er de største aktivitetene i ${b.meta.aar} der Norge står som en av giverne, med hvem som gjennomfører dem. Beløpene gjelder hele aktiviteten, ikke bare den norske delen.</p>
     <ul class="lst">${xs.slice(0, max).map((x) => `<li><span style="flex:1;padding:9px 0;white-space:normal;color:inherit"><a href="https://d-portal.org/ctrack.html#view=act&aid=${encodeURIComponent(x.id)}" rel="noopener">${esc(x.tittel || x.id)}</a>
-      <small class="sure">${esc([x.land, x.gjennomforer && x.gjennomforer !== x.rapportor ? 'Gjennomføres av ' + x.gjennomforer : '', x.givere > 1 ? `${x.givere} givere` : 'Norge eneste oppførte giver'].filter(Boolean).join(' · '))}</small></span><span>${x.usd ? '≈ ' + fmtKr(x.usd * kurs) : '–'}</span></li>`).join('')}</ul>
+      <small class="sure">${esc([x.land, x.gjennomforer && x.gjennomforer !== x.rapportor ? 'Gjennomføres av ' + kort(x.gjennomforer) : '', x.givere > 1 ? `${x.givere} givere` : 'Norge eneste oppførte giver'].filter(Boolean).join(' · '))}</small></span><span>${x.usd ? '≈ ' + fmtKr(x.usd * kurs) : '–'}</span></li>`).join('')}</ul>
     ${kilder(b, ['iati'])}`;
+}
+
+function norfundHtml(b: Bistand, max = 15) {
+  const n = b.norfund; if (!n) return '';
+  const sumNye = n.nye.reduce((t, x) => t + x.nok, 0);
+  const li = (x: NfInv) => `<li><span style="flex:1;padding:9px 0;white-space:normal;color:inherit">${esc(x.navn)}<small class="sure">${esc([x.sektor, x.under, x.land.slice(0, 3).map(([l]) => l).join(', '), x.mandat, x.instrument === 'Loans' ? 'lån' : x.instrument === 'Equity' ? 'egenkapital' : x.instrument === 'Funds' ? 'fond' : x.instrument].filter(Boolean).join(' · '))}</small></span><span>${fmtKr(x.nok)}</span></li>`;
+  return `<h3>Neste ledd: hvor Norfund investerte i ${b.meta.aar}</h3>
+    <p class="sub">Norfund investerer statens kapital i selskaper, banker og fond i utviklingsland. Kapitalen blandes med tilbakebetalinger og avkastning fra tidligere investeringer, så en krone fra budsjettet kan ikke knyttes til én investering. Dette er de ${n.nye.length} nye investeringene Norfund forpliktet seg til i ${b.meta.aar}, til sammen ${fmtKr(sumNye)}.</p>
+    <ul class="lst">${n.nye.slice(0, max).map(li).join('')}${n.nye.length > max ? `<li><span>og ${n.nye.length - max} til</span><span></span></li>` : ''}</ul>
+    <details><summary>Hele porteføljen: ${n.antallAktive} aktive investeringer, ${fmtKr(n.aktiveSum)} forpliktet</summary><ul class="lst">${n.aktive.slice(0, 60).map(li).join('')}</ul></details>
+    ${kilder(b, ['norfund'])}`;
 }
 
 // ---------- Avtale ----------
 const norgesDel = (f: Fond, usd: number) => (f.norge_nok * usd) / (f.tildelt_usd || 1);
 function sporSlutt(b: Bistand, a: Avtale, harNeste: boolean, fond = false): string {
   const P = b.partnere[a.p];
+  if (P.navn === 'Norfund') return 'Norfund publiserer hver investering med beløp, men ikke hvilken del av statens kapital som gikk til hvilken investering. Selskapene og fondene Norfund investerer i, rapporterer til Norfund.';
   if (fond) return 'OCHA publiserer hvilke organisasjoner og prosjekter fondet finansierte. Prosjektrapportene, og eventuelle underpartnere hos hver organisasjon, er ikke åpne data.';
   if (harNeste) return 'Lenger enn dette finnes det ikke offentlige data på avtalenivå.';
   if (/Kjernestøtte/.test(a.type)) return `Dette er kjernestøtte. Pengene går inn i ${P.navn} sitt felles budsjett sammen med andre lands bidrag, og kan ikke følges videre krone for krone. Organisasjonens egne årsrapporter og revisjon viser hva fellesbudsjettet går til.`;
@@ -289,6 +316,11 @@ function avtalePanel(b: Bistand, a: Avtale[], s: State, ctx: Ctx) {
     for (const [navn, v] of os.slice(0, 12)) right.push({ node: { id: 'b-o-' + navn, label: navn, value: v, clickable: false, calc: true, title: `${navn}: Norges bidrag fordelt i samme forhold som fondets tildelinger, beregnet` }, value: v });
     const rest = os.slice(12).reduce((t, [, v]) => t + v, 0);
     if (rest > 0) right.push({ node: { id: 'b-o-rest', label: `Øvrige (${os.length - 12})`, value: rest, clickable: false, calc: true }, value: rest });
+  } else if (P.navn === 'Norfund' && b.norfund?.nye.length) {
+    const nye = b.norfund.nye, sum = nye.reduce((t, y) => t + y.nok, 0);
+    for (const y of nye.slice(0, 12)) right.push({ node: { id: 'b-nf-' + y.navn, label: y.navn, value: (y.nok / sum) * tot, clickable: false, calc: true, title: `${y.navn}: avtalens beløp fordelt som Norfunds nye investeringer i ${b.meta.aar}, beregnet` }, value: (y.nok / sum) * tot });
+    const rest = nye.slice(12).reduce((t, y) => t + y.nok, 0);
+    if (rest > 0) right.push({ node: { id: 'b-nf-rest', label: `Øvrige (${nye.length - 12})`, value: (rest / sum) * tot, clickable: false, calc: true }, value: (rest / sum) * tot });
   } else if (iati.length) for (const y of iati.slice(0, 8)) right.push({ node: { id: 'b-i-' + y.id, label: y.gjennomforer || y.rapportor, value: Math.max(y.usd * kurs, 1), clickable: false, calc: true, title: y.tittel }, value: Math.max(y.usd * kurs, 1) });
   if (!right.length) right.push({ node: { id: 'b-slutt', label: 'Sporet slutter her', value: Math.max(tot, 1), clickable: false, calc: true }, value: Math.max(tot, 1) });
   clearStage(ctx);
@@ -307,6 +339,7 @@ function avtalePanel(b: Bistand, a: Avtale[], s: State, ctx: Ctx) {
   ];
   if (G) ledd.push(`<li><b>Gjennomfører</b> <a href="#${esc(hash({ gj: slug(G.navn) }))}">${esc(G.navn)}</a></li>`);
   if (fond) ledd.push(`<li><b>Videre fra fondet</b> ${fondene.reduce((t, f) => t + f.org.length, 0)} tildelinger til organisasjoner fra ${fondene.map((f) => esc(f.navn) + '-fondet').join(', ')} i ${b.meta.aar}. Se under.</li>`);
+  else if (P.navn === 'Norfund' && b.norfund) ledd.push(`<li><b>Videre</b> Norfund forpliktet seg til ${b.norfund.nye.length} nye investeringer i selskaper, banker og fond i ${b.meta.aar}. Se under.</li>`);
   else if (iati.length) ledd.push(`<li><b>Videre</b> ${iati.length} aktiviteter hos ${esc(iati[0].rapportor)} oppgir denne avtalen som finansiering. Se under.</li>`);
   ledd.push(`<li class="end"><b>Sporet slutter her.</b> ${esc(sporSlutt(b, x, !!(fond || iati.length || G), !!fond))}</li>`);
 
@@ -325,6 +358,7 @@ function avtalePanel(b: Bistand, a: Avtale[], s: State, ctx: Ctx) {
     <h3>Hvem får pengene?</h3><ol class="chain">${ledd.join('')}</ol>
     ${fondHtml}
     ${!fond && iati.length ? iatiListe(b, iati, iati[0].rapportor) : ''}
+    ${P.navn === 'Norfund' ? norfundHtml(b) : ''}
     <h3>Avtalen</h3>
     <dl class="bdl">
       ${d.fra ? `<div><dt>Periode</dt><dd>${d.fra}–${d.til ?? ''}</dd></div>` : ''}

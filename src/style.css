@@ -174,7 +174,7 @@ footer{border-top:1px solid var(--line)}
 .blst .bl{flex:1;display:flex;flex-direction:column;gap:3px;padding:8px 0;text-decoration:none;color:inherit}
 .blst .bn{text-decoration:underline;text-underline-offset:3px;white-space:normal}
 .blst small,.lst small{display:block;color:var(--mut);font-size:12px;text-decoration:none}
-.blst span small{text-align:right}
+.blst li>span:last-child small{text-align:right}
 .bbar{display:block;height:4px;border-radius:2px;background:var(--sky)}
 .bchips{margin:8px 0}.bchips button{min-height:34px;padding:4px 12px;font-size:14px}
 .chain{list-style:none;margin:6px 0 0;padding:0 0 0 14px;border-left:2px solid var(--sky)}
