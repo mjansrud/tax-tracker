@@ -8,7 +8,24 @@
    "departement": "Helse- og omsorgsdepartementet",
    "kapittel": 732
   },
-  "rammer": [],
+  "rammer": [
+   {
+    "dato": "2023-12-06",
+    "type": "forventet kostnad P50, byggetrinn 2 fase 1 (SH2-1)",
+    "belop_mrd": 1.483,
+    "prisniva": "ikke oppgitt",
+    "merknad": "Lån 1,1 mrd. Gjelder bare første fase av byggetrinn 2; byggetrinn 1 er ikke hentet",
+    "kilde": "hv-sak-120-2023"
+   },
+   {
+    "dato": "2023-12-06",
+    "type": "kostnadsramme for lånesøknad, byggetrinn 2 fase 1",
+    "belop_mrd": 1.7,
+    "prisniva": "ikke oppgitt",
+    "merknad": "Lån 1,2 mrd.",
+    "kilde": "hv-sak-120-2023"
+   }
+  ],
   "finansiering": [],
   "kontrakter": [
    {
@@ -42,7 +59,7 @@
     "sikkerhet": "verifisert"
    }
   ],
-  "status_innhenting": "skjelett: rammer og kontrakter ikke hentet ennå",
+  "status_innhenting": "bare byggetrinn 2 fase 1; byggetrinn 1 (Ullandhaug) mangler",
   "byggherre": {
    "orgnr": "983974678",
    "kilde": "brreg"
@@ -193,6 +210,12 @@
   "ted-406421-2025": {
    "tittel": "TED 406421-2025: New Stavanger University Hospital - IO-9854 Fully automatic PCR, Quick test, bacteriology.",
    "url": "https://ted.europa.eu/en/notice/406421-2025/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "hv-sak-120-2023": {
+   "tittel": "Helse Vest RHF styresak (06.12.2023): Orientering om status for lånesøknad til investeringsprosjekt i Helse Stavanger og Helse Bergen",
+   "url": "https://www.helse-vest.no/4adf4c/contentassets/89b1ed2c364f4c70aee25852f33b2179/styredokument-2023/06.12.2023/sak-12023-orientering-om-status-for-lanesoknad-til-investeringsprosjekt-i-helse-stavanger-og-helse-bergen.pdf",
    "type": "offentlig_primær",
    "hentet": "2026-12-01"
   }

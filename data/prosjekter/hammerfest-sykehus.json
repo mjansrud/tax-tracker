@@ -8,16 +8,38 @@
    "departement": "Helse- og omsorgsdepartementet",
    "kapittel": 732
   },
-  "rammer": [],
+  "rammer": [
+   {
+    "dato": "2025-09-15",
+    "type": "bokført kostnad Finnmarkssykehuset HF per 2024",
+    "belop_mrd": 2.38,
+    "prisniva": "løpende kr",
+    "merknad": "I tillegg kommer Hammerfest kommunes del, rundt 300–332 mill. kr ved utgangen av 2024. Sluttrapporten oppgir ikke styringsrammen som tall.",
+    "kilde": "hf-sluttrapport-2025"
+   }
+  ],
   "finansiering": [],
   "kontrakter": [],
-  "signaler": [],
-  "status_innhenting": "skjelett: rammer og kontrakter ikke hentet ennå",
+  "signaler": [
+   {
+    "type": "revisjonsfunn",
+    "tekst": "Ifølge sluttrapporten ble hovedleveransen holdt innenfor justert styringsramme. Renteøkninger og krav om tiltak på rv. 94 ga press på økonomien, og prosjektet meldte en mulig overskridelse på rundt 20 mill. kr knyttet til rv. 94.",
+    "kilder": [
+     "hf-sluttrapport-2025"
+    ],
+    "sikkerhet": "verifisert (egenrapportert)"
+   }
+  ],
+  "status_innhenting": "sluttrapport lagt inn; kontrakter gikk via Sykehusbygg og er ikke funnet i TED under prosjektnavnet",
   "kunngjoringer_uten_detaljer": [],
   "sist_innhentet": "2026-12-01",
   "byggherre": {
    "orgnr": "983974880",
    "kilde": "brreg"
+  },
+  "status": {
+   "merknad": "Byggeprosjektet er avsluttet (sluttrapport 2020–2025)",
+   "kilde": "hf-sluttrapport-2025"
   }
  },
  "aktorer": {
@@ -44,6 +66,12 @@
   "ted-sok": {
    "tittel": "TED søk: FT ~ (\"Finnmarkssykehuset\") AND buyer-country IN (NOR) AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101 | buyer-name ~ (\"Sykehusbygg\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "hf-sluttrapport-2025": {
+   "tittel": "Finnmarkssykehuset HF styresak 75/25: Sluttrapport – Hammerfest sykehus 2020–2025 (15.09.2025)",
+   "url": "https://www.finnmarkssykehuset.no/4a6bb4/siteassets/dokumenter-til-sider-i-sidetre/styremoter/2025/september/sak-75-2025-sluttrapport--hammerfest-sykehus-2020---2025.pdf",
    "type": "offentlig_primær",
    "hentet": "2026-12-01"
   }

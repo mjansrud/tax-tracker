@@ -212,3 +212,8 @@ code{font-size:.92em;background:var(--soft);padding:1px 5px;border-radius:4px}
 .itab{font-size:13px}.itab th{text-align:left;font-size:12px;color:var(--mut);font-weight:600;padding:6px 4px;border-bottom:1px solid var(--line)}.itab th.num{text-align:right}
 .idl{font-size:14px;color:var(--mut)}
 .itab td.num{white-space:nowrap}
+.ktab.tight{font-size:14px}.ktab.tight td,.ktab.tight th{padding-left:4px;padding-right:4px}.ktab.tight td:first-child{padding-left:0}
+.lst span.r2{text-align:right}.lst span.r2 small{display:block;font-size:13px}
+.mob{display:none}
+@media (max-width:600px){td.fm,th.fm{display:none}.mob{display:block}}
+@media (max-width:600px){#sttab{min-width:0}#sttab .mob{white-space:normal}}

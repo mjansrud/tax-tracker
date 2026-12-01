@@ -105,7 +105,9 @@
    "antall_kontrakter": 2,
    "antall_kontrakter_med_belop": 2,
    "antall_leverandorer": 1,
-   "signaler": [],
+   "signaler": [
+    "rammevekst"
+   ],
    "sist_innhentet": "2026-12-01",
    "fil": "ocean-space-centre.json"
   },
@@ -118,13 +120,21 @@
     "kapittel": 2445
    },
    "byggherre": "971278374",
-   "siste_ramme": null,
+   "siste_ramme": {
+    "dato": "2022-06-22",
+    "type": "anslått kostnadsramme (foreslått økt med 700 mill.)",
+    "belop_mrd": 3.1,
+    "prisniva": "ikke oppgitt",
+    "hoved": true,
+    "kilde": "kud-2022-06-22"
+   },
    "kjent_kontraktsverdi_nok": 68000000.0,
    "antall_kontrakter": 4,
    "antall_kontrakter_med_belop": 4,
    "antall_leverandorer": 4,
    "signaler": [
-    "lav_konkurranse"
+    "lav_konkurranse",
+    "rammevekst"
    ],
    "sist_innhentet": "2026-12-01",
    "fil": "vikingtidsmuseet.json"
@@ -167,7 +177,14 @@
     "kapittel": 732
    },
    "byggherre": "983974678",
-   "siste_ramme": null,
+   "siste_ramme": {
+    "dato": "2023-12-06",
+    "type": "kostnadsramme for lånesøknad, byggetrinn 2 fase 1",
+    "belop_mrd": 1.7,
+    "prisniva": "ikke oppgitt",
+    "merknad": "Lån 1,2 mrd.",
+    "kilde": "hv-sak-120-2023"
+   },
    "kjent_kontraktsverdi_nok": 3000000.0,
    "antall_kontrakter": 1,
    "antall_kontrakter_med_belop": 1,
@@ -211,12 +228,21 @@
     "kapittel": 732
    },
    "byggherre": "983974880",
-   "siste_ramme": null,
+   "siste_ramme": {
+    "dato": "2025-09-15",
+    "type": "bokført kostnad Finnmarkssykehuset HF per 2024",
+    "belop_mrd": 2.38,
+    "prisniva": "løpende kr",
+    "merknad": "I tillegg kommer Hammerfest kommunes del, rundt 300–332 mill. kr ved utgangen av 2024. Sluttrapporten oppgir ikke styringsrammen som tall.",
+    "kilde": "hf-sluttrapport-2025"
+   },
    "kjent_kontraktsverdi_nok": 0,
    "antall_kontrakter": 0,
    "antall_kontrakter_med_belop": 0,
    "antall_leverandorer": 0,
-   "signaler": [],
+   "signaler": [
+    "revisjonsfunn"
+   ],
    "sist_innhentet": "2026-12-01",
    "fil": "hammerfest-sykehus.json"
   },
@@ -259,12 +285,22 @@
     "kapittel": 1320
    },
    "byggherre": "971032081",
-   "siste_ramme": null,
+   "siste_ramme": {
+    "dato": "2020 (Innst. 393 S 2019–2020)",
+    "type": "kostnadsramme (vedtatt)",
+    "belop_mrd": 17.4,
+    "prisniva": "2019-kr",
+    "hoved": true,
+    "merknad": "Stortinget la til grunn statlig fullfinansiering; proposisjonen hadde statlig andel på 34 %",
+    "kilde": "innst-393s-2020"
+   },
    "kjent_kontraktsverdi_nok": 1744440959.0,
    "antall_kontrakter": 1,
    "antall_kontrakter_med_belop": 1,
    "antall_leverandorer": 1,
-   "signaler": [],
+   "signaler": [
+    "rammevekst"
+   ],
    "sist_innhentet": "2026-12-01",
    "fil": "e18-vestkorridoren.json"
   },
@@ -344,7 +380,14 @@
     "merknad": "Avinor AS er statseid; koblingen til statsbudsjettet er ikke kartlagt ennå"
    },
    "byggherre": "985198292",
-   "siste_ramme": null,
+   "siste_ramme": {
+    "dato": "2021-12 (statsbudsjett 2022)",
+    "type": "kostnadsramme",
+    "belop_mrd": 6.293,
+    "prisniva": "ikke oppgitt; Samferdselsdepartementet kan prisjustere i senere år",
+    "kilde": "inns13-2022",
+    "hoved": true
+   },
    "kjent_kontraktsverdi_nok": 0,
    "antall_kontrakter": 0,
    "antall_kontrakter_med_belop": 0,

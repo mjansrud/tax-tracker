@@ -1,0 +1,512 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "helsedirektoratet",
+ "navn": "Helsedirektoratet",
+ "orgnr": null,
+ "budsjett": {
+  "departement": "Helse- og omsorgsdepartementet",
+  "kapittel": 740
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-01",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 730853001.0,
+ "antall_kunngjoringer": 12,
+ "leverandorer": [
+  {
+   "orgnr": "981967070",
+   "navn": "INTILITY AS",
+   "land": "NOR",
+   "sum_alene_nok": 600000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.8255
+  },
+  {
+   "orgnr": "927344769",
+   "navn": "ORBIFY.AI AS",
+   "land": "NOR",
+   "sum_alene_nok": 55000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0757
+  },
+  {
+   "orgnr": "993339563",
+   "navn": "RØDE KORS FØRSTEHJELP AS",
+   "land": "NOR",
+   "sum_alene_nok": 25000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0344
+  },
+  {
+   "orgnr": "931987291",
+   "navn": "SQUIRREL AS",
+   "land": "NOR",
+   "sum_alene_nok": 14500000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0199
+  },
+  {
+   "orgnr": "912717461",
+   "navn": "FOLKELIG AS",
+   "land": "NOR",
+   "sum_alene_nok": 10000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0138
+  },
+  {
+   "orgnr": "980302997",
+   "navn": "UNICONSULT AS",
+   "land": "NOR",
+   "sum_alene_nok": 6223000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0086
+  },
+  {
+   "orgnr": "987009713",
+   "navn": "PRICEWATERHOUSECOOPERS AS",
+   "land": "NOR",
+   "sum_alene_nok": 6200000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0085
+  },
+  {
+   "orgnr": "916293739",
+   "navn": "YOUWELL AS",
+   "land": "NOR",
+   "sum_alene_nok": 4580000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0063
+  },
+  {
+   "orgnr": "938272026",
+   "navn": "TRANSFORMA AS",
+   "land": "NOR",
+   "sum_alene_nok": 4000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0055
+  },
+  {
+   "orgnr": "976692772",
+   "navn": "APROPOS INTERNETT AS",
+   "land": "NOR",
+   "sum_alene_nok": 1350000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0019
+  },
+  {
+   "orgnr": null,
+   "navn": "Seqirus UK Lmited",
+   "land": "GBR",
+   "sum_alene_nok": 1.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "912719103",
+   "navn": "PRIDOK AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 4000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "921572166",
+   "navn": "WEBMED EPJ AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 4000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "108546-2024",
+   "navn": "Self-help tool for the prevention and mastering of gambling addiction (prequalification).",
+   "dato": "2024-02-21",
+   "leverandor": "916293739",
+   "belop_nok": 4580000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_tilbud": null,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "130715-2024",
+   "navn": "Framework agreement laboratory consumables",
+   "dato": "2024-03-04",
+   "leverandor": "993339563",
+   "belop_nok": 25000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_tilbud": null,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "369651-2024",
+   "navn": "Contract award 24/00882 Project Manager for programme for drug prevention work - HDIR",
+   "dato": "2024-06-17",
+   "leverandor": "980302997",
+   "belop_nok": 6223000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "restricted",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "502443-2024",
+   "navn": "Enhanced quadrivalent vaccine against seasonal flu for the 2024-2025 season.",
+   "dato": "2024-08-21",
+   "leverandor": "SEQIRUS UK LMITED",
+   "belop_nok": 1.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "oth-single",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "576120-2024",
+   "navn": "Contract award - Updating of training and information material on coordinator and individual plan - HDIR",
+   "dato": "2024-09-25",
+   "leverandor": "976692772",
+   "belop_nok": 1350000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "restricted",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "21651-2025",
+   "navn": "Framework agreement for the procurement of vitamin D preparation for infants - The Norwegian Directorate of Health",
+   "dato": "2025-01-07",
+   "leverandor": "938272026",
+   "belop_nok": 4000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "769086-2025",
+   "navn": "Case handling system",
+   "dato": "2025-11-03",
+   "leverandor": "927344769",
+   "belop_nok": 55000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "826472-2025",
+   "navn": "P 01-25 Contract award - From tangle to a uniform regulations on the alcohol area.",
+   "dato": "2025-12-05",
+   "leverandor": "987009713",
+   "belop_nok": 6200000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "42242-2026",
+   "navn": "Award of contract - Procurement of an EPJ system for patients Critical Information (PKI)",
+   "dato": "2026-01-07",
+   "leverandor": "912719103",
+   "belop_nok": null,
+   "delt_verdi_nok": 4000000.0,
+   "antall_vinnere": 2,
+   "antall_tilbud": 2,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "42242-2026",
+   "navn": "Award of contract - Procurement of an EPJ system for patients Critical Information (PKI)",
+   "dato": "2026-01-07",
+   "leverandor": "921572166",
+   "belop_nok": null,
+   "delt_verdi_nok": 4000000.0,
+   "antall_vinnere": 2,
+   "antall_tilbud": 2,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "87004-2026",
+   "navn": "Operation of professional applications and plattform_kontraktstildeling",
+   "dato": "2026-01-30",
+   "leverandor": "981967070",
+   "belop_nok": 600000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "200169-2026",
+   "navn": "Contract award - 25/02603 - Procurement of services for the continuation of the 'FoodJungel' - HDIR",
+   "dato": "2026-03-17",
+   "leverandor": "912717461",
+   "belop_nok": 10000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "815433-2026",
+   "navn": "Self-help tool for mastering alcohol problems",
+   "dato": "2026-11-17",
+   "leverandor": "931987291",
+   "belop_nok": 14500000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "3 av 11 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.273,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "konsentrasjon",
+   "tekst": "INTILITY AS har 83% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "916293739": {
+   "navn": "YOUWELL AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2015-11-13",
+   "kommune": "BERGEN",
+   "naering": "Dataprogrammeringstjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "993339563": {
+   "navn": "RØDE KORS FØRSTEHJELP AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2008-11-01",
+   "kommune": "BERGEN",
+   "naering": "Annen undervisning ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "980302997": {
+   "navn": "UNICONSULT AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1998-11-01",
+   "kommune": "OSLO",
+   "naering": "Bedriftsrådgivning og annen administrativ rådgivning",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "976692772": {
+   "navn": "APROPOS INTERNETT AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": null,
+   "naering": null,
+   "konkurs": null,
+   "under_avvikling": null,
+   "kilde": "brreg"
+  },
+  "938272026": {
+   "navn": "TRANSFORMA AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1986-01-07",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med andre næringsmidler",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "927344769": {
+   "navn": "ORBIFY.AI AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2021-06-08",
+   "kommune": "SANDEFJORD",
+   "naering": "Dataprogrammeringstjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "987009713": {
+   "navn": "PRICEWATERHOUSECOOPERS AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2004-06-24",
+   "kommune": "OSLO",
+   "naering": "Revisjon",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "912719103": {
+   "navn": "PRIDOK AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2013-09-20",
+   "kommune": "TØNSBERG",
+   "naering": "Dataprogrammeringstjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "921572166": {
+   "navn": "WEBMED EPJ AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2018-10-01",
+   "kommune": "OSLO",
+   "naering": "Dataprogrammeringstjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "981967070": {
+   "navn": "INTILITY AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2000-04-27",
+   "kommune": "OSLO",
+   "naering": "Konsulentvirksomhet tilknyttet informasjonsteknologi og forvaltning og drift av it-systemer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "912717461": {
+   "navn": "FOLKELIG AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2013-10-28",
+   "kommune": "BERGEN",
+   "naering": "Forebyggende helsearbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "931987291": {
+   "navn": "SQUIRREL AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2023-08-09",
+   "kommune": "OSLO",
+   "naering": "Detaljhandel med innredningsartikler ikke nevnt annet sted",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Helsedirektoratet\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  }
+ }
+}

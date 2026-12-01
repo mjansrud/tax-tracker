@@ -28,7 +28,9 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm }
       - name: Tester for innhenteren
-        run: python3 -I innhenter/tests/test_innhent.py
+        run: |
+          python3 -I innhenter/tests/test_innhent.py
+          python3 -I innhenter/tests/test_kjopere.py
       - name: Hent kontrakter, leverandører og roller
         env:
           PROSJEKT: ${{ github.event.inputs.prosjekt }}
@@ -38,6 +40,9 @@ jobs:
           else
             python3 -I innhenter/innhent.py
           fi
+      - name: Hent tildelinger per statlig innkjøper
+        if: github.event.inputs.prosjekt == ''
+        run: python3 -I innhenter/kjopere.py
       - name: Logg
         if: always()
         run: cat innhenter/siste-kjoring.log || true
@@ -45,6 +50,9 @@ jobs:
       - name: Grafen bygges med nye data
         run: npm test
       - uses: peter-evans/create-pull-request@v7
+        # Krever «Allow GitHub Actions to create and approve pull requests» i repo-innstillingene.
+        # Uten den pushes grenen data/prosjekter likevel, og en PR kan åpnes for hånd.
+        continue-on-error: true
         with:
           branch: data/prosjekter
           title: 'Data: nye prosjektdata fra TED og Brønnøysund'
@@ -55,3 +63,4 @@ jobs:
             `npm test` gikk gjennom. Se loggen i Actions-kjøringen for hvilke TED-spørringer som ble brukt.
           add-paths: |
             data/prosjekter/**
+            data/kjopere/**

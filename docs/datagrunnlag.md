@@ -14,13 +14,27 @@ Tallene ligger i `data/seed/`, og `scripts/build-graph.ts` kontrollerer alle sum
 | Helseforetakenes regnskap (kostnader etter type og tjeneste, årsresultat) | SSB tabell 14022, hentet med `scripts/fetch-helse.ts` til `data/seed/helse.json`. Hvilket RHF hvert foretak hører til står i `data/seed/helseforetak.csv` | kr |
 | Hvem som fikk Forskningsrådets midler (sektor og institusjon) | Forskningsrådets Prosjektbanken (REST-tjenesten bak nettsiden), hentet med `scripts/fetch-forskning.ts` til `data/seed/forskning-YYYY.json` | kr |
 | Hvem som fikk tilskudd fra Kulturrådet (Norsk kulturfond), Fond for lyd og bilde, Statens kunstnerstipend og Kulturdirektoratet | Kulturdirektoratets vedtaksliste (kulturdirektoratet.no/vedtak, «Last ned vedtakene som CSV»), hentet med `scripts/fetch-kultur.ts` til `data/seed/kultur-YYYY.json` | kr |
+| Hvor mange som får hver trygd og stønad, og snittet per person | SSB 07778 (inntektsregnskap for personer), hentet med `scripts/fetch-ytelser.ts` til `data/seed/ytelser.json` | personer, kr |
+| Største leverandører per statlig innkjøper | Kontraktskunngjøringer i TED, samlet i `data/kjopere/` av innhenteren (se innhenter.md) | kr (kontraktsverdi) |
+| Hvem som får produksjons- og avløsertilskudd i jordbruket | Landbruksdirektoratets åpne data på GitHub (ett beløp per foretak), hentet med `scripts/fetch-landbruk.ts` til `data/seed/landbruk-YYYY.json` | kr |
+| Universiteter og høyskoler: bevilgning fra KD per institusjon | DBH (HK-dir) tabell 700, saldobalanse, hentet med `scripts/fetch-uh.ts` til `data/seed/uh-YYYY.json` | kr |
 | Hva kommunene bruker penger på, per kommune og tjeneste | SSB, KOSTRA tabell 12362 (netto driftsutgifter, kommunekonsern), hentet med `scripts/fetch-kostra.ts` til `data/seed/kostra.json` | 1000 kr og kr per innbygger |
 
 ## Kontrollsummer (alle stemmer til kronen)
+- Hvert ledd i pengestrømmen som sender penger videre, sender nøyaktig det det får inn. Negative poster (for eksempel driftsresultat i forvaltningsbedriftene) trekkes fra kapitlet og forklares i panelet. Antallet kontroller vises på siden under «Slik er tallene laget».
 - Sum av 26 utgiftsrader = 2 965 172 156 (1000 kr) = dokumentets «Sum utgifter».
 - Sum av 22 inntektsrader = 2 869 456 650 (1000 kr) = dokumentets «Sum inntekter».
 - For hvert av de 14 departementene med kapitler: sum kapitler = departementets «Sum …».
 - Differansen 95 715 506 (1000 kr) vises som «Lån og kontantbeholdning».
+
+## Hvor langt kan pengene følges?
+Hvert sted strømmen slutter, klassifiseres i build-graph.ts (`dekning`):
+- **Navngitt mottaker**: en mottakernode med navn (virksomhet, kommune, helseforetak, selskap, organisasjon, jordbruksforetak).
+- **Samlet gruppe**: «andre», «enkeltpersoner», «ikke fordelt» og mottakere av typen gruppe (for eksempel långivere til staten).
+- **Personer gjennom trygd**: poster under folketrygden og under kapitlene som har tall for antall mottakere (SSB 07778).
+- **Statens egen drift**: driftsposter (01–29), som vises med artskonto per virksomhet.
+- **Ikke fulgt ennå**: alt annet. De største postene her vises på siden og er arbeidslisten for neste kilder.
+Oljefondet og statsbankenes utlån holdes utenfor. Klassifiseringen summerer til utgiftene, og det er en egen kontroll.
 
 ## Forbehold
 - Kapitler og poster leses automatisk fra PDF-en med `scripts/parse-saldert.ts` (365 kapitler og 1 185 poster). Parseren stopper hvis postene i et kapittel ikke summerer til kapittelsummen, eller kapitlene i et område ikke summerer til områdets sum. De manuelt hentede tallene fra første versjon stemte med parseren for alle 254 kapitler.
@@ -53,6 +67,27 @@ Tallene ligger i `data/seed/`, og `scripts/build-graph.ts` kontrollerer alle sum
 - Vedtak fattes gjennom året. For inneværende år er summen derfor det som er vedtatt så langt.
 - Vedtakslisten er offentlig og har navn på personer som har fått stipend og tilskudd. Personer vises bare i listene, ikke som egne noder i pengestrømmen.
 - Spillemidler i listen kommer fra Norsk Tipping og går ikke gjennom statsbudsjettet. De vises i listen over mottakere, men ikke i pengestrømmen.
+
+## Trygd og stønader
+- SSB 07778 gir antall bosatte personer som fikk hver ytelse i løpet av året, og samlet beløp. Snittet er sum delt på antall personer.
+- Tallene gjelder bosatte personer, så pensjon til personer bosatt i utlandet er ikke med. Én person kan få flere ytelser.
+- Sykepenger hos SSB tar med det arbeidsgiveren betaler de første 16 dagene, mens budsjettet bare har folketrygdens del.
+- Foreldrepenger finnes ikke i tabellen og mangler foreløpig.
+
+## Statlige innkjøpere
+- `data/kjopere/` har tildelte kontrakter fra TED for 15 store statlige innkjøpere siden november 2023, summert per leverandør med org.nr. fra Enhetsregisteret.
+- Hver innkjøper kobles til budsjettkapitlet som finansierer den (`budsjett.kapittel`), eller til helseforetaket når det finnes som egen node. Panelet viser de største leverandørene og signalene om konkurranse.
+- Beløpene er tildelt kontraktsverdi, ofte maksimal ramme for rammeavtaler, og over flere år. De er ikke utbetalinger og legges ikke inn i pengestrømmen, men vises i panelet og på selskapssidene.
+
+## Jordbruket
+- Landbruksdirektoratet publiserer produksjons- og avløsertilskudd per jordbruksforetak med org.nr., kommune og beløp per ordning. Utbetalte søknader har godkjente verdier, søknader under behandling har omsøkte verdier.
+- Post 1150.74 (Direkte tilskudd) fordeles på fylkene og deretter på de 20 største foretakene i hvert fylke etter andelene i søknadsåret. Strømmen er merket «beregnet», mens panelet viser de faktiske beløpene.
+- Pristilskudd (post 73) og velferdsordninger (post 78) er ikke fordelt ennå.
+
+## Universiteter og høyskoler
+- DBH-tabell 700 har saldobalansen til de statlige institusjonene. Konto 3900, 3901, 3902 og 3905 er inntekt fra bevilgning fra Kunnskapsdepartementet. Videreformidling (3903, 3908) er holdt utenfor.
+- Post 260.50 fordeles på universitetene og høyskolene etter denne andelen, merket «beregnet». Direktorater i samme tabell (HK-dir, Sikt, NOKUT og andre) er holdt utenfor.
+- Den faktiske fordelingen står i Prop. 1 S og tildelingsbrevene, men regjeringen.no stenger for automatiske kall.
 
 ## Støtteregisteret
 - Alle tildelinger med tildelingsdato i fjoråret hentes (rundt 6 000) og summeres per giver og mottaker (org.nr.). De 150 største mottakerne per giver lagres med navn; resten summeres.
