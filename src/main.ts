@@ -285,6 +285,7 @@ function panelProject(id: string) {
 // ---------- Ruting ----------
 let current = '';
 function go(id: string) {
+  if (id.startsWith('#')) { location.hash = id.slice(1); document.getElementById(id.slice(1))?.scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
   location.hash = (id.startsWith('prosjekt-') ? 'p-' : 'n-') + id;
 }
 function route() {
@@ -315,14 +316,21 @@ function setupSearch() {
   const q = $<HTMLInputElement>('q'), hits = $('hits');
   const norm = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '');
   const all = [...byId.values()].filter((n) => !n.synth);
-  let sel = 0, res: RNode[] = [];
+  // Historiene og signalene er også søkbare, så «konsulent» eller «Nav» gir funnene først.
+  const extra = [...document.querySelectorAll<HTMLElement>('#stories .story')].map((a) => ({ id: '#' + a.id, navn: `${a.querySelector('.sbig')?.textContent ?? ''} ${a.querySelector('h3')?.textContent ?? ''}`.trim(), sub: 'Visste du at', txt: a.textContent ?? '' }))
+    .concat(groupedSignals(G.signaler.filter((s) => s.styrke !== 'ukjent')).map((s) => ({ id: s.noder[0], navn: s.tittel, sub: 'Signal', txt: `${s.tittel} ${s.sammendrag}` })));
+  type Hit = { id: string; navn: string; sub: string };
+  let sel = 0, res: Hit[] = [];
   const show = () => {
     const t = norm(q.value.trim());
     if (t.length < 2) { hits.hidden = true; q.setAttribute('aria-expanded', 'false'); return; }
-    res = all.filter((n) => norm(`${n.navn} ${n.kort ?? ''} ${n.kap ? 'kap ' + n.kap : ''}`).includes(t))
-      .sort((a, b) => Number(norm(b.navn).startsWith(t)) - Number(norm(a.navn).startsWith(t)) || value(b) - value(a)).slice(0, 8);
+    const ex = extra.filter((x) => norm(x.txt).includes(t)).slice(0, 3);
+    const ns = all.filter((n) => norm(`${n.navn} ${n.kort ?? ''} ${n.kap ? 'kap ' + n.kap : ''}`).includes(t))
+      .sort((a, b) => Number(norm(b.navn).startsWith(t)) - Number(norm(a.navn).startsWith(t)) || value(b) - value(a)).slice(0, 8 - ex.length)
+      .map((n) => ({ id: n.id, navn: n.navn, sub: `${n.type === 'kapittel' && n.kap ? 'kap. ' + n.kap : TYPE[n.type]}${n.type !== 'prosjekt' ? ' · ' + fmtKr(value(n)) : ''}` }));
+    res = [...ex, ...ns];
     sel = 0;
-    hits.innerHTML = res.length ? res.map((n, i) => `<li role="option" id="hit${i}" aria-selected="${i === sel}" data-go="${esc(n.id)}"><span>${esc(n.navn)}</span><small>${esc(n.type === 'kapittel' && n.kap ? 'kap. ' + n.kap : TYPE[n.type])}${n.type !== 'prosjekt' ? ' · ' + fmtKr(value(n)) : ''}</small></li>`).join('') : '<li>Ingen treff. Prøv et annet ord.</li>';
+    hits.innerHTML = res.length ? res.map((n, i) => `<li role="option" id="hit${i}" aria-selected="${i === sel}" data-go="${esc(n.id)}"><span>${esc(n.navn)}</span><small>${esc(n.sub)}</small></li>`).join('') : '<li>Ingen treff. Prøv et annet ord.</li>';
     hits.hidden = false; q.setAttribute('aria-expanded', 'true');
   };
   q.addEventListener('input', show);
@@ -332,7 +340,7 @@ function setupSearch() {
       e.preventDefault(); sel = (sel + (e.key === 'ArrowDown' ? 1 : -1) + res.length) % res.length;
       hits.querySelectorAll('li').forEach((li, i) => li.setAttribute('aria-selected', String(i === sel)));
       q.setAttribute('aria-activedescendant', 'hit' + sel);
-    } else if (e.key === 'Enter' && res[sel]) { go(res[sel].id); q.value = ''; hits.hidden = true; $('stage').scrollIntoView({ block: 'nearest' }); }
+    } else if (e.key === 'Enter' && res[sel]) { const id = res[sel].id; go(id); q.value = ''; hits.hidden = true; if (!id.startsWith('#')) $('stage').scrollIntoView({ block: 'nearest' }); }
     else if (e.key === 'Escape') hits.hidden = true;
   });
   hits.addEventListener('click', (e) => { const li = (e.target as Element).closest('[data-go]') as HTMLElement | null; if (li) { go(li.dataset.go!); q.value = ''; hits.hidden = true; } });
@@ -752,8 +760,8 @@ async function main() {
     try { localStorage.setItem('skatteflyt:skatt', ti.value); } catch { /* ignorer */ }
     const n = byId.get(current); if (n && n.type !== 'prosjekt') panelNode(n);
   });
-  setupSearch();
   setupStories();
+  setupSearch();
   setupProjects();
   setupShare();
   setupSignals();
