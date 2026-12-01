@@ -3,7 +3,6 @@
 Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal kunne drilles ned til hvem som faktisk får pengene**, med kilde på hvert tall. Øverst er det som gjøres nå.
 
 ## Pågår
-- [ ] Søk etter selskap på tvers av alle kilder (støtte, kontrakter, lederlønn) med én side per org.nr.
 
 ## Neste
 - [ ] Tilskudd (post 70–89) til navngitte mottakere: Forskningsrådets prosjektbank, Kulturrådet, Innovasjon Norge, Enova, Landbruksdirektoratet. Én kilde om gangen, med kontrollsum mot posten.
@@ -20,6 +19,7 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 - [ ] Kontroll: regnskap mot bevilgning per kapittel, varsle om kapitler som mangler kobling.
 
 ## Ferdig
+- [x] Selskapssider (#o-orgnr): søk etter selskap, se støtte og kontrakter med strøm fra giverne.
 - [x] Helseforetak under hvert RHF, med regnskap etter kostnadstype og tjeneste (SSB 14022).
 - [x] Støtteregisteret: navngitte selskaper som fikk støtte, per giver (Enova, Innovasjon Norge, Forskningsrådet m.fl.).
 - [x] Hva driftspengene går til per kapittel (artskonto), og proveniens (rådata, tabell, beregning) på kildene.
@@ -30,3 +30,7 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 - [x] KOSTRA: tjenester per kommune, og rammetilskudd fordelt på alle kommuner og fylkeskommuner.
 - [x] Lederlønn og direktører per virksomhet; helseforetak koblet til RHF.
 - [x] Prosjekter med TED-kontrakter, antall tilbud og prosedyre.
+
+## Notater
+- Nav sine statistikkfiler (mottakere per ordning) er Excel med varierende oppsett per ordning. Antall mottakere og snittutbetaling for folketrygden krever en egen parser per fil; utsatt.
+- data/kjopere/ (fra prosjekt-tråden): største leverandører per statlig innkjøper fra TED. Skal kobles inn i kapittelpanelet og selskapssidene når det er på main.

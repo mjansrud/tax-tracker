@@ -281,10 +281,56 @@ function panelProject(id: string) {
 // ---------- Ruting ----------
 let current = '';
 function go(id: string) {
-  location.hash = (id.startsWith('prosjekt-') ? 'p-' : 'n-') + id;
+  location.hash = id.startsWith('org-') ? 'o-' + id.slice(4) : (id.startsWith('prosjekt-') ? 'p-' : 'n-') + id;
+}
+
+// ---------- Selskaper og organisasjoner: alt vi vet om ett org.nr. ----------
+interface Org { orgnr: string; navn: string; stotte: { giver: string; node: string | null; sum: number; antall: number; formaal: string | null }[];
+  kontrakter: { prosjekt: string; navn: string; belop: number | null; delt: boolean }[]; node?: string }
+const orgs = new Map<string, Org>();
+function buildOrgs() {
+  const get = (orgnr: string, navn: string) => { const o = orgs.get(orgnr) ?? { orgnr, navn, stotte: [], kontrakter: [] }; orgs.set(orgnr, o); return o; };
+  for (const g of G.stotte?.givere ?? []) for (const m of g.mottakere) get(m.orgnr, titleCase(m.navn)).stotte.push({ giver: titleCase(g.navn), node: g.node, sum: m.sum, antall: m.antall, formaal: m.formaal });
+  for (const [pid, d] of Object.entries<any>(G.prosjekter ?? {})) for (const k of d.prosjekt?.kontrakter ?? []) {
+    const nr = k.leverandor?.orgnr; if (!nr || !/^\d{9}$/.test(nr)) continue;
+    const navn = d.aktorer?.[nr]?.navn ?? k.leverandor?.navn ?? nr;
+    get(nr, titleCase(navn)).kontrakter.push({ prosjekt: pid, navn: k.navn, belop: k.belop_nok ?? k.delt_verdi_nok ?? null, delt: !k.belop_nok && !!k.delt_verdi_nok });
+  }
+  for (const v of G.virksomheter ?? []) { const o = orgs.get(v.orgnr); if (o && v.node) o.node = v.node; }
+}
+function orgRoute(orgnr: string) {
+  const o = orgs.get(orgnr);
+  if (!o) { location.hash = ''; return; }
+  current = 'org-' + orgnr;
+  $('crumbs').innerHTML = `<button data-go="statskassen">Statskassen</button><i>›</i><button aria-current="page">${esc(o.navn)}</button>`;
+  const left = new Map<string, { node: any; value: number }>();
+  for (const s of o.stotte) {
+    const id = s.node ?? 'stotte-' + s.giver; const n = s.node ? byId.get(s.node) : undefined;
+    const e = left.get(id) ?? { node: n ? { ...vnode(n), label: s.giver } : { id, label: s.giver, value: 0, clickable: false }, value: 0 };
+    e.value += s.sum; left.set(id, e);
+  }
+  for (const k of o.kontrakter) if (k.belop) {
+    const id = k.prosjekt; const n = byId.get(id);
+    const e = left.get(id) ?? { node: n ? vnode(n) : { id, label: id, value: 0, clickable: false }, value: 0 };
+    e.value += k.belop; left.set(id, e);
+  }
+  const ls = [...left.values()].sort((a, b) => b.value - a.value);
+  const tot = ls.reduce((s, l) => s + l.value, 0);
+  $('hint').textContent = 'Strømmene viser støtte og kontrakter selskapet har fått fra det offentlige, slik de står i Støtteregisteret og i prosjektenes kontrakter. Beløpene gjelder ulike år og er tildelt, ikke nødvendigvis utbetalt.';
+  if (($('flow') as any).querySelector('rect:not(.n)')) ($('flow') as any).replaceChildren();
+  flow.render({ center: { id: 'org-' + orgnr, label: o.navn, value: Math.max(tot, 1), clickable: false }, left: ls.map((l) => ({ node: { ...l.node, value: l.value }, value: l.value })), right: [] });
+  const S = G.stotte;
+  $('panel').innerHTML = `<p class="type">Selskap eller organisasjon · org.nr. ${orgnr}</p><h2>${esc(o.navn)}</h2>
+    <p class="amount">${fmtKr(tot)}</p><p class="sub">Registrert støtte og kontrakter fra det offentlige i dataene våre.</p>
+    ${o.stotte.length ? `<h3>Støtte (${S?.aar})</h3><ul class="lst">${o.stotte.sort((a, b) => b.sum - a.sum).map((s) => `<li><span style="flex:1;color:inherit;white-space:normal">${s.node ? `<button data-go="${esc(s.node)}">${esc(s.giver)}</button>` : esc(s.giver)}${s.formaal ? `<div class="sure">${esc(s.formaal)}</div>` : ''}${s.antall > 1 ? `<div class="sure">${s.antall} tildelinger</div>` : ''}</span><span>${fmtKr(s.sum)}</span></li>`).join('')}</ul>` : ''}
+    ${o.kontrakter.length ? `<h3>Kontrakter i store prosjekter</h3><ul class="lst">${o.kontrakter.map((k) => `<li><span style="flex:1;color:inherit;white-space:normal"><button data-go="${esc(k.prosjekt)}">${esc(byId.get(k.prosjekt)?.navn ?? k.prosjekt)}</button><div class="sure">${esc(k.navn)}</div></span><span>${k.belop ? fmtKr(k.belop) + (k.delt ? '*' : '') : '–'}</span></li>`).join('')}</ul>${o.kontrakter.some((k) => k.delt) ? '<p class="sub">* Rammeavtale delt mellom flere leverandører. Beløpet er den samlede rammen.</p>' : ''}` : ''}
+    ${o.node ? `<p><button data-go="${esc(o.node)}">Se virksomheten i budsjettet</button></p>` : ''}
+    <p class="src">Mer om selskapet: <a href="${brreg(orgnr)}" rel="noopener">Enhetsregisteret</a>${S ? ` · Støtte: <a href="${esc(G.kilder[S.kilde]?.url ?? '')}" rel="noopener">Støtteregisteret</a>` : ''}</p>`;
+  document.title = `${o.navn} – Skatteflyt`;
 }
 function route() {
   const h = location.hash.slice(1);
+  if (h.startsWith('o-')) { if (current !== 'org-' + h.slice(2)) orgRoute(h.slice(2)); return; }
   let id = h.startsWith('n-') || h.startsWith('p-') ? h.slice(2) : 'statskassen';
   if (!byId.has(id)) id = 'statskassen';
   if (id === current) return;
@@ -314,10 +360,14 @@ function setupSearch() {
   const show = () => {
     const t = norm(q.value.trim());
     if (t.length < 2) { hits.hidden = true; q.setAttribute('aria-expanded', 'false'); return; }
-    res = all.filter((n) => norm(`${n.navn} ${n.kort ?? ''} ${n.kap ? 'kap ' + n.kap : ''}`).includes(t))
-      .sort((a, b) => Number(norm(b.navn).startsWith(t)) - Number(norm(a.navn).startsWith(t)) || value(b) - value(a)).slice(0, 8);
+    const nodeHits = all.filter((n) => norm(`${n.navn} ${n.kort ?? ''} ${n.kap ? 'kap ' + n.kap : ''}`).includes(t))
+      .sort((a, b) => Number(norm(b.navn).startsWith(t)) - Number(norm(a.navn).startsWith(t)) || value(b) - value(a));
+    const orgHits = [...orgs.values()].filter((o) => norm(o.navn).includes(t) || o.orgnr === t)
+      .map((o) => ({ id: 'org-' + o.orgnr, navn: o.navn, type: 'org', sum: o.stotte.reduce((s, x) => s + x.sum, 0) + o.kontrakter.reduce((s, x) => s + (x.belop ?? 0), 0) } as any))
+      .sort((a, b) => Number(norm(b.navn).startsWith(t)) - Number(norm(a.navn).startsWith(t)) || b.sum - a.sum);
+    res = [...nodeHits.slice(0, orgHits.length ? 6 : 8), ...orgHits.slice(0, 8 - Math.min(6, nodeHits.length))].slice(0, 8);
     sel = 0;
-    hits.innerHTML = res.length ? res.map((n, i) => `<li role="option" id="hit${i}" aria-selected="${i === sel}" data-go="${esc(n.id)}"><span>${esc(n.navn)}</span><small>${esc(n.type === 'kapittel' && n.kap ? 'kap. ' + n.kap : TYPE[n.type])}${n.type !== 'prosjekt' ? ' · ' + fmtKr(value(n)) : ''}</small></li>`).join('') : '<li>Ingen treff. Prøv et annet ord.</li>';
+    hits.innerHTML = res.length ? res.map((n, i) => `<li role="option" id="hit${i}" aria-selected="${i === sel}" data-go="${esc(n.id)}"><span>${esc(n.navn)}</span><small>${(n as any).type === 'org' ? `selskap · ${fmtKr((n as any).sum)}` : esc(n.type === 'kapittel' && n.kap ? 'kap. ' + n.kap : TYPE[n.type])}${(n as any).type !== 'org' && n.type !== 'prosjekt' ? ' · ' + fmtKr(value(n)) : ''}</small></li>`).join('') : '<li>Ingen treff. Prøv et annet ord.</li>';
     hits.hidden = false; q.setAttribute('aria-expanded', 'true');
   };
   q.addEventListener('input', show);
@@ -449,10 +499,12 @@ const brreg = (orgnr: string) => `https://virksomhet.brreg.no/nb/oppslag/enheter
 const titleCase = (s: string) => s.toLowerCase().replace(/(^|[\s\-(/])(\p{L})/gu, (m, a, b) => a + b.toUpperCase()).replace(/\b(As|Asa|Sf|Hf|Ks|Da|Ans|Sa|Iks)\b/g, (m) => m.toUpperCase());
 function stottePanel(id: string) {
   const S = G.stotte; if (!S) return '';
-  const g = S.givere.find((x) => x.node === id); if (!g) return '';
+  const n = byId.get(id);
+  const kapId = n?.type === 'post' && Number(n.post) >= 50 ? `kap-${n.kap}` : null;
+  const g = S.givere.find((x) => x.node === id) ?? (kapId ? S.givere.find((x) => x.node === kapId) : undefined); if (!g) return '';
   return `<h3>Hvem fikk støtte (${S.aar})</h3>
     <p class="sub">${titleCase(g.navn)} ga ${fmtKr(g.sum)} til ${g.antallMottakere.toLocaleString('nb-NO')} mottakere i ${g.antall.toLocaleString('nb-NO')} tildelinger.${g.merknad ? ' ' + esc(g.merknad) : ''}</p>
-    <ul class="lst">${g.mottakere.slice(0, 8).map((m) => `<li><a href="${brreg(m.orgnr)}" rel="noopener" style="flex:1;padding:9px 0;white-space:normal">${esc(titleCase(m.navn))}</a><span>${fmtKr(m.sum)}</span></li>`).join('')}</ul>
+    <ul class="lst">${g.mottakere.slice(0, 8).map((m) => `<li><a href="#o-${m.orgnr}" style="flex:1;padding:9px 0;white-space:normal">${esc(titleCase(m.navn))}</a><span>${fmtKr(m.sum)}</span></li>`).join('')}</ul>
     <p class="sub"><a href="#stotte" data-giver="${esc(g.orgnr)}">Se alle mottakere</a> · <a href="${esc(G.kilder[S.kilde]?.url ?? '')}" rel="noopener">Kilde</a></p>`;
 }
 function setupStotte() {
@@ -465,7 +517,7 @@ function setupStotte() {
     const rows = g.mottakere.filter((m) => !q || m.navn.toLowerCase().includes(q));
     const show = all || q ? rows : rows.slice(0, 15);
     $('stinfo').innerHTML = `<p><b>${esc(titleCase(g.navn))}</b> ga ${fmtKr(g.sum)} i ${g.antall.toLocaleString('nb-NO')} tildelinger til ${g.antallMottakere.toLocaleString('nb-NO')} mottakere i ${S.aar}.${g.node ? ` <a href="#n-${esc(g.node)}">Se i pengestrømmen</a>.` : ''}</p>${g.merknad ? `<p class="sub">${esc(g.merknad)}</p>` : ''}`;
-    $('sttab').innerHTML = `<thead><tr><th>Mottaker</th><th>Formål</th><th class="num">Tildelinger</th><th class="num">Beløp</th></tr></thead><tbody>${show.map((m) => `<tr><td><a href="${brreg(m.orgnr)}" rel="noopener">${esc(titleCase(m.navn))}</a><div class="sure">org.nr. ${m.orgnr}</div></td><td><span class="sure">${esc(m.formaal ?? '')}</span></td><td class="num">${m.antall}</td><td class="num">${fmtKr(m.sum)}</td></tr>`).join('')}${!q && all && g.resten.antall ? `<tr><td colspan="3">${g.resten.antall.toLocaleString('nb-NO')} mindre mottakere</td><td class="num">${fmtKr(g.resten.sum)}</td></tr>` : ''}</tbody>`;
+    $('sttab').innerHTML = `<thead><tr><th>Mottaker</th><th>Formål</th><th class="num">Tildelinger</th><th class="num">Beløp</th></tr></thead><tbody>${show.map((m) => `<tr><td><a href="#o-${m.orgnr}">${esc(titleCase(m.navn))}</a><div class="sure">org.nr. ${m.orgnr}</div></td><td><span class="sure">${esc(m.formaal ?? '')}</span></td><td class="num">${m.antall}</td><td class="num">${fmtKr(m.sum)}</td></tr>`).join('')}${!q && all && g.resten.antall ? `<tr><td colspan="3">${g.resten.antall.toLocaleString('nb-NO')} mindre mottakere</td><td class="num">${fmtKr(g.resten.sum)}</td></tr>` : ''}</tbody>`;
     const b = $('stmore'); b.hidden = !!q || rows.length <= 15; b.textContent = all ? 'Vis færre' : `Vis de ${rows.length} største`;
     chips();
   };
@@ -655,6 +707,7 @@ async function main() {
     try { localStorage.setItem('skatteflyt:skatt', ti.value); } catch { /* ignorer */ }
     const n = byId.get(current); if (n && n.type !== 'prosjekt') panelNode(n);
   });
+  buildOrgs();
   setupSearch();
   setupSignals();
   hundred();
