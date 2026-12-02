@@ -1659,6 +1659,7 @@ async function main() {
     if (oppdater) { ti.value = Math.round(sk.staten).toLocaleString('nb-NO'); ti.dispatchEvent(new Event('input')); }
   };
   try { const l = localStorage.getItem('skatteflyt:lonn'); if (l) { lonnInp.value = l; visLonn(false); } } catch { /* privat modus */ }
+  $('tilflyt').addEventListener('click', () => $('flyt').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }));
   lonnInp.addEventListener('input', () => { visLonn(true); try { localStorage.setItem('skatteflyt:lonn', lonnInp.value); } catch { /* ignorer */ } });
   let oversikt = false;
   // Mottakertabellen henter hele mottakerregisteret, så den lastes først når siden den ligger på vises
