@@ -442,3 +442,8 @@ svg g.ico{color:var(--mut);fill:none;stroke:currentColor;stroke-width:2;stroke-l
 
 .avdl{margin-top:10px}.avdl .lnk{background:none;border:0;padding:0;color:var(--ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer;font-size:14px}
 .hfdato{margin:14px 0 0}
+
+/* Førstegangshint over valgene i strømmen */
+svg text.forste{fill:var(--accink);font-size:12px;font-weight:500;animation:forste 1.2s ease-out .6s both}
+@keyframes forste{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){svg text.forste{animation:none}}
