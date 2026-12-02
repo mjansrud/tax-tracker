@@ -11,7 +11,7 @@
     "enhet": "signaler",
     "tekst": "5 virksomheter med minst to signaler"
    },
-   "ingress": "Hver analyse for seg viser en liste. Når vi legger dem oppå hverandre, skiller Forsvarsmateriell seg ut: konsulentkjøpene gikk fra 388 mill. kr til 1,3 mrd. kr, 23 av 43 delkontrakter fikk bare ett tilbud, lønnskostnadene økte 20 % ut over lønnsveksten, og virksomheten varslet 12 direkte tildelinger. I alt 5 virksomheter når terskelen i minst to av de fire analysene. Uavhengig av dette fikk Forsvarsmateriell revisjonsberetning med forbehold fra Riksrevisjonen for 2025, fordi Riksrevisjonen ikke kunne konkludere på at leverandørgjeld (1,4 mrd. kr) og annen kortsiktig gjeld (1,3 mrd. kr) var uten feil.",
+   "ingress": "Hver analyse for seg viser en liste. Når vi legger dem oppå hverandre, skiller Forsvarsmateriell seg ut: konsulentkjøpene gikk fra 388 mill kr til 1,3 mrd kr, 23 av 43 delkontrakter fikk bare ett tilbud, lønnskostnadene økte 20 % ut over lønnsveksten, og virksomheten varslet 12 direkte tildelinger. I alt 5 virksomheter når terskelen i minst to av de fire analysene. Uavhengig av dette fikk Forsvarsmateriell revisjonsberetning med forbehold fra Riksrevisjonen for 2025, fordi Riksrevisjonen ikke kunne konkludere på at leverandørgjeld (1,4 mrd. kr) og annen kortsiktig gjeld (1,3 mrd. kr) var uten feil.",
    "fil": "data/innsikt/flere-signaler.json",
    "csv": "data/innsikt/flere-signaler.csv",
    "skript": "analyse/profiler.py"
@@ -25,7 +25,7 @@
     "enhet": "ordninger",
     "tekst": "12 av 87 ordninger over vedtatt alle fem år, 10 under alle fem år"
    },
-   "ingress": "For regelstyrte ordninger som trygd og stønader vedtar Stortinget et anslag (overslagsbevilgning). Av 87 slike poster som fantes alle fem årene, endte 12 over anslaget hvert år og 10 under hvert år. Hvis bommene var tilfeldige, ville vi ventet rundt 3 i hver gruppe. Størst er arbeidsavklaringspenger: 12,7 mrd. kr mer enn vedtatt over fem år. Til sammen ble de 12 ordningene 25,5 mrd. kr dyrere enn vedtatt, mens de 10 som alltid lå under brukte 1,2 mrd. kr mindre. For alle de 12 ordningene la Stortinget til minst halvparten av merbehovet underveis i året, i revidert budsjett eller nysalderingen.",
+   "ingress": "For regelstyrte ordninger som trygd og stønader vedtar Stortinget et anslag (overslagsbevilgning). Av 87 slike poster som fantes alle fem årene, endte 12 over anslaget hvert år og 10 under hvert år. Hvis bommene var tilfeldige, ville vi ventet rundt 3 i hver gruppe. Størst er arbeidsavklaringspenger: 12,7 mrd kr mer enn vedtatt over fem år. Til sammen ble de 12 ordningene 25,5 mrd kr dyrere enn vedtatt, mens de 10 som alltid lå under brukte 1,2 mrd kr mindre. For alle de 12 ordningene la Stortinget til minst halvparten av merbehovet underveis i året, i revidert budsjett eller nysalderingen.",
    "fil": "data/innsikt/overslag-samme-retning.json",
    "csv": "data/innsikt/overslag-samme-retning.csv",
    "skript": "analyse/treffsikkerhet.py"
@@ -37,9 +37,9 @@
    "tall": {
     "verdi": 14,
     "enhet": "poster",
-    "tekst": "14 poster over bevilgningen i minst to år, til sammen 2,4 mrd. kr"
+    "tekst": "14 poster over bevilgningen i minst to år, til sammen 2,4 mrd kr"
    },
-   "ingress": "Etter bevilgningsreglementet kan staten ikke bruke mer enn Stortinget har bevilget, med mindre Stortinget har gitt en fullmakt. Vi har sammenlignet regnskapet med samlet bevilgning for hver utgiftspost i 2021–2025, og trukket fra overskridelser som kan forklares med fullmakter som står i dataene. 14 poster brukte likevel minst 10 mill. kr mer enn bevilget i minst to av årene, til sammen 2,4 mrd. kr. 9 av dem er ytelser i folketrygden som mangler stikkordet «overslagsbevilgning». Størst er legemidler (kap. 2751 post 70), med 374 mill. kr over bevilgningen.",
+   "ingress": "Etter bevilgningsreglementet kan staten ikke bruke mer enn Stortinget har bevilget, med mindre Stortinget har gitt en fullmakt. Vi har sammenlignet regnskapet med samlet bevilgning for hver utgiftspost i 2021–2025, og trukket fra overskridelser som kan forklares med fullmakter som står i dataene. 14 poster brukte likevel minst 10 mill. kr mer enn bevilget i minst to av årene, til sammen 2,4 mrd kr. 9 av dem er ytelser i folketrygden som mangler stikkordet «overslagsbevilgning». Størst er legemidler (kap. 2751 post 70), med 374 mill kr over bevilgningen.",
    "fil": "data/innsikt/brukt-mer-enn-bevilget.json",
    "csv": "data/innsikt/brukt-mer-enn-bevilget.csv",
    "skript": "analyse/merutgifter.py"
@@ -47,13 +47,13 @@
   {
    "id": "ubrukt-overfort",
    "tema": "Budsjett mot regnskap",
-   "tittel": "34,4 mrd. kr av bevilgningene for 2025 ble ikke brukt og er overført til 2026, det høyeste på minst seks år",
+   "tittel": "34,4 mrd kr av bevilgningene for 2025 ble ikke brukt og er overført til 2026, det høyeste på minst seks år",
    "tall": {
     "verdi": 34439179000,
     "enhet": "kr",
-    "tekst": "34,4 mrd. kr overført fra 2025 til 2026"
+    "tekst": "34,4 mrd kr overført fra 2025 til 2026"
    },
-   "ingress": "Når en bevilgning ikke blir brukt opp, kan resten på mange poster tas med til neste år. Fra 2025 til 2026 ble 34,4 mrd. kr overført på denne måten, 51 % mer enn året før. De fem foregående årene lå beløpet mellom 20,8 mrd. kr og 26,9 mrd. kr. 12,1 mrd. kr av det som ble overført til 2026, 35 %, er på Forsvarsdepartementets kapitler, mest til materiellinvesteringer. Riksrevisjonen har pekt på at tilleggsbevilgningene har økt etter 2019, og at store beløp vedtatt sent i året blir overført.",
+   "ingress": "Når en bevilgning ikke blir brukt opp, kan resten på mange poster tas med til neste år. Fra 2025 til 2026 ble 34,4 mrd kr overført på denne måten, 51 % mer enn året før. De fem foregående årene lå beløpet mellom 20,8 mrd kr og 26,9 mrd kr. 12,1 mrd kr av det som ble overført til 2026, 35 %, er på Forsvarsdepartementets kapitler, mest til materiellinvesteringer. Riksrevisjonen har pekt på at tilleggsbevilgningene har økt etter 2019, og at store beløp vedtatt sent i året blir overført.",
    "fil": "data/innsikt/ubrukt-overfort.json",
    "csv": "data/innsikt/ubrukt-overfort.csv",
    "skript": "analyse/treffsikkerhet.py"
@@ -65,9 +65,9 @@
    "tall": {
     "verdi": 6275838000,
     "enhet": "kr",
-    "tekst": "6,3 mrd. kr mindre enn vedtatt i 5 kapitler, 2021–2025"
+    "tekst": "6,3 mrd kr mindre enn vedtatt i 5 kapitler, 2021–2025"
    },
-   "ingress": "Av 240 kapitler med over 100 mill. kr i budsjettet for 2025 og tall for alle fem årene, traff 38 innenfor ±5 % av vedtaket hvert år. 5 kapitler brukte derimot minst 10 % mindre enn vedtatt hvert eneste år 2021–2025, til sammen 6,3 mrd. kr. Størst er redningshelikoptertjenesten (3,9 mrd. kr).",
+   "ingress": "Av 240 kapitler med over 100 mill. kr i budsjettet for 2025 og tall for alle fem årene, traff 38 innenfor ±5 % av vedtaket hvert år. 5 kapitler brukte derimot minst 10 % mindre enn vedtatt hvert eneste år 2021–2025, til sammen 6,3 mrd kr. Størst er redningshelikoptertjenesten (3,9 mrd kr).",
    "fil": "data/innsikt/brukt-mindre-enn-vedtatt.json",
    "csv": "data/innsikt/brukt-mindre-enn-vedtatt.csv",
    "skript": "analyse/treffsikkerhet.py"
@@ -95,7 +95,7 @@
     "enhet": "kunngjøringer",
     "tekst": "860 intensjonskunngjøringer om direkte tildeling, 2024–2025"
    },
-   "ingress": "Når en offentlig oppdragsgiver vil kjøpe noe over EØS-terskelen uten konkurranse, kan den varsle det i en intensjonskunngjøring. I 2024 og 2025 kom det 860 slike fra norske oppdragsgivere. SYKEHUSINNKJØP HF står alene for 229, de fleste innen medisinsk utstyr og legemidler. Resten av helseforetakene har 83. De største oppgitte verdiene er Nye Veier (6,3 mrd. kr, bygg og anlegg), Nye Veier (4,0 mrd. kr, bygg og anlegg), VOIS - Vestfold Offentlige Innkjøpssamarbeid (550 mill. kr, helse- og sosialtjenester).",
+   "ingress": "Når en offentlig oppdragsgiver vil kjøpe noe over EØS-terskelen uten konkurranse, kan den varsle det i en intensjonskunngjøring. I 2024 og 2025 kom det 860 slike fra norske oppdragsgivere. SYKEHUSINNKJØP HF står alene for 229, de fleste innen medisinsk utstyr og legemidler. Resten av helseforetakene har 83. De største oppgitte verdiene er Nye Veier (6,3 mrd kr, bygg og anlegg), Nye Veier (4,0 mrd kr, bygg og anlegg), VOIS - Vestfold Offentlige Innkjøpssamarbeid (550 mill kr, helse- og sosialtjenester).",
    "fil": "data/innsikt/uten-konkurranse.json",
    "csv": "data/innsikt/uten-konkurranse.csv",
    "skript": "analyse/konkurranse.py"
@@ -135,9 +135,9 @@
    "tall": {
     "verdi": 9.4,
     "enhet": "%",
-    "tekst": "9 % vekst i lønnsvolum 2021–2025, 8,8 mrd. kr i 2025-kroner"
+    "tekst": "9 % vekst i lønnsvolum 2021–2025, 8,8 mrd kr i 2025-kroner"
    },
-   "ingress": "De 149 statlige virksomhetene som fører regnskap direkte mot statsbudsjettet, betalte 102,6 mrd. kr i lønn i 2025, mot 77,1 mrd. kr i 2021. Den gjennomsnittlige årslønnen i Norge steg 22 % i samme periode. Resten, 8,8 mrd. kr eller 9 %, er vekst i antall årsverk, stillingsnivå eller overtid. Forsvarsdepartementets område står for 5,1 mrd. kr av dette, 58 %. Forsvaret alene økte lønnskostnadene fra 12,2 mrd. kr til 19,1 mrd. kr.",
+   "ingress": "De 149 statlige virksomhetene som fører regnskap direkte mot statsbudsjettet, betalte 102,6 mrd kr i lønn i 2025, mot 77,1 mrd kr i 2021. Den gjennomsnittlige årslønnen i Norge steg 22 % i samme periode. Resten, 8,8 mrd kr eller 9 %, er vekst i antall årsverk, stillingsnivå eller overtid. Forsvarsdepartementets område står for 5,1 mrd kr av dette, 58 %. Forsvaret alene økte lønnskostnadene fra 12,2 mrd kr til 19,1 mrd kr.",
    "fil": "data/innsikt/staten-vokser.json",
    "csv": "data/innsikt/staten-vokser.csv",
    "skript": "analyse/lonnsvekst.py"
@@ -149,9 +149,9 @@
    "tall": {
     "verdi": 12920429539,
     "enhet": "kr",
-    "tekst": "12,9 mrd. kr til konsulenter i 2025"
+    "tekst": "12,9 mrd kr til konsulenter i 2025"
    },
-   "ingress": "Statlige virksomheter i bevilgningsregnskapet kjøpte konsulenttjenester for 12,9 mrd. kr i 2025. For de 162 virksomhetene som er med alle fem årene, økte kjøpene med 13 % fra 2021, men prisene steg 19 %, så i faste kroner er det en endring på −5 %. Lønnskostnadene i de samme virksomhetene økte 33 % i samme periode. Bak gjennomsnittet skjuler det seg store forskjeller: Forsvarsmateriell kjøpte for 1,3 mrd. kr i 2025 mot 388 mill. kr i 2021. 43 % av alle konsulentkjøp i 2025 var IKT-utvikling. I de samme virksomhetene økte kjøp av andre tjenester, som ikke regnes som konsulenter, 34 % i faste kroner, til 26,0 mrd. kr.",
+   "ingress": "Statlige virksomheter i bevilgningsregnskapet kjøpte konsulenttjenester for 12,9 mrd kr i 2025. For de 162 virksomhetene som er med alle fem årene, økte kjøpene med 13 % fra 2021, men prisene steg 19 %, så i faste kroner er det en endring på −5 %. Lønnskostnadene i de samme virksomhetene økte 33 % i samme periode. Bak gjennomsnittet skjuler det seg store forskjeller: Forsvarsmateriell kjøpte for 1,3 mrd kr i 2025 mot 388 mill kr i 2021. 43 % av alle konsulentkjøp i 2025 var IKT-utvikling. I de samme virksomhetene økte kjøp av andre tjenester, som ikke regnes som konsulenter, 34 % i faste kroner, til 26,0 mrd kr.",
    "fil": "data/innsikt/konsulenter-staten.json",
    "csv": "data/innsikt/konsulenter-staten.csv",
    "skript": "analyse/konsulenter.py"

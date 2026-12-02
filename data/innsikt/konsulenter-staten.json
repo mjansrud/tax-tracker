@@ -5,65 +5,65 @@
  "tall": {
   "verdi": 12920429539,
   "enhet": "kr",
-  "tekst": "12,9 mrd. kr til konsulenter i 2025"
+  "tekst": "12,9 mrd kr til konsulenter i 2025"
  },
- "ingress": "Statlige virksomheter i bevilgningsregnskapet kjøpte konsulenttjenester for 12,9 mrd. kr i 2025. For de 162 virksomhetene som er med alle fem årene, økte kjøpene med 13 % fra 2021, men prisene steg 19 %, så i faste kroner er det en endring på −5 %. Lønnskostnadene i de samme virksomhetene økte 33 % i samme periode. Bak gjennomsnittet skjuler det seg store forskjeller: Forsvarsmateriell kjøpte for 1,3 mrd. kr i 2025 mot 388 mill. kr i 2021. 43 % av alle konsulentkjøp i 2025 var IKT-utvikling. I de samme virksomhetene økte kjøp av andre tjenester, som ikke regnes som konsulenter, 34 % i faste kroner, til 26,0 mrd. kr.",
+ "ingress": "Statlige virksomheter i bevilgningsregnskapet kjøpte konsulenttjenester for 12,9 mrd kr i 2025. For de 162 virksomhetene som er med alle fem årene, økte kjøpene med 13 % fra 2021, men prisene steg 19 %, så i faste kroner er det en endring på −5 %. Lønnskostnadene i de samme virksomhetene økte 33 % i samme periode. Bak gjennomsnittet skjuler det seg store forskjeller: Forsvarsmateriell kjøpte for 1,3 mrd kr i 2025 mot 388 mill kr i 2021. 43 % av alle konsulentkjøp i 2025 var IKT-utvikling. I de samme virksomhetene økte kjøp av andre tjenester, som ikke regnes som konsulenter, 34 % i faste kroner, til 26,0 mrd kr.",
  "hvorfor_viktig": "Konsulentbruk er et av de mest omtalte effektiviseringsspørsmålene i staten. Totalen alene skjuler at noen få virksomheter står for mye av veksten.",
  "metode": "Summen av artskontoene 670–673 per organisasjonsnummer i DFØ sine rådata for bevilgningsregnskapet, desember hvert år, alle poster. Lønn er artskontoene 50x–51x. Faste kroner er regnet om med konsumprisindeksen (årsgjennomsnitt). Vekst sammenlignes bare for virksomheter som finnes alle fem årene. Topplistene viser virksomheter som kjøpte for minst 50 mill. kr (2025-kroner) i 2021.",
  "tabell": [
   {
    "Virksomhet": "Forsvarsmateriell",
-   "2021": "388 mill. kr",
-   "2025": "1,3 mrd. kr",
+   "2021": "388 mill kr",
+   "2025": "1,3 mrd kr",
    "Endring i faste kroner": "178 %",
    "Konsulenter i % av lønn, 2025": "84 %"
   },
   {
    "Virksomhet": "Politi- og lensmannsetaten",
-   "2021": "317 mill. kr",
-   "2025": "702 mill. kr",
+   "2021": "317 mill kr",
+   "2025": "702 mill kr",
    "Endring i faste kroner": "87 %",
    "Konsulenter i % av lønn, 2025": "4 %"
   },
   {
    "Virksomhet": "Forsvarsdepartementet",
-   "2021": "460 mill. kr",
-   "2025": "811 mill. kr",
+   "2021": "460 mill kr",
+   "2025": "811 mill kr",
    "Endring i faste kroner": "48 %",
    "Konsulenter i % av lønn, 2025": "202 %"
   },
   {
    "Virksomhet": "Statens kartverk",
-   "2021": "86 mill. kr",
-   "2025": "270 mill. kr",
+   "2021": "86 mill kr",
+   "2025": "270 mill kr",
    "Endring i faste kroner": "164 %",
    "Konsulenter i % av lønn, 2025": "45 %"
   },
   {
    "Virksomhet": "Utlendingsdirektoratet",
-   "2021": "149 mill. kr",
-   "2025": "311 mill. kr",
+   "2021": "149 mill kr",
+   "2025": "311 mill kr",
    "Endring i faste kroner": "76 %",
    "Konsulenter i % av lønn, 2025": "36 %"
   },
   {
    "Virksomhet": "Norges vassdrags- og energidirektorat (NVE)",
-   "2021": "164 mill. kr",
-   "2025": "316 mill. kr",
+   "2021": "164 mill kr",
+   "2025": "316 mill kr",
    "Endring i faste kroner": "62 %",
    "Konsulenter i % av lønn, 2025": "45 %"
   },
   {
    "Virksomhet": "Kriminalomsorgsdirektoratet",
-   "2021": "49 mill. kr",
-   "2025": "129 mill. kr",
+   "2021": "49 mill kr",
+   "2025": "129 mill kr",
    "Endring i faste kroner": "123 %",
    "Konsulenter i % av lønn, 2025": "3 %"
   },
   {
    "Virksomhet": "Norsk nukleær dekommisjonering",
-   "2021": "151 mill. kr",
-   "2025": "246 mill. kr",
+   "2021": "151 mill kr",
+   "2025": "246 mill kr",
    "Endring i faste kroner": "38 %",
    "Konsulenter i % av lønn, 2025": "173 %"
   }
@@ -72,36 +72,36 @@
  "tabell_under": [
   {
    "Virksomhet": "Statens vegvesen",
-   "2021": "2,8 mrd. kr",
-   "2025": "2,3 mrd. kr",
+   "2021": "2,8 mrd kr",
+   "2025": "2,3 mrd kr",
    "Endring i faste kroner": "−32 %",
    "Konsulenter i % av lønn, 2025": "52 %"
   },
   {
    "Virksomhet": "Skatteetaten",
-   "2021": "908 mill. kr",
-   "2025": "470 mill. kr",
+   "2021": "908 mill kr",
+   "2025": "470 mill kr",
    "Endring i faste kroner": "−56 %",
    "Konsulenter i % av lønn, 2025": "9 %"
   },
   {
    "Virksomhet": "Helsedirektoratet",
-   "2021": "410 mill. kr",
-   "2025": "295 mill. kr",
+   "2021": "410 mill kr",
+   "2025": "295 mill kr",
    "Endring i faste kroner": "−39 %",
    "Konsulenter i % av lønn, 2025": "35 %"
   },
   {
    "Virksomhet": "Utdanningsdirektoratet",
-   "2021": "277 mill. kr",
-   "2025": "209 mill. kr",
+   "2021": "277 mill kr",
+   "2025": "209 mill kr",
    "Endring i faste kroner": "−36 %",
    "Konsulenter i % av lønn, 2025": "67 %"
   },
   {
    "Virksomhet": "Direktoratet for forvaltning og økonomistyring (DFØ)",
-   "2021": "122 mill. kr",
-   "2025": "36 mill. kr",
+   "2021": "122 mill kr",
+   "2025": "36 mill kr",
    "Endring i faste kroner": "−75 %",
    "Konsulenter i % av lønn, 2025": "5 %"
   }
@@ -211,7 +211,7 @@
  ],
  "forbehold": [
   "Bare virksomheter som fører regnskap direkte mot bevilgningen (bruttobudsjetterte) er med. Universiteter, høyskoler og andre nettobudsjetterte virksomheter, helseforetak og statlige selskaper er ikke med.",
-  "Hvordan kjøp føres (konsulent eller annen fremmed tjeneste, art 675–679) varierer mellom virksomheter. I de samme virksomhetene økte kjøp av andre fremmede tjenester fra 16,4 mrd. kr i 2021 til 26,0 mrd. kr i 2025 (34 % i faste kroner). Mest økte Forsvarets regnskapsadministrasjon, Barne-, ungdoms- og familiedirektoratet og Utlendingsdirektoratet. Dette er i hovedsak tjenester kjøpt inn til selve driften, ikke rådgivning, men det viser at fallet i konsulentkjøp ikke betyr at staten kjøper mindre tjenester utenfra.",
+  "Hvordan kjøp føres (konsulent eller annen fremmed tjeneste, art 675–679) varierer mellom virksomheter. I de samme virksomhetene økte kjøp av andre fremmede tjenester fra 16,4 mrd kr i 2021 til 26,0 mrd kr i 2025 (34 % i faste kroner). Mest økte Forsvarets regnskapsadministrasjon, Barne-, ungdoms- og familiedirektoratet og Utlendingsdirektoratet. Dette er i hovedsak tjenester kjøpt inn til selve driften, ikke rådgivning, men det viser at fallet i konsulentkjøp ikke betyr at staten kjøper mindre tjenester utenfra.",
   "Omorganiseringer flytter tall mellom virksomheter, for eksempel da Direktoratet for e-helse ble lagt inn i Helsedirektoratet i 2024."
  ],
  "legitime_forklaringer": [

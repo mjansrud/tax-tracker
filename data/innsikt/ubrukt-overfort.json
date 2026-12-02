@@ -1,80 +1,80 @@
 {
  "id": "ubrukt-overfort",
  "tema": "Budsjett mot regnskap",
- "tittel": "34,4 mrd. kr av bevilgningene for 2025 ble ikke brukt og er overført til 2026, det høyeste på minst seks år",
+ "tittel": "34,4 mrd kr av bevilgningene for 2025 ble ikke brukt og er overført til 2026, det høyeste på minst seks år",
  "tall": {
   "verdi": 34439179000,
   "enhet": "kr",
-  "tekst": "34,4 mrd. kr overført fra 2025 til 2026"
+  "tekst": "34,4 mrd kr overført fra 2025 til 2026"
  },
- "ingress": "Når en bevilgning ikke blir brukt opp, kan resten på mange poster tas med til neste år. Fra 2025 til 2026 ble 34,4 mrd. kr overført på denne måten, 51 % mer enn året før. De fem foregående årene lå beløpet mellom 20,8 mrd. kr og 26,9 mrd. kr. 12,1 mrd. kr av det som ble overført til 2026, 35 %, er på Forsvarsdepartementets kapitler, mest til materiellinvesteringer. Riksrevisjonen har pekt på at tilleggsbevilgningene har økt etter 2019, og at store beløp vedtatt sent i året blir overført.",
+ "ingress": "Når en bevilgning ikke blir brukt opp, kan resten på mange poster tas med til neste år. Fra 2025 til 2026 ble 34,4 mrd kr overført på denne måten, 51 % mer enn året før. De fem foregående årene lå beløpet mellom 20,8 mrd kr og 26,9 mrd kr. 12,1 mrd kr av det som ble overført til 2026, 35 %, er på Forsvarsdepartementets kapitler, mest til materiellinvesteringer. Riksrevisjonen har pekt på at tilleggsbevilgningene har økt etter 2019, og at store beløp vedtatt sent i året blir overført.",
  "hvorfor_viktig": "Overførte midler er penger Stortinget har bevilget, men som ennå ikke er omsatt i det de var ment til. En kraftig økning tyder på at det er vanskelig å gjennomføre opptrappingen i det tempoet budsjettet forutsetter.",
  "metode": "Summen av kolonnen «Overført fra i fjor» over alle utgiftsposter i DFØ sin rapport fra statsregnskapet for hvert år. For 2026 er tallet hentet fra rapporten for 10. måned (beløpet settes ved årets start og endres ikke). Forsvar er kapitlene 1700–1799.",
  "tabell": [
   {
    "Overført til": "2021",
-   "Totalt": "25,9 mrd. kr",
-   "Forsvarsdepartementets kapitler": "2,6 mrd. kr"
+   "Totalt": "25,9 mrd kr",
+   "Forsvarsdepartementets kapitler": "2,6 mrd kr"
   },
   {
    "Overført til": "2022",
-   "Totalt": "26,9 mrd. kr",
-   "Forsvarsdepartementets kapitler": "1,4 mrd. kr"
+   "Totalt": "26,9 mrd kr",
+   "Forsvarsdepartementets kapitler": "1,4 mrd kr"
   },
   {
    "Overført til": "2023",
-   "Totalt": "21,6 mrd. kr",
-   "Forsvarsdepartementets kapitler": "3,1 mrd. kr"
+   "Totalt": "21,6 mrd kr",
+   "Forsvarsdepartementets kapitler": "3,1 mrd kr"
   },
   {
    "Overført til": "2024",
-   "Totalt": "20,8 mrd. kr",
-   "Forsvarsdepartementets kapitler": "2,9 mrd. kr"
+   "Totalt": "20,8 mrd kr",
+   "Forsvarsdepartementets kapitler": "2,9 mrd kr"
   },
   {
    "Overført til": "2025",
-   "Totalt": "22,8 mrd. kr",
-   "Forsvarsdepartementets kapitler": "4,2 mrd. kr"
+   "Totalt": "22,8 mrd kr",
+   "Forsvarsdepartementets kapitler": "4,2 mrd kr"
   },
   {
    "Overført til": "2026",
-   "Totalt": "34,4 mrd. kr",
-   "Forsvarsdepartementets kapitler": "12,1 mrd. kr"
+   "Totalt": "34,4 mrd kr",
+   "Forsvarsdepartementets kapitler": "12,1 mrd kr"
   }
  ],
  "tabell_tittel": "Overført fra året før",
  "tabell_under": [
   {
    "Post": "1760.45 Forsvarsmateriell og større anskaffelser og vedlikehold: Større utstyrsanskaffelser og vedlikehold",
-   "Overført": "3,6 mrd. kr"
+   "Overført": "3,6 mrd kr"
   },
   {
    "Post": "1750.21 Militær støtte til Ukraina: Spesielle driftsutgifter",
-   "Overført": "3,4 mrd. kr"
+   "Overført": "3,4 mrd kr"
   },
   {
    "Post": "1720.01 Forsvaret: Driftsutgifter",
-   "Overført": "1,6 mrd. kr"
+   "Overført": "1,6 mrd kr"
   },
   {
    "Post": "916.30 Kystverket: Nyanlegg og større vedlikehold",
-   "Overført": "1,3 mrd. kr"
+   "Overført": "1,3 mrd kr"
   },
   {
    "Post": "1750.79 Militær støtte til Ukraina: Tilskudd til militær støtte for Ukraina",
-   "Overført": "1,0 mrd. kr"
+   "Overført": "1,0 mrd kr"
   },
   {
    "Post": "1710.01 Forsvarsbygg og nybygg og nyanlegg: Driftsutgifter",
-   "Overført": "928 mill. kr"
+   "Overført": "928 mill kr"
   },
   {
    "Post": "1420.32 Miljødirektoratet: Statlige erverv",
-   "Overført": "903 mill. kr"
+   "Overført": "903 mill kr"
   },
   {
    "Post": "1760.48 Forsvarsmateriell og større anskaffelser og vedlikehold: Fellesfinansierte investeringer",
-   "Overført": "796 mill. kr"
+   "Overført": "796 mill kr"
   }
  ],
  "tabell_under_tittel": "Største overføringer til 2026",

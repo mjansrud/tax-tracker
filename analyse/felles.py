@@ -45,12 +45,12 @@ def kpi() -> dict[int, float]:
 
 
 def nok(v: float, des: int = 1) -> str:
-    """Kroner (hele kr) til lesbar norsk tekst: 12,7 mrd kr / 380 mill. kr."""
+    """Kroner (hele kr) til lesbar norsk tekst: 12,7 mrd kr / 380 mill kr."""
     a = abs(v)
     if a >= 1e9:
-        s = f'{v / 1e9:.{des}f}'.replace('.', ',') + ' mrd. kr'
+        s = f'{v / 1e9:.{des}f}'.replace('.', ',') + ' mrd kr'
     elif a >= 1e6:
-        s = f'{v / 1e6:.0f} mill. kr'
+        s = f'{v / 1e6:.0f} mill kr'
     else:
         s = f'{v:,.0f}'.replace(',', ' ') + ' kr'
     return s.replace('-', '−')

@@ -5,40 +5,40 @@
  "tall": {
   "verdi": 9.4,
   "enhet": "%",
-  "tekst": "9 % vekst i lønnsvolum 2021–2025, 8,8 mrd. kr i 2025-kroner"
+  "tekst": "9 % vekst i lønnsvolum 2021–2025, 8,8 mrd kr i 2025-kroner"
  },
- "ingress": "De 149 statlige virksomhetene som fører regnskap direkte mot statsbudsjettet, betalte 102,6 mrd. kr i lønn i 2025, mot 77,1 mrd. kr i 2021. Den gjennomsnittlige årslønnen i Norge steg 22 % i samme periode. Resten, 8,8 mrd. kr eller 9 %, er vekst i antall årsverk, stillingsnivå eller overtid. Forsvarsdepartementets område står for 5,1 mrd. kr av dette, 58 %. Forsvaret alene økte lønnskostnadene fra 12,2 mrd. kr til 19,1 mrd. kr.",
+ "ingress": "De 149 statlige virksomhetene som fører regnskap direkte mot statsbudsjettet, betalte 102,6 mrd kr i lønn i 2025, mot 77,1 mrd kr i 2021. Den gjennomsnittlige årslønnen i Norge steg 22 % i samme periode. Resten, 8,8 mrd kr eller 9 %, er vekst i antall årsverk, stillingsnivå eller overtid. Forsvarsdepartementets område står for 5,1 mrd kr av dette, 58 %. Forsvaret alene økte lønnskostnadene fra 12,2 mrd kr til 19,1 mrd kr.",
  "hvorfor_viktig": "Lønn er den største driftsutgiften i staten. Når veksten er konsentrert, viser det hvor prioriteringene faktisk har slått inn, og hvor det er bygget opp varige kostnader som må finansieres i årene framover.",
  "metode": "Lønnskostnader er summen av artskontoene 500–516 (lønn og overtid for faste og midlertidige) per organisasjonsnummer i DFØ sine rådata for bevilgningsregnskapet, alle poster. Arbeidsgiveravgift og pensjon er ikke med. Vi bruker bare virksomheter som har lønnskostnader alle fem årene, og deler veksten på SSBs indeks for gjennomsnittlig årslønn for alle lønnstakere (tabell 09786, +22 % 2021–2025). Departementsområdet er fagdepartementet for kapitlet der virksomheten har mest driftsutgifter. Forsvarets lønn føres under organisasjonsnummeret til Forsvarets regnskapsadministrasjon (kap. 1720 Forsvaret).",
  "tabell": [
   {
    "Departementsområde": "Forsvarsdepartementet",
-   "Økning ut over lønnsvekst (2025-kr)": "5,1 mrd. kr",
+   "Økning ut over lønnsvekst (2025-kr)": "5,1 mrd kr",
    "Andel av økningen": "58 %"
   },
   {
    "Departementsområde": "Justis- og beredskapsdepartementet",
-   "Økning ut over lønnsvekst (2025-kr)": "1,7 mrd. kr",
+   "Økning ut over lønnsvekst (2025-kr)": "1,7 mrd kr",
    "Andel av økningen": "19 %"
   },
   {
    "Departementsområde": "Barne- og familiedepartementet",
-   "Økning ut over lønnsvekst (2025-kr)": "398 mill. kr",
+   "Økning ut over lønnsvekst (2025-kr)": "398 mill kr",
    "Andel av økningen": "4 %"
   },
   {
    "Departementsområde": "Nærings- og fiskeridepartementet",
-   "Økning ut over lønnsvekst (2025-kr)": "339 mill. kr",
+   "Økning ut over lønnsvekst (2025-kr)": "339 mill kr",
    "Andel av økningen": "4 %"
   },
   {
    "Departementsområde": "Helse- og omsorgsdepartementet",
-   "Økning ut over lønnsvekst (2025-kr)": "279 mill. kr",
+   "Økning ut over lønnsvekst (2025-kr)": "279 mill kr",
    "Andel av økningen": "3 %"
   },
   {
    "Departementsområde": "Samferdselsdepartementet",
-   "Økning ut over lønnsvekst (2025-kr)": "276 mill. kr",
+   "Økning ut over lønnsvekst (2025-kr)": "276 mill kr",
    "Andel av økningen": "3 %"
   }
  ],
@@ -46,50 +46,50 @@
  "tabell_under": [
   {
    "Virksomhet": "Forsvaret (ført under Forsvarets regnskapsadministrasjon)",
-   "Lønn 2021": "12,2 mrd. kr",
-   "Lønn 2025": "19,1 mrd. kr",
+   "Lønn 2021": "12,2 mrd kr",
+   "Lønn 2025": "19,1 mrd kr",
    "Vekst ut over lønnsvekst": "30 %"
   },
   {
    "Virksomhet": "Politi- og lensmannsetaten",
-   "Lønn 2021": "12,6 mrd. kr",
-   "Lønn 2025": "16,4 mrd. kr",
+   "Lønn 2021": "12,6 mrd kr",
+   "Lønn 2025": "16,4 mrd kr",
    "Vekst ut over lønnsvekst": "7 %"
   },
   {
    "Virksomhet": "Forsvarsbygg",
-   "Lønn 2021": "1,0 mrd. kr",
-   "Lønn 2025": "1,8 mrd. kr",
+   "Lønn 2021": "1,0 mrd kr",
+   "Lønn 2025": "1,8 mrd kr",
    "Vekst ut over lønnsvekst": "43 %"
   },
   {
    "Virksomhet": "Barne-, ungdoms- og familiedirektoratet",
-   "Lønn 2021": "2,9 mrd. kr",
-   "Lønn 2025": "3,9 mrd. kr",
+   "Lønn 2021": "2,9 mrd kr",
+   "Lønn 2025": "3,9 mrd kr",
    "Vekst ut over lønnsvekst": "11 %"
   },
   {
    "Virksomhet": "Statens vegvesen",
-   "Lønn 2021": "3,4 mrd. kr",
-   "Lønn 2025": "4,4 mrd. kr",
+   "Lønn 2021": "3,4 mrd kr",
+   "Lønn 2025": "4,4 mrd kr",
    "Vekst ut over lønnsvekst": "7 %"
   },
   {
    "Virksomhet": "Forsvarsmateriell",
-   "Lønn 2021": "1,0 mrd. kr",
-   "Lønn 2025": "1,5 mrd. kr",
+   "Lønn 2021": "1,0 mrd kr",
+   "Lønn 2025": "1,5 mrd kr",
    "Vekst ut over lønnsvekst": "20 %"
   },
   {
    "Virksomhet": "Politiets sikkerhetstjeneste",
-   "Lønn 2021": "548 mill. kr",
-   "Lønn 2025": "916 mill. kr",
+   "Lønn 2021": "548 mill kr",
+   "Lønn 2025": "916 mill kr",
    "Vekst ut over lønnsvekst": "38 %"
   },
   {
    "Virksomhet": "Direktoratet for høyere utdanning og kompetanse",
-   "Lønn 2021": "130 mill. kr",
-   "Lønn 2025": "402 mill. kr",
+   "Lønn 2021": "130 mill kr",
+   "Lønn 2025": "402 mill kr",
    "Vekst ut over lønnsvekst": "154 %"
   }
  ],
