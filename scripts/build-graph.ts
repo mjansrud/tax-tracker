@@ -847,6 +847,10 @@ const ufulgt: { id: string; belop: number }[] = [];
 }
 
 for (const k of kjopere) if (k.node && !noder[k.node]) feil.push(`Innkjøper ${k.id}: fant ikke noden ${k.node}`);
+// Kostnad per km: bare prosjekter der samme prosjektside oppgir både lengde og kostnad (data/seed/veikostnad.csv)
+const veikostnad = readCsv('data/seed/veikostnad.csv').map((r) => ({ etat: r.etat, navn: r.navn, url: r.url, km: num(r.lengde_km), mill: num(r.kostnad_mill), tekst: r.kostnad_tekst, type: r.type, prisnivaa: r.prisnivaa || null, finansiering: r.finansiering || null, hentet: r.hentet }));
+for (const v of veikostnad) if (!(v.km > 0) || !(v.mill > 0) || !noder[v.etat] || !v.url.startsWith('https://')) feil.push(`veikostnad.csv: ugyldig rad ${v.navn}`);
+
 if (feil.length) {
   console.error('Kontroll feilet:\n - ' + feil.join('\n - '));
   process.exit(1);
@@ -854,11 +858,11 @@ if (feil.length) {
 
 const graph: Graph = {
   meta: { aar: AAR, generert: new Date().toISOString(), budsjett: 'Saldert budsjett 2026', total: ut, forbruk, versjon: '0.2' },
-  kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, direktorer, kostra, virksomheter, stotte, ytelser, kjopere, leverandorer, leverandorerKommunal, landbruk, uh, tilskudd, ytelseDimensjoner, fylker: fylkeTall, dekning, ufulgt: ufulgt.sort((a, b) => b.belop - a.belop).slice(0, 20), kontroll: { antall: kontroller, bygget: new Date().toISOString().slice(0, 10) },
+  kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, direktorer, kostra, virksomheter, stotte, ytelser, kjopere, leverandorer, leverandorerKommunal, landbruk, uh, tilskudd, ytelseDimensjoner, veikostnad, fylker: fylkeTall, dekning, ufulgt: ufulgt.sort((a, b) => b.belop - a.belop).slice(0, 20), kontroll: { antall: kontroller, bygget: new Date().toISOString().slice(0, 10) },
 };
 mkdirSync(join(ROOT, 'public/data'), { recursive: true });
 // Detaljene som bare trengs i paneler og seksjoner lenger ned lastes etter at strømmen vises (detaljer.json)
-const DETALJER = ['stotte', 'kjopere', 'leverandorer', 'leverandorerKommunal', 'landbruk', 'kostra', 'virksomheter', 'ytelseDimensjoner'] as const;
+const DETALJER = ['stotte', 'kjopere', 'leverandorer', 'leverandorerKommunal', 'landbruk', 'kostra', 'virksomheter', 'ytelseDimensjoner', 'veikostnad'] as const;
 const detaljer: Record<string, unknown> = {};
 const kjerne: any = { ...graph };
 for (const k of DETALJER) { detaljer[k] = (graph as any)[k]; kjerne[k] = null; }
