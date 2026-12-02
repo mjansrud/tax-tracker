@@ -835,6 +835,11 @@ function setupSearch() {
   const q = $<HTMLInputElement>('q'), hits = $('hits');
   const norm = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '');
   const all = [...byId.values()].filter((n) => !n.synth);
+  // Treffkvalitet: hele navnet eller forkortelsen i parentes («Nav») > starten av navnet > et helt ord > starten av et ord. Likt treff: størst beløp først.
+  const ord = (x: string) => norm(x).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+  const score = (t: string, ...navn: (string | null | undefined)[]) => Math.max(0, ...navn.filter(Boolean).map((x) => {
+    const n = norm(x!), w = ord(x!); return n === t || n.includes(`(${t})`) ? 4 : n.startsWith(t) ? 3.5 : w.includes(t) ? 3 : w.some((y) => y.startsWith(t)) ? 1 : 0; }));
+  const nokkel = (x: string) => norm(x).replace(/\s*\(.*?\)\s*/g, ' ').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
   // Historiene og signalene er også søkbare, så «konsulent» eller «Nav» gir funnene først.
   const extraOf = () => [...document.querySelectorAll<HTMLElement>('#stories .story')].map((a) => ({ id: '#' + a.id, navn: `${a.querySelector('.sbig')?.textContent ?? ''} ${a.querySelector('h3')?.textContent ?? ''}`.trim(), sub: 'Visste du at', txt: a.textContent ?? '' }))
     .concat(groupedSignals(G.signaler.filter((s) => s.styrke !== 'ukjent')).map((s) => ({ id: s.noder[0], navn: s.tittel, sub: 'Signal', txt: `${s.tittel} ${s.sammendrag}` })));
@@ -845,25 +850,31 @@ function setupSearch() {
     if (t.length < 2) { hits.hidden = true; q.setAttribute('aria-expanded', 'false'); return; }
     const ex = extraOf().filter((x) => norm(x.txt).includes(t)).slice(0, 3);
     const nodeHits = all.filter((n) => norm(`${n.navn} ${n.kort ?? ''} ${n.kap ? 'kap ' + n.kap : ''}`).includes(t))
-      .sort((a, b) => Number(norm(b.navn).startsWith(t)) - Number(norm(a.navn).startsWith(t)) || value(b) - value(a))
-      .map((n) => ({ id: n.id, navn: n.navn, sub: `${n.type === 'kapittel' && n.kap ? 'kap. ' + n.kap : n.type === 'mottaker' && n.orgType ? n.orgType[0].toUpperCase() + n.orgType.slice(1) : TYPE[n.type]}${n.type !== 'prosjekt' ? ' · ' + fmtKr(value(n)) : ''}` }));
+      .sort((a, b) => score(t, b.navn, b.kort) - score(t, a.navn, a.kort) || value(b) - value(a))
+      .map((n) => ({ id: n.id, navn: n.navn, kort: n.kort, sub: `${n.type === 'kapittel' && n.kap ? 'kap. ' + n.kap : n.type === 'mottaker' && n.orgType ? n.orgType[0].toUpperCase() + n.orgType.slice(1) : TYPE[n.type]}${n.type !== 'prosjekt' ? ' · ' + fmtKr(value(n)) : ''}` }));
     // Mottakere: fra detaljdataene og mottakerregisteret. Har mottakeren en node i strømmen, vises bare noden.
     const medNode = new Set([...byId.values()].map((n) => n.orgnr).filter(Boolean));
     const regHits = mottRader.filter((r) => !orgs.has(r.orgnr) && !medNode.has(r.orgnr) && (norm(r.navn).includes(t) || r.orgnr === t))
-      .sort((a, b) => Number(norm(b.navn).startsWith(t)) - Number(norm(a.navn).startsWith(t)) || (b.aarSum ?? 0) - (a.aarSum ?? 0)).slice(0, 3)
+      .sort((a, b) => score(t, b.navn) - score(t, a.navn) || (b.aarSum ?? 0) - (a.aarSum ?? 0)).slice(0, 3)
       .map((r) => ({ id: 'org-' + r.orgnr, navn: titleCase(r.navn), sub: `Mottaker${r.aarSum ? ' · ' + fmtKr(r.aarSum) : ''}` }));
     const orgHits = [...orgs.values()].filter((o) => !medNode.has(o.orgnr) && (norm(o.navn).includes(t) || o.orgnr === t))
       .map((o) => ({ id: 'org-' + o.orgnr, navn: o.navn, sum: o.stotte.reduce((s, x) => s + x.sum, 0) + o.kontrakter.reduce((s, x) => s + (x.belop ?? 0), 0) }))
-      .sort((a, b) => Number(norm(b.navn).startsWith(t)) - Number(norm(a.navn).startsWith(t)) || b.sum - a.sum)
+      .sort((a, b) => score(t, b.navn) - score(t, a.navn) || b.sum - a.sum)
       .map((o) => ({ id: o.id, navn: o.navn, sub: `Selskap · ${fmtKr(o.sum)}` }));
     const bHits = bistand.sok(t, norm).map((h) => ({ id: '#' + h.hash, navn: h.navn, sub: `${h.hva} · ${fmtKr(h.kr)}` }));
     const room = 8 - ex.length;
     const andre = Math.min(orgHits.length, 3) + Math.min(bHits.length, 3);
     // Noder og mottakere først, slik at et søk på et navn lander på noden i strømmen. Funn og signaler kommer etter.
-    const forst = (x: { navn: string }) => Number(norm(x.navn).startsWith(t));
-    const navnTreff = [...nodeHits.slice(0, andre ? Math.max(room - andre, 3) : room), ...orgHits.slice(0, 3), ...regHits.slice(0, Math.max(0, 3 - orgHits.length)), ...bHits.slice(0, 3)];
-    navnTreff.sort((a, b) => forst(b) - forst(a)); // stabil: navn som begynner med søkeordet først
-    res = [...navnTreff.slice(0, 8 - Math.min(ex.length, 2)), ...ex.slice(0, 2)].slice(0, 8);
+    const forst = (x: { navn: string; kort?: string | null }) => score(t, x.navn, x.kort);
+    const nSett = new Set<string>(), nodeUnike = nodeHits.filter((x) => { const k = nokkel(x.navn); if (nSett.has(k)) return false; nSett.add(k); return true; });
+    const navnTreff = [...nodeUnike.slice(0, andre ? Math.max(room - andre, 3) : room), ...orgHits.slice(0, 3), ...regHits.slice(0, Math.max(0, 3 - orgHits.length)), ...bHits.slice(0, 3)];
+    navnTreff.sort((a, b) => forst(b) - forst(a)); // stabil: de beste navnetreffene først
+    // Samme navn flere steder i treet (kapittel, virksomhet, mottaker): vis bare det første
+    const sett = new Set<string>();
+    const unike = navnTreff.filter((x) => { const k = nokkel(x.navn); if (sett.has(k)) return false; sett.add(k); return true; });
+    // Er ingen navn et godt treff (for eksempel «konsulent»), kommer funnene og signalene først
+    const godt = unike.length && forst(unike[0]) >= 3;
+    res = godt ? [...unike.slice(0, 8 - Math.min(ex.length, 2)), ...ex.slice(0, 2)].slice(0, 8) : [...ex.slice(0, 3), ...unike].slice(0, 8);
     sel = 0;
     hits.innerHTML = res.length ? res.map((n, i) => `<li role="option" id="hit${i}" aria-selected="${i === sel}" data-go="${esc(n.id)}"><span>${esc(n.navn)}</span><small>${esc(n.sub)}</small></li>`).join('') : '<li>Ingen treff. Prøv et annet ord.</li>';
     hits.hidden = false; q.setAttribute('aria-expanded', 'true');
