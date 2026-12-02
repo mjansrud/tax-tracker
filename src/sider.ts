@@ -38,8 +38,11 @@ export const naarSideVises = (f: (side: string) => void) => { lyttere.push(f); }
 /** Tittelen for noden som vises i pengestrømmen, brukt når du går tilbake til budsjettsiden. */
 export const settNodeTittel = (t: string) => { nodeTittel = t; if (side === 'budsjett') document.title = t; };
 
+const forside = (h: string) => !h || h === '/' || h === 'n-statskassen' || h === '/budsjett';
+
 function vis() {
   const h = rute();
+  if (forside(h)) document.body.classList.remove('dyplenke');
   const ny = sideFor(h) ?? (side || 'budsjett');
   const endret = ny !== side;
   side = ny;
@@ -68,5 +71,7 @@ export function setupSider() {
   // Skjul lenker til sider som ikke finnes i denne versjonen (for eksempel bistand før den er lagt til)
   document.querySelectorAll<HTMLElement>('[data-krever]').forEach((x) => { x.hidden = !document.querySelector(`main [data-page~="${x.dataset.krever}"]`); });
   addEventListener('hashchange', vis);
+  // Åpnet fra en delt lenke rett til en node eller et funn: kort topp, så målet synes uten å rulle. Forsiden får hele innledningen igjen.
+  if (!forside(rute())) document.body.classList.add('dyplenke');
   vis();
 }
