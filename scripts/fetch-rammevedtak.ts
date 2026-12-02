@@ -38,6 +38,18 @@ if (omrader.length < 20 || !sum) throw new Error(`Fant bare ${omrader.length} ra
 const kontroll = omrader.reduce((a, o) => a + o.regjeringen, 0);
 if (Math.abs(kontroll - sum.regjeringen) > 1e6) throw new Error(`Summen stemmer ikke: ${kontroll} mot ${sum.regjeringen}`);
 for (const p of partier) { const s = omrader.reduce((a, o) => a + o.partier[p], 0); if (Math.abs(s - sum.partier[p]) > 1e6) throw new Error(`Summen for ${p} stemmer ikke`); }
-const ut = { aar, kilde: { tittel: `Stortinget: Innst. 2 S (${sesjon}), kap. 3.2 «${tittel}»`, url, hentet: new Date().toISOString().slice(0, 10) }, partier, omrader, sum };
+// Hvor langt saken har kommet i Stortinget (data.stortinget.no): når komiteen avga innstillingen, og når den skal behandles
+const sakId = html.match(/Saker\/Sak\/\?p=(\d+)/)?.[1];
+let behandling: { sak: string; avgitt: string | null; plenum: string | null } | null = null;
+if (sakId) {
+  const sr = await fetch(`https://data.stortinget.no/eksport/sak?sakid=${sakId}&format=json`);
+  if (sr.ok) {
+    const d: any = await sr.json();
+    const hendelser = (d.saksgang?.saksgang_steg_liste ?? []).flatMap((st: any) => st.saksgang_hendelse_liste ?? []);
+    const dato = (id: string) => { const h = hendelser.find((x: any) => x.id === id && !String(x.dato).startsWith('01.01.0001')); if (!h) return null; const [dd, mm, yy] = String(h.dato).slice(0, 10).split('.'); return `${yy}-${mm}-${dd}`; };
+    behandling = { sak: `https://www.stortinget.no/no/Saker-og-publikasjoner/Saker/Sak/?p=${sakId}`, avgitt: dato('AVGITT'), plenum: dato('PLBEHS') };
+  }
+}
+const ut = { aar, behandling, kilde: { tittel: `Stortinget: Innst. 2 S (${sesjon}), kap. 3.2 «${tittel}»`, url, hentet: new Date().toISOString().slice(0, 10) }, partier, omrader, sum };
 writeFileSync(join(ROOT, 'data/seed/rammevedtak.json'), JSON.stringify(ut, null, 1) + '\n');
 console.log(`rammevedtak.json: ${omrader.length} rammeområder, ${partier.length} forslag i tillegg til regjeringens.`);

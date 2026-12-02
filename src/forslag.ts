@@ -13,6 +13,17 @@ const belop = (v: number) => (v < 0 ? '−' : '') + fmtKr(Math.abs(v));
 
 export const forslagAar = R.aar;
 
+const dato = (iso: string) => new Date(iso + 'T12:00:00').toLocaleDateString('nb-NO', { day: 'numeric', month: 'long', year: 'numeric' });
+/** Hvor saken står i Stortinget: avgitt fra finanskomiteen, og når den behandles (data.stortinget.no, hentet med tallene) */
+function behandlingTekst() {
+  const B = (R as { behandling?: { sak: string; avgitt: string | null; plenum: string | null } | null }).behandling;
+  if (!B || (!B.avgitt && !B.plenum)) return '';
+  const idag = new Date().toISOString().slice(0, 10);
+  const deler = [B.avgitt ? `Finanskomiteen avga innstillingen ${dato(B.avgitt)}.` : '',
+    B.plenum ? (B.plenum > idag ? `Stortinget skal etter planen behandle den ${dato(B.plenum)}, og da vedtas rammene for ${R.aar}.` : `Stortinget behandlet den ${dato(B.plenum)}. Se vedtaket på saksiden.`) : ''];
+  return `<p class="fslstatus">${deler.filter(Boolean).join(' ')} <a href="${esc(B.sak)}" rel="noopener">Saken på stortinget.no</a></p>`;
+}
+
 export function setupForslag(el: HTMLElement) {
   const P = R.partier as string[];
   let valgt = P[0];
@@ -23,7 +34,7 @@ export function setupForslag(el: HTMLElement) {
       R.omrader.map((o) => rad(String(o.nr), o.navn, o.komite, o.regjeringen, (o.partier as Record<string, number>)[valgt])).join('')}${
       rad('', R.sum.navn, '', R.sum.regjeringen, (R.sum.partier as Record<string, number>)[valgt], true)}</tbody>`;
   };
-  el.innerHTML = `
+  el.innerHTML = `${behandlingTekst()}
     <label class="fslvelg">Sammenlign regjeringens forslag med <select id="fslparti">${P.map((p) => `<option value="${esc(p)}">${esc(partiNavn(p))}</option>`).join('')}</select></label>
     <div class="scroll"><table class="ptable fsl" id="fsltab"></table></div>
     <details class="fslalle"><summary>Alle forslagene i én tabell (forskjell fra regjeringen)</summary>
