@@ -22,6 +22,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
+<script>/* Forsiden og lenker til strømmen: vis riktig side fra første tegning, så strømmen synes og ikke hopper når skriptet har lastet (src/sider.ts tar over) */
+if (/\/(index\.html)?$/.test(location.pathname) && ['', '#', '#/', '#/budsjett', '#n-statskassen'].includes(location.hash)) document.body.dataset.side = 'budsjett';
+else if (/\/folg-pengene\//.test(location.pathname) && !location.hash) { document.body.dataset.side = 'budsjett'; document.body.classList.add('dyplenke'); }</script>
 <a class="skip" href="#innhold">Hopp til innholdet</a>
 <header class="top">
   <div class="in bar">
@@ -111,7 +114,7 @@
   <section class="work in" id="flyt" data-page="budsjett bistand" aria-label="Pengestrømmen">
     <div class="stagewrap">
       <div class="crumbrow">
-        <nav class="crumbs" id="crumbs" aria-label="Hvor du er"></nav>
+        <nav class="crumbs" id="crumbs" aria-label="Hvor du er"><button data-go="statskassen" aria-current="page">Statskassen</button></nav>
         <label class="aarvalg"><span>År</span><select id="aar" aria-label="Budsjettår"></select></label>
       </div>
       <div class="chips dims" id="dims" role="group" aria-label="Del opp etter"></div>

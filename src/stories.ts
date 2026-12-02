@@ -27,10 +27,8 @@ export function parseKr(s: string): number | null {
 }
 
 /** Folketallet: summen av innbyggere i alle kommunene i siste KOSTRA-år. */
-export function population(G: Graph): { n: number; kilde?: Kilde } {
-  const n = Object.values(G.noder).filter((x) => x.orgType === 'kommune' && x.kommune?.innbyggere).reduce((s, x) => s + x.kommune!.innbyggere!, 0);
-  return n > 4e6 ? { n, kilde: G.kilder.kostra } : { n: 5_600_000 };
-}
+export { population } from './lead.ts';
+import { population } from './lead.ts';
 export const perCap = (G: Graph, v: number) => v / population(G).n;
 /** «2 260 kr per innbygger» */
 export const perCapTxt = (G: Graph, v: number) => {

@@ -9,6 +9,7 @@ import * as mott from './mottakere.ts';
 import { setupUrl, rute, nav, slugify } from './url.ts';
 import { lagSti } from './sti.ts';
 import { setupSider, settNodeTittel, naarSideVises } from './sider.ts';
+import { leadHtml } from './lead.ts';
 import { setupShare, perCapTxt, projectGrowth, population, KPI_KILDE, KPI_AAR } from './stories.ts';
 import { setupAvvik } from './avvik.ts';
 import { setupSammenlign } from './sammenlign.ts';
@@ -1626,10 +1627,7 @@ function provenance(n: RNode) {
 
 
 // ---------- Innledningen på forsiden ----------
-function setupLead() {
-  const per = Math.round(G.meta.forbruk / population(G).n / 1000) * 1000;
-  $('lead').innerHTML = `Staten bruker <b>${kr(per)} per innbygger</b> i ${G.meta.aar}: følg hver krone fra statskassen til den som får den, med kilde på hvert tall.`;
-}
+function setupLead() { $('lead').innerHTML = leadHtml(G); }
 
 // ---------- Prosjekter ----------
 function setupProjects() {
