@@ -1,0 +1,184 @@
+// Hvem får stønadene, brutt ned på valgbare dimensjoner: kjønn, alder, utdanning, landbakgrunn, innvandringsgrunn,
+// fylke, kommune, uføregrad, fødeland og diagnose. Bare offentlig aggregert statistikk (SSB statistikkbank og Navs
+// statistikktabeller), aldri personnivå. Hvert tall lagres med tabell, uttrekk og lenke, så det kan etterprøves.
+// Lagres i data/seed/ytelse-dimensjoner.json. Koblingen til budsjettpostene står her (node).
+import { mkdirSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { ROOT } from './lib.ts';
+import { readXlsx } from './xlsx.ts';
+
+type Rad = { navn: string; antall: number; prosent?: number | null };
+type Dim = { id: string; navn: string; aar: string; kilde: { tittel: string; url: string; data?: string }; uttrekk: string; rader: Rad[];
+  rekkefolge: 'fast' | 'antall'; maal: string | null; total?: { antall: number; prosent?: number | null } | null; merknad?: string };
+
+const hent = async (url: string, init?: RequestInit) => {
+  for (let i = 0; ; i++) {
+    try { const r = await fetch(url, init); if (r.ok) return r; if (i >= 2) throw new Error(`HTTP ${r.status} ${url}`); }
+    catch (e) { if (i >= 2) throw e; }
+    await new Promise((r) => setTimeout(r, 1500 * (i + 1)));
+  }
+};
+
+// Spør en SSB-tabell. fast: dimensjon → etikett som holdes fast; varierer: dimensjonen som deles opp.
+async function ssb(t: string, fast: Record<string, string>, varierer: string, opt: { utelat?: string[]; filter?: (kode: string, navn: string) => boolean; navn?: Record<string, string> } = {}) {
+  const meta: any = await (await hent(`https://data.ssb.no/api/pxwebapi/v2/tables/${t}/metadata?lang=no`)).json();
+  const dims = meta.dimension;
+  const kode = (dim: string, lab: string) => { const l = dims[dim].category.label; const k = Object.keys(l).find((x) => l[x].trim() === lab); if (!k) throw new Error(`${t}: fant ikke «${lab}» i ${dim}`); return k; };
+  const tider = Object.keys(dims.Tid.category.label); const aar = tider[tider.length - 1];
+  const cc = Object.keys(dims.ContentsCode.category.label);
+  // Bare «i prosent av befolkningen» er en andel av gruppen. «(prosent)» i enkelte tabeller er fordelingen av mottakerne.
+  const ccPros = cc.find((c) => /prosent av befolkningen/i.test(dims.ContentsCode.category.label[c])) ?? null;
+  const ccAnt = cc.find((c) => !/prosent/i.test(dims.ContentsCode.category.label[c]))!;
+  const vLab = dims[varierer].category.label;
+  const idx = dims[varierer].category.index;
+  const vKoder = Object.keys(vLab).sort((a, b) => idx[a] - idx[b]).filter((k) => !(opt.utelat ?? []).includes(vLab[k].trim()) && (!opt.filter || opt.filter(k, vLab[k].trim())));
+  const query = [
+    ...Object.entries(fast).map(([d, l]) => ({ code: d, selection: { filter: 'item', values: [kode(d, l)] } })),
+    { code: varierer, selection: { filter: 'item', values: vKoder } },
+    { code: 'ContentsCode', selection: { filter: 'item', values: [ccAnt, ccPros].filter(Boolean) } },
+    { code: 'Tid', selection: { filter: 'item', values: [aar] } },
+  ];
+  const d: any = await (await hent(`https://data.ssb.no/api/v0/no/table/${t}`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ query, response: { format: 'json-stat2' } }) })).json();
+  const ix = (dim: string, k: string) => d.dimension[dim].category.index[k];
+  const strides: number[] = []; let s = 1; for (let j = d.id.length - 1; j >= 0; j--) { strides[j] = s; s *= d.size[j]; }
+  const verdi = (sel: Record<string, string>) => d.value[d.id.reduce((a: number, id: string, j: number) => a + ix(id, sel[id] ?? Object.keys(d.dimension[id].category.index)[0]) * strides[j], 0)];
+  const rader: Rad[] = [];
+  for (const k of vKoder) {
+    const antall = verdi({ [varierer]: k, ContentsCode: ccAnt });
+    if (antall == null || (antall === 0 && /\((-?\d{4}|\d{4}-\d{4})\)$/.test(vLab[k]))) continue;
+    rader.push({ navn: opt.navn?.[vLab[k].trim()] ?? vLab[k].trim(), antall, prosent: ccPros ? verdi({ [varierer]: k, ContentsCode: ccPros }) : null });
+  }
+  return { aar, rader, tittel: meta.label as string, ccPros: ccPros ? dims.ContentsCode.category.label[ccPros] as string : null,
+    kilde: { tittel: `SSB ${meta.label}`, url: `https://www.ssb.no/statbank/table/${t}`, data: `https://data.ssb.no/api/v0/no/table/${t}` },
+    uttrekk: Object.values(fast).join(', ') + `, ${aar}` };
+}
+
+const dim = (id: string, navn: string, r: Awaited<ReturnType<typeof ssb>>, rekkefolge: Dim['rekkefolge'], extra: Partial<Dim> = {}): Dim =>
+  ({ id, navn, aar: r.aar, kilde: r.kilde, uttrekk: r.uttrekk, rader: r.rader, rekkefolge, maal: r.ccPros ? 'Andel av befolkningen i gruppen' : null, ...extra });
+
+const LAND: Record<string, string> = {
+  'Norden utenom Norge, EU/EFTA,  Storbritannia, USA, Canada, Australia, New Zealand': 'Innvandrere fra Norden, EU/EFTA, Storbritannia, USA, Canada, Australia og New Zealand',
+  'Europa utenom EU/EFTA og Storbritannia, Afrika, Asia, Amerika utenom USA og Canada, Oseania utenom Australia og NZ, polare områder': 'Innvandrere fra resten av Europa, Afrika, Asia, Latin-Amerika og Oseania',
+  'Befolkningen ellers': 'Resten av befolkningen (ikke innvandrere)',
+};
+const GRUNN: Record<string, string> = { Norden: 'Innvandret fra Norden', Arbeid: 'Innvandret for arbeid', Familie: 'Innvandret for familie', Flukt: 'Innvandret på flukt', 'Annet/ukjent': 'Annen eller ukjent grunn', 'Befolkningen ellers': 'Resten av befolkningen (ikke innvandrere)' };
+const FYLKER = ['03', '11', '15', '18', '31', '32', '33', '34', '39', '40', '42', '46', '50', '55', '56'];
+const nyFylke = (k: string) => FYLKER.includes(k);
+const nyKommune = (k: string) => /^\d{4}$/.test(k) && FYLKER.includes(k.slice(0, 2));
+
+// Navs HTML-tabeller (statistikkbanken på nav.no): første kolonne er navn, siste kolonne siste år
+async function navTabell(url: string) {
+  const h = await (await hent(url)).text();
+  const tab = h.match(/<table[\s\S]*?<\/table>/)?.[0]; if (!tab) throw new Error('Fant ingen tabell: ' + url);
+  const celle = (c: string) => c.replace(/<[^>]+>/g, '').replace(/&nbsp;| /g, ' ').replace(/&amp;/g, '&').trim();
+  const rows = [...tab.matchAll(/<tr[\s\S]*?<\/tr>/g)].map((m) => [...m[0].matchAll(/<t[hd][^>]*>([\s\S]*?)<\/t[hd]>/g)].map((c) => celle(c[1])));
+  const head = rows.find((r) => r.some((c) => /^\d{4}$/.test(c)))!;
+  return { aar: head[head.length - 1], tittel: celle(h.match(/<title>([\s\S]*?)<\/title>/)?.[1] ?? '').replace(/ - nav\.no$/, ''),
+    rader: rows.filter((r) => r !== head && r.length === head.length).map((r) => ({ navn: r[0], antall: Number(r[r.length - 1].replace(/\s/g, '')) })).filter((r) => Number.isFinite(r.antall)) };
+}
+
+const NAVU = 'https://www.nav.no/no/nav-og-samfunn/statistikk/aap-nedsatt-arbeidsevne-og-uforetrygd-statistikk';
+
+// ---------- Uføretrygd ----------
+const ufore: Dim[] = [];
+{
+  const u = (fast: Record<string, string>, v: string, o?: Parameters<typeof ssb>[3]) => ssb('11714', fast, v, o);
+  const base = { Kjonn: 'Begge kjønn', Alder: '18-67 år', UtdNivaa: 'Utdanningsnivå i alt' };
+  ufore.push(dim('kjonn', 'Kjønn', await u({ Alder: base.Alder, UtdNivaa: base.UtdNivaa }, 'Kjonn', { utelat: ['Begge kjønn'] }), 'fast'));
+  ufore.push(dim('alder', 'Alder', await u({ Kjonn: base.Kjonn, UtdNivaa: base.UtdNivaa }, 'Alder', { utelat: ['18-67 år'] }), 'fast'));
+  ufore.push(dim('utdanning', 'Utdanning', await u({ Kjonn: base.Kjonn, Alder: base.Alder }, 'UtdNivaa', { utelat: ['Utdanningsnivå i alt'] }), 'fast'));
+  ufore.push(dim('landbakgrunn', 'Landbakgrunn', await ssb('11733', { Kjonn: 'Begge kjønn', Alder: '18-67 år' }, 'LandBakgr', { utelat: ['Innvandrere i alt'], navn: LAND }), 'fast',
+    { merknad: 'SSB deler innvandrerne i to landgrupper. Andelen av befolkningen tar hensyn til at gruppene er ulikt store, men ikke til at de har ulik alderssammensetning.' }));
+  ufore.push(dim('innvandringsgrunn', 'Innvandringsgrunn', await ssb('11827', { Alder: '18-67 år' }, 'Innvandringsgrunn', { utelat: ['I alt'], navn: GRUNN }), 'fast'));
+  // Fødeland: Navs tabell over landene flest innvandrere med uføretrygd er født i
+  {
+    const url = `${NAVU}/tabeller/mottakere-av-uforetrygd-etter-innvandrerstatus-og-fodeland.tabellen-viser-landene-hvor-flest-kommer-fra.pr.30.09.2017-2026.antall`;
+    const t = await navTabell(url);
+    const iAlt = t.rader.find((r) => r.navn === 'I alt');
+    ufore.push({ id: 'fodeland', navn: 'Fødeland (innvandrere)', aar: t.aar, kilde: { tittel: `Nav: ${t.tittel}`, url }, uttrekk: `Innvandrere med uføretrygd, per 30.09.${t.aar}`,
+      rader: t.rader.filter((r) => r.navn !== 'I alt'), rekkefolge: 'antall', maal: null, total: iAlt ? { antall: iAlt.antall } : null,
+      merknad: 'Bare innvandrere, altså personer født i utlandet med to utenlandsfødte foreldre. Tallene er antall personer, ikke andel. Land med mange innvandrere i Norge får derfor høye tall også når andelen som får uføretrygd er vanlig. For andel av befolkningen, se Landbakgrunn og Innvandringsgrunn.' });
+  }
+  // Fylke og kommune: Navs tabell PST220 har både antall og andel av befolkningen 18–67 år (SSB sine regionale tabeller har bare antall)
+  {
+    const side = await (await hent(`${NAVU}/uforetrygd`)).text();
+    const href = side.match(/href="([^"]*Tabell%2020_[^"]*kommune[^"]*\.xlsx)"/)?.[1];
+    if (!href) throw new Error('Fant ikke Navs kommunetabell (Tabell 20)');
+    const url = 'https://www.nav.no' + href;
+    const dir = join(ROOT, 'data/raw'); mkdirSync(dir, { recursive: true });
+    const fil = join(dir, 'nav-ufore-kommune.xlsx');
+    writeFileSync(fil, Buffer.from(await (await hent(url)).arrayBuffer()));
+    const les = (ark: number) => {
+      const r = readXlsx(fil, ark); const head = r.find((x) => x.some((c) => /^September \d{4}$/.test(String(c ?? ''))))!;
+      const col = head.reduce((a: number, c, i) => /^September \d{4}$/.test(String(c ?? '')) ? i : a, -1);
+      return { aar: String(head[col]).replace('September ', ''), rader: r.filter((x) => typeof x[col] === 'number' && x[1]).map((x) => ({ navn: String(x[1]).trim(), v: x[col] as number })) };
+    };
+    const fA = les(2), fP = les(3), kA = les(4), kP = les(5);
+    const strip = (n: string) => n.replace(/^\d+\s+/, '').replace(/ i alt$/, '');
+    const slaa = (A: typeof fA, P: typeof fA, ok: (n: string) => boolean) => A.rader.filter((r) => ok(r.navn)).map((r) => ({ navn: strip(r.navn), antall: r.v, prosent: Math.round((P.rader.find((p) => p.navn === r.navn)?.v ?? NaN) * 10) / 10 }))
+      .map((r) => ({ ...r, prosent: Number.isFinite(r.prosent) ? r.prosent : null }));
+    const iAltA = fA.rader.find((r) => r.navn === 'I alt')!, iAltP = fP.rader.find((r) => r.navn === 'I alt')!;
+    const kilde = { tittel: 'Nav: PST220 Mottakere av uføretrygd. Fylke og kommune. Antall og andel', url: `${NAVU}/uforetrygd`, data: url };
+    const tot = { antall: iAltA.v, prosent: Math.round(iAltP.v * 10) / 10 };
+    const merk = 'Andel av befolkningen 18–67 år. Tallene er fra Nav per september og kan avvike litt fra SSB sine årstall. Steder med eldre befolkning har flere uføre, så forskjellene skyldes delvis alder.';
+    ufore.push({ id: 'fylke', navn: 'Fylke', aar: fA.aar, kilde, uttrekk: `Per september ${fA.aar}`, rader: slaa(fA, fP, (n) => /^\d{2} /.test(n)), rekkefolge: 'antall', maal: 'Andel av befolkningen 18–67 år', total: tot, merknad: merk });
+    const kom = slaa(kA, kP, (n) => /^\d{4} /.test(n));
+    const oslo = slaa(kA, kP, (n) => n === '03 Oslo - Oslove i alt');
+    ufore.push({ id: 'kommune', navn: 'Kommune', aar: kA.aar, kilde, uttrekk: `Per september ${kA.aar}`, rader: [...oslo, ...kom], rekkefolge: 'antall', maal: 'Andel av befolkningen 18–67 år', total: tot, merknad: merk });
+  }
+  ufore.push(dim('uforegrad', 'Uføregrad', await ssb('11696', { Region: 'Hele landet', Kjonn: 'Begge kjønn', Alder: '18-67 år' }, 'Uforegrad', { utelat: ['Alle uføretrygdede'] }), 'fast',
+    { merknad: 'Uføregraden er hvor mye av inntektsevnen som er tapt. Med gradert uføretrygd kan man jobbe ved siden av.' }));
+  // Diagnose: Nav publiserer diagnosegrupper bare for unge (18–29 år)
+  {
+    const side = await (await hent(`${NAVU}/uforetrygd/diagnoser-uforetrygd`)).text();
+    const href = side.match(/href="([^"]*Tabell%201_[^"]*diagnoser[^"]*\.xlsx)"/)?.[1];
+    if (href) {
+      const url = 'https://www.nav.no' + href;
+      const dir = join(ROOT, 'data/raw'); mkdirSync(dir, { recursive: true });
+      const fil = join(dir, 'nav-ufore-diagnoser.xlsx');
+      writeFileSync(fil, Buffer.from(await (await hent(url)).arrayBuffer()));
+      const r = readXlsx(fil);
+      const head = r.find((x) => x[0] && String(x[0]).startsWith('Primærdiagnose'))!;
+      const sist = head.length - 1 - [...head].reverse().findIndex((c) => typeof c === 'number');
+      const blokk = r.slice(r.indexOf(head) + 1, r.findIndex((x, i) => i > r.indexOf(head) && x[0] && /^1\)/.test(String(x[0]))));
+      const rader = blokk.filter((x) => x[0] && !String(x[0]).startsWith(' -') && !/^I ALT/.test(String(x[0])) && typeof x[sist] === 'number')
+        .map((x) => ({ navn: String(x[0]).trim().replace(/\s*\d\)$/, ''), antall: x[sist] as number }));
+      const iAlt = blokk.find((x) => /^I ALT/.test(String(x[0])));
+      ufore.push({ id: 'diagnose', navn: 'Diagnose (18–29 år)', aar: String(head[sist]), kilde: { tittel: 'Nav: Mottakere av uføretrygd etter hoveddiagnose, kjønn og år. 18–29 år', url: `${NAVU}/uforetrygd/diagnoser-uforetrygd`, data: url },
+        uttrekk: `Kvinner og menn 18–29 år, per desember ${head[sist]}`, rader, rekkefolge: 'antall', maal: null, total: iAlt ? { antall: iAlt[sist] as number } : null,
+        merknad: 'Nav publiserer fordeling på hoveddiagnose bare for unge uføre (18–29 år). For alle aldre finnes det ikke en offentlig tabell.' });
+    }
+  }
+}
+
+// ---------- Arbeidsavklaringspenger ----------
+const aap: Dim[] = [];
+{
+  const base = { Kjonn: 'Begge kjønn', Alder: '18-67 år' };
+  aap.push(dim('kjonn', 'Kjønn', await ssb('13064', { Alder: base.Alder, UtdNivaa: 'Utdanningsnivå i alt' }, 'Kjonn', { utelat: ['Begge kjønn'] }), 'fast'));
+  aap.push(dim('alder', 'Alder', await ssb('13064', { Kjonn: base.Kjonn, UtdNivaa: 'Utdanningsnivå i alt' }, 'Alder', { utelat: ['18-67 år'] }), 'fast'));
+  aap.push(dim('utdanning', 'Utdanning', await ssb('13064', base, 'UtdNivaa', { utelat: ['Utdanningsnivå i alt'] }), 'fast'));
+  aap.push(dim('landbakgrunn', 'Landbakgrunn', await ssb('13066', base, 'LandBakgr', { utelat: ['Innvandrere i alt'], navn: LAND }), 'fast'));
+  aap.push(dim('innvandringsgrunn', 'Innvandringsgrunn', await ssb('13068', base, 'Innvandringsgrunn', { utelat: ['I alt'], navn: GRUNN }), 'fast'));
+  aap.push(dim('fylke', 'Fylke', await ssb('13061', { Alder: '18-67 år' }, 'Region', { filter: (k) => nyFylke(k) }), 'antall'));
+  aap.push(dim('kommune', 'Kommune', await ssb('13061', { Alder: '18-67 år' }, 'Region', { filter: (k) => nyKommune(k) }), 'antall'));
+}
+
+// Totalen for hele landet, som referanse for «andel av befolkningen»
+const total = async (t: string, fast: Record<string, string>, v: string, lab: string) => (await ssb(t, fast, v, { filter: (_k, n) => n === lab })).rader[0];
+const uT = await total('11714', { Kjonn: 'Begge kjønn', UtdNivaa: 'Utdanningsnivå i alt' }, 'Alder', '18-67 år');
+const aT = await total('13064', { Kjonn: 'Begge kjønn', UtdNivaa: 'Utdanningsnivå i alt' }, 'Alder', '18-67 år');
+for (const d of ufore) d.total ??= { antall: uT.antall, prosent: d.maal ? uT.prosent : null };
+for (const d of aap) d.total ??= { antall: aT.antall, prosent: d.maal ? aT.prosent : null };
+
+for (const [navn, L] of [['uføretrygd', ufore], ['AAP', aap]] as const) for (const d of L) if (d.rader.length < 2) throw new Error(`${navn}/${d.id}: for få rader`);
+if (!(uT.antall > 300000)) throw new Error('Uventet få uføretrygdede');
+
+writeFileSync(join(ROOT, 'data/seed/ytelse-dimensjoner.json'), JSON.stringify({
+  hentet: new Date().toISOString().slice(0, 10),
+  ytelser: [
+    { node: 'post-2655-70', navn: 'Uføretrygd', hvem: 'uføretrygdede', dimensjoner: ufore },
+    { node: 'post-2651-70', navn: 'Arbeidsavklaringspenger', hvem: 'mottakere av AAP', dimensjoner: aap },
+  ],
+}, null, 1) + '\n');
+console.log(`ytelse-dimensjoner.json: uføretrygd ${ufore.length} dimensjoner (${uT.antall} personer), AAP ${aap.length} (${aT.antall})`);

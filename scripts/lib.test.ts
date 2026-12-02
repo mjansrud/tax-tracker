@@ -186,3 +186,17 @@ test('Tilskudd.no og byområdene: postene fordeles uten at kroner forsvinner', (
   assert.ok((g.tilskudd?.poster ?? []).length >= 20);
   assert.ok(g.dekning.lan > 0, 'lånetransaksjoner skal skilles ut');
 });
+
+test('Ytelsesdimensjoner: uføretrygd og AAP kan deles opp, med kilde og uttrekk på hver', () => {
+  const g = lesGraf();
+  const Y = g.ytelseDimensjoner?.ytelser ?? [];
+  const ufore = Y.find((y: any) => y.node === 'post-2655-70');
+  assert.ok(ufore, 'uføretrygd mangler');
+  for (const id of ['kjonn', 'alder', 'landbakgrunn', 'fylke', 'kommune']) assert.ok(ufore.dimensjoner.some((d: any) => d.id === id), id);
+  for (const y of Y) for (const d of y.dimensjoner) {
+    assert.ok(d.kilde?.url && d.uttrekk && d.aar, `${y.node}/${d.id} mangler kilde`);
+    assert.ok(d.rader.every((r: any) => r.antall >= 0 && (r.prosent == null || (r.prosent >= 0 && r.prosent <= 100))), `${y.node}/${d.id}`);
+  }
+  const kommune = ufore.dimensjoner.find((d: any) => d.id === 'kommune');
+  assert.ok(kommune.rader.length > 300, 'for få kommuner');
+});

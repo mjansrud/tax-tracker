@@ -238,6 +238,7 @@ function panelNode(n: RNode) {
     ${spent(n)}
     ${helsePanel(n)}
     ${ytelsePanel(n.id)}
+    ${ytelseDimPanel(n.id)}
     ${landbrukPanel(n.id)}
     ${(() => { const U = G.uh; const i = U && n.id.startsWith('uh-') ? U.institusjoner.find((x) => 'uh-' + x.orgnr === n.id) : null; const k = U ? G.kilder[U.kilde] : null;
       return i && k ? `<h3>Bevilgning i regnskapet (${U!.aar})</h3><p>${esc(n.navn)} førte ${fmtKr(i.bevilgning)} som inntekt fra bevilgning fra Kunnskapsdepartementet i ${U!.aar}. Beløpet over er årets post 260.50 fordelt etter denne andelen.</p><p class="src">Kilde: <a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a>. Org.nr. <a href="${brreg(i.orgnr)}" rel="noopener">${i.orgnr}</a>.</p>` : ''; })()}
@@ -681,6 +682,63 @@ function ytelsePanel(id: string) {
     ${r.merknad ? `<p class="sub">${esc(r.merknad)}</p>` : ''}${src}`;
 }
 
+// ---------- Hvem får stønaden: valgbare dimensjoner (aggregert statistikk fra SSB og Nav) ----------
+const yState: Record<string, { dim: string; sort: 'standard' | 'andel'; alle: boolean; q: string }> = {};
+function ytelseDimPanel(id: string) {
+  const Y = G.ytelseDimensjoner?.ytelser.find((y) => y.node === id); if (!Y) return '';
+  const st = (yState[id] ??= { dim: Y.dimensjoner[0].id, sort: 'standard', alle: false, q: '' });
+  return `<div class="ydim" data-ynode="${esc(id)}"><h3>Hvem får ${esc(Y.navn.toLowerCase())}?</h3>
+    <p class="sub">Del opp de ${esc(Y.hvem)} etter det du vil se. Alt er offentlig statistikk på gruppenivå fra SSB og Nav, ingen enkeltpersoner.</p>
+    <div class="chips ydchips" role="group" aria-label="Del opp etter">${Y.dimensjoner.map((d) => `<button aria-pressed="${d.id === st.dim}" data-ydim="${esc(d.id)}">${esc(d.navn)}</button>`).join('')}</div>
+    <div class="ydout">${ydimHtml(id)}</div></div>`;
+}
+function ydimHtml(id: string) {
+  const Y = G.ytelseDimensjoner!.ytelser.find((y) => y.node === id)!, st = yState[id];
+  const d = Y.dimensjoner.find((x) => x.id === st.dim) ?? Y.dimensjoner[0];
+  const n = (x: number) => Math.round(x).toLocaleString('nb-NO');
+  const p1 = (x: number) => x.toLocaleString('nb-NO', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + ' %';
+  const harP = !!d.maal && d.rader.some((r) => r.prosent != null);
+  let rows = d.rader.slice();
+  if (st.sort === 'andel' && harP) rows.sort((a, b) => (b.prosent ?? -1) - (a.prosent ?? -1));
+  else if (d.rekkefolge === 'antall') rows.sort((a, b) => b.antall - a.antall);
+  const rest = (r: { navn: string }) => /^(Alle andre|Ukjent|Uoppgitt)/i.test(r.navn);
+  rows = [...rows.filter((r) => !rest(r)), ...rows.filter(rest)];
+  const q = st.q.trim().toLowerCase();
+  if (q) rows = rows.filter((r) => r.navn.toLowerCase().includes(q));
+  const many = d.rader.length > 15, show = st.alle || q ? rows : rows.slice(0, 15);
+  const tot = d.total?.antall ?? d.rader.reduce((a, r) => a + r.antall, 0);
+  const maxV = Math.max(...d.rader.map((r) => harP ? r.prosent ?? 0 : r.antall));
+  const bar = (r: { antall: number; prosent?: number | null }) => { const v = harP ? r.prosent ?? 0 : r.antall; return `<span class="ydbar"><i style="width:${(v / maxV * 100).toFixed(1)}%"></i>${harP && d.total?.prosent ? `<b style="left:${(d.total.prosent / maxV * 100).toFixed(1)}%"></b>` : ''}</span>`; };
+  const k = d.kilde;
+  return `${harP || many ? `<div class="ydtools">${harP ? `<span class="sub">Sorter:</span><button class="lnk" aria-pressed="${st.sort !== 'andel'}" data-ysort="standard">${d.rekkefolge === 'antall' ? 'flest personer' : 'gruppene i rekkefølge'}</button><button class="lnk" aria-pressed="${st.sort === 'andel'}" data-ysort="andel">høyest andel</button>` : ''}${d.rader.length > 30 ? `<input type="search" class="ydq" data-yq placeholder="Søk etter ${esc(d.navn.toLowerCase())}" value="${esc(st.q)}" aria-label="Søk">` : ''}</div>` : ''}
+    <table class="ktab tight ydtab"><thead><tr><th>${esc(d.navn)}</th><th class="num">Personer</th><th class="num fm">Av alle</th>${harP ? '<th class="num">Andel av gruppen</th>' : ''}</tr></thead>
+    <tbody>${show.map((r) => `<tr><td>${esc(r.navn)}</td><td class="num">${n(r.antall)}${harP ? '' : bar(r)}</td><td class="num fm">${tot ? pct(r.antall / tot) : '–'}</td>${harP ? `<td class="num"><b>${r.prosent != null ? p1(r.prosent) : '–'}</b>${bar(r)}</td>` : ''}</tr>`).join('')}
+    ${d.total ? `<tr class="ydtot"><td>${d.id === 'fodeland' ? 'Alle innvandrere' : d.id === 'diagnose' ? 'Alle 18–29 år' : 'Hele landet'}</td><td class="num">${n(d.total.antall)}</td><td class="num fm"></td>${harP ? `<td class="num">${d.total.prosent != null ? p1(d.total.prosent) : ''}</td>` : ''}</tr>` : ''}</tbody></table>
+    ${many && !q ? `<button class="more" data-yall>${st.alle ? 'Vis færre' : `Vis alle ${d.rader.length}`}</button>` : ''}
+    ${harP ? `<p class="sub">«Andel av gruppen» er hvor mange i gruppen som får ytelsen (${esc(d.maal!.replace('Andel av befolkningen', 'andel av befolkningen').replace(' i gruppen', ''))}). Den er bedre enn antall for å sammenligne grupper av ulik størrelse.${d.total?.prosent ? ' Streken i stolpen er snittet for hele landet.' : ''}</p>` : ''}
+    ${d.merknad ? `<p class="sub">${esc(d.merknad)}</p>` : ''}
+    <p class="sub"><b>Kan ha en god grunn:</b> Forskjeller mellom grupper sier ikke noe om hvorfor. Alder, helse, utdanning, yrke og arbeidsmarked henger sammen, så én dimensjon alene forklarer lite.</p>
+    <p class="src">Kilde: <a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a>. Uttrekk: ${esc(d.uttrekk)}.${k.data ? ` <a href="${esc(k.data)}" rel="noopener">Rådata</a>.` : ''}</p>`;
+}
+function setupYtelseDim() {
+  const redraw = (el: HTMLElement) => { const id = el.dataset.ynode!; el.querySelector('.ydout')!.innerHTML = ydimHtml(id); el.querySelectorAll<HTMLButtonElement>('[data-ydim]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.ydim === yState[id].dim))); };
+  document.addEventListener('click', (e) => {
+    const t = e.target as Element, box = t.closest('.ydim') as HTMLElement | null; if (!box) return;
+    const st = yState[box.dataset.ynode!]; if (!st) return;
+    const b = t.closest('[data-ydim],[data-ysort],[data-yall]') as HTMLElement | null; if (!b) return;
+    if (b.dataset.ydim) { st.dim = b.dataset.ydim; st.sort = 'standard'; st.alle = false; st.q = ''; }
+    else if (b.dataset.ysort) st.sort = b.dataset.ysort as 'standard' | 'andel';
+    else st.alle = !st.alle;
+    redraw(box);
+  });
+  document.addEventListener('input', (e) => {
+    const t = e.target as HTMLInputElement; if (!t.matches('[data-yq]')) return;
+    const box = t.closest('.ydim') as HTMLElement; const st = yState[box.dataset.ynode!];
+    st.q = t.value; const pos = t.selectionStart; redraw(box);
+    const ny = box.querySelector<HTMLInputElement>('[data-yq]'); if (ny) { ny.focus(); ny.setSelectionRange(pos, pos); }
+  });
+}
+
 // ---------- Jordbruket: produksjonstilskudd per foretak (Landbruksdirektoratet) ----------
 const LORD: Record<string, string> = { husdyrtilskudd: 'Husdyr', arealtilskudd: 'Areal', kulturlandskapstilskudd: 'Kulturlandskap', avloesertilskudd: 'Avløsning (ferie og fritid)',
   utmarksbeitetilskudd: 'Utmarksbeite', beitetilskudd: 'Beite', distriktstilskudd_frukt_groent: 'Distriktstilskudd frukt og grønt' };
@@ -1108,6 +1166,7 @@ async function main() {
     setupConsultants();
     setupStotte();
     setupInnkjop();
+    setupYtelseDim();
     setupStories(); // konsulent- og støttehistoriene trenger detaljene
   });
   addEventListener('hashchange', () => { if (location.hash.startsWith('#o-')) detaljer.then(route); else route(); });

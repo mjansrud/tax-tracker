@@ -401,6 +401,21 @@ if (existsSync(join(ROOT, 'data/seed/ytelser.json'))) {
   }) };
 }
 
+// 5g2. Hvem som får stønadene, brutt ned på dimensjoner (SSB og Nav, aggregert, aldri personnivå)
+let ytelseDimensjoner: any = null;
+if (existsSync(join(ROOT, 'data/seed/ytelse-dimensjoner.json'))) {
+  const d = readJson<any>('data/seed/ytelse-dimensjoner.json');
+  ytelseDimensjoner = { hentet: d.hentet, ytelser: d.ytelser.filter((y: any) => noder[y.node]) };
+  for (const y of ytelseDimensjoner.ytelser) for (const dm of y.dimensjoner) {
+    if (!dm.rader.length || dm.rader.some((r: any) => !(r.antall >= 0))) feil.push(`Ytelsesdimensjon ${y.node}/${dm.id} har ugyldige rader`);
+    // Grupper som dekker alle (kjønn, alder, utdanning, landbakgrunn) skal summere til totalen
+    if (['kjonn', 'alder', 'utdanning', 'landbakgrunn', 'uforegrad'].includes(dm.id) && dm.total) {
+      const sum = dm.rader.reduce((a: number, r: any) => a + r.antall, 0);
+      check(`${y.navn} fordelt på ${dm.navn.toLowerCase()}`, sum, dm.total.antall, Math.max(10, dm.total.antall * 5e-4)); // SSB avrunder små tall
+    }
+  }
+}
+
 // 5h. Statlige innkjøpere: største leverandører etter tildelt kontraktsverdi i TED (data/kjopere/, fra innhenteren)
 const kjopere: any[] = [];
 // Samme format for statlige (data/kjopere) og kommunale innkjøpere (data/kommunale-kjopere). Kommunale kobles til kommune- eller fylkesnoden.
@@ -759,11 +774,11 @@ if (feil.length) {
 
 const graph: Graph = {
   meta: { aar: AAR, generert: new Date().toISOString(), budsjett: 'Saldert budsjett 2026', total: ut, forbruk, versjon: '0.2' },
-  kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, direktorer, kostra, virksomheter, stotte, ytelser, kjopere, leverandorer, leverandorerKommunal, landbruk, uh, tilskudd, fylker: fylkeTall, dekning, ufulgt: ufulgt.sort((a, b) => b.belop - a.belop).slice(0, 20), kontroll: { antall: kontroller, bygget: new Date().toISOString().slice(0, 10) },
+  kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, direktorer, kostra, virksomheter, stotte, ytelser, kjopere, leverandorer, leverandorerKommunal, landbruk, uh, tilskudd, ytelseDimensjoner, fylker: fylkeTall, dekning, ufulgt: ufulgt.sort((a, b) => b.belop - a.belop).slice(0, 20), kontroll: { antall: kontroller, bygget: new Date().toISOString().slice(0, 10) },
 };
 mkdirSync(join(ROOT, 'public/data'), { recursive: true });
 // Detaljene som bare trengs i paneler og seksjoner lenger ned lastes etter at strømmen vises (detaljer.json)
-const DETALJER = ['stotte', 'kjopere', 'leverandorer', 'leverandorerKommunal', 'landbruk', 'kostra', 'virksomheter'] as const;
+const DETALJER = ['stotte', 'kjopere', 'leverandorer', 'leverandorerKommunal', 'landbruk', 'kostra', 'virksomheter', 'ytelseDimensjoner'] as const;
 const detaljer: Record<string, unknown> = {};
 const kjerne: any = { ...graph };
 for (const k of DETALJER) { detaljer[k] = (graph as any)[k]; kjerne[k] = null; }
