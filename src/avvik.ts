@@ -483,9 +483,13 @@ export async function setupAvvik(c: AvvikCtx) {
     const [v, uv] = forrige.split('/'), t = typer.find((x) => x.id === v), u = t?.under?.find((x) => x.id === uv);
     chips.innerHTML = `<a href="#/effektivitet" ${(!t) ? 'aria-current="true"' : ''}>Alle</a>` + typer.map((x) => `<a href="${typeLenke(x)}" ${(x === t) ? 'aria-current="true"' : ''}>${esc(x.chip)} <span>${x.rader.length}</span></a>`).join('');
     if (!t) {
-      liste.innerHTML = typer.map((x) => `<div class="avgr"><h3>${esc(x.tittel)}</h3><p class="avk">${esc(x.klart)}</p>
-        <ol class="avl">${x.rader.slice(0, PER_TYPE).map(radHtml).join('')}</ol>
-        ${x.rader.length > PER_TYPE ? `<a class="avmer" href="${typeLenke(x)}">Se alle ${x.rader.length} ›</a>` : ''}</div>`).join('');
+      // Oversikten er kort: ett kort per type med første setning av forklaringen og de tre største, bare navn og tall.
+      // Hele teksten per rad står i listen for typen, ett klikk unna.
+      const kort = (r: Rad) => `<li>${r.lenke ? `<a href="${esc(r.lenke)}">${esc(r.navn)}</a>` : esc(r.navn)}<b>${esc(r.tall)}</b></li>`;
+      liste.innerHTML = `<div class="avgrid">${typer.map((x) => `<div class="avgr"><h3><a href="${typeLenke(x)}">${esc(x.tittel)}</a></h3><p class="avk">${esc(x.klart.split(/(?<=\.)\s/)[0])}</p>
+        <p class="avtal">Rangert etter ${esc(x.rang.charAt(0).toLowerCase() + x.rang.slice(1))}</p>
+        <ol class="avkort">${x.rader.slice(0, PER_TYPE).map(kort).join('')}</ol>
+        <a class="avmer" href="${typeLenke(x)}">Se ${x.rader.length > PER_TYPE ? `alle ${x.rader.length}` : 'listen'} med forklaring ›</a></div>`).join('')}</div>`;
       return;
     }
     const rader = u ? t.rader.filter((r) => r.grupper?.includes(u.id)) : t.rader;
