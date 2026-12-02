@@ -1,0 +1,1178 @@
+{
+ "generert": "2026-12-02",
+ "kilde": {
+  "tittel": "Brønnøysundregistrene: kopi av årsregnskap (forsiden med innsendte tall)",
+  "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/{orgnr}/{år}"
+ },
+ "merknad": "Selskapsregnskapet, ikke konsernet. Beløp i kroner for siste regnskapsår. Lest med OCR fra PDF-en; delsummene av forbrukte midler er kontrollert mot summen.",
+ "regnskap": [
+  {
+   "orgnr": "977538319",
+   "navn": "Norwegian Refugee Council (Nrc) - Stiftelsen Flyktninghjelpen",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/977538319/2025",
+   "side": 2,
+   "felt": {
+    "andreTilskudd": 6195894000,
+    "sumTilskudd": 8110443000,
+    "innsamlet": 747999000,
+    "finansinntekter": 39093000,
+    "sumAnskaffet": 8897535000,
+    "kostAnskaffelse": 224215000,
+    "kostFormaalAktiviteter": 8405313000,
+    "kostFormaal": 8405313000,
+    "administrasjon": 71003000,
+    "sumForbrukt": 8700531000,
+    "aarsresultat": 197004000
+   }
+  },
+  {
+   "orgnr": "864139442",
+   "navn": "Norges Røde Kors",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/864139442/2025",
+   "side": 2,
+   "felt": {
+    "medlemsinntekter": 42631000,
+    "offentligeTilskudd": 2069446000,
+    "andreTilskudd": 494110000,
+    "sumTilskudd": 2563556000,
+    "innsamlet": 340418000,
+    "formaalsinntekter": 54517000,
+    "inntektsaktiviteter": 169422000,
+    "opptjent": 223939000,
+    "annenInntekt": 51000,
+    "finansinntekter": 287612000,
+    "sumAnskaffet": 3458207000,
+    "kostAnskaffelse": 149658000,
+    "kostFormaalAktiviteter": 3156289000,
+    "kostFormaal": 3156289000,
+    "administrasjon": 64439000,
+    "sumForbrukt": 3370386000,
+    "aarsresultat": 87821000
+   }
+  },
+  {
+   "orgnr": "871033552",
+   "navn": "Norsk Folkehjelp",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/871033552/2025",
+   "side": 2,
+   "felt": {
+    "medlemsinntekter": 8124000,
+    "offentligeTilskudd": 1380594000,
+    "andreTilskudd": 60505000,
+    "sumTilskudd": 1441099000,
+    "innsamlet": 159433000,
+    "formaalsinntekter": 18506000,
+    "inntektsaktiviteter": 3460000,
+    "opptjent": 21966000,
+    "finansinntekter": 33772000,
+    "sumAnskaffet": 1664394000,
+    "kostAnskaffelse": 81940000,
+    "kostFormaalAktiviteter": 1566133000,
+    "kostFormaal": 1566133000,
+    "administrasjon": 27705000,
+    "sumForbrukt": 1675778000,
+    "aarsresultat": -11384000
+   }
+  },
+  {
+   "orgnr": "938498318",
+   "navn": "Frelsesarmeen",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/938498318/2025",
+   "side": 2,
+   "felt": {
+    "medlemsinntekter": 573000,
+    "offentligeTilskudd": 1168460000,
+    "andreTilskudd": 25497000,
+    "sumTilskudd": 1193957000,
+    "innsamlet": 396773000,
+    "formaalsinntekter": 15193000,
+    "inntektsaktiviteter": 95013000,
+    "opptjent": 110206000,
+    "finansinntekter": 52020000,
+    "sumAnskaffet": 1757443000,
+    "kostAnskaffelse": 40031000,
+    "kostFormaalAktiviteter": 1520646000,
+    "kostFormaal": 1550516000,
+    "administrasjon": 73872000,
+    "sumForbrukt": 1651529000,
+    "aarsresultat": 105914000,
+    "formaal": 1520646000,
+    "annet": 16980000
+   }
+  },
+  {
+   "orgnr": "951434353",
+   "navn": "Kirkens Nødhjelp/ Norwegian Church Aid",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/951434353/2025",
+   "side": 2,
+   "felt": {
+    "offentligeTilskudd": 778279000,
+    "andreTilskudd": 159823000,
+    "sumTilskudd": 938102000,
+    "innsamlet": 243185000,
+    "finansinntekter": 3970000,
+    "sumAnskaffet": 1201551000,
+    "kostAnskaffelse": 69629000,
+    "kostFormaal": 1043397000,
+    "administrasjon": 75525000,
+    "sumForbrukt": 1188551000,
+    "aarsresultat": 13000000,
+    "formaal": 1043397000,
+    "annet": 0
+   }
+  },
+  {
+   "orgnr": "954360709",
+   "navn": "Redningsselskapet",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/954360709/2025",
+   "side": 2,
+   "felt": {
+    "medlemsinntekter": 147343000,
+    "offentligeTilskudd": 165547000,
+    "andreTilskudd": 236462000,
+    "sumTilskudd": 402009000,
+    "innsamlet": 135974000,
+    "formaalsinntekter": 154146000,
+    "inntektsaktiviteter": 56242000,
+    "opptjent": 210388000,
+    "finansinntekter": 77109000,
+    "sumAnskaffet": 972823000,
+    "kostAnskaffelse": 128680000,
+    "kostFormaalAktiviteter": 784160000,
+    "kostFormaal": 784160000,
+    "administrasjon": 32324000,
+    "sumForbrukt": 945164000,
+    "aarsresultat": 27659000,
+    "formaal": 784160000,
+    "annet": 0
+   }
+  },
+  {
+   "orgnr": "951812528",
+   "navn": "Kreftforeningen",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/951812528/2025",
+   "side": 2,
+   "felt": {
+    "medlemsinntekter": 30704133,
+    "offentligeTilskudd": 44543569,
+    "andreTilskudd": 94001627,
+    "sumTilskudd": 138545196,
+    "innsamlet": 476100526,
+    "formaalsinntekter": 1463424,
+    "inntektsaktiviteter": 10549976,
+    "opptjent": 12013400,
+    "annenInntekt": 2941123,
+    "finansinntekter": 159890400,
+    "sumAnskaffet": 820194778,
+    "kostAnskaffelse": 147299882,
+    "kostFormaalAktiviteter": 265980326,
+    "kostFormaal": 628287397,
+    "administrasjon": 8713597,
+    "sumForbrukt": 784300876,
+    "aarsresultat": 35893902
+   }
+  },
+  {
+   "orgnr": "947571958",
+   "navn": "Stiftelsen Sos-Barnebyer Norge",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/947571958/2025",
+   "side": 2,
+   "felt": {
+    "offentligeTilskudd": 44036000,
+    "andreTilskudd": 262000,
+    "sumTilskudd": 44298000,
+    "innsamlet": 527487000,
+    "inntektsaktiviteter": 66198000,
+    "opptjent": 66198000,
+    "finansinntekter": 22313000,
+    "sumAnskaffet": 660296000,
+    "kostAnskaffelse": 128180000,
+    "kostFormaalAktiviteter": 132934000,
+    "kostFormaal": 568077000,
+    "administrasjon": 5735000,
+    "sumForbrukt": 701992000,
+    "aarsresultat": -41696000
+   }
+  },
+  {
+   "orgnr": "976793382",
+   "navn": "Plan International Norge Sti",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/976793382/2025",
+   "side": 2,
+   "felt": {
+    "offentligeTilskudd": 84450000,
+    "andreTilskudd": 57868000,
+    "sumTilskudd": 142318000,
+    "innsamlet": 434825000,
+    "finansinntekter": 1576000,
+    "sumAnskaffet": 578719000,
+    "kostAnskaffelse": 102083000,
+    "kostFormaalAktiviteter": 453049000,
+    "kostFormaal": 453049000,
+    "administrasjon": 23587000,
+    "sumForbrukt": 578719000,
+    "aarsresultat": 0
+   }
+  },
+  {
+   "orgnr": "821596572",
+   "navn": "Norges Skiforbund",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/821596572/2025",
+   "side": 2,
+   "felt": {
+    "offentligeTilskudd": 36018000,
+    "andreTilskudd": 14963000,
+    "sumTilskudd": 50981000,
+    "formaalsinntekter": 23313000,
+    "inntektsaktiviteter": 399793000,
+    "opptjent": 423106000,
+    "finansinntekter": 20374000,
+    "sumAnskaffet": 494461000,
+    "kostAnskaffelse": 23898000,
+    "kostFormaalAktiviteter": 396122000,
+    "kostFormaal": 396122000,
+    "administrasjon": 49029000,
+    "sumForbrukt": 480049000,
+    "aarsresultat": 14412000,
+    "formaal": 396122000,
+    "annet": 11000000
+   }
+  },
+  {
+   "orgnr": "952330071",
+   "navn": "Stiftelsen Wwf Verdens Naturfond",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/952330071/2025",
+   "side": 2,
+   "felt": {
+    "offentligeTilskudd": 123387000,
+    "andreTilskudd": 14363000,
+    "sumTilskudd": 137750000,
+    "innsamlet": 70625000,
+    "formaalsinntekter": 63172000,
+    "opptjent": 63172000,
+    "finansinntekter": 5367000,
+    "sumAnskaffet": 276914000,
+    "kostAnskaffelse": 21472000,
+    "kostFormaalAktiviteter": 285858000,
+    "kostFormaal": 285858000,
+    "administrasjon": 10813000,
+    "sumForbrukt": 318143000,
+    "aarsresultat": -41229000,
+    "formaal": 285858000,
+    "annet": 0
+   }
+  },
+  {
+   "orgnr": "995722186",
+   "navn": "Care Norge Stiftelse",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/995722186/2025",
+   "side": 2,
+   "felt": {
+    "offentligeTilskudd": 259882000,
+    "andreTilskudd": 2778000,
+    "sumTilskudd": 262660000,
+    "innsamlet": 22636000,
+    "formaalsinntekter": 99000,
+    "opptjent": 99000,
+    "finansinntekter": 590000,
+    "sumAnskaffet": 285985000,
+    "kostAnskaffelse": 7258000,
+    "kostFormaalAktiviteter": 21441000,
+    "kostFormaal": 275267000,
+    "administrasjon": 4488000,
+    "sumForbrukt": 287013000,
+    "aarsresultat": -1028000
+   }
+  },
+  {
+   "orgnr": "971436514",
+   "navn": "Caritas Norge Sti",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971436514/2025",
+   "side": 2,
+   "felt": {
+    "offentligeTilskudd": 256359419,
+    "andreTilskudd": 5860201,
+    "sumTilskudd": 262219620,
+    "annenInntekt": 334621,
+    "finansinntekter": 4926193,
+    "sumAnskaffet": 279462828,
+    "kostAnskaffelse": 4115505,
+    "kostFormaal": 258073509,
+    "administrasjon": 13487160,
+    "sumForbrukt": 277065292,
+    "aarsresultat": 2397536,
+    "formaal": 258073509,
+    "annet": 1389118
+   }
+  },
+  {
+   "orgnr": "952002139",
+   "navn": "Strømmestiftelsen",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/952002139/2025",
+   "side": 2,
+   "felt": {
+    "offentligeTilskudd": 155310272,
+    "andreTilskudd": 7309514,
+    "sumTilskudd": 162619786,
+    "innsamlet": 78950788,
+    "finansinntekter": 2543672,
+    "sumAnskaffet": 247613713,
+    "kostAnskaffelse": 24991803,
+    "kostFormaalAktiviteter": 229861309,
+    "kostFormaal": 229861309,
+    "administrasjon": 10413966,
+    "sumForbrukt": 265267078,
+    "aarsresultat": -17653365
+   }
+  },
+  {
+   "orgnr": "979469241",
+   "navn": "Den Norske Turistforening",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/979469241/2025",
+   "side": 2,
+   "felt": {
+    "medlemsinntekter": 48905000,
+    "offentligeTilskudd": 70979000,
+    "andreTilskudd": 54226000,
+    "sumTilskudd": 125205000,
+    "formaalsinntekter": 30790000,
+    "opptjent": 30790000,
+    "finansinntekter": 4072000,
+    "sumAnskaffet": 210385000,
+    "kostAnskaffelse": 21738000,
+    "kostFormaalAktiviteter": 168671000,
+    "kostFormaal": 168671000,
+    "administrasjon": 12603000,
+    "sumForbrukt": 203012000,
+    "aarsresultat": 7373000,
+    "formaal": 168671000,
+    "annet": 0
+   }
+  },
+  {
+   "orgnr": "970148698",
+   "navn": "Amnesty International Norge",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/970148698/2025",
+   "side": 2,
+   "felt": {
+    "medlemsinntekter": 24149447,
+    "innsamlet": 141695149,
+    "finansinntekter": 2552445,
+    "sumAnskaffet": 177873680,
+    "kostAnskaffelse": 41977517,
+    "kostFormaalAktiviteter": 125785176,
+    "kostFormaal": 125785176,
+    "administrasjon": 9826609,
+    "sumForbrukt": 177589302,
+    "aarsresultat": 284378,
+    "formaal": 125785176,
+    "annet": 0
+   }
+  },
+  {
+   "orgnr": "971281669",
+   "navn": "Stiftelsen Atlas-Alliansen",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971281669/2025",
+   "side": 2,
+   "felt": {
+    "offentligeTilskudd": 119968101,
+    "sumTilskudd": 119968101,
+    "innsamlet": 270280713,
+    "finansinntekter": 108902,
+    "sumAnskaffet": 390367354,
+    "kostAnskaffelse": 54530333,
+    "kostFormaalAktiviteter": 13883877,
+    "kostFormaal": 114878832,
+    "administrasjon": 3695532,
+    "sumForbrukt": 173104697,
+    "aarsresultat": 217262657
+   }
+  },
+  {
+   "orgnr": "928624471",
+   "navn": "Utviklingsfondet Sti",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/928624471/2025",
+   "side": 2,
+   "felt": {
+    "offentligeTilskudd": 127024885,
+    "andreTilskudd": 12201502,
+    "sumTilskudd": 139226387,
+    "innsamlet": 10671247,
+    "finansinntekter": 915847,
+    "sumAnskaffet": 150813481,
+    "kostAnskaffelse": 5613902,
+    "kostFormaalAktiviteter": 141426652,
+    "kostFormaal": 141426652,
+    "administrasjon": 4547996,
+    "sumForbrukt": 152884073,
+    "aarsresultat": -2070592,
+    "formaal": 141426652,
+    "annet": 1295523
+   }
+  },
+  {
+   "orgnr": "970168001",
+   "navn": "Norske Kvinners Sanitetsforening",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/970168001/2025",
+   "side": 2,
+   "felt": {
+    "medlemsinntekter": 10490144,
+    "offentligeTilskudd": 30765075,
+    "andreTilskudd": 59340386,
+    "sumTilskudd": 90105461,
+    "innsamlet": 18666255,
+    "inntektsaktiviteter": 5193875,
+    "opptjent": 5193875,
+    "finansinntekter": 7539385,
+    "sumAnskaffet": 135138559,
+    "kostAnskaffelse": 5347444,
+    "kostFormaalAktiviteter": 103035321,
+    "kostFormaal": 111445321,
+    "administrasjon": 13413175,
+    "sumForbrukt": 130205940,
+    "aarsresultat": 4932619,
+    "formaal": 111445321,
+    "annet": 0
+   }
+  },
+  {
+   "orgnr": "938429596",
+   "navn": "Norsk Journalistlag",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/938429596/2025",
+   "side": 2,
+   "felt": {
+    "medlemsinntekter": 58697552,
+    "offentligeTilskudd": 10500000,
+    "andreTilskudd": 34115469,
+    "sumTilskudd": 44615469,
+    "formaalsinntekter": 3601007,
+    "opptjent": 3601007,
+    "finansinntekter": 6541842,
+    "sumAnskaffet": 113455870,
+    "kostAnskaffelse": 4555645,
+    "kostFormaalAktiviteter": 71878324,
+    "kostFormaal": 91725282,
+    "administrasjon": 9981741,
+    "sumForbrukt": 106262668,
+    "aarsresultat": 7193202,
+    "formaal": 91725282,
+    "annet": 0
+   }
+  },
+  {
+   "orgnr": "938418837",
+   "navn": "Norges Naturvernforbund",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/938418837/2025",
+   "side": 2,
+   "felt": {
+    "medlemsinntekter": 12062000,
+    "offentligeTilskudd": 29664000,
+    "andreTilskudd": 19085000,
+    "sumTilskudd": 48749000,
+    "innsamlet": 15265000,
+    "inntektsaktiviteter": 958000,
+    "opptjent": 958000,
+    "annenInntekt": 80000,
+    "finansinntekter": 400000,
+    "sumAnskaffet": 77514000,
+    "kostAnskaffelse": 10330000,
+    "kostFormaalAktiviteter": 37512000,
+    "kostFormaal": 66557000,
+    "administrasjon": 6081000,
+    "sumForbrukt": 82968000,
+    "aarsresultat": -5454000,
+    "formaal": 66557000,
+    "annet": 0
+   }
+  },
+  {
+   "orgnr": "970276432",
+   "navn": "Stefanusalliansen",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/970276432/2025",
+   "side": 2,
+   "felt": {
+    "offentligeTilskudd": 20613399,
+    "andreTilskudd": 497843,
+    "sumTilskudd": 21111242,
+    "innsamlet": 40611060,
+    "finansinntekter": 1897354,
+    "sumAnskaffet": 63897534,
+    "kostAnskaffelse": 5942970,
+    "kostFormaalAktiviteter": 55546557,
+    "kostFormaal": 55546557,
+    "administrasjon": 2965670,
+    "sumForbrukt": 64455197,
+    "aarsresultat": -557663,
+    "formaal": 55546557,
+    "annet": 0
+   }
+  },
+  {
+   "orgnr": "951989827",
+   "navn": "Forut Solidaritetsaksjon for Utvikling",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/951989827/2025",
+   "side": 2,
+   "felt": {
+    "offentligeTilskudd": 39396501,
+    "sumTilskudd": 40689137,
+    "innsamlet": 19442900,
+    "formaalsinntekter": 302726,
+    "opptjent": 302726,
+    "finansinntekter": 1089906,
+    "sumAnskaffet": 61524669,
+    "kostAnskaffelse": 6550260,
+    "kostFormaalAktiviteter": 14243455,
+    "kostFormaal": 51228354,
+    "administrasjon": 1339190,
+    "sumForbrukt": 59117804,
+    "aarsresultat": 2406865
+   }
+  },
+  {
+   "orgnr": "971432454",
+   "navn": "Kfuk-Kfum Global",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971432454/2025",
+   "side": 2,
+   "felt": {
+    "offentligeTilskudd": 22356293,
+    "sumTilskudd": 22356293,
+    "innsamlet": 6199013,
+    "annenInntekt": 811942,
+    "sumAnskaffet": 29367248,
+    "kostAnskaffelse": 2090706,
+    "kostFormaalAktiviteter": 24749464,
+    "kostFormaal": 24749464,
+    "administrasjon": 4074320,
+    "sumForbrukt": 30914490,
+    "aarsresultat": -1547242,
+    "formaal": 24749464,
+    "annet": 0
+   }
+  },
+  {
+   "orgnr": "870262272",
+   "navn": "Baptistkirken Norge",
+   "aar": 2023,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/870262272/2023",
+   "side": 2,
+   "felt": {
+    "innsamlet": 3203303,
+    "sumAnskaffet": 28588817,
+    "kostAnskaffelse": 64297,
+    "kostFormaal": 26948129,
+    "administrasjon": 1960557,
+    "sumForbrukt": 28972983,
+    "aarsresultat": -384166,
+    "formaal": 26948129,
+    "annet": 0
+   }
+  },
+  {
+   "orgnr": "995854848",
+   "navn": "Bipolarforeningen Norge",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/995854848/2025",
+   "side": 2,
+   "felt": {
+    "medlemsinntekter": 579334,
+    "offentligeTilskudd": 10298187,
+    "andreTilskudd": 33000,
+    "sumTilskudd": 10331187,
+    "innsamlet": 2765808,
+    "formaalsinntekter": 66500,
+    "inntektsaktiviteter": 37838,
+    "opptjent": 104338,
+    "annenInntekt": 29369,
+    "finansinntekter": 218195,
+    "sumAnskaffet": 14028231,
+    "kostAnskaffelse": 695953,
+    "kostFormaalAktiviteter": 3607899,
+    "kostFormaal": 9825971,
+    "administrasjon": 1547270,
+    "sumForbrukt": 12069194,
+    "aarsresultat": 1959037,
+    "formaal": 9825971,
+    "annet": 0
+   }
+  },
+  {
+   "orgnr": "981666437",
+   "navn": "Leve-Landsforeningen for Etterlatte Ved Selvmord",
+   "aar": 2018,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/981666437/2018",
+   "side": 2,
+   "felt": {
+    "medlemsinntekter": 292438,
+    "innsamlet": 138014,
+    "sumAnskaffet": 6476647,
+    "kostAnskaffelse": 0,
+    "kostFormaal": 2538433,
+    "administrasjon": 3340888,
+    "sumForbrukt": 5879321,
+    "aarsresultat": 597326,
+    "formaal": 2538433,
+    "annet": 0
+   }
+  }
+ ],
+ "ikke_funnet": [
+  {
+   "orgnr": "867668292",
+   "navn": "Direktoratet for Strålevern og Atomsikkerhet",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "871257922",
+   "navn": "Kolbotn Tennisklubb",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "874789542",
+   "navn": "Universitetet i Bergen",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "875627422",
+   "navn": "Kulturskolerådet",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "875939432",
+   "navn": "Sola Turn",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "889640782",
+   "navn": "Arbeids- og Velferdsetaten",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "911770709",
+   "navn": "Universitetet i Sørøst-Norge",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "915429785",
+   "navn": "Politiet",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "915802222",
+   "navn": "Digital Innlandet",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "917641404",
+   "navn": "Høgskulen På Vestlandet",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "918108467",
+   "navn": "Universitetet i Innlandet",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "919332042",
+   "navn": "Norsk Senter for Sirkulær Økonomi",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "928207641",
+   "navn": "Bcc Event Sti",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/928207641/2025",
+   "side": 2,
+   "grunn": "delsummene stemmer ikke med sum forbrukte midler",
+   "lest": {
+    "offentligeTilskudd": 27862000,
+    "andreTilskudd": 158891000,
+    "sumTilskudd": 186753000,
+    "formaalsinntekter": 88708000,
+    "opptjent": 88708000,
+    "finansinntekter": 1573000,
+    "sumAnskaffet": 277285000,
+    "kostFormaalAktiviteter": 272432000,
+    "kostFormaal": 272432000,
+    "administrasjon": 4562000,
+    "sumForbrukt": 277036000,
+    "aarsresultat": 249000
+   }
+  },
+  {
+   "orgnr": "928513831",
+   "navn": "Foreningen Cod Cluster",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "935602300",
+   "navn": "Byåsen Idrettslag",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "938429863",
+   "navn": "Nasjonalforeningen for Folkehelsen",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/938429863/2025",
+   "grunn": "fant ikke aktivitetsregnskap (trolig ikke ideell oppstilling)"
+  },
+  {
+   "orgnr": "939483136",
+   "navn": "Stiftelsen Norsk Luftambulanse",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/939483136/2025",
+   "grunn": "fant ikke aktivitetsregnskap (trolig ikke ideell oppstilling)"
+  },
+  {
+   "orgnr": "958087322",
+   "navn": "Stiftelsen Rudolf Steinerskolen i Moss",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/958087322/2025",
+   "side": 2,
+   "grunn": "delsummene stemmer ikke med sum forbrukte midler",
+   "lest": {
+    "medlemsinntekter": 5085116,
+    "annenInntekt": 38483974,
+    "sumAnskaffet": 43569090,
+    "sumForbrukt": 41554938,
+    "aarsresultat": 0
+   }
+  },
+  {
+   "orgnr": "959390940",
+   "navn": "Folkorg - Organisasjon for Folkemusikk og Folkedans",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "960498615",
+   "navn": "Norsk Forfattersentrum",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "961847818",
+   "navn": "Oslo Røde Kors",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/961847818/2025",
+   "side": 2,
+   "grunn": "delsummene stemmer ikke med sum forbrukte midler",
+   "lest": {
+    "medlemsinntekter": 3845000,
+    "offentligeTilskudd": 48261000,
+    "andreTilskudd": 66256000,
+    "sumTilskudd": 114517000,
+    "innsamlet": 24481000,
+    "formaalsinntekter": 8035000,
+    "inntektsaktiviteter": 1214000,
+    "opptjent": 9249000,
+    "annenInntekt": 10532000,
+    "finansinntekter": 25822000,
+    "sumAnskaffet": 188446000,
+    "kostFormaalAktiviteter": 180659000,
+    "kostFormaal": 180659000,
+    "administrasjon": 4582000,
+    "sumForbrukt": 185269000,
+    "aarsresultat": 3177000
+   }
+  },
+  {
+   "orgnr": "969159570",
+   "navn": "Norges Miljø- og Biovitenskapelige Universitet (Nmbu)",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "970141669",
+   "navn": "Norges Forskningsråd",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "970168990",
+   "navn": "Norges Husflidslag",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/970168990/2025",
+   "side": 2,
+   "grunn": "delsummene stemmer ikke med sum forbrukte midler",
+   "lest": {
+    "medlemsinntekter": 11398775,
+    "offentligeTilskudd": 22980274,
+    "andreTilskudd": 3967336,
+    "sumTilskudd": 26947610,
+    "formaalsinntekter": 2143329,
+    "inntektsaktiviteter": 367879,
+    "opptjent": 2511208,
+    "finansinntekter": 733819,
+    "sumAnskaffet": 41591412,
+    "kostFormaalAktiviteter": 27990649,
+    "kostFormaal": 27990649,
+    "administrasjon": 12937937,
+    "sumForbrukt": 40928586,
+    "aarsresultat": 662826
+   }
+  },
+  {
+   "orgnr": "970188290",
+   "navn": "Norges Geologiske Undersøkelse",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "970205195",
+   "navn": "Hørselsforbundet",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/970205195/2025",
+   "grunn": "fant ikke aktivitetsregnskap (trolig ikke ideell oppstilling)"
+  },
+  {
+   "orgnr": "970221115",
+   "navn": "Framtiden i Våre Hender",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/970221115/2025",
+   "grunn": "fant ikke aktivitetsregnskap (trolig ikke ideell oppstilling)"
+  },
+  {
+   "orgnr": "970422528",
+   "navn": "Universitetet i Tromsø - Norges Arktiske Universitet",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "970477802",
+   "navn": "Kristelig Studieforbund",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "970546200",
+   "navn": "Universitetet i Agder",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "970940243",
+   "navn": "Nord Universitet",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "970955623",
+   "navn": "Veterinærinstituttet",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "970955992",
+   "navn": "Norsk Utenrikspolitisk Institutt",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "971022264",
+   "navn": "Norsk Polarinstitutt",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "971035854",
+   "navn": "Universitetet i Oslo",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "971245433",
+   "navn": "Norges Veteranforbund for Internasjonale Oppdrag",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "971262826",
+   "navn": "Friluftsrådenes Landsforbund",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "971274042",
+   "navn": "Meteorologisk Institutt",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "971276010",
+   "navn": "Av-og-Til",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "971276533",
+   "navn": "Miljøagentene",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "971285109",
+   "navn": "Høybråten og Stovner Il",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "971349077",
+   "navn": "Havforskningsinstituttet",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "971435216",
+   "navn": "Ny Musikk",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "971437790",
+   "navn": "Actis - Rusfeltets Samarbeidsorgan",
+   "aar": 2011,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971437790/2011",
+   "side": 2,
+   "grunn": "delsummene stemmer ikke med sum forbrukte midler",
+   "lest": {
+    "medlemsinntekter": 187000,
+    "offentligeTilskudd": 12155000,
+    "sumTilskudd": 12155000,
+    "opptjent": 1339000,
+    "kostAnskaffelse": 710000,
+    "kostFormaal": 5341000,
+    "administrasjon": 7841000,
+    "sumForbrukt": 17523000
+   }
+  },
+  {
+   "orgnr": "971463902",
+   "navn": "Studieforbundet Næring og Samfunn",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "971463961",
+   "navn": "Studieforbundet Natur og Miljø",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "971492732",
+   "navn": "Hivnorge",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "971519363",
+   "navn": "Sámi Allaskuvla Samisk Høgskole",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "971522178",
+   "navn": "Autismeforeningen i Norge",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "971526033",
+   "navn": "Norges Idrettshøgskole",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "971526378",
+   "navn": "Arkitektur- og Designhøgskolen i Oslo",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "971526920",
+   "navn": "Statistisk Sentralbyrå",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "971555483",
+   "navn": "Høgskolen i Molde",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "971564679",
+   "navn": "Universitetet i Stavanger",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "971567376",
+   "navn": "Høgskolen i Østfold",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "974761106",
+   "navn": "Norges Musikkhøgskole",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "974767880",
+   "navn": "Norges Teknisk-Naturvitenskapelige Universitet Ntnu",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "974789523",
+   "navn": "Norges Handelshøyskole",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "974809672",
+   "navn": "Høgskulen i Volda",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "975378713",
+   "navn": "Norske Redningshunder",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "975599922",
+   "navn": "i.l. Averøykameratene",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "975611515",
+   "navn": "Albansk Islamsk Kultursenter",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "976029100",
+   "navn": "Nasjonalbiblioteket",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "977027233",
+   "navn": "Kunsthøgskolen i Oslo",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "977275490",
+   "navn": "Studieforbundet Kultur og Tradisjon",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "977481767",
+   "navn": "Idrettens Studieforbund",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "979226462",
+   "navn": "Norsk Jazzforum",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "979752121",
+   "navn": "Tawfiiq Islamsk Senter",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "979961073",
+   "navn": "Bcc Norge",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/979961073/2025",
+   "grunn": "fant ikke aktivitetsregnskap (trolig ikke ideell oppstilling)"
+  },
+  {
+   "orgnr": "980453154",
+   "navn": "Right To Play Sti",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/980453154/2025",
+   "grunn": "fant ikke aktivitetsregnskap (trolig ikke ideell oppstilling)"
+  },
+  {
+   "orgnr": "982820898",
+   "navn": "Stine Sofies Stiftelse",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/982820898/2025",
+   "grunn": "fant ikke aktivitetsregnskap (trolig ikke ideell oppstilling)"
+  },
+  {
+   "orgnr": "982923875",
+   "navn": "Akademisk Studieforbund",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "983744516",
+   "navn": "Folkehelseinstituttet",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "984047851",
+   "navn": "Longyearbyen Lokalstyre",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "984320949",
+   "navn": "Ullensaker Skytterlag",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "985702314",
+   "navn": "Buddhistforbundet",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "988144800",
+   "navn": "Frivillighet Norge",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/988144800/2025",
+   "side": 2,
+   "grunn": "delsummene stemmer ikke med sum forbrukte midler",
+   "lest": {
+    "medlemsinntekter": 3988736,
+    "offentligeTilskudd": 19503678,
+    "andreTilskudd": 796249,
+    "sumTilskudd": 20299927,
+    "formaalsinntekter": 2089271,
+    "opptjent": 2089271,
+    "finansinntekter": 473495,
+    "sumAnskaffet": 26895893,
+    "kostFormaalAktiviteter": 23445801,
+    "kostFormaal": 23445801,
+    "administrasjon": 2962537,
+    "sumForbrukt": 26458195,
+    "aarsresultat": 437698
+   }
+  },
+  {
+   "orgnr": "988983837",
+   "navn": "Nibio - Norsk Institutt for Bioøkonomi",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "991267360",
+   "navn": "Mental Helse Ungdom",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "993421480",
+   "navn": "Skeiv Verden",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "994105663",
+   "navn": "Ly - for Deg Med En Oppvekst Preget Av Voksnes Rus",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "994303171",
+   "navn": "Fontenehus Norge",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "996102548",
+   "navn": "Kunstsentrene i Norge",
+   "aar": 2014,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/996102548/2014",
+   "grunn": "fant ikke aktivitetsregnskap (trolig ikke ideell oppstilling)"
+  },
+  {
+   "orgnr": "997058925",
+   "navn": "Oslomet - Storbyuniversitetet",
+   "grunn": "ingen årsregnskap å hente"
+  }
+ ]
+}

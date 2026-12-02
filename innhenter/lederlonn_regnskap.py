@@ -279,7 +279,7 @@ def main():
             else:
                 ikke[r["orgnr"]] = r
             print(f"[{n}/{len(gjor)}] {r['navn']}: {r.get('lonn') or r.get('grunn')}", flush=True)
-            if n % 20 == 0:
+            if n % 5 == 0:  # lagre ofte, så en avbrutt kjøring kan fortsette
                 skriv(resultat, ikke)
     skriv(resultat, ikke)
 

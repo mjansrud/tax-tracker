@@ -13,6 +13,8 @@ const G = lesGraf();
 const has = (p: string) => existsSync(join(ROOT, p));
 const enheter: Record<string, any> = has('data/seed/brreg/enheter.json') ? readJson('data/seed/brreg/enheter.json') : {};
 const regnskap: Record<string, any[] | null> = has('data/seed/brreg/regnskap.json') ? readJson('data/seed/brreg/regnskap.json') : {};
+// Aktivitetsregnskap for ideelle organisasjoner, lest fra årsregnskapet (innhenter/ideelt_regnskap.py)
+const IDEELL = new Map<string, any>(has('data/seed/ideelt-regnskap.json') ? readJson<any>('data/seed/ideelt-regnskap.json').regnskap.map((r: any) => [r.orgnr, r]) : []);
 const hentet = has('data/seed/brreg/hentet.json') ? readJson<any>('data/seed/brreg/hentet.json').hentet : null;
 const LL = readJson<any>('data/lederlonn/lederlonn.json');
 
@@ -90,6 +92,8 @@ interface Profil {
   sum: { aar: Record<string, number>; kontrakt: number; kontraktDelt: number; kontraktFra: string | null; skatt: number };
   prosjekter: Rå['prosjekter'];
   r: any[] | null; dfo: any | null; ledere: any[]; ind: Record<string, Ind>; merk: string[];
+  /** Aktivitetsregnskap (ideelle organisasjoner): aar, url, side og feltene fra oppstillingen */
+  ideell?: { aar: number; url: string; side: number; felt: Record<string, number> } | null;
 }
 type Rå = ReturnType<typeof samleStrommer> extends Map<string, infer R> ? R : never;
 
@@ -113,6 +117,7 @@ for (const [orgnr, o] of rå) {
     s: o.strommer.sort((a, b) => b.belop - a.belop), sum: { aar, kontrakt, kontraktDelt, kontraktFra: ks?.fra ?? kontraktStrom[0]?.fraPeriode ?? null, skatt },
     prosjekter: o.prosjekter, r: rr, dfo: dfo.has(orgnr) ? { navn: dfo.get(orgnr).navn, node: dfo.get(orgnr).node, aar: dfo.get(orgnr).aar } : null,
     ledere: lederFor(orgnr), ind: {}, merk: [],
+    ideell: IDEELL.has(orgnr) ? (({ aar, url, side, felt }) => ({ aar, url, side, felt }))(IDEELL.get(orgnr)) : null,
   });
 }
 
@@ -140,6 +145,17 @@ for (const p of profiler) {
     const eldst = r[r.length - 1];
     if (eldst && eldst.aar < siste.aar && eldst.inntekter > 0) p.ind.vekst = { v: (siste.inntekter / eldst.inntekter) ** (1 / (siste.aar - eldst.aar)) - 1 };
     if (siste.egenkapital != null && siste.eiendeler) p.ind.ekAndel = { v: siste.egenkapital / siste.eiendeler };
+  }
+  // Ideelle organisasjoner: andelen av forbrukte midler som går til administrasjon, til formålet og til å skaffe midler
+  const id = p.ideell?.felt;
+  if (id && id.sumForbrukt > 0) {
+    p.ind.adminAndel = { v: id.administrasjon / id.sumForbrukt };
+    p.ind.formaalAndel = { v: (id.formaal ?? id.kostFormaal ?? id.kostFormaalAktiviteter) / id.sumForbrukt };
+    p.ind.anskaffelseAndel = { v: id.kostAnskaffelse / id.sumForbrukt };
+    if (!siste && id.sumAnskaffet > 0) {
+      const o = off(p.ideell!.aar);
+      if (o && o.sum > 0) { p.ind.offAndel = { v: o.sum / id.sumAnskaffet, sum: Math.round(o.sum), aar: o.år } as any; if (o.år !== p.ideell!.aar) p.merk.push(`offAndel:${o.år}`); }
+    }
   }
   // Bare toppledere som satt hele året: delårslønn med sluttvederlag gir ikke et sammenlignbart tall
   const top = p.ledere.find((l) => l.topp && l.helaar);
@@ -173,6 +189,15 @@ for (const k of SAMMENLIGN) {
       break;
     }
   }
+}
+
+// Ideelle organisasjoner sammenlignes med hverandre (alle med aktivitetsregnskap), ikke etter næringskode
+for (const k of ['adminAndel', 'formaalAndel', 'anskaffelseAndel']) {
+  const vals = profiler.filter((p) => p.ind[k]).map((p) => p.ind[k].v);
+  if (vals.length < 8) continue;
+  for (const p of profiler) { const ind = p.ind[k]; if (!ind) continue;
+    const under = vals.filter((v) => v < ind.v).length, lik = vals.filter((v) => v === ind.v).length;
+    ind.peer = { n: vals.length, median: kvantil(vals, 0.5), pct: Math.round(((under + lik / 2) / vals.length) * 100), gruppe: 'ideelle' }; }
 }
 
 // ---------- Avvik fra like aktører (grunnlag for oversikten over nøkkeltall) ----------
@@ -264,6 +289,10 @@ const meta = {
       lederPerMrd: 'Topplederens samlede godtgjørelse per milliard kroner i driftsinntekter.',
       vekst: 'Årlig vekst i driftsinntekter mellom eldste og siste regnskapsår i Regnskapsregisteret.',
       ekAndel: 'Egenkapital delt på sum eiendeler.',
+      adminAndel: 'Administrasjonskostnader delt på sum forbrukte midler i aktivitetsregnskapet (ideelle organisasjoner, selskapsregnskapet).',
+      formaalAndel: 'Kostnader til formålet delt på sum forbrukte midler i aktivitetsregnskapet.',
+      anskaffelseAndel: 'Kostnader til anskaffelse av midler (innsamling, inntektsskapende aktiviteter) delt på sum forbrukte midler.',
+      ideelle: 'Ideelle organisasjoner sammenlignes med de andre ideelle organisasjonene i datagrunnlaget som har aktivitetsregnskap, uansett næringskode.',
       peer: 'Sammenlignet med de andre mottakerne i datagrunnlaget i samme næring (de to første sifrene i næringskoden). Med færre enn 8 i næringen brukes alle næringskoder med samme første siffer. Prosentilen sier hvor stor andel av gruppen som har lavere verdi. Gruppen består bare av virksomheter som får offentlige penger, ikke hele næringen.',
     },
 };
@@ -287,7 +316,7 @@ for (const p of profiler) {
 // Nye felt legges til bakerst, så eldre lesere av indeksen fortsatt virker.
 // aarBeregnet: minst halvparten av aarSum er en beregnet andel (fordelt etter en nøkkel), ikke et oppgitt beløp.
 // offSum/offAar: tilskudd og bevilgninger i året som offAndel bygger på (regnskapsåret eller nærmeste år).
-const FELT = ['slug', 'orgnr', 'navn', 'nace', 'kommune', 'form', 'aarSum', 'aarAar', 'kontrakt', 'skatt', 'inntekter', 'regnAar', 'ansatte', 'margin', 'marginPct', 'lonnPerAnsatt', 'lonnPct', 'offAndel', 'kontraktAndel', 'lederMotSnitt', 'leder', 'avvik', 'status', 'aarBeregnet', 'offSum', 'offAar'];
+const FELT = ['slug', 'orgnr', 'navn', 'nace', 'kommune', 'form', 'aarSum', 'aarAar', 'kontrakt', 'skatt', 'inntekter', 'regnAar', 'ansatte', 'margin', 'marginPct', 'lonnPerAnsatt', 'lonnPct', 'offAndel', 'kontraktAndel', 'lederMotSnitt', 'leder', 'avvik', 'status', 'aarBeregnet', 'offSum', 'offAar', 'adminAndel', 'adminPct'];
 const beregnetAndel = (p: Profil, år: number) => {
   const l = p.s.filter((s) => s.art === 'aar' && s.aar === år && s.belop > 0);
   const tot = l.reduce((t, s) => t + s.belop, 0);
@@ -300,7 +329,7 @@ const rader = profiler.map((p) => {
     siste?.inntekter ?? null, siste?.aar ?? null, p.ansatte, p.ind.margin ? r3(p.ind.margin.v) : null, p.ind.margin?.peer?.pct ?? null,
     p.ind.lonnPerAnsatt ? Math.round(p.ind.lonnPerAnsatt.v) : null, p.ind.lonnPerAnsatt?.peer?.pct ?? null, p.ind.offAndel ? r3(p.ind.offAndel.v) : null,
     p.ind.kontraktAndel ? r3(p.ind.kontraktAndel.v) : null, p.ind.lederMotSnitt ? r3(p.ind.lederMotSnitt.v) : null, top?.total ?? null, (p as any).avvik.join(','), p.status,
-    år ? beregnetAndel(p, år) >= 0.5 : false, (p.ind.offAndel as any)?.sum ?? null, (p.ind.offAndel as any)?.aar ?? null];
+    år ? beregnetAndel(p, år) >= 0.5 : false, (p.ind.offAndel as any)?.sum ?? null, (p.ind.offAndel as any)?.aar ?? null, p.ind.adminAndel ? r3(p.ind.adminAndel.v) : null, p.ind.adminAndel?.peer?.pct ?? null];
 }).filter((r) => (r[6] as number) + (r[8] as number) >= 1e5 || r[10] != null || (r[21] as string));
 // Mottakerne under hver node i strømmen (innkjøpers leverandører, giveres tilskudds- og støttemottakere), slik at treet kan
 // drilles videre fra en virksomhet eller post som ikke har flere ledd i budsjettstrømmen. Bevilgninger er allerede ledd i strømmen.

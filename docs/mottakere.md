@@ -60,6 +60,18 @@ Regnskapsloven krever at noten om lønnskostnader oppgir godtgjørelsen til dagl
 python3 -I innhenter/lederlonn_regnskap.py --antall 600   # krever poppler og tesseract-ocr-nor
 ```
 
+### Ideelle organisasjoner: hva pengene brukes til
+
+Ideelle organisasjoner (Røde Kors, Norsk Folkehjelp, Flyktninghjelpen osv.) fører et aktivitetsregnskap etter regnskapsstandarden for ideelle organisasjoner. Regnskapsregisterets API gir ikke ut disse tallene, men kopien av årsregnskapet har en standard oppstilling fra Brønnøysundregistrene på de første sidene. `innhenter/ideelt_regnskap.py` leser den med OCR og ordenes plassering (tesseract tsv), så tallene havner i riktig årskolonne, og lagrer anskaffede midler (offentlige tilskudd, innsamlede midler, medlemsinntekter osv.) og forbrukte midler (formålet, anskaffelse av midler, administrasjon) i `data/seed/ideelt-regnskap.json`. Et regnskap lagres bare når delene går opp i «Sum forbrukte midler»; en linje som ikke har eget felt i oppstillingen, kan være opptil 5 % og lagres som «annet». Profilen viser andelene, med plassering blant de andre ideelle organisasjonene, og lenke til PDF-en og siden tallene er lest fra. Organisasjonene fordeler selv kostnadene mellom formål og administrasjon, så tallene er ikke helt sammenlignbare.
+
+```
+python3 -I innhenter/ideelt_regnskap.py --antall 200   # krever poppler og tesseract-ocr-nor
+```
+
+### Flytdiagrammet på mottakersiden
+
+Til venstre står hvor pengene kom fra. Til høyre står hvor de går videre: mottakerne av tilskudd og støtte eller leverandørene når mottakeren selv gir eller kjøper (Enova, Nav), ellers aktivitetsregnskapet (ideelle organisasjoner) eller lønn, andre kostnader og driftsresultat fra selskapsregnskapet. Bredden til høyre er fordelingen av mottakerens egne penger lagt på det offentlige beløpet til venstre; beløpene som står, er de faktiske (`pengeneUt` i `src/mottakere.ts`).
+
 ## Avviksregler
 
 Seks faste regler (`REGLER` i `build-mottakere.ts`), hver med terskel og mulige forklaringer. Andeler over 150 % av inntektene (penger som videreformidles eller forvaltes, som Petoro) brukes ikke i reglene. Et avvik er et utgangspunkt for spørsmål, ikke en konklusjon.

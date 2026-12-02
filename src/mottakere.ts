@@ -14,7 +14,7 @@ export interface Meta {
   regler: Regel[]; metode: Record<string, string>;
 }
 export interface Under { a?: [string, string, number][]; ar?: [number, number]; aAar?: number | null; k?: [string, string, number][]; kr?: [number, number]; kFra?: string | null }
-interface Indeks { meta: Meta; felt: string[]; noder: Record<string, string>; under: Record<string, Under>; rader: any[][] }
+export interface Indeks { meta: Meta; felt: string[]; noder: Record<string, string>; under: Record<string, Under>; rader: any[][] }
 export interface Rad { slug: string; orgnr: string; navn: string; nace: string | null; kommune: string | null; form: string | null; aarSum: number; aarAar: number | null;
   kontrakt: number; skatt: number; inntekter: number | null; regnAar: number | null; ansatte: number | null; margin: number | null; marginPct: number | null;
   lonnPerAnsatt: number | null; lonnPct: number | null; offAndel: number | null; kontraktAndel: number | null; lederMotSnitt: number | null; leder: number | null; avvik: string; status: string | null }
@@ -29,7 +29,9 @@ export interface Profil { slug?: string; orgnr: string; navn: string; form: stri
     egenkapital: number | null; eiendeler: number | null; smaa: boolean; ikkeRevidert: boolean; journalnr: string }[] | null;
   dfo: { navn: string; node: string | null; aar: Record<string, { drift: number; lonn: number; konsulenter: number }> } | null;
   ledere: { rolle: string; navn: string; aar: number; helaar: boolean; total: number; fast: number | null; topp: boolean; url: string; kildeTekst?: string; merknad?: string }[];
-  ind: Record<string, Ind>; merk: string[]; avvik: string[] }
+  ind: Record<string, Ind>; merk: string[]; avvik: string[];
+  /** Aktivitetsregnskap for ideelle organisasjoner, lest fra årsregnskapet */
+  ideell?: { aar: number; url: string; side: number; felt: Record<string, number> } | null }
 
 const base = (p: string) => new URL(`data/mottakere/${p}`, document.baseURI);
 let indeks: Promise<Indeks> | null = null;
@@ -57,6 +59,8 @@ const TYPE: Record<string, string> = { bevilgning: 'Bevilgning eller andel av en
 function skala(i: Ind | undefined, fmt: (x: number) => string, meta: Meta): string {
   if (!i?.peer) return '';
   const g = i.peer.gruppe; const navn = g.startsWith('2:') ? meta.naering[g.slice(2)] : `næringskoder som begynner på ${g.slice(2)}`;
+  if (g === 'ideelle') return `<div class="pskala" title="Plassering blant ${i.peer.n} ideelle organisasjoner"><i style="left:${Math.max(0, Math.min(100, i.peer.pct))}%"></i></div>
+    <div class="sure">${stor(sml(i.peer.pct))} av ${i.peer.n} ideelle organisasjoner med aktivitetsregnskap. Median ${fmt(i.peer.median)}.</div>`;
   return `<div class="pskala" title="Plassering blant ${i.peer.n} mottakere i samme næring"><i style="left:${Math.max(0, Math.min(100, i.peer.pct))}%"></i></div>
     <div class="sure">${stor(sml(i.peer.pct))} av ${i.peer.n} mottakere i samme næring (${esc(navn ?? g)}). Median ${fmt(i.peer.median)}.</div>`;
 }
@@ -80,6 +84,15 @@ export function profilHtml(p: Profil, meta: Meta, kildeUrl: (k: string) => strin
   if (p.ind.offAndel && s0) { const o = p.merk.find((m) => m.startsWith('offAndel:')); const oår = o ? Number(o.split(':')[1]) : s0.aar;
     nk.push(nokkeltall('Offentlige penger av inntektene', p.ind.offAndel.v > 1.5 ? 'over 150 %' : p1(p.ind.offAndel.v), p.ind.offAndel.v > 1 ? '<div class="sure warn">Mer enn inntektene: pengene videreformidles, forvaltes for staten eller gjelder ulike år.</div>' : '',
       `${esc(meta.metode.offAndel)} ${kr(p.sum.aar[oår])} (${oår}) / ${kr(s0.inntekter!)} (${s0.aar}).${o ? ` Tilskudd og bevilgninger er fra ${oår}, regnskapet fra ${s0.aar}.` : ''}`)); }
+  const id = p.ideell; const idf = id?.felt;
+  const idKilde = id ? `Kilde: <a href="${esc(id.url)}" rel="noopener">årsregnskapet for ${id.aar}</a>, side ${id.side} (Brønnøysundregistrenes oppstilling).` : '';
+  if (id && idf && p.ind.adminAndel) nk.push(nokkeltall(`Administrasjon ${id.aar}`, p1(p.ind.adminAndel.v), skala(p.ind.adminAndel, p1, meta),
+    `${esc(meta.metode.adminAndel)} ${kr(idf.administrasjon)} / ${kr(idf.sumForbrukt)} = ${p1(p.ind.adminAndel.v)}. ${idKilde} ${esc(meta.metode.ideelle ?? '')}`));
+  if (id && idf && p.ind.anskaffelseAndel) nk.push(nokkeltall('Kostnad for å skaffe midler', p1(p.ind.anskaffelseAndel.v), skala(p.ind.anskaffelseAndel, p1, meta),
+    `${esc(meta.metode.anskaffelseAndel)} ${kr(idf.kostAnskaffelse)} / ${kr(idf.sumForbrukt)} = ${p1(p.ind.anskaffelseAndel.v)}. ${idKilde}`));
+  if (id && idf && p.ind.offAndel && !s0) { const o = p.merk.find((m) => m.startsWith('offAndel:')); const oår = o ? Number(o.split(':')[1]) : id.aar;
+    nk.push(nokkeltall('Statens penger av inntektene', p.ind.offAndel.v > 1.5 ? 'over 150 %' : p1(p.ind.offAndel.v), p.ind.offAndel.v > 1 ? '<div class="sure warn">Mer enn inntektene: pengene gjelder ulike år eller går gjennom andre.</div>' : '',
+      `Tilskudd, støtte og bevilgninger i strømmene under (${oår}) delt på sum anskaffede midler i aktivitetsregnskapet (${id.aar}): ${kr(p.sum.aar[oår])} / ${kr(idf.sumAnskaffet)}. I regnskapet står offentlige tilskudd (fra stat, kommuner og internasjonale givere) på ${kr(idf.offentligeTilskudd ?? 0)}. ${idKilde}`)); }
   if (p.ind.kontraktAndel && s0 && p.sum.kontraktFra) nk.push(nokkeltall('Kontrakter per år mot inntektene', p1(p.ind.kontraktAndel.v), '<div class="sure">Grovt anslag, se utregningen</div>',
     `${esc(meta.metode.kontraktAndel)} ${kr(p.sum.kontrakt)} siden ${esc(p.sum.kontraktFra)}, delt på antall år og på ${kr(s0.inntekter!)}.`));
   if (p.ansatte != null) nk.push(nokkeltall('Ansatte', p.ansatte.toLocaleString('nb-NO'), '', `Antall ansatte i Enhetsregisteret for den juridiske enheten (for konsern bare morselskapet). Kilde: <a href="${brreg(p.orgnr)}" rel="noopener">Enhetsregisteret</a>.`));
@@ -99,6 +112,18 @@ export function profilHtml(p: Profil, meta: Meta, kildeUrl: (k: string) => strin
     ${([['Driftsinntekter', 'inntekter'], ['Lønnskostnad', 'lonn'], ['Driftsresultat', 'driftsresultat'], ['Årsresultat', 'aarsresultat'], ['Egenkapital', 'egenkapital']] as const)
     .map(([l, k]) => `<tr><td>${l}</td>${r.map((x) => `<td class="num">${x[k] != null ? fmtKr(x[k]!) : '–'}</td>`).join('')}</tr>`).join('')}</table>
     <p class="src">Kilde: ${rrLenke}.${r.some((x) => x.ikkeRevidert) ? ' Noen år er ikke revidert.' : ''}${(p.r ?? []).some((x) => x.type === 'konsern') ? ' Konsernregnskap finnes også i kilden.' : ''}</p>` : '';
+  const aktivitet = id && idf ? (() => {
+    const linje = (navn: string, v: number | undefined, tot: number) => v ? `<li><span style="flex:1;color:inherit">${navn}</span><span>${fmtKr(v)} <span class="sure">(${p1(v / tot)})</span></span></li>` : '';
+    const inn = idf.sumAnskaffet, ut = idf.sumForbrukt, formaal = idf.formaal ?? idf.kostFormaal ?? idf.kostFormaalAktiviteter;
+    const bar = [[formaal, 'Formålet', 'var(--sky)'], [idf.kostAnskaffelse, 'Skaffe midler', 'var(--mut)'], [idf.administrasjon, 'Administrasjon', 'var(--acc)']]
+      .map(([v, l, c]) => `<i style="width:${(100 * (v as number) / ut).toFixed(1)}%;background:${c}" title="${l}: ${fmtKr(v as number)}"></i>`).join('');
+    return `<h3>Hva pengene brukes til (${id.aar})</h3><div class="abar">${bar}</div>
+      <ul class="lst">${linje('Til formålet', formaal, ut)}${linje('Til å skaffe midler (innsamling, inntektsskapende aktiviteter)', idf.kostAnskaffelse, ut)}${linje('Administrasjon', idf.administrasjon, ut)}${linje('Andre kostnader (ikke fordelt i oppstillingen)', idf.annet, ut)}
+      <li><span style="flex:1;color:inherit"><b>Sum forbrukte midler</b></span><span><b>${fmtKr(ut)}</b></span></li></ul>
+      ${inn ? `<h3>Hvor pengene kommer fra (${id.aar})</h3><ul class="lst">${linje('Offentlige tilskudd', idf.offentligeTilskudd, inn)}${linje('Andre tilskudd', idf.andreTilskudd, inn)}${linje('Innsamlede midler og gaver', idf.innsamlet, inn)}${linje('Medlemsinntekter', idf.medlemsinntekter, inn)}${linje('Opptjente inntekter (salg, aktiviteter)', idf.opptjent ?? ((idf.formaalsinntekter ?? 0) + (idf.inntektsaktiviteter ?? 0) || undefined), inn)}${linje('Finans- og investeringsinntekter', idf.finansinntekter, inn)}
+      <li><span style="flex:1;color:inherit"><b>Sum anskaffede midler</b></span><span><b>${fmtKr(inn)}</b></span></li></ul>` : ''}
+      <p class="src">Aktivitetsregnskapet etter regnskapsstandarden for ideelle organisasjoner, selskapsregnskapet. ${idKilde} Lest med OCR og kontrollert mot summene. Organisasjonen fordeler selv kostnadene mellom formål og administrasjon, og praksis varierer.</p>`;
+  })() : '';
   const dfo = p.dfo ? (() => { const y = Object.keys(p.dfo.aar).sort().reverse()[0]; const a = p.dfo.aar[y];
     return `<h3>Statsregnskapet ${y}</h3><ul class="lst"><li><span style="flex:1;color:inherit">Driftsutgifter</span><span>${fmtKr(a.drift)}</span></li><li><span style="flex:1;color:inherit">Lønn</span><span>${fmtKr(a.lonn)}</span></li><li><span style="flex:1;color:inherit">Konsulenter</span><span>${fmtKr(a.konsulenter)} (${p1(a.konsulenter / a.drift)} av driften)</span></li></ul>${p.dfo.node ? `<p><button data-go="${esc(p.dfo.node)}">Se virksomheten i budsjettet</button></p>` : ''}`; })() : '';
 
@@ -108,12 +133,49 @@ export function profilHtml(p: Profil, meta: Meta, kildeUrl: (k: string) => strin
     ${p.sum.kontrakt > 0 ? `<p class="sub">${fmtKr(p.sum.kontrakt)} i tildelte kontrakter siden ${esc(p.sum.kontraktFra ?? '')} (felles anskaffelser telt én gang).</p>` : ''}
     ${p.sum.skatt > 0 ? `<p class="sub">${fmtKr(p.sum.skatt)} i registrerte skattefordeler (ikke utbetalt, telles ikke med over).</p>` : ''}
     ${avvik.length ? `<h3>Avvik fra like aktører</h3>${avvik.map((a) => `<details class="avvik"><summary>${esc(a.tittel)}</summary><p class="sure">Regel: ${esc(a.regel)}</p><p class="sure">Mulige forklaringer: ${esc(a.forbehold)}</p></details>`).join('')}<p class="sub">Et avvik er et utgangspunkt for spørsmål, ikke en konklusjon.</p>` : ''}
-    ${nk.length ? `<h3>Nøkkeltall</h3><div class="nkg">${nk.join('')}</div>` : s0 ? '' : `<p class="sub">${p.form === 'KOMM' || p.form === 'FYLK' || p.form === 'ORGL' || p.form === 'STAT' ? 'Offentlige forvaltningsorganer leverer ikke årsregnskap til Regnskapsregisteret.' : 'Ingen årsregnskap i Regnskapsregisteret (ikke regnskapspliktig, for liten eller ikke levert).'}</p>`}
+    ${nk.length ? `<h3>Nøkkeltall</h3><div class="nkg">${nk.join('')}</div>` : s0 || id ? '' : `<p class="sub">${p.form === 'KOMM' || p.form === 'FYLK' || p.form === 'ORGL' || p.form === 'STAT' ? 'Offentlige forvaltningsorganer leverer ikke årsregnskap til Regnskapsregisteret.' : 'Ingen årsregnskap i Regnskapsregisteret (ikke regnskapspliktig, for liten eller ikke levert).'}</p>`}
     ${p.ledere.length > 1 ? `<h3>Ledelsen ${p.ledere[0].aar}</h3><ul class="lst">${p.ledere.map((l) => `<li><span style="flex:1;color:inherit;white-space:normal">${esc(l.rolle)}<div class="sure">${esc(l.navn)}${l.helaar ? '' : ', deler av året'}</div></span><span><a href="${esc(l.url)}" rel="noopener">${fmtKr(l.total)}</a></span></li>`).join('')}</ul>` : ''}
     ${strømmer}
     ${p.prosjekter.length ? `<h3>Kontrakter i store prosjekter</h3><ul class="lst">${p.prosjekter.map((k) => `<li><span style="flex:1;color:inherit;white-space:normal"><button data-go="${esc(k.id)}">${esc(k.navn)}</button><div class="sure">${esc(k.kontrakt)}</div></span><span>${k.belop ? fmtKr(k.belop) : '–'}</span></li>`).join('')}</ul>` : ''}
-    ${regnTab}${dfo}
+    ${aktivitet}${regnTab}${dfo}
     <p class="src">Om mottakeren: <a href="${brreg(p.orgnr)}" rel="noopener">Enhetsregisteret</a> (hentet ${esc(meta.brreg ?? '')}). Metode: docs/mottakere.md.</p>`;
+}
+
+/** Høyresiden i pengestrømmen for en mottaker: hvor pengene går videre. Først mottakerne under en node som er koblet til
+ * org.nr. (tilskudd og støtte videre, eller leverandører), ellers regnskapet: aktivitetsregnskapet for ideelle organisasjoner,
+ * eller lønn, andre kostnader og resultat fra selskapsregnskapet. Bredden er andelen av mottakerens egne penger, lagt på
+ * det offentlige beløpet til venstre; beløpene som står, er de faktiske. */
+export function pengeneUt(p: Profil, I: Indeks, inn: number): { right: { node: { id: string; label: string; value: number; clickable: boolean; title?: string }; value: number; vis: number }[]; hint: string } | null {
+  const ut = (l: [string, string, number, boolean][], hint: string) => {
+    const tot = l.reduce((t, x) => t + Math.max(0, x[2]), 0);
+    if (!(tot > 0)) return null;
+    const skala = inn > 0 ? inn / tot : 1;
+    return { right: l.filter((x) => x[2] > 0).map(([id, label, v, klikk]) => ({ node: { id, label, value: v, clickable: klikk, title: label }, value: v * skala, vis: v })), hint };
+  };
+  const noder = Object.entries(I.noder).filter(([, o]) => o === p.orgnr).map(([n]) => n);
+  const u = noder.map((n) => I.under?.[n]).find((x) => x && (x.a?.length || x.k?.length));
+  if (u) {
+    const aarlig = !!u.a?.length, liste = (aarlig ? u.a : u.k) ?? [], rest = (aarlig ? u.ar : u.kr) ?? [0, 0];
+    const l: [string, string, number, boolean][] = liste.slice(0, 12).map(([o, n, b]) => ['org-' + o, n, b, true]);
+    const restSum = liste.slice(12).reduce((t, x) => t + x[2], 0) + rest[1];
+    if (restSum > 0) l.push(['ut-ovrige', `Øvrige (${(liste.length - 12 + rest[0]).toLocaleString('nb-NO')})`, restSum, false]);
+    return ut(l, aarlig ? `Til høyre: hvem ${p.navn} ga tilskudd eller støtte til${u.aAar ? ` i ${u.aAar}` : ''}. Klikk på et navn for å følge pengene videre.`
+      : `Til høyre: leverandørene ${p.navn} har tildelt mest kontraktsverdi siden ${u.kFra ?? '2023'} (TED). Kontraktsverdi gjelder ofte flere år, så bredden viser bare fordelingen. Klikk på et navn for å følge pengene videre.`);
+  }
+  const f = p.ideell?.felt;
+  if (f?.sumForbrukt) {
+    const formaal = f.formaal ?? f.kostFormaal ?? f.kostFormaalAktiviteter;
+    return ut([['ut-formaal', 'Til formålet', formaal, false], ['ut-anskaffelse', 'Til å skaffe midler', f.kostAnskaffelse, false], ['ut-adm', 'Administrasjon', f.administrasjon, false],
+      ['ut-annet', 'Andre kostnader', f.annet ?? 0, false], ['ut-resultat', 'Overskudd (til formålskapitalen)', Math.max(0, f.aarsresultat ?? 0), false]],
+      `Til høyre: hva ${p.navn} brukte alle sine midler på i ${p.ideell!.aar}, fra aktivitetsregnskapet. Bredden er fordelingen, lagt på det offentlige beløpet til venstre.`);
+  }
+  const r = (p.r ?? []).find((x) => x.type === 'selskap' && x.valuta === 'NOK' && x.inntekter);
+  if (r && r.kostnader != null) {
+    const lonn = r.lonn ?? 0, andre = Math.max(0, r.kostnader - lonn);
+    return ut([['ut-lonn', 'Lønn og sosiale kostnader', lonn, false], ['ut-andre', 'Varer, tjenester og andre kostnader', andre, false], ['ut-resultat', 'Driftsresultat', Math.max(0, r.driftsresultat ?? 0), false]],
+      `Til høyre: hva ${p.navn} brukte inntektene sine på i ${r.aar}, fra selskapsregnskapet. Offentlige penger blandes med andre inntekter, så bredden viser bare fordelingen.`);
+  }
+  return null;
 }
 
 /** Venstresiden i pengestrømmen: hvor pengene kom fra, gruppert per node eller giver */
