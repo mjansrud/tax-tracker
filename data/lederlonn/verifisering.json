@@ -1,402 +1,627 @@
 {
  "petoro-2025-ad": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "5559000|503000|248000|182000|6492000"
  },
  "nyeveier-2025-ad": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2902000|0|196000|166000|3264000"
  },
  "statnett-2025-ks": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "4209000|0|1043000|217000|5469000"
  },
  "posten-2025-ks": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "6663000|0|159000|264000|7087000"
  },
  "nfd-2024-argentum": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "5376000|1301000|211000|14000|"
  },
  "nfd-2023-argentum": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "4850000|1238000|||"
  },
  "nfd-2024-baneservice": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "3051000|539000|||"
  },
  "nfd-2023-baneservice": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2893000|710000|||"
  },
  "nfd-2024-fhf": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "1808000|0|||"
  },
  "nfd-2023-fhf": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "1728000|0|||"
  },
  "nfd-2024-investinor": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "3151000|57000|||"
  },
  "nfd-2023-investinor": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2995000|115000|||"
  },
  "nfd-2024-innovasjonnorge": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2660000|0|||"
  },
  "nfd-2023-innovasjonnorge": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2527000|0|||"
  },
  "nfd-2024-mantena": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2065000|0|||"
  },
  "nfd-2023-mantena": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "3034000|0|||"
  },
  "nfd-2024-mesta": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "4329000|484000|||"
  },
  "nfd-2023-mesta": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "4058000|145000|||"
  },
  "nfd-2024-sjomatradet": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2525000|0|||"
  },
  "nfd-2023-sjomatradet": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2400000|0|||"
  },
  "nfd-2024-nysno": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2834000|181000|||"
  },
  "nfd-2023-nysno": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2764000|246000|||"
  },
  "nfd-2024-posten": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2688000|0|||"
  },
  "nfd-2023-posten": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "6223000|0|||"
  },
  "nfd-2024-siva": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2043000|0|239000|22000|"
  },
  "nfd-2023-siva": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "1667000|0|||"
  },
  "nfd-2024-spacenorway": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "1572000|690000|||"
  },
  "nfd-2023-spacenorway": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "1633000|0|||"
  },
  "nfd-2024-statkraft": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "6572000|988000|||"
  },
  "nfd-2023-statkraft": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "6152000|1185000|||"
  },
  "nfd-2024-snsk": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2078000|0|||"
  },
  "nfd-2023-snsk": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2202000|0|||"
  },
  "nfd-2024-allstad": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2475000||||"
  },
  "sporveien-2025-ks": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "3250352|0|178254|16389|3444995"
  },
  "ous-2025-ad": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2625048|0|308223|1516|2934788"
  },
  "ous-2025-viseadm": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2399422|0|288532|2200|2690155"
  },
  "ous-2025-forskdir": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2265143|0|0|733|2265876"
  },
  "ous-2025-lieng": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2373738|0|333491|1837|2709065"
  },
  "ous-2025-virksomhetsstyring": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2153462|0|347629|733|2501824"
  },
  "ous-2025-utvikling": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2083861|0|319846|2520|2406226"
  },
  "ous-2025-tonseth": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2443225|715769|259155|733|3418882"
  },
  "ous-2025-bjorstad": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2253563|0|0|733|2254296"
  },
  "ous-2025-duetonnessen": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2176812|110577|335316|926|2623631"
  },
  "ous-2025-ssmeland": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2340970|0|293830|3426|2638226"
  },
  "ous-2025-skraastad": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2231582|439974|4491|733|2676780"
  },
  "ous-2025-teigstad": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2187122|0|201436|733|2389292"
  },
  "ous-2025-bendz": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2434035|240187|244230|733|2919185"
  },
  "ous-2025-matussek": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2251902|0|354172|1663|2607737"
  },
  "ous-2025-hogetveit": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2081750|31125|258535|1045|2372455"
  },
  "ous-2025-ruud": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2043116|0|268405|733|2312254"
  },
  "ous-2025-ringen": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2293078|36400|295549|3286|2628314"
  },
  "ous-2025-medhus": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2399422|0|295667|2872|2697962"
  },
  "ous-2025-figved": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2087059|11250|301133|2049|2401491"
  },
  "ous-2025-olsen": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2060777|0|260898|39517|2361193"
  },
  "ous-2025-nyberg": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "1852371|0|327896|733|2181000"
  },
  "ous-2025-ugreninov": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2286929|0|260898|126|2547953"
  },
  "sshf-2024-ad": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2266557|0|341013|13994|2621564"
  },
  "sthf-2024-ad": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2190054|0|382420|6291|2578765"
  },
  "hmn-2024-ad-frich": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "797000|0|110000|0|907000"
  },
  "hmn-2024-ad-slordahl": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "1372000|0|200000|99000|1671000"
  },
  "hmn-2024-konst-ad": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "1523000|0|226000|3000|1752000"
  },
  "hmn-2024-okonomi": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "1696000|0|344000|4000|2044000"
  },
  "hmn-2024-org": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "1658000|0|337000|7000|2002000"
  },
  "hmn-2024-komm": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "1536000|0|347000|9000|1891000"
  },
  "hmn-2024-eier": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "1434000|0|272000|4000|1710000"
  },
  "sshf-2025-ad": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2365763|0|249837|2466|2618066"
  },
  "hn-2024-ad": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2556000|0|364000|301000|3221000"
  },
  "hn-2024-viseadm": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "1857000|0|334000|290000|2480000"
  },
  "hn-2024-eier": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2027000|0|308000|53000|2389000"
  },
  "spt-2024-ad": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2345340|0|379488|12079|2736907"
  },
  "nhn-2025-ad": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2530621|349186|289485|0|3169292"
  },
  "vinmonopolet-2025-ad": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "3219000|0|911000|254000|4383000"
  },
  "gassco-2025-ad": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "4382000|439000|643000|51000|5515000"
  },
  "mantena-2025-ad": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2546000||||3637000"
  },
  "fin-2024-ad": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "1931000|0|361000|336000|2628000"
  },
  "siva-2025-ad": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2142000||170000|20000|"
  },
  "investinor-2025-ad": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "3211000|308000|158000|16000|3692000"
  },
  "statkraft-2025-ks": {
   "status": "funnet_men_spredt",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "7661620|988000|200477|272243|"
  },
  "norfund-2025-ad": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "3473706|0|250175|23947|3747828"
  },
  "entur-2025-ad": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "3125872|0||6368|3132240"
  },
  "avinor-2025-ks": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "3440885|0|162460|671498|4274843"
  },
  "statskog-2025-ad": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2187000|0|180000|20000|2387000"
  },
  "statskog-2024-ad": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2100000|0|169000|23000|2292000"
  },
  "banenor-2025-ks1": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2413333|0|33181|4603|2451117"
  },
  "banenor-2025-ks2": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "1400000|0|74853|837|1475690"
  },
  "banenor-2024-ks": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "3577500|0|208379|6372|3792251"
  },
  "banenor-2025-okonomi": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2371249|0|210870|6909|2589028"
  },
  "banenor-2025-utbygging": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2866786|0|224447|6905|3098138"
  },
  "banenor-2025-strategi": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2371249|0|210483|6905|2588637"
  },
  "banenor-2025-sikkerhet": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2268174|0|225238|6905|2500317"
  },
  "banenor-2025-trafikk": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2577475|0|216277|6905|2800657"
  },
  "banenor-2025-drift": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "3029060|0|216216|6905|3252181"
  },
  "norsktipping-2025-ad1": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "3396000|0|525000|34000|3955000"
  },
  "norsktipping-2025-ad2": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2286000|0|352000|45000|2683000"
  },
  "norsktipping-2025-okonomi": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2518000|0|590000|25000|3133000"
  },
  "enova-2024-ad": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2588591|0|422830|18485|3029906"
  },
  "vy-2024-ks": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "4216000|0|140000|618000|"
  },
  "spacenorway-2025-ad": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "3014000|0|627000|1158000|"
  },
  "argentum-2025-ad": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "5528000|1359000|221000|15000|"
  },
  "storenorske-2025-ad": {
   "status": "funnet_i_kilde",
-  "kjort": "2026-12-01"
+  "kjort": "2026-12-01",
+  "belop": "2256000|0|243000|179000|"
+ },
+ "oslo-hafslund-2024": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01",
+  "belop": "5590886|0|839234|380735|"
+ },
+ "oslo-hafslund-2023": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01",
+  "belop": "5364283|0|808117|479554|6651954"
+ },
+ "oslo-opf-2024": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01",
+  "belop": "5198000||213179|1228627|6639806"
+ },
+ "oslo-opf-2023": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01",
+  "belop": "4858000||201554|2033392|7092946"
+ },
+ "oslo-fjellinjen-2024": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01",
+  "belop": "1800000||||"
+ },
+ "oslo-haveiendom-2024": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01",
+  "belop": "3241044||||"
+ },
+ "oslo-obr-2024": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01",
+  "belop": "1376164||||"
+ },
+ "oslo-filmfond-2024": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01",
+  "belop": "1080000||||"
+ },
+ "oslo-konserthus-2024": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01",
+  "belop": "1500684||||"
+ },
+ "oslo-nyeteater-2024": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01",
+  "belop": "1331350||||"
+ },
+ "oslo-opt-2024": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01",
+  "belop": "1179167||||"
+ },
+ "oslo-spir-2024": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01",
+  "belop": "1439528||||"
+ },
+ "oslo-ruter-2024": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01",
+  "belop": "2828700||||"
+ },
+ "lyse-2025-ks1": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01",
+  "belop": "2285000|0|1097000|14173000|17554000"
+ },
+ "lyse-2025-ks2": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01",
+  "belop": "1256000|0|243000|65000|1564000"
+ },
+ "eidsiva-2025-ks": {
+  "status": "funnet_men_spredt",
+  "kjort": "2026-12-01",
+  "belop": "4910000|0|168000|261000|"
+ },
+ "eidsiva-2024-ks": {
+  "status": "funnet_men_spredt",
+  "kjort": "2026-12-01",
+  "belop": "4372000|0|160000|259000|"
+ },
+ "hso-2023-ad": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01",
+  "belop": "2690461|0|386708|3341|3080510"
+ },
+ "hso-2022-ad": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01",
+  "belop": "2711491|0|469227|1452|3182170"
+ },
+ "hb-2023-ad": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01",
+  "belop": "2159000|0|294000|6000|2459000"
+ },
+ "hb-2022-ad": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01",
+  "belop": "2094000|0|318000|5000|2418000"
+ },
+ "hmr-2022-ad": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01",
+  "belop": "1968000|0|379000|199000|2545000"
+ },
+ "hafslund-2024-kraft": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01",
+  "belop": "4280012|0|626787|318693|"
+ },
+ "hafslund-2024-cfo": {
+  "status": "funnet_i_kilde",
+  "kjort": "2026-12-01",
+  "belop": "2699198|0|377286|137624|"
+ },
+ "bir-2025-ks": {
+  "status": "funnet_uten_navn",
+  "kjort": "2026-12-01",
+  "belop": "2213000|0|352000|10000|"
  }
 }

@@ -1,0 +1,291 @@
+{
+ "merknad": "Kommuner og fylkeskommuner som følges i TED (over EØS-terskelverdi). De er ikke statlige innkjøpere og har ikke budsjettkapittel; budsjett.kommunenummer/fylkesnummer kobler til KOSTRA (data/seed/kostra.json). Oslo er både kommune og fylke. De tolv største kommunene etter folketall og alle fylkeskommunene.",
+ "kjopere": [
+  {
+   "id": "oslo",
+   "navn": "Oslo kommune",
+   "ted_sok": [
+    "Oslo kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "0301"
+   }
+  },
+  {
+   "id": "bergen",
+   "navn": "Bergen kommune",
+   "ted_sok": [
+    "Bergen kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4601"
+   }
+  },
+  {
+   "id": "trondheim",
+   "navn": "Trondheim kommune",
+   "ted_sok": [
+    "Trondheim kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5001"
+   }
+  },
+  {
+   "id": "stavanger",
+   "navn": "Stavanger kommune",
+   "ted_sok": [
+    "Stavanger kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1103"
+   }
+  },
+  {
+   "id": "baerum",
+   "navn": "Bærum kommune",
+   "ted_sok": [
+    "Bærum kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3201"
+   }
+  },
+  {
+   "id": "kristiansand",
+   "navn": "Kristiansand kommune",
+   "ted_sok": [
+    "Kristiansand kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4204"
+   }
+  },
+  {
+   "id": "drammen",
+   "navn": "Drammen kommune",
+   "ted_sok": [
+    "Drammen kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3301"
+   }
+  },
+  {
+   "id": "asker",
+   "navn": "Asker kommune",
+   "ted_sok": [
+    "Asker kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3203"
+   }
+  },
+  {
+   "id": "lillestrom",
+   "navn": "Lillestrøm kommune",
+   "ted_sok": [
+    "Lillestrøm kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3205"
+   }
+  },
+  {
+   "id": "fredrikstad",
+   "navn": "Fredrikstad kommune",
+   "ted_sok": [
+    "Fredrikstad kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3107"
+   }
+  },
+  {
+   "id": "sandnes",
+   "navn": "Sandnes kommune",
+   "ted_sok": [
+    "Sandnes kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1108"
+   }
+  },
+  {
+   "id": "tromso",
+   "navn": "Tromsø kommune",
+   "ted_sok": [
+    "Tromsø kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5501"
+   }
+  },
+  {
+   "id": "rogaland-fk",
+   "navn": "Rogaland fylkeskommune",
+   "ted_sok": [
+    "Rogaland fylkeskommune"
+   ],
+   "budsjett": {
+    "nivaa": "fylkeskommune",
+    "fylkesnummer": "1100"
+   }
+  },
+  {
+   "id": "more-og-romsdal-fk",
+   "navn": "Møre og Romsdal fylkeskommune",
+   "ted_sok": [
+    "Møre og Romsdal fylkeskommune"
+   ],
+   "budsjett": {
+    "nivaa": "fylkeskommune",
+    "fylkesnummer": "1500"
+   }
+  },
+  {
+   "id": "nordland-fk",
+   "navn": "Nordland fylkeskommune",
+   "ted_sok": [
+    "Nordland fylkeskommune"
+   ],
+   "budsjett": {
+    "nivaa": "fylkeskommune",
+    "fylkesnummer": "1800"
+   }
+  },
+  {
+   "id": "ostfold-fk",
+   "navn": "Østfold fylkeskommune",
+   "ted_sok": [
+    "Østfold fylkeskommune"
+   ],
+   "budsjett": {
+    "nivaa": "fylkeskommune",
+    "fylkesnummer": "3100"
+   }
+  },
+  {
+   "id": "akershus-fk",
+   "navn": "Akershus fylkeskommune",
+   "ted_sok": [
+    "Akershus fylkeskommune"
+   ],
+   "budsjett": {
+    "nivaa": "fylkeskommune",
+    "fylkesnummer": "3200"
+   }
+  },
+  {
+   "id": "buskerud-fk",
+   "navn": "Buskerud fylkeskommune",
+   "ted_sok": [
+    "Buskerud fylkeskommune"
+   ],
+   "budsjett": {
+    "nivaa": "fylkeskommune",
+    "fylkesnummer": "3300"
+   }
+  },
+  {
+   "id": "innlandet-fk",
+   "navn": "Innlandet fylkeskommune",
+   "ted_sok": [
+    "Innlandet fylkeskommune"
+   ],
+   "budsjett": {
+    "nivaa": "fylkeskommune",
+    "fylkesnummer": "3400"
+   }
+  },
+  {
+   "id": "vestfold-fk",
+   "navn": "Vestfold fylkeskommune",
+   "ted_sok": [
+    "Vestfold fylkeskommune"
+   ],
+   "budsjett": {
+    "nivaa": "fylkeskommune",
+    "fylkesnummer": "3900"
+   }
+  },
+  {
+   "id": "telemark-fk",
+   "navn": "Telemark fylkeskommune",
+   "ted_sok": [
+    "Telemark fylkeskommune"
+   ],
+   "budsjett": {
+    "nivaa": "fylkeskommune",
+    "fylkesnummer": "4000"
+   }
+  },
+  {
+   "id": "agder-fk",
+   "navn": "Agder fylkeskommune",
+   "ted_sok": [
+    "Agder fylkeskommune"
+   ],
+   "budsjett": {
+    "nivaa": "fylkeskommune",
+    "fylkesnummer": "4200"
+   }
+  },
+  {
+   "id": "vestland-fk",
+   "navn": "Vestland fylkeskommune",
+   "ted_sok": [
+    "Vestland fylkeskommune"
+   ],
+   "budsjett": {
+    "nivaa": "fylkeskommune",
+    "fylkesnummer": "4600"
+   }
+  },
+  {
+   "id": "trondelag-fk",
+   "navn": "Trøndelag fylkeskommune",
+   "ted_sok": [
+    "Trøndelag fylkeskommune"
+   ],
+   "budsjett": {
+    "nivaa": "fylkeskommune",
+    "fylkesnummer": "5000"
+   }
+  },
+  {
+   "id": "troms-fk",
+   "navn": "Troms fylkeskommune",
+   "ted_sok": [
+    "Troms fylkeskommune"
+   ],
+   "budsjett": {
+    "nivaa": "fylkeskommune",
+    "fylkesnummer": "5500"
+   }
+  },
+  {
+   "id": "finnmark-fk",
+   "navn": "Finnmark fylkeskommune",
+   "ted_sok": [
+    "Finnmark fylkeskommune"
+   ],
+   "budsjett": {
+    "nivaa": "fylkeskommune",
+    "fylkesnummer": "5600"
+   }
+  }
+ ]
+}

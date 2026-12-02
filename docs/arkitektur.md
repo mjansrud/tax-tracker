@@ -4,7 +4,7 @@
 Alle skal kunne følge en skattekrone fra statskassen og helt ut til prosjekt, selskap og mottaker, og se nøytrale, kildebelagte signaler om mulig sløsing. Korrekthet går foran dekning: et tall uten kilde vises ikke, og beregnede tall merkes.
 
 ## Én sammenkoblet graf
-Alt ligger i `public/data/graph.json` (typer i `src/types.ts`):
+Alt ligger i `public/data/graph.json` (kjernen: strømmen, kilder, signaler, prosjekter) og `public/data/detaljer.json` (støtte, innkjøp, jordbruk, KOSTRA, virksomheter), med typer i `src/types.ts`. Appen henter begge samtidig og viser strømmen så snart kjernen er lastet:
 
 - **noder**: statskassen, inntektsgrupper og -kilder, områder (departementer), kapitler, programkategorier, mottakere og prosjekter.
 - **flyt**: årlige pengestrømmer med beløp og kilde. Disse kan summeres, og pipelinen kontrollerer at de gjør det.

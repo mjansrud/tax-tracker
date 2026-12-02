@@ -1,0 +1,488 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "agder-fk",
+ "navn": "Agder fylkeskommune",
+ "orgnr": null,
+ "budsjett": {
+  "nivaa": "fylkeskommune",
+  "fylkesnummer": "4200"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-01",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 93416812.0,
+ "antall_kunngjoringer": 6,
+ "leverandorer": [
+  {
+   "orgnr": "989639722",
+   "navn": "LÆRE AS",
+   "land": "NOR",
+   "sum_alene_nok": 80000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.9179
+  },
+  {
+   "orgnr": "916570392",
+   "navn": "COMTE BUREAU AS",
+   "land": "NOR",
+   "sum_alene_nok": 5000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0574
+  },
+  {
+   "orgnr": "879263662",
+   "navn": "NORSK SCANIA AS",
+   "land": "NOR",
+   "sum_alene_nok": 2160000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0248
+  },
+  {
+   "orgnr": "937416407",
+   "navn": "REJLERS INDUSTRY AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 3900000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": null,
+   "navn": "SWS Engineering SpA",
+   "land": "ITA",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 3900000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "979364857",
+   "navn": "COWI AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 3900000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "815369122",
+   "navn": "DATEC AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 856812.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": null,
+   "navn": "Datec AS",
+   "land": null,
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 856812.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "997993381",
+   "navn": "ARCHITECTOPIA AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 1500000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "988889245",
+   "navn": "HRP AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 1500000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "910209205",
+   "navn": "ASPLAN VIAK AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 1500000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": null,
+   "navn": "Dagfin Skaar AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 1500000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "968469029",
+   "navn": "RÅDGIVENDE INGENIØRER LØYNING AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 1500000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "242378-2024",
+   "navn": "Framework agreement for printed and digital teaching aids for sixth form colleges.",
+   "dato": "2024-04-24",
+   "leverandor": "989639722",
+   "belop_nok": 80000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "300819-2024",
+   "navn": "Project: County road 475 Neskilen - Heftingsdalen, Sub-project: Engineering design services for tunnels,",
+   "dato": "2024-05-22",
+   "leverandor": "937416407",
+   "belop_nok": null,
+   "delt_verdi_nok": 3900000.0,
+   "antall_vinnere": 3,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "300819-2024",
+   "navn": "Project: County road 475 Neskilen - Heftingsdalen, Sub-project: Engineering design services for tunnels,",
+   "dato": "2024-05-22",
+   "leverandor": "SWS ENGINEERING SPA",
+   "belop_nok": null,
+   "delt_verdi_nok": 3900000.0,
+   "antall_vinnere": 3,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "300819-2024",
+   "navn": "Project: County road 475 Neskilen - Heftingsdalen, Sub-project: Engineering design services for tunnels,",
+   "dato": "2024-05-22",
+   "leverandor": "979364857",
+   "belop_nok": null,
+   "delt_verdi_nok": 3900000.0,
+   "antall_vinnere": 3,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "495790-2024",
+   "navn": "Digital tool for cleaning for Agder fylkeskommune (AFK)",
+   "dato": "2024-07-09",
+   "leverandor": "815369122",
+   "belop_nok": null,
+   "delt_verdi_nok": 856812.0,
+   "antall_vinnere": 2,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "495790-2024",
+   "navn": "Digital tool for cleaning for Agder fylkeskommune (AFK)",
+   "dato": "2024-07-09",
+   "leverandor": "DATEC AS",
+   "belop_nok": null,
+   "delt_verdi_nok": 856812.0,
+   "antall_vinnere": 2,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "773031-2024",
+   "navn": "P 03-24 Contract division - Together on the area processes of the future",
+   "dato": "2024-12-17",
+   "leverandor": "916570392",
+   "belop_nok": 5000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "343011-2025",
+   "navn": "Consultancy services for upgrading and establishing of a bus facility in Agder.",
+   "dato": "2025-05-16",
+   "leverandor": "997993381",
+   "belop_nok": null,
+   "delt_verdi_nok": 1500000.0,
+   "antall_vinnere": 5,
+   "antall_tilbud": 8,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "343011-2025",
+   "navn": "Consultancy services for upgrading and establishing of a bus facility in Agder.",
+   "dato": "2025-05-16",
+   "leverandor": "988889245",
+   "belop_nok": null,
+   "delt_verdi_nok": 1500000.0,
+   "antall_vinnere": 5,
+   "antall_tilbud": 8,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "343011-2025",
+   "navn": "Consultancy services for upgrading and establishing of a bus facility in Agder.",
+   "dato": "2025-05-16",
+   "leverandor": "910209205",
+   "belop_nok": null,
+   "delt_verdi_nok": 1500000.0,
+   "antall_vinnere": 5,
+   "antall_tilbud": 8,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "343011-2025",
+   "navn": "Consultancy services for upgrading and establishing of a bus facility in Agder.",
+   "dato": "2025-05-16",
+   "leverandor": "DAGFIN SKAAR AS",
+   "belop_nok": null,
+   "delt_verdi_nok": 1500000.0,
+   "antall_vinnere": 5,
+   "antall_tilbud": 8,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "343011-2025",
+   "navn": "Consultancy services for upgrading and establishing of a bus facility in Agder.",
+   "dato": "2025-05-16",
+   "leverandor": "968469029",
+   "belop_nok": null,
+   "delt_verdi_nok": 1500000.0,
+   "antall_vinnere": 5,
+   "antall_tilbud": 8,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "586862-2026",
+   "navn": "Procurement of a lorry with alternating sheet frame for driver training.",
+   "dato": "2026-08-21",
+   "leverandor": "879263662",
+   "belop_nok": 2160000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "1 av 13 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.077,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "konsentrasjon",
+   "tekst": "LÆRE AS har 92% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "989639722": {
+   "navn": "LÆRE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2006-03-21",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med andre husholdningsvarer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "937416407": {
+   "navn": "REJLERS INDUSTRY AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": null,
+   "naering": null,
+   "konkurs": null,
+   "under_avvikling": null,
+   "kilde": "brreg"
+  },
+  "979364857": {
+   "navn": "COWI AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1997-10-29",
+   "kommune": "OSLO",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "815369122": {
+   "navn": "DATEC AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2015-04-28",
+   "kommune": "TRONDHEIM",
+   "naering": "Konsulentvirksomhet tilknyttet informasjonsteknologi og forvaltning og drift av it-systemer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "916570392": {
+   "navn": "COMTE BUREAU AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2016-01-02",
+   "kommune": "OSLO",
+   "naering": "Bedriftsrådgivning og annen administrativ rådgivning",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "997993381": {
+   "navn": "ARCHITECTOPIA AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2012-01-30",
+   "kommune": "OSLO",
+   "naering": "Arkitektvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "988889245": {
+   "navn": "HRP AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2005-11-02",
+   "kommune": "OSLO",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "910209205": {
+   "navn": "ASPLAN VIAK AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1964-01-02",
+   "kommune": "BÆRUM",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "968469029": {
+   "navn": "RÅDGIVENDE INGENIØRER LØYNING AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1993-12-16",
+   "kommune": "KRISTIANSAND",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "879263662": {
+   "navn": "NORSK SCANIA AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1997-05-15",
+   "kommune": "OSLO",
+   "naering": "Reparasjon og vedlikehold av motorvogner",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Agder fylkeskommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  }
+ }
+}

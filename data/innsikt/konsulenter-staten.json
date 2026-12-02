@@ -1,0 +1,231 @@
+{
+ "id": "konsulenter-staten",
+ "tema": "Konsulenter",
+ "tittel": "Statens konsulentkjøp har falt 5 % i faste kroner siden 2021, mens Forsvarsmateriell har mer enn tredoblet sine",
+ "tall": {
+  "verdi": 12920429539,
+  "enhet": "kr",
+  "tekst": "12,9 mrd. kr til konsulenter i 2025"
+ },
+ "ingress": "Statlige virksomheter i bevilgningsregnskapet kjøpte konsulenttjenester for 12,9 mrd. kr i 2025. For de 162 virksomhetene som er med alle fem årene, økte kjøpene med 13 % fra 2021, men prisene steg 19 %, så i faste kroner er det en endring på −5 %. Lønnskostnadene i de samme virksomhetene økte 33 % i samme periode. Bak gjennomsnittet skjuler det seg store forskjeller: Forsvarsmateriell kjøpte for 1,3 mrd. kr i 2025 mot 388 mill. kr i 2021. 43 % av alle konsulentkjøp i 2025 var IKT-utvikling. I de samme virksomhetene økte kjøp av andre tjenester, som ikke regnes som konsulenter, 34 % i faste kroner, til 26,0 mrd. kr.",
+ "hvorfor_viktig": "Konsulentbruk er et av de mest omtalte effektiviseringsspørsmålene i staten. Totalen alene skjuler at noen få virksomheter står for mye av veksten.",
+ "metode": "Summen av artskontoene 670–673 per organisasjonsnummer i DFØ sine rådata for bevilgningsregnskapet, desember hvert år, alle poster. Lønn er artskontoene 50x–51x. Faste kroner er regnet om med konsumprisindeksen (årsgjennomsnitt). Vekst sammenlignes bare for virksomheter som finnes alle fem årene. Topplistene viser virksomheter som kjøpte for minst 50 mill. kr (2025-kroner) i 2021.",
+ "tabell": [
+  {
+   "Virksomhet": "Forsvarsmateriell",
+   "2021": "388 mill. kr",
+   "2025": "1,3 mrd. kr",
+   "Endring i faste kroner": "178 %",
+   "Konsulenter i % av lønn, 2025": "84 %"
+  },
+  {
+   "Virksomhet": "Politi- og lensmannsetaten",
+   "2021": "317 mill. kr",
+   "2025": "702 mill. kr",
+   "Endring i faste kroner": "87 %",
+   "Konsulenter i % av lønn, 2025": "4 %"
+  },
+  {
+   "Virksomhet": "Forsvarsdepartementet",
+   "2021": "460 mill. kr",
+   "2025": "811 mill. kr",
+   "Endring i faste kroner": "48 %",
+   "Konsulenter i % av lønn, 2025": "202 %"
+  },
+  {
+   "Virksomhet": "Statens kartverk",
+   "2021": "86 mill. kr",
+   "2025": "270 mill. kr",
+   "Endring i faste kroner": "164 %",
+   "Konsulenter i % av lønn, 2025": "45 %"
+  },
+  {
+   "Virksomhet": "Utlendingsdirektoratet",
+   "2021": "149 mill. kr",
+   "2025": "311 mill. kr",
+   "Endring i faste kroner": "76 %",
+   "Konsulenter i % av lønn, 2025": "36 %"
+  },
+  {
+   "Virksomhet": "Norges vassdrags- og energidirektorat (NVE)",
+   "2021": "164 mill. kr",
+   "2025": "316 mill. kr",
+   "Endring i faste kroner": "62 %",
+   "Konsulenter i % av lønn, 2025": "45 %"
+  },
+  {
+   "Virksomhet": "Kriminalomsorgsdirektoratet",
+   "2021": "49 mill. kr",
+   "2025": "129 mill. kr",
+   "Endring i faste kroner": "123 %",
+   "Konsulenter i % av lønn, 2025": "3 %"
+  },
+  {
+   "Virksomhet": "Norsk nukleær dekommisjonering",
+   "2021": "151 mill. kr",
+   "2025": "246 mill. kr",
+   "Endring i faste kroner": "38 %",
+   "Konsulenter i % av lønn, 2025": "173 %"
+  }
+ ],
+ "tabell_tittel": "Største økning i faste kroner",
+ "tabell_under": [
+  {
+   "Virksomhet": "Statens vegvesen",
+   "2021": "2,8 mrd. kr",
+   "2025": "2,3 mrd. kr",
+   "Endring i faste kroner": "−32 %",
+   "Konsulenter i % av lønn, 2025": "52 %"
+  },
+  {
+   "Virksomhet": "Skatteetaten",
+   "2021": "908 mill. kr",
+   "2025": "470 mill. kr",
+   "Endring i faste kroner": "−56 %",
+   "Konsulenter i % av lønn, 2025": "9 %"
+  },
+  {
+   "Virksomhet": "Helsedirektoratet",
+   "2021": "410 mill. kr",
+   "2025": "295 mill. kr",
+   "Endring i faste kroner": "−39 %",
+   "Konsulenter i % av lønn, 2025": "35 %"
+  },
+  {
+   "Virksomhet": "Utdanningsdirektoratet",
+   "2021": "277 mill. kr",
+   "2025": "209 mill. kr",
+   "Endring i faste kroner": "−36 %",
+   "Konsulenter i % av lønn, 2025": "67 %"
+  },
+  {
+   "Virksomhet": "Direktoratet for forvaltning og økonomistyring (DFØ)",
+   "2021": "122 mill. kr",
+   "2025": "36 mill. kr",
+   "Endring i faste kroner": "−75 %",
+   "Konsulenter i % av lønn, 2025": "5 %"
+  }
+ ],
+ "tabell_under_tittel": "Største nedgang i faste kroner",
+ "serie": {
+  "aar": [
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "konsulenter_kr": [
+   11722073114,
+   11864426653,
+   12263277403,
+   12027907493,
+   12920429539
+  ],
+  "konsulenter_faste_2025_kr": [
+   13902923926,
+   13304002851,
+   13029732241,
+   12397027409,
+   12920429539
+  ],
+  "per_type_kr": {
+   "okonomi_juss": [
+    426077039,
+    389341136,
+    350334451,
+    426551438,
+    555617573
+   ],
+   "ikt": [
+    5302726787,
+    5367026840,
+    5731818236,
+    5168715716,
+    5589885655
+   ],
+   "organisasjon_kommunikasjon": [
+    548966442,
+    496876096,
+    441320632,
+    448317552,
+    522174296
+   ],
+   "andre": [
+    5444302846,
+    5611182581,
+    5739804084,
+    5984322787,
+    6252752015
+   ]
+  },
+  "andre_fremmede_tjenester_kr": [
+   16356072230,
+   20445898490,
+   21149733229,
+   23422520083,
+   26020109565
+  ]
+ },
+ "kilder": [
+  {
+   "tittel": "DFØ, statsregnskapet desember 2021: Rådata etter artskonto",
+   "url": "https://www.dfo.no/sites/default/files/2022-04/Raadata%20202112%20bevilgningsregnskap.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2021",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DFØ, statsregnskapet desember 2022: Rådata etter artskonto",
+   "url": "https://www.dfo.no/sites/default/files/2023-02/Raadata%20202212%20bevilgningsregnskap.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2022",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DFØ, statsregnskapet desember 2023: Rådata etter artskonto",
+   "url": "https://www.dfo.no/sites/default/files/2024-05/Raadata_desember%202023%20%28bevilgningsregnskap%29.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2023",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DFØ, statsregnskapet desember 2024: Rådata etter artskonto",
+   "url": "https://www.dfo.no/sites/default/files/2025-03/raadata-desember-2024-bevilgningsregnskap.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2024",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DFØ, statsregnskapet desember 2025: Rådata etter artskonto",
+   "url": "https://www.dfo.no/sites/default/files/2026-02/raadata_des_25.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2025",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "SSB tabell 03014: Konsumprisindeks, årsgjennomsnitt",
+   "url": "https://www.ssb.no/statbank/table/03014",
+   "lisens": "CC BY 4.0"
+  }
+ ],
+ "forbehold": [
+  "Bare virksomheter som fører regnskap direkte mot bevilgningen (bruttobudsjetterte) er med. Universiteter, høyskoler og andre nettobudsjetterte virksomheter, helseforetak og statlige selskaper er ikke med.",
+  "Hvordan kjøp føres (konsulent eller annen fremmed tjeneste, art 675–679) varierer mellom virksomheter. I de samme virksomhetene økte kjøp av andre fremmede tjenester fra 16,4 mrd. kr i 2021 til 26,0 mrd. kr i 2025 (34 % i faste kroner). Mest økte Forsvarets regnskapsadministrasjon, Barne-, ungdoms- og familiedirektoratet og Utlendingsdirektoratet. Dette er i hovedsak tjenester kjøpt inn til selve driften, ikke rådgivning, men det viser at fallet i konsulentkjøp ikke betyr at staten kjøper mindre tjenester utenfra.",
+  "Omorganiseringer flytter tall mellom virksomheter, for eksempel da Direktoratet for e-helse ble lagt inn i Helsedirektoratet i 2024."
+ ],
+ "legitime_forklaringer": [
+  "Store investerings- og digitaliseringsprosjekter (for eksempel i forsvarssektoren) krever spesialkompetanse i en periode.",
+  "Det kan være billigere å leie inn kompetanse til en avgrenset oppgave enn å ansette.",
+  "Økt forsvarsbudsjett etter 2022 gir flere anskaffelser som må planlegges og følges opp."
+ ],
+ "vinkler_for_presse": [
+  "Forsvarsmateriell: hva kjøpes, og er det en plan for å bygge egen kompetanse?",
+  "Hvilke virksomheter har klart å redusere konsulentbruken, og hvordan?",
+  "Sammenlign med regjeringens mål om redusert konsulentbruk i staten."
+ ],
+ "etterprov": "CSV-en har konsulentkjøp og lønn per virksomhet og år. Åpne DFØ sin rådatafil for desember, filtrer på organisasjonsnummer og artskonto 670–673 og summer kolonnen «Regnskap HIÅ».",
+ "skript": "analyse/konsulenter.py",
+ "csv": "data/innsikt/konsulenter-staten.csv",
+ "grunnlag_hentet": "2026-12-01"
+}

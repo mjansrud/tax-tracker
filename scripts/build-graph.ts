@@ -249,6 +249,34 @@ if (kostra) {
     .map(([kode, f]) => [`fylke-${kode}`, f.navn, f.ramme1000, { kommune: { kode, ramme: f.ramme1000 * 1000, skatt: null, innbyggere: null } }]), 'fylkeskommune', 'kostra-fordeling', 'kostra');
 }
 
+// 5k. Momskompensasjon (kap. 1632 post 61) fordelt på kommunene og fylkeskommunene etter KOSTRA art 729
+if (existsSync(join(ROOT, 'data/seed/moms.json')) && noder['post-1632-61'] && !flyt.some((f) => f.fra === 'post-1632-61')) {
+  const d = readJson<any>('data/seed/moms.json');
+  kilder.moms = { tittel: d.kilde.tittel, url: d.kilde.url, data: d.kilde.data, type: 'offentlig_primær', hentet: d.hentet, tabell: d.tabeller,
+    beregning: 'Drift summert over enkeltfunksjoner (tre siffer), pluss investering, per kommune og fylkeskommune.' };
+  kilder['moms-fordeling'] = { tittel: `Beregnet: momskompensasjonen ${AAR} fordelt etter hver mottakers kompensasjon i ${d.aar} (SSB KOSTRA)`, url: d.kilde.url, type: 'beregning',
+    beregning: `Beløp = post 1632.61 i saldert budsjett ${AAR} × mottakerens momskompensasjon i ${d.aar} / summen for alle. Posten dekker også noen private og ideelle virksomheter som får kompensasjon gjennom egne ordninger.` };
+  const liste: [string, number][] = [];
+  for (const [kode, v] of Object.entries<any>(d.mottakere)) {
+    const id = kode === '0300' ? 'kommune-0301' : noder[`kommune-${kode}`] ? `kommune-${kode}` : noder[`fylke-${kode}`] ? `fylke-${kode}` : null;
+    if (id) liste.push([id, v.drift + v.investering]);
+  }
+  const tot = flyt.filter((f) => f.til === 'post-1632-61').reduce((a, f) => a + f.belop, 0);
+  const samlet = new Map<string, number>(); for (const [id, v] of liste) if (v > 0) samlet.set(id, (samlet.get(id) ?? 0) + v);
+  const l = [...samlet].sort((a, b) => b[1] - a[1]); const sum = l.reduce((a, [, v]) => a + v, 0);
+  const b = l.map(([, v]) => Math.floor(tot * v / sum)); b[0] += tot - b.reduce((a, x) => a + x, 0);
+  l.forEach(([id], i) => { if (b[i] > 0) flow('post-1632-61', id, b[i], 'moms-fordeling'); });
+  check('Fordeling fra post-1632-61', flyt.filter((f) => f.fra === 'post-1632-61').reduce((a, f) => a + f.belop, 0), tot);
+}
+
+// 5l. Fylkeskommunene: netto driftsutgifter per tjenesteområde (SSB KOSTRA 12163)
+let fylkeTall: any = null;
+if (existsSync(join(ROOT, 'data/seed/fylker.json'))) {
+  const d = readJson<any>('data/seed/fylker.json');
+  kilder.fylker = { tittel: d.kilde.tittel, url: d.kilde.url, data: d.kilde.data, type: 'offentlig_primær', hentet: d.hentet, tabell: 'Art AGD2 (netto driftsutgifter), beløp og kroner per innbygger' };
+  fylkeTall = { aar: d.aar, kilde: 'fylker', omrader: d.omrader, fylker: Object.fromEntries(Object.entries<any>(d.fylker).filter(([k]) => k !== '0300' && noder[`fylke-${k}`]).map(([k, f]) => [`fylke-${k}`, f])) };
+}
+
 // 5d. Helseforetak: RHF-enes penger fordelt på helseforetakene etter driftskostnader (SSB 14022)
 if (existsSync(join(ROOT, 'data/seed/helse.json'))) {
   const h = readJson<any>('data/seed/helse.json');
@@ -257,7 +285,22 @@ if (existsSync(join(ROOT, 'data/seed/helse.json'))) {
   kilder['helse-fordeling'] = { tittel: `Beregnet: RHF-ets bevilgning ${AAR} fordelt etter hvert foretaks driftskostnader i ${h.aar} (SSB 14022)`, url: h.kilde.url, type: 'beregning',
     beregning: `Beløp = det RHF-et får i saldert budsjett ${AAR} × foretakets totale driftskostnader i ${h.aar} / summen for alle foretak i regionen. Foretakene har også andre inntekter, og kjøper tjenester av hverandre, så dette er en fordeling, ikke en utbetaling.` };
   const rader = readCsv('data/seed/helseforetak.csv');
-  for (const rhf of ['helse-sor-ost', 'helse-vest', 'helse-midt-norge', 'helse-nord']) {
+  // Innsatsstyrt finansiering (732.76) og momskompensasjon (732.80) er ikke fordelt per RHF i budsjettet.
+  // Vi fordeler dem etter regionens somatikk-kostnader (ISF betaler for sykehusbehandling) og totale driftskostnader.
+  kilder['helse-rhf-fordeling'] = { tittel: `Beregnet: innsatsstyrt finansiering og momskompensasjon ${AAR} fordelt på RHF-ene (SSB 14022, ${h.aar})`, url: h.kilde.url, type: 'beregning',
+    beregning: `ISF (post 732.76) fordeles etter regionens kostnader til somatikk i ${h.aar}. Momskompensasjon (post 732.80) fordeles etter regionens totale driftskostnader. Den faktiske ISF-utbetalingen følger aktiviteten (DRG-poeng) og avregnes i etterkant.` };
+  const RHF = ['helse-sor-ost', 'helse-vest', 'helse-midt-norge', 'helse-nord'];
+  const regionSum = (rhf: string, f: (x: any) => number) => rader.filter((r) => r.rhf === rhf).reduce((a, r) => a + (h.foretak[r.orgnr] ? f(h.foretak[r.orgnr]) : 0), 0);
+  for (const [post, mal] of [['post-732-76', (x: any) => x.tjenester?.SOM ?? 0], ['post-732-80', (x: any) => x.aar?.[h.aar]?.K00 ?? 0]] as [string, (x: any) => number][]) {
+    if (!noder[post] || flyt.some((f) => f.fra === post)) continue;
+    const tot = flyt.filter((f) => f.til === post).reduce((a, f) => a + f.belop, 0);
+    const v = RHF.map((r) => regionSum(r, mal)); const sum = v.reduce((a, b) => a + b, 0);
+    if (!sum || !tot) continue;
+    const b = v.map((x) => Math.floor(tot * x / sum)); b[v.indexOf(Math.max(...v))] += tot - b.reduce((a, x) => a + x, 0);
+    RHF.forEach((r, i) => { if (b[i] > 0 && noder['mottaker-' + r]) flow(post, 'mottaker-' + r, b[i], 'helse-rhf-fordeling'); });
+    check(`Fordeling fra ${post}`, flyt.filter((f) => f.fra === post).reduce((a, f) => a + f.belop, 0), tot);
+  }
+  for (const rhf of RHF) {
     const fra = 'mottaker-' + rhf;
     if (!noder[fra]) { feil.push(`Fant ikke ${fra}`); continue; }
     const liste = rader.filter((r) => r.rhf === rhf).map((r) => {
@@ -360,22 +403,39 @@ if (existsSync(join(ROOT, 'data/seed/ytelser.json'))) {
 
 // 5h. Statlige innkjøpere: største leverandører etter tildelt kontraktsverdi i TED (data/kjopere/, fra innhenteren)
 const kjopere: any[] = [];
-if (existsSync(join(ROOT, 'data/kjopere/index.json'))) {
+// Samme format for statlige (data/kjopere) og kommunale innkjøpere (data/kommunale-kjopere). Kommunale kobles til kommune- eller fylkesnoden.
+const kjoperNode = (d: any, NODE: Record<string, string>) => d.budsjett?.kommunenummer ? `kommune-${d.budsjett.kommunenummer}` : d.budsjett?.fylkesnummer ? `fylke-${d.budsjett.fylkesnummer}` : [NODE[d.id], `kap-${d.budsjett?.kapittel}`].find((x) => x && noder[x]) ?? null;
+for (const mappe of ['data/kjopere', 'data/kommunale-kjopere']) if (existsSync(join(ROOT, `${mappe}/index.json`))) {
   const NODE: Record<string, string> = { 'oslo-universitetssykehus': 'hf-993467049', 'st-olavs': 'hf-883974832' };
-  for (const k of readJson<any>('data/kjopere/index.json').kjopere) {
-    const f = `data/kjopere/${k.id}.json`; if (!existsSync(join(ROOT, f))) continue;
+  for (const k of readJson<any>(`${mappe}/index.json`).kjopere) {
+    const f = `${mappe}/${k.id}.json`; if (!existsSync(join(ROOT, f))) continue;
     const d = readJson<any>(f);
-    const node = [NODE[d.id], `kap-${d.budsjett?.kapittel}`].find((x) => x && noder[x]) ?? null;
-    if (!node) feil.push(`Innkjøper ${d.id}: fant ikke noden for kapittel ${d.budsjett?.kapittel}`);
+    const node = kjoperNode(d, NODE);
+    if (!node || !noder[node]) feil.push(`Innkjøper ${d.id}: fant ikke noden ${node ?? 'for kapittel ' + d.budsjett?.kapittel}`);
     const kid = `kjoper-${d.id}`;
     const ted = d.kilder?.['ted-sok'];
     kilder[kid] = { tittel: `TED: kontrakter tildelt av ${d.navn} siden ${d.periode_fra}`, url: 'https://ted.europa.eu/', data: ted?.url, type: 'offentlig_primær', hentet: d.sist_innhentet,
       tabell: ted?.tittel, beregning: 'Summert per leverandør. Kontrakter delt mellom flere vinnere er holdt utenfor «alene»-summen. Tildelt kontraktsverdi, ikke utbetalinger. Rammeavtaler oppgis ofte med maksimal verdi.' };
-    kjopere.push({ id: d.id, navn: d.navn, node, kilde: kid, fra: d.periode_fra, sum: d.sum_kjent_kontraktsverdi_nok, kunngjoringer: d.antall_kunngjoringer,
-      leverandorer: d.leverandorer.length, merknad: d.budsjett?.merknad ?? null, signaler: (d.signaler ?? []).map((s: any) => ({ type: s.type, tekst: s.tekst })),
+    kjopere.push({ id: d.id, navn: d.navn, node, kilde: kid, nivaa: d.budsjett?.nivaa ?? 'stat', fra: d.periode_fra, sum: d.sum_kjent_kontraktsverdi_nok, kunngjoringer: d.antall_kunngjoringer,
+      leverandorer: d.leverandorer.length, merknad: d.budsjett?.merknad ?? null, signaler: (d.signaler ?? []).filter((s: any) => s?.tekst).map((s: any) => ({ type: s.type, tekst: s.tekst })),
       topp: d.leverandorer.slice(0, 25).map((l: any) => ({ orgnr: /^\d{9}$/.test(l.orgnr ?? '') ? l.orgnr : '', navn: l.navn ?? d.aktorer?.[l.orgnr]?.navn ?? `Org.nr. ${l.orgnr}`, land: l.land, sum: l.sum_alene_nok, antall: l.antall_kontrakter, delt: l.sum_delt_nok, ettTilbud: l.ett_tilbud, utenKonk: l.uten_konkurranse })) });
   }
 }
+// På tvers av innkjøperne: de største leverandørene, med felles anskaffelser telt én gang (data/kjopere/leverandorer.json)
+let leverandorer: any = null, leverandorerKommunal: any = null;
+const lesLeverandorer = (mappe: string, kildeId: string, hva: string) => {
+  if (!existsSync(join(ROOT, `${mappe}/leverandorer.json`))) return null;
+  const d = readJson<any>(`${mappe}/leverandorer.json`);
+  kilder[kildeId] = { tittel: `TED: tildelte kontrakter fra ${d.antall_innkjopere} ${hva}, samlet per leverandør`, url: 'https://ted.europa.eu/', data: d.kilder?.['ted-sok']?.url, type: 'offentlig_primær', hentet: d.generert,
+    tabell: 'Kontraktstildelinger over EØS-terskelverdi', beregning: String(d.merknad ?? '').replace(/ i samme mappe/, '').replace(/sum_delt_nok er verdien/, 'Beløpet merket «delt» er verdien') };
+  return { kilde: kildeId, antall: d.antall_leverandorer, sum: d.sum_alene_nok, andelTopp10: d.andel_topp10, innkjopere: d.antall_innkjopere,
+    fra: kjopere.map((k) => k.fra).sort()[0] ?? null,
+    topp: d.leverandorer.filter((l: any) => l.sum_alene_nok > 0).map((l: any) => ({ orgnr: /^\d{9}$/.test(l.orgnr ?? '') ? l.orgnr : '', navn: l.navn ?? `Org.nr. ${l.orgnr}`, land: l.land ?? null,
+      sum: l.sum_alene_nok, delt: l.sum_delt_nok ?? 0, antall: l.antall_kontrakter, ettTilbud: l.ett_tilbud ?? 0, utenKonk: l.uten_konkurranse ?? 0, status: l.status_brreg ?? null,
+      kjopere: (l.kjopere ?? []).map((k: any) => ({ id: k.id, navn: k.navn, sum: k.sum_alene_nok, antall: k.antall_kontrakter, node: kjopere.find((x) => x.id === k.id)?.node ?? null })) })) };
+};
+leverandorer = lesLeverandorer('data/kjopere', 'leverandorer', 'statlige innkjøpere');
+leverandorerKommunal = lesLeverandorer('data/kommunale-kjopere', 'leverandorer-kommunal', 'kommuner og fylkeskommuner');
 
 // 5i. Jordbruket: produksjons- og avløsertilskudd per foretak (Landbruksdirektoratet), fylke → foretak
 let landbruk: any = null;
@@ -398,6 +458,43 @@ let landbruk: any = null;
     }
     landbruk = { aar: d.aar, kilde: 'landbruk', total: d.total, antall: d.antall, median: d.median, p90: d.p90, topp10andel: d.topp10andel, ordninger: d.ordninger,
       fylker: Object.fromEntries(fylker.map(([k, v]) => [`landbruk-${k}`, { navn: fy(k), sum: v.sum, antall: v.antall, topp: v.topp }])), topp: d.topp.slice(0, 25), kommuner: d.kommuner };
+  }
+}
+
+// 5m. Persontog: kap. 1352 post 70 fordelt på togoperatørene etter utbetalt vederlag (Jernbanedirektoratets årsrapport)
+{
+  const f = listJson('data/seed').filter((x) => /persontog-\d{4}\.json$/.test(x)).sort().pop();
+  if (f && noder['post-1352-70']) {
+    const d = readJson<any>(f);
+    kilder.persontog = { tittel: d.kilde.tittel, url: d.kilde.url, type: 'offentlig_primær', hentet: d.hentet, tabell: 'Tabell 17, kolonnen «Utbetalt» (1000 kr)', beregning: d.merknad };
+    kilder['persontog-fordeling'] = { tittel: `Beregnet: post 1352.70 i ${AAR} fordelt etter utbetalt vederlag per togoperatør i ${d.aar}`, url: d.kilde.url, type: 'beregning',
+      beregning: `Beløp = post 1352.70 i saldert budsjett ${AAR} × operatørens andel av vederlaget som faktisk ble utbetalt i ${d.aar}. Vygruppen har to avtaler (Østlandet 1 og 2) som er slått sammen.` };
+    const per = new Map<string, { navn: string; orgnr: string | null; sum: number; avtaler: string[] }>();
+    for (const a of d.avtaler) {
+      const k = a.orgnr ?? slug(a.operator);
+      const v = per.get(k) ?? { navn: a.operator, orgnr: a.orgnr, sum: 0, avtaler: [] as string[] };
+      v.sum += a.utbetalt; v.avtaler.push(`${a.avtale}: ${(a.utbetalt / 1000).toLocaleString('nb-NO', { maximumFractionDigits: 1 })} mill. kr`);
+      per.set(k, v);
+    }
+    fordel('post-1352-70', [...per.entries()].map(([k, v]) => [`tog-${k}`, v.navn, v.sum,
+      { orgType: 'selskap', orgnr: v.orgnr ?? undefined, merknad: `Trafikkavtaler med Jernbanedirektoratet. Utbetalt i ${d.aar}: ${v.avtaler.join('; ')}.` }]), 'selskap', 'persontog-fordeling', 'persontog');
+  }
+}
+
+// 5n. Byområdene: kap. 1332 post 66 fordelt på byvekst- og belønningsavtalene (Statens vegvesens årsrapport)
+{
+  const f = listJson('data/seed').filter((x) => /byomrader-\d{4}\.json$/.test(x)).sort().pop();
+  if (f && noder['post-1332-66']) {
+    const d = readJson<any>(f);
+    kilder.byomrader = { tittel: d.kilde.tittel, url: d.kilde.url, type: 'offentlig_primær', hentet: d.hentet, tabell: 'Resultat 2025 per byområde og tilskudd', beregning: d.merknad };
+    kilder['byomrader-fordeling'] = { tittel: `Beregnet: post 1332.66 i ${AAR} fordelt etter hva hvert byområde faktisk fikk i ${d.aar}`, url: d.kilde.url, type: 'beregning',
+      beregning: `Beløp = post 1332.66 i saldert budsjett ${AAR} × byområdets andel av resultatet i ${d.aar}. Avtalene har ulike satser per år, så fordelingen i ${AAR} kan avvike.` };
+    const mill = (x: number) => x.toLocaleString('nb-NO', { maximumFractionDigits: 1 });
+    fordel('post-1332-66', d.omrader.map((o: any) => {
+      const deler = Object.entries<number>(o.deler), sum = deler.reduce((s, [, v]) => s + v, 0);
+      return [`byomrade-${o.id}`, `Byavtalen for ${o.navn}`, Math.round(sum * 1e6), { orgType: 'offentlig', kort: o.navn,
+        merknad: `Pengene går til ${o.parter}. Brukt i ${d.aar}: ${deler.map(([k, v]) => `${k} ${mill(v)} mill. kr`).join('; ')}.` }];
+    }), 'offentlig', 'byomrader-fordeling', 'byomrader');
   }
 }
 
@@ -453,6 +550,71 @@ let stotte: any = null;
       mottakere: k.topp.map((m: any) => ({ orgnr: m.orgnr ?? '', navn: m.navn, sum: m.sum, antall: m.antall, formaal: kultur.ordninger[m.ordning] ?? m.ordning, person: m.person, fylke: m.fylke })),
       resten: k.resten, node: k.node ?? (noder[kap[navn]] ? kap[navn] : null), merknad: MERK[navn] ?? null, skatt: false,
     });
+  }
+}
+
+// 5o. Tilskudd.no: statlige tilskudd til frivillige og ideelle organisasjoner, per budsjettpost og organisasjon
+// Hver ordning oppgir kapittel og post. Organisasjonene får postens beløp i år etter sin andel av tildelingene i fjor.
+// Dekker tildelingene bare en del av posten, får organisasjonene omtrent fjorårets beløp, og resten står som ikke fordelt.
+let tilskudd: any = null;
+{
+  const f = listJson('data/seed').filter((x) => /tilskudd-\d{4}\.json$/.test(x)).sort().pop();
+  if (f) {
+    const d = readJson<any>(f);
+    const ordn = new Map<string, any>(d.ordninger.map((o: any) => [o.dt, o]));
+    kilder.tilskudd = { tittel: d.kilde.tittel, url: d.kilde.url, data: d.kilde.data, type: 'offentlig_primær', hentet: d.hentet,
+      tabell: `Alle tildelinger i budsjettåret ${d.aar} (Excel-nedlasting), og finansieringen (kap./post) fra hver ordnings side`, beregning: 'Summert per post og organisasjonsnummer. Bare ordninger som finansieres fra én post er med.' };
+    kilder['tilskudd-fordeling'] = { tittel: `Beregnet: postene i ${AAR} fordelt etter organisasjonenes tildelinger i ${d.aar} (tilskudd.no)`, url: d.kilde.url, type: 'beregning',
+      beregning: `Organisasjonens beløp = postens beløp i saldert budsjett ${AAR} × organisasjonens tildeling i ${d.aar} / det største av postens beløp og summen av tildelingene. Er tildelingene mindre enn posten, står resten som ikke fordelt. Poster der tildelingene er over 30 % større enn posten er utelatt, fordi ordningen trolig har byttet post.` };
+    const harUt = new Set(flyt.map((x) => x.fra));
+    const perOrg = new Map<string, string>(); // orgnr → eksisterende node
+    for (const n of Object.values(noder)) if (n.type === 'mottaker' && n.orgnr && !harUt.has(n.id)) perOrg.set(n.orgnr, n.id);
+    const mill = (x: number) => (x / 1e6).toLocaleString('nb-NO', { maximumFractionDigits: 1 });
+    const merk = new Map<string, string[]>();
+    const brukt: any[] = [];
+    for (const [post, p] of Object.entries<any>(d.poster)) {
+      const id = 'post-' + post.replace('.', '-');
+      if (!noder[id] || harUt.has(id)) continue;
+      const inn = flyt.filter((x) => x.til === id).reduce((a, x) => a + x.belop, 0);
+      if (!(inn > 0) || p.sum > inn * 1.3) continue;
+      const base = Math.max(p.sum, inn);
+      let fordelt = 0;
+      const ordTxt = p.ordninger.map((o: string) => ordn.get(o)?.tittel).filter(Boolean).join('; ');
+      for (const m of p.topp) {
+        const b = Math.floor(inn * m.sum / base);
+        if (b <= 0) continue;
+        let nid = m.orgnr ? perOrg.get(m.orgnr) : undefined;
+        if (!nid) {
+          nid = m.orgnr ? `org-${m.orgnr}` : `org-${slug(m.navn)}`;
+          if (!noder[nid]) add({ id: nid, type: 'mottaker', navn: titleCaseNo(m.navn.toUpperCase()), orgType: 'organisasjon', side: 'ut', kilde: 'tilskudd', beregnet: true, orgnr: m.orgnr || undefined });
+          if (m.orgnr) perOrg.set(m.orgnr, nid);
+        }
+        if (nid.startsWith('org-')) merk.set(nid, [...(merk.get(nid) ?? []), ...Object.entries<number>(m.ordninger).map(([o, v]) => `${ordn.get(o)?.tittel ?? o} (kap. ${post.replace('.', ', post ')}): ${mill(v)} mill. kr`)]);
+        flow(id, nid, b, 'tilskudd-fordeling'); fordelt += b;
+      }
+      const andre = Math.floor(inn * p.rest.sum / base);
+      if (andre > 0) {
+        add({ id: `${id}-tilskudd-andre`, type: 'mottaker', navn: `Andre organisasjoner (${p.rest.antall.toLocaleString('nb-NO')})`, orgType: 'organisasjon', side: 'ut', kilde: 'tilskudd', beregnet: true,
+          forklaring: `Organisasjoner utenom de ${p.topp.length} største som fikk tilskudd fra posten i ${d.aar}: ${ordTxt}.` });
+        flow(id, `${id}-tilskudd-andre`, andre, 'tilskudd-fordeling'); fordelt += andre;
+      }
+      if (inn - fordelt > 0) {
+        add({ id: `${id}-tilskudd-ufordelt`, type: 'mottaker', navn: 'Ikke fordelt på organisasjoner', orgType: 'drift', side: 'ut', kilde: 'tilskudd',
+          forklaring: `Den delen av posten som ikke svarer til tildelinger på tilskudd.no i ${d.aar}. Det kan være andre ordninger, tilskudd til kommuner eller virksomheter, administrasjon eller vekst i bevilgningen.` });
+        flow(id, `${id}-tilskudd-ufordelt`, inn - fordelt, 'tilskudd-fordeling');
+      }
+      check(`Tilskudd fordelt fra ${id}`, flyt.filter((x) => x.fra === id).reduce((a, x) => a + x.belop, 0), inn);
+      brukt.push({ post, node: id, ordninger: p.ordninger, sum: p.sum, antallMottakere: p.antallMottakere });
+      // Vises også i Støtte-oversikten, som en giver per post
+      stotte ??= { aar: d.aar, kilde: 'tilskudd', tildelinger: 0, givere: [] };
+      const forv = [...new Set(p.ordninger.map((o: string) => ordn.get(o)?.forvalter).filter(Boolean))].join(', ');
+      stotte.givere.push({ orgnr: 'tilskudd-' + post, navn: p.ordninger.length === 1 ? ordTxt : `${String(noder[id].navn).replace(/,\s*(kan|overslagsbevilgning).*$/i, '').replace(/\s+mv\.$/, '')} (${ordn.get(p.ordninger[0])?.forvalter ?? forv})`, sum: p.sum, antall: p.antallTildelinger, antallMottakere: p.antallMottakere,
+        instrument: {}, kilde: 'tilskudd', aar: d.aar, node: id, skatt: false, merknad: `Kap. ${post.replace('.', ', post ')}. Forvaltes av ${forv}. ${ordTxt}.`,
+        mottakere: p.topp.map((m: any) => ({ orgnr: m.orgnr, navn: m.navn, sum: m.sum, antall: Object.keys(m.ordninger).length, formaal: Object.keys(m.ordninger).map((o) => ordn.get(o)?.tittel ?? o).join('; '), fylke: m.kommune })),
+        resten: { antall: p.rest.antall, sum: p.rest.sum } });
+    }
+    for (const [nid, l] of merk) noder[nid].merknad = `Tilskudd i ${d.aar} (tilskudd.no): ${l.join('; ')}.`;
+    tilskudd = { aar: d.aar, kilde: 'tilskudd', poster: brukt, ordninger: d.ordninger.map((o: any) => ({ dt: o.dt, tittel: o.tittel, forvalter: o.forvalter, poster: o.poster, tildelt: o.tildelt, url: o.url })) };
   }
 }
 
@@ -519,8 +681,9 @@ const direktorer: any[] = [];
     for (const r of readJson<any>(f).registreringer ?? []) {
       if (!r.kilde_url) continue; // aldri tall uten kilde
       const i = lederlonn.push({ org: r.organisasjon, orgnr: r.orgnr, sektor: r.sektor, rolle: r.rolle, navn: r.navn, aar: r.aar, helaar: r.helaar,
-        total: r.belop_kr?.total_godtgjorelse ?? null, totalType: r.belop_kr?.total_type, fast: r.belop_kr?.fast_lonn ?? null,
-        ansatte: r.org_storrelse?.antall_ansatte ?? null, kilde: r.kilde_url, kontroll: r.verifisering?.status ?? r.kontroll }) - 1;
+        total: r.belop_kr?.total_godtgjorelse ?? r.belop_kr?.fast_pluss_variabel ?? null,
+        totalType: r.belop_kr?.total_godtgjorelse != null ? r.belop_kr?.total_type : r.belop_kr?.fast_pluss_variabel != null ? 'fast + variabel lønn' : undefined, fast: r.belop_kr?.fast_lonn ?? null,
+        ansatte: r.org_storrelse?.antall_ansatte ?? null, driftsinntekter: r.org_storrelse?.driftsinntekter ?? null, niva: r.rolle_niva ?? null, kilde: r.kilde_url, kontroll: r.verifisering?.status ?? r.kontroll }) - 1;
       const node = navnTilNode.get(norm(r.organisasjon));
       if (node) (ledere[node] ??= []).push(i);
     }
@@ -563,7 +726,7 @@ const merk = (id: string) => { noder[id].ikkeForbruk = true; flyt.filter((f) => 
 const forbruk = ut - flyt.filter((f) => f.fra === 'statskassen' && noder[f.til].ikkeForbruk).reduce((s, f) => s + f.belop, 0);
 
 // Hvor langt kan pengene følges? Hvert blad i strømmen klassifiseres etter hvor konkret mottakeren er.
-const dekning: Record<string, number> = { navngitt: 0, gruppe: 0, personer: 0, drift: 0, ikkeFordelt: 0, ikkeForbruk: 0 };
+const dekning: Record<string, number> = { navngitt: 0, gruppe: 0, personer: 0, drift: 0, lan: 0, ikkeFordelt: 0, ikkeForbruk: 0 };
 const ufulgt: { id: string; belop: number }[] = [];
 {
   const harUt = new Set(flyt.map((f) => f.fra));
@@ -574,8 +737,10 @@ const ufulgt: { id: string; belop: number }[] = [];
   for (const f of flyt) {
     if (harUt.has(f.til)) continue;
     const n = noder[f.til];
-    const k = n.ikkeForbruk ? 'ikkeForbruk'
-      : n.type === 'mottaker' ? (/-andre$|-personer$|-ufordelt$|^forsk-drift$/.test(n.id) || n.orgType === 'gruppe' ? 'gruppe' : 'navngitt')
+    // Post 90–99 er lånetransaksjoner (utlån, avdrag på gjeld, kapitalinnskudd), som holdes utenfor «utgifter utenom lånetransaksjoner»
+    const lan = /^post-\d+-9\d$/.test(f.til) || /^post-\d+-9\d$/.test(f.fra);
+    const k = n.ikkeForbruk ? 'ikkeForbruk' : lan ? 'lan'
+      : n.type === 'mottaker' ? (/-andre$|-personer$|^forsk-drift$/.test(n.id) || n.orgType === 'gruppe' ? 'gruppe' : /-ufordelt$/.test(n.id) ? 'ikkeFordelt' : 'navngitt')
       : n.type === 'post' && n.postgruppe === 'drift' ? 'drift'
       : iTrygd(n.id) ? 'personer' : 'ikkeFordelt';
     dekning[k] += f.belop;
@@ -594,9 +759,16 @@ if (feil.length) {
 
 const graph: Graph = {
   meta: { aar: AAR, generert: new Date().toISOString(), budsjett: 'Saldert budsjett 2026', total: ut, forbruk, versjon: '0.2' },
-  kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, direktorer, kostra, virksomheter, stotte, ytelser, kjopere, landbruk, uh, dekning, ufulgt: ufulgt.sort((a, b) => b.belop - a.belop).slice(0, 20), kontroll: { antall: kontroller, bygget: new Date().toISOString().slice(0, 10) },
+  kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, direktorer, kostra, virksomheter, stotte, ytelser, kjopere, leverandorer, leverandorerKommunal, landbruk, uh, tilskudd, fylker: fylkeTall, dekning, ufulgt: ufulgt.sort((a, b) => b.belop - a.belop).slice(0, 20), kontroll: { antall: kontroller, bygget: new Date().toISOString().slice(0, 10) },
 };
 mkdirSync(join(ROOT, 'public/data'), { recursive: true });
-writeFileSync(join(ROOT, 'public/data/graph.json'), JSON.stringify(graph));
+// Detaljene som bare trengs i paneler og seksjoner lenger ned lastes etter at strømmen vises (detaljer.json)
+const DETALJER = ['stotte', 'kjopere', 'leverandorer', 'leverandorerKommunal', 'landbruk', 'kostra', 'virksomheter'] as const;
+const detaljer: Record<string, unknown> = {};
+const kjerne: any = { ...graph };
+for (const k of DETALJER) { detaljer[k] = (graph as any)[k]; kjerne[k] = null; }
+kjerne.meta = { ...graph.meta, detaljer: 'detaljer.json' };
+writeFileSync(join(ROOT, 'public/data/graph.json'), JSON.stringify(kjerne));
+writeFileSync(join(ROOT, 'public/data/detaljer.json'), JSON.stringify(detaljer));
 console.log(`graph.json: ${Object.keys(noder).length} noder, ${flyt.length} flyter, ${signaler.length} signaler, ${Object.keys(prosjekter).length} prosjekter. Alle kontroller OK.`);
 if (existsSync(join(ROOT, 'data/raw'))) console.log('Merk: data/raw finnes, men brukes bare etter at hentede data er kontrollert (se scripts/fetch-all.ts).');

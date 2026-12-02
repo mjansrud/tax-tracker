@@ -294,17 +294,7 @@
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Sverre Åvangen Hødnebø"
-   }
-  },
-  {
-   "enhet": "962392687",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Sylvia Teige"
+    "person": "Helge Hesjedal Wiberg"
    }
   },
   {
@@ -334,7 +324,38 @@
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Helge Hesjedal Wiberg"
+    "person": "Sverre Åvangen Hødnebø"
+   }
+  },
+  {
+   "enhet": "962392687",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Sylvia Teige"
+   }
+  },
+  {
+   "enhet": "962392687",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "976389387",
+    "navn": "ERNST & YOUNG AS"
+   }
+  },
+  {
+   "enhet": "962392687",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Marie Caroline Solberg-Johansen"
    }
   },
   {
@@ -364,16 +385,6 @@
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Vebjørn Hagerupsen Joakimsen"
-   }
-  },
-  {
-   "enhet": "962392687",
-   "rolle": "Varamedlem",
-   "rollekode": "VARA",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
     "person": "Vebjørn Fjeld Engh"
    }
   },
@@ -384,69 +395,7 @@
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Marie Caroline Solberg-Johansen"
-   }
-  },
-  {
-   "enhet": "962392687",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "976389387",
-    "navn": "ERNST & YOUNG AS"
-   }
-  },
-  {
-   "enhet": "991356959",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Christian Becker"
-   }
-  },
-  {
-   "enhet": "991356959",
-   "rolle": "Styrets leder",
-   "rollekode": "LEDE",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Carl Filip Martin Dahlgren"
-   }
-  },
-  {
-   "enhet": "991356959",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Marianne Kvamstrø Lindahl"
-   }
-  },
-  {
-   "enhet": "991356959",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Linda Maria Årsköld"
-   }
-  },
-  {
-   "enhet": "991356959",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "935416779",
-    "navn": "CEDRA NORGE AS"
+    "person": "Vebjørn Hagerupsen Joakimsen"
    }
   },
   {
@@ -476,6 +425,16 @@
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
+    "person": "Christoph Roger Steiner"
+   }
+  },
+  {
+   "enhet": "980332977",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
     "person": "Kenneth Jensen"
    }
   },
@@ -491,16 +450,6 @@
   },
   {
    "enhet": "980332977",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Christoph Roger Steiner"
-   }
-  },
-  {
-   "enhet": "980332977",
    "rolle": "Revisor",
    "rollekode": "REVI",
    "kilde": "brreg",
@@ -508,6 +457,57 @@
    "innehaver": {
     "orgnr": "987009713",
     "navn": "PRICEWATERHOUSECOOPERS AS"
+   }
+  },
+  {
+   "enhet": "991356959",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Christian Becker"
+   }
+  },
+  {
+   "enhet": "991356959",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Carl Filip Martin Dahlgren"
+   }
+  },
+  {
+   "enhet": "991356959",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Linda Maria Årsköld"
+   }
+  },
+  {
+   "enhet": "991356959",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Marianne Kvamstrø Lindahl"
+   }
+  },
+  {
+   "enhet": "991356959",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "935416779",
+    "navn": "CEDRA NORGE AS"
    }
   },
   {
@@ -562,17 +562,6 @@
   },
   {
    "enhet": "996441083",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "982519411",
-    "navn": "REVISJON VEST AS"
-   }
-  },
-  {
-   "enhet": "996441083",
    "rolle": "Regnskapsfører",
    "rollekode": "REGN",
    "kilde": "brreg",
@@ -580,6 +569,17 @@
    "innehaver": {
     "orgnr": "983898033",
     "navn": "PRO-SJEKT REGNSKAP AS"
+   }
+  },
+  {
+   "enhet": "996441083",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "982519411",
+    "navn": "REVISJON VEST AS"
    }
   }
  ],

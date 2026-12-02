@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Skatteflyt – hvor går skatten?</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Skatteflyt">
+<meta property="og:title" content="Hvor går skatten?">
+<meta property="og:description" content="Følg statsbudsjettet krone for krone ned til hvem som får pengene. Revisjonsfunn, kostnadsvekst og konsulentbruk, med kilde og utregning på hvert tall.">
+<meta property="og:image" content="https://mjansrud.github.io/tax-tracker/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Følg skattepengene fra statskassen til departementer, kapitler, virksomheter og prosjekter. Kildebelagt, med signaler om mulig sløsing.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -24,14 +31,36 @@
     </div>
   </div>
   <div class="in hero">
-    <h1 id="title">Følg skattepengene, krone for krone</h1>
+    <h1 id="title">Hvor går skatten?</h1>
+    <p id="lead" class="lead">Tallene er hele statsbudsjettet for 2026, slik Stortinget vedtok det. Under kan du følge pengene helt ned til budsjettkapitler, virksomheter og prosjekter. Der revisorer og offentlige dokumenter har funnet noe verdt å se nærmere på, er det merket med en oransje prikk.</p>
     <div class="hundred" id="hundred" aria-label="Av hver hundrelapp staten bruker"></div>
-    <p id="lead">Tallene er hele statsbudsjettet for 2026, slik Stortinget vedtok det. Under kan du følge pengene helt ned til budsjettkapitler, virksomheter og prosjekter. Der revisorer og offentlige dokumenter har funnet noe verdt å se nærmere på, er det merket med en oransje prikk.</p>
   </div>
 </header>
 
+<nav class="toc" aria-label="Innhold"><div class="in"><ul>
+  <li><a href="#funn">Visste du at</a></li>
+  <li><a href="#flyt">Følg pengene</a></li>
+  <li><a href="#innsikt">Analyser</a></li>
+  <li><a href="#prosjekter">Prosjekter</a></li>
+  <li><a href="#signaler">Signaler</a></li>
+  <li><a href="#regnskap">Brukt i praksis</a></li>
+  <li><a href="#bistand">Bistand</a></li>
+  <li><a href="#stotte">Støtte til selskaper</a></li>
+  <li><a href="#konsulenter">Konsulenter</a></li>
+  <li><a href="#kommune">Din kommune</a></li>
+  <li><a href="#lederlonn">Lederlønn</a></li>
+  <li><a href="#metode">Metode</a></li>
+</ul></div></nav>
 <main>
-  <section class="work in" aria-label="Pengestrømmen">
+  <section class="band stories-band" id="funn" aria-labelledby="funnh">
+    <div class="in">
+      <h2 id="funnh">Visste du at …</h2>
+      <p class="intro">Det viktigste først, hentet fra statsbudsjettet, statsregnskapet, Riksrevisjonen og offentlige kontrakter. Åpne «Slik er tallet beregnet» for å se kilden og regnestykket bak hvert tall. Vil du gå dypere, se <a href="#innsikt">funnene fra analysene</a>.</p>
+      <div class="stories" id="stories"><p class="sub">Laster funnene …</p></div>
+    </div>
+  </section>
+
+  <section class="work in" id="flyt" aria-label="Pengestrømmen">
     <div class="stagewrap">
       <nav class="crumbs" id="crumbs" aria-label="Hvor du er"></nav>
       <div class="stage" id="stage">
@@ -43,6 +72,24 @@
     <aside class="panel" id="panel" tabindex="-1" aria-live="polite"></aside>
   </section>
 
+  <section class="band soft" id="innsikt" aria-labelledby="insh" hidden>
+    <div class="in">
+      <h2 id="insh">Funn fra analysene</h2>
+      <p class="intro">Mønstre over flere år, funnet ved å gå gjennom statsregnskapet og alle offentlige anskaffelser over EØS-terskelen. Hvert funn har metode, forbehold, spørsmål å stille og dataene bak tallet til nedlasting, og en fast lenke du kan dele.</p>
+      <div class="inslist" id="inscards"></div>
+    </div>
+  </section>
+
+  <section class="band" id="prosjekter" aria-labelledby="prh">
+    <div class="in">
+      <h2 id="prh">Store prosjekter: hvor mye dyrere ble de?</h2>
+      <p class="intro">Kostnadsrammen er det Stortinget har sagt at et prosjekt maksimalt kan koste. Her er prosjektene der vi har rammen fra minst to tidspunkter. Rammene er ofte oppgitt i ulike prisnivåer, så en del av økningen er vanlig prisstigning. Klikk et prosjekt for å se rammene over tid, kontraktene og hvem som har fått dem.</p>
+      <div class="scroll"><table class="ptable ll" id="ptab"></table></div>
+      <p class="small" id="ptsrc"></p>
+      <div id="prest"></div>
+    </div>
+  </section>
+
   <section class="band soft" id="signaler" aria-labelledby="sigh">
     <div class="in">
       <h2 id="sigh">Verdt å se nærmere på</h2>
@@ -52,7 +99,7 @@
     </div>
   </section>
 
-  <section class="band" id="bistand" aria-labelledby="bish">
+  <section class="band" id="bistand" data-page="bistand" aria-labelledby="bish">
     <div class="in">
       <h2 id="bish">Hvor går bistanden?</h2>
       <p class="intro">Norsk bistand var 58,9 milliarder kroner i 2025. Her kan du følge hver krone fra budsjettposten til organisasjonen som fikk pengene, landet og selve avtalen, og videre der det finnes åpne data. Der sporet slutter, står det hvorfor.</p>
@@ -73,6 +120,7 @@
       <h2 id="endh">Hva øker mest fra 2025 til 2026?</h2>
       <p class="intro">Budsjettkapitler som har økt mest fra saldert budsjett 2025 til saldert budsjett 2026, i løpende kroner. Kapitler som har byttet navn eller er under 200 millioner er utelatt. En stor økning kan ha gode grunner, som nye oppgaver eller omorganisering, men det er her pengene vokser.</p>
       <div class="cols" id="changes"></div>
+      <p class="small" id="chsrc"></p>
     </div>
   </section>
 
@@ -87,8 +135,8 @@
 
   <section class="band" id="stotte" aria-labelledby="sth">
     <div class="in">
-      <h2 id="sth">Hvilke selskaper får støtte?</h2>
-      <p class="intro">Enova, Innovasjon Norge, Forskningsrådet og andre deler ut milliarder til navngitte selskaper. Alle tildelinger som regnes som statsstøtte må registreres i Støtteregisteret. Velg hvem som ga støtten, eller søk etter et selskap.</p>
+      <h2 id="sth">Hvem får støtte og tilskudd?</h2>
+      <p class="intro">Enova, Innovasjon Norge, Forskningsrådet og andre deler ut milliarder til navngitte selskaper. Alle tildelinger som regnes som statsstøtte må registreres i Støtteregisteret, og mange andre tilskudd til organisasjoner står på tilskudd.no. Velg hvem som ga pengene, eller søk etter en mottaker.</p>
       <div class="chips" id="stchips"></div>
       <div id="stinfo"></div>
       <label class="kpick"><span>Søk etter mottaker</span><input id="stq" placeholder="F.eks. Equinor, Hydro, rederi" autocomplete="off"></label>
@@ -98,7 +146,19 @@
     </div>
   </section>
 
-  <section class="band soft" id="konsulenter" aria-labelledby="konsh">
+ <section class="band soft" id="innkjop" aria-labelledby="innh">
+    <div class="in">
+      <h2 id="innh">Hvem får mest av de offentlige innkjøpene?</h2>
+      <p class="intro">Store offentlige innkjøp skal kunngjøres i EUs database TED. Her er leverandørene som har fått størst kontraktsverdi fra de statlige innkjøperne, kommunene og fylkeskommunene vi følger, med felles anskaffelser telt én gang. Det er avtalt verdi over flere år, ikke det som er utbetalt. Få tilbud eller tildeling uten konkurranse kan ha gode grunner, for eksempel et lite marked eller hast, men er verdt et spørsmål.</p>
+      <div class="chips" id="innchips"></div>
+      <p class="sub" id="innsum"></p>
+      <div class="scroll"><table class="ptable ll" id="inntab"></table></div>
+      <button class="more" id="innmore" hidden>Vis alle</button>
+      <p class="small" id="innsrc"></p>
+    </div>
+  </section>
+
+  <section class="band" id="konsulenter" aria-labelledby="konsh">
     <div class="in">
       <h2 id="konsh">Hvem kjøper mest konsulenter?</h2>
       <p class="intro">Statsregnskapet viser hva hver statlig virksomhet bruker på lønn og på kjøp av konsulenter. Konsulenter kan være riktig for kortvarige behov eller spesialkompetanse, men høy og økende bruk over tid er verdt et spørsmål. Kolonnen «per 100 kr lønn» gjør store og små virksomheter sammenlignbare, og er oransje når konsulentene koster minst halvparten av lønnen.</p>
@@ -108,7 +168,7 @@
     </div>
   </section>
 
-  <section class="band" id="kommune" aria-labelledby="komh">
+  <section class="band soft" id="kommune" aria-labelledby="komh">
     <div class="in">
       <h2 id="komh">Hva bruker kommunen din pengene på?</h2>
       <p class="intro">Staten sender over 200 milliarder kroner i rammetilskudd til kommunene. Sammen med skatten kommunene får inn, betaler dette for skole, barnehage, eldreomsorg og resten av tjenestene. Velg en kommune for å se hva den bruker per innbygger, sammenlignet med en typisk kommune.</p>
@@ -121,7 +181,8 @@
   <section class="band" id="lederlonn" aria-labelledby="llh">
     <div class="in">
       <h2 id="llh">Hva tjener lederne?</h2>
-      <p class="intro">Samlet godtgjørelse til toppledere i statlige selskaper og helseforetak, slik den står i selskapenes egne lederlønnsrapporter og årsrapporter. Hvert tall lenker til kilden.</p>
+      <p class="intro">Samlet godtgjørelse til toppledere i statlige og kommunale selskaper og helseforetak, slik den står i selskapenes egne lederlønnsrapporter og årsrapporter. Hvert tall lenker til kilden.</p>
+      <div id="llplot"></div>
       <div class="scroll"><table class="ptable ll" id="lltab"></table></div>
       <button class="more" id="llmore" hidden>Vis alle</button>
       <div id="dirwrap">
@@ -133,14 +194,21 @@
     </div>
   </section>
 
-  <section class="band" aria-labelledby="omh">
+  <section class="band" id="metode" aria-labelledby="omh">
     <div class="in cols">
       <div>
         <h2 id="omh">Slik er tallene laget</h2>
-        <p>Tallene for 2026 er Stortingets vedtatte budsjett (saldert budsjett). Alle summer kontrolleres automatisk mot totalene i kildedokumentene hver gang dataene bygges, og oppdateringen stopper hvis noe ikke stemmer.</p>
+        <p>Tallene for 2026 er Stortingets vedtatte budsjett (saldert budsjett). Hva som faktisk ble brukt, kommer fra statsregnskapet hos DFØ. Alle summer kontrolleres automatisk mot totalene i kildedokumentene hver gang dataene bygges, og oppdateringen stopper hvis noe ikke stemmer.</p>
         <p id="kontroll"></p>
         <div id="dekning"></div>
-        <p>Beregnede tall, som en rest når ikke alle detaljer er hentet ennå, er merket «beregnet». Prosjekter som går over flere år vises som koblinger, ikke som en del av årets strøm, fordi beløpene ikke kan legges sammen.</p>
+        <p>Beregnede tall, som en rest når ikke alle detaljer er hentet ennå eller en fordeling etter fjorårets andeler, er merket «beregnet». Prosjekter som går over flere år vises som koblinger, ikke som en del av årets strøm, fordi beløpene ikke kan legges sammen. Beløp fra ulike år sammenlignes i løpende kroner med mindre det står «prisjustert».</p>
+        <h3>Etterprøv selv</h3>
+        <ul>
+          <li>Hvert tall har «Slik er tallet beregnet» med kilde, tabell og regnestykke.</li>
+          <li><a href="data/graph.json" download>Last ned alle dataene</a> (JSON, samme fil som siden bruker).</li>
+          <li>Koden, rådataene og byggeskriptene er åpne på <a href="https://github.com/mjansrud/tax-tracker" rel="noopener">GitHub</a>. Med <code>npm ci</code> og <code>npm run build</code> bygger du nøyaktig de samme tallene. Se <a href="https://github.com/mjansrud/tax-tracker/blob/main/docs/datagrunnlag.md" rel="noopener">datagrunnlaget</a>.</li>
+          <li>Finner du en feil? <a href="https://github.com/mjansrud/tax-tracker/issues" rel="noopener">Meld den her</a>.</li>
+        </ul>
       </div>
       <div>
         <h2>Dette bør du vite</h2>
@@ -149,6 +217,8 @@
           <li><b>Statsbankene er mest utlån</b> som betales tilbake, ikke forbruk.</li>
           <li><b>Kommunene har egne skatteinntekter</b> som ikke er med her. Rammetilskuddet fra staten er bare en del av pengene de har.</li>
           <li><b>Din skatt er ikke øremerket.</b> «Din skatt»-tallene viser din andel av statens forbruk, utenom oljefondet og utlån.</li>
+          <li><b>Per innbygger</b> er beløpet delt på folketallet, summert fra alle kommunene i SSBs KOSTRA.</li>
+          <li><b>Et signal er et spørsmål, ikke en dom.</b> Alle signaler har kilde og en forklaring på hvorfor det kan ha en god grunn.</li>
         </ul>
       </div>
     </div>

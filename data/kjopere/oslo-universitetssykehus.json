@@ -10,7 +10,7 @@
  "periode_fra": "2023-11",
  "sist_innhentet": "2026-12-01",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 1095835137.889,
+ "sum_kjent_kontraktsverdi_nok": 1095831577.0,
  "antall_kunngjoringer": 51,
  "leverandorer": [
   {
@@ -434,7 +434,7 @@
    "sum_alene_nok": 0,
    "antall_kontrakter": 1,
    "antall_delte": 1,
-   "sum_delt_nok": 3560.889,
+   "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -447,7 +447,7 @@
    "sum_alene_nok": 0,
    "antall_kontrakter": 1,
    "antall_delte": 1,
-   "sum_delt_nok": 3560.889,
+   "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "andel_av_sum_alene": 0.0
@@ -729,11 +729,12 @@
    "dato": "2024-10-16",
    "leverandor": "985691088",
    "belop_nok": null,
-   "delt_verdi_nok": 3560.889,
+   "delt_verdi_nok": null,
    "antall_vinnere": 2,
    "antall_tilbud": 3,
    "prosedyre": "open",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 3560.889
   },
   {
    "kunngjoring": "625260-2024",
@@ -741,11 +742,12 @@
    "dato": "2024-10-16",
    "leverandor": "DICO AS",
    "belop_nok": null,
-   "delt_verdi_nok": 3560.889,
+   "delt_verdi_nok": null,
    "antall_vinnere": 2,
    "antall_tilbud": 3,
    "prosedyre": "open",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 3560.889
   },
   {
    "kunngjoring": "763744-2024",
@@ -896,7 +898,7 @@
    "navn": "76895 RA KRE Department for Cancer Treatment Centrifuge",
    "dato": "2025-08-18",
    "leverandor": "928653382",
-   "belop_nok": 0.0,
+   "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
    "antall_tilbud": 1,
@@ -1028,7 +1030,7 @@
    "navn": "77449 OUS KLM Department for Pathology High Performance Ultrasonicator - Contract Notice",
    "dato": "2025-12-23",
    "leverandor": "COVARIS LTD",
-   "belop_nok": 0.0,
+   "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
    "antall_tilbud": 1,

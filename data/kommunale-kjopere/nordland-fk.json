@@ -1,0 +1,200 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "nordland-fk",
+ "navn": "Nordland fylkeskommune",
+ "orgnr": null,
+ "budsjett": {
+  "nivaa": "fylkeskommune",
+  "fylkesnummer": "1800"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-01",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 395523652.0,
+ "antall_kunngjoringer": 3,
+ "leverandorer": [
+  {
+   "orgnr": "995288621",
+   "navn": "BMO TUNNELSIKRING AS",
+   "land": "NOR",
+   "sum_alene_nok": 240343060.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.9992
+  },
+  {
+   "orgnr": "981933311",
+   "navn": "KLERI 1 AS",
+   "land": "NOR",
+   "sum_alene_nok": 180592.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0008
+  },
+  {
+   "orgnr": "985815534",
+   "navn": "KANTEGA AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 155000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "996756246",
+   "navn": "BOUVET NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 155000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "423774-2024",
+   "navn": "2024 - Data communication",
+   "dato": "2024-06-18",
+   "leverandor": "981933311",
+   "belop_nok": 180592.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "437866-2025",
+   "navn": "County road 17 Storvikskar tunnel - upgrading of tunnel TSFF",
+   "dato": "2025-07-04",
+   "leverandor": "995288621",
+   "belop_nok": 240343060.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "456608-2026",
+   "navn": "Framework agreement for the hire of resources for MT buses/boats.",
+   "dato": "2026-06-30",
+   "leverandor": "985815534",
+   "belop_nok": null,
+   "delt_verdi_nok": 155000000.0,
+   "antall_vinnere": 2,
+   "antall_tilbud": 2,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "456608-2026",
+   "navn": "Framework agreement for the hire of resources for MT buses/boats.",
+   "dato": "2026-06-30",
+   "leverandor": "996756246",
+   "belop_nok": null,
+   "delt_verdi_nok": 155000000.0,
+   "antall_vinnere": 2,
+   "antall_tilbud": 2,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "0 av 4 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.0,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "konsentrasjon",
+   "tekst": "BMO TUNNELSIKRING AS har 100% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "981933311": {
+   "navn": "KLERI 1 AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2000-03-28",
+   "kommune": "MOSS",
+   "naering": "Datainfrastruktur, -behandling, -lagring og tilknyttede tjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "995288621": {
+   "navn": "BMO TUNNELSIKRING AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2010-02-22",
+   "kommune": "BERGEN",
+   "naering": "Annen spesialisert bygge- og anleggsvirksomhet ikke nevnt annet sted",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "985815534": {
+   "navn": "KANTEGA AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2003-06-20",
+   "kommune": "OSLO",
+   "naering": "Konsulentvirksomhet tilknyttet informasjonsteknologi og forvaltning og drift av it-systemer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "996756246": {
+   "navn": "BOUVET NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2011-02-10",
+   "kommune": "OSLO",
+   "naering": "Dataprogrammeringstjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Nordland fylkeskommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-01"
+  }
+ }
+}

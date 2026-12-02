@@ -5,21 +5,41 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 ## Pågår
 
 ## Neste
-- [ ] De største postene som ikke er fulgt til mottaker (vises under «Hvor langt kan pengene følges?»): universiteter og høyskoler (kap. 260.50, tildeling per institusjon står i Prop. 1 S, men regjeringen.no er sperret for automatiske kall), innsatsstyrt finansiering per RHF, momskompensasjon per kommune, integreringstilskudd per kommune.
+- [ ] Innsikt: kommuner som skiller seg ut når utgiftsbehovet (kostnadsnøkkelen) er tatt med.
+- [ ] Innsikt: kostnadsvekst i statlige investeringsprosjekter (styringsramme mot prognose i Prop. 1 S).
+- [ ] De største postene som ikke er fulgt til mottaker (vises under «Hvor langt kan pengene følges?»): integreringstilskudd per kommune.
 - [ ] Tilskudd (post 70–89) til navngitte mottakere: pristilskudd i jordbruket (post 1150.73), Norad (bistandstråden). Kulturrådet og direkte tilskudd i jordbruket er ferdig. Én kilde om gangen, med kontrollsum mot posten.
 - [ ] Bistand (kap. 150–172) ned til organisasjon og land (egen tråd, Norads statistikk).
 - [ ] Folketrygden: foreldrepenger og fordeling på alder og kommune (antall og snitt for de store ytelsene er ferdig, fra SSB 07778).
 - [ ] Statens kjøp fra leverandører: flere innkjøpere og Doffin under EØS-terskelen.
 - [ ] Kommune: vis utvikling over flere år i KOSTRA og rammetilskudd per innbygger mot landet.
-- [ ] Fylkeskommunene: KOSTRA-tjenester (videregående, fylkesvei, kollektiv).
 
 ## Kvalitet og ytelse
-- [ ] graph.json er stor (2,2 MB rå): del opp (kjerne + lazy-lastede detaljer per område).
-- [ ] Mobil: gjennomgått på 390 px (lister med to linjer, støttetabellen uten formålskolonne). Gjenstår: konsulenttabellen og kommunetabellen.
-- [ ] Tilgjengelighet: tastaturnavigasjon i flyten, kontrast i mørk modus.
+- [ ] graph.json (kjernen) er 2,4 MB rå og 340 kB gzip. Neste steg: flytt prosjekter og merknader til detaljer, eller del detaljene per område.
+- [ ] Mobil: alle tabellene er gjennomgått på 390 px og har ikke sidescroll. Gjenstår: kommunetabellen med mange tjenester er lang; vurder å folde ut underkategoriene.
+- [ ] Støttevelgeren: tilskudd.no-postene står ved siden av Støtteregisteret-giverne. Vurder egne faner for «statsstøtte» og «tilskudd til organisasjoner».
+- [ ] Lederlønn: vis utviklingen over år for samme leder (eldre år står bare som merknad nå).
+- [ ] Tilgjengelighet: flyten har tastaturnavigasjon. Siden har ikke mørk modus; vurder om det trengs.
 - [ ] Kontroll: varsle når regnskapet avviker kraftig fra bevilgningen (alle kapitler har regnskapskobling i dag).
 
 ## Ferdig
+- [x] Gjennomgang av hele siden på desktop og mobil (1. desember): støttevelger med de største giverne som knapper og resten i en liste, tilskudd.no-givere navngitt etter posten, lederlønn med én rad per virksomhet og rolle (siste år), responsivt lederlønnsplott, mobiltabeller uten sidescroll, hundrelappen uten avkuttet tekst, ryddigere kildetekster
+- [x] Kontrakter med oppgitt timepris eller enhetspris (under 100 000 kr) vises som det, ikke som totalverdi
+- [x] Kommunenes og fylkeskommunenes leverandører (12 største kommuner, alle fylkeskommuner): i kommune- og fylkespanelet, som eget valg i «Hvem får mest av de offentlige innkjøpene?», og på selskapssidene sammen med statlige kontrakter
+- [x] «Hva betyr et kutt eller en økning?» i panelet: glidebryter −30 % til +30 %, virkning per innbygger, for deg, per mottaker (trygd), hva det tilsvarer, og fordelt på mottakerne
+- [x] «Hvem får mest av statens innkjøp?»: de 300 største leverandørene på tvers av 50 innkjøpere (felles anskaffelser telt én gang), med ett tilbud, uten konkurranse og konkursstatus
+- [x] Data delt i kjerne (graph.json, strømmen) og detaljer (detaljer.json: støtte, innkjøp, jordbruk, KOSTRA, virksomheter), hentet samtidig; strømmen vises uten å vente på detaljene (165 kB gzip mindre før første visning)
+- [x] Lederlønn mot størrelse: spredningsplott med ansatte (log) mot samlet godtgjørelse, per sektor, delår markert
+- [x] Tilskudd.no: tilskudd til frivillige og ideelle organisasjoner fra 47 poster, ned til organisasjon med org.nr. (momskompensasjon, tros- og livssynssamfunn, partistøtte, rusfeltet m.fl.)
+- [x] Persontog (kap. 1352.70) til Vy, SJ, Go-Ahead og SJ AB etter faktisk vederlag (Jernbanedirektoratets årsrapport)
+- [x] Byvekstavtalene (kap. 1332.66) til de tolv byområdene (Statens vegvesens årsrapport)
+- [x] Lån og avdrag (post 90–99) skilt ut som egen kategori i «Hvor langt kan pengene følges?»
+- [x] Fylkeskommunene: netto driftsutgifter per tjenesteområde mot typisk fylkeskommune (KOSTRA 12163)
+- [x] Momskompensasjon (kap. 1632.61) fordelt på kommunene og fylkeskommunene etter KOSTRA art 729
+- [x] Innsatsstyrt finansiering og momskompensasjon i helse fordelt på RHF-ene (beregnet etter SSB 14022), og videre til helseforetakene
+- [x] Innsikt: ti kildebelagte funn med metode, forbehold, CSV og presseinngang (`data/innsikt/`, `docs/innsikt.md`).
+- [x] Røyktest i CI (scripts/smoke.sh): siden åpnes i headless Chrome på flere ruter før publisering, så en krasj stopper deployen
+- [x] Universiteter og høyskoler: post 260.50 fordelt på institusjonene etter bevilgningsinntekten fra KD (DBH tabell 700)
 - [x] «Hvor langt kan pengene følges?»: hele forbruket klassifisert, med de største postene som mangler mottaker. NRK, Bane NOR og långivere til staten lagt til som mottakere.
 - [x] Inn = ut-kontroll for hvert ledd i strømmen (550 kontroller), vist på siden; negative poster forklart i kapittelpanelet
 - [x] Jordbruket: direkte tilskudd ned til fylke og de største foretakene (Landbruksdirektoratet), med median og konsentrasjon
@@ -40,4 +60,9 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 - [x] Prosjekter med TED-kontrakter, antall tilbud og prosedyre.
 
 ## Notater
+- Forsvarsmateriell (kap. 1760.45, 34 mrd.): årsrapporten nevner bare at F-35, missiler, ubåter og maritime helikoptre er 42 % av investeringene, og at 7,5 mrd. gikk til 295 norske leverandører. Ingen fordeling per leverandør, så posten står som ikke fulgt.
+- Årsrapportene fra statlige virksomheter (kudos.dfo.no, eller virksomhetenes egne sider) har ofte tabeller per mottaker i den postvise omtalen. Jernbanedirektoratet og Statens vegvesen er brukt; flere kan følge samme mønster.
+- Integreringstilskudd per kommune (kap. 671.60): IMDi publiserer bare i PDF-rapporter, og SSB har ikke flyktninger per kommune med botid. Utsatt.
+- Pristilskudd i jordbruket (kap. 1150.73): Landbruksdirektoratet har data per jordbruksforetak for 2024 på GitHub, men filnavnet er ukjent og GitHub-sidene er sperret herfra. Industriforetak 2025 finnes (raw.githubusercontent.com/.../pristilskudd/industriforetak2025/dataset.csv).
+- DBH: dbh-data.dataporten-api.no virker uten nøkkel, dbh.hkdir.no/api krever innlogging. Tabelloversikt: /Tabeller/bulk-csv?rptNr=001.
 - Nav sine statistikkfiler (mottakere per ordning) er Excel med varierende oppsett per ordning. Antall mottakere og snittutbetaling for folketrygden krever en egen parser per fil; utsatt.

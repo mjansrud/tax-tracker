@@ -31,6 +31,7 @@ jobs:
         run: |
           python3 -I innhenter/tests/test_innhent.py
           python3 -I innhenter/tests/test_kjopere.py
+          python3 -I innhenter/tests/test_leverandorer.py
       - name: Hent kontrakter, leverandører og roller
         env:
           PROSJEKT: ${{ github.event.inputs.prosjekt }}
@@ -42,7 +43,11 @@ jobs:
           fi
       - name: Hent tildelinger per statlig innkjøper
         if: github.event.inputs.prosjekt == ''
-        run: python3 -I innhenter/kjopere.py
+        run: |
+          python3 -I innhenter/kjopere.py
+          python3 -I innhenter/leverandorer.py
+          python3 -I innhenter/kjopere.py --mappe data/kommunale-kjopere
+          python3 -I innhenter/leverandorer.py --mappe data/kommunale-kjopere
       - name: Logg
         if: always()
         run: cat innhenter/siste-kjoring.log || true
@@ -64,3 +69,4 @@ jobs:
           add-paths: |
             data/prosjekter/**
             data/kjopere/**
+            data/kommunale-kjopere/**

@@ -206,9 +206,14 @@ def fra_sokefelt(n):
     tilbud = [int(tall(v)) for k, v in zip(koder, verdier) if k in ("tenders", "t-esubm") and tall(v)]  # 0 = ikke oppgitt
     if not vinnere and verdi is None:
         return None
+    # Kunngjøringer i TED ligger over EØS-terskelverdien (over 1 mill. kr). En oppgitt verdi under
+    # MIN_TOTALVERDI er nesten alltid en timepris, enhetspris eller plassholder (f.eks. 1 kr), ikke
+    # kontraktsverdien. Den holdes utenfor summene, men tas vare på.
+    lav = verdi is not None and valuta in (None, "NOK") and verdi < MIN_TOTALVERDI
     return {"skjema": "ted-api", "tittel": flerspraklig(n.get("title-proc")) or flerspraklig(n.get("notice-title")),
             "prosedyre": n.get("procedure-type"), "vinnere": vinnere,
-            "verdi": verdi if valuta in (None, "NOK") else None, "valuta": valuta,
+            "verdi": verdi if valuta in (None, "NOK") and not lav else None, "valuta": valuta,
+            "verdi_ikke_total": verdi if lav else None,
             "verdi_annen_valuta": verdi if valuta not in (None, "NOK") else None,
             "antall_tilbud": min(tilbud) if tilbud else None,
             "kontraktsdato": (liste(n.get("contract-conclusion-date")) or [None])[0],
@@ -291,6 +296,8 @@ def tall(s):
     except ValueError:
         return None
 
+
+MIN_TOTALVERDI = 100_000
 
 DIREKTE = {"neg-wo-call", "PT_NEGOTIATED_WITHOUT_PUBLICATION", "PT_AWARD_CONTRACT_WITHOUT_CALL",
            "PT_AWARD_CONTRACT_WITHOUT_PUBLICATION"}
@@ -558,6 +565,8 @@ def kjør_prosjekt(reg, datadir, maks=None):
             ekstra = {"delt_verdi_nok": d.get("verdi"), "antall_vinnere": len(vinnere)} if len(vinnere) > 1 and not v.get("belop") else {}
             if d.get("verdi_annen_valuta"):
                 ekstra.update({"verdi_annen_valuta": d["verdi_annen_valuta"], "valuta": d.get("valuta")})
+            if d.get("verdi_ikke_total"):
+                ekstra["oppgitt_verdi_ikke_total_nok"] = d["verdi_ikke_total"]
             if d.get("endrer"):
                 ekstra["endrer_kunngjoring"] = d["endrer"]
             nye.append({**ekstra, 
@@ -618,7 +627,9 @@ def kjør_prosjekt(reg, datadir, maks=None):
         if k not in sett_r:
             sett_r.add(k)
             unike.append(r)
-    doc["roller"] = unike
+    # fast rekkefølge, så ukentlige kjøringer ikke gir støy i diffen
+    doc["roller"] = sorted(unike, key=lambda r: (r.get("enhet") or "", r.get("rollekode") or "",
+                                                 json.dumps(r.get("innehaver"), sort_keys=True, ensure_ascii=False)))
     doc["kilder"]["brreg"] = {"tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)", "url": BRREG,
                               "type": "offentlig_primær", "hentet": IDAG}
 
@@ -633,7 +644,8 @@ def kjør_prosjekt(reg, datadir, maks=None):
 
 def oppsummer(doc):
     P = doc["prosjekt"]
-    rammer = [r for r in P.get("rammer", []) if r.get("belop_mrd")]
+    # Rammer for en delstrekning (delprosjekt: true) er ikke rammen for hele prosjektet.
+    rammer = [r for r in P.get("rammer", []) if r.get("belop_mrd") and not r.get("delprosjekt")]
     siste = (next((r for r in rammer if r.get("hoved")), None)
              or next((r for r in reversed(rammer) if "kostnadsramme" in (r.get("type") or "")), None)
              or next((r for r in reversed(rammer) if "styringsramme" in (r.get("type") or "")), None)

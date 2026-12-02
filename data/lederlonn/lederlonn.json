@@ -3,8 +3,8 @@
  "generert": "2026-12-01",
  "valuta": "NOK (hele kroner; kilder i 1000 kr er multiplisert opp)",
  "antall": {
-  "registreringer": 100,
-  "organisasjoner": 37
+  "registreringer": 125,
+  "organisasjoner": 54
  },
  "kilder": [
   {
@@ -279,6 +279,70 @@
    "url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_52912.pdf",
    "type": "primær",
    "enhet": "kr"
+  },
+  {
+   "id": "oslo-krev-6-2025",
+   "utgiver": "Kommunerevisjonen i Oslo kommune",
+   "tittel": "Rapport 6/2025 Eierskapskontroll: Styre- og ledergodtgjørelser i kommunens aksjeselskaper (tabell 10, 13 og 17)",
+   "url": "https://www.oslo.kommune.no/get-file/1130238/f9941ab439568d45219f093889de0332142585f66a1f77a902633ae1de6db141",
+   "type": "primær",
+   "enhet": "kr"
+  },
+  {
+   "id": "lyse-ar-2025",
+   "utgiver": "Lyse AS",
+   "tittel": "Årsrapport 2025, Ytelser til ledende personer (børsmelding)",
+   "url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/25/669268_Lyse%20%C3%85rsrapport%202025.pdf",
+   "type": "primær",
+   "enhet": "1000 kr"
+  },
+  {
+   "id": "eidsiva-ar-2025",
+   "utgiver": "Eidsiva Energi AS",
+   "tittel": "Årsrapport 2025, noter: Konsernledelsen 2025 og 2024",
+   "url": "https://www.eidsiva.no/siteassets/filer-og-pdf/finansiell-informasjon/rapporter-og-presentasjoner/arsrapporter/arsrapport-2025.pdf",
+   "type": "primær",
+   "enhet": "1000 kr"
+  },
+  {
+   "id": "hso-llr-2023",
+   "utgiver": "Helse Sør-Øst RHF",
+   "tittel": "Lederlønnsrapport Helse Sør-Øst RHF 2023 (vedlegg til styresak 034-2024)",
+   "url": "https://www.helse-sorost.no/497f8d/siteassets/documents/styret/styremoter/2024/0426/034-2024-vedlegg-lederlonnsrapport-hso-rhf-2023.pdf",
+   "type": "primær",
+   "enhet": "kr"
+  },
+  {
+   "id": "hb-ggr-2023",
+   "utgiver": "Helse Bergen HF",
+   "tittel": "Rapport om godtgjersle til leiande tilsette 2023, tabell 2",
+   "url": "https://haukeland.no/496bb3/contentassets/53a3fba82b024cf1b45bd324ed6fa012/rapport_om_godtgjerlse_til_leiande_tilsette_2023.pdf",
+   "type": "primær",
+   "enhet": "1000 kr"
+  },
+  {
+   "id": "hmr-ggr-2022",
+   "utgiver": "Helse Møre og Romsdal HF",
+   "tittel": "Rapport om godtgjørelse til ledende personer (2021–2022)",
+   "url": "https://helse-mr.no/49f18d/siteassets/documents/om-oss/rapport_om_godtgjorelse_til_ledende_personer.pdf",
+   "type": "primær",
+   "enhet": "1000 kr"
+  },
+  {
+   "id": "hafslund-ar-2024",
+   "utgiver": "Hafslund AS",
+   "tittel": "Annual report 2024, note 7.1 Remuneration to senior executives (børsmelding)",
+   "url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/04/03/642976_Annual%20report%202024%20-%20Hafslund.pdf",
+   "type": "primær",
+   "enhet": "kr"
+  },
+  {
+   "id": "bir-regnskap-2025",
+   "utgiver": "BIR AS",
+   "tittel": "Regnskap 2025, note 5 Ytelser til ledende personer",
+   "url": "https://bir.no/media/13497/regnskap-2025_sider.pdf",
+   "type": "primær",
+   "enhet": "1000 kr"
   }
  ],
  "registreringer": [
@@ -305,6 +369,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 78,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 359208000,
     "regnskapsaar": "2025"
    },
@@ -341,6 +406,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 190,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 8961000000,
     "regnskapsaar": "2025"
    },
@@ -377,6 +443,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 2471,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 20205000000,
     "regnskapsaar": "2025"
    },
@@ -413,6 +480,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 10103,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 25289000000,
     "regnskapsaar": "2025"
    },
@@ -449,6 +517,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": null,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 1192440000,
     "regnskapsaar": "2025"
    },
@@ -485,6 +554,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": null,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 1192440000,
     "regnskapsaar": "2025"
    },
@@ -521,6 +591,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 666,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 2422196000,
     "regnskapsaar": "2025"
    },
@@ -557,6 +628,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 666,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 2422196000,
     "regnskapsaar": "2025"
    },
@@ -593,6 +665,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 25,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 544751404,
     "regnskapsaar": "2025"
    },
@@ -629,6 +702,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 25,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 544751404,
     "regnskapsaar": "2025"
    },
@@ -665,6 +739,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 31,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 398159000,
     "regnskapsaar": "2025"
    },
@@ -701,6 +776,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 31,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 398159000,
     "regnskapsaar": "2025"
    },
@@ -737,6 +813,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 563,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": null,
     "regnskapsaar": null
    },
@@ -773,6 +850,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 563,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": null,
     "regnskapsaar": null
    },
@@ -809,6 +887,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 533,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 1786806000,
     "regnskapsaar": "2025"
    },
@@ -845,6 +924,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 533,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 1786806000,
     "regnskapsaar": "2025"
    },
@@ -881,6 +961,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 1514,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 6253000000,
     "regnskapsaar": "2025"
    },
@@ -917,6 +998,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 1514,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 6253000000,
     "regnskapsaar": "2025"
    },
@@ -953,6 +1035,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 72,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 686133000,
     "regnskapsaar": "2025"
    },
@@ -989,6 +1072,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 72,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 686133000,
     "regnskapsaar": "2025"
    },
@@ -1025,6 +1109,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 21,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 155227225,
     "regnskapsaar": "2025"
    },
@@ -1061,6 +1146,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 21,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 155227225,
     "regnskapsaar": "2025"
    },
@@ -1097,6 +1183,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 10103,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 25289000000,
     "regnskapsaar": "2025"
    },
@@ -1133,6 +1220,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 10103,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 25289000000,
     "regnskapsaar": "2025"
    },
@@ -1169,6 +1257,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 41,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 561279000,
     "regnskapsaar": "2025"
    },
@@ -1205,6 +1294,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 41,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 561279000,
     "regnskapsaar": "2025"
    },
@@ -1241,6 +1331,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 61,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 1356584004,
     "regnskapsaar": "2025"
    },
@@ -1277,6 +1368,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 61,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 1356584004,
     "regnskapsaar": "2025"
    },
@@ -1313,6 +1405,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": null,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 47228000000,
     "regnskapsaar": "2025"
    },
@@ -1349,6 +1442,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": null,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 47228000000,
     "regnskapsaar": "2025"
    },
@@ -1385,6 +1479,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 7,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 322052000,
     "regnskapsaar": "2025"
    },
@@ -1421,6 +1516,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 7,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 322052000,
     "regnskapsaar": "2025"
    },
@@ -1457,6 +1553,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 100,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 448992000,
     "regnskapsaar": "2025"
    },
@@ -1493,6 +1590,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 1072,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 5974670000,
     "regnskapsaar": "2025"
    },
@@ -1529,6 +1627,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -1565,6 +1664,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -1601,6 +1701,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -1637,6 +1738,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -1673,6 +1775,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -1709,6 +1812,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -1745,6 +1849,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -1781,6 +1886,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -1817,6 +1923,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -1853,6 +1960,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -1889,6 +1997,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -1925,6 +2034,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -1961,6 +2071,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -1997,6 +2108,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -2033,6 +2145,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -2069,6 +2182,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -2105,6 +2219,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -2141,6 +2256,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -2177,6 +2293,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -2213,6 +2330,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -2249,6 +2367,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -2285,6 +2404,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 26474,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
    },
@@ -2321,6 +2441,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 8941,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 10757716000,
     "regnskapsaar": "2025"
    },
@@ -2357,6 +2478,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 4767,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 6212063000,
     "regnskapsaar": "2025"
    },
@@ -2393,6 +2515,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 100,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 33806909789,
     "regnskapsaar": "2025"
    },
@@ -2429,6 +2552,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 100,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 33806909789,
     "regnskapsaar": "2025"
    },
@@ -2465,6 +2589,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 100,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 33806909789,
     "regnskapsaar": "2025"
    },
@@ -2501,6 +2626,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 100,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 33806909789,
     "regnskapsaar": "2025"
    },
@@ -2537,6 +2663,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 100,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 33806909789,
     "regnskapsaar": "2025"
    },
@@ -2573,6 +2700,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 100,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 33806909789,
     "regnskapsaar": "2025"
    },
@@ -2609,6 +2737,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 100,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 33806909789,
     "regnskapsaar": "2025"
    },
@@ -2645,6 +2774,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 8941,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 10757716000,
     "regnskapsaar": "2025"
    },
@@ -2681,6 +2811,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 150,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 27442339000,
     "regnskapsaar": "2025"
    },
@@ -2717,6 +2848,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 150,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 27442339000,
     "regnskapsaar": "2025"
    },
@@ -2753,6 +2885,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 150,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 27442339000,
     "regnskapsaar": "2025"
    },
@@ -2789,6 +2922,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 2056,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 7054135000,
     "regnskapsaar": "2025"
    },
@@ -2825,6 +2959,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 1014,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 2195934829,
     "regnskapsaar": "2025"
    },
@@ -2861,6 +2996,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 2976,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 18707000000,
     "regnskapsaar": "2025"
    },
@@ -2897,6 +3033,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 255,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": null,
     "regnskapsaar": "2025"
    },
@@ -2933,6 +3070,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 533,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 1786806000,
     "regnskapsaar": "2025"
    },
@@ -2969,6 +3107,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 2790,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 3470483000,
     "regnskapsaar": "2025"
    },
@@ -3005,6 +3144,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 41,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 561279000,
     "regnskapsaar": "2025"
    },
@@ -3041,6 +3181,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 31,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 398159000,
     "regnskapsaar": "2025"
    },
@@ -3077,6 +3218,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": null,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 47228000000,
     "regnskapsaar": "2025"
    },
@@ -3113,6 +3255,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 136,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 2252603000,
     "regnskapsaar": "2025"
    },
@@ -3149,6 +3292,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 449,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 840055398,
     "regnskapsaar": "2025"
    },
@@ -3185,6 +3329,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 2623,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 13912399104,
     "regnskapsaar": "2025"
    },
@@ -3221,6 +3366,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 133,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 618755000,
     "regnskapsaar": "2025"
    },
@@ -3257,6 +3403,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 133,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 618755000,
     "regnskapsaar": "2025"
    },
@@ -3293,6 +3440,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 5640,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 20692000000,
     "regnskapsaar": "2025"
    },
@@ -3329,6 +3477,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 5640,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 20692000000,
     "regnskapsaar": "2025"
    },
@@ -3365,6 +3514,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 5640,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 20692000000,
     "regnskapsaar": "2025"
    },
@@ -3401,6 +3551,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 5640,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 20692000000,
     "regnskapsaar": "2025"
    },
@@ -3437,6 +3588,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 5640,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 20692000000,
     "regnskapsaar": "2025"
    },
@@ -3473,6 +3625,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 5640,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 20692000000,
     "regnskapsaar": "2025"
    },
@@ -3509,6 +3662,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 5640,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 20692000000,
     "regnskapsaar": "2025"
    },
@@ -3545,6 +3699,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 5640,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 20692000000,
     "regnskapsaar": "2025"
    },
@@ -3581,6 +3736,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 5640,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 20692000000,
     "regnskapsaar": "2025"
    },
@@ -3617,6 +3773,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 463,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 57581000000,
     "regnskapsaar": "2025"
    },
@@ -3653,6 +3810,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 463,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 57581000000,
     "regnskapsaar": "2025"
    },
@@ -3689,6 +3847,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 463,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 57581000000,
     "regnskapsaar": "2025"
    },
@@ -3725,6 +3884,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 142,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 243607628,
     "regnskapsaar": "2025"
    },
@@ -3761,6 +3921,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 2491,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 20827000000,
     "regnskapsaar": "2025"
    },
@@ -3797,6 +3958,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 61,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 1356584004,
     "regnskapsaar": "2025"
    },
@@ -3833,6 +3995,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": null,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 1192440000,
     "regnskapsaar": "2025"
    },
@@ -3869,6 +4032,7 @@
    },
    "org_storrelse": {
     "antall_ansatte": 7,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 322052000,
     "regnskapsaar": "2025"
    },
@@ -3881,6 +4045,926 @@
     "kjort": "2026-12-01"
    },
    "merknad": "Pensjon inkl. risikodekning. Andre ytelser = naturalytelser inkl. forsikring."
+  },
+  {
+   "id": "oslo-hafslund-2024",
+   "sektor": "kommunalt_selskap",
+   "organisasjon": "Hafslund AS",
+   "orgnr": "920596509",
+   "eier": "Oslo kommune",
+   "rolle": "Konsernsjef",
+   "rolle_niva": "toppleder",
+   "navn": "Finn Bjørn Ruyter",
+   "aar": 2024,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 5590886,
+    "variabel_lonn": 0,
+    "pensjon": 839234,
+    "andre_ytelser": 380735,
+    "total_godtgjorelse": 6810855,
+    "total_type": "beregnet",
+    "fast_pluss_variabel": 5590886
+   },
+   "org_storrelse": {
+    "antall_ansatte": 120,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
+    "driftsinntekter": 16706000000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "hafslund-ar-2024",
+   "kilde_url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/04/03/642976_Annual%20report%202024%20-%20Hafslund.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Note 7.1. Andre ytelser = naturalytelser. Ingen bonus. Kommunerevisjonen (rapport 6/2025 tabell 13) oppgir brutto årslønn 5 445 006 og sum 6 643 528 for samme år."
+  },
+  {
+   "id": "oslo-hafslund-2023",
+   "sektor": "kommunalt_selskap",
+   "organisasjon": "Hafslund AS",
+   "orgnr": "920596509",
+   "eier": "Oslo kommune",
+   "rolle": "Konsernsjef",
+   "rolle_niva": "toppleder",
+   "navn": "Finn Bjørn Ruyter",
+   "aar": 2023,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 5364283,
+    "variabel_lonn": 0,
+    "pensjon": 808117,
+    "andre_ytelser": 479554,
+    "total_godtgjorelse": 6651954,
+    "total_type": "oppgitt",
+    "fast_pluss_variabel": 5364283
+   },
+   "org_storrelse": {
+    "antall_ansatte": 120,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
+    "driftsinntekter": 16706000000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "oslo-krev-6-2025",
+   "kilde_url": "https://www.oslo.kommune.no/get-file/1130238/f9941ab439568d45219f093889de0332142585f66a1f77a902633ae1de6db141",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Kommunerevisjonen tabell 13. Navn og samme tall i Hafslunds årsrapport 2024 note 7.1."
+  },
+  {
+   "id": "oslo-opf-2024",
+   "sektor": "kommunalt_selskap",
+   "organisasjon": "Oslo Pensjonsforsikring AS",
+   "orgnr": "982759412",
+   "eier": "Oslo kommune",
+   "rolle": "Daglig leder",
+   "rolle_niva": "toppleder",
+   "navn": null,
+   "aar": 2024,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 5198000,
+    "variabel_lonn": null,
+    "pensjon": 213179,
+    "andre_ytelser": 1228627,
+    "total_godtgjorelse": 6639806,
+    "total_type": "oppgitt",
+    "fast_pluss_variabel": 5198000
+   },
+   "org_storrelse": {
+    "antall_ansatte": 124,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
+    "driftsinntekter": 18864000000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "oslo-krev-6-2025",
+   "kilde_url": "https://www.oslo.kommune.no/get-file/1130238/f9941ab439568d45219f093889de0332142585f66a1f77a902633ae1de6db141",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Kommunerevisjonen tabell 17. Andre godtgjørelser = bonus opptjent i tidligere stilling i selskapet og EK-tjenester. Navn ikke oppgitt i rapporten."
+  },
+  {
+   "id": "oslo-opf-2023",
+   "sektor": "kommunalt_selskap",
+   "organisasjon": "Oslo Pensjonsforsikring AS",
+   "orgnr": "982759412",
+   "eier": "Oslo kommune",
+   "rolle": "Daglig leder",
+   "rolle_niva": "toppleder",
+   "navn": null,
+   "aar": 2023,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 4858000,
+    "variabel_lonn": null,
+    "pensjon": 201554,
+    "andre_ytelser": 2033392,
+    "total_godtgjorelse": 7092946,
+    "total_type": "oppgitt",
+    "fast_pluss_variabel": 4858000
+   },
+   "org_storrelse": {
+    "antall_ansatte": 124,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
+    "driftsinntekter": 18864000000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "oslo-krev-6-2025",
+   "kilde_url": "https://www.oslo.kommune.no/get-file/1130238/f9941ab439568d45219f093889de0332142585f66a1f77a902633ae1de6db141",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Kommunerevisjonen tabell 17. Andre godtgjørelser = bonus opptjent i tidligere stilling og EK-tjenester. Navn ikke oppgitt i rapporten."
+  },
+  {
+   "id": "oslo-fjellinjen-2024",
+   "sektor": "kommunalt_selskap",
+   "organisasjon": "Fjellinjen AS",
+   "orgnr": "941856543",
+   "eier": "Oslo kommune",
+   "rolle": "Daglig leder",
+   "rolle_niva": "toppleder",
+   "navn": null,
+   "aar": 2024,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 1800000,
+    "variabel_lonn": null,
+    "pensjon": null,
+    "andre_ytelser": null,
+    "total_godtgjorelse": null,
+    "total_type": null,
+    "fast_pluss_variabel": 1800000
+   },
+   "org_storrelse": {
+    "antall_ansatte": 30,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
+    "driftsinntekter": 5014371000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "oslo-krev-6-2025",
+   "kilde_url": "https://www.oslo.kommune.no/get-file/1130238/f9941ab439568d45219f093889de0332142585f66a1f77a902633ae1de6db141",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Kommunerevisjonen tabell 10: bare fastlønn til daglig leder. Navn ikke oppgitt i rapporten."
+  },
+  {
+   "id": "oslo-haveiendom-2024",
+   "sektor": "kommunalt_selskap",
+   "organisasjon": "Hav Eiendom AS",
+   "orgnr": "985627134",
+   "eier": "Oslo kommune v/Oslo Havn KF",
+   "rolle": "Daglig leder",
+   "rolle_niva": "toppleder",
+   "navn": null,
+   "aar": 2024,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 3241044,
+    "variabel_lonn": null,
+    "pensjon": null,
+    "andre_ytelser": null,
+    "total_godtgjorelse": null,
+    "total_type": null,
+    "fast_pluss_variabel": 3241044
+   },
+   "org_storrelse": {
+    "antall_ansatte": 14,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
+    "driftsinntekter": 161101668,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "oslo-krev-6-2025",
+   "kilde_url": "https://www.oslo.kommune.no/get-file/1130238/f9941ab439568d45219f093889de0332142585f66a1f77a902633ae1de6db141",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Kommunerevisjonen tabell 10: bare fastlønn til daglig leder. Navn ikke oppgitt i rapporten."
+  },
+  {
+   "id": "oslo-obr-2024",
+   "sektor": "kommunalt_selskap",
+   "organisasjon": "Oslo Business Region AS",
+   "orgnr": null,
+   "eier": "Oslo kommune",
+   "rolle": "Daglig leder",
+   "rolle_niva": "toppleder",
+   "navn": null,
+   "aar": 2024,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 1376164,
+    "variabel_lonn": null,
+    "pensjon": null,
+    "andre_ytelser": null,
+    "total_godtgjorelse": null,
+    "total_type": null,
+    "fast_pluss_variabel": 1376164
+   },
+   "org_storrelse": null,
+   "kilde_id": "oslo-krev-6-2025",
+   "kilde_url": "https://www.oslo.kommune.no/get-file/1130238/f9941ab439568d45219f093889de0332142585f66a1f77a902633ae1de6db141",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Kommunerevisjonen tabell 10: bare fastlønn til daglig leder. Navn ikke oppgitt i rapporten."
+  },
+  {
+   "id": "oslo-filmfond-2024",
+   "sektor": "kommunalt_selskap",
+   "organisasjon": "Oslo Filmfond AS",
+   "orgnr": "927272679",
+   "eier": "Oslo kommune",
+   "rolle": "Daglig leder",
+   "rolle_niva": "toppleder",
+   "navn": null,
+   "aar": 2024,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 1080000,
+    "variabel_lonn": null,
+    "pensjon": null,
+    "andre_ytelser": null,
+    "total_godtgjorelse": null,
+    "total_type": null,
+    "fast_pluss_variabel": 1080000
+   },
+   "org_storrelse": {
+    "antall_ansatte": null,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
+    "driftsinntekter": 13500725,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "oslo-krev-6-2025",
+   "kilde_url": "https://www.oslo.kommune.no/get-file/1130238/f9941ab439568d45219f093889de0332142585f66a1f77a902633ae1de6db141",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Kommunerevisjonen tabell 10: bare fastlønn til daglig leder. Navn ikke oppgitt i rapporten."
+  },
+  {
+   "id": "oslo-konserthus-2024",
+   "sektor": "kommunalt_selskap",
+   "organisasjon": "Oslo Konserthus AS",
+   "orgnr": "981175328",
+   "eier": "Oslo kommune",
+   "rolle": "Daglig leder",
+   "rolle_niva": "toppleder",
+   "navn": null,
+   "aar": 2024,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 1500684,
+    "variabel_lonn": null,
+    "pensjon": null,
+    "andre_ytelser": null,
+    "total_godtgjorelse": null,
+    "total_type": null,
+    "fast_pluss_variabel": 1500684
+   },
+   "org_storrelse": {
+    "antall_ansatte": 45,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
+    "driftsinntekter": 85887226,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "oslo-krev-6-2025",
+   "kilde_url": "https://www.oslo.kommune.no/get-file/1130238/f9941ab439568d45219f093889de0332142585f66a1f77a902633ae1de6db141",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Kommunerevisjonen tabell 10: bare fastlønn til daglig leder. Navn ikke oppgitt i rapporten."
+  },
+  {
+   "id": "oslo-nyeteater-2024",
+   "sektor": "kommunalt_selskap",
+   "organisasjon": "Oslo Nye Teater AS",
+   "orgnr": "915065805",
+   "eier": "Oslo kommune",
+   "rolle": "Daglig leder",
+   "rolle_niva": "toppleder",
+   "navn": null,
+   "aar": 2024,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 1331350,
+    "variabel_lonn": null,
+    "pensjon": null,
+    "andre_ytelser": null,
+    "total_godtgjorelse": null,
+    "total_type": null,
+    "fast_pluss_variabel": 1331350
+   },
+   "org_storrelse": {
+    "antall_ansatte": 127,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
+    "driftsinntekter": 91932160,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "oslo-krev-6-2025",
+   "kilde_url": "https://www.oslo.kommune.no/get-file/1130238/f9941ab439568d45219f093889de0332142585f66a1f77a902633ae1de6db141",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Kommunerevisjonen tabell 10: bare fastlønn til daglig leder. Navn ikke oppgitt i rapporten."
+  },
+  {
+   "id": "oslo-opt-2024",
+   "sektor": "kommunalt_selskap",
+   "organisasjon": "Oslo Produksjon & Tjenester AS",
+   "orgnr": "961528135",
+   "eier": "Oslo kommune",
+   "rolle": "Daglig leder",
+   "rolle_niva": "toppleder",
+   "navn": null,
+   "aar": 2024,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 1179167,
+    "variabel_lonn": null,
+    "pensjon": null,
+    "andre_ytelser": null,
+    "total_godtgjorelse": null,
+    "total_type": null,
+    "fast_pluss_variabel": 1179167
+   },
+   "org_storrelse": {
+    "antall_ansatte": 105,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
+    "driftsinntekter": 111636971,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "oslo-krev-6-2025",
+   "kilde_url": "https://www.oslo.kommune.no/get-file/1130238/f9941ab439568d45219f093889de0332142585f66a1f77a902633ae1de6db141",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Kommunerevisjonen tabell 10: bare fastlønn til daglig leder. Navn ikke oppgitt i rapporten."
+  },
+  {
+   "id": "oslo-spir-2024",
+   "sektor": "kommunalt_selskap",
+   "organisasjon": "Spir Oslo AS",
+   "orgnr": "817066542",
+   "eier": "Oslo kommune",
+   "rolle": "Daglig leder",
+   "rolle_niva": "toppleder",
+   "navn": null,
+   "aar": 2024,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 1439528,
+    "variabel_lonn": null,
+    "pensjon": null,
+    "andre_ytelser": null,
+    "total_godtgjorelse": null,
+    "total_type": null,
+    "fast_pluss_variabel": 1439528
+   },
+   "org_storrelse": {
+    "antall_ansatte": 30,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
+    "driftsinntekter": 96279000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "oslo-krev-6-2025",
+   "kilde_url": "https://www.oslo.kommune.no/get-file/1130238/f9941ab439568d45219f093889de0332142585f66a1f77a902633ae1de6db141",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Kommunerevisjonen tabell 10: bare fastlønn til daglig leder. Navn ikke oppgitt i rapporten."
+  },
+  {
+   "id": "oslo-ruter-2024",
+   "sektor": "kommunalt_selskap",
+   "organisasjon": "Ruter AS",
+   "orgnr": "991609407",
+   "eier": "Oslo kommune (60 %) og Akershus fylkeskommune (40 %)",
+   "rolle": "Daglig leder",
+   "rolle_niva": "toppleder",
+   "navn": null,
+   "aar": 2024,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 2828700,
+    "variabel_lonn": null,
+    "pensjon": null,
+    "andre_ytelser": null,
+    "total_godtgjorelse": null,
+    "total_type": null,
+    "fast_pluss_variabel": 2828700
+   },
+   "org_storrelse": {
+    "antall_ansatte": 426,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
+    "driftsinntekter": 13787510000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "oslo-krev-6-2025",
+   "kilde_url": "https://www.oslo.kommune.no/get-file/1130238/f9941ab439568d45219f093889de0332142585f66a1f77a902633ae1de6db141",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Kommunerevisjonen tabell 10: bare fastlønn til daglig leder. Navn ikke oppgitt i rapporten. Rettet tall i oppdatert rapport 27.6.2025."
+  },
+  {
+   "id": "lyse-2025-ks1",
+   "sektor": "kommunalt_selskap",
+   "organisasjon": "Lyse AS",
+   "orgnr": "980001482",
+   "eier": "Stavanger kommune og 13 andre kommuner i Sør-Rogaland",
+   "rolle": "Konsernsjef",
+   "rolle_niva": "toppleder",
+   "navn": "Eimund Nygaard",
+   "aar": 2025,
+   "periode_merknad": "01.01.-05.08.",
+   "helaar": false,
+   "belop_kr": {
+    "fast_lonn": 2285000,
+    "variabel_lonn": 0,
+    "pensjon": 1097000,
+    "andre_ytelser": 14173000,
+    "total_godtgjorelse": 17554000,
+    "total_type": "oppgitt",
+    "fast_pluss_variabel": 2285000
+   },
+   "org_storrelse": {
+    "antall_ansatte": 202,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
+    "driftsinntekter": 26658522000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "lyse-ar-2025",
+   "kilde_url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/25/669268_Lyse%20%C3%85rsrapport%202025.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Kilde i 1000 kr. Andre ytelser inkluderer kostnadsført sluttpakke/etterlønn/førtidspensjon som utbetales etter 31.12.2025."
+  },
+  {
+   "id": "lyse-2025-ks2",
+   "sektor": "kommunalt_selskap",
+   "organisasjon": "Lyse AS",
+   "orgnr": "980001482",
+   "eier": "Stavanger kommune og 13 andre kommuner i Sør-Rogaland",
+   "rolle": "Konsernsjef",
+   "rolle_niva": "toppleder",
+   "navn": "Rosalie Poen",
+   "aar": 2025,
+   "periode_merknad": "06.08.-31.12.",
+   "helaar": false,
+   "belop_kr": {
+    "fast_lonn": 1256000,
+    "variabel_lonn": 0,
+    "pensjon": 243000,
+    "andre_ytelser": 65000,
+    "total_godtgjorelse": 1564000,
+    "total_type": "oppgitt",
+    "fast_pluss_variabel": 1256000
+   },
+   "org_storrelse": {
+    "antall_ansatte": 202,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
+    "driftsinntekter": 26658522000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "lyse-ar-2025",
+   "kilde_url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/25/669268_Lyse%20%C3%85rsrapport%202025.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Kilde i 1000 kr. Var konserndirektør økonomi og finans fram til 5.8 (egen rad i kilden: 2 115)."
+  },
+  {
+   "id": "eidsiva-2025-ks",
+   "sektor": "kommunalt_selskap",
+   "organisasjon": "Eidsiva Energi AS",
+   "orgnr": "983424082",
+   "eier": "Hafslund Vekst AS (Oslo kommune) og Innlandet Energi Holding AS (kommuner i Innlandet) og Åmot kommune",
+   "rolle": "Konsernsjef",
+   "rolle_niva": "toppleder",
+   "navn": "Henning Olsen",
+   "aar": 2025,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 4910000,
+    "variabel_lonn": 0,
+    "pensjon": 168000,
+    "andre_ytelser": 261000,
+    "total_godtgjorelse": 5339000,
+    "total_type": "beregnet",
+    "fast_pluss_variabel": 4910000
+   },
+   "org_storrelse": {
+    "antall_ansatte": 101,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
+    "driftsinntekter": 10213000000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "eidsiva-ar-2025",
+   "kilde_url": "https://www.eidsiva.no/siteassets/filer-og-pdf/finansiell-informasjon/rapporter-og-presentasjoner/arsrapporter/arsrapport-2025.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_men_spredt",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Kilde i 1000 kr. Andre ytelser = skattegrunnlag bil 246 + annet 15. Ingen resultatlønn."
+  },
+  {
+   "id": "eidsiva-2024-ks",
+   "sektor": "kommunalt_selskap",
+   "organisasjon": "Eidsiva Energi AS",
+   "orgnr": "983424082",
+   "eier": "Hafslund Vekst AS (Oslo kommune) og Innlandet Energi Holding AS (kommuner i Innlandet) og Åmot kommune",
+   "rolle": "Konsernsjef",
+   "rolle_niva": "toppleder",
+   "navn": "Henning Olsen",
+   "aar": 2024,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 4372000,
+    "variabel_lonn": 0,
+    "pensjon": 160000,
+    "andre_ytelser": 259000,
+    "total_godtgjorelse": 4791000,
+    "total_type": "beregnet",
+    "fast_pluss_variabel": 4372000
+   },
+   "org_storrelse": {
+    "antall_ansatte": 101,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
+    "driftsinntekter": 10213000000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "eidsiva-ar-2025",
+   "kilde_url": "https://www.eidsiva.no/siteassets/filer-og-pdf/finansiell-informasjon/rapporter-og-presentasjoner/arsrapporter/arsrapport-2025.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_men_spredt",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Kilde i 1000 kr (sammenligningstabell 2024). Andre ytelser = bil 246 + annet 13. Ikke full feriepengeutbetaling i 2024 (ansatt sept. 2023)."
+  },
+  {
+   "id": "hso-2023-ad",
+   "sektor": "helseforetak",
+   "organisasjon": "Helse Sør-Øst RHF",
+   "orgnr": "991324968",
+   "eier": "Staten v/Helse- og omsorgsdepartementet",
+   "rolle": "Administrerende direktør",
+   "rolle_niva": "toppleder",
+   "navn": "Terje Rootwelt",
+   "aar": 2023,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 2690461,
+    "variabel_lonn": 0,
+    "pensjon": 386708,
+    "andre_ytelser": 3341,
+    "total_godtgjorelse": 3080510,
+    "total_type": "oppgitt",
+    "fast_pluss_variabel": 2690461
+   },
+   "org_storrelse": {
+    "antall_ansatte": 190,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
+    "driftsinntekter": 129434612000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "hso-llr-2023",
+   "kilde_url": "https://www.helse-sorost.no/497f8d/siteassets/documents/styret/styremoter/2024/0426/034-2024-vedlegg-lederlonnsrapport-hso-rhf-2023.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Tabell 2. Fast lønn er opptjent lønn; kilden opplyser at mindre ferieuttak enn normert gir høyere tall enn reell årslønn."
+  },
+  {
+   "id": "hso-2022-ad",
+   "sektor": "helseforetak",
+   "organisasjon": "Helse Sør-Øst RHF",
+   "orgnr": "991324968",
+   "eier": "Staten v/Helse- og omsorgsdepartementet",
+   "rolle": "Administrerende direktør",
+   "rolle_niva": "toppleder",
+   "navn": "Terje Rootwelt",
+   "aar": 2022,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 2711491,
+    "variabel_lonn": 0,
+    "pensjon": 469227,
+    "andre_ytelser": 1452,
+    "total_godtgjorelse": 3182170,
+    "total_type": "oppgitt",
+    "fast_pluss_variabel": 2711491
+   },
+   "org_storrelse": {
+    "antall_ansatte": 190,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
+    "driftsinntekter": 129434612000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "hso-llr-2023",
+   "kilde_url": "https://www.helse-sorost.no/497f8d/siteassets/documents/styret/styremoter/2024/0426/034-2024-vedlegg-lederlonnsrapport-hso-rhf-2023.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Tabell 2. Fastsatt årslønn 2022: 2 562 000; høyere utbetalt pga. mindre ferieuttak (fotnote 1)."
+  },
+  {
+   "id": "hb-2023-ad",
+   "sektor": "helseforetak",
+   "organisasjon": "Helse Bergen HF",
+   "orgnr": "983974724",
+   "eier": "Helse Vest RHF",
+   "rolle": "Administrerende direktør",
+   "rolle_niva": "toppleder",
+   "navn": "Eivind Hansen",
+   "aar": 2023,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 2159000,
+    "variabel_lonn": 0,
+    "pensjon": 294000,
+    "andre_ytelser": 6000,
+    "total_godtgjorelse": 2459000,
+    "total_type": "oppgitt",
+    "fast_pluss_variabel": 2159000
+   },
+   "org_storrelse": {
+    "antall_ansatte": 14709,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
+    "driftsinntekter": 19055531000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "hb-ggr-2023",
+   "kilde_url": "https://haukeland.no/496bb3/contentassets/53a3fba82b024cf1b45bd324ed6fa012/rapport_om_godtgjerlse_til_leiande_tilsette_2023.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Kilde i 1000 kr. Pensjon = pensjonsopptening."
+  },
+  {
+   "id": "hb-2022-ad",
+   "sektor": "helseforetak",
+   "organisasjon": "Helse Bergen HF",
+   "orgnr": "983974724",
+   "eier": "Helse Vest RHF",
+   "rolle": "Administrerende direktør",
+   "rolle_niva": "toppleder",
+   "navn": "Eivind Hansen",
+   "aar": 2022,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 2094000,
+    "variabel_lonn": 0,
+    "pensjon": 318000,
+    "andre_ytelser": 5000,
+    "total_godtgjorelse": 2418000,
+    "total_type": "oppgitt",
+    "fast_pluss_variabel": 2094000
+   },
+   "org_storrelse": {
+    "antall_ansatte": 14709,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
+    "driftsinntekter": 19055531000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "hb-ggr-2023",
+   "kilde_url": "https://haukeland.no/496bb3/contentassets/53a3fba82b024cf1b45bd324ed6fa012/rapport_om_godtgjerlse_til_leiande_tilsette_2023.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Kilde i 1000 kr."
+  },
+  {
+   "id": "hmr-2022-ad",
+   "sektor": "helseforetak",
+   "organisasjon": "Helse Møre og Romsdal HF",
+   "orgnr": "997005562",
+   "eier": "Helse Midt-Norge RHF",
+   "rolle": "Administrerende direktør",
+   "rolle_niva": "toppleder",
+   "navn": "Øyvind Bakke",
+   "aar": 2022,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 1968000,
+    "variabel_lonn": 0,
+    "pensjon": 379000,
+    "andre_ytelser": 199000,
+    "total_godtgjorelse": 2545000,
+    "total_type": "oppgitt",
+    "fast_pluss_variabel": 1968000
+   },
+   "org_storrelse": {
+    "antall_ansatte": 7421,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
+    "driftsinntekter": 9705852055,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "hmr-ggr-2022",
+   "kilde_url": "https://helse-mr.no/49f18d/siteassets/documents/om-oss/rapport_om_godtgjorelse_til_ledende_personer.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Kilde i 1000 kr. Nyeste rapport som var tilgjengelig herfra."
+  },
+  {
+   "id": "hafslund-2024-kraft",
+   "sektor": "kommunalt_selskap",
+   "organisasjon": "Hafslund AS",
+   "orgnr": "920596509",
+   "eier": "Oslo kommune",
+   "rolle": "Konsernsjef Hafslund Kraft",
+   "rolle_niva": "ledergruppe",
+   "navn": "Kristin Lian",
+   "aar": 2024,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 4280012,
+    "variabel_lonn": 0,
+    "pensjon": 626787,
+    "andre_ytelser": 318693,
+    "total_godtgjorelse": 5225492,
+    "total_type": "beregnet",
+    "fast_pluss_variabel": 4280012
+   },
+   "org_storrelse": {
+    "antall_ansatte": 120,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
+    "driftsinntekter": 16706000000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "hafslund-ar-2024",
+   "kilde_url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/04/03/642976_Annual%20report%202024%20-%20Hafslund.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Note 7.1."
+  },
+  {
+   "id": "hafslund-2024-cfo",
+   "sektor": "kommunalt_selskap",
+   "organisasjon": "Hafslund AS",
+   "orgnr": "920596509",
+   "eier": "Oslo kommune",
+   "rolle": "Finansdirektør (CFO)",
+   "rolle_niva": "ledergruppe",
+   "navn": "Berit Sande",
+   "aar": 2024,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 2699198,
+    "variabel_lonn": 0,
+    "pensjon": 377286,
+    "andre_ytelser": 137624,
+    "total_godtgjorelse": 3214108,
+    "total_type": "beregnet",
+    "fast_pluss_variabel": 2699198
+   },
+   "org_storrelse": {
+    "antall_ansatte": 120,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
+    "driftsinntekter": 16706000000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "hafslund-ar-2024",
+   "kilde_url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/04/03/642976_Annual%20report%202024%20-%20Hafslund.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_i_kilde",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Note 7.1."
+  },
+  {
+   "id": "bir-2025-ks",
+   "sektor": "kommunalt_selskap",
+   "organisasjon": "BIR AS",
+   "orgnr": "983495400",
+   "eier": "Bergen kommune og andre eierkommuner",
+   "rolle": "Konsernsjef",
+   "rolle_niva": "toppleder",
+   "navn": "Borghild Lekve",
+   "aar": 2025,
+   "periode_merknad": null,
+   "helaar": true,
+   "belop_kr": {
+    "fast_lonn": 2213000,
+    "variabel_lonn": 0,
+    "pensjon": 352000,
+    "andre_ytelser": 10000,
+    "total_godtgjorelse": 2575000,
+    "total_type": "beregnet",
+    "fast_pluss_variabel": 2213000
+   },
+   "org_storrelse": {
+    "antall_ansatte": 53,
+    "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
+    "driftsinntekter": 1464060000,
+    "regnskapsaar": "2025"
+   },
+   "kilde_id": "bir-regnskap-2025",
+   "kilde_url": "https://bir.no/media/13497/regnskap-2025_sider.pdf",
+   "kildetype": "primær",
+   "kontroll": "primærkilde lest",
+   "verifisering": {
+    "status": "funnet_uten_navn",
+    "kjort": "2026-12-01"
+   },
+   "merknad": "Kilde i 1000 kr (note 5). Navnet er fra styrets beretning 2025 (signatur). Pensjon inkl. arbeidsgiveravgift på pensjonskostnaden. Ingen bonus."
   }
  ],
  "aggregater": [

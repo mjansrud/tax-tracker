@@ -34,6 +34,7 @@ Krever Node 22.18 eller nyere (TypeScript kjøres direkte i Node).
 | `scripts/` | Datapipeline: `build-graph.ts` bygger `public/data/graph.json` og stopper hvis en sum ikke stemmer |
 | `data/seed/` | Kontrollerte tall fra kildene (CSV/JSON) og kuraterte signaler |
 | `data/prosjekter/` | Prosjektdata, én fil per prosjekt (se `docs/prosjektmodell.md`) |
+| `analyse/` | Innsiktsanalyser: henter grunnlag (DFØ, SSB, TED, Brønnøysund) og skriver funn til `data/innsikt/` (se `docs/innsikt.md`) |
 | `docs/` | Arkitektur, datagrunnlag og datamodeller |
 | `.github/workflows/` | Publisering til GitHub Pages og nattlig kildesjekk |
 

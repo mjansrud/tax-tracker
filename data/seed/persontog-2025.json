@@ -1,0 +1,19 @@
+{
+  "aar": 2025,
+  "kilde": {
+    "tittel": "Jernbanedirektoratet: Årsrapport 2025, tabell 17 «Vederlag til togoperatørene for persontogtilbudet i 2025» (s. 68)",
+    "url": "https://www.jernbanedirektoratet.no/content/uploads/2026/04/Arsrapport-2025-for-Jernbanedirektoratet.pdf"
+  },
+  "hentet": "2026-12-01",
+  "merknad": "Beløp i 1000 kr, kolonnen «Utbetalt». Summen (5 157 032) stemmer med regnskapet for kap. 1352 post 70 (5 157 032 221 kr) i samme rapport.",
+  "total": 5157032,
+  "avtaler": [
+    { "avtale": "Trafikkpakke 1 Sør", "operator": "Go-Ahead Norge AS", "orgnr": "917132577", "budsjett": 612576, "utbetalt": 545041 },
+    { "avtale": "Trafikkpakke 2 Nord", "operator": "SJ Norge AS", "orgnr": "917587728", "budsjett": 1223091, "utbetalt": 1246103 },
+    { "avtale": "Trafikkpakke 3 Vest", "operator": "Vy Tog AS", "orgnr": "917374988", "budsjett": 271157, "utbetalt": 230660 },
+    { "avtale": "Østlandet 1", "operator": "Vygruppen AS", "orgnr": "984661177", "budsjett": 2193400, "utbetalt": 1897973 },
+    { "avtale": "Østlandet 2", "operator": "Vygruppen AS", "orgnr": "984661177", "budsjett": 1370819, "utbetalt": 1200972 },
+    { "avtale": "Oslo–Stockholm", "operator": "SJ AB (Sverige)", "orgnr": null, "budsjett": 22819, "utbetalt": 18700 },
+    { "avtale": "Narvik–Stockholm", "operator": "SJ AB (Sverige)", "orgnr": null, "budsjett": 3737, "utbetalt": 17584 }
+  ]
+}

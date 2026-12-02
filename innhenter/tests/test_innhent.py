@@ -110,6 +110,23 @@ class Tester(unittest.TestCase):
         typer = sorted(s["type"] for s in I.lag_signaler(k))
         self.assertEqual(typer, ["direkte_anskaffelse", "konsentrasjon", "kontraktsendring", "lav_konkurranse"])
 
+    def test_delprosjekt_er_ikke_siste_ramme(self):
+        doc = {"prosjekt": {"id": "x", "navn": "X", "rammer": [
+            {"type": "kostnadsramme", "belop_mrd": 10},
+            {"type": "kostnadsramme delstrekning", "belop_mrd": 3, "delprosjekt": True}]}}
+        self.assertEqual(I.oppsummer(doc)["siste_ramme"]["belop_mrd"], 10)
+        doc["prosjekt"]["rammer"].pop(0)
+        self.assertIsNone(I.oppsummer(doc)["siste_ramme"])
+
+    def test_timepris_er_ikke_kontraktsverdi(self):
+        n = {"publication-number": "9-2024", "notice-type": "can-standard", "winner-identifier": ["111111111"],
+             "winner-name": {"nor": ["A AS"]}, "winner-country": ["NOR"], "total-value": 4940, "total-value-cur": ["NOK"]}
+        d = I.fra_sokefelt(n)
+        self.assertIsNone(d["verdi"])
+        self.assertEqual(d["verdi_ikke_total"], 4940)
+        n["total-value"] = 2_000_000
+        self.assertEqual(I.fra_sokefelt(n)["verdi"], 2_000_000)
+
     def test_roller_uten_fodselsdato(self):
         orig = I.hent_json
         I.hent_json = lambda url, **kw: (200, ROLLER)

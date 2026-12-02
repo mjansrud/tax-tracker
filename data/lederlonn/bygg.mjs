@@ -219,17 +219,28 @@ function sjekkRad(tekst, r, enheter) {
   return { status: 'avvik', mangler };
 }
 
+const fingeravtrykk = r => BELOP.map(f => r[f] ?? '').join('|');
+
 if (VERIFISER) {
   for (const k of kilderListe) {
     const rader = reg.filter(r => r.kilde_id === k.id);
     if (!rader.length) continue;
     try {
       const tekst = (await kildetekst(k)).replace(/\s+/g, ' ');
-      for (const r of rader) verifisering[r.id] = { ...sjekkRad(tekst, r, [k.enhet]), kjort: new Date().toISOString().slice(0, 10) };
+      for (const r of rader) verifisering[r.id] = { ...sjekkRad(tekst, r, [k.enhet]), kjort: new Date().toISOString().slice(0, 10), belop: fingeravtrykk(r) };
       console.log(`  ${k.id}: ${rader.filter(r => verifisering[r.id].status === 'funnet_i_kilde').length}/${rader.length} rader funnet`);
     } catch (e) {
       console.warn(`  ${k.id}: kunne ikke lese (${e.message})`);
-      for (const r of rader) verifisering[r.id] = { status: 'ikke_lest', feil: e.message, kjort: new Date().toISOString().slice(0, 10) };
+      const idag = new Date().toISOString().slice(0, 10);
+      for (const r of rader) {
+        const forrige = verifisering[r.id];
+        // Et midlertidig nettverksavslag skal ikke slette et tidligere treff, så lenge beløpene i raden er de samme som da de ble funnet.
+        if (forrige && forrige.status !== 'ikke_lest' && forrige.belop === fingeravtrykk(r)) {
+          verifisering[r.id] = { ...forrige, siste_forsok: { dato: idag, feil: e.message } };
+        } else {
+          verifisering[r.id] = { status: 'ikke_lest', feil: e.message, kjort: idag, belop: fingeravtrykk(r) };
+        }
+      }
     }
     // Sekundærkilder: prøv å bekrefte tallene i den offisielle kilden de siterer.
     if (k.primaerkilde_url) {
@@ -276,14 +287,14 @@ const registreringer = reg.map(r => {
     periode_merknad: r.periode_merknad || null,
     helaar: r.helaar === 'ja',
     belop_kr: { ...komp, total_godtgjorelse: total, total_type: oppgitt != null ? 'oppgitt' : total != null ? 'beregnet' : null, fast_pluss_variabel: komp.fast_lonn != null ? komp.fast_lonn + (komp.variabel_lonn ?? 0) : null },
-    org_storrelse: org ? { antall_ansatte: org.antall_ansatte, driftsinntekter: org.regnskap?.driftsinntekter ?? null, regnskapsaar: org.regnskap?.periode_til?.slice(0, 4) ?? null } : null,
+    org_storrelse: org ? { antall_ansatte: org.antall_ansatte, gjelder: 'juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)', driftsinntekter: org.regnskap?.driftsinntekter ?? null, regnskapsaar: org.regnskap?.periode_til?.slice(0, 4) ?? null } : null,
     kilde_id: r.kilde_id,
     // Bekreftet i primærkilden → pek dit, og behold sekundærkilden som referanse.
     ...(verifisering[r.id]?.primaerkilde === 'funnet_i_kilde'
       ? { kilde_url: kilders(r.kilde_id).primaerkilde_url, kildetype: 'primær (bekreftet maskinelt)', sekundaerkilde_url: kilders(r.kilde_id).url }
       : { kilde_url: kilders(r.kilde_id).url, kildetype: kilders(r.kilde_id).type }),
     kontroll: r.kontroll,
-    verifisering: verifisering[r.id] ?? null,
+    verifisering: verifisering[r.id] ? (({ belop, ...v }) => v)(verifisering[r.id]) : null,
     merknad: r.merknad || null,
   };
 });

@@ -271,5 +271,69 @@
     "url": "https://sikt-fvdb-storage.s3.eu-north-1.amazonaws.com/aarsmeldinger/AN_2025_52912.pdf",
     "type": "primær",
     "enhet": "kr"
+  },
+  {
+    "id": "oslo-krev-6-2025",
+    "utgiver": "Kommunerevisjonen i Oslo kommune",
+    "tittel": "Rapport 6/2025 Eierskapskontroll: Styre- og ledergodtgjørelser i kommunens aksjeselskaper (tabell 10, 13 og 17)",
+    "url": "https://www.oslo.kommune.no/get-file/1130238/f9941ab439568d45219f093889de0332142585f66a1f77a902633ae1de6db141",
+    "type": "primær",
+    "enhet": "kr"
+  },
+  {
+    "id": "lyse-ar-2025",
+    "utgiver": "Lyse AS",
+    "tittel": "Årsrapport 2025, Ytelser til ledende personer (børsmelding)",
+    "url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/25/669268_Lyse%20%C3%85rsrapport%202025.pdf",
+    "type": "primær",
+    "enhet": "1000 kr"
+  },
+  {
+    "id": "eidsiva-ar-2025",
+    "utgiver": "Eidsiva Energi AS",
+    "tittel": "Årsrapport 2025, noter: Konsernledelsen 2025 og 2024",
+    "url": "https://www.eidsiva.no/siteassets/filer-og-pdf/finansiell-informasjon/rapporter-og-presentasjoner/arsrapporter/arsrapport-2025.pdf",
+    "type": "primær",
+    "enhet": "1000 kr"
+  },
+  {
+    "id": "hso-llr-2023",
+    "utgiver": "Helse Sør-Øst RHF",
+    "tittel": "Lederlønnsrapport Helse Sør-Øst RHF 2023 (vedlegg til styresak 034-2024)",
+    "url": "https://www.helse-sorost.no/497f8d/siteassets/documents/styret/styremoter/2024/0426/034-2024-vedlegg-lederlonnsrapport-hso-rhf-2023.pdf",
+    "type": "primær",
+    "enhet": "kr"
+  },
+  {
+    "id": "hb-ggr-2023",
+    "utgiver": "Helse Bergen HF",
+    "tittel": "Rapport om godtgjersle til leiande tilsette 2023, tabell 2",
+    "url": "https://haukeland.no/496bb3/contentassets/53a3fba82b024cf1b45bd324ed6fa012/rapport_om_godtgjerlse_til_leiande_tilsette_2023.pdf",
+    "type": "primær",
+    "enhet": "1000 kr"
+  },
+  {
+    "id": "hmr-ggr-2022",
+    "utgiver": "Helse Møre og Romsdal HF",
+    "tittel": "Rapport om godtgjørelse til ledende personer (2021–2022)",
+    "url": "https://helse-mr.no/49f18d/siteassets/documents/om-oss/rapport_om_godtgjorelse_til_ledende_personer.pdf",
+    "type": "primær",
+    "enhet": "1000 kr"
+  },
+  {
+    "id": "hafslund-ar-2024",
+    "utgiver": "Hafslund AS",
+    "tittel": "Annual report 2024, note 7.1 Remuneration to senior executives (børsmelding)",
+    "url": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/04/03/642976_Annual%20report%202024%20-%20Hafslund.pdf",
+    "type": "primær",
+    "enhet": "kr"
+  },
+  {
+    "id": "bir-regnskap-2025",
+    "utgiver": "BIR AS",
+    "tittel": "Regnskap 2025, note 5 Ytelser til ledende personer",
+    "url": "https://bir.no/media/13497/regnskap-2025_sider.pdf",
+    "type": "primær",
+    "enhet": "1000 kr"
   }
 ]
