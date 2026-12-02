@@ -932,12 +932,24 @@ function setupSearch() {
     oljepenger: 'uttak fra oljefondet', oljepengebruk: 'uttak fra oljefondet', oljepengebruken: 'uttak fra oljefondet', handlingsregelen: 'uttak fra oljefondet',
     'oljekorrigert underskudd': 'uttak fra oljefondet', 'strukturelt underskudd': 'uttak fra oljefondet', 'strukturelt oljekorrigert underskudd': 'uttak fra oljefondet',
     skatteinntekter: 'skatter og avgifter', skatteinntektene: 'skatter og avgifter', skattene: 'skatter og avgifter',
-    kommunerammen: 'rammetilskudd', 'frie inntekter': 'rammetilskudd', kommuneøkonomien: 'rammetilskudd', kommuneøkonomi: 'rammetilskudd' };
+    kommunerammen: 'rammetilskudd', 'frie inntekter': 'rammetilskudd', kommuneøkonomien: 'rammetilskudd', kommuneøkonomi: 'rammetilskudd',
+    // Hverdagsord (fra søk som ga «Ingen treff»)
+    bompenger: 'bompenge', bompengar: 'bompenge', bomring: 'bompenge', studielån: 'statens lånekasse', studielan: 'statens lånekasse', stipend: 'statens lånekasse', lanekassen: 'statens lånekasse',
+    fengsel: 'kriminalomsorgen', fengsler: 'kriminalomsorgen', fengsla: 'kriminalomsorgen', fastlege: 'allmennlegehjelp', fastleger: 'allmennlegehjelp', fastlegen: 'allmennlegehjelp',
+    'u-hjelp': 'utenriks og bistand', uhjelp: 'utenriks og bistand', utviklingshjelp: 'utenriks og bistand', matmoms: 'merverdiavgift', moms: 'merverdiavgift',
+    lærer: 'rammetilskudd til kommuner', lærere: 'rammetilskudd til kommuner', lærerne: 'rammetilskudd til kommuner', grunnskolen: 'rammetilskudd til kommuner',
+    strømstøtte: 'strøm', strømstøtten: 'strøm' };
+  // Kort forklaring når et hverdagsord peker et annet sted enn man kanskje venter
+  const SYNFORKLARING: Record<string, string> = {
+    'rammetilskudd til kommuner': 'Lærere i grunnskolen lønnes av kommunene, som betaler med skatt og rammetilskudd fra staten.',
+    allmennlegehjelp: 'Fastlegene får betalt av kommunen og av folketrygden (allmennlegehjelp).',
+    bompenge: 'Bompengene betales direkte til bompengeselskapene og står ikke i statsbudsjettet. Her er statens tilskudd til lavere takster.',
+    merverdiavgift: 'Momsen på mat er en del av merverdiavgiften.' };
   type Hit = { id: string; navn: string; sub: string };
   let sel = 0, res: Hit[] = [];
   const show = () => {
     // Hverdagsord som ikke står i budsjettet: søk på budsjettets ord i stedet
-    const t0 = norm(q.value.trim()), t = SYNONYM[t0] ?? t0;
+    const t0 = norm(q.value.trim()), syn = SYNONYM[t0], t = syn ? norm(syn) : t0;
     if (t.length < 2) { hits.hidden = true; q.setAttribute('aria-expanded', 'false'); return; }
     const ex = extraOf().filter((x) => norm(x.txt).includes(t)).slice(0, 3);
     // Flere ord («oslo kommune», «politi oslo»): alle ordene må finnes, i hvilken som helst rekkefølge
@@ -981,7 +993,8 @@ function setupSearch() {
     const godt = unike.some((x) => x.s >= 3);
     res = godt ? [...unike.slice(0, 8 - Math.min(ex.length, 2)), ...ex.slice(0, 2)].slice(0, 8) : [...ex.slice(0, 3), ...unike].slice(0, 8);
     sel = 0;
-    hits.innerHTML = res.length ? res.map((n, i) => `<li role="option" id="hit${i}" aria-selected="${i === sel}" data-go="${esc(n.id)}"><span>${esc(n.navn)}</span><small>${esc(n.sub)}</small></li>`).join('') : '<li>Ingen treff. Prøv et annet ord.</li>';
+    const synTekst = syn ? `<li class="synhint" role="presentation">Viser treff for «${esc(syn)}».${SYNFORKLARING[syn] ? ' ' + esc(SYNFORKLARING[syn]) : ''}</li>` : '';
+    hits.innerHTML = synTekst + (res.length ? res.map((n, i) => `<li role="option" id="hit${i}" aria-selected="${i === sel}" data-go="${esc(n.id)}"><span>${esc(n.navn)}</span><small>${esc(n.sub)}</small></li>`).join('') : '<li>Ingen treff. Prøv et annet ord.</li>');
     hits.hidden = false; q.setAttribute('aria-expanded', 'true');
   };
   q.addEventListener('input', show);
@@ -996,7 +1009,7 @@ function setupSearch() {
     if (hits.hidden) return;
     if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
       e.preventDefault(); sel = (sel + (e.key === 'ArrowDown' ? 1 : -1) + res.length) % res.length;
-      hits.querySelectorAll('li').forEach((li, i) => li.setAttribute('aria-selected', String(i === sel)));
+      hits.querySelectorAll('li[role=option]').forEach((li, i) => li.setAttribute('aria-selected', String(i === sel)));
       q.setAttribute('aria-activedescendant', 'hit' + sel);
     } else if (e.key === 'Enter' && res[sel]) { const id = res[sel].id; go(id); q.value = ''; hits.hidden = true; q.blur(); if (!id.startsWith('#')) visFlyt(); }
     else if (e.key === 'Escape') hits.hidden = true;
