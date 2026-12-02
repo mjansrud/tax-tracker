@@ -379,3 +379,7 @@ Kontroll mot CSV-en (kostnad per DRG-poeng 2025):
 | Helgelandssykehuset | 74 015 | Finnmark, UNN, Nordland: 74 113 | 0 % |
 | Helse Nord-Trøndelag | 72 606 | Møre og Romsdal, St. Olav: 67 497 | +8 % |
 | Sykehuset i Vestfold | 52 132 | seks andre i Sør-Øst: 58 568 | −11 % |
+
+## Universitetene med medisinstudium mot hverandre
+
+Medisin er det dyreste faget, og modellen skiller ikke mellom fag. Derfor sammenlignes de fire universitetene med medisinstudium (UiO, UiB, NTNU og UiT) også med hverandre: forholdet mellom faktisk og forventet kostnad i 2025 deles på midten av de tre andre. For UiT er forholdet 1,369, og midten av UiO (0,969), NTNU (0,960) og UiB (1,124) er 0,969. 1,369 / 0,969 − 1 = +41 %. UiT er altså dyr også mot de andre universitetene med medisin, så medisin forklarer ikke hele forskjellen. Raden sier det. Mange campuser og store museer, som står i forbeholdene, kan forklare noe av resten.

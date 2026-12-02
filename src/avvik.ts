@@ -451,7 +451,17 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
   if (uhJ && uhC) {
     const a1 = uhJ.aar as number, a0 = a1 - 1;
     const M = uhJ.modell as { kr_per_60_studiepoeng: number; kr_per_publiseringspoeng: number };
-    const rows = csv(uhC).filter((r) => r.avvik);
+    const alleUh = csv(uhC), rows = alleUh.filter((r) => r.avvik);
+    // Medisin er det dyreste faget. De fire universitetene med medisinstudium sammenlignes derfor også med hverandre.
+    const MEDISIN = ['Universitetet i Oslo', 'Universitetet i Bergen', 'Norges teknisk-naturvitenskapelige universitet', 'Universitetet i Tromsø - Norges arktiske universitet'];
+    const forhold = (r: Record<string, string>) => 1 + tall(r[`forskjell_fra_forventet_${a1}_pst`]) / 100;
+    const medisin = (r: Record<string, string>) => {
+      if (!MEDISIN.includes(r.institusjon)) return '';
+      const andre = alleUh.filter((x) => MEDISIN.includes(x.institusjon) && x !== r).map(forhold).sort((a, b) => a - b);
+      if (andre.length !== 3) return '';
+      const d = forhold(r) / andre[1] - 1;
+      return ` Mot midten av de tre andre universitetene med medisinstudium, som også har de dyreste fagene, er forskjellen ${fortegn(d)}.${Math.abs(d) >= uhJ.regel.grense ? ' Medisin forklarer altså ikke hele forskjellen.' : ' Mye av forskjellen henger altså sammen med medisinstudiet.'}`;
+    };
     typer.push({
       id: 'universiteter', chip: 'Universiteter', tittel: 'Universiteter og høyskoler som koster mer eller mindre enn de produserer',
       klart: 'Universitetene og høyskolene lager to ting: studiepoeng og forskning. Vi regner ut hva hver institusjon ville kostet om den betalte gjennomsnittsprisen for begge, og ser hvem som ligger langt over eller under. Dyre fag som medisin og veterinærfag trekker opp.',
@@ -463,7 +473,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
         const uni = r.type === 'universitet' ? 'universitetene' : 'høyskolene';
         return {
           navn: r.institusjon, lenke: id ? `#n-${id}` : '',
-          tekst: `Brukte ${kroner(tall(r[`driftskostnader_${a1}_kr`]))} i ${a1}, mot ${kroner(tall(r[`forventet_kostnad_${a1}_kr`]))} med gjennomsnittsprisene. Det er ${hele(tall(r[`kr_per_60_studiepoeng_${a1}`]))} per 60 studiepoeng (midten av ${uni}: ${hele(tall(r.median_samme_type_kr_per_60_studiepoeng))}) og ${hele(tall(r[`kr_per_publiseringspoeng_${a1}`]))} per publiseringspoeng (midten: ${hele(tall(r.median_samme_type_kr_per_publiseringspoeng))}). I ${a0} var forskjellen ${fortegn(d0)}.`,
+          tekst: `Brukte ${kroner(tall(r[`driftskostnader_${a1}_kr`]))} i ${a1}, mot ${kroner(tall(r[`forventet_kostnad_${a1}_kr`]))} med gjennomsnittsprisene. Det er ${hele(tall(r[`kr_per_60_studiepoeng_${a1}`]))} per 60 studiepoeng (midten av ${uni}: ${hele(tall(r.median_samme_type_kr_per_60_studiepoeng))}) og ${hele(tall(r[`kr_per_publiseringspoeng_${a1}`]))} per publiseringspoeng (midten: ${hele(tall(r.median_samme_type_kr_per_publiseringspoeng))}). I ${a0} var forskjellen ${fortegn(d0)}.${medisin(r)}`,
           tall: fortegn(d), under: d > 0 ? 'dyrere enn det den leverer tilsier' : 'billigere enn det den leverer tilsier', sort: d, kilde: (uhJ.kilder as Kilde[])[0], verdi: Math.round(d * 1000) / 1000,
         };
       }).sort((a, b) => b.sort - a.sort),
