@@ -262,7 +262,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
         const [m, mn] = [...p.marked].sort((a, b) => b[1] - a[1])[0] ?? ['', 0];
         return {
           navn: navnFra(p.navn), lenke: p.orgnr ? orgLenke(p.orgnr) : '',
-          tekst: `Varslet ${p.n} kjøp uten konkurranse i 2024–2025${m ? `, flest innen ${m.toLowerCase()} (${mn})` : ''}.`,
+          tekst: `Varslet ${p.n} kjøp uten konkurranse i 2024–2025${m ? `, flest innen ${m.toLowerCase().replace(/\bit-/g, 'IT-')} (${mn})` : ''}.`,
           tall: String(p.n), under: 'kjøp uten konkurranse', sort: p.n,
           kilde: { tittel: 'TED, EUs database for offentlige anskaffelser', url: `https://ted.europa.eu/en/search/result?search-scope=ALL&FT=${encodeURIComponent(p.orgnr || p.navn)}` },
         };
@@ -547,6 +547,9 @@ export async function setupAvvik(c: AvvikCtx) {
   const tegn = () => {
     const [v, uv] = forrige.split('/'), t = typer.find((x) => x.id === v), u = t?.under?.find((x) => x.id === uv);
     chips.innerHTML = `<a href="#/effektivitet" ${(!t) ? 'aria-current="true"' : ''}>Alle</a>` + typer.map((x) => `<a href="${typeLenke(x)}" ${(x === t) ? 'aria-current="true"' : ''}>${esc(x.chip)} <span>${x.rader.length}</span></a>`).join('');
+    // På mobil er typene én rad som rulles sidelengs: vis den valgte uten å rulle siden
+    const valgt = chips.querySelector<HTMLElement>('[aria-current]');
+    if (valgt && chips.scrollWidth > chips.clientWidth) chips.scrollLeft = valgt.offsetLeft - chips.offsetLeft - 40;
     if (!t) {
       // Oversikten er kort: ett kort per type med første setning av forklaringen og de tre største, bare navn og tall.
       // Hele teksten per rad står i listen for typen, ett klikk unna.

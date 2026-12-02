@@ -69,3 +69,15 @@ Typen «Uten konkurranse» (`/effektivitet/direkte`) teller intensjonskunngjøri
 | Statens vegvesen | 10 | 10 (pluss 1 med annen prosedyre) | Stemmer |
 | Barne-, ungdoms- og familiedirektoratet | 13 | 13 (pluss 2 med annen prosedyre) | Stemmer |
 | Oslo universitetssykehus | 38 | 39 | Én kunngjøring mer i TED i dag. Den er enten publisert etter at grunnlaget ble hentet, eller har en annen oppdragsgiver oppført først (fellesinnkjøp). Rangeringen endres ikke |
+
+## Vurdert, men ikke tatt med (2. desember 2026)
+
+Disse typene ble prøvd på dataene og holdt ikke mål. De kan tas opp igjen hvis grunnlaget blir bedre.
+
+| Type | Hvorfor ikke |
+|---|---|
+| Budsjettsprekker per etat | Overskridelsene på driftspostene er for det meste merinntektsfullmakter (etaten får bruke mer når den tjener mer). Det må nettes mot inntektene før det kan kalles en sprekk. |
+| Tilskudd per innbygger mellom kommuner | Forskjellene er villet i inntektssystemet (avstand, alder, bosetting), og KOSTRA-tallene vi har, mangler for mange kommuner. |
+| Dominerende leverandør i et marked | Med alle tildelinger ser enkelte markeder konsentrerte ut (AVARN Security vant 18 av 35 vaktkunngjøringer), men det skyldes rammeavtaler med mange vinnere. Med bare kunngjøringer med én vinner er det ingen markeder med minst 20 kunngjøringer der én leverandør har mer enn 30 %, bortsett fra ett marked med én oppdragsgiver. |
+| Representasjon og gaver | Summen er liten (120 mill kr i 2025) og føres ulikt. 2021 var et koronaår, så veksten fra 2021 sier lite. |
+| Innleie av vikarer | Statens samlede kjøp gikk ned fra 413 mill kr i 2021 til 299 mill kr i 2025, og økningen hos enkeltvirksomheter er små beløp. |
