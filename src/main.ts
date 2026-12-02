@@ -888,11 +888,13 @@ function setupSearch() {
     const deler = t.split(/\s+/).filter(Boolean), har = (x: string) => { const y = norm(x); return deler.every((d) => y.includes(d)); };
     // Et kapittel eller område er et bedre landingssted enn en enkeltpost med samme ord i navnet
     // og et departement som begynner med ordet («helse» → Helse- og omsorgsdepartementet) slår et lite kapittel som heter akkurat det
-    const nscore = (n: RNode) => { const x = score(t, n.navn, n.kort); return x === 3 && (n.type === 'kapittel' || n.type === 'omrade') ? 3.5 : x === 3.5 && n.type === 'omrade' ? 3.9 : x; };
+    const nscore = (n: RNode) => { const x = score(t, n.navn, n.kort, alias(n)); return x === 3 && (n.type === 'kapittel' || n.type === 'omrade') ? 3.5 : x === 3.5 && n.type === 'omrade' ? 3.9 : x; };
     // Rangering: treffkvaliteten først, så beløpet (i størrelsesorden), slik at Helse Bergen kommer før en liten festival som heter Bergen …
     const rang = (x: { s: number; v: number }) => x.s + Math.log10(Math.max(x.v, 1)) / 4;
-    const nodeHits = all.filter((n) => har(`${n.navn} ${n.kort ?? ''} ${n.kap ? 'kap ' + n.kap : ''}`))
-      .map((n) => ({ id: n.id, navn: n.navn, s: nscore(n), v: n.type === 'prosjekt' ? 0 : value(n), sub: `${n.type === 'kapittel' && n.kap ? 'kap. ' + n.kap : n.type === 'mottaker' && n.orgType ? n.orgType[0].toUpperCase() + n.orgType.slice(1) : TYPE[n.type]}${n.type !== 'prosjekt' ? ' · ' + fmtKr(value(n)) : ''}` }))
+    // En kommune heter bare «Bergen» i strømmen, men folk søker «bergen kommune»: søk og ranger også på «Bergen kommune»
+    const alias = (n: RNode) => (n.orgType === 'kommune' || n.orgType === 'fylkeskommune' ? `${n.navn} ${n.orgType}` : null);
+    const nodeHits = all.filter((n) => har(`${n.navn} ${n.kort ?? ''} ${n.kap ? 'kap ' + n.kap : ''} ${alias(n) ?? ''}`))
+      .map((n) => ({ id: n.id, navn: alias(n) ?? n.navn, s: nscore(n), v: n.type === 'prosjekt' ? 0 : value(n), sub: `${n.type === 'kapittel' && n.kap ? 'kap. ' + n.kap : n.type === 'mottaker' && n.orgType ? n.orgType[0].toUpperCase() + n.orgType.slice(1) : TYPE[n.type]}${n.type !== 'prosjekt' ? ' · ' + fmtKr(value(n)) : ''}` }))
       .sort((a, b) => rang(b) - rang(a));
     // Mottakere: fra detaljdataene og mottakerregisteret. Har mottakeren en node i strømmen, vises bare noden.
     const medNode = new Set([...byId.values()].map((n) => n.orgnr).filter(Boolean));
@@ -906,7 +908,9 @@ function setupSearch() {
     const bHits = bistand.sok(t, norm).map((h) => ({ id: '#' + h.hash, navn: h.navn, s: score(t, h.navn, h.land), v: h.kr, sub: `${h.hva} · ${fmtKr(h.kr)}` })).slice(0, 3);
     // Navn først, slik at et søk på et navn lander på noden i strømmen. Funn og signaler kommer etter.
     const nSett = new Set<string>(), nodeUnike = nodeHits.filter((x) => { const k = nokkel(x.navn); if (nSett.has(k)) return false; nSett.add(k); return true; });
-    const navnTreff = [...nodeUnike.slice(0, 8), ...orgHits, ...regHits.slice(0, Math.max(0, 3 - orgHits.length)), ...bHits].sort((a, b) => rang(b) - rang(a));
+    // En mottaker i registeret med samme navn som en node (for eksempel «Oslo kommune») er den samme: noden vinner
+    const utenDobbel = <T extends { navn: string }>(xs: T[]) => xs.filter((x) => !nSett.has(nokkel(x.navn)));
+    const navnTreff = [...nodeUnike.slice(0, 8), ...utenDobbel(orgHits), ...utenDobbel(regHits).slice(0, Math.max(0, 3 - orgHits.length)), ...bHits].sort((a, b) => rang(b) - rang(a));
     // Samme navn flere steder i treet (kapittel, virksomhet, mottaker): vis bare det første
     const sett = new Set<string>();
     const unike = navnTreff.filter((x) => { const k = nokkel(x.navn); if (sett.has(k)) return false; sett.add(k); return true; });
