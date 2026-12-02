@@ -37,7 +37,7 @@ const p = (x: number) => (x * 100).toLocaleString('nb-NO', { maximumFractionDigi
 export function dinSkattHtml(s: Skatt): string {
   const S = SATSER;
   const trinn = S.trinn.filter(([fra]) => s.lonn > fra).map(([fra, sats], i) => { const til = Math.min(s.lonn, S.trinn[i + 1]?.[0] ?? Infinity); return `${kr(til - fra)} × ${p(sats)}`; }).join(' + ');
-  return `<p class="dsres">Du betaler om lag <b>${kr(s.total)}</b> i skatt på lønna. <b>${kr(s.staten)}</b> går til staten, og det er den delen du ser fordelt i fet skrift i pengestrømmen under. ${kr(s.kommune + s.fylke)} går rett til kommunen og fylket ditt.</p>
+  return `<p class="dsres">Du betaler om lag <b>${kr(s.total)}</b> i skatt på lønna. <b>${kr(s.staten)}</b> går til staten, og det er den delen du ser fordelt i fet skrift i pengestrømmen under. ${kr(s.kommune + s.fylke)} går rett til kommunen og fylket ditt. <a href="tabeller#kommune">Se hva kommunen din bruker sin del på ›</a></p>
     <details class="dsreg"><summary>Slik er det regnet</summary><ul>
       <li>Minstefradrag: ${p(S.minstefradrag.sats)} av lønna, høyst ${kr(S.minstefradrag.maks)} = ${kr(s.minstefradrag)}</li>
       <li>Alminnelig inntekt: ${kr(s.lonn)} − ${kr(s.minstefradrag)} − personfradrag ${kr(S.personfradrag)} = ${kr(s.alminnelig)}</li>
