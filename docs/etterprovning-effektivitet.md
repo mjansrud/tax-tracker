@@ -1,0 +1,20 @@
+# Etterprøving av avvikslisten
+
+Stikkprøve av ti rader på `/effektivitet`, kontrollert mot primærkilden 2. desember 2026. Radene er trukket tilfeldig, med fast frø 20261202 der listen er lang (mottakere), og ellers med én eller to rader per type.
+
+| # | Rad | Tall på siden | Primærkilde | Funn |
+|---|---|---|---|---|
+| 1 | Filmkraft Rogaland AS (mottakere, underskudd) | Driftsmargin −15,9 %, underskudd 2023–2025, lønnskostnad 1,35 mill kr per ansatt | Regnskapsregisteret (API), Enhetsregisteret (5 ansatte) | Stemmer: −4,06 / 25,50 mill = −15,9 %, 6,77 mill / 5 = 1,354 mill |
+| 2 | Bluzenit AS (mottakere, underskudd) | Driftsmargin −145 % | Regnskapsregisteret | Stemmer: −7,72 / 5,33 mill. Underskudd alle tre år |
+| 3 | Helse Nord-Trøndelag HF (mottakere, underskudd) | Driftsmargin −3,9 %, 828 125 kr per ansatt | Regnskapsregisteret, Enhetsregisteret (4 119 ansatte) | Stemmer. Merk: Regnskapsregisteret oppgir 2023-tallene i feil enhet (1 000 ganger for høye). Marginen påvirkes ikke, men vekstindikatoren kan gjøre det |
+| 4 | Statnett SF (lederlønn) | 5,5 mill kr | Statnetts godtgjørelsesrapport 2025 | Stemmer: total belønning inkl. pensjon 5 469 000 kr |
+| 5 | Havforskningsinstituttet (Riksrevisjonen) | Forbehold for 2025 | Riksrevisjonens årlige rapport om regnskapsrevisjon 2025 | Stemmer: forbehold om inntekter fra eksternfinansierte prosjekter |
+| 6 | Fornebubanen (prosjekter) | Siste ramme 31,2 mrd kr | Akershus fylkeskommune, orientering 12.11.2025 | Stemmer: «kostnadsrammen (P85) … 31,2 mrd. kr (inkludert lønns- og prisstigning)» |
+| 7 | Forsvarsmateriell (konsulenter) | 1,3 mrd kr i 2025 | DFØ, rådata desember 2025, art 670–673 | Stemmer: 1 280,4 mill kr |
+| 8 | Statens kartverk (konsulenter) | 270 mill kr i 2025 | DFØ, rådata desember 2025 | Stemmer: 269,9 mill kr |
+| 9 | Arbeidsavklaringspenger (over budsjett) | Saldert 2025 50,16 mrd, regnskap 51,54 mrd, endret underveis 1,45 mrd | DFØ, bevilgningshistorikk og utgifter desember 2025 | Stemmer: 50 160 000 + 1 130 000 + 320 000 (i 1 000 kr), regnskap 51 540 801 |
+| 10 | Forsvarsmateriell (ett tilbud) | 23 av 43 delkontrakter | TED, tildelinger 2024–2025 | 23 stemmer. Vi telte 42 delkontrakter på organisasjonsnummer; analysen kobler også én kunngjøring uten organisasjonsnummer på navnet, og kommer da til 43 |
+
+Alle ti tallene kan føres tilbake til kilden. Ingen tall på siden var feil. Ett avvik i kilden er meldt videre (punkt 3).
+
+Slik gjentar du: hent kilden fra lenken i raden (eller «Slik er det beregnet»), og regn ut tallet slik regelen for typen sier.
