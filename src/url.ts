@@ -21,7 +21,7 @@ export interface Resolver {
 let R: Resolver | null = null;
 const SIDE_STI: Record<string, string> = { effektivitet: 'effektivitet', data: 'tabeller', bistand: 'bistand', budsjett: '' };
 /** Sider fra før forenklingen: hvor innholdet ligger nå. */
-const GAMLE: Record<string, string> = { prosjekter: 'effektivitet#prosjekter', innkjop: 'effektivitet#innkjop', funn: 'effektivitet#funn', slosing: 'effektivitet',
+const GAMLE: Record<string, string> = { prosjekter: 'tabeller#prosjekter', innkjop: 'tabeller#innkjop', funn: 'effektivitet#funn', slosing: 'effektivitet',
   stotte: 'tabeller#stotte', kommune: 'tabeller#kommune', lederlonn: 'tabeller#lederlonn', metode: 'tabeller#metode' };
 
 const rot = () => new URL(document.baseURI).pathname;
@@ -36,6 +36,7 @@ export function pen(r: string): string {
   if (r.startsWith('innsikt/')) return 'effektivitet/funn/' + r.slice(8);
   if (r === 'b') return 'bistand';
   if (r.startsWith('b/')) return 'bistand/' + r.slice(2);
+  if (/^\/effektivitet\/[a-z-]+$/.test(r)) return r.slice(1); // en type avvik: /effektivitet/konsulenter
   if (r.startsWith('/')) { const p = r.slice(1); return p in SIDE_STI ? SIDE_STI[p] : GAMLE[p] ?? '#' + r; }
   // Anker på en side: /side#anker
   const side = R?.sideFor(r);
@@ -52,7 +53,7 @@ export function rute(): string {
   if (a === 'folg-pengene') return b.length ? 'n-' + (R?.nodeFra(b) ?? 'statskassen') : '';
   if (a === 'prosjekt' && b[0]) { const id = R?.prosjektFra(b[0]); return id ? 'p-' + id : ''; }
   if (a === 'mottaker' && b[0]) { const m = b[0].match(/(\d{9})$/); return 'o-' + (m ? m[1] : 'slug:' + b[0]); }
-  if (a === 'effektivitet') return b[0] === 'funn' && b[1] ? 'innsikt/' + b[1] : h || '/effektivitet';
+  if (a === 'effektivitet') return b[0] === 'funn' && b[1] ? 'innsikt/' + b[1] : h || (b[0] ? '/effektivitet/' + b[0] : '/effektivitet');
   if (a === 'tabeller') return h || '/data';
   if (a === 'bistand') return b.length ? 'b/' + b.join('/') : 'b';
   return h;

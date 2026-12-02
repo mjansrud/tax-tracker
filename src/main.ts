@@ -8,7 +8,8 @@ import { setupInnsikt } from './innsikt.ts';
 import * as mott from './mottakere.ts';
 import { setupUrl, rute, nav, slugify } from './url.ts';
 import { setupSider, settNodeTittel, naarSideVises } from './sider.ts';
-import { buildStories, storyCard, setupShare, perCapTxt, projectGrowth, population, KPI_KILDE, KPI_AAR } from './stories.ts';
+import { setupShare, perCapTxt, projectGrowth, population, KPI_KILDE, KPI_AAR } from './stories.ts';
+import { setupAvvik } from './avvik.ts';
 
 const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
 
@@ -1519,19 +1520,8 @@ function provenance(n: RNode) {
 }
 
 
-// ---------- Visste du at ----------
-function setupStories() {
-  const ORDER = ['per-innbygger', 'nav-forbehold', 'kostnadsvekst', 'ubrukt', 'konsulenter', 'bedriftsstotte', 'ett-tilbud', 'helseplattformen', 'lederlonn'];
-  const st = buildStories({ G, byId, value, label }).filter((s) => s.id !== 'per-innbygger').sort((a, b) => (ORDER.indexOf(a.id) + 99) % 99 - (ORDER.indexOf(b.id) + 99) % 99);
-  // Seks kort først, så siden ikke blir en vegg for den som har to minutter. Et delt kort vises alltid.
-  const want = rute();
-  const many = st.length > 6 && !st.slice(6).some((s) => 's-' + s.id === want);
-  $('stories').innerHTML = st.map((s, i) => storyCard(s).replace('<article class="story"', `<article class="story"${many && i >= 6 ? ' hidden' : ''}`)).join('')
-    + (many ? `<button class="more smore" id="smore">Vis ${st.length - 6} funn til</button>` : '');
-  // En delt lenke til et funn (#s-…) får funnet som tittel, også når kortene tegnes etter at siden er vist
-  const delt = want.startsWith('s-') ? document.getElementById(want) : null;
-  if (delt) document.title = `${`${delt.querySelector('.sbig')?.textContent ?? ''} ${delt.querySelector('h3')?.textContent ?? ''}`.trim()} – Skatteflyt`;
-  $('smore')?.addEventListener('click', (e) => { $('stories').querySelectorAll<HTMLElement>('.story[hidden]').forEach((x) => (x.hidden = false)); (e.target as HTMLElement).remove(); });
+// ---------- Innledningen på forsiden ----------
+function setupLead() {
   const per = Math.round(G.meta.forbruk / population(G).n / 1000) * 1000;
   $('lead').innerHTML = `Staten bruker <b>${kr(per)} per innbygger</b> i ${G.meta.aar}. Her kan du følge hver krone ned til hvem som får den, og se hvor Riksrevisjonen og andre har funnet noe som bør sjekkes. Alle tall har kilde og utregning.`;
 }
@@ -1592,13 +1582,14 @@ async function main() {
     const n = byId.get(current); if (n && n.type !== 'prosjekt') { panelNode(n); flow.render(view(n.id), false); }
   });
   let oversikt = false;
-  const visOversikt = (side: string) => { if (side !== 'effektivitet' || oversikt) return; oversikt = true;
+  // Mottakertabellen henter hele mottakerregisteret, så den lastes først når siden den ligger på vises
+  const visOversikt = (side: string) => { if (side !== 'data' || oversikt) return; oversikt = true;
     mott.setupOversikt($('mottoversikt')).catch((e) => { $('mottoversikt').innerHTML = `<p class="sub">Fikk ikke lastet mottakerne: ${esc(e.message)}</p>`; }); };
   naarSideVises(visOversikt);
   setupUrl(resolver);
   setupSider();
-  if (document.body.dataset.side === 'effektivitet') visOversikt('effektivitet');
-  setupStories();
+  if (document.body.dataset.side === 'data') visOversikt('data');
+  setupLead();
   setupInnsikt();
   setupSearch();
   setupProjects();
@@ -1625,14 +1616,12 @@ async function main() {
     setupStotte();
     setupInnkjop();
     setupYtelseDim();
-    setupStories(); // konsulent- og støttehistoriene trenger detaljene
+    setupAvvik({ G, byId, label }); // konsulentlisten trenger detaljene
   });
   addEventListener('hashchange', () => { if (rute().startsWith('o-')) detaljer.then(route); else route(); });
   if (rute().startsWith('o-')) await detaljer;
   route();
-  const h = rute();
   await detaljer;
-  if (h.startsWith('s-')) document.getElementById(h)?.scrollIntoView();
   // Panelet kan ha detaljer (støtte, innkjøp, kommunetall) som kom etter første visning
   const n = byId.get(current); if (n && n.type !== 'prosjekt') { panelNode(n); flow.render(view(n.id)); dimChips(n); const kv = kxValg(n); if (kv.length) settNodeTittel(`${n.navn}: ${kxTekst(kv)} – Skatteflyt`); }
 }

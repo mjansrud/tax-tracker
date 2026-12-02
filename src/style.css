@@ -392,6 +392,37 @@ body[data-side=bistand] .aarvalg{display:none} /* bistandsdataene har sitt eget 
 
 /* Delt lenke rett til en node: kort topp (src/sider.ts) */
 body.dyplenke .hero .lead,body.dyplenke .hero .prov,body.dyplenke .hero .hundred{display:none}body.dyplenke .hero h1{font-size:clamp(22px,3vw,30px);margin-bottom:0}body.dyplenke .hero{padding-bottom:16px}
+
+/* Effektivitet og avvik: hovedfunn, én rangert liste og metoden bak (src/avvik.ts) */
+.hfband{padding-top:8px}
+.hfl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:14px}
+.hf{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:12px;padding:14px 16px 12px;display:flex;flex-direction:column;scroll-margin-top:80px}
+.hf:target{outline:3px solid var(--acc);outline-offset:2px}
+.hft{font:500 18px/1.35 Outfit,Inter,sans-serif;margin:6px 0 10px;text-wrap:pretty}
+.hft b{font-weight:700;color:var(--accink);white-space:nowrap}
+.hfl2{margin:auto 0 0;font-size:14px}.hfl2 a{color:var(--ink)}
+.avchips a{min-height:40px;padding:6px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.avchips a span{font-size:13px;color:var(--mut)}
+.avchips a:hover{border-color:var(--ink)}
+.avchips a[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}.avchips a[aria-pressed=true] span{color:inherit;opacity:.75}
+#avliste{margin-top:18px}
+.avgr{margin:0 0 30px}
+.avgr h3{font-size:20px;margin:0 0 4px}
+.avr{margin:0 0 6px;font-size:14px;color:var(--mut);max-width:80ch}.avr a{color:var(--ink)}
+.avl{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.av{display:grid;grid-template-columns:28px minmax(0,1fr) minmax(120px,auto);gap:4px 14px;padding:12px 0;border-bottom:1px solid var(--line);align-items:start}
+.avn{font:600 15px/1.5 Outfit,sans-serif;color:var(--mut);font-variant-numeric:tabular-nums}
+.avt{font-weight:600;color:var(--ink)}
+.avb p{margin:2px 0 0;font-size:14px;color:var(--mut);max-width:75ch}.avb p a{color:var(--mut)}
+.avv{text-align:right;font-variant-numeric:tabular-nums}.avv b{font:600 18px/1.3 Outfit,sans-serif;white-space:nowrap}.avv small{display:block;font-size:12px;color:var(--mut)}
+.avmer{display:inline-block;margin-top:8px;font-weight:600;color:var(--ink)}
+@media(max-width:600px){.av{grid-template-columns:22px minmax(0,1fr)}.avv{grid-column:2;text-align:left}.avv b,.avv small{display:inline}.avv small{margin-left:6px}.hft{font-size:17px}}
+.beregnet>summary{cursor:pointer;list-style:none}.beregnet>summary::-webkit-details-marker{display:none}
+.beregnet>summary h2{display:inline;margin:0}
+.beregnet>summary::after{content:" ▾";color:var(--mut);font-size:22px}.beregnet[open]>summary::after{content:" ▴"}
+.beregnet>.intro{margin-top:12px}
+.avmet{scroll-margin-top:80px}.avmet summary{font-size:16px;padding:4px 0}.avmet ul{padding-left:18px}
+#innsikt .ins .sbig{font-size:26px}
 /* Ikoner på nodene (src/ikoner.ts): strek i dempet tekstfarge, så de følger lys og mørk modus */
 svg g.ico{color:var(--mut);fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}svg g.k:hover g.ico,svg g.k:focus g.ico{color:var(--acc)}
 .pico{width:16px;height:16px;vertical-align:-3px;margin-right:6px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
