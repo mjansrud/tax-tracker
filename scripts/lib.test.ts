@@ -88,6 +88,15 @@ test('Pristilskudd, IMDi-tilskudd og investeringstilskudd fordeles helt ut på m
   }
 });
 
+test('CO2-kompensasjonen fordeles på foretak med org.nr.', () => {
+  const g = lesGraf();
+  if (!g.kilder.co2) return;
+  const f = g.flyt.filter((x: any) => x.fra === 'mottaker-co2-kompensasjon');
+  assert.ok(f.length > 20);
+  assert.ok(f.every((x: any) => /^\d{9}$/.test(g.noder[x.til].orgnr)));
+  assert.ok(g.noder['co2-917537534'], 'Hydro Aluminium AS mangler');
+});
+
 test('Helseforetakene: hvert RHF fordeles på sine foretak, og summen stemmer', () => {
   const g = lesGraf();
   for (const rhf of ['helse-sor-ost', 'helse-vest', 'helse-midt-norge', 'helse-nord']) {
