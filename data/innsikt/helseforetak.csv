@@ -1,0 +1,21 @@
+helseforetak;region;med_i_sammenligningen;kostnad_per_drg_poeng_2025_kr;median_andre_kostnad_kr;kostnad_forskjell_pst;drg_poeng_2025;ventetid_somatikk_2025_dager;median_andre_ventetid_dager;ventetid_forskjell_pst;ventetid_somatikk_2024_dager;andel_fristbrudd_2024_pst;median_andre_fristbrudd_pst;antall_fristbrudd_2024;avvik_kostnad;avvik_ventetid;avvik_fristbrudd
+Finnmarkssykehuset HF;Nord;True;95685;61580;55.4;16240;58.2;64.9;-10.4;61.0;7.7;10.1;1245;høyere;;
+Sunnaas sykehus HF;Sør-Øst;False;93371;62429;49.6;6241;44.2;64.8;-31.8;52.5;0.2;9.8;2;;;
+Universitetssykehuset i Nord-Norge HF;Nord;True;74113;61580;20.4;75109;74.0;64.7;14.5;70.8;11.1;9.7;4557;høyere;;
+Helgelandssykehuset HF;Nord;True;74015;61580;20.2;19939;72.3;64.7;11.8;76.5;12.4;9.7;1969;høyere;;
+Helse Nord-Trøndelag HF;Midt-Norge;True;72606;61580;17.9;36372;77.8;64.7;20.3;79.4;7.7;10.1;1608;høyere;høyere;
+Nordlandssykehuset HF;Nord;True;69891;61580;13.5;44815;64.8;64.7;0.1;75.7;10.5;9.7;2771;;;
+Helse Møre og Romsdal HF;Midt-Norge;True;68463;61580;11.2;70183;86.7;64.7;34.0;87.5;20.4;9.7;9561;;høyere;høyere
+Helse Førde HF;Vest;True;67299;61580;9.3;27937;67.5;64.7;4.4;76.6;9.6;10.1;2242;;;
+St. Olavs hospital HF;Midt-Norge;True;66531;61580;8.0;127023;56.8;64.9;-12.5;70.0;9.1;10.1;5664;;;
+Oslo universitetssykehus HF;Sør-Øst;True;65100;61580;5.7;258553;61.6;64.9;-5.1;70.2;3.6;10.1;2401;;;lavere
+Akershus universitetssykehus HF;Sør-Øst;True;62429;62916;-0.8;134811;62.5;64.9;-3.7;74.5;15.6;9.7;10657;;;høyere
+Sørlandet sykehus HF;Sør-Øst;True;60731;63765;-4.8;81002;74.8;64.7;15.7;81.8;10.4;9.7;5098;;;
+Helse Stavanger HF;Vest;True;60264;63765;-5.5;90134;64.4;64.9;-0.7;72.6;9.8;10.0;5032;;;
+Helse Bergen HF;Vest;True;59165;63765;-7.2;159264;65.0;64.7;0.5;73.1;7.2;10.1;5122;;;
+Helse Fonna HF;Vest;True;58960;63765;-7.5;43634;62.9;64.9;-3.1;67.4;11.6;9.7;2761;;;
+Vestre Viken HF;Sør-Øst;True;58568;63765;-8.1;126106;66.0;64.7;2.0;74.1;9.4;10.1;7244;;;
+Sykehuset Innlandet HF;Sør-Øst;True;57440;63765;-9.9;94693;69.1;64.7;6.9;78.8;9.0;10.1;5037;;;
+Sykehuset Østfold HF;Sør-Øst;True;56838;63765;-10.9;86129;63.3;64.9;-2.5;88.2;21.3;9.7;11636;;;høyere
+Sykehuset Telemark HF;Sør-Øst;True;54952;63765;-13.8;47776;64.5;64.9;-0.6;78.1;7.6;10.1;2032;;;
+Sykehuset i Vestfold HF;Sør-Øst;True;52132;63765;-18.2;69077;60.9;64.9;-6.2;85.0;11.0;9.7;4782;lavere;;

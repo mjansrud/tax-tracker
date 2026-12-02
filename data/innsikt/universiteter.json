@@ -1,0 +1,165 @@
+{
+ "id": "universiteter",
+ "tema": "Universiteter og høyskoler",
+ "tittel": "Universitetet i Tromsø - Norges arktiske universitet og Norges miljø- og biovitenskapelige universitet koster minst 36 % mer enn studiepoengene og forskningen deres tilsier, før det er tatt hensyn til fagene",
+ "tall": {
+  "verdi": 55677816214,
+  "enhet": "kr",
+  "tekst": "55,7 mrd kr i driftskostnader i 2025"
+ },
+ "ingress": "De statlige universitetene og høyskolene brukte 55,7 mrd kr i 2025. De produserer to ting: studiepoeng og forskning. Ser vi på dem samlet, koster 60 studiepoeng (ett års studier) i gjennomsnitt 145 000 kr og ett publiseringspoeng 526 000 kr. Med de prisene regner vi ut hva hver institusjon «burde» koste. 6 institusjoner ligger minst 15 % over eller under både i 2024 og 2025.",
+ "hvorfor_viktig": "Universitetene og høyskolene får nesten alle pengene sine fra staten. Kostnad per studiepoeng alene straffer dem som forsker mye, og kostnad per publikasjon straffer dem som underviser mye. Derfor ser vi på begge samtidig.",
+ "metode": "Driftskostnader (DBH tabell 902), studiepoeng i 60-studiepoengsenheter (tabell 900, all ny produksjon) og publiseringspoeng (tabell 373) per institusjon. Kostnad per studiepoeng og per publiseringspoeng sammenlignes med midten av institusjoner av samme type (universiteter for seg, høyskoler for seg). For regelen bruker vi en enkel modell: driftskostnad = a × studiepoeng + b × publiseringspoeng, tilpasset med minste kvadraters metode på alle de 17 statlige institusjonene hvert år. Forskjellen mellom faktisk og forventet kostnad er avviket. En institusjon er med på listen når avviket er minst 15 % i samme retning både i 2024 og 2025. Private høyskoler er ikke med.",
+ "tabell": [
+  {
+   "Institusjon": "Universitetet i Tromsø - Norges arktiske universitet",
+   "Kr per 60 studiepoeng": "461 000 kr",
+   "Kr per publiseringspoeng": "1 265 000 kr",
+   "Mot forventet": "37 %"
+  },
+  {
+   "Institusjon": "Norges miljø- og biovitenskapelige universitet",
+   "Kr per 60 studiepoeng": "458 000 kr",
+   "Kr per publiseringspoeng": "1 262 000 kr",
+   "Mot forventet": "36 %"
+  },
+  {
+   "Institusjon": "Nord universitet",
+   "Kr per 60 studiepoeng": "298 000 kr",
+   "Kr per publiseringspoeng": "1 431 000 kr",
+   "Mot forventet": "17 %"
+  },
+  {
+   "Institusjon": "Universitetet i Bergen",
+   "Kr per 60 studiepoeng": "418 000 kr",
+   "Kr per publiseringspoeng": "969 000 kr",
+   "Mot forventet": "12 %"
+  },
+  {
+   "Institusjon": "Høgskulen på Vestlandet",
+   "Kr per 60 studiepoeng": "235 000 kr",
+   "Kr per publiseringspoeng": "1 792 000 kr",
+   "Mot forventet": "10 %"
+  },
+  {
+   "Institusjon": "Norges handelshøyskole",
+   "Kr per 60 studiepoeng": "266 000 kr",
+   "Kr per publiseringspoeng": "1 315 000 kr",
+   "Mot forventet": "6 %"
+  },
+  {
+   "Institusjon": "Høgskolen i Østfold",
+   "Kr per 60 studiepoeng": "225 000 kr",
+   "Kr per publiseringspoeng": "1 608 000 kr",
+   "Mot forventet": "3 %"
+  },
+  {
+   "Institusjon": "Universitetet i Sørøst-Norge",
+   "Kr per 60 studiepoeng": "232 000 kr",
+   "Kr per publiseringspoeng": "1 459 000 kr",
+   "Mot forventet": "1 %"
+  },
+  {
+   "Institusjon": "Høgskulen i Volda",
+   "Kr per 60 studiepoeng": "204 000 kr",
+   "Kr per publiseringspoeng": "1 750 000 kr",
+   "Mot forventet": "−1 %"
+  },
+  {
+   "Institusjon": "Universitetet i Oslo",
+   "Kr per 60 studiepoeng": "480 000 kr",
+   "Kr per publiseringspoeng": "722 000 kr",
+   "Mot forventet": "−3 %"
+  },
+  {
+   "Institusjon": "Norges teknisk-naturvitenskapelige universitet",
+   "Kr per 60 studiepoeng": "322 000 kr",
+   "Kr per publiseringspoeng": "890 000 kr",
+   "Mot forventet": "−4 %"
+  },
+  {
+   "Institusjon": "OsloMet – storbyuniversitetet",
+   "Kr per 60 studiepoeng": "221 000 kr",
+   "Kr per publiseringspoeng": "1 290 000 kr",
+   "Mot forventet": "−6 %"
+  },
+  {
+   "Institusjon": "Universitetet i Stavanger",
+   "Kr per 60 studiepoeng": "278 000 kr",
+   "Kr per publiseringspoeng": "915 000 kr",
+   "Mot forventet": "−9 %"
+  },
+  {
+   "Institusjon": "Universitetet i Innlandet",
+   "Kr per 60 studiepoeng": "192 000 kr",
+   "Kr per publiseringspoeng": "1 192 000 kr",
+   "Mot forventet": "−16 %"
+  },
+  {
+   "Institusjon": "Universitetet i Agder",
+   "Kr per 60 studiepoeng": "211 000 kr",
+   "Kr per publiseringspoeng": "1 007 000 kr",
+   "Mot forventet": "−17 %"
+  },
+  {
+   "Institusjon": "Norges idrettshøgskole",
+   "Kr per 60 studiepoeng": "311 000 kr",
+   "Kr per publiseringspoeng": "689 000 kr",
+   "Mot forventet": "−19 %"
+  },
+  {
+   "Institusjon": "Høgskolen i Molde, vitenskapelig høgskole i logistikk",
+   "Kr per 60 studiepoeng": "186 000 kr",
+   "Kr per publiseringspoeng": "1 013 000 kr",
+   "Mot forventet": "−23 %"
+  }
+ ],
+ "tabell_tittel": "Statlige universiteter og høyskoler 2025, mest over forventet først",
+ "kilder": [
+  {
+   "tittel": "DBH (HK-dir) tabell 902: Økonomi per institusjon",
+   "url": "https://dbh.hkdir.no/tall-og-statistikk/statistikk-meny/okonomi",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DBH (HK-dir) tabell 900: Studiepoengproduksjon",
+   "url": "https://dbh.hkdir.no/tall-og-statistikk/statistikk-meny/studenter",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DBH (HK-dir) tabell 373: Publiseringspoeng",
+   "url": "https://dbh.hkdir.no/tall-og-statistikk/statistikk-meny/forskning",
+   "lisens": "NLOD"
+  }
+ ],
+ "forbehold": [
+  "Fagene koster ulikt. Medisin, veterinærfag, odontologi, lab- og kunstfag koster mye mer per student enn samfunnsfag. Institusjoner med mange slike fag (for eksempel NMBU med veterinærutdanningen og UiT med medisin) vil ligge over i en modell som ikke skiller mellom fag.",
+  "Publiseringspoeng måler bare vitenskapelige artikler og bøker, ikke formidling, innovasjon, oppdrag eller kunstnerisk arbeid.",
+  "Driftskostnadene omfatter også oppdrag og eksternt finansiert forskning, museer, bygg og drift av campus. Institusjoner med mange campuser eller store museer får høyere kostnad.",
+  "Modellen er en enkel tilpasning til tallene, ikke en norm for hva institusjonene skal koste. Den viser hvem som skiller seg ut, ikke hvorfor.",
+  "Norges musikkhøgskole, Arkitektur- og designhøgskolen og Samisk høgskole er ikke med i sammenligningen (kunstfag, publiserer ikke vitenskapelig; eget samfunnsoppdrag med svært få studenter)."
+ ],
+ "legitime_forklaringer": [
+  "Dyre fag som medisin, veterinærfag og laboratoriefag krever mer utstyr og tettere oppfølging.",
+  "Desentraliserte studiesteder og campuser i distriktene er et politisk mål som koster mer per student.",
+  "Lav kostnad kan bety effektiv drift, men også store kull og lite oppfølging av hver student."
+ ],
+ "vinkler_for_presse": [
+  "Universitetet i Tromsø - Norges arktiske universitet: hvor mye av forskjellen skyldes fagene, og hvor mye er drift?",
+  "Hvilke institusjoner får mye ut av pengene, og hva gjør de annerledes?",
+  "Sammenlign med regjeringens krav om effektivisering (ABE-reformen) i sektoren."
+ ],
+ "etterprov": "CSV-en har kostnad, studiepoeng og publiseringspoeng for hver institusjon. Hent de samme tallene fra DBH (tabell 902, 900 og 373) for institusjonskoden, og del kostnaden på studiepoengene og publiseringspoengene.",
+ "skript": "analyse/universiteter.py",
+ "hentet": "2026-12-02",
+ "aar": 2025,
+ "modell": {
+  "kr_per_60_studiepoeng": 145017,
+  "kr_per_publiseringspoeng": 526376
+ },
+ "regel": {
+  "grense": 0.15
+ },
+ "csv": "data/innsikt/universiteter.csv",
+ "grunnlag_hentet": "2026-12-01"
+}

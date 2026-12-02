@@ -1,0 +1,181 @@
+{
+ "id": "helseforetak",
+ "tema": "Sykehus",
+ "tittel": "Finnmarkssykehuset bruker 55 % mer per gjennomsnittlige sykehusbehandling enn midten av helseforetakene, og pasientene i Helse Møre og Romsdal venter 34 % lenger",
+ "tall": {
+  "verdi": 62691,
+  "enhet": "kr",
+  "tekst": "62 691 kr per DRG-poeng i landet i 2025"
+ },
+ "ingress": "En gjennomsnittlig sykehusbehandling (ett DRG-poeng) kostet 62 691 kr i 2025. Mellom de 19 helseforetakene vi sammenligner  går kostnaden fra 52 132 kr i Sykehuset i Vestfold til 95 685 kr i Finnmarkssykehuset. 9 foretak skiller seg tydelig ut på kostnad, ventetid eller fristbrudd. Helse Nord-Trøndelag er både dyrere og har lengre ventetid eller flere fristbrudd enn de andre.",
+ "hvorfor_viktig": "Sykehusene er den største enkeltposten i statsbudsjettet. Om et foretak bruker mer per behandling uten at pasientene får raskere hjelp, er det et spørsmål om hvordan pengene brukes.",
+ "metode": "Kostnad per DRG-poeng er SAMDATAs kostnader til pasientbehandling uten pensjon, delt på DRG-poengene for døgn, dag og poliklinikk i 2025, slik Helsedirektoratet regner produktivitet. Ventetid er gjennomsnittlig ventetid til påbegynt helsehjelp i somatikk i 2025 fra Norsk pasientregister, for pasienter behandlet av foretaket. Fristbrudd er andelen pasienter i somatikk som startet behandling etter fristen, fra Helsedirektoratets kvalitetsindikator for 2024 (siste år publisert). Hvert foretak sammenlignes med midten (medianen) av de 18 andre. Avvik: kostnaden minst 15 % over eller under, ventetiden minst 20 % lengre eller kortere, eller andelen fristbrudd minst 50 % høyere eller lavere. Private ideelle sykehus med avtale er ikke med, fordi de ikke har samme oppgaver.",
+ "tabell": [
+  {
+   "Helseforetak": "Finnmarkssykehuset",
+   "Kr per DRG-poeng 2025": "95 685",
+   "Ventetid 2025 (dager)": "58,2",
+   "Fristbrudd 2024": "7,7 %"
+  },
+  {
+   "Helseforetak": "Universitetssykehuset i Nord-Norge",
+   "Kr per DRG-poeng 2025": "74 113",
+   "Ventetid 2025 (dager)": "74,0",
+   "Fristbrudd 2024": "11,1 %"
+  },
+  {
+   "Helseforetak": "Helgelandssykehuset",
+   "Kr per DRG-poeng 2025": "74 015",
+   "Ventetid 2025 (dager)": "72,3",
+   "Fristbrudd 2024": "12,4 %"
+  },
+  {
+   "Helseforetak": "Helse Nord-Trøndelag",
+   "Kr per DRG-poeng 2025": "72 606",
+   "Ventetid 2025 (dager)": "77,8",
+   "Fristbrudd 2024": "7,7 %"
+  },
+  {
+   "Helseforetak": "Nordlandssykehuset",
+   "Kr per DRG-poeng 2025": "69 891",
+   "Ventetid 2025 (dager)": "64,8",
+   "Fristbrudd 2024": "10,5 %"
+  },
+  {
+   "Helseforetak": "Helse Møre og Romsdal",
+   "Kr per DRG-poeng 2025": "68 463",
+   "Ventetid 2025 (dager)": "86,7",
+   "Fristbrudd 2024": "20,4 %"
+  },
+  {
+   "Helseforetak": "Helse Førde",
+   "Kr per DRG-poeng 2025": "67 299",
+   "Ventetid 2025 (dager)": "67,5",
+   "Fristbrudd 2024": "9,6 %"
+  },
+  {
+   "Helseforetak": "St. Olavs hospital",
+   "Kr per DRG-poeng 2025": "66 531",
+   "Ventetid 2025 (dager)": "56,8",
+   "Fristbrudd 2024": "9,1 %"
+  },
+  {
+   "Helseforetak": "Oslo universitetssykehus",
+   "Kr per DRG-poeng 2025": "65 100",
+   "Ventetid 2025 (dager)": "61,6",
+   "Fristbrudd 2024": "3,6 %"
+  },
+  {
+   "Helseforetak": "Akershus universitetssykehus",
+   "Kr per DRG-poeng 2025": "62 429",
+   "Ventetid 2025 (dager)": "62,5",
+   "Fristbrudd 2024": "15,6 %"
+  },
+  {
+   "Helseforetak": "Sørlandet sykehus",
+   "Kr per DRG-poeng 2025": "60 731",
+   "Ventetid 2025 (dager)": "74,8",
+   "Fristbrudd 2024": "10,4 %"
+  },
+  {
+   "Helseforetak": "Helse Stavanger",
+   "Kr per DRG-poeng 2025": "60 264",
+   "Ventetid 2025 (dager)": "64,4",
+   "Fristbrudd 2024": "9,8 %"
+  },
+  {
+   "Helseforetak": "Helse Bergen",
+   "Kr per DRG-poeng 2025": "59 165",
+   "Ventetid 2025 (dager)": "65,0",
+   "Fristbrudd 2024": "7,2 %"
+  },
+  {
+   "Helseforetak": "Helse Fonna",
+   "Kr per DRG-poeng 2025": "58 960",
+   "Ventetid 2025 (dager)": "62,9",
+   "Fristbrudd 2024": "11,6 %"
+  },
+  {
+   "Helseforetak": "Vestre Viken",
+   "Kr per DRG-poeng 2025": "58 568",
+   "Ventetid 2025 (dager)": "66,0",
+   "Fristbrudd 2024": "9,4 %"
+  },
+  {
+   "Helseforetak": "Sykehuset Innlandet",
+   "Kr per DRG-poeng 2025": "57 440",
+   "Ventetid 2025 (dager)": "69,1",
+   "Fristbrudd 2024": "9,0 %"
+  },
+  {
+   "Helseforetak": "Sykehuset Østfold",
+   "Kr per DRG-poeng 2025": "56 838",
+   "Ventetid 2025 (dager)": "63,3",
+   "Fristbrudd 2024": "21,3 %"
+  },
+  {
+   "Helseforetak": "Sykehuset Telemark",
+   "Kr per DRG-poeng 2025": "54 952",
+   "Ventetid 2025 (dager)": "64,5",
+   "Fristbrudd 2024": "7,6 %"
+  },
+  {
+   "Helseforetak": "Sykehuset i Vestfold",
+   "Kr per DRG-poeng 2025": "52 132",
+   "Ventetid 2025 (dager)": "60,9",
+   "Fristbrudd 2024": "11,0 %"
+  }
+ ],
+ "tabell_tittel": "Alle helseforetakene, dyreste først",
+ "kilder": [
+  {
+   "tittel": "SAMDATA spesialisthelsetjenesten: Produktivitet i somatisk spesialisthelsetjeneste (Helsedirektoratet), grunnlagstall 2025",
+   "url": "https://www.helsedirektoratet.no/statistikk/samdata-spesialisthelsetjenesten/produktivitet-i-somatisk-spesialisthelsetjeneste",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "Norsk pasientregister (FHI): Ventetider, henvisninger og fristbrudd, årsfil 2025",
+   "url": "https://www.fhi.no/he/npr/statistikk-npr/nedlasting-av-data/",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "Nasjonal kvalitetsindikator: Fristbrudd for pasienter som har påbegynt helsehjelp i somatisk helsetjeneste (Helsedirektoratet), 2024",
+   "url": "https://www.helsedirektoratet.no/statistikk/kvalitetsindikatorer/sykehusopphold/fristbrudd-for-pasienter-som-har-startet-helsehjelp-i-somatisk-helsetjeneste",
+   "lisens": "NLOD"
+  }
+ ],
+ "forbehold": [
+  "DRG-poeng fanger opp hvor tung behandlingen er, men ikke alt. Foretak med lange avstander, mange små sykehus eller mange akutte pasienter har høyere kostnad uten at de driver dårligere. Helsedirektoratet justerer ikke for dette i tallet vi bruker.",
+  "Universitetssykehusene har de tyngste pasientene og mer forskning og utdanning. Forskning er trukket fra kostnadene, men ikke alt ekstraarbeid med utdanning og beredskap.",
+  "Tallene er ikke fra samme år: kostnad og ventetid er fra 2025 og 2025, fristbrudd fra 2024, som er det siste året Helsedirektoratet har publisert for hvert foretak.",
+  "Ventetiden gjelder pasienter som fikk behandling hos foretaket, ikke pasienter som bor der. Pasienter som venter lenge kan velge et annet sykehus.",
+  "SAMDATA og fristbruddene er lest av fra Helsedirektoratets offentlige rapporter, som ikke har nedlastbare filer. Tallene vi brukte ligger i CSV-en.",
+  "Sunnaas sykehus er et spesialsykehus for rehabilitering. Det er med i tabellen, men ikke i sammenligningen."
+ ],
+ "legitime_forklaringer": [
+  "Spredt bosetting gir mange små sykehus og vaktlag, og det koster mer per pasient (særlig i Nord-Norge).",
+  "Helse Midt-Norge tok i bruk ny pasientjournal (Helseplattformen) i 2022–2023, og det påvirket ventetider og fristbrudd i Helse Møre og Romsdal og St. Olavs hospital.",
+  "Foretak som bygger nytt sykehus eller har høye kapitalkostnader får høyere kostnad per behandling i noen år.",
+  "Høy kostnad kan gi kortere ventetid. Vi viser alle tre tallene sammen, så man ser om pengene gir raskere hjelp."
+ ],
+ "vinkler_for_presse": [
+  "Finnmarkssykehuset: hva forklarer kostnadsnivået, og hva er planen?",
+  "Helse Møre og Romsdal: hvorfor venter pasientene lenger enn i andre foretak?",
+  "Hvilke foretak har både lav kostnad og kort ventetid, og hva gjør de annerledes?"
+ ],
+ "etterprov": "CSV-en har alle tre tallene for hvert foretak. Kostnad per DRG-poeng: åpne SAMDATA-rapporten om produktivitet, fanen Grunnlagstall, og del «Kostnader til pasientbehandling ekskl. pensjon» på «DRG-poeng, totalt». Ventetid: årsfilen fra NPR, arket «Ventetider_År HF», fagområde Somatikk. Fristbrudd: kvalitetsindikatoren, fanen Tabell.",
+ "skript": "analyse/helseforetak.py",
+ "hentet": "2026-12-02",
+ "aar": {
+  "kostnad": 2025,
+  "ventetid": 2025,
+  "fristbrudd": 2024
+ },
+ "regel": {
+  "kostnad": 0.15,
+  "ventetid": 0.2,
+  "fristbrudd": 0.5
+ },
+ "csv": "data/innsikt/helseforetak.csv",
+ "grunnlag_hentet": "2026-12-01"
+}

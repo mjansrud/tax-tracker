@@ -167,3 +167,46 @@ Kontroll mot SSBs egne nøkkeltall, sju kommuner trukket med frø 20261202 (Hads
 Regelen ble strammet inn etter første kjøring. Med 25 % og 200 kr i ett år hadde 324 av 357 kommuner et avvik, så ordet
 mistet mening. Med 30 %, 1 000 kr per innbygger, blant de ti prosent mest ytterliggående i gruppen og samme retning to år
 på rad har 195 kommuner minst ett avvik, og de fleste har ett eller to.
+
+## Nye typer: sykehus og universiteter (2. desember 2026)
+
+**Sykehus** (`/effektivitet/helseforetak`) sammenligner de 19 helseforetakene som driver vanlige sykehus (Sunnaas er med i
+tabellen, men ikke i sammenligningen) på tre mål, hvert mot midten av de 18 andre:
+
+| Mål | Kilde | År | Grense |
+|---|---|---|---|
+| Kostnad per DRG-poeng | SAMDATA, «Produktivitet i somatisk spesialisthelsetjeneste», fanen Grunnlagstall | 2025 | 15 % |
+| Ventetid til påbegynt helsehjelp, somatikk | Norsk pasientregister (FHI), årsfilen for nedlasting | 2025 | 20 % |
+| Andel fristbrudd, somatikk | Helsedirektoratets kvalitetsindikator, fanen Tabell | 2024 | 50 % |
+
+Fristbrudd per helseforetak finnes ikke i NPR-filene (der er fristbrudd bare per region), så vi bruker kvalitetsindikatoren,
+som har 2024 som siste år. SAMDATA og kvalitetsindikatoren finnes bare som Power BI-rapporter. Tallene er lest av fra
+tabellvisningen slik en leser ser den, og lagret uendret i `data/innsikt/grunnlag/samdata-produktivitet-hf.csv` og
+`hdir-fristbrudd-hf.csv`. Kostnaden for hele landet (62 691 kr per DRG-poeng) er den samme som Helsedirektoratet oppgir.
+
+**Universiteter** (`/effektivitet/universiteter`) bruker DBH (tabell 902, 900 og 373) for de statlige institusjonene. Kostnad per
+studiepoeng alene straffer dem som forsker mye, og kostnad per publiseringspoeng straffer dem som underviser mye. Regelen ser
+derfor på begge samtidig: driftskostnad = a × studiepoeng + b × publiseringspoeng, tilpasset på alle institusjonene hvert år
+(2025: 145 017 kr per 60 studiepoeng og 526 376 kr per publiseringspoeng). En institusjon er med når den ligger minst 15 % over
+eller under både i 2024 og 2025. Modellen skiller ikke mellom fag, og det står først i forbeholdene: UiT og NMBU, som ligger
+øverst, har medisin og veterinærfag.
+
+### Stikkprøve: ti tilfeldige rader i de nye listene
+
+Trukket med frø 20261202 blant de 15 radene: Sykehuset Østfold, UiT, Finnmarkssykehuset, Helse Møre og Romsdal, Høgskolen i
+Molde, Sykehuset i Vestfold, Ahus, Norges idrettshøgskole, Universitetet i Innlandet og NMBU.
+
+- **Kostnad per DRG-poeng** (5 helseforetak): SAMDATA-rapporten ble åpnet på nytt og tabellen lest av en gang til. Alle fem
+  stemmer med listen på kronen (Østfold 56 838, Finnmark 95 685, Møre og Romsdal 68 463, Vestfold 52 132, Ahus 62 429).
+- **Fristbrudd** (5 helseforetak): ny avlesning av kvalitetsindikatoren gir samme andel og antall for alle fem.
+- **Ventetid** (5 helseforetak): kontrollert mot en annen fil fra NPR, tertialfilen for 2. tertial 2026, der vi veide de tre
+  tertialene i 2025 med antall som startet behandling. Gir samme snitt som årsfilen for alle fem (for eksempel Møre og Romsdal
+  86,7 dager, med 98, 78 og 81 dager i de tre tertialene).
+- **DBH** (5 institusjoner, begge år): ny spørring direkte mot DBH-API-et, filtrert på institusjonskode, gir de samme
+  driftskostnadene, studiepoengene og publiseringspoengene. Statstilskuddet i tabell 902 er innenfor 3 % av bevilgningen fra
+  Kunnskapsdepartementet i saldobalansen (tabell 700) som pengestrømmen bruker, så tallene henger sammen med resten av siden.
+- **Kroner per studiepoeng og publiseringspoeng** og forventet kostnad er regnet på nytt fra grunnlaget i testene
+  (`scripts/avvik.test.ts`), og testene sjekker at hvert avvik følger regelen.
+
+Ingen feil funnet. Én ting å vite: Høgskolen i Innlandet ble Universitetet i Innlandet i 2025 og fikk ny kode i DBH (0264 til 1177).
+Analysen slår de to sammen, ellers ville institusjonen falt ut av regelen som krever to år.

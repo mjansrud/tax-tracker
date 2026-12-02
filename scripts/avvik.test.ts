@@ -78,3 +78,34 @@ test('kommuner: hvert avvik følger regelen begge år, og tittelen teller kommun
   const iJson = Object.values(f.kommuner as Record<string, { r: (unknown[] | null)[] }>).reduce((s, k) => s + k.r.filter((x) => x?.[3]).length, 0);
   assert.equal(iJson, rader.filter((x) => x.avvik).length);
 });
+
+test('helseforetak: kostnad per DRG-poeng regnes fra grunnlaget, og hvert avvik følger regelen', () => {
+  const f = json('helseforetak'), rader = csv('helseforetak'), g = f.regel, { kostnad: ak, ventetid: av, fristbrudd: af } = f.aar;
+  const grunn = readFileSync(join(DIR, 'grunnlag/samdata-produktivitet-hf.csv'), 'utf8').trim().split('\n').slice(1).map((l) => l.split(';'));
+  assert.equal(rader.length, 20);
+  for (const r of rader) {
+    const s = grunn.find((x) => x[2] === r.helseforetak)!;
+    assert.ok(Math.abs(Number(s[3]) * 1000 / Number(s[5]) - Number(r[`kostnad_per_drg_poeng_${ak}_kr`])) <= 1, r.helseforetak);
+    const sjekk = (felt: string, v: number, m: number, grense: number) => {
+      if (!r[felt]) return assert.ok(r.med_i_sammenligningen !== 'True' || (v < m * (1 + grense) && v > m * (1 - grense)), `${r.helseforetak} ${felt}`);
+      assert.ok(r[felt] === 'høyere' ? v >= m * (1 + grense) * 0.999 : v <= m * (1 - grense) * 1.001, `${r.helseforetak} ${felt}`);
+    };
+    sjekk('avvik_kostnad', Number(r[`kostnad_per_drg_poeng_${ak}_kr`]), Number(r.median_andre_kostnad_kr), g.kostnad);
+    sjekk('avvik_ventetid', Number(r[`ventetid_somatikk_${av}_dager`]), Number(r.median_andre_ventetid_dager), g.ventetid);
+    sjekk('avvik_fristbrudd', Number(r[`andel_fristbrudd_${af}_pst`]), Number(r.median_andre_fristbrudd_pst), g.fristbrudd);
+  }
+  assert.equal(rader.find((r) => r.helseforetak.startsWith('Sunnaas'))!.med_i_sammenligningen, 'False');
+});
+
+test('universiteter: avvik bare når forskjellen fra forventet er over grensen i samme retning begge år', () => {
+  const f = json('universiteter'), rader = csv('universiteter'), a1 = f.aar, gr = f.regel.grense * 100;
+  for (const r of rader) {
+    const d1 = Number(r[`forskjell_fra_forventet_${a1}_pst`]), d0 = Number(r[`forskjell_fra_forventet_${a1 - 1}_pst`]);
+    const skal = r.med_i_sammenligningen === 'True' && r[`forskjell_fra_forventet_${a1 - 1}_pst`] !== '' && Math.abs(d1) >= gr && Math.abs(d0) >= gr && d1 > 0 === d0 > 0;
+    assert.equal(Boolean(r.avvik), skal, r.institusjon);
+    if (r.med_i_sammenligningen === 'True') {
+      const forventet = f.modell.kr_per_60_studiepoeng * Number(r[`studiepoeng_60_${a1}`]) + f.modell.kr_per_publiseringspoeng * Number(r[`publiseringspoeng_${a1}`]);
+      assert.ok(Math.abs(forventet / Number(r[`forventet_kostnad_${a1}_kr`]) - 1) < 0.001, r.institusjon);
+    }
+  }
+});
