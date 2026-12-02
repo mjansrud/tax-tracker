@@ -35,6 +35,8 @@ Stabile adresser på nettsiden: `data/innsikt/index.json`, `data/innsikt/<id>.js
 - [Universitetet i Tromsø - Norges arktiske universitet og Norges miljø- og biovitenskapelige universitet koster minst 36 % mer enn studiepoengene og forskningen deres tilsier, før det er tatt hensyn til fagene](#universiteter)
 - [Oppklarte saker tok 128 dager i Agder politidistrikt, mot 94 i midten av distriktene. Finnmark bruker mest per anmeldt lovbrudd, men oppklarer også mest](#politidistrikter)
 - [2 tingretter bruker minst 30 % lengre tid enn de andre på samme type saker, to år på rad. I Hordaland tok straffesaker med meddommere 5,3 måneder, mot 2,8 i midten](#tingretter)
+- [Kommuner som bruker mer på skolen, løfter ikke elevene mer. I 5 kommuner som bruker minst 10 % mer enn like kommuner, får elevene lavere karakterer enn bakgrunnen tilsier, to perioder på rad](#grunnskole)
+- [28 kommuner betaler minst 25 % mer per sykehjemsplass enn like kommuner. I 5 av dem får beboerne likevel ikke mer tid med lege eller fysioterapeut](#sykehjem)
 
 <a id="flere-signaler"></a>
 ### Forsvarsmateriell når terskelen i alle fire indikatorene: konsulentvekst, ett tilbud, lønnsvekst og direkte kjøp
@@ -1083,3 +1085,123 @@ Domstoladministrasjonen publiserer hvor lang tid sakene tar i hver av de 23 ting
 - [Domstoladministrasjonen: Tingrettene 2020–2024, saksavvikling og saksbehandlingstid per tingrett](https://www.domstol.no/contentassets/b6c751a96c724cfdad1d2b6c671eff7f/tingrettene-2020-2024.pdf)
 
 Data: [`data/innsikt/tingretter.csv`](../data/innsikt/tingretter.csv) · Skript: [`analyse/domstoler.py`](../analyse/domstoler.py) · Grunnlag hentet 2026-12-01
+
+<a id="grunnskole"></a>
+### Kommuner som bruker mer på skolen, løfter ikke elevene mer. I 5 kommuner som bruker minst 10 % mer enn like kommuner, får elevene lavere karakterer enn bakgrunnen tilsier, to perioder på rad
+
+**6 kommuner skiller seg ut på kostnad og skolebidrag**
+
+Vi har sammenlignet hva 320 kommuner bruker på grunnskolen per innbygger 6–15 år med Udirs skolebidrag for ungdomstrinnet, som viser om elevene får bedre eller dårligere karakterer enn foreldrenes utdanning og andre bakgrunnsforhold tilsier. Det er nesten ingen sammenheng mellom de to (korrelasjon −0,05, der 0 er ingen sammenheng). Av de 69 kommunene som brukte minst 10 % mer enn like kommuner i 2025, hadde 8 et skolebidrag klart over null og 17 klart under null. Kvinnherad brukte 20 % mer enn like kommuner, og elevene fikk 1,1 karakterpoeng mindre enn forventet.
+
+*Hvorfor det betyr noe:* Grunnskolen er kommunenes største tjenesteområde etter helse og omsorg. Skolebidraget er det beste offentlige målet på hva skolen tilfører, fordi det tar hensyn til elevenes bakgrunn.
+
+**Dyrere enn like kommuner, og lavere skolebidrag enn forventet**
+
+| Kommune | Kr per innbygger 6–15 år, 2025 | Like kommuner | Forskjell | Skolebidrag 2024+2025 |
+|---|---|---|---|---|
+| Kvinnherad | 210 000 kr | 174 000 kr | 20 % | −1,1 |
+| Hjelmeland | 259 000 kr | 219 000 kr | 18 % | −2,5 |
+| Bø | 229 000 kr | 199 000 kr | 15 % | −4,3 |
+| Voss | 185 000 kr | 162 000 kr | 15 % | −2,0 |
+| Tvedestrand | 200 000 kr | 175 000 kr | 14 % | −2,4 |
+
+**Billigere enn like kommuner, og høyere skolebidrag**
+
+| Kommune | Kr per innbygger 6–15 år, 2025 | Like kommuner | Forskjell | Skolebidrag 2024+2025 |
+|---|---|---|---|---|
+| Sula | 146 000 kr | 175 000 kr | −17 % | +2,1 |
+
+**Metode.** Netto driftsutgifter til grunnskolesektoren (funksjon 202, 215, 222 og 223) per innbygger 6–15 år fra KOSTRA, 2024 og 2025. Hver kommune sammenlignes med midten (medianen) av de andre kommunene i samme KOSTRA-gruppe (Oslo med gruppe 12). Skolebidraget for ungdomstrinnet er fra Udir, offentlige skoler, periodene 2023+2024 og 2024+2025. Udir regner ut forventede karakterpoeng ut fra foreldrenes utdanning og inntekt, innvandringsbakgrunn og om eleven bor med begge foreldrene, og skolebidraget er faktiske minus forventede poeng. Et skolebidrag er klart under (over) null når Udirs øvre (nedre) grense er under (over) null. Avvik: minst 10 % mer enn like kommuner begge årene og skolebidrag klart under null begge periodene, eller minst 10 % mindre og klart over null.
+
+**Forbehold.**
+
+- Kostnaden gjelder hele grunnskolen (1.–10. trinn), skoleskyss og skolelokaler, mens skolebidraget bare gjelder ungdomstrinnet.
+- Kostnaden er per innbygger 6–15 år, ikke per elev. Kommuner med mange elever i private skoler får lavere kostnad per innbygger, men skolebidraget her gjelder bare offentlige skoler.
+- Små kommuner har få elever, så skolebidraget svinger mye fra år til år. Derfor må det være klart under (over) null i to perioder på rad. Udir publiserer ikke tall for kommuner med færre enn 20 elever.
+- Spredt bosetting gir mange små skoler, og det koster mer per elev uten at driften er dårligere. KOSTRA-gruppen tar hensyn til størrelse og økonomi, ikke til avstander.
+- Skolebidraget måler karakterer. Det sier ikke noe om trivsel, læringsmiljø eller hvor godt skolen tar vare på elever med store behov.
+
+**Mulige legitime forklaringer.**
+
+- Mange elever med spesialundervisning eller forsterket norskopplæring gir høyere kostnad. Andelene står i KOSTRA (tabell 12255).
+- Små skoler med få elever per lærer er dyrere, og kan være et bevisst valg for å ha skole nær der folk bor.
+- Et lavt skolebidrag ett år kan komme av et lite og spesielt kull.
+
+**Tips til journalister.**
+
+- Kvinnherad: hva går pengene til, og hvorfor gir det ikke bedre resultater?
+- Hva gjør kommunene som bruker lite og likevel løfter elevene mer enn forventet?
+- Sammenlign skolebidraget på barnetrinnet (nasjonale prøver) med ungdomstrinnet i samme kommune.
+
+**Slik etterprøver du.** Kostnad: SSB tabell 12255, «Netto driftsutgifter til grunnskolesektor per innbygger 6-15 år». Skolebidrag: Udirs statistikkportal, rapporten «Skolebidrag ungdomstrinnet», enhetsnivå kommune, eierform offentlig, periodene 2023+2024 og 2024+2025.
+
+**Kilder.**
+
+- [SSB tabell 12255: Utvalgte nøkkeltall for grunnskole (KOSTRA)](https://www.ssb.no/statbank/table/12255)
+- [Udir: Skolebidrag ungdomstrinnet, per kommune, offentlige skoler](https://www.udir.no/tall-og-forskning/statistikk/statistikk-grunnskole/skolebidrag-ungdomstrinnet/)
+- [SSB KLASS 112: KOSTRA-kommunegruppering](https://www.ssb.no/klass/klassifikasjoner/112)
+
+Data: [`data/innsikt/grunnskole.csv`](../data/innsikt/grunnskole.csv) · Skript: [`analyse/skoler.py`](../analyse/skoler.py) · Grunnlag hentet 2026-12-01
+
+<a id="sykehjem"></a>
+### 28 kommuner betaler minst 25 % mer per sykehjemsplass enn like kommuner. I 5 av dem får beboerne likevel ikke mer tid med lege eller fysioterapeut
+
+**10 kommuner skiller seg ut på kostnad og helsehjelp i sykehjem**
+
+En sykehjemsplass kostet 1 735 000 kr i midten av kommunene i 2025. Vi har sammenlignet hver kommune med like kommuner i samme KOSTRA-gruppe, og sett kostnaden opp mot hvor mange timer med lege og fysioterapeut beboerne får hver uke. 28 kommuner betalte minst 25 % mer per plass både i 2024 og 2025. I 5 av dem fikk beboerne like mye eller mindre tid med både lege og fysioterapeut som i like kommuner. Rindal betalte 2 346 000 kr per plass, 36 % mer enn like kommuner.
+
+*Hvorfor det betyr noe:* Sykehjem er en av de største utgiftene i kommunene, og behovet vokser når befolkningen blir eldre. Hvis en dyr plass ikke gir mer helsehjelp, er det verdt å spørre hva pengene går til.
+
+**Dyrere per plass, uten mer tid med lege og fysioterapeut**
+
+| Kommune | Kr per plass, 2025 | Like kommuner | Forskjell | Legetimer per beboer/uke (like) | Fysioterapitimer (like) |
+|---|---|---|---|---|---|
+| Rindal | 2 346 000 kr | 1 730 000 kr | 36 % | 0,39 (0,51) | 0,19 (0,40) |
+| Brønnøy | 2 241 000 kr | 1 677 000 kr | 34 % | 0,52 (0,55) | 0,17 (0,38) |
+| Sunndal | 2 088 000 kr | 1 618 000 kr | 29 % | 0,46 (0,49) | 0,25 (0,41) |
+| Gamvik | 2 329 000 kr | 1 807 000 kr | 29 % | 0,31 (0,54) | 0,00 (0,37) |
+| Loppa | 2 259 000 kr | 1 807 000 kr | 25 % | 0,47 (0,54) | 0,23 (0,37) |
+
+**Billigere per plass, og mye mindre tid med lege og fysioterapeut**
+
+| Kommune | Kr per plass, 2025 | Like kommuner | Forskjell | Legetimer per beboer/uke (like) | Fysioterapitimer (like) |
+|---|---|---|---|---|---|
+| Dielddanuorri - Tjeldsund | 1 315 000 kr | 1 780 000 kr | −26 % | 0,23 (0,49) | 0,17 (0,42) |
+| Evenes - Evenássi | 1 165 000 kr | 1 674 000 kr | −30 % | 0,25 (0,59) | 0,24 (0,48) |
+| Røros - Rosse | 1 076 000 kr | 1 706 000 kr | −37 % | 0,32 (0,55) | 0,08 (0,38) |
+| Sirdal | 1 218 000 kr | 1 998 000 kr | −39 % | 0,16 (0,75) | 0,16 (0,55) |
+| Steinkjer - Stïentje | 1 268 000 kr | 1 784 000 kr | −29 % | 0,35 (0,77) | 0,21 (0,35) |
+
+**Metode.** Korrigerte brutto driftsutgifter per kommunal institusjonsplass fra KOSTRA (SSB tabell 12293), 2024 og 2025. Hver kommune sammenlignes med midten (medianen) av de andre kommunene i samme KOSTRA-gruppe (Oslo med gruppe 12). Kvalitetsmålene er legetimer og fysioterapitimer per uke per beboer i sykehjem, andelen langtidsbeboere vurdert av lege siste år (tabell 12293) og andelen brukertilpassede enerom med eget bad (tabell 12209), alle for 2025. Avvik: plassen koster minst 25 % mer enn i like kommuner begge årene, og både lege- og fysioterapitimene per beboer er på eller under midten av like kommuner. Eller: minst 25 % billigere begge årene, og minst 30 % færre timer med både lege og fysioterapeut.
+
+**Forbehold.**
+
+- Små kommuner har få plasser, og da gir faste kostnader (nattevakt, ledelse, lokaler) høy kostnad per plass. KOSTRA-gruppen tar hensyn til størrelse og økonomi, men ikke til hvor mange plasser kommunen har.
+- Kostnaden gjelder alle kommunale institusjonsplasser, også korttids-, rehabiliterings- og avlastningsplasser, som krever mer bemanning enn langtidsplasser. En kommune med mange slike plasser får høyere kostnad per plass.
+- Lege- og fysioterapitimer er de eneste målene på helsehjelp per beboer som finnes for alle kommuner. De sier ikke noe om pleie, mat, aktiviteter eller hvordan beboerne har det. Helsedirektoratet bruker de samme tallene i sine kvalitetsindikatorer.
+- Noen små kommuner har rapportert 0 timer med fysioterapeut. Det kan bety at timene ikke er registrert, ikke at beboerne ikke får fysioterapi.
+- Andelen enerom med eget bad er nesten 100 % i de fleste kommuner, så den skiller lite. Den står i CSV-en, men er ikke med i regelen.
+- Private plasser som kommunen kjøper, er ikke med i kostnaden per kommunal plass.
+
+**Mulige legitime forklaringer.**
+
+- Mange korttids- og rehabiliteringsplasser gir høyere kostnad, men kan spare sykehusplasser og gjøre at folk kan bo hjemme lenger.
+- Små sykehjem i spredtbygde kommuner gir høy kostnad per plass, men lar de eldre bo nær familien.
+- Høyt lønnsnivå eller vansker med å rekruttere kan gi dyre vikarer uten at beboerne får mer tid med lege.
+
+**Tips til journalister.**
+
+- Rindal: hva gjør plassene så dyre, og hva får beboerne for pengene?
+- Hvor mange av plassene er korttids- og rehabiliteringsplasser, og hvor mye vikarer brukes?
+- Hvordan har kommuner med lav kostnad og mye legetid organisert seg?
+
+**Slik etterprøver du.** SSB tabell 12293: «Korrigerte brutto driftsutgifter, institusjon, pr. kommunal plass», «Legetimer per uke per beboer i sykehjem» og «Fysioterapitimer pr. uke pr. beboer i sykehjem». Like kommuner er de i samme KOSTRA-gruppe (kolonnen kostragruppe).
+
+**Kilder.**
+
+- [SSB tabell 12293: Omsorgstjenester, supplerende nøkkeltall (KOSTRA)](https://www.ssb.no/statbank/table/12293)
+- [SSB tabell 12209: Utvalgte nøkkeltall for helse og omsorg (KOSTRA)](https://www.ssb.no/statbank/table/12209)
+- [Helsedirektoratet: Nasjonale kvalitetsindikatorer, legetimer og fysioterapitimer i sykehjem](https://www.helsedirektoratet.no/statistikk/kvalitetsindikatorer)
+- [SSB KLASS 112: KOSTRA-kommunegruppering](https://www.ssb.no/klass/klassifikasjoner/112)
+
+Data: [`data/innsikt/sykehjem.csv`](../data/innsikt/sykehjem.csv) · Skript: [`analyse/sykehjem.py`](../analyse/sykehjem.py) · Grunnlag hentet 2026-12-01

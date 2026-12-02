@@ -38,6 +38,8 @@ Adressefeltet viser lesbare stier (`src/url.ts`). Internt brukes fortsatt de kor
 | `/effektivitet/universiteter` | Statlige universiteter og høyskoler: faktisk driftskostnad mot det studiepoeng og publiseringspoeng tilsier (DBH). Data fra `analyse/universiteter.py` |
 | `/effektivitet/politi` | De tolv politidistriktene mot midten av de andre på kostnad per anmeldt lovbrudd, oppklaringsprosent og saksbehandlingstid. Data fra `analyse/politi.py` |
 | `/effektivitet/tingretter` | De 23 tingrettene mot midten av de andre på saksbehandlingstid, to år på rad. Data fra `analyse/domstoler.py` |
+| `/effektivitet/skoler` | Kommuner som bruker minst 10 % mer (mindre) på grunnskolen enn like kommuner og har et skolebidrag klart under (over) null, to år på rad. Data fra `analyse/skoler.py` |
+| `/effektivitet/sykehjem` | Kommuner der en sykehjemsplass koster minst 25 % mer enn i like kommuner uten mer lege- og fysioterapitid, eller mye mindre med mye mindre tid. Data fra `analyse/sykehjem.py` |
 | `/effektivitet/kommune` og `/effektivitet/kommune/<navn>` | Avvik i din kommune: kommunen mot de andre kommunene i samme KOSTRA-gruppe, per tjenesteområde, med metode og CSV. Data fra `analyse/kommuner.py` (`data/innsikt/kommuner-kostra.json`) |
 | `/tabeller#lederlonn` | Tabeller, data og metode, rullet til en seksjon |
 | `/tabeller#forslag` | Regjeringens forslag til neste års budsjett og partienes alternativer per rammeområde (`src/forslag.ts`) |

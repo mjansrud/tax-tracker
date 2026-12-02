@@ -113,7 +113,7 @@ const UNDER_ID: Record<string, string> = { 'margin-offentlig': 'hoy-margin', 'un
 const UNDER_CHIP: Record<string, string> = { 'margin-offentlig': 'Høy margin', 'underskudd-offentlig': 'Underskudd flere år', 'lonn-hoy': 'Høy lønn per ansatt', status: 'Konkurs eller avvikling', konkurranse: 'Lite konkurranse' };
 
 // Rekkefølgen er den samme i hovedfunnene og i listen: det tyngste først (Riksrevisjonen), det mest tekniske sist
-const REKKEFOLGE = ['revisjon', 'prosjekter', 'konsulenter', 'lonnsvekst', 'konkurranse', 'direkte', 'leverandorer', 'budsjett', 'bevilget', 'ubrukt', 'helseforetak', 'universiteter', 'politi', 'tingretter', 'mottakere', 'lederlonn', 'flere'];
+const REKKEFOLGE = ['revisjon', 'prosjekter', 'konsulenter', 'lonnsvekst', 'konkurranse', 'direkte', 'leverandorer', 'budsjett', 'bevilget', 'ubrukt', 'helseforetak', 'universiteter', 'politi', 'tingretter', 'skoler', 'sykehjem', 'mottakere', 'lederlonn', 'flere'];
 
 async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
   const { G, byId } = c;
@@ -504,6 +504,53 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
     });
   }
 
+  // Grunnskolen og sykehjemmene: kommunen mot like kommuner i samme KOSTRA-gruppe (analyse/skoler.py og analyse/sykehjem.py)
+  const [skJ, skC, shJ, shC] = await Promise.all([
+    hentJson('data/innsikt/grunnskole.json').catch(() => null), hentTekst('data/innsikt/grunnskole.csv').catch(() => ''),
+    hentJson('data/innsikt/sykehjem.json').catch(() => null), hentTekst('data/innsikt/sykehjem.csv').catch(() => ''),
+  ]);
+  const kommuneNode = (nr: string) => (byId.has(`kommune-${nr}`) ? `#n-kommune-${nr}` : '');
+  const poeng = (x: number) => `${nf(Math.abs(x), 1)} karakterpoeng ${x < 0 ? 'mindre' : 'mer'}`;
+  if (skJ && skC) {
+    const a1 = skJ.aar as number, a0 = a1 - 1, [p0, p1] = skJ.perioder as string[];
+    typer.push({
+      id: 'skoler', chip: 'Skoler', tittel: 'Kommuner der skolen koster mer, men elevene lærer mindre enn forventet',
+      klart: 'Udir regner ut hvilke karakterer elevene på ungdomstrinnet ville fått ut fra foreldrenes utdanning og annen bakgrunn. Forskjellen fra det de faktisk får, kalles skolebidraget. Her er kommunene som bruker mye mer enn like kommuner på grunnskolen og likevel har et skolebidrag klart under null, og de som bruker mye mindre og har et klart positivt skolebidrag.',
+      regel: `Kommunen bruker minst ${nf(skJ.regel.grense * 100, 0)} % mer på grunnskolen per innbygger 6–15 år enn midten av like kommuner (samme KOSTRA-gruppe) både i ${a0} og ${a1}, og skolebidraget er klart under null (hele Udirs usikkerhetsintervall under null) både i ${p0} og ${p1}. Eller motsatt: minst ${nf(skJ.regel.grense * 100, 0)} % mindre og klart over null.`,
+      rang: 'Dyrere og svakere først, deretter hvor mye mer kommunen bruker',
+      rader: csv(skC).filter((r) => r.avvik).map((r) => {
+        const d = tall(r[`forskjell_${a1}_pst`]) / 100, b1 = tall(r[`skolebidrag_${p1}`]), b0 = tall(r[`skolebidrag_${p0}`]);
+        const dyr = r.avvik === 'dyrere og svakere';
+        return {
+          navn: r.kommune, lenke: kommuneNode(r.kommunenr),
+          tekst: `${r.kommune} brukte ${hele(tall(r[`kr_per_innbygger_6_15_${a1}`]))} per innbygger 6–15 år på grunnskolen i ${a1}, mot ${hele(tall(r[`median_like_kommuner_${a1}`]))} i midten av like kommuner (${fortegn(d)}). Elevene på ungdomstrinnet fikk ${poeng(b1)} enn bakgrunnen tilsier i ${p1}, og ${poeng(b0)} i ${p0}.`,
+          tall: fortegn(d), under: dyr ? 'mer enn like kommuner, lavere skolebidrag' : 'mindre enn like kommuner, høyere skolebidrag',
+          sort: (dyr ? 10 : 0) + Math.abs(d), kilde: (skJ.kilder as Kilde[])[1], verdi: Math.round(d * 1000) / 1000,
+        };
+      }).sort((x, y) => y.sort - x.sort),
+      metode: skJ.metode, forbehold: skJ.forbehold, forklaringer: skJ.legitime_forklaringer, kilder: skJ.kilder ?? [], data: csvLenke(skJ),
+    });
+  }
+  if (shJ && shC) {
+    const a1 = shJ.aar as number, a0 = a1 - 1, t2 = (x: string) => (x === '' ? 'ikke oppgitt' : nf(tall(x), 2));
+    typer.push({
+      id: 'sykehjem', chip: 'Sykehjem', tittel: 'Kommuner der en sykehjemsplass koster mye mer, uten mer tid med lege og fysioterapeut',
+      klart: 'Hva en sykehjemsplass koster, sammenlignet med like kommuner, og hvor mange timer med lege og fysioterapeut beboerne får hver uke. Her er kommunene der plassen er mye dyrere uten at beboerne får mer av den helsehjelpen, og de der plassen er mye billigere og beboerne får mye mindre.',
+      regel: `En plass koster minst ${nf(shJ.regel.grense * 100, 0)} % mer enn midten av like kommuner (samme KOSTRA-gruppe) både i ${a0} og ${a1}, og beboerne får like mange eller færre timer med både lege og fysioterapeut som i like kommuner i ${a1}. Eller: minst ${nf(shJ.regel.grense * 100, 0)} % billigere begge årene, og minst ${nf(shJ.regel.lav_kvalitet * 100, 0)} % færre timer med både lege og fysioterapeut.`,
+      rang: 'Dyrere uten mer helsehjelp først, deretter hvor stor forskjellen i kostnad er',
+      rader: csv(shC).filter((r) => r.avvik).map((r) => {
+        const d = tall(r[`forskjell_${a1}_pst`]) / 100, dyr = r.avvik === 'dyrere uten mer helsehjelp';
+        return {
+          navn: r.kommune, lenke: kommuneNode(r.kommunenr),
+          tekst: `En kommunal sykehjemsplass kostet ${hele(tall(r[`kr_per_plass_${a1}`]))} i ${a1}, mot ${hele(tall(r[`median_like_kommuner_${a1}`]))} i midten av like kommuner (${fortegn(d)}; ${a0}: ${fortegn(tall(r[`forskjell_${a0}_pst`]) / 100)}). Beboerne fikk ${t2(r[`legetimer_per_beboer_uke_${a1}`])} legetimer og ${t2(r[`fysioterapitimer_per_beboer_uke_${a1}`])} fysioterapitimer i uka, mot ${t2(r.legetimer_per_beboer_uke_median_like_kommuner)} og ${t2(r.fysioterapitimer_per_beboer_uke_median_like_kommuner)} i like kommuner.`,
+          tall: fortegn(d), under: dyr ? 'dyrere per plass, ikke mer lege og fysio' : 'billigere per plass, mye mindre lege og fysio',
+          sort: (dyr ? 10 : 0) + Math.abs(d), kilde: (shJ.kilder as Kilde[])[0], verdi: Math.round(d * 1000) / 1000,
+        };
+      }).sort((x, y) => y.sort - x.sort),
+      metode: shJ.metode, forbehold: shJ.forbehold, forklaringer: shJ.legitime_forklaringer, kilder: shJ.kilder ?? [], data: csvLenke(shJ),
+    });
+  }
+
   // 5. Riksrevisjonen: årsregnskap med forbehold, og alvorlige funn i undersøkelser
   {
     const alle = csv(rrC);
@@ -639,7 +686,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
   const dag = (d?: string) => (d ? new Date(d).toLocaleDateString('nb-NO', { day: 'numeric', month: 'long', year: 'numeric' }) : '');
   const FUNN: Record<string, string> = { budsjett: 'overslag-samme-retning', ubrukt: 'brukt-mindre-enn-vedtatt', bevilget: 'brukt-mer-enn-bevilget', lonnsvekst: 'staten-vokser',
     konkurranse: 'ett-tilbud', direkte: 'uten-konkurranse', leverandorer: 'eneste-tilbyder', konsulenter: 'konsulenter-staten', revisjon: 'riksrevisjonen-forbehold',
-    helseforetak: 'helseforetak', universiteter: 'universiteter', politi: 'politidistrikter', tingretter: 'tingretter' };
+    helseforetak: 'helseforetak', universiteter: 'universiteter', politi: 'politidistrikter', tingretter: 'tingretter', skoler: 'grunnskole', sykehjem: 'sykehjem' };
   for (const t of typer) {
     const dg = (idx.funn ?? []).find((f: any) => f.id === FUNN[t.id])?.datagrunnlag?.kilder as { kilde: string; periode?: string; fra?: string; til?: string; hentet?: string; publisert?: string }[] | undefined;
     if (dg?.length) t.grunnlag = dg.map((k) => `${k.kilde.charAt(0).toUpperCase()}${k.kilde.slice(1)}${k.periode ? (/^\d/.test(k.periode) ? ` ${k.periode}` : `, ${k.periode}`) : ''}${k.fra ? `, publisert ${dag(k.fra)}–${dag(k.til)}` : ''}${k.hentet ? `, hentet ${dag(k.hentet)}` : ''}`).join('. ') + '.';
@@ -729,6 +776,7 @@ const VERDI: Record<string, [string, (x: number) => number]> = {
   direkte: ['antall', Math.round], leverandorer: ['antall', Math.floor], lederlonn: ['ganger', (x) => Math.round(x * 100) / 100],
   helseforetak: ['andel over (+) eller under (−) midten (0,55 = 55 %)', (x) => x], universiteter: ['andel over (+) eller under (−) forventet (0,37 = 37 %)', (x) => x],
   politi: ['andel over (+) eller under (−) midten (0,27 = 27 %)', (x) => x], tingretter: ['andel over (+) eller under (−) midten (0,93 = 93 %)', (x) => x],
+  skoler: ['andel over (+) eller under (−) midten av like kommuner (0,20 = 20 %)', (x) => x], sykehjem: ['andel over (+) eller under (−) midten av like kommuner (0,36 = 36 %)', (x) => x],
 };
 const typeLenke = (t: Type) => `#/effektivitet/${t.id}`;
 
@@ -948,12 +996,23 @@ function setupKontekst(typer: Type[], etater: Map<string, Etat>) {
     el.hidden = !hit.length;
     if (!hit.length) return;
     const [{ t, r, plass }, ...resten] = hit;
+    // Politidistriktene og tingrettene har ikke egne noder, så alle radene lenker til kapitlet (Politiet, Domstolene).
+    // Da vises alle radene fra den listen, kort, i stedet for bare den første.
+    const samme = hit.filter((x) => x.t === t);
     // «På flere lister» er bare de andre listene lagt sammen, så den nevnes ikke en gang til
-    const andre = t.id === 'flere' ? [] : resten.filter((x) => x.t.id !== 'flere');
+    const andre = t.id === 'flere' ? [] : resten.filter((x) => x.t.id !== 'flere' && x.t !== t);
     el.innerHTML = `<p class="avkh">Står på avvikslisten</p>
-      <p><b>${esc(t.chip)}, nr. ${plass} av ${t.rader.length}:</b> ${esc(r.tekst)} <span class="avkt">${esc(r.tall)}${r.under ? ` ${esc(r.under)}` : ''}</span></p>
+      ${samme.length > 1 ? `<p><b>${esc(t.tittel)} (${samme.length}):</b></p>
+      <ul class="avkl">${samme.map((x) => `<li>${esc(x.r.navn)}: <span class="avkt">${esc(x.r.tall)}${x.r.under ? ` ${esc(x.r.under)}` : ''}</span></li>`).join('')}</ul>`
+      : `<p><b>${esc(t.chip)}, nr. ${plass} av ${t.rader.length}:</b> ${esc(r.tekst)} <span class="avkt">${esc(r.tall)}${r.under ? ` ${esc(r.under)}` : ''}</span></p>`}
       ${andre.length ? `<p>Også på listen: ${andre.map((x) => `<a href="${typeLenke(x.t)}">${esc(x.t.chip.toLowerCase())}</a> (nr. ${x.plass})`).join(', ')}.</p>` : ''}
       <p class="avkn"><a href="${typeLenke(t)}">Tilbake til listen</a>${etater.get(rute()) ? ` · <a href="${etatLenke(etater.get(rute())!)}">Alle avvik samlet</a>` : ''} · ${kildeLenke(r.kilde)} · Et avvik er et spørsmål verdt å stille, ikke en konklusjon.</p>`;
+    // En kommune på skole- eller sykehjemslisten: lenke også til alle tjenesteområdene for kommunen mot like kommuner
+    const km = /^n-kommune-(\d{4})$/.exec(rute());
+    if (km) lastKommuner(fil).then((D) => {
+      const k = D.kommuner[km[1]], p = el!.querySelector('.avkn');
+      if (k && p && rute() === km[0]) p.insertAdjacentHTML('afterbegin', `<a href="${kommuneLenke(k)}">${esc(k.navn)} mot like kommuner</a> · `);
+    }, () => { /* lenken er et tillegg */ });
   };
   addEventListener('hashchange', vis);
   addEventListener('popstate', vis);

@@ -243,3 +243,49 @@ De to listene har til sammen ti rader (sju politidistrikter, tre tingretter), s�
   Hordaland hadde også 13,1 måneder i barnelovsaker i 2024, men bare 9,6 i 2023, så den regnes ikke som avvik der (regelen krever to år).
 
 Ingen feil funnet.
+
+## Nye typer: skoler og sykehjem
+
+**Skoler** (`/effektivitet/skoler`) sammenligner hva kommunen bruker på grunnskolen per innbygger 6–15 år (KOSTRA, SSB tabell
+12255) med midten av de andre kommunene i samme KOSTRA-gruppe, og ser det opp mot Udirs skolebidrag for ungdomstrinnet.
+Skolebidraget er faktiske minus forventede karakterpoeng, der det forventede er regnet ut fra foreldrenes utdanning og andre
+bakgrunnsforhold. Et avvik er en kommune som bruker minst 10 % mer enn like kommuner både i 2024 og 2025 og har et skolebidrag
+klart under null (hele Udirs usikkerhetsintervall under null) i begge periodene 2023+2024 og 2024+2025, eller det motsatte.
+Udir-tallene hentes fra statistikkportalens åpne API (`analyse/hent_kommunetjenester.py`). Udir bruker egne id-er for
+kommunene, så de kobles på navn. Alle 330 kommuner med publisert skolebidrag ble koblet, bortsett fra Svalbard.
+
+**Sykehjem** (`/effektivitet/sykehjem`) sammenligner korrigerte brutto driftsutgifter per kommunal institusjonsplass (SSB tabell
+12293) med midten av like kommuner, og ser det opp mot legetimer og fysioterapitimer per uke per beboer i sykehjem. De to timetallene
+er også Helsedirektoratets nasjonale kvalitetsindikatorer for sykehjem, og bygger på de samme KOSTRA-tallene. Et avvik er en plass
+som koster minst 25 % mer begge årene uten at beboerne får mer tid med verken lege eller fysioterapeut, eller en plass som koster
+minst 25 % mindre der beboerne får minst 30 % mindre av begge. Andelen langtidsbeboere vurdert av lege og andelen enerom med bad
+står i CSV-en, men er ikke med i regelen. Enerom er nesten 100 % overalt og skiller ikke.
+
+Begge listene lenker hver kommune til kommunen i pengestrømmen (`#n-kommune-<nr>`). Der vises raden over strømmen, med lenke til
+listen og til alle tjenesteområdene for kommunen mot like kommuner. Politidistriktene og tingrettene har ikke egne noder, så de
+lenker til Politiet (kap. 440) og Domstolene (kap. 410). Der vises nå alle radene fra listen, ikke bare den første.
+
+### Stikkprøve: ti tilfeldige rader
+
+Fem tilfeldige kommuner fra hver av de to CSV-filene (alle kommuner, ikke bare avvikene), trukket med fast frø (20261202). Tallene
+er hentet på nytt fra SSB som CSV, og skolebidraget på nytt fra Udir for bare perioden 2024+2025.
+
+| Kommune | Liste | I CSV-en | Hentet på nytt | Stemmer |
+|---|---|---|---|---|
+| Gran | Skoler | 176 773 kr, skolebidrag −1,3 (286 elever) | 176 773,0 kr, −1,3 (286) | Ja |
+| Vadsø | Skoler | 191 843 kr, skolebidrag 2,7 (109 elever) | 191 843,0 kr, 2,7 (109) | Ja |
+| Lillestrøm | Skoler | 154 430 kr, skolebidrag 0,3 (2 126 elever) | 154 430,2 kr, 0,3 (2 126) | Ja |
+| Aremark | Skoler | 201 909 kr, skolebidrag 3,3 (27 elever) | 201 909,1 kr, 3,3 (27) | Ja |
+| Fredrikstad | Skoler | 148 526 kr, skolebidrag 0,1 (1 704 elever) | 148 526,3 kr, 0,1 (1 704) | Ja |
+| Sogndal | Sykehjem | 1 720 581 kr, 0,55 legetimer, 0,38 fysio | 1 720 581, 0,55, 0,38 | Ja |
+| Hå | Sykehjem | 1 671 012 kr, 1,01 legetimer, 0,5 fysio | 1 671 012, 1,01, 0,50 | Ja |
+| Sunnfjord | Sykehjem | 1 700 940 kr, 0,74 legetimer, 0,33 fysio | 1 700 940, 0,74, 0,33 | Ja |
+| Hyllestad | Sykehjem | 1 813 636 kr, 0,66 legetimer, 0,85 fysio | 1 813 636, 0,66, 0,85 | Ja |
+| Andøy | Sykehjem | 1 754 634 kr, 0,42 legetimer, 0,4 fysio | 1 754 634, 0,42, 0,40 | Ja |
+
+Henting av bare perioden 2024+2025 fra Udir bekrefter også at kolonnen Udir kaller «2024+2025» er den nyeste perioden. Gran er
+et eksempel på regelen: skolebidraget er klart under null begge periodene, men kommunen brukte 9 % mer enn like kommuner i 2025, under
+grensen på 10 %, så den er ikke på listen. Testene (`scripts/avvik.test.ts`) sjekker i tillegg at hver rad i begge CSV-ene har
+samme kostnad som grunnlaget og at avviksmerket følger regelen.
+
+Ingen feil funnet.
