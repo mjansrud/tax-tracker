@@ -112,3 +112,22 @@ Disse typene ble prøvd på dataene og holdt ikke mål. De kan tas opp igjen hvi
 | Dominerende leverandør i et marked | Med alle tildelinger ser enkelte markeder konsentrerte ut (AVARN Security vant 18 av 35 vaktkunngjøringer), men det skyldes rammeavtaler med mange vinnere. Med bare kunngjøringer med én vinner er det ingen markeder med minst 20 kunngjøringer der én leverandør har mer enn 30 %, bortsett fra ett marked med én oppdragsgiver. |
 | Representasjon og gaver | Summen er liten (120 mill kr i 2025) og føres ulikt. 2021 var et koronaår, så veksten fra 2021 sier lite. |
 | Innleie av vikarer | Statens samlede kjøp gikk ned fra 413 mill kr i 2021 til 299 mill kr i 2025, og økningen hos enkeltvirksomheter er små beløp. |
+
+## Ny stikkprøve: ti tilfeldige rader (2. desember 2026)
+
+Ti nye rader trukket tilfeldig fra alle listene på `/effektivitet` (frø 20261203). Rader som var kontrollert før, ble holdt utenfor. Hver rad er kontrollert mot primærkilden.
+
+| # | Rad | Tall på siden | Primærkilde | Funn |
+|---|---|---|---|---|
+| 1 | Barnepensjon, kap. 2680 post 71 (over budsjett) | +198 mill kr over vedtatt 2021–2025, 1,4–4,4 % per år, økt underveis 184 mill kr | DFØ, utgifter og bevilgningshistorikk desember 2025 (originalfilene), grunnlaget for 2021–2024 | Stemmer. 2025: saldert 1 690 000, regnskap 1 764 712, endringer +80 000 og −10 000 (i 1 000 kr) |
+| 2 | Den tysk-norske skolen i Oslo, kap. 228 post 77 (over budsjett) | +25 mill kr, 0,7–46,5 % per år | Samme | Stemmer. 2024 er året med 46,5 % (saldert 34,6 mill, regnskap 50,7 mill) |
+| 3 | Statens lånekasse, kap. 2410 post 90 (over budsjett) | +4,0 mrd kr, over 4 av 5 år, økt underveis 2,6 mrd kr | Samme | Stemmer. 2025: saldert 44 322 610, endringer −106 684 og +559 363, regnskap 44 911 607 |
+| 4 | Forsvaret (lønnskostnader) | 19,1 mrd kr i 2025 | DFØ rådata desember 2025, artskonto 500–516, orgnr 986105174 | Stemmer: 19 141 299 818 kr |
+| 5 | Egenes Brannteknikk AS (eneste tilbyder) | 8 av 10, 7 oppdragsgivere | TED (grunnlaget og søke-API for 774211-2024 og 143622-2025) | Stemmer. 10 kunngjøringer med selskapet som eneste vinner, 8 med ett tilbud, hos 7 ulike oppdragsgivere (Ålesund brannvesen to ganger) |
+| 6 | SJ Norge AS (mottakere, høy lønn) | 1,2 mill kr per ansatt, 1,4 mrd kr (2026) | Regnskapsregisteret 2025, Enhetsregisteret | Lønn stemmer: 483,1 mill / 417 = 1,16 mill. **Merk:** 1,4 mrd kr er beregnet (post 1352.70 fordelt på togoperatørene), ikke en utbetaling vi har sett. Det står i mottakerprofilen, men ikke i raden |
+| 7 | Alva Industries AS (mottakere, underskudd) | Driftsmargin −132 % | Regnskapsregisteret | Stemmer: −32,9 / 25,0 mill. Underskudd alle tre år |
+| 8 | Skuespiller- og Danseralliansen AS (mottakere, høy margin) | Driftsmargin 19 % | Regnskapsregisteret | Stemmer: 7,2 / 37,7 mill |
+| 9 | Bacon Pictures Oslo AS (mottakere, høy margin) | Driftsmargin 17 %, 185 000 kr (2026) | Regnskapsregisteret, Norsk filminstitutt (støtte 2025) | Margin stemmer: 0,77 / 4,48 mill. **Merk:** raden viser beløpet for 2026, mens regelen «mye offentlige penger» bygger på 5,7 mill kr fra Filminstituttet i 2025 |
+| 10 | Central Jamaat-E Ahl-E Sunnat Norge (mottakere, høy margin) | Driftsmargin 42 %, 9,5 mill kr (2025) | Regnskapsregisteret, tilskudd til tros- og livssynssamfunn (kap. 881 post 70) | Margin stemmer: 5,76 / 13,57 mill. Tilskuddet er ikke kontrollert mot statsforvalterens utbetalingsliste |
+
+Alle ti tallene kan føres tilbake til kilden. To rader i mottakerlisten viser et beløp som er riktig, men som kan misforstås: et beregnet beløp (SJ Norge) og et annet år enn det regelen bygger på (Bacon Pictures).
