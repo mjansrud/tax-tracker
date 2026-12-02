@@ -76,7 +76,8 @@ function history(n: RNode) {
   const navn = n.tidligereNavn ? Object.entries(n.tidligereNavn).map(([y, s]) => `${y}: «${esc(s)}»`).join(', ') : '';
   return `<h3>Utvikling</h3><div class="hist">${years.map((y, i) => `<button class="lnk" data-aar="${y}" title="Følg pengene i ${y}"${Number(y) === AAR ? ' aria-current="true"' : ''}><i style="height:${Math.max(2, (vals[i] / max) * 54)}px"></i><span>${fmtKr(vals[i])}</span><b>${y}</b></button>`).join('')}</div><p class="sub">Klikk på et år for å følge pengene det året.</p>
     ${ch !== null && Math.abs(ch) < 0.005 ? `<p class="sub">Omtrent uendret fra ${G.meta.aar - 1}, i løpende kroner. Prisstigningen er typisk 3–4 % i året, så i faste kroner er det litt mindre.</p>` : ch !== null ? `<p class="sub">${ch >= 0 ? 'Økt' : 'Redusert'} med ${pct(Math.abs(ch))} (${ch >= 0 ? '+' : '−'}${fmtKr(Math.abs(now - prev))}) fra ${G.meta.aar - 1}, i løpende kroner.${storst} Prisstigningen er typisk 3–4 % i året. Omorganiseringer kan gi store hopp.</p>` : ''}
-    ${navn ? `<p class="sub">Tidligere navn: ${navn}</p>` : ''}`;
+    ${navn ? `<p class="sub">Tidligere navn: ${navn}</p>` : ''}
+    ${n.flytting ? `<p class="sub">${esc(n.flytting)}</p>` : ''}`;
 }
 
 function pgBar(id: string) {
@@ -894,7 +895,7 @@ function setupSearch() {
     // En kommune heter bare «Bergen» i strømmen, men folk søker «bergen kommune»: søk og ranger også på «Bergen kommune»
     const alias = (n: RNode) => (n.orgType === 'kommune' || n.orgType === 'fylkeskommune' ? `${n.navn} ${n.orgType}` : null);
     const nodeHits = all.filter((n) => har(`${n.navn} ${n.kort ?? ''} ${n.kap ? 'kap ' + n.kap : ''} ${alias(n) ?? ''}`))
-      .map((n) => ({ id: n.id, navn: alias(n) ?? n.navn, s: nscore(n), v: n.type === 'prosjekt' ? 0 : value(n), sub: `${n.type === 'kapittel' && n.kap ? 'kap. ' + n.kap : n.type === 'mottaker' && n.orgType ? n.orgType[0].toUpperCase() + n.orgType.slice(1) : TYPE[n.type]}${n.type !== 'prosjekt' ? ' · ' + fmtKr(value(n)) : ''}` }))
+      .map((n) => ({ id: n.id, navn: alias(n) ?? n.navn, s: nscore(n), v: n.type === 'prosjekt' ? 0 : value(n), sub: `${n.type === 'kapittel' && n.kap ? 'kap. ' + n.kap : n.type === 'mottaker' && n.orgType ? n.orgType[0].toUpperCase() + n.orgType.slice(1) : TYPE[n.type]}${n.type === 'prosjekt' ? '' : value(n) === 0 && tidligereAar() ? ` · ingen tall for ${AAR}` : ' · ' + fmtKr(value(n))}` }))
       .sort((a, b) => rang(b) - rang(a));
     // Mottakere: fra detaljdataene og mottakerregisteret. Har mottakeren en node i strømmen, vises bare noden.
     const medNode = new Set([...byId.values()].map((n) => n.orgnr).filter(Boolean));
@@ -905,7 +906,7 @@ function setupSearch() {
       .map((o) => { const v = o.stotte.reduce((s, x) => s + x.sum, 0) + o.kontrakter.reduce((s, x) => s + (x.belop ?? 0), 0) + (o.kjop ?? []).reduce((s, x) => s + x.sum, 0); return { id: 'org-' + o.orgnr, navn: o.navn, s: score(t, o.navn), v, sub: `Selskap${v > 0 ? ' · ' + fmtKr(v) : ''}` }; })
       .sort((a, b) => rang(b) - rang(a)).slice(0, 3);
     // Bistand til et land: landet selv («afghanistan») er et helt treff
-    const bHits = bistand.sok(t, norm).map((h) => ({ id: '#' + h.hash, navn: h.navn, s: score(t, h.navn, h.land), v: h.kr, sub: `${h.hva} · ${fmtKr(h.kr)}` })).slice(0, 3);
+    const bHits = bistand.sok(t, norm).map((h) => ({ id: '#' + h.hash, navn: h.navn, s: score(t, h.navn, h.land), v: h.kr, sub: `${h.hva} · ${fmtKr(h.kr)}${tidligereAar() && bistand.dataAar() !== AAR ? ` i ${bistand.dataAar()}` : ''}` })).slice(0, 3);
     // Navn først, slik at et søk på et navn lander på noden i strømmen. Funn og signaler kommer etter.
     const nSett = new Set<string>(), nodeUnike = nodeHits.filter((x) => { const k = nokkel(x.navn); if (nSett.has(k)) return false; nSett.add(k); return true; });
     // En mottaker i registeret med samme navn som en node (for eksempel «Oslo kommune») er den samme: noden vinner

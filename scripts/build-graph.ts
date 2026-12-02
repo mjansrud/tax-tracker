@@ -137,6 +137,19 @@ for (const aar of [2024, 2025]) {
     const n = noder[`post-${p.kapittel}-${p.post}`];
     if (n && slug(n.navn).slice(0, 12) === slug(p.navn).slice(0, 12)) (n.historikk ??= {})[aar] = num(p.kroner);
   }
+  // Poster som er flyttet til et nytt kapittel: samme formål, annet nummer (data/seed/historikk/flyttet.csv)
+  const fl = 'data/seed/historikk/flyttet.csv';
+  if (existsSync(join(ROOT, fl))) for (const f of readCsv(fl)) {
+    const n = noder[f.post], fra = readCsv(pf).find((p) => p.kapittel === f.fra_kapittel && p.post === f.fra_post);
+    if (!n || !fra) continue;
+    (n.historikk ??= {})[aar] = num(fra.kroner);
+    n.flytting = `${f.merknad}. Tallene for tidligere år er hentet derfra.`;
+    const kap = noder['kap-' + f.post.split('-')[1]];
+    if (kap) { (kap.historikk ??= {})[aar] = (kap.historikk[aar] ?? 0) + num(fra.kroner); kap.flytting = n.flytting; }
+    // Trekk posten fra det gamle kapittelet, så pengene ikke telles to ganger når et tidligere år vises
+    const gml = noder['kap-' + f.fra_kapittel];
+    if (gml?.historikk?.[aar] !== undefined) { gml.historikk[aar] -= num(fra.kroner); gml.flytting = `Tallene for tidligere år er uten post ${f.fra_post}, som ligger under kap. ${f.post.split('-')[1]} fra ${AAR}.`; }
+  }
   for (const n of Object.values(noder)) if (n.type === 'omrade' && depSum[n.navn] !== undefined) (n.historikk ??= {})[aar] = depSum[n.navn];
 }
 

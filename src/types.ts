@@ -40,6 +40,8 @@ export interface GNode {
   /** Statsregnskapet per år: samlet bevilgning, regnskap og overført fra året før (kroner). mnd < 12 betyr hittil i år. */
   regnskap?: Record<string, { mnd: number; bevilget: number; regnskap: number; overfort: number }>;
   tidligereNavn?: Record<string, string>;
+  /** Forklaring når penger er flyttet mellom kapitler (data/seed/historikk/flyttet.csv) */
+  flytting?: string;
 }
 
 /** Penger som flyter i budsjettåret. Summerbar. */
