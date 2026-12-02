@@ -61,9 +61,19 @@ function history(n: RNode) {
   const max = Math.max(...vals);
   const prev = h[String(G.meta.aar - 1)];
   const ch = prev ? (now - prev) / prev : null;
+  // Hva forklarer endringen? Det underpunktet som endret seg mest, når det står for minst en tredel av endringen
+  let storst = '';
+  if (prev && ch !== null && Math.abs(ch) >= 0.005) {
+    const d = now - prev, py = String(G.meta.aar - 1);
+    // Bare underpunkter med tall for i fjor, og kapitler (et kapittelnummer uten tall i fjor er nytt)
+    const under = (outF.get(n.id) ?? []).map((f) => byId.get(f.til)).filter((c): c is RNode => !!c && !c.synth && (c.historikk?.[py] !== undefined || c.type === 'kapittel'));
+    const best = under.map((c) => ({ c, d: baseValue(c) - (c.historikk?.[py] ?? 0), ny: c.historikk?.[py] === undefined })).filter((x) => Math.sign(x.d) === Math.sign(d)).sort((x, y) => Math.abs(y.d) - Math.abs(x.d))[0];
+    if (under.length > 1 && best && Math.abs(best.d) >= Math.abs(d) / 3)
+      storst = ` Størst endring: <a href="#n-${esc(best.c.id)}">${esc(best.c.navn)}</a>, ${best.d >= 0 ? '+' : '−'}${fmtKr(Math.abs(best.d))}${best.ny ? ` (nytt kapittel i ${G.meta.aar}, pengene kan ha ligget i et annet kapittel før)` : ''}.`;
+  }
   const navn = n.tidligereNavn ? Object.entries(n.tidligereNavn).map(([y, s]) => `${y}: «${esc(s)}»`).join(', ') : '';
   return `<h3>Utvikling</h3><div class="hist">${years.map((y, i) => `<button class="lnk" data-aar="${y}" title="Følg pengene i ${y}"${Number(y) === AAR ? ' aria-current="true"' : ''}><i style="height:${Math.max(2, (vals[i] / max) * 54)}px"></i><span>${fmtKr(vals[i])}</span><b>${y}</b></button>`).join('')}</div><p class="sub">Klikk på et år for å følge pengene det året.</p>
-    ${ch !== null ? `<p class="sub">${ch >= 0 ? 'Økt' : 'Redusert'} med ${pct(Math.abs(ch))} (${ch >= 0 ? '+' : '−'}${fmtKr(Math.abs(now - prev))}) fra ${G.meta.aar - 1}, i løpende kroner. Prisstigningen er typisk 3–4 % i året. Omorganiseringer kan gi store hopp.</p>` : ''}
+    ${ch !== null && Math.abs(ch) < 0.005 ? `<p class="sub">Omtrent uendret fra ${G.meta.aar - 1}, i løpende kroner. Prisstigningen er typisk 3–4 % i året, så i faste kroner er det litt mindre.</p>` : ch !== null ? `<p class="sub">${ch >= 0 ? 'Økt' : 'Redusert'} med ${pct(Math.abs(ch))} (${ch >= 0 ? '+' : '−'}${fmtKr(Math.abs(now - prev))}) fra ${G.meta.aar - 1}, i løpende kroner.${storst} Prisstigningen er typisk 3–4 % i året. Omorganiseringer kan gi store hopp.</p>` : ''}
     ${navn ? `<p class="sub">Tidligere navn: ${navn}</p>` : ''}`;
 }
 
@@ -852,7 +862,8 @@ function setupSearch() {
     // Flere ord («oslo kommune», «politi oslo»): alle ordene må finnes, i hvilken som helst rekkefølge
     const deler = t.split(/\s+/).filter(Boolean), har = (x: string) => { const y = norm(x); return deler.every((d) => y.includes(d)); };
     // Et kapittel eller område er et bedre landingssted enn en enkeltpost med samme ord i navnet
-    const nscore = (n: RNode) => { const x = score(t, n.navn, n.kort); return x === 3 && (n.type === 'kapittel' || n.type === 'omrade') ? 3.5 : x; };
+    // og et departement som begynner med ordet («helse» → Helse- og omsorgsdepartementet) slår et lite kapittel som heter akkurat det
+    const nscore = (n: RNode) => { const x = score(t, n.navn, n.kort); return x === 3 && (n.type === 'kapittel' || n.type === 'omrade') ? 3.5 : x === 3.5 && n.type === 'omrade' ? 3.9 : x; };
     // Rangering: treffkvaliteten først, så beløpet (i størrelsesorden), slik at Helse Bergen kommer før en liten festival som heter Bergen …
     const rang = (x: { s: number; v: number }) => x.s + Math.log10(Math.max(x.v, 1)) / 4;
     const nodeHits = all.filter((n) => har(`${n.navn} ${n.kort ?? ''} ${n.kap ? 'kap ' + n.kap : ''}`))
