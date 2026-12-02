@@ -1,4 +1,6 @@
-const nf = (x: number, d = 1) => x.toLocaleString('nb-NO', { minimumFractionDigits: d, maximumFractionDigits: d });
+// toLocaleString med valg lager en ny formaterer hver gang (tregt på mobil når panelet har hundrevis av tall), så de gjenbrukes
+const NF = new Map<number, Intl.NumberFormat>();
+const nf = (x: number, d = 1) => (NF.get(d) ?? NF.set(d, new Intl.NumberFormat('nb-NO', { minimumFractionDigits: d, maximumFractionDigits: d })).get(d)!).format(x);
 /** Kroner til lesbar tekst: «257,2 mrd», «785 mill», «12 300 kr». */
 export function fmtKr(kr: number): string {
   const a = Math.abs(kr);
