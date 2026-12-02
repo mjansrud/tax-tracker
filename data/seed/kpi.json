@@ -1,0 +1,10 @@
+{
+  "kilde": {
+    "tittel": "SSB: Konsumprisindeksen, årsgjennomsnitt (tabell 03014, 2015=100)",
+    "url": "https://www.ssb.no/statbank/table/03014",
+    "tabell": "Tabell 03014, konsumgruppe «Totalindeks», statistikkvariabel «Konsumprisindeks (2015=100)», årsgjennomsnitt",
+    "hentet": "2026-12-01",
+    "beregning": "Beløp i kroner fra år A omregnes til år B som beløp × KPI(B) ÷ KPI(A). KPI måler prisene på det husholdningene kjøper. Byggekostnader har i noen år steget mer enn KPI, så omregningen er et grovt anslag for byggeprosjekter."
+  },
+  "aar": { "2014": 97.9, "2015": 100, "2016": 103.6, "2017": 105.5, "2018": 108.4, "2019": 110.8, "2020": 112.2, "2021": 116.1, "2022": 122.8, "2023": 129.6, "2024": 133.6, "2025": 137.7 }
+}

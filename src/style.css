@@ -141,7 +141,7 @@ svg .grid{stroke:var(--line)}svg .p50{stroke:var(--sky);stroke-width:3;fill:none
 footer{border-top:1px solid var(--line)}
 
 @media(max-width:900px){.work{grid-template-columns:minmax(0,1fr)}.panel{position:static;max-height:none}}
-@media(max-width:600px){#lead{display:none}.mytax{flex:1 1 100%}.search{flex-basis:100%;max-width:none}.hero p{font-size:16px}}
+@media(max-width:600px){.mytax{flex:1 1 100%}.search{flex-basis:100%;max-width:none}.hero p{font-size:16px}}
 .kpick{display:flex;flex-direction:column;gap:6px;max-width:420px;margin:8px 0 20px;font-weight:600}
 .kpick input{font:inherit;font-weight:400;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
 .ktab{width:100%;border-collapse:collapse;font-size:15px}
@@ -167,10 +167,75 @@ footer{border-top:1px solid var(--line)}
 .sec3{font:600 22px/1.2 Outfit,sans-serif;margin:48px 0 8px}
 .ptable td.hot{color:var(--acc);font-weight:600}
 .ktab td.hot,.ktab td.hot b{color:var(--acc)}
+
+/* Visste du at */
+.lead{font-size:clamp(17px,1.6vw,20px)!important;max-width:62ch}
+.lead b{font-family:Outfit,sans-serif;font-weight:700}
+.stories-band{padding-top:clamp(24px,3vw,40px)}
+.stories{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));gap:16px;margin-top:18px;align-items:start}
+.story{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 14px;display:flex;flex-direction:column;scroll-margin-top:24px}
+.story:target{outline:3px solid var(--acc);outline-offset:2px}
+.stag{margin:0;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--accink)}
+.sbig{margin:4px 0 2px;font:700 clamp(30px,3vw,40px)/1.05 Outfit,sans-serif;font-variant-numeric:tabular-nums}
+.story h3{font:600 17px/1.3 Outfit,sans-serif;margin:0 0 8px;text-wrap:pretty}
+.sscale{margin:0 0 8px;font-size:15px}
+.swhy{margin:0 0 8px;font-size:14px;color:var(--mut)}
+.calc{font-size:14px;margin:4px 0 8px;border-top:1px solid var(--line);padding-top:8px}
+.calc summary{cursor:pointer;font-weight:600;min-height:28px;color:var(--ink)}
+.calc p,.calc ul{margin:8px 0 0;color:var(--mut)}.calc .klist{padding-left:18px}.calc .klist li{margin:4px 0}
+.ssrc{font-size:13px}
+.sfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto;padding-top:6px}
+.sgo{all:unset;cursor:pointer;color:var(--accink);font-weight:600;font-size:15px;text-decoration:underline;text-underline-offset:3px;min-height:32px;display:inline-flex;align-items:center}
+.share{background:none;border:1px solid var(--line);border-radius:99px;padding:4px 12px;min-height:32px;color:var(--ink);cursor:pointer;font-size:13px}
+.share:hover{border-color:var(--ink)}
+.lnk{all:unset;cursor:pointer;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+.pchips{display:flex;flex-wrap:wrap;gap:8px}
+.pchips button{min-height:40px;padding:6px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;text-align:left}
+.pchips .warn,.warn{color:var(--accink)}
+#ptab td{padding:10px 6px}
+/* Hundrelappen på mobil: etiketter under */
+.hleg{display:none;list-style:none;margin:8px 0 0;padding:0;columns:2;column-gap:12px;font-size:14px}
+.hleg button{all:unset;cursor:pointer;display:flex;gap:6px;align-items:center;padding:3px 0;min-height:28px}
+.hleg i{width:10px;height:10px;border-radius:3px;flex:none;outline:1px solid rgba(255,255,255,.5)}
+@media(max-width:600px){.hleg{display:block}.stories{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:86%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;margin-inline:-16px;padding-inline:16px}.story{scroll-snap-align:center}}
+.hero .lead{margin-bottom:20px}
+.hleg b{white-space:nowrap;min-width:3.2em;display:inline-block}
+.wl{display:flex;align-items:center;gap:10px;margin-top:10px}.wl input{flex:1;accent-color:var(--acc)}.wl b{min-width:4em;text-align:right;font-family:Outfit,sans-serif}
+.whatif .wo{color:var(--ink)}
+code{font-size:.92em;background:var(--soft);padding:1px 5px;border-radius:4px}
+#ptab td.num{white-space:normal;min-width:92px}#ptab td.num>b{white-space:nowrap}
+@media(max-width:600px){#ptab{min-width:640px}}
+.sscale .lnk{font-weight:inherit}
+/* Funn fra analysene */
+.inslist{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(460px,100%),1fr));gap:16px;margin-top:18px;align-items:start}
+.ins{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 14px;display:flex;flex-direction:column;scroll-margin-top:24px}
+.ins:target{outline:3px solid var(--acc);outline-offset:2px}
+.ins h4{font:600 15px/1.3 Outfit,sans-serif;margin:16px 0 4px;color:var(--ink)}
+.ins .ibody ul{padding-left:18px}.ins .ibody li{margin:3px 0}
+.itab{font-size:13px}.itab th{text-align:left;font-size:12px;color:var(--mut);font-weight:600;padding:6px 4px;border-bottom:1px solid var(--line)}.itab th.num{text-align:right}
+.idl{font-size:14px;color:var(--mut)}
+.itab td.num{white-space:nowrap}
 .ktab.tight{font-size:14px}.ktab.tight td,.ktab.tight th{padding-left:4px;padding-right:4px}.ktab.tight td:first-child{padding-left:0}
 .lst span.r2{text-align:right}.lst span.r2 small{display:block;font-size:13px}
 .mob{display:none}
 @media (max-width:600px){td.fm,th.fm{display:none}.mob{display:block}}
+@media (max-width:600px){#sttab{min-width:0}#sttab .mob{white-space:normal}}
+/* Innholdsmeny */
+.toc{position:sticky;top:0;z-index:4;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.toc ul{display:flex;gap:4px;list-style:none;margin:0;padding:6px 0;overflow-x:auto;scrollbar-width:none}
+.toc ul::-webkit-scrollbar{display:none}
+.toc a{display:block;white-space:nowrap;padding:8px 12px;border-radius:99px;text-decoration:none;font-size:14px;font-weight:500;color:var(--mut)}
+.toc a:hover{color:var(--ink);background:var(--soft)}
+.toc a[aria-current]{color:var(--bg);background:var(--ink)}
+html{scroll-padding-top:64px}
+.panel{top:64px;max-height:calc(100vh - 80px)}
+.toc li{flex:none}
+.smore{grid-column:1/-1;justify-self:start}
+.story[hidden]{display:none}
+@media(min-width:900px){.toc a{padding:8px 10px}}
+.ins .sscale{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.ins:has(details[open]) .sscale{-webkit-line-clamp:unset;display:block}
+@media(max-width:600px){.stories{align-items:stretch}.story[hidden]{display:flex}.smore{display:none}}
 @media (max-width:600px){.ll{min-width:0}.ll .sure{white-space:normal}.ll td{overflow-wrap:anywhere}}
 
 #llplot{margin:8px 0 18px}
