@@ -97,7 +97,10 @@
 
   <section class="work in" id="flyt" data-page="budsjett bistand" aria-label="Pengestrømmen">
     <div class="stagewrap">
-      <nav class="crumbs" id="crumbs" aria-label="Hvor du er"></nav>
+      <div class="crumbrow">
+        <nav class="crumbs" id="crumbs" aria-label="Hvor du er"></nav>
+        <label class="aarvalg"><span>År</span><select id="aar" aria-label="Budsjettår"></select></label>
+      </div>
       <div class="stage" id="stage">
         <canvas id="particles" aria-hidden="true"></canvas>
         <svg id="flow" role="group" aria-label="Flytdiagram over pengene"></svg>

@@ -349,3 +349,10 @@ details.metode{margin-top:16px}details.metode summary{cursor:pointer;font-weight
 .under h3{margin:0 0 4px;font-size:15px}
 .under p{margin:0 0 4px;font-size:14px}
 .under.stopp{border-left-color:var(--mut)}
+
+/* Årsvelger */
+.crumbrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:space-between}
+.crumbrow .crumbs{flex:1 1 auto;min-width:0}
+.aarvalg{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--mut)}
+.aarvalg select{min-height:36px;padding:4px 8px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:14px}
+.aarinfo{margin:10px 0;padding:10px 12px;border-radius:10px;background:var(--soft);font-size:14px}
