@@ -1,0 +1,393 @@
+{
+ "aar": 2025,
+ "hentet": "2026-12-02",
+ "sum": 1321018976,
+ "kilde": {
+  "tittel": "Husbanken: Statistikkbanken, åpne data for investeringstilskudd (utbetaling)",
+  "url": "https://statistikk.husbanken.no/datasett/datasett",
+  "side": "https://statistikk.husbanken.no/tilskudd/investeringstilskudd"
+ },
+ "merknad": "Utbetalt investeringstilskudd til heldøgns omsorgsplasser i 2025 per kommune, slik Husbanken teller utbetalinger i statistikkbanken (VirkemiddelKode INVTILSKUDD, TypeTilstand Utbetaling, ErINVUtbetaling = 1, År 2025). Tilskuddet utbetales når et prosjekt er ferdig, så fordelingen varierer mye fra år til år.",
+ "kommuner": {
+  "1103": {
+   "navn": "Stavanger",
+   "utbetalt": 5225000,
+   "saker": 1
+  },
+  "1108": {
+   "navn": "Sandnes",
+   "utbetalt": 19415202,
+   "saker": 3
+  },
+  "1111": {
+   "navn": "Sokndal",
+   "utbetalt": 1650000,
+   "saker": 2
+  },
+  "1120": {
+   "navn": "Klepp",
+   "utbetalt": 3025000,
+   "saker": 1
+  },
+  "1121": {
+   "navn": "Time",
+   "utbetalt": 3128000,
+   "saker": 2
+  },
+  "1122": {
+   "navn": "Gjesdal",
+   "utbetalt": 12838000,
+   "saker": 1
+  },
+  "1124": {
+   "navn": "Sola",
+   "utbetalt": 583000,
+   "saker": 1
+  },
+  "1130": {
+   "navn": "Strand",
+   "utbetalt": 355000,
+   "saker": 1
+  },
+  "1160": {
+   "navn": "Vindafjord",
+   "utbetalt": 1807000,
+   "saker": 1
+  },
+  "1505": {
+   "navn": "Kristiansund",
+   "utbetalt": 6300000,
+   "saker": 1
+  },
+  "1506": {
+   "navn": "Molde",
+   "utbetalt": 3012368,
+   "saker": 1
+  },
+  "1508": {
+   "navn": "Ålesund",
+   "utbetalt": 58694000,
+   "saker": 2
+  },
+  "1520": {
+   "navn": "Ørsta",
+   "utbetalt": 3682685,
+   "saker": 1
+  },
+  "1528": {
+   "navn": "Sykkylven",
+   "utbetalt": 4358000,
+   "saker": 1
+  },
+  "1578": {
+   "navn": "Fjord",
+   "utbetalt": 1487000,
+   "saker": 1
+  },
+  "1579": {
+   "navn": "Hustadvika",
+   "utbetalt": 12760000,
+   "saker": 1
+  },
+  "1824": {
+   "navn": "Vefsn",
+   "utbetalt": 993000,
+   "saker": 1
+  },
+  "1832": {
+   "navn": "Hemnes",
+   "utbetalt": 3371000,
+   "saker": 1
+  },
+  "1845": {
+   "navn": "Sørfold",
+   "utbetalt": 1790000,
+   "saker": 1
+  },
+  "1866": {
+   "navn": "Hadsel",
+   "utbetalt": 6085300,
+   "saker": 2
+  },
+  "3201": {
+   "navn": "Bærum",
+   "utbetalt": 347921000,
+   "saker": 3
+  },
+  "3203": {
+   "navn": "Asker",
+   "utbetalt": 17415000,
+   "saker": 2
+  },
+  "3205": {
+   "navn": "Lillestrøm",
+   "utbetalt": 28583000,
+   "saker": 1
+  },
+  "3220": {
+   "navn": "Enebakk",
+   "utbetalt": 1549800,
+   "saker": 2
+  },
+  "3238": {
+   "navn": "Nannestad",
+   "utbetalt": 1082000,
+   "saker": 1
+  },
+  "3242": {
+   "navn": "Hurdal",
+   "utbetalt": 2992147,
+   "saker": 1
+  },
+  "3303": {
+   "navn": "Kongsberg",
+   "utbetalt": 8235000,
+   "saker": 1
+  },
+  "3332": {
+   "navn": "Sigdal",
+   "utbetalt": 2222000,
+   "saker": 1
+  },
+  "3401": {
+   "navn": "Kongsvinger",
+   "utbetalt": 2475000,
+   "saker": 1
+  },
+  "3403": {
+   "navn": "Hamar",
+   "utbetalt": 18425000,
+   "saker": 1
+  },
+  "3413": {
+   "navn": "Stange",
+   "utbetalt": 1610889,
+   "saker": 1
+  },
+  "3415": {
+   "navn": "Sør-Odal",
+   "utbetalt": 15880000,
+   "saker": 1
+  },
+  "3416": {
+   "navn": "Eidskog",
+   "utbetalt": 8935043,
+   "saker": 3
+  },
+  "3425": {
+   "navn": "Engerdal",
+   "utbetalt": 28326000,
+   "saker": 1
+  },
+  "3429": {
+   "navn": "Folldal",
+   "utbetalt": 47671000,
+   "saker": 1
+  },
+  "3435": {
+   "navn": "Vågå",
+   "utbetalt": 18627000,
+   "saker": 1
+  },
+  "3451": {
+   "navn": "Nord-Aurdal",
+   "utbetalt": 6716000,
+   "saker": 1
+  },
+  "3454": {
+   "navn": "Vang",
+   "utbetalt": 2323000,
+   "saker": 1
+  },
+  "3901": {
+   "navn": "Horten",
+   "utbetalt": 3903000,
+   "saker": 1
+  },
+  "3905": {
+   "navn": "Tønsberg",
+   "utbetalt": 12072000,
+   "saker": 1
+  },
+  "3907": {
+   "navn": "Sandefjord",
+   "utbetalt": 112151000,
+   "saker": 2
+  },
+  "4014": {
+   "navn": "Kragerø",
+   "utbetalt": 842000,
+   "saker": 2
+  },
+  "4034": {
+   "navn": "Tokke",
+   "utbetalt": 12759604,
+   "saker": 4
+  },
+  "4203": {
+   "navn": "Arendal",
+   "utbetalt": 1776000,
+   "saker": 2
+  },
+  "4204": {
+   "navn": "Kristiansand",
+   "utbetalt": 25190938,
+   "saker": 4
+  },
+  "4205": {
+   "navn": "Lindesnes",
+   "utbetalt": 7167000,
+   "saker": 1
+  },
+  "4214": {
+   "navn": "Froland",
+   "utbetalt": 6716000,
+   "saker": 1
+  },
+  "4216": {
+   "navn": "Birkenes",
+   "utbetalt": 16110000,
+   "saker": 2
+  },
+  "4220": {
+   "navn": "Bygland",
+   "utbetalt": 683000,
+   "saker": 1
+  },
+  "4223": {
+   "navn": "Vennesla",
+   "utbetalt": 16236000,
+   "saker": 4
+  },
+  "4601": {
+   "navn": "Bergen",
+   "utbetalt": 11514000,
+   "saker": 1
+  },
+  "4614": {
+   "navn": "Stord",
+   "utbetalt": 11753000,
+   "saker": 1
+  },
+  "4617": {
+   "navn": "Kvinnherad",
+   "utbetalt": 13032000,
+   "saker": 1
+  },
+  "4626": {
+   "navn": "Øygarden",
+   "utbetalt": 11865000,
+   "saker": 2
+  },
+  "4635": {
+   "navn": "Gulen",
+   "utbetalt": 3685000,
+   "saker": 1
+  },
+  "4639": {
+   "navn": "Vik",
+   "utbetalt": 22584000,
+   "saker": 2
+  },
+  "4640": {
+   "navn": "Sogndal",
+   "utbetalt": 4730000,
+   "saker": 1
+  },
+  "4647": {
+   "navn": "Sunnfjord",
+   "utbetalt": 1279000,
+   "saker": 1
+  },
+  "5001": {
+   "navn": "Trondheim",
+   "utbetalt": 7292000,
+   "saker": 1
+  },
+  "5027": {
+   "navn": "Midtre Gauldal",
+   "utbetalt": 14320000,
+   "saker": 1
+  },
+  "5028": {
+   "navn": "Melhus",
+   "utbetalt": 1651000,
+   "saker": 1
+  },
+  "5031": {
+   "navn": "Malvik",
+   "utbetalt": 1917000,
+   "saker": 2
+  },
+  "5035": {
+   "navn": "Stjørdal",
+   "utbetalt": 3497000,
+   "saker": 2
+  },
+  "5042": {
+   "navn": "Lierne",
+   "utbetalt": 1196000,
+   "saker": 1
+  },
+  "5043": {
+   "navn": "Røyrvik",
+   "utbetalt": 197000,
+   "saker": 1
+  },
+  "5045": {
+   "navn": "Grong",
+   "utbetalt": 1913000,
+   "saker": 2
+  },
+  "5046": {
+   "navn": "Høylandet",
+   "utbetalt": 301000,
+   "saker": 1
+  },
+  "5056": {
+   "navn": "Hitra",
+   "utbetalt": 9288000,
+   "saker": 1
+  },
+  "5060": {
+   "navn": "Nærøysund",
+   "utbetalt": 11165000,
+   "saker": 1
+  },
+  "5501": {
+   "navn": "Tromsø",
+   "utbetalt": 6900000,
+   "saker": 1
+  },
+  "5503": {
+   "navn": "Harstad",
+   "utbetalt": 47402000,
+   "saker": 4
+  },
+  "5520": {
+   "navn": "Bardu",
+   "utbetalt": 25185000,
+   "saker": 1
+  },
+  "5534": {
+   "navn": "Karlsøy",
+   "utbetalt": 15277000,
+   "saker": 2
+  },
+  "5601": {
+   "navn": "Alta",
+   "utbetalt": 27162000,
+   "saker": 1
+  },
+  "5618": {
+   "navn": "Måsøy",
+   "utbetalt": 7320000,
+   "saker": 1
+  },
+  "0301": {
+   "navn": "Oslo",
+   "utbetalt": 131439000,
+   "saker": 1
+  }
+ }
+}
