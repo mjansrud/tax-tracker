@@ -1031,7 +1031,7 @@ document.addEventListener('toggle', (e) => { const d = e.target as HTMLElement; 
 // ---------- Visste du at ----------
 function setupStories() {
   const ORDER = ['per-innbygger', 'nav-forbehold', 'kostnadsvekst', 'ubrukt', 'konsulenter', 'bedriftsstotte', 'ett-tilbud', 'helseplattformen', 'lederlonn'];
-  const st = buildStories({ G, byId, value, label }).sort((a, b) => (ORDER.indexOf(a.id) + 99) % 99 - (ORDER.indexOf(b.id) + 99) % 99);
+  const st = buildStories({ G, byId, value, label }).filter((s) => s.id !== 'per-innbygger').sort((a, b) => (ORDER.indexOf(a.id) + 99) % 99 - (ORDER.indexOf(b.id) + 99) % 99);
   // Seks kort først, så siden ikke blir en vegg for den som har to minutter. Et delt kort vises alltid.
   const want = location.hash.slice(1);
   const many = st.length > 6 && !st.slice(6).some((s) => 's-' + s.id === want);
