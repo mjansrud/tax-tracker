@@ -853,10 +853,13 @@ function setupSearch() {
   // Historiene og signalene er også søkbare, så «konsulent» eller «Nav» gir funnene først.
   const extraOf = () => [...document.querySelectorAll<HTMLElement>('#stories .story')].map((a) => ({ id: '#' + a.id, navn: `${a.querySelector('.sbig')?.textContent ?? ''} ${a.querySelector('h3')?.textContent ?? ''}`.trim(), sub: 'Visste du at', txt: a.textContent ?? '' }))
     .concat(groupedSignals(G.signaler.filter((s) => s.styrke !== 'ukjent')).map((s) => ({ id: s.noder[0], navn: s.tittel, sub: 'Signal', txt: `${s.tittel} ${s.sammendrag}` })));
+  const SYNONYM: Record<string, string> = { 'sykelønn': 'sykepenger', statsbudsjettet: 'statskassen', statsbudsjett: 'statskassen', budsjettet: 'statskassen',
+    trygd: 'folketrygden', arbeidsledighet: 'dagpenger', ledighetstrygd: 'dagpenger' };
   type Hit = { id: string; navn: string; sub: string };
   let sel = 0, res: Hit[] = [];
   const show = () => {
-    const t = norm(q.value.trim());
+    // Hverdagsord som ikke står i budsjettet: søk på budsjettets ord i stedet
+    const t0 = norm(q.value.trim()), t = SYNONYM[t0] ?? t0;
     if (t.length < 2) { hits.hidden = true; q.setAttribute('aria-expanded', 'false'); return; }
     const ex = extraOf().filter((x) => norm(x.txt).includes(t)).slice(0, 3);
     // Flere ord («oslo kommune», «politi oslo»): alle ordene må finnes, i hvilken som helst rekkefølge
@@ -1466,7 +1469,7 @@ function setupDirectors() {
   let all = false;
   const draw = () => {
     const show = all ? rows : rows.slice(0, 10);
-    $('dirtab').innerHTML = `<thead><tr><th>Virksomhet</th><th class="num">Direktører</th><th class="num">Lønn til sammen</th><th class="num fm">Snitt</th><th class="num fm">Andel av lønnskostnader</th></tr></thead><tbody>${show.map((d) => `<tr><td>${d.node ? `<a href="#n-${esc(d.node)}">${esc(d.virksomhet)}</a>` : esc(d.virksomhet)}${d.merknad ? `<div class="sure">${esc(d.merknad)}</div>` : ''}</td><td class="num">${d.antall}${d.ansatte ? `<div class="sure">av ${d.ansatte.toLocaleString('nb-NO')}</div>` : ''}</td><td class="num">${d.lonn ? `<a href="${esc(d.kilde)}" rel="noopener">${fmtKr(d.lonn)}</a>` : '–'}</td><td class="num fm">${d.snitt ? kr(d.snitt) : '–'}</td><td class="num fm">${d.andel != null ? pct(d.andel) : '–'}</td></tr>`).join('')}</tbody>`;
+    $('dirtab').innerHTML = `<thead><tr><th>Virksomhet</th><th class="num">Direktører</th><th class="num">Lønn til sammen</th><th class="num fm">Snitt</th><th class="num fm">Andel av lønnskostnader</th></tr></thead><tbody>${show.map((d) => `<tr><td>${d.node ? `<a href="#n-${esc(d.node)}">${esc(d.virksomhet)}</a>` : esc(d.virksomhet)}${d.merknad ? `<div class="sure">${esc(d.merknad)}</div>` : ''}</td><td class="num">${Number.isInteger(d.antall) ? d.antall : `${d.antall.toLocaleString('nb-NO')} årsverk`}${d.ansatte ? `<div class="sure">av ${d.ansatte.toLocaleString('nb-NO')}</div>` : ''}</td><td class="num">${d.lonn ? `<a href="${esc(d.kilde)}" rel="noopener">${fmtKr(d.lonn)}</a>` : '–'}</td><td class="num fm">${d.snitt ? kr(d.snitt) : '–'}</td><td class="num fm">${d.andel != null ? pct(d.andel) : '–'}</td></tr>`).join('')}</tbody>`;
     const b = $('dirmore'); b.hidden = rows.length <= 10; b.textContent = all ? 'Vis færre' : `Vis alle ${rows.length}`;
   };
   $('dirmore').addEventListener('click', () => { all = !all; draw(); });
@@ -1476,7 +1479,7 @@ function dirPanel(id: string) {
   const ds = (G.direktorer ?? []).filter((d) => d.node === id);
   if (!ds.length) return '';
   const sumL = ds.reduce((s, d) => s + (d.lonn ?? 0), 0), sumA = ds.reduce((s, d) => s + d.antall, 0);
-  return `<h3>Ansatte med «direktør» i tittelen</h3><p class="sub">${ds.length > 1 ? `${ds.length} virksomheter, ` : ''}${sumA} personer, ${fmtKr(sumL)} i lønn til sammen. <a href="#lederlonn">Se tabellen</a> · <a href="${esc(ds[0].kilde)}" rel="noopener">Kilde</a></p>`;
+  return `<h3>Ansatte med «direktør» i tittelen</h3><p class="sub">${ds.length > 1 ? `${ds.length} virksomheter, ` : ''}${Number.isInteger(sumA) ? `${sumA.toLocaleString('nb-NO')} personer` : `${sumA.toLocaleString('nb-NO', { maximumFractionDigits: 1 })} årsverk`}, ${fmtKr(sumL)} i lønn til sammen. <a href="#lederlonn">Se tabellen</a> · <a href="${esc(ds[0].kilde)}" rel="noopener">Kilde</a></p>`;
 }
 
 
