@@ -31,3 +31,11 @@ En node kan få penger fra flere steder (f.eks. Forskningsrådet fra både Kunns
 ## Bidrag fra andre datasett
 - **Prosjekter** (`data/prosjekter/`): innhenteren skriver `<id>.json` og `index.json`. `budsjett.kapittel` i `index.json` kobler prosjektet til kapitlet i flyten.
 - **Lederlønn** (`data/lederlonn/lederlonn.json`): kobles til mottakere og virksomheter via orgnr når datasettet er på plass.
+
+## Versjon å sitere
+
+`meta.commit` i `graph.json` er git-commit-en dataene ble bygget fra (`GITHUB_SHA` i GitHub Actions, ellers `git rev-parse HEAD`). Den vises under «Etterprøv selv» og i bunnen av siden, med lenke til nøyaktig den versjonen av koden og dataene.
+
+## Signaler uten egen forklaring
+
+Et signal uten `mulige_forklaringer` viser en generell forklaring for typen (`GENERELL` i `src/main.ts`), merket som generell, så leseren ser at akkurat denne saken ikke er undersøkt.
