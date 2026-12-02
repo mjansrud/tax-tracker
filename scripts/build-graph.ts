@@ -409,6 +409,14 @@ if (existsSync(join(ROOT, 'data/seed/ytelse-dimensjoner.json'))) {
   for (const y of ytelseDimensjoner.ytelser) for (const dm of y.dimensjoner) {
     if (!dm.rader.length || dm.rader.some((r: any) => !(r.antall >= 0))) feil.push(`Ytelsesdimensjon ${y.node}/${dm.id} har ugyldige rader`);
     // Grupper som dekker alle (kjønn, alder, utdanning, landbakgrunn) skal summere til totalen
+    // Kryss (fylke × alder × kjønn): kvinner + menn skal bli begge kjønn i hver celle, og cellene skal summere til landet
+    if (dm.kryss) {
+      const K = dm.kryss.rader as any[], key = (r: any) => `${r.fylke}|${r.alder}`;
+      const begge = new Map(K.filter((r) => r.kjonn === 'Begge kjønn').map((r) => [key(r), r.antall]));
+      const km = new Map<string, number>(); for (const r of K) if (r.kjonn !== 'Begge kjønn') km.set(key(r), (km.get(key(r)) ?? 0) + r.antall);
+      check(`${y.navn} kryss: kvinner + menn = begge kjønn`, [...begge].filter(([k, v]) => Math.abs((km.get(k) ?? 0) - v) > 6).length, 0);
+      if (dm.total) check(`${y.navn} kryss: fylke × alder summerer til landet`, [...begge.values()].reduce((a, b) => a + b, 0), dm.total.antall, dm.total.antall * 0.01);
+    }
     if (['kjonn', 'alder', 'utdanning', 'landbakgrunn', 'uforegrad'].includes(dm.id) && dm.total) {
       const sum = dm.rader.reduce((a: number, r: any) => a + r.antall, 0);
       check(`${y.navn} fordelt på ${dm.navn.toLowerCase()}`, sum, dm.total.antall, Math.max(10, dm.total.antall * 5e-4)); // SSB avrunder små tall

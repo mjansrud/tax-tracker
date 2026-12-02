@@ -164,6 +164,76 @@ const aap: Dim[] = [];
   aap.push(dim('kommune', 'Kommune', await ssb('13061', { Alder: '18-67 år' }, 'Region', { filter: (k) => nyKommune(k) }), 'antall'));
 }
 
+// ---------- Kryss: fylke × alder × kjønn ----------
+// Henter flere dimensjoner samtidig. Returnerer én rad per kombinasjon med etikettene.
+async function ssbKryss(t: string, velg: Record<string, (kode: string, navn: string) => boolean>, aarOnske?: string) {
+  const meta: any = await (await hent(`https://data.ssb.no/api/pxwebapi/v2/tables/${t}/metadata?lang=no`)).json();
+  const dims = meta.dimension;
+  const tider = Object.keys(dims.Tid.category.label); const aar = aarOnske && tider.includes(aarOnske) ? aarOnske : tider[tider.length - 1];
+  const sortert = (d: string) => Object.keys(dims[d].category.label).sort((a, b) => dims[d].category.index[a] - dims[d].category.index[b]);
+  const query = Object.entries(velg).map(([d, f]) => ({ code: d, selection: { filter: 'item', values: sortert(d).filter((k) => f(k, dims[d].category.label[k].trim())) } }));
+  query.push({ code: 'Tid', selection: { filter: 'item', values: [aar] } });
+  const d: any = await (await hent(`https://data.ssb.no/api/v0/no/table/${t}`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ query, response: { format: 'json-stat2' } }) })).json();
+  const keys: string[][] = d.id.map((i: string) => { const c = d.dimension[i].category; return Object.keys(c.index).sort((a, b) => c.index[a] - c.index[b]); });
+  const rows: { kode: Record<string, string>; navn: Record<string, string>; v: number | null }[] = [];
+  let i = 0;
+  const walk = (l: number, acc: string[]) => {
+    if (l === keys.length) { const kode = Object.fromEntries(d.id.map((id: string, j: number) => [id, acc[j]])); rows.push({ kode, navn: Object.fromEntries(d.id.map((id: string) => [id, String(d.dimension[id].category.label[kode[id]]).trim()])), v: d.value[i++] }); return; }
+    for (const k of keys[l]) walk(l + 1, [...acc, k]);
+  };
+  walk(0, []);
+  return { aar, rows, tittel: meta.label as string, kilde: { tittel: `SSB ${meta.label}`, url: `https://www.ssb.no/statbank/table/${t}`, data: `https://data.ssb.no/api/v0/no/table/${t}` } };
+}
+const KJONN = ['Begge kjønn', 'Kvinner', 'Menn'];
+const fylkeNavn = (n: string) => n.split(' - ')[0];
+type Kryss = { fylke: string; alder: string; kjonn: string; antall: number; prosent: number | null }[];
+const kryssDim = (id: string, navn: string, k: { aar: string; kilde: Dim['kilde'] }, kryss: Kryss, uttrekk: string, maal: string | null, merknad: string): Dim & { kryss: { dims: string[]; rader: Kryss } } => ({
+  id, navn, aar: k.aar, kilde: k.kilde, uttrekk, maal, rekkefolge: 'fast', merknad,
+  rader: kryss.filter((r) => r.kjonn === 'Begge kjønn').map((r) => ({ navn: `${r.fylke}, ${r.alder}`, antall: r.antall, prosent: r.prosent })),
+  kryss: { dims: ['fylke', 'alder', 'kjonn'], rader: kryss },
+});
+{
+  // AAP: SSB 13058 har antall og prosent av befolkningen per fylke, kjønn og alder
+  const k = await ssbKryss('13058', { Region: (c) => nyFylke(c), Kjonn: (_c, n) => KJONN.includes(n), Alder: (_c, n) => n !== '18-67 år', ContentsCode: () => true });
+  const map = new Map<string, any>();
+  for (const r of k.rows) {
+    if (r.v == null) continue;
+    const key = [r.kode.Region, r.kode.Kjonn, r.kode.Alder].join('|');
+    const o = map.get(key) ?? map.set(key, { fylke: fylkeNavn(r.navn.Region), alder: r.navn.Alder, kjonn: r.navn.Kjonn, antall: 0, prosent: null }).get(key);
+    if (/prosent/i.test(r.navn.ContentsCode)) o.prosent = r.v; else o.antall = r.v;
+  }
+  const kryss: Kryss = [...map.values()];
+  aap.push(kryssDim('fylke-alder', 'Fylke og alder', k, kryss, `Fylke × alder × kjønn, ${k.aar}`, 'Andel av befolkningen i gruppen',
+    'Kombinasjon av fylke, alder og kjønn. Velg et fylke for å se aldersgruppene.'));
+}
+{
+  // Uføretrygd: SSB 11696 har antall per fylke, kjønn og alder, men ikke andel av befolkningen.
+  // Andelen beregnes med befolkningen 1. januar året etter (SSB 07459), samme aldersgrupper. Kontrolleres mot SSB sin egen landsandel.
+  const k = await ssbKryss('11696', { Region: (c) => nyFylke(c) || c === '0', Kjonn: (_c, n) => KJONN.includes(n), Alder: () => true, Uforegrad: (_c, n) => n === 'Alle uføretrygdede', ContentsCode: (c) => c === 'UforetygdPers' });
+  const nesteAar = String(Number(k.aar) + 1);
+  const b = await ssbKryss('07459', { Region: (c) => nyFylke(c) || c === '0', Kjonn: () => true, Alder: (c) => Number(c) >= 18 && Number(c) <= 67, ContentsCode: () => true }, nesteAar);
+  const gruppe = (alder: string) => { const m = alder.match(/(\d+)-(\d+)/)!; return [Number(m[1]), Number(m[2])]; };
+  const bef = (region: string, kjonn: string, alder: string) => {
+    const [lo, hi] = gruppe(alder);
+    return b.rows.filter((r) => r.kode.Region === region && (kjonn === '0' || r.kode.Kjonn === kjonn) && Number(r.kode.Alder) >= lo && Number(r.kode.Alder) <= hi).reduce((a, r) => a + (r.v ?? 0), 0);
+  };
+  const kryss: Kryss = []; let landsandel = NaN;
+  for (const r of k.rows) {
+    if (r.v == null) continue;
+    const p = bef(r.kode.Region, r.kode.Kjonn, r.navn.Alder);
+    const prosent = p > 0 ? Math.round(r.v / p * 1000) / 10 : null;
+    if (r.kode.Region === '0') { if (r.kode.Kjonn === '0' && r.navn.Alder === '18-67 år') landsandel = r.v / p * 100; continue; }
+    if (r.navn.Alder === '18-67 år') continue;
+    kryss.push({ fylke: fylkeNavn(r.navn.Region), alder: r.navn.Alder, kjonn: r.navn.Kjonn, antall: r.v, prosent });
+  }
+  // SSB oppgir 10,7 % for landet. Den beregnede andelen skal ligge nær.
+  const ssbLand = (await ssb('11714', { Kjonn: 'Begge kjønn', UtdNivaa: 'Utdanningsnivå i alt' }, 'Alder', { filter: (_k, n) => n === '18-67 år' })).rader[0].prosent!;
+  if (!(Math.abs(landsandel - ssbLand) < 0.4)) throw new Error(`Beregnet landsandel ${landsandel.toFixed(2)} avviker fra SSB ${ssbLand}`);
+  ufore.push({ ...kryssDim('fylke-alder', 'Fylke og alder', { aar: k.aar, kilde: k.kilde }, kryss, `Fylke × alder × kjønn, alle uføregrader, ${k.aar}`, 'Andel av befolkningen i gruppen (beregnet)',
+    `Antall fra SSB 11696. Andelen er beregnet med folketallet 1. januar ${nesteAar} (SSB 07459) for samme fylke, kjønn og alder. Beregnet slik blir landsandelen ${landsandel.toFixed(1).replace('.', ',')} %, mot ${String(ssbLand).replace('.', ',')} % hos SSB.`),
+    kildeBef: { tittel: b.kilde.tittel, url: b.kilde.url, data: b.kilde.data } } as any);
+}
+
 // Totalen for hele landet, som referanse for «andel av befolkningen»
 const total = async (t: string, fast: Record<string, string>, v: string, lab: string) => (await ssb(t, fast, v, { filter: (_k, n) => n === lab })).rader[0];
 const uT = await total('11714', { Kjonn: 'Begge kjønn', UtdNivaa: 'Utdanningsnivå i alt' }, 'Alder', '18-67 år');
