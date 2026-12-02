@@ -35,6 +35,7 @@ export const perCap = (G: Graph, v: number) => v / population(G).n;
 /** «2 260 kr per innbygger» */
 export const perCapTxt = (G: Graph, v: number) => {
   const p = perCap(G, v);
+  if (p < 1) return 'under 1 kr per innbygger'; // «0 kr» for små mottakere så ut som ingenting
   return `${kr(p >= 1e5 ? Math.round(p / 1000) * 1000 : p >= 1000 ? Math.round(p / 10) * 10 : p)} per innbygger`;
 };
 
