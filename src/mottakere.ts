@@ -2,6 +2,9 @@
 // nøkkeltall sammenlignet med like aktører. Data bygges av scripts/build-mottakere.ts til public/data/mottakere/.
 // Profilen vises nederst i pengestrømmen (#o-<orgnr>), og oversikten ligger på siden «Effektivitet og avvik».
 import { fmtKr, esc, kr } from './format.ts';
+/** Plassering blant like aktører: «høyere enn 70 %», eller «lavere enn 93 %» når tallet er lavt (lettere å lese enn «høyere enn 7 %»). */
+const sml = (p: number) => (p >= 50 ? `høyere enn ${p}\u00a0%` : `lavere enn ${100 - p}\u00a0%`);
+const stor = (t: string) => t[0].toUpperCase() + t.slice(1);
 
 export interface Regel { id: string; tittel: string; regel: string; forbehold: string }
 export interface Meta {
@@ -55,7 +58,7 @@ function skala(i: Ind | undefined, fmt: (x: number) => string, meta: Meta): stri
   if (!i?.peer) return '';
   const g = i.peer.gruppe; const navn = g.startsWith('2:') ? meta.naering[g.slice(2)] : `næringskoder som begynner på ${g.slice(2)}`;
   return `<div class="pskala" title="Plassering blant ${i.peer.n} mottakere i samme næring"><i style="left:${Math.max(0, Math.min(100, i.peer.pct))}%"></i></div>
-    <div class="sure">Høyere enn ${i.peer.pct} % av ${i.peer.n} mottakere i samme næring (${esc(navn ?? g)}). Median ${fmt(i.peer.median)}.</div>`;
+    <div class="sure">${stor(sml(i.peer.pct))} av ${i.peer.n} mottakere i samme næring (${esc(navn ?? g)}). Median ${fmt(i.peer.median)}.</div>`;
 }
 
 function nokkeltall(label: string, verdi: string, under: string, regnet: string): string {
@@ -169,7 +172,7 @@ export async function setupOversikt(root: HTMLElement) {
     tab.innerHTML = `<thead><tr><th>Mottaker</th><th class="num">Tilskudd og bevilgninger</th><th class="num mhide">Driftsinntekter</th><th class="num">Driftsmargin</th><th class="num mhide">Lønn per ansatt</th><th class="num">${V.kol[0]}</th></tr></thead><tbody>${
       l.slice(0, antall).map((r) => `<tr><td><a href="#o-${r.orgnr}">${esc(r.navn)}</a><div class="sure">${esc(M.naering[r.nace?.slice(0, 2) ?? ''] ?? '')}${r.kommune ? `, ${esc(r.kommune)}` : ''}${r.status ? `, <span class="warn">${esc(r.status)}</span>` : ''}</div>${r.avvik ? `<div class="sure warn">${esc(rTxt(r))}</div>` : ''}</td>
         <td class="num">${r.aarSum ? `${fmtKr(r.aarSum)}<div class="sure">${r.aarAar}</div>` : '–'}</td><td class="num mhide">${r.inntekter != null ? `${fmtKr(r.inntekter)}<div class="sure">${r.regnAar}</div>` : '–'}</td>
-        <td class="num">${r.margin != null ? `${p1(r.margin)}${r.marginPct != null ? `<div class="sure">høyere enn ${r.marginPct}&nbsp;% av like aktører</div>` : ''}` : '–'}</td>
+        <td class="num">${r.margin != null ? `${p1(r.margin)}${r.marginPct != null ? `<div class="sure">${sml(r.marginPct)} av like aktører</div>` : ''}` : '–'}</td>
         <td class="num mhide">${r.lonnPerAnsatt != null ? fmtKr(r.lonnPerAnsatt) : '–'}</td><td class="num">${V.id === 'leder' && r.lederMotSnitt ? ganger(r.lederMotSnitt) + `<div class="sure">${r.leder ? fmtKr(r.leder) : ''}</div>` : V.kol[1](r)}</td></tr>`).join('')
     }</tbody>`;
     if (!l.length) tab.innerHTML = '<tbody><tr><td>Ingen mottakere passer filteret.</td></tr></tbody>';
