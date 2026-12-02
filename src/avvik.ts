@@ -186,7 +186,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
         const navn = r.postnavn.replace(/,?\s*overslagsbevilgning$/i, '');
         const sum = tall(r.sum_avvik_kr), endret = tall(r.sum_endret_i_lopet_av_aret_kr), over = tall(r.ar_over_vedtatt), lo = tall(r.minste_avvik_pst), hi = tall(r.storste_avvik_pst);
         return {
-          navn: navn === r.kapittelnavn ? navn : `${navn} (${r.kapittelnavn})`, lenke: id ? `#n-${id}` : '',
+          navn: navn.toLowerCase().startsWith(r.kapittelnavn.toLowerCase()) ? navn : `${navn} (${r.kapittelnavn})`, lenke: id ? `#n-${id}` : '',
           tekst: `${over === n ? `Kostet mer enn vedtatt alle ${n} årene, mellom ${nf(lo)} og ${nf(hi)} % over per år.` : `Kostet mer enn vedtatt ${over} av ${n} år.`}${endret > 0 ? ` Stortinget økte bevilgningen underveis med til sammen ${kroner(endret)}.` : ''}`,
           tall: `+${kroner(sum)}`, under: `over vedtatt, ${per}`, sort: sum, kilde: siste(overJ.kilder, /Utgifter/),
         };
@@ -434,7 +434,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
         return {
           navn, lenke: id ? `#n-${id}` : '',
           tekst: `${navn} brukte ${nf(k, 0)} kr per gjennomsnittlige behandling (DRG-poeng) i ${ak}, mot ${nf(km, 0)} kr i midten av de andre foretakene (${fortegn(rel.kostnad)}). Pasienter med fysisk sykdom (somatikk) ventet i snitt ${nf(v, 0)} dager i ${av}, mot ${nf(vm, 0)} dager. ${nf(f, 1)} % fikk behandling senere enn fristen de hadde krav på i ${af}, mot ${nf(fm, 1)} %.`,
-          tall: fortegn(rel[vis]), under: `${MAAL[vis][rel[vis] > 0 ? 0 : 1]} enn de andre`, sort: ugunstig.length * 10 + Math.abs(rel[vis]),
+          tall: fortegn(rel[vis]), under: `${MAAL[vis][rel[vis] > 0 ? 0 : 1]} enn de andre${ugunstig.length > 1 ? `, og ${ugunstig.filter((m) => m !== vis).map((m) => `${MAAL[m][0]} (${fortegn(rel[m])})`).join(' og ')}` : ''}`, sort: ugunstig.length * 10 + Math.abs(rel[vis]),
           kilde: (hfJ.kilder as Kilde[])[vis === 'kostnad' ? 0 : vis === 'ventetid' ? 1 : 2], verdi: Math.round(rel[vis] * 1000) / 1000,
         };
       }).sort((a, b) => b.sort - a.sort),
@@ -528,7 +528,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
     hentJson('data/innsikt/sykehjem.json').catch(() => null), hentTekst('data/innsikt/sykehjem.csv').catch(() => ''),
   ]);
   const kommuneNode = (nr: string) => (byId.has(`kommune-${nr}`) ? `#n-kommune-${nr}` : '');
-  const poeng = (x: number) => `${nf(Math.abs(x), 1)} karakterpoeng ${x < 0 ? 'mindre' : 'mer'}`;
+  const poeng = (x: number) => `${nf(Math.abs(x), 1)} grunnskolepoeng ${x < 0 ? 'mindre' : 'mer'}`;
   if (skJ && skC) {
     const a1 = skJ.aar as number, a0 = a1 - 1, [p0, p1] = skJ.perioder as string[];
     typer.push({
@@ -541,7 +541,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
         const dyr = r.avvik === 'dyrere og svakere';
         return {
           navn: r.kommune, lenke: kommuneNode(r.kommunenr),
-          tekst: `${r.kommune} brukte ${hele(tall(r[`kr_per_innbygger_6_15_${a1}`]))} per innbygger 6–15 år på grunnskolen i ${a1}, mot ${hele(tall(r[`median_like_kommuner_${a1}`]))} i midten av like kommuner (${fortegn(d)}). Elevene på ungdomstrinnet fikk ${poeng(b1)} enn bakgrunnen tilsier i ${p1}, og ${poeng(b0)} i ${p0}.`,
+          tekst: `${r.kommune} brukte ${hele(tall(r[`kr_per_innbygger_6_15_${a1}`]))} per innbygger 6–15 år på grunnskolen i ${a1}, mot ${hele(tall(r[`median_like_kommuner_${a1}`]))} i midten av like kommuner (${fortegn(d)}). Elevene på ungdomstrinnet fikk ${poeng(b1)} enn bakgrunnen tilsier i ${p1}, og ${poeng(b0)} i ${p0}. Ett grunnskolepoeng er en tidel karakter i snitt i hvert fag, så ${nf(Math.abs(b1), 1)} poeng er som om hver elev fikk ${nf(Math.abs(b1) / 10, 2)} karakter ${b1 < 0 ? 'lavere' : 'høyere'} i alle fag.`,
           tall: fortegn(d), under: dyr ? 'bruker mer, elevene lærer mindre enn forventet' : 'bruker mindre, elevene lærer mer enn forventet',
           sort: (dyr ? 10 : 0) + Math.abs(d), kilde: (skJ.kilder as Kilde[])[1], verdi: Math.round(d * 1000) / 1000,
         };
@@ -550,17 +550,17 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
     });
   }
   if (shJ && shC) {
-    const a1 = shJ.aar as number, a0 = a1 - 1, t2 = (x: string) => (x === '' ? 'ikke oppgitt' : nf(tall(x), 2));
+    const a1 = shJ.aar as number, a0 = a1 - 1, t2 = (x: string) => (x === '' ? 'ikke oppgitt' : `${nf(Math.round(tall(x) * 60), 0)} minutter`); // timer per uke som minutter, som er lettere å se for seg
     typer.push({
       id: 'sykehjem', chip: 'Sykehjem', tittel: 'Kommuner der en sykehjemsplass koster mye mer, uten mer tid med lege og fysioterapeut',
-      klart: 'Hva en sykehjemsplass koster, sammenlignet med like kommuner, og hvor mange timer med lege og fysioterapeut beboerne får hver uke. Her er kommunene der plassen er mye dyrere uten at beboerne får mer av den helsehjelpen, og de der plassen er mye billigere og beboerne får mye mindre.',
+      klart: 'Hva en sykehjemsplass koster, sammenlignet med like kommuner, og hvor mye tid med lege og fysioterapeut hver beboer får i uka. Her er kommunene der plassen er mye dyrere uten at beboerne får mer av den helsehjelpen, og de der plassen er mye billigere og beboerne får mye mindre.',
       regel: `En plass koster minst ${nf(shJ.regel.grense * 100, 0)} % mer enn midten av like kommuner (samme KOSTRA-gruppe) både i ${a0} og ${a1}, og beboerne får like mange eller færre timer med både lege og fysioterapeut som i like kommuner i ${a1}. Eller: minst ${nf(shJ.regel.grense * 100, 0)} % billigere begge årene, og minst ${nf(shJ.regel.lav_kvalitet * 100, 0)} % færre timer med både lege og fysioterapeut.`,
       rang: 'Dyrere uten mer helsehjelp først, deretter hvor stor forskjellen i kostnad er',
       rader: csv(shC).filter((r) => r.avvik).map((r) => {
         const d = tall(r[`forskjell_${a1}_pst`]) / 100, dyr = r.avvik === 'dyrere uten mer helsehjelp';
         return {
           navn: r.kommune, lenke: kommuneNode(r.kommunenr),
-          tekst: `En kommunal sykehjemsplass kostet ${hele(tall(r[`kr_per_plass_${a1}`]))} i ${a1}, mot ${hele(tall(r[`median_like_kommuner_${a1}`]))} i midten av like kommuner (${fortegn(d)}; ${a0}: ${fortegn(tall(r[`forskjell_${a0}_pst`]) / 100)}). Beboerne fikk ${t2(r[`legetimer_per_beboer_uke_${a1}`])} legetimer og ${t2(r[`fysioterapitimer_per_beboer_uke_${a1}`])} fysioterapitimer i uka, mot ${t2(r.legetimer_per_beboer_uke_median_like_kommuner)} og ${t2(r.fysioterapitimer_per_beboer_uke_median_like_kommuner)} i like kommuner.`,
+          tekst: `En kommunal sykehjemsplass kostet ${hele(tall(r[`kr_per_plass_${a1}`]))} i ${a1}, mot ${hele(tall(r[`median_like_kommuner_${a1}`]))} i midten av like kommuner (${fortegn(d)}; ${a0}: ${fortegn(tall(r[`forskjell_${a0}_pst`]) / 100)}). Hver beboer fikk i snitt ${t2(r[`legetimer_per_beboer_uke_${a1}`])} med lege og ${t2(r[`fysioterapitimer_per_beboer_uke_${a1}`])} med fysioterapeut i uka, mot ${t2(r.legetimer_per_beboer_uke_median_like_kommuner)} og ${t2(r.fysioterapitimer_per_beboer_uke_median_like_kommuner)} i like kommuner.`,
           tall: fortegn(d), under: dyr ? 'dyrere per plass, ikke mer lege og fysio' : 'billigere per plass, mye mindre lege og fysio',
           sort: (dyr ? 10 : 0) + Math.abs(d), kilde: (shJ.kilder as Kilde[])[0], verdi: Math.round(d * 1000) / 1000,
         };
@@ -658,7 +658,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
         return {
           navn: akronym(r.navn), lenke: orgLenke(r.orgnr),
           tekst: `${av.map((a) => beskriv[a](r)).join('. ')}.${penger(r) ? ` Får ${penger(r)}.` : ' Beløpet er ikke oppgitt i kildene, for eksempel en kontrakt der kunngjøringen ikke har verdi.'}`,
-          tall: r.aarSum + r.kontrakt ? kroner(r.aarSum + r.kontrakt) : 'Ukjent beløp', under: (r as mott.Rad & { aarBeregnet?: boolean }).aarBeregnet ? 'offentlige penger, delvis anslått' : 'offentlige penger', sort: r.aarSum + r.kontrakt, kilde: rrk(r.orgnr), grupper: av.map((a) => UNDER_ID[a]),
+          tall: r.aarSum + r.kontrakt ? kroner(r.aarSum + r.kontrakt) : 'Ukjent beløp', under: `${av.map((a) => UNDER_CHIP[a].toLowerCase()).join(', ')}${av.length ? ' · ' : ''}${(r as mott.Rad & { aarBeregnet?: boolean }).aarBeregnet ? 'offentlige penger, delvis anslått' : 'offentlige penger'}`, sort: r.aarSum + r.kontrakt, kilde: rrk(r.orgnr), grupper: av.map((a) => UNDER_ID[a]),
         };
       }).sort((a, b) => b.sort - a.sort),
       metode: `${reglerM.map((id) => `${regel(id)!.tittel}: ${regel(id)!.regel}`).join(' ')} ${meta.metode.peer}`,
@@ -680,7 +680,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
         rader: l.map(({ r, ld }) => ({
           navn: r.navn, lenke: `#o-${r.orgnr}`,
           tekst: `${ld ? `Topplederen (${ld.rolle.toLowerCase()}) fikk ${kroner(r.leder!)} i samlet godtgjørelse i ${ld.aar}` : `Topplederen fikk ${kroner(r.leder!)} i samlet godtgjørelse`}. En ansatt koster i snitt ${kroner(Math.round((r.lonnPerAnsatt ?? r.leder! / r.lederMotSnitt!) / 1e3) * 1e3)} i lønn, pensjon og arbeidsgiveravgift.`,
-          tall: `${nf(r.lederMotSnitt!)} ganger`, under: 'lønnskostnaden per ansatt', sort: r.lederMotSnitt!,
+          tall: `${nf(r.lederMotSnitt!)} ganger`, under: 'lederens lønn mot det en ansatt koster', sort: r.lederMotSnitt!,
           kilde: ld?.url ? { tittel: `${r.navn}: lederlønn ${ld.aar}`, url: ld.url } : meta.kilder.lederlonn ? { tittel: meta.kilder.lederlonn.tittel, url: meta.kilder.lederlonn.url } : undefined,
         })).sort((a, b) => b.sort - a.sort),
         metode: `${meta.metode.lederMotSnitt} ${lr.regel}`, forbehold: [lr.forbehold,
@@ -702,6 +702,8 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
       t.rader.forEach((r, i) => {
         if (!r.lenke || !r.lenke.startsWith('#')) return;
         const p = per.get(r.lenke) ?? { navn: r.navn, treff: [] };
+        // Revisjonsradene kan være et signal («Bare 6 av 38 …»), så navnet hentes helst fra en liste der raden er virksomheten
+        if (t.id !== 'revisjon' && p.treff.every((x) => x.t.id === 'revisjon')) p.navn = r.navn;
         if (!p.treff.some((x) => x.t === t)) p.treff.push({ t, plass: i + 1 });
         per.set(r.lenke, p);
       });

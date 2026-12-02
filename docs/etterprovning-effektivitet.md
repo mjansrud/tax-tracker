@@ -351,3 +351,17 @@ enn nødvendig. Nå:
   et område. Undersøkelsen av materiellinvesteringene i forsvaret er nå knyttet til Forsvarsmateriell (kap. 1760).
 
 Konsulentlisten viser også kjøpene år for år for hver virksomhet.
+
+## Tredje lesetest på mobil
+
+Hele «Alle avvik» ble lest på en iPhone-skjerm (390 px), rad for rad, med spørsmålet «skjønner en politiker uten forkunnskap hva tallet betyr?». Det som stoppet leseren, og hva som ble endret:
+
+| Hvor | Hva stoppet | Endring |
+|---|---|---|
+| Sykehjem | «0,39 legetimer i uka» er vanskelig å se for seg | Vises som minutter: «23 minutter med lege» |
+| Skoler | «1,1 karakterpoeng» sa ikke hvor mye det er | Kalles grunnskolepoeng, og raden sier at 1,1 poeng er som 0,11 karakter lavere i alle fag |
+| Mottakere | Raden viste bare beløpet, ikke hvorfor mottakeren er på listen | Grunnen står foran beløpet, for eksempel «høy margin · offentlige penger» |
+| Sykehus | Foretak med to avvik ble rangert over et med større avvik, uten at det syntes | Raden nevner begge avvikene, for eksempel «flere som venter for lenge, og lengre ventetid (+34 %)» |
+| På flere lister | Øverste rad het «Bare 6 av 38 forsvarsinvesteringer …», som er et revisjonssignal og ikke en virksomhet | Navnet hentes fra en liste der raden er virksomheten (Forsvarsmateriell) |
+| Over budsjett | «Sykepenger for arbeidstakere mv. (Sykepenger)» | Kapitlet gjentas ikke når postnavnet allerede begynner med det |
+| Lederlønn | «lønnskostnaden per ansatt 11,1 ganger» | «lederens lønn mot det en ansatt koster: 11,1 ganger» |
