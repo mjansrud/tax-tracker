@@ -512,6 +512,14 @@ svg text.forste{fill:var(--accink);font-size:12px;font-weight:500;animation:fors
 .fslalle .fsl th,.fslalle .fsl td{font-size:13px}
 @media (max-width:600px){.fslvelg select{display:block;margin:6px 0 0;width:100%}}
 @media (max-width:600px){#fsltab th:first-child,#fsltab td:first-child,#fsltab th:nth-child(4),#fsltab td:nth-child(4),#fsltab .sure{display:none}#fsltab{font-size:13px}#fsltab td,#fsltab th{padding:6px 3px}}
+
+/* Avvik i din kommune (src/kommuneavvik.ts) */
+.kvelg span{display:block;font-size:14px;font-weight:600;margin-bottom:4px}
+.ksub{font-size:16px;margin:22px 0 4px}
+.ktab{overflow-x:auto}.ktab th{text-align:left;font-size:13px;color:var(--mut);font-weight:600;padding:6px 4px;border-bottom:1px solid var(--line)}.ktab th.num{text-align:right}
+.ktab tr.kav td{font-weight:600}.ktab tr.kav td .sure{font-weight:400}
+.avgr .avkort{max-width:520px;margin-bottom:12px}
+@media (max-width:700px){.ktab .mhide{display:none}.ktab table{font-size:13px}.ktab th{white-space:normal;line-height:1.2}.ktab td,.ktab th{padding:7px 3px}.ktab th.num{max-width:72px}}
 .dinskatt{margin:14px 0 18px;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:var(--card,transparent);max-width:720px}
 .dinskatt h2{font-size:18px;margin:0 0 6px}
 .dinskatt label{display:block;font-size:15px;margin-bottom:6px}

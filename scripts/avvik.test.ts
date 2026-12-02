@@ -63,3 +63,18 @@ test('avvikslisten bruker ikke ladede ord', () => {
   const kilde = readFileSync(join(ROOT, 'src/avvik.ts'), 'utf8');
   assert.doesNotMatch(kilde, /sløs|skandal|bortkast|misbruk/i);
 });
+
+test('kommuner: hvert avvik følger regelen begge år, og tittelen teller kommunene med avvik', () => {
+  const f = json('kommuner-kostra'), rader = csv('kommuner-kostra'), { grense, min_kr: minKr } = f.regel;
+  const forrige = `median_like_kommuner_kr_${f.aar - 1}`;
+  for (const r of rader.filter((x) => x.avvik)) {
+    const v = Number(r.kommunen_kr), m = Number(r.median_like_kommuner_kr), d = Number(r.forskjell_kr_per_innbygger);
+    const opp = r.avvik === 'høyere';
+    assert.ok(opp ? v >= m * (1 + grense) - 1 && d >= minKr : v <= m * (1 - grense) + 1 && -d >= minKr, `${r.kommune} ${r.tjenesteomrade}`);
+    assert.ok(r[forrige] !== '', `${r.kommune} ${r.tjenesteomrade} mangler året før`);
+  }
+  assert.equal(forsteTall(f.tittel), new Set(rader.filter((x) => x.avvik).map((x) => x.kommunenr)).size);
+  // JSON-en som siden viser, og CSV-en som pressen laster ned, har de samme avvikene
+  const iJson = Object.values(f.kommuner as Record<string, { r: (unknown[] | null)[] }>).reduce((s, k) => s + k.r.filter((x) => x?.[3]).length, 0);
+  assert.equal(iJson, rader.filter((x) => x.avvik).length);
+});

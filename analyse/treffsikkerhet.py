@@ -113,6 +113,8 @@ def overslag(hist, regn):
             "Beløpene er løpende kroner. Prisvekst og regulering av grunnbeløpet (G) som ble høyere enn antatt, spesielt i 2022 "
             "og 2023, forklarer en del av avviket for ytelser som følger G.",
             "Poster som har skiftet nummer eller navn i perioden er ikke med.",
+            "«Forventet ved tilfeldighet» forutsetter at årene er uavhengige. Det er de ikke: et anslag som bygger på feil forutsetning, "
+            "bommer gjerne i samme retning flere år. Tallet er derfor et grovt sammenligningsgrunnlag, ikke en statistisk test.",
         ],
         'legitime_forklaringer': [
             "Regelstyrte ordninger skal betale ut til alle som har rett, uansett hva som ble anslått.",

@@ -29,6 +29,7 @@ def ganger(f: float) -> str:
 
 def main():
     k = kpi()
+    lonnsindeks = {int(r['aar']): float(r['indeks']) for r in les('ssb-lonn.csv')}
     fast = {å: k[ÅR[-1]] / k[å] for å in ÅR}
     kons = defaultdict(lambda: defaultdict(float))
     typ = defaultdict(lambda: defaultdict(float))
@@ -104,6 +105,10 @@ def main():
         'kilder': dfo_kilder(('raadata',)) + [{'tittel': 'SSB tabell 03014: Konsumprisindeks, årsgjennomsnitt',
                                                 'url': 'https://www.ssb.no/statbank/table/03014', 'lisens': 'CC BY 4.0'}],
         'forbehold': [
+            # Konsulentpriser følger lønningene mer enn konsumprisene. Vis at valget av indeks ikke snur konklusjonen.
+            f"Faste kroner er regnet med konsumprisindeksen. Konsulentpriser følger ofte lønnsveksten, som var høyere. Med SSBs "
+            f"årslønnsindeks i stedet blir endringen for de {len(alle)} virksomhetene {prosent(tot_felles[ÅR[-1]] / (tot_felles[ÅR[0]] * lonnsindeks[ÅR[-1]] / lonnsindeks[ÅR[0]]) - 1)} "
+            f"i stedet for {prosent(real)}, altså samme retning.",
             "Bare virksomheter som fører regnskap direkte mot bevilgningen (bruttobudsjetterte) er med. Universiteter, "
             "høyskoler og andre nettobudsjetterte virksomheter, helseforetak og statlige selskaper er ikke med.",
             "Hvordan kjøp føres (konsulent eller annen fremmed tjeneste, art 675–679) varierer mellom virksomheter. I de samme "
