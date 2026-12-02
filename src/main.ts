@@ -515,7 +515,7 @@ function sigCard(s: Signal, withGo = false) {
   const src = s.kilder.map((k) => `<a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a>`).join(' · ');
   return `<article class="sig ${s.styrke === 'ukjent' ? 'ukjent' : s.styrke === 'lav' ? 'lav' : ''}">
     <span class="tag">${esc(SIGTYPE[s.type] ?? s.type)}</span>${s.styrke === 'ukjent' ? '<span class="tag calc">Hull i dataene</span>' : ''}
-    <h4>${esc(s.tittel)}</h4><p>${esc(s.sammendrag)}</p>${tall}
+    <${withGo ? 'h3' : 'h4'}>${esc(s.tittel)}</${withGo ? 'h3' : 'h4'}><p>${esc(s.sammendrag)}</p>${tall}
     ${s.mulige_forklaringer ? `<p class="why"><b>Kan ha en god grunn:</b> ${esc(s.mulige_forklaringer)}</p>` : GENERELL[s.type] ? `<p class="why"><b>Kan ha en god grunn</b> (generelt for denne typen signal, ikke undersøkt for akkurat dette)<b>:</b> ${esc(GENERELL[s.type])}</p>` : ''}
     ${src ? `<p class="s">Kilde: ${src}${s.sikkerhet ? ` · Sikkerhet: ${esc(s.sikkerhet)}` : ''}</p>` : ''}
     ${withGo ? `<button class="go" data-go="${esc(s.noder[0])}">Vis i flyten ›</button>` : ''}</article>`;
@@ -1402,7 +1402,7 @@ function kommuneHtml(kode: string, panel = false) {
     <p class="sub">Til sammen ${nok(sumK)} per innbygger, mot ${nok(sumM)} i en typisk kommune. Oransje betyr minst 50 % over typisk kommune. Små kommuner, spredt bosetting og alderssammensetning gir store forskjeller, så høye tall er et spørsmål, ikke en dom. <a href="#kommune">Sammenlign</a></p>`;
   return `<h3>${esc(k.navn)} <span class="sub">(kommunenr. ${kode})</span></h3>
     <p>Netto driftsutgifter per innbygger i ${K.aar}: <b>${nok(sumK)}</b>. Snittet for hele landet er ${nok(sumL)}, og den typiske kommunen bruker ${nok(sumM)}.</p>
-    <div class="scroll"><table class="ktab"><thead><tr><th>Tjeneste, kr per innbygger</th><th class="num">${esc(k.navn)}</th><th class="num">Snitt i landet</th><th class="num">Typisk kommune</th><th class="kbar"></th></tr></thead><tbody>${rows}</tbody></table></div>
+    <div class="scroll"><table class="ktab"><thead><tr><th>Tjeneste, kr per innbygger</th><th class="num">${esc(k.navn)}</th><th class="num">Snitt i landet</th><th class="num">Typisk kommune</th><th class="kbar"><span class="vh">Stolpe</span></th></tr></thead><tbody>${rows}</tbody></table></div>
     <p class="kleg"><span><i></i>Kommunen</span><span><i class="hi"></i>Minst 50 % over typisk kommune</span><span><i class="m"></i>Typisk kommune (median). Stolpen er full ved dobbelt så mye.</span></p>
     ${kommuneUtvikling(kode, k.navn)}
     ${dinKommuneskatt(k)}
@@ -1420,7 +1420,7 @@ function kommuneUtvikling(kode: string, navn: string) {
   const maks = Math.max(...rader.map((r) => Math.max(r.k, r.l)));
   return `<h4>Utviklingen ${f.a}–${s.a}</h4>
     <p>Fra ${f.a} til ${s.a} endret netto driftsutgifter per innbygger seg med <b>${vekst(f.k, s.k)}</b> i ${esc(navn)} og ${vekst(f.l, s.l)} i hele landet. ${esc(navn)} lå ${mot(f) === 'som landet' ? 'omtrent som landet' : `${mot(f)} landet`} i ${f.a} og ${mot(s) === 'som landet' ? 'omtrent som landet' : mot(s)} i ${s.a}.</p>
-    <div class="scroll"><table class="ktab kutv"><thead><tr><th>År</th><th class="num">${esc(navn)}</th><th class="num">Landet</th><th class="num">Mot landet</th><th class="kbar"></th></tr></thead><tbody>${rader.map((r) => `<tr><td>${r.a}</td><td class="num"><b>${nok(r.k)}</b></td><td class="num">${nok(r.l)}</td><td class="num">${mot(r)}</td><td class="kbar"><div class="kb" title="${esc(navn)} ${r.a}"><i style="width:${(r.k / maks * 100).toFixed(1)}%"></i><b style="left:${(r.l / maks * 100).toFixed(1)}%"></b></div></td></tr>`).join('')}</tbody></table></div>
+    <div class="scroll"><table class="ktab kutv"><thead><tr><th>År</th><th class="num">${esc(navn)}</th><th class="num">Landet</th><th class="num">Mot landet</th><th class="kbar"><span class="vh">Stolpe</span></th></tr></thead><tbody>${rader.map((r) => `<tr><td>${r.a}</td><td class="num"><b>${nok(r.k)}</b></td><td class="num">${nok(r.l)}</td><td class="num">${mot(r)}</td><td class="kbar"><div class="kb" title="${esc(navn)} ${r.a}"><i style="width:${(r.k / maks * 100).toFixed(1)}%"></i><b style="left:${(r.l / maks * 100).toFixed(1)}%"></b></div></td></tr>`).join('')}</tbody></table></div>
     <p class="sub">Løpende kroner, ikke justert for prisvekst; derfor er sammenligningen med landet hvert år det sikreste. Streken er landet. Samme tjenesteområder som over.${H.grenseendring[kode] ? ` ${esc(H.grenseendring[kode])}` : ''} Kilde: <a href="${esc(H.kilde.url)}" rel="noopener">${esc(H.kilde.tittel)}</a>.</p>`;
 }
 

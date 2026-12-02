@@ -111,7 +111,7 @@ svg .grid{stroke:var(--line)}svg .p50{stroke:var(--sky);stroke-width:3;fill:none
 /* Signalkort */
 .sig{border-left:4px solid var(--acc);background:var(--card);border-radius:0 10px 10px 0;padding:14px 16px;margin-top:12px}
 .sig.ukjent{border-left-color:var(--mut)}.sig.lav{border-left-color:var(--sky)}
-.sig h4{margin:0 0 6px;font:600 16px/1.3 Outfit,sans-serif}
+.sig :is(h3,h4){margin:0 0 6px;font:600 16px/1.3 Outfit,sans-serif}
 .sig p{margin:6px 0 0;font-size:15px}
 .sig .why{color:var(--mut);font-size:14px}
 .sig dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(130px,100%),1fr));gap:8px;margin:10px 0 0}
@@ -167,8 +167,8 @@ footer{border-top:1px solid var(--line)}
 .sb b{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--node)}
 .spent .sub{margin-top:6px}
 .sec3{font:600 22px/1.2 Outfit,sans-serif;margin:48px 0 8px}
-.ptable td.hot{color:var(--acc);font-weight:600}
-.ktab td.hot,.ktab td.hot b{color:var(--acc)}
+.ptable td.hot{color:var(--accink);font-weight:600}
+.ktab td.hot,.ktab td.hot b{color:var(--accink)}
 
 /* Bistand (src/bistand.ts) */
 .blink{margin:14px 0 0;padding:10px 12px;border-radius:10px;background:var(--soft);font-weight:600}
