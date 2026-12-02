@@ -460,7 +460,7 @@ svg text.forste{fill:var(--accink);font-size:12px;font-weight:500;animation:fors
 .avkort li a,.avkort li span{color:var(--ink);flex:1;min-width:0}.avkort li b{font:600 15px/1.4 Outfit,sans-serif;white-space:nowrap;font-variant-numeric:tabular-nums}
 @media(max-width:600px){.avgrid{grid-template-columns:1fr}}
 .avtal{font-size:12px;color:var(--mut);margin:0 0 4px}
-@media(max-width:600px){.avchips{gap:6px}.avchips a{min-height:36px;padding:4px 11px;font-size:14px}}
+@media(max-width:600px){.avchips{gap:6px;flex-wrap:nowrap;overflow-x:auto;margin-left:-16px;margin-right:-16px;padding:2px 16px 8px;scrollbar-width:none;scroll-padding:0 16px}.avchips::-webkit-scrollbar{display:none}.avchips a{flex:none;min-height:36px;padding:4px 11px;font-size:14px}}
 
 /* Bare for skjermlesere */
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
