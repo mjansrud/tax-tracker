@@ -924,6 +924,8 @@ function setupSearch() {
   const nokkel = (x: string) => norm(x).replace(/\s*\(.*?\)\s*/g, ' ').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
   // Signalene er også søkbare, så «konsulent» eller «Nav» gir funnene først.
   const extraOf = () => groupedSignals(G.signaler.filter((s) => s.styrke !== 'ukjent')).map((s) => ({ id: s.noder[0], navn: s.tittel, sub: 'Signal', txt: `${s.tittel} ${s.sammendrag}` }))
+    .concat([{ id: '#endring', navn: `Største økninger og nedganger fra ${G.meta.aar - 1} til ${G.meta.aar}`, sub: 'Tabell', txt: 'endring endringer økning økninger økt kutt kuttet nedgang reduksjon redusert fra i fjor største økning største kutt vekst' },
+      { id: '#/effektivitet', navn: 'Effektivitet og avvik: revisjonsfunn, kostnadsvekst, konsulenter og innkjøp', sub: 'Side', txt: 'sløsing sløseri bortkastet misbruk ineffektiv ineffektivitet avvik revisjon riksrevisjonen' }])
     .concat([{ id: '#forslag', navn: `Budsjettet for ${forslagAar}: regjeringens forslag og partienes alternativer`, sub: 'Tabell', txt: `${forslagAar} forslag alternativt alternative budsjett budsjetter partiene rammeområder rammevedtak finansinnstillingen regjeringens forslag` }]);
   const SYNONYM: Record<string, string> = { 'sykelønn': 'sykepenger', statsbudsjettet: 'statskassen', statsbudsjett: 'statskassen', budsjettet: 'statskassen',
     trygd: 'folketrygden', arbeidsledighet: 'dagpenger', ledighetstrygd: 'dagpenger',
@@ -1396,11 +1398,12 @@ function setupChanges() {
     .filter((r) => r.prev >= 2e8 && !r.n.tidligereNavn?.[prevY]);
   const byKr = rows.slice().sort((a, b) => (b.now - b.prev) - (a.now - a.prev)).slice(0, 10);
   const byPct = rows.filter((r) => r.now >= 1e9).sort((a, b) => b.now / b.prev - a.now / a.prev).slice(0, 10);
+  const byNed = rows.filter((r) => r.now < r.prev).sort((a, b) => (a.now - a.prev) - (b.now - b.prev)).slice(0, 10);
   const li = (r: typeof rows[number]) => `<li><button data-go="${esc(r.n.id)}">${esc(label(r.n))}</button><span>${r.now >= r.prev ? '+' : '−'}${fmtKr(Math.abs(r.now - r.prev))} · ${r.now >= r.prev ? '+' : '−'}${pct(Math.abs(r.now / r.prev - 1))}</span></li>`;
   const ks = [G.kilder[`saldert${prevY}`], G.kilder.saldert].filter(Boolean);
   const kpiR = KPI_AAR[String(G.meta.aar - 1)] && KPI_AAR[String(G.meta.aar - 2)] ? KPI_AAR[String(G.meta.aar - 1)] / KPI_AAR[String(G.meta.aar - 2)] - 1 : null;
   $('chsrc').innerHTML = `Slik er tallene beregnet: saldert budsjett ${G.meta.aar} minus saldert budsjett ${prevY} for samme kapittelnummer, ikke justert for prisstigning.${kpiR ? ` Til sammenligning steg konsumprisene ${pct(kpiR)} fra ${G.meta.aar - 2} til ${G.meta.aar - 1} (SSB).` : ''} Kilder: ${ks.map((k) => `<a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a>`).join(' og ')}.`;
-  $('changes').innerHTML = `<div><h3>Mest økning i kroner</h3><ul class="lst">${byKr.map(li).join('')}</ul></div><div><h3>Mest økning i prosent (kapitler over 1 mrd)</h3><ul class="lst">${byPct.map(li).join('')}</ul></div>`;
+  $('changes').innerHTML = `<div><h3>Mest økning i kroner</h3><ul class="lst">${byKr.map(li).join('')}</ul></div><div><h3>Mest økning i prosent (kapitler over 1 mrd)</h3><ul class="lst">${byPct.map(li).join('')}</ul></div>${byNed.length ? `<div><h3>Mest nedgang i kroner</h3><ul class="lst">${byNed.map(li).join('')}</ul></div>` : ''}`;
 }
 
 // ---------- KOSTRA: kommunene ----------
