@@ -5,7 +5,7 @@ store-norske;Store Norske Spitsbergen Kulkompani AS;selskap;951;
 investinor;Investinor AS;selskap;952;
 petoro;Petoro AS;selskap;954,2440:30;Forvalter statens direkte eierandeler i olje- og gassfelt (SDØE). Kapittel 954 er driften av selskapet. Post 2440.30 er statens andel av investeringene i feltene, som går til feltene sammen med de andre eierne.
 ife;Institutt for energiteknikk;stiftelse;908;
-forskningsradet;Norges forskningsråd;virksomhet;285,920;Får penger fra flere departementer. Kapitler under departementer vi ikke har lagt inn ennå er ikke med.
+forskningsradet;Norges forskningsråd;virksomhet;285,920,118:77,161:74,201:70,226:71,325:70,400:73,500:72,601:74,780:70,800:70,1137:71,1137:72,1301:71,1301:72,1410:71,1410:73,1500:71,1600:71,1700:72,1850:73;Får penger fra mange departementer: hele kap. 285 og 920 og postene som er øremerket Forskningsrådet i de andre kapitlene.
 helse-sor-ost;Helse Sør-Øst RHF;foretak;732:72;Basisbevilgningen står per RHF i budsjettet. Innsatsstyrt finansiering og momskompensasjon er fordelt på RHF-ene etter regionens kostnader (beregnet). Andre poster i kapittel 732 er ikke fordelt.
 helse-vest;Helse Vest RHF;foretak;732:73;Basisbevilgningen står per RHF i budsjettet. Innsatsstyrt finansiering og momskompensasjon er fordelt på RHF-ene etter regionens kostnader (beregnet). Andre poster i kapittel 732 er ikke fordelt.
 helse-midt-norge;Helse Midt-Norge RHF;foretak;732:74;Basisbevilgningen står per RHF i budsjettet. Innsatsstyrt finansiering og momskompensasjon er fordelt på RHF-ene etter regionens kostnader (beregnet). Andre poster i kapittel 732 er ikke fordelt.
@@ -19,7 +19,7 @@ nrk;Norsk rikskringkasting AS (NRK);selskap;335:79;Statens tilskudd til NRK ette
 bane-nor;Bane NOR SF;selskap;1352:71,1352:72,1352:73;Jernbanedirektoratet kjøper drift, vedlikehold, fornying og investeringer i jernbanenettet av Bane NOR. Postene går i sin helhet til foretaket.
 statsgjeld;Långivere til staten (eiere av statsobligasjoner og statskassevekslere);gruppe;1650:89,1651:98;Renter og avdrag på statens innenlandske gjeld. Hvem som eier statsobligasjonene, er ikke offentlig per eier.
 nye-veier;Nye Veier AS;selskap;1321:70;Statens tilskudd til det statlige veiselskapet. Nye Veier kjøper selv inn bygging og drift.
-enova;Enova SF (Klima- og energifondet);selskap;1428:50;Overføring til fondet som Enova forvalter. Hvem Enova gir støtte til, står i Støtteregisteret.
+enova;Enova SF (Klima- og energifondet);selskap;1428:50,1825:50;Overføring til fondet som Enova forvalter. Hvem Enova gir støtte til, står i Støtteregisteret.
 ukraina-militaer;Ukraina (militær støtte);stat;1750:79;Tilskudd til militær støtte for Ukraina gjennom Nansen-programmet. Mye går via fond og innkjøpsordninger med allierte.
 afp;Pensjonister med avtalefestet pensjon (AFP) i privat sektor;gruppe;666:70;Statens tilskudd til AFP-ordningen i privat sektor. Utbetales av Fellesordningen for AFP.
 norgespris;Husholdninger med Norgespris på strøm;gruppe;1820:77;Staten dekker forskjellen mellom markedsprisen og fastprisen for husholdninger som har valgt Norgespris. Beløpet følger strømprisen.
