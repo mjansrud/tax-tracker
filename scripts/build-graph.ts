@@ -193,6 +193,8 @@ const virksomheter: any[] = [];
   const byOrg = new Map<string, any>();
   const navnTil = new Map<string, string>();
   for (const n of Object.values(noder)) if (n.type === 'kapittel' || n.type === 'mottaker') navnTil.set(slug(n.navn), navnTil.get(slug(n.navn)) ?? n.id);
+  // Virksomheter som står med et annet hovedkapittel i rådataene enn kapitlet de forvalter
+  const KAP_FOR: Record<string, string> = { '916075855': 'kap-1760' }; // Forsvarsmateriell (står med kap. 1633 i rådataene)
   const NETTO = new Set(['1632', '1633']); // nettoordning for merverdiavgift: ikke virksomhetens eget kapittel
   for (const m of rm) {
     const f = `data/seed/regnskap/virksomheter-${m.aar}.csv`;
@@ -205,7 +207,7 @@ const virksomheter: any[] = [];
       v.navn = r.navn;
       const kons = num(r.konsulent_okonomi_juss) + num(r.konsulent_ikt) + num(r.konsulent_organisasjon_kommunikasjon) + num(r.konsulent_andre);
       v.aar[m.aar] = { drift: num(r.drift), lonn: num(r.lonn), konsulenter: kons, ikt: num(r.konsulent_ikt), vikarer: num(r.vikarer) };
-      if (!v.node) v.node = navnTil.get(slug(r.navn)) ?? (!NETTO.has(r.hovedkapittel) && noder['kap-' + r.hovedkapittel] ? 'kap-' + r.hovedkapittel : null);
+      if (!v.node) v.node = (KAP_FOR[r.orgnr] && noder[KAP_FOR[r.orgnr]] ? KAP_FOR[r.orgnr] : null) ?? navnTil.get(slug(r.navn)) ?? (!NETTO.has(r.hovedkapittel) && noder['kap-' + r.hovedkapittel] ? 'kap-' + r.hovedkapittel : null);
     }
   }
   for (const v of byOrg.values()) if (Object.values<any>(v.aar).some((a) => a.lonn > 0 || a.konsulenter > 0)) virksomheter.push(v);

@@ -121,6 +121,13 @@ test('Øremerkede poster til Forskningsrådet og Enova går til mottakeren', () 
   }
 });
 
+test('Statlige virksomheter med eget kapittel får profil med drifts- og investeringspostene', () => {
+  let I: any; try { I = JSON.parse(readFileSync('public/data/mottakere/indeks.json', 'utf8')); } catch { return; }
+  if (!I.noder['kap-1760']) return;
+  assert.equal(I.noder['kap-1760'], '916075855'); // Forsvarsmateriell
+  assert.ok(I.noder['kap-1710']); // Forsvarsbygg
+});
+
 test('Havbruksfondet fordeles på kommunene og fylkeskommunene', () => {
   const g = lesGraf();
   if (!g.kilder.havbruksfondet) return;
