@@ -624,6 +624,28 @@ let landbruk: any = null;
   }
 }
 
+// 5i3. CO2-kompensasjon (kap. 1420 post 74) per virksomhet: Miljødirektoratets liste over kompensasjon per anlegg.
+// Støtteåret betales ut året etter, så budsjettåret bruker støtteåret før.
+{
+  const fil = join(ROOT, 'data/seed/co2-kompensasjon.json');
+  if (existsSync(fil) && noder['mottaker-co2-kompensasjon']) {
+    const d = readJson<any>('data/seed/co2-kompensasjon.json');
+    const aar = Math.max(...Object.keys(d.sum).map(Number).filter((a) => a < AAR && d.sum[a] > 0));
+    const per = new Map<string, { navn: string; sum: number; anlegg: number }>();
+    for (const a of d.anlegg) {
+      const v = a.aar[aar] ?? 0; if (!(v > 0)) continue;
+      const f = a.foretak ?? { orgnr: a.orgnr, navn: a.navn };
+      const x = per.get(f.orgnr) ?? per.set(f.orgnr, { navn: titleCaseNo(f.navn), sum: 0, anlegg: 0 }).get(f.orgnr)!;
+      x.sum += v; x.anlegg++;
+    }
+    kilder.co2 = { tittel: d.kilde.tittel, url: d.kilde.url, data: d.kilde.data, type: 'offentlig_primær', hentet: d.hentet,
+      tabell: `Kolonnen «Kompensasjon støtteår ${aar}» (${per.size} virksomheter)`, beregning: 'Anleggene summeres per foretak (juridisk enhet i Enhetsregisteret).' };
+    kilder['co2-fordeling'] = { tittel: `Beregnet: CO2-kompensasjon i ${AAR} fordelt etter kompensasjonen for støtteår ${aar}`, url: d.kilde.url, type: 'beregning',
+      beregning: `Kompensasjonen for støtteår ${aar} betales ut i ${aar + 1}. Beløp = posten i saldert budsjett ${AAR} × virksomhetens andel av kompensasjonen for støtteår ${aar} (${Math.round(d.sum[aar] / 1e6).toLocaleString('nb-NO')} mill. kr).` };
+    fordel('mottaker-co2-kompensasjon', [...per].map(([o, x]) => [`co2-${o}`, x.navn, x.sum, { orgType: 'selskap', orgnr: o }]), 'selskap', 'co2-fordeling', 'co2');
+  }
+}
+
 // 5m. Persontog: kap. 1352 post 70 fordelt på togoperatørene etter utbetalt vederlag (Jernbanedirektoratets årsrapport)
 {
   const f = listJson('data/seed').filter((x) => /persontog-\d{4}\.json$/.test(x)).sort().pop();
