@@ -4,7 +4,7 @@ Sammenligner regnskapet per utgiftspost med samlet bevilgning (vedtak gjennom å
 fra DFØ sine desemberrapporter 2021–2025. Overskridelser som kan forklares med fullmakter vi kan se i dataene,
 trekkes fra:
   - poster som etter stikkordet «kan nyttes under post …» kan dekke denne posten (det som er ubrukt der)
-  - merinntekter på inntektskapitlet som hører til (kapittel + 3000) for driftspostene 01–29
+  - merinntekter på inntektspostene som Stortinget har gitt merinntektsfullmakt mot (stortinget-fullmakter.csv)
   - inntil 5 % av bevilgningen på investeringspostene 30–49 (den faste fullmakten til å overskride mot innsparing året etter)
 Overslagsbevilgninger, statsbankene og forvaltningsbedriftene (kap. 2400–2499), Statens pensjonsfond utland,
 SDØE og postene 89 og høyere (agio, renter, avdrag) er ikke med.
@@ -27,6 +27,8 @@ MIN_KR = 10e6      # en overskridelse må være minst 10 mill. kr for å telle
 MIN_AR = 2         # og skje i minst to av årene
 RR_2024 = {'tittel': 'Riksrevisjonen: Revisjon av statsregnskapet for 2024 (Dokument 1 (2025–2026)), kapittel 6.2',
            'url': 'https://www.riksrevisjonen.no/globalassets/rapporter/no-2025-2026/revisjon-av-statsregnskapet-for-2024.pdf'}
+STORTINGET = {'tittel': 'Stortinget: budsjettinnstillingene 2021–2025 (Innst. 5–16 S), merinntektsfullmakter',
+              'url': 'https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/'}
 NYTTES = re.compile(r'kan nyttes under (?:kap\. (\d+),? )?post(?:ene)? ([\d ,og]+)')
 
 
@@ -36,11 +38,15 @@ def utelatt(k: int, p: int, postnavn: str) -> bool:
 
 def ett_år(å: int) -> list[dict]:
     utg = les(f'dfo-utgifter-{å}.csv')
-    merinnt = defaultdict(int)
-    for r in les(f'dfo-inntekter-{å}.csv'):
-        if int(r['post']) < 89:
-            merinnt[int(r['kapittel'])] += int(r['regnskap_1000']) - int(r['bevilgning_1000'])
-    merinnt = {k: max(0, v) for k, v in merinnt.items()}
+    inntekt = {(int(r['kapittel']), int(r['post'])): int(r['regnskap_1000']) - int(r['bevilgning_1000'])
+               for r in les(f'dfo-inntekter-{å}.csv')}
+    # Merinntektsfullmakter fra Stortingets budsjettvedtak: utgiftspost -> inntektsposter den kan overskrides mot
+    fullmakt = defaultdict(set)
+    for r in les('stortinget-fullmakter.csv'):
+        if int(r['aar']) == å and r['type'] == 'merinntekt':
+            for mp in r['mot_poster'].split():
+                fullmakt[(int(r['kapittel']), int(r['post']))].add((int(r['mot_kapittel']), int(mp)))
+    merinnt = {k: max(0, v) for k, v in inntekt.items()}  # merinntekt per inntektspost, brukes bare én gang
     rest = {(int(r['kapittel']), int(r['post'])): int(r['samlet_1000']) - int(r['regnskap_1000']) for r in utg}
     kilder = defaultdict(list)  # post B -> postene A som kan nyttes under B
     for r in utg:
@@ -62,9 +68,10 @@ def ett_år(å: int) -> list[dict]:
         if 30 <= p < 50:
             fem = min(igjen, round(0.05 * int(r['bevilgning_1000'])))
             igjen -= fem
-        if p < 30:
-            inn = min(merinnt.get(k + 3000, 0), igjen)
-            igjen -= inn; merinnt[k + 3000] = merinnt.get(k + 3000, 0) - inn
+        if (k, p) in fullmakt:
+            for ip in sorted(fullmakt[(k, p)]):
+                t = min(merinnt.get(ip, 0), igjen)
+                igjen -= t; inn += t; merinnt[ip] = merinnt.get(ip, 0) - t
         ut.append({'aar': å, 'kapittel': k, 'post': p, 'kapittelnavn': r['kapittelnavn'], 'postnavn': r['postnavn'],
                    'samlet_bevilgning_kr': int(r['samlet_1000']) * 1000, 'regnskap_kr': int(r['regnskap_1000']) * 1000,
                    'over_kr': over * 1000, 'dekket_av_andre_poster_kr': andre * 1000, 'dekket_av_merinntekt_kr': inn * 1000,
@@ -93,6 +100,7 @@ def main():
     ftrygd = sum(1 for t in treff if 2500 <= t['kapittel'] < 2800)
     sum_t = sum(t['sum_kr'] for t in treff)
     topp = treff[0]
+    mill_2024 = f'{round(per_år[2024] / 1e6):,}'.replace(',', ' ')
     skriv_funn({
         'id': 'brukt-mer-enn-bevilget',
         'tema': 'Budsjett mot regnskap',
@@ -108,18 +116,18 @@ def main():
                            "pengene. Riksrevisjonen fant uhjemlede merutgifter for over 960 mill. kr i 2024."),
         'metode': ("Regnskap og samlet bevilgning (vedtak gjennom året pluss overført fra året før) per utgiftspost fra DFØ sine "
                    "desemberrapporter. Fra overskridelsen trekker vi det som kan dekkes av fullmakter vi ser i dataene: ubrukte midler "
-                   "på poster som etter stikkordet kan nyttes under posten, merinntekter på inntektskapitlet som hører til (kapittel "
-                   "pluss 3000) for driftspostene 01–29, og inntil 5 % av bevilgningen på investeringspostene 30–49. Overslagsbevilgninger, "
+                   "på poster som etter stikkordet kan nyttes under posten, merinntekter på inntektspostene Stortinget har gitt "
+                   "merinntektsfullmakt mot i budsjettvedtaket (fra budsjettinnstillingene på stortinget.no), og inntil 5 % av bevilgningen på investeringspostene 30–49. Overslagsbevilgninger, "
                    "kap. 2400–2499 (statsbanker og forvaltningsbedrifter), Statens pensjonsfond utland, SDØE og postene 89–99 er ikke med. "
                    f"En post kommer på listen når den brukte minst {nok(MIN_KR)} mer enn bevilget i minst {MIN_AR} av de fem årene. "
-                   f"Kontroll: for 2024 gir metoden {nok(per_år[2024])} til sammen, mot Riksrevisjonens «over 960 millioner kroner» "
+                   f"Kontroll: for 2024 gir metoden {mill_2024} mill. kr til sammen, mot Riksrevisjonens «over 960 millioner kroner» "
                    "uhjemlede merutgifter."),
         'tabell': [{'Post': f"{t['kapittel']}.{t['post']:02d} {t['kapittelnavn']}: {t['postnavn']}",
                     'År over bevilgningen': ', '.join(str(å) for å in t['ar']), 'Til sammen': nok(t['sum_kr'])} for t in treff],
-        'kilder': dfo_kilder(('utgifter', 'inntekter')) + [RR_2024],
+        'kilder': dfo_kilder(('utgifter', 'inntekter')) + [STORTINGET, RR_2024],
         'forbehold': [
             "Noen fullmakter står i budsjettvedtakene (romertallsvedtak) og ikke i postnavnet. En post på listen kan derfor ha hatt hjemmel vi ikke ser. Departementets forklaring i statsregnskapet avgjør.",
-            "Merinntekter er koblet på kapittelnummer pluss 3000. Noen fullmakter gjelder andre inntektskapitler.",
+            "Merinntektsfullmaktene er lest fra budsjettinnstillingene. Fullmakter gitt senere i året (revidert budsjett, nysaldering) er ikke med.",
             "Folketrygdpostene uten stikkordet «overslagsbevilgning» er regelstyrte, så overskridelsen skyldes ofte flere mottakere enn ventet.",
         ],
         'legitime_forklaringer': [

@@ -72,19 +72,19 @@ Typen «Uten konkurranse» (`/effektivitet/direkte`) teller intensjonskunngjøri
 
 ## Ny type: mer enn bevilget (2. desember 2026)
 
-Typen «Mer enn bevilget» (`/effektivitet/bevilget`) bruker analysen `brukt-mer-enn-bevilget` (`analyse/merutgifter.py`). Den trengte en ny kilde: DFØs inntektsrapporter for desember 2021–2025 (`data/innsikt/grunnlag/dfo-inntekter-*.csv`), slik at merinntekter kan trekkes fra før en overskridelse telles.
+Typen «Mer enn bevilget» (`/effektivitet/bevilget`) bruker analysen `brukt-mer-enn-bevilget` (`analyse/merutgifter.py`). Den trengte to nye kilder: DFØs inntektsrapporter for desember 2021–2025 (`data/innsikt/grunnlag/dfo-inntekter-*.csv`) og Stortingets merinntektsfullmakter fra budsjettinnstillingene (`stortinget-fullmakter.csv`, hentet med `analyse/hent_stortinget.py` fordi regjeringen.no stenger for automatisk henting). En overskridelse kan bare dekkes av merinntekter på de inntektspostene Stortinget har gitt fullmakt mot. Det er strengere enn en enkel regel om «kapittel pluss 3000», som for eksempel ville regnet DSBs salg av eiendom i 2021 (110 mill kr) som dekning for driftsutgiftene.
 
-**Kontroll mot Riksrevisjonen.** Riksrevisjonen fant uhjemlede merutgifter på «over 960 millioner kroner» i 2024 ([Revisjon av statsregnskapet for 2024](https://www.riksrevisjonen.no/globalassets/rapporter/no-2025-2026/revisjon-av-statsregnskapet-for-2024.pdf), figur 3). Metoden vår gir 1,0 mrd kr for samme år. Per departement (mill kr; departement er lagt på etter kapittelnummer):
+**Kontroll mot Riksrevisjonen.** Riksrevisjonen fant uhjemlede merutgifter på «over 960 millioner kroner» i 2024 ([Revisjon av statsregnskapet for 2024](https://www.riksrevisjonen.no/globalassets/rapporter/no-2025-2026/revisjon-av-statsregnskapet-for-2024.pdf), figur 3). Metoden vår gir 1 050 mill kr for samme år. Per departement (mill kr; departement er lagt på etter kapittelnummer):
 
 | Departement | Riksrevisjonen | Metoden |
 |---|---|---|
 | Arbeids- og inkluderingsdepartementet | 507,9 | 585,6 |
-| Barne- og familiedepartementet | 146,8 | 117,8 |
-| Justis- og beredskapsdepartementet | 124,4 | 119,7 |
-| Helse- og omsorgsdepartementet | 88,3 | 85,2 |
-| Klima- og miljødepartementet | 37,7 | 41,8 |
-| Digitaliserings- og forvaltningsdepartementet | 40,4 | 17,3 |
-| Forsvarsdepartementet | 2,7 | 32,7 |
+| Barne- og familiedepartementet | 146,8 | 125,8 |
+| Justis- og beredskapsdepartementet | 124,4 | 121,0 |
+| Helse- og omsorgsdepartementet | 88,3 | 97,2 |
+| Klima- og miljødepartementet | 37,7 | 37,7 |
+| Digitaliserings- og forvaltningsdepartementet | 40,4 | 21,1 |
+| Forsvarsdepartementet | 2,7 | 43,2 |
 
 Riksrevisjonen nevner selv kap. 634 post 76 (tiltak for arbeidssøkere) og folketrygdpostene for hjelpemidler, spesialisthelsetjenesten og helsetjenester i kommunene, som vi også finner. Største forskjell er kap. 1791 Redningshelikoptertjenesten (Forsvarsdepartementet), som ser ut til å ha hatt en hjemmel som ikke står i postnavnet. Det står som forbehold.
 
@@ -99,6 +99,8 @@ Riksrevisjonen nevner selv kap. 634 post 76 (tiltak for arbeidssøkere) og folke
 | 2756.72 Helsetjenester til utenlandsboende | 2025 | 425 000 | 478 032 | 53 032 | Ingen | Stemmer |
 
 Tall i 1 000 kr. Postene har ikke stikkordet «overslagsbevilgning» i DFØs filer. `scripts/avvik.test.ts` sjekker at hver rad i CSV-en går opp (over = regnskap − bevilgning, og det som står igjen = over − det som er dekket).
+
+**Andre fullmakter, sjekket for hånd.** Fullmakter til å overskride eller omdisponere står i løpende tekst i to spalter og kan ikke leses sikkert maskinelt. For hver post og hvert år på listen har vi derfor søkt i budsjettinnstillingen for året etter «kap. X … post Y» nær ordene «overskride», «omdisponere» eller «merinntekt». Ingen av folketrygdpostene, kap. 466 post 01, kap. 1428 post 50 eller kap. 1791 post 01 har en slik fullmakt i budsjettvedtaket. Kap. 634 post 76 (2024, 315,3 mill kr, ikke på listen fordi det bare var ett år) hadde fullmakter til å omdisponere hit fra post 01 og 77, men finanskomiteen skriver i [Innst. 499 S (2024–2025)](https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2024-2025/inns-202425-499s.pdf) at posten «er overskredet med 315,3 mill. kroner uten at Stortinget har gitt fullmakt». Det er samme tall som metoden gir.
 
 ## Vurdert, men ikke tatt med (2. desember 2026)
 
