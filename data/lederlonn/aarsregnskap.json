@@ -7,6 +7,20 @@
  "metode": "Siste årsregnskap per mottaker. Lønnslinjen under overskriften om daglig leder i noten om lønnskostnader. Pensjon og annen godtgjørelse legges til når de står i samme tabell. Skannede PDF-er er lest med OCR (tesseract).",
  "rader": [
   {
+   "orgnr": "936370446",
+   "navn": "Servi AS",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 4642056,
+   "pensjon": 62477,
+   "annet": 237279,
+   "total": 4941812,
+   "side": 19,
+   "linje": "Ytelser til ledende personer Daglig leder Styret | Lønn/styrehonorar 4 642 056 379 000",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/936370446/2025"
+  },
+  {
    "orgnr": "943387354",
    "navn": "Kongsberg Teknologipark AS",
    "aar": 2025,
@@ -21,32 +35,32 @@
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/943387354/2025"
   },
   {
-   "orgnr": "918751815",
-   "navn": "Sios Svalbard AS",
+   "orgnr": "912555739",
+   "navn": "Dynea AS",
    "aar": 2025,
    "rolle": "Daglig leder",
-   "lonn": 3355313,
-   "pensjon": 522187,
-   "annet": null,
-   "total": 3877500,
-   "side": 8,
-   "linje": "Det er ikke gitt lån eller sikkerhetsstillelse til daglig leder, styrets leder eller andre nærstående parter. | Lønnskostnader 3355313 2 930 768",
+   "lonn": 3721046,
+   "pensjon": 120808,
+   "annet": 186800,
+   "total": 4028654,
+   "side": 31,
+   "linje": "Ytelser til ledende personer Daglig leder Styre leder | Lønn 3 721 046",
    "metode": "ocr",
-   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/918751815/2025"
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/912555739/2025"
   },
   {
-   "orgnr": "937843860",
-   "navn": "Biomar A.s.",
+   "orgnr": "912015238",
+   "navn": "Asko Øst AS",
    "aar": 2025,
    "rolle": "Daglig leder",
-   "lonn": 3631000,
+   "lonn": 3864090,
    "pensjon": null,
    "annet": null,
-   "total": 3631000,
-   "side": 19,
-   "linje": "Ovennevnte ledelse har bonusavtaler som revideres hvert år. Det ble i 2025 kostnadsført bonus til | adm.dir og øvrige ledende ansatte på til sammen kr 3 631.",
+   "total": 3864090,
+   "side": 12,
+   "linje": "Daglig leder har mottatt kr 3 864 090 i lønn og kr 286 803 i andre godtgjørelser. Daglig leder inngår i selskapets kollektive pensjonsordning.",
    "metode": "ocr",
-   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/937843860/2025"
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/912015238/2025"
   },
   {
    "orgnr": "979487916",
@@ -61,6 +75,48 @@
    "linje": "Daglig leder har mottatt kr 3 555 865 i lønn og kr 238 175 i andre godtgjørelser. Dagiig leder inngår i selskapets kollektive pensjonsordning",
    "metode": "ocr",
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/979487916/2025"
+  },
+  {
+   "orgnr": "887622752",
+   "navn": "Sintef Venture AS",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 3050280,
+   "pensjon": 224088,
+   "annet": 219029,
+   "total": 3493397,
+   "side": 15,
+   "linje": "Ytelser til ledende personer Daglig leder Styret | Lønn 3 050 280 60 000",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/887622752/2025"
+  },
+  {
+   "orgnr": "979334109",
+   "navn": "Asko Midt-Norge AS",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 3489008,
+   "pensjon": null,
+   "annet": null,
+   "total": 3489008,
+   "side": 13,
+   "linje": "Daglig leder har mottatt kr 3 489 008 i lønn og kr 242 430 i andre godtgjørelser. Daglig leder inngår i selskapets kollektive pensjonsordning",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/979334109/2025"
+  },
+  {
+   "orgnr": "979776233",
+   "navn": "Nordan AS",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 3249100,
+   "pensjon": null,
+   "annet": null,
+   "total": 3249100,
+   "side": 14,
+   "linje": "Ytelser til ledende personer Daglig leder\" Styret | Lønn/styre honorar 3 249 100",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/979776233/2025"
   },
   {
    "orgnr": "939350675",
@@ -133,6 +189,34 @@
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/976215834/2025"
   },
   {
+   "orgnr": "971228865",
+   "navn": "Stiftelsen Handelshøyskolen Bi",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 2835929,
+   "pensjon": null,
+   "annet": null,
+   "total": 2835929,
+   "side": 44,
+   "linje": "Note 4 Lønn og andre personalkostnader | Godtgjørelse til daglig leder (rektor) for 2025 utgjorde kr 2.835.929. Andre oppgavepliktige ytelser",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971228865/2025"
+  },
+  {
+   "orgnr": "927048841",
+   "navn": "Vassbakk & Stol AS",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 2620020,
+   "pensjon": 148702,
+   "annet": null,
+   "total": 2768722,
+   "side": 18,
+   "linje": "Adm.dir Styret | Lønn 2 620 020 0",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/927048841/2025"
+  },
+  {
    "orgnr": "917132577",
    "navn": "Go-Ahead Norge AS",
    "aar": 2025,
@@ -159,6 +243,48 @@
    "linje": "kostnader godtgjørelse | Daglig leder 2698 979 206 279 4163",
    "metode": "ocr",
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/991779434/2025"
+  },
+  {
+   "orgnr": "912794385",
+   "navn": "Wheel.me AS",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 2632362,
+   "pensjon": null,
+   "annet": null,
+   "total": 2632362,
+   "side": 20,
+   "linje": "Daglig leder Styre Sum | Lønn 2632 362 2 994",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/912794385/2025"
+  },
+  {
+   "orgnr": "938505438",
+   "navn": "Stiftelsen Diakonova Haraldsplass",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 2233951,
+   "pensjon": 365225,
+   "annet": 32511,
+   "total": 2631687,
+   "side": 47,
+   "linje": "Ytelser til ledende personer Daglig leder Styret | Lønn 2233951 664150",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/938505438/2025"
+  },
+  {
+   "orgnr": "970189815",
+   "navn": "Fk Bodø-Glimt",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 2623413,
+   "pensjon": null,
+   "annet": null,
+   "total": 2623413,
+   "side": 27,
+   "linje": " | Daglig leder 2623 413 1445 979 4 392",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/970189815/2025"
   },
   {
    "orgnr": "855869942",
@@ -203,6 +329,48 @@
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/916193416/2025"
   },
   {
+   "orgnr": "911747669",
+   "navn": "Gce Ocean Technology SA",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 2345917,
+   "pensjon": 145899,
+   "annet": 30998,
+   "total": 2522814,
+   "side": 14,
+   "linje": "Ytelser til ledende personer Daglig leder Styret | Lønn 2 345 917 210 000",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/911747669/2025"
+  },
+  {
+   "orgnr": "813612992",
+   "navn": "Asko Molde AS",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 2507130,
+   "pensjon": null,
+   "annet": null,
+   "total": 2507130,
+   "side": 13,
+   "linje": "Daglig leder har mottatt kr 2 507 130 i lønn og kr 226 151 i andre godtgjørelser. Daglig leder inngår i selskapets kollektive pensjonsordning",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/813612992/2025"
+  },
+  {
+   "orgnr": "979693001",
+   "navn": "Seatrans AS",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 2488662,
+   "pensjon": null,
+   "annet": null,
+   "total": 2488662,
+   "side": 22,
+   "linje": "Ytelser til ledende personer i morselskap Lønn utgifter godtgjørelser | Daglig leder 2 488 662 195 803 22 765",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/979693001/2025"
+  },
+  {
    "orgnr": "980396002",
    "navn": "Lunera Energi AS",
    "aar": 2025,
@@ -217,6 +385,34 @@
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/980396002/2025"
   },
   {
+   "orgnr": "983594506",
+   "navn": "Stena Recycling AS",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 2473962,
+   "pensjon": null,
+   "annet": null,
+   "total": 2473962,
+   "side": 71,
+   "linje": "Lønn Pensjonsutgifter godtgjørelser | Daglig leder 2473 962 129 733 325 758",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/983594506/2025"
+  },
+  {
+   "orgnr": "964367701",
+   "navn": "Aquagen AS",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 2458145,
+   "pensjon": null,
+   "annet": null,
+   "total": 2458145,
+   "side": 20,
+   "linje": "Ytelser til ledende personer for perioden 1.7.2024-30.6.2025 Lønn mv. kostnader gjørelse | Adm.direktør 2 458 145 119 040 224 618",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/964367701/2025"
+  },
+  {
    "orgnr": "990269343",
    "navn": "Kode Kunstmuseer og Komponisthjem Sti",
    "aar": 2025,
@@ -229,6 +425,62 @@
    "linje": "Ytelser til ledende personer Direktør Styre | Lønn og honorarer 1819 762 380 000",
    "metode": "ocr",
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/990269343/2025"
+  },
+  {
+   "orgnr": "974374765",
+   "navn": "Stiftelsen Norsar",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 2394863,
+   "pensjon": null,
+   "annet": null,
+   "total": 2394863,
+   "side": 17,
+   "linje": "Note 3. Ytelser/qodtgjørelse til daglig leder, styret og revisor | Lønn 2 394 863 617 800 767 800",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/974374765/2025"
+  },
+  {
+   "orgnr": "914853052",
+   "navn": "AS Nymo",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 2273125,
+   "pensjon": null,
+   "annet": 101472,
+   "total": 2374597,
+   "side": 28,
+   "linje": "Daglig leder Daglig leder Styret | Lønn 2273 125 1 590 000 0",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/914853052/2025"
+  },
+  {
+   "orgnr": "976738454",
+   "navn": "Stiftelse Oslo International School",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 1697612,
+   "pensjon": 107616,
+   "annet": 551380,
+   "total": 2356608,
+   "side": 17,
+   "linje": "Ytelser til ledende personer Daglig leder | Lønn 1697612",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/976738454/2025"
+  },
+  {
+   "orgnr": "957007821",
+   "navn": "Hycast AS",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 2315489,
+   "pensjon": null,
+   "annet": null,
+   "total": 2315489,
+   "side": 14,
+   "linje": "Lønn —=Pensjonsutgifter Annen godtgjørelse Sum | Daglig leder 2315 489 261 405 89 394 2 666 288 |",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/957007821/2025"
   },
   {
    "orgnr": "965985166",
@@ -259,6 +511,20 @@
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/995495899/2025"
   },
   {
+   "orgnr": "970533427",
+   "navn": "Stiftelsen Signo",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 1941774,
+   "pensjon": 292827,
+   "annet": 16955,
+   "total": 2251556,
+   "side": 28,
+   "linje": "Det er ikke gitt lån eller stillet sikkerhet for lån til fordel for daglig leder/virksomhetsleder | Lønn administrerende direktør 1941 774",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/970533427/2025"
+  },
+  {
    "orgnr": "957779808",
    "navn": "Ferroglobe Mangan Norge AS",
    "aar": 2025,
@@ -273,6 +539,20 @@
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/957779808/2025"
   },
   {
+   "orgnr": "992097442",
+   "navn": "Af Decom AS",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 2072745,
+   "pensjon": 30748,
+   "annet": 140358,
+   "total": 2243851,
+   "side": 21,
+   "linje": "Daglig leder Styret | Lønn 2072 745 0",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/992097442/2025"
+  },
+  {
    "orgnr": "937375158",
    "navn": "Akvaplan-Niva AS",
    "aar": 2025,
@@ -285,6 +565,20 @@
    "linje": "Ytelser til ledende personer Daglig leder Styret | Lønn/styrehonorar 2 060 942 430 000",
    "metode": "ocr",
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/937375158/2025"
+  },
+  {
+   "orgnr": "980258165",
+   "navn": "Eidsiva Bioenergi AS",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 2054000,
+   "pensjon": 168160,
+   "annet": null,
+   "total": 2222160,
+   "side": 34,
+   "linje": "Direktør | Lønn 2 054 1962",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/980258165/2025"
   },
   {
    "orgnr": "941705561",
@@ -343,6 +637,34 @@
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/985686092/2025"
   },
   {
+   "orgnr": "923634894",
+   "navn": "Bonnier Norsk Forlag AS",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 1984828,
+   "pensjon": 58741,
+   "annet": 4392,
+   "total": 2047961,
+   "side": 17,
+   "linje": "Ytelser til ledende personer Daglig leder Styret | Lønn 1 984 828 0",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/923634894/2025"
+  },
+  {
+   "orgnr": "970168419",
+   "navn": "Norsk Psykologforening",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 2046691,
+   "pensjon": null,
+   "annet": null,
+   "total": 2046691,
+   "side": 16,
+   "linje": "Ytelser til ledende personer Lønn Pensjon godtgjørelse | Generalsekretær 2 046 691 65 112 224 972",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/970168419/2025"
+  },
+  {
    "orgnr": "920201598",
    "navn": "Den Norske Opera & Ballett AS",
    "aar": 2025,
@@ -383,6 +705,34 @@
    "linje": "Adm.direktør Styret | Lønn og feriepenger, samt styrehonorar 1 733 598 785 300",
    "metode": "ocr",
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/959056773/2025"
+  },
+  {
+   "orgnr": "997109139",
+   "navn": "Inission Norge AS",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 1859608,
+   "pensjon": null,
+   "annet": 118680,
+   "total": 1978288,
+   "side": 13,
+   "linje": "Ytelser til ledende personer Daglig leder/Styrets leder Styremedlemmer | Lønn 1 859 608 2 269 830",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/997109139/2025"
+  },
+  {
+   "orgnr": "981393961",
+   "navn": "Forestia AS",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 1974000,
+   "pensjon": null,
+   "annet": null,
+   "total": 1974000,
+   "side": 19,
+   "linje": "Ytelser til ledende personer direktør Styret | Lønn 1974",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/981393961/2025"
   },
   {
    "orgnr": "943432449",
@@ -441,6 +791,20 @@
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971274190/2025"
   },
   {
+   "orgnr": "960496671",
+   "navn": "International School Of Stavanger Sti",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 1900000,
+   "pensjon": null,
+   "annet": null,
+   "total": 1900000,
+   "side": 13,
+   "linje": " | Direktør* 1 900 000 579 401 2479 401",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/960496671/2025"
+  },
+  {
    "orgnr": "980414531",
    "navn": "Stiftelsen Frischsenteret for Samfunnsøkonomisk Forskning",
    "aar": 2025,
@@ -481,6 +845,20 @@
    "linje": "Ytelser til ledende personer Daglig leder Styret | Lønn 1619 445 605 000",
    "metode": "ocr",
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/995082454/2024"
+  },
+  {
+   "orgnr": "980038300",
+   "navn": "Nammo Raufoss AS",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 1631000,
+   "pensjon": 223190,
+   "annet": null,
+   "total": 1854190,
+   "side": 23,
+   "linje": "Ytelser til ledende personer direktør - LCS - AP Styre forsamling | Lønn 1 631 4216 3519",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/980038300/2025"
   },
   {
    "orgnr": "965160922",
@@ -565,6 +943,20 @@
    "linje": "YTELSER TIL LEDENDE PERSONER DAGLIG LEDER STYRET | Lønn 1 440 400 305 000",
    "metode": "ocr",
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/983360521/2025"
+  },
+  {
+   "orgnr": "989005049",
+   "navn": "Bergen Vitensenter AS",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 1752775,
+   "pensjon": null,
+   "annet": 18046,
+   "total": 1770821,
+   "side": 15,
+   "linje": "Yteiser til ledende personer | Daglig leder Styret | Lønn 1752775 0",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/989005049/2025"
   },
   {
    "orgnr": "914531365",
@@ -679,6 +1071,20 @@
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/976073169/2025"
   },
   {
+   "orgnr": "970933557",
+   "navn": "Stiftelsen Institutt for Journalistikk",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 1613893,
+   "pensjon": null,
+   "annet": 61353,
+   "total": 1675246,
+   "side": 23,
+   "linje": "Ytelser til ledende personer Daglig leder Styret | Lønn 1613 893 0",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/970933557/2025"
+  },
+  {
    "orgnr": "988682519",
    "navn": "Fantefilm Fiksjon AS",
    "aar": 2025,
@@ -721,6 +1127,20 @@
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/983701469/2025"
   },
   {
+   "orgnr": "971427396",
+   "navn": "Stiftelsen Nordre Aasen",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 1644590,
+   "pensjon": null,
+   "annet": null,
+   "total": 1644590,
+   "side": 29,
+   "linje": "3.2. Lønn og annen godtgjørelse til ledende personer | Daglig ledere kr 1 644 590",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971427396/2025"
+  },
+  {
    "orgnr": "976944143",
    "navn": "Stiftelsen Oslo-Filharmonien",
    "aar": 2025,
@@ -761,6 +1181,62 @@
    "linje": "Daglig leder Styret | Lønn/honorar 1479 753 326 000",
    "metode": "ocr",
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/985767769/2025"
+  },
+  {
+   "orgnr": "986304096",
+   "navn": "Nasjonalt Kunnskapssenter Om Vold og Traumatisk Stress AS",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 1622305,
+   "pensjon": null,
+   "annet": null,
+   "total": 1622305,
+   "side": 16,
+   "linje": "Lønn Pensjonsutgifter godtgjørelse | Ytelser til daglig leder 1622 305 5/3 417 12 004",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/986304096/2025"
+  },
+  {
+   "orgnr": "990599106",
+   "navn": "Norges Toppidrettsgymnas Lillehammer AS",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 1304978,
+   "pensjon": 304902,
+   "annet": 7899,
+   "total": 1617779,
+   "side": 18,
+   "linje": "Ytelser til ledende personer Daglig leder Styret | Lønn 1 304 978 0",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/990599106/2025"
+  },
+  {
+   "orgnr": "985833362",
+   "navn": "Stiftelsen Antidoping Norge",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 1610446,
+   "pensjon": null,
+   "annet": null,
+   "total": 1610446,
+   "side": 11,
+   "linje": "Lønn til daglig leder utgjør kr 1 610 446 og annen godtgjørelse kr 28 168 (fri telefon, forsikring og reisegodtgj.)",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/985833362/2025"
+  },
+  {
+   "orgnr": "990598991",
+   "navn": "Norges Toppidrettsgymnas Bærum AS",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 1350102,
+   "pensjon": 238073,
+   "annet": 7898,
+   "total": 1596073,
+   "side": 14,
+   "linje": "Ytelser til ledende personer Daglig leder Styret | Lønn 1 350 102 0",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/990598991/2025"
   },
   {
    "orgnr": "985888299",
@@ -889,6 +1365,34 @@
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971434023/2025"
   },
   {
+   "orgnr": "946175986",
+   "navn": "Skiforeningen - Foreningen Til Ski-Idrettens Fremme",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 1429520,
+   "pensjon": null,
+   "annet": 23249,
+   "total": 1452769,
+   "side": 26,
+   "linje": "Generalsekretær har avtale om 3 måneders oppsigelsestid. Ved oppsigelse fra Styret har Generalsekretær krav på 9 måneder etterlønn. | Lønn 1429 520 0 0",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/946175986/2025"
+  },
+  {
+   "orgnr": "981416759",
+   "navn": "Hob Gods AS",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 1446640,
+   "pensjon": null,
+   "annet": null,
+   "total": 1446640,
+   "side": 16,
+   "linje": "Ytelser til ledende personer Lønn godtgjørelse & | Daglig leder 1 446 640 4 560 &",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/981416759/2025"
+  },
+  {
    "orgnr": "991436502",
    "navn": "Møreforsking AS",
    "aar": 2025,
@@ -959,6 +1463,20 @@
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/976619005/2025"
   },
   {
+   "orgnr": "956792150",
+   "navn": "Norges Jeger- og Fiskerforbund",
+   "aar": 2024,
+   "rolle": "Daglig leder",
+   "lonn": 1375924,
+   "pensjon": null,
+   "annet": null,
+   "total": 1375924,
+   "side": 19,
+   "linje": "Lønn Pensjonsutgifter godgjørelser | Generalsekretær 1 375 924 149 399 40 055",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/956792150/2024"
+  },
+  {
    "orgnr": "915443990",
    "navn": "Rogaland Teater AS",
    "aar": 2025,
@@ -985,6 +1503,20 @@
    "linje": "Daglig leder Styret | Lønn 1 359939 416 668",
    "metode": "ocr",
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/987554401/2025"
+  },
+  {
+   "orgnr": "992939257",
+   "navn": "Stiftelsen Tromsø International School",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 1240664,
+   "pensjon": 124038,
+   "annet": null,
+   "total": 1364702,
+   "side": 16,
+   "linje": "Ytelser til ledende personer Daglig leder Styre | Lønn 1 240 664 110 000",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/992939257/2025"
   },
   {
    "orgnr": "916914261",
@@ -1029,6 +1561,20 @@
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/994933272/2025"
   },
   {
+   "orgnr": "929556240",
+   "navn": "Forente Forlag AS",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 1259499,
+   "pensjon": 62892,
+   "annet": 4392,
+   "total": 1326783,
+   "side": 11,
+   "linje": "Daglig leder 2025 2024 | Lønn 1 259 499 1009 675",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/929556240/2025"
+  },
+  {
    "orgnr": "939734325",
    "navn": "Det Vestnorske Teateret AS",
    "aar": 2025,
@@ -1055,6 +1601,34 @@
    "linje": "Lønn Pensjonsutgifter godtgjørelse | Ytelser til daglig leder 1314 476 182 000 9 060",
    "metode": "ocr",
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/993595675/2025"
+  },
+  {
+   "orgnr": "995189186",
+   "navn": "Nla Høgskolen AS",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 1312491,
+   "pensjon": null,
+   "annet": null,
+   "total": 1312491,
+   "side": 22,
+   "linje": "Ytelser til ledende personer Daglig leder Styret | Lønn 1 312 491 0",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/995189186/2025"
+  },
+  {
+   "orgnr": "986955623",
+   "navn": "Bio Energy AS",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 1286400,
+   "pensjon": null,
+   "annet": 25110,
+   "total": 1311510,
+   "side": 23,
+   "linje": "Daglig leder Styret | Lønn 1 286 400 0",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/986955623/2025"
   },
   {
    "orgnr": "994963910",
@@ -1127,6 +1701,20 @@
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/874240672/2025"
   },
   {
+   "orgnr": "970169113",
+   "navn": "Diabetesforbundet",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 1257120,
+   "pensjon": null,
+   "annet": null,
+   "total": 1257120,
+   "side": 67,
+   "linje": "Generalsekretærer, lønn og godtgjøring ** 1 257 120 1 034 695",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/970169113/2025"
+  },
+  {
    "orgnr": "913084705",
    "navn": "Stiftelsen Buskerudmuseene",
    "aar": 2025,
@@ -1153,6 +1741,20 @@
    "linje": "Ytelser til ledende personer Administrerende direktør Styret | Lønn 1 231 186 358 333",
    "metode": "ocr",
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/995642034/2025"
+  },
+  {
+   "orgnr": "916598645",
+   "navn": "Norges Toppidrettsgymnas Ungdomsskole Asker AS",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 1058510,
+   "pensjon": 165082,
+   "annet": 7947,
+   "total": 1231539,
+   "side": 16,
+   "linje": "Ytelser til ledende personer Daglig leder Styret | Lønn 1 058 510 0",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/916598645/2025"
   },
   {
    "orgnr": "988212024",
@@ -1195,6 +1797,48 @@
    "linje": "Ytelser til ledende personer Teatersjef Direktør Styret | Lønn/styrehonorar 1137 108 1 228 401 239 100",
    "metode": "ocr",
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/930743437/2025"
+  },
+  {
+   "orgnr": "984396732",
+   "navn": "Nidaros Idrettsungdomsskole Sti",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 1210137,
+   "pensjon": null,
+   "annet": null,
+   "total": 1210137,
+   "side": 11,
+   "linje": "Lønn daglig leder eksl. styrehonorar 1210 137 1 203 450",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/984396732/2025"
+  },
+  {
+   "orgnr": "930492868",
+   "navn": "Stiftelsen Edvard Grieg Korene",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 1209552,
+   "pensjon": null,
+   "annet": null,
+   "total": 1209552,
+   "side": 12,
+   "linje": "Ytelser til ledende personer Daglig leder Styret | Lønn/honorar 1 209 552 0",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/930492868/2025"
+  },
+  {
+   "orgnr": "957914330",
+   "navn": "Kfuk-Kfum Norge",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 1206403,
+   "pensjon": null,
+   "annet": 2639,
+   "total": 1209042,
+   "side": 24,
+   "linje": "Godtgjørelser Generalsekretær | Lønn og pensjon 1 206 403",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/957914330/2025"
   },
   {
    "orgnr": "871436142",
@@ -1267,6 +1911,20 @@
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/920093914/2025"
   },
   {
+   "orgnr": "996712702",
+   "navn": "Saga Fisk AS",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 1140432,
+   "pensjon": null,
+   "annet": 45633,
+   "total": 1186065,
+   "side": 11,
+   "linje": "Lønn daglig leder/styrets leder 1.140.432 1.000.822",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/996712702/2025"
+  },
+  {
    "orgnr": "980443191",
    "navn": "Krokeide Videregående Skole AS",
    "aar": 2025,
@@ -1279,6 +1937,34 @@
    "linje": "Ytelser til ledende personer Daglig leder Styret | | Lønn og honorarer 1144 851 100 000 :",
    "metode": "ocr",
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/980443191/2025"
+  },
+  {
+   "orgnr": "954877841",
+   "navn": "Norges Speiderforbund",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 1031640,
+   "pensjon": 132152,
+   "annet": 12770,
+   "total": 1176562,
+   "side": 16,
+   "linje": "Generalsekretær | Lønninger 1 031 640 945 303",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/954877841/2025"
+  },
+  {
+   "orgnr": "897806282",
+   "navn": "Stiftelsen Oslo World Music Festival",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 999676,
+   "pensjon": 137629,
+   "annet": 36743,
+   "total": 1174048,
+   "side": 14,
+   "linje": "Selskapet har etablert obligatorisk tjenestepensjonsforsikring. Daglig leder inngår ikke 1 | Lønn 999 676",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/897806282/2025"
   },
   {
    "orgnr": "987669586",
@@ -1323,6 +2009,62 @@
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/991500502/2025"
   },
   {
+   "orgnr": "971527056",
+   "navn": "St Sunniva Skole",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 1124511,
+   "pensjon": null,
+   "annet": 5256,
+   "total": 1129767,
+   "side": 24,
+   "linje": "Ytelser til ledende personer Daglig leder Styret | Lønn 1124 511 0",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971527056/2025"
+  },
+  {
+   "orgnr": "985922292",
+   "navn": "Stiftelsen International School Telemark",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 1088306,
+   "pensjon": 22000,
+   "annet": null,
+   "total": 1110306,
+   "side": 12,
+   "linje": "Ytelser til ledende personer Daglig leder Styret | Lønn 1 088 306 0",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/985922292/2025"
+  },
+  {
+   "orgnr": "984300964",
+   "navn": "Wayback, Stiftelsen Livet Etter Soning",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 1024972,
+   "pensjon": null,
+   "annet": 83785,
+   "total": 1108757,
+   "side": 17,
+   "linje": "Daglig leder Styret | Lønn, styrehonorar 1 024 972 80 000",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/984300964/2025"
+  },
+  {
+   "orgnr": "936269044",
+   "navn": "Birralee International School Trondheim AS",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 1075320,
+   "pensjon": null,
+   "annet": null,
+   "total": 1075320,
+   "side": 17,
+   "linje": "Ytelse til ledende personer | Daglig leder 1075 320",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/936269044/2025"
+  },
+  {
    "orgnr": "986332553",
    "navn": "Stiftelsen Helgeland Museum",
    "aar": 2025,
@@ -1351,18 +2093,60 @@
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/965240217/2025"
   },
   {
-   "orgnr": "917091579",
-   "navn": "Filminvest AS",
+   "orgnr": "989041827",
+   "navn": "Tryggheim Skular AS",
    "aar": 2025,
    "rolle": "Daglig leder",
-   "lonn": 1024466,
+   "lonn": 1041193,
    "pensjon": null,
    "annet": null,
-   "total": 1024466,
-   "side": 18,
-   "linje": "Lønn Pensjonsutgifter godtgjørelse | Ytelser til daglig leder 1 024 466 66 744 2 214",
+   "total": 1041193,
+   "side": 17,
+   "linje": "Godtgjørelse Daglig leder Styret | Lønn 1041 193",
    "metode": "ocr",
-   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/917091579/2025"
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/989041827/2025"
+  },
+  {
+   "orgnr": "971561688",
+   "navn": "St Paul Skole",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 1007051,
+   "pensjon": 30212,
+   "annet": 1796,
+   "total": 1039059,
+   "side": 13,
+   "linje": "Daglig leder | Lønn 1 007 051",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971561688/2025"
+  },
+  {
+   "orgnr": "916551665",
+   "navn": "Stiftelsen Helseutvalget",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 1031630,
+   "pensjon": null,
+   "annet": null,
+   "total": 1031630,
+   "side": 39,
+   "linje": "Lønn og andre ytelser til daglig leder: kr 1031 630.",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/916551665/2025"
+  },
+  {
+   "orgnr": "915018084",
+   "navn": "Stiftelsen Romerike International School",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 1016013,
+   "pensjon": null,
+   "annet": null,
+   "total": 1016013,
+   "side": 14,
+   "linje": "Lønn Pensjonsutgifter godtgjørelse | Ytelser til daglig leder 1016 013 134 873 30 199",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/915018084/2025"
   },
   {
    "orgnr": "971437286",
@@ -1421,6 +2205,20 @@
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/986450564/2025"
   },
   {
+   "orgnr": "922123470",
+   "navn": "Norges Toppidrettsgymnas Ungdomsskole Bergen AS",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 965316,
+   "pensjon": null,
+   "annet": null,
+   "total": 965316,
+   "side": 13,
+   "linje": "Ytelser til ledende personer Daglig leder Styret | Lønn 965 316 0",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/922123470/2025"
+  },
+  {
    "orgnr": "951675318",
    "navn": "Stiftelsen Evangeliesenteret",
    "aar": 2025,
@@ -1449,6 +2247,62 @@
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/990209081/2025"
   },
   {
+   "orgnr": "983409946",
+   "navn": "Stiftelsen Lyngdal Kristne Grunnskole",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 941801,
+   "pensjon": null,
+   "annet": 8240,
+   "total": 950041,
+   "side": 14,
+   "linje": "Ytelser til ledende personer Daglig leder Styret | Lønn 941 801 0",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/983409946/2025"
+  },
+  {
+   "orgnr": "971521767",
+   "navn": "Stiftelsen Rudolf Steinerskolen Nesodden",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 946912,
+   "pensjon": null,
+   "annet": null,
+   "total": 946912,
+   "side": 8,
+   "linje": "Lønn godtgjørelser | Daglig leder 946 912 6 560",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971521767/2025"
+  },
+  {
+   "orgnr": "998182670",
+   "navn": "Kristen Friskole AS",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 939702,
+   "pensjon": null,
+   "annet": null,
+   "total": 939702,
+   "side": 10,
+   "linje": "Lønn til daglig leder har i 2025 vært kr 939 702.",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/998182670/2025"
+  },
+  {
+   "orgnr": "884034582",
+   "navn": "Lørenskog Friskole",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 856920,
+   "pensjon": 76760,
+   "annet": 2076,
+   "total": 935756,
+   "side": 16,
+   "linje": "Daglig leder Styret | Lønn 856 920 0",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/884034582/2025"
+  },
+  {
    "orgnr": "974332981",
    "navn": "Vestnorsk Filmsenter AS",
    "aar": 2025,
@@ -1461,6 +2315,34 @@
    "linje": "Samlede lønnsytelser til daglig leder utgjør kr 932 937 i regnskapsåret. I tillegg kommer skattepliktig",
    "metode": "ocr",
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/974332981/2025"
+  },
+  {
+   "orgnr": "911730359",
+   "navn": "Kristen Friskole Klippen AS",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 908800,
+   "pensjon": null,
+   "annet": null,
+   "total": 908800,
+   "side": 13,
+   "linje": "Daglig leder Styret | Lønn 908 800 0",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/911730359/2025"
+  },
+  {
+   "orgnr": "971356944",
+   "navn": "Kraftmuseet - Norsk Vasskraft- og Industristadmuseum Sti",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 907206,
+   "pensjon": null,
+   "annet": null,
+   "total": 907206,
+   "side": 13,
+   "linje": "Ytelser til ledende personer Lønn kostnader godtgjørelse | Direktør 907 206 134 334 8478",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971356944/2025"
   },
   {
    "orgnr": "984259344",
@@ -1491,6 +2373,20 @@
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971436891/2025"
   },
   {
+   "orgnr": "937851960",
+   "navn": "Black Box Teater AS",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 899163,
+   "pensjon": null,
+   "annet": null,
+   "total": 899163,
+   "side": 17,
+   "linje": "Lønn Pensjonsutgifter godtgjørelse | Ytelser til daglig leder 899 163 0 5 833",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/937851960/2025"
+  },
+  {
    "orgnr": "959844852",
    "navn": "Arktisk Film Norge AS",
    "aar": 2025,
@@ -1503,6 +2399,20 @@
    "linje": "Lønn til | daglig leder utgjør kr 888 647",
    "metode": "ocr",
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/959844852/2025"
+  },
+  {
+   "orgnr": "985257965",
+   "navn": "Tv Visjon Norge AS",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 886246,
+   "pensjon": null,
+   "annet": null,
+   "total": 886246,
+   "side": 11,
+   "linje": "Daglig leder Styreleder | Lønn 886 246 1 005 195",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/985257965/2025"
   },
   {
    "orgnr": "998627893",
@@ -1533,6 +2443,62 @@
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/938679177/2025"
   },
   {
+   "orgnr": "971522585",
+   "navn": "Steinerskolen i Asker Sti",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 845388,
+   "pensjon": null,
+   "annet": null,
+   "total": 845388,
+   "side": 19,
+   "linje": " | Daglig leder 845 388 13 620",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971522585/2025"
+  },
+  {
+   "orgnr": "987769947",
+   "navn": "Bergen Kristne Grunnskole",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 839944,
+   "pensjon": null,
+   "annet": null,
+   "total": 839944,
+   "side": 15,
+   "linje": "Godtgjørelser til daglig leder, styre, revisor 2025 | Lønn daglig leder 839 944",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/987769947/2025"
+  },
+  {
+   "orgnr": "977506832",
+   "navn": "Stiftelsen for Steinerskolen På Nordstrand",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 833925,
+   "pensjon": null,
+   "annet": null,
+   "total": 833925,
+   "side": 5,
+   "linje": "Ledende person Lønn Pensj.forpl. | Daglig leder 833925.00",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/977506832/2025"
+  },
+  {
+   "orgnr": "962222013",
+   "navn": "Stiftelsen Steinerskolen i Indre Østfold",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 823235,
+   "pensjon": null,
+   "annet": 4858,
+   "total": 828093,
+   "side": 17,
+   "linje": "Ytelser til ledende personer Daglig leder Styre | Lønn 823 235",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/962222013/2025"
+  },
+  {
    "orgnr": "947975072",
    "navn": "Norges Idrettsforbund og Olympiske og Paralympiske Komité",
    "aar": 2025,
@@ -1547,18 +2513,74 @@
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/947975072/2025"
   },
   {
-   "orgnr": "982696186",
-   "navn": "Brageteatret - Regionteater for Buskerud AS",
+   "orgnr": "977154677",
+   "navn": "Stiftelsen Steinerskolen På Skjold",
    "aar": 2025,
    "rolle": "Daglig leder",
-   "lonn": 631680,
+   "lonn": 688883,
+   "pensjon": 130000,
+   "annet": 6000,
+   "total": 824883,
+   "side": 13,
+   "linje": "Daglig leder Styret 5 | Lønn, styrehonorar 688 883 53 024 $",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/977154677/2025"
+  },
+  {
+   "orgnr": "938431744",
+   "navn": "Oslo Katolske Bispedømme",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 749391,
    "pensjon": null,
    "annet": null,
-   "total": 631680,
-   "side": 11,
-   "linje": "etterlønn i maksimalt 6 måneder. | 2023 ble det avsatt etterlønn til teatersjef kr. 631.680.",
+   "total": 749391,
+   "side": 27,
+   "linje": "Daglig leder Syret & | Lønn 749 391 0 E",
    "metode": "ocr",
-   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/982696186/2025"
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/938431744/2025"
+  },
+  {
+   "orgnr": "989665790",
+   "navn": "Stiftelsen Kväänin Institutti - Kvensk Institutt",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 724831,
+   "pensjon": null,
+   "annet": null,
+   "total": 724831,
+   "side": 16,
+   "linje": "Lønn Pensjonsutgifter godtgjørelse | Ytelser til daglig leder 724 831 0 8 442",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/989665790/2025"
+  },
+  {
+   "orgnr": "966804130",
+   "navn": "Iogt i Norge",
+   "aar": 2017,
+   "rolle": "Daglig leder",
+   "lonn": 677990,
+   "pensjon": null,
+   "annet": 4392,
+   "total": 682382,
+   "side": 9,
+   "linje": "Lønn til generalsekretær 677 990 654 388",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/966804130/2017"
+  },
+  {
+   "orgnr": "970918256",
+   "navn": "Nordnorsk Kunstnersenter",
+   "aar": 2025,
+   "rolle": "Daglig leder",
+   "lonn": 629698,
+   "pensjon": null,
+   "annet": 4380,
+   "total": 634078,
+   "side": 13,
+   "linje": "Daglig leder Styret | Lønn 629 698 313 738",
+   "metode": "ocr",
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/970918256/2025"
   },
   {
    "orgnr": "977296919",
@@ -1584,10 +2606,87 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "813436612",
+   "navn": "Childrens International School Moss AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/813436612/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "814864332",
    "navn": "Sigma2 AS",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/814864332/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "814870472",
+   "navn": "Sentec AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/814870472/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "815276302",
+   "navn": "Tjeldbergodden Rensefisk AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/815276302/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "816202612",
+   "navn": "Loyco AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/816202612/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "816667232",
+   "navn": "Norges Realfagsungdomsskole Sandvika AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/816667232/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "818476272",
+   "navn": "Biss Sentrum AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/818476272/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "818607032",
+   "navn": "Ard Innovation AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/818607032/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "819623392",
+   "navn": "Logistea Havnegata 24 AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/819623392/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "821230462",
+   "navn": "Skagerak International School, Tønsberg AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/821230462/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "821245222",
+   "navn": "Future Materials AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/821245222/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "822396992",
+   "navn": "Shipshave AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/822396992/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -1598,10 +2697,45 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "825171142",
+   "navn": "Alotta AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/825171142/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "825837892",
+   "navn": "Nordkapp Notbøteri AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/825837892/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "827111392",
+   "navn": "Kristelig Gymnasium AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/827111392/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "828148982",
    "navn": "Emergy AS",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/828148982/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "830578072",
+   "navn": "Northstar - Impact Analytics AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/830578072/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "834928442",
+   "navn": "Arctic Sensing AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/834928442/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -1616,6 +2750,20 @@
    "navn": "Rosendal Internasjonale Teater Sti",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/871375992/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "871496722",
+   "navn": "Skagerak International School Sti",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/871496722/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "871556032",
+   "navn": "Stiftelsen Steinerskolen i Haugesund",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/871556032/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -1647,10 +2795,38 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "886847262",
+   "navn": "Stiftelsen Trondheim International School",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/886847262/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "886953402",
+   "navn": "Pharmaq AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/886953402/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "887091552",
+   "navn": "Oks Friskole Sti",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/887091552/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "888003142",
    "navn": "Maritime Robotics AS",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/888003142/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "894593202",
+   "navn": "Alliance Microfinance AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/894593202/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -1661,10 +2837,59 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "898830632",
+   "navn": "Red Thread Games AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/898830632/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "899286952",
    "navn": "Hydro Extruded Solutions AS",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/899286952/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "910909088",
+   "navn": "Sopra Steria AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/910909088/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "911608103",
+   "navn": "Felleskjøpet Agri SA",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/911608103/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "911768151",
+   "navn": "Akademiet Realfagsskole Oslo AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/911768151/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "911979705",
+   "navn": "Water Linked AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/911979705/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "912008754",
+   "navn": "Glava AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/912008754/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "912062120",
+   "navn": "Proventia AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/912062120/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -1675,10 +2900,24 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "912235831",
+   "navn": "Aarbakke Innovation AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/912235831/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "912423921",
    "navn": "Tide AS",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/912423921/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "912687538",
+   "navn": "Gjelstadveien 38b AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/912687538/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -1689,10 +2928,38 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "912889688",
+   "navn": "Sagamoen Eiendom AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/912889688/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "913437497",
+   "navn": "Gjøvikregionen International School Sti",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/913437497/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "913536770",
    "navn": "Veidekke Industri AS",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/913536770/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "913893352",
+   "navn": "Wang Ung Oslo AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/913893352/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "914128307",
+   "navn": "Drottningborg Ungdomsskole AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/914128307/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -1717,10 +2984,52 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "914309239",
+   "navn": "Johs Rasmussen AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/914309239/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "914379539",
+   "navn": "Idletechs AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/914379539/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "914829674",
    "navn": "Ge Healthcare AS",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/914829674/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "915098584",
+   "navn": "Sandnes International School AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/915098584/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "915119484",
+   "navn": "Quantafuel AS",
+   "aar": 2026,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/915119484/2026",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "915188389",
+   "navn": "Haugesund International School Sti",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/915188389/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "915309054",
+   "navn": "K A Rasmussen AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/915309054/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -1731,10 +3040,38 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "915635520",
+   "navn": "Vid Vitenskapelige Høgskole AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/915635520/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "915639178",
+   "navn": "Stiftelsen Ett Skritt Videre",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/915639178/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "915826946",
    "navn": "Siemens Energy AS",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/915826946/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "915894658",
+   "navn": "Genomar Genetics AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/915894658/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "916162839",
+   "navn": "Oliasoft AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/916162839/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -1745,10 +3082,31 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "916551215",
+   "navn": "Wang Ung Stavanger AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/916551215/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "916551231",
+   "navn": "Wang Ung Sandnes AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/916551231/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "916559399",
    "navn": "Avju Solutions AS",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/916559399/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "916560273",
+   "navn": "Siglar Carbon AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/916560273/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -1766,6 +3124,34 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "916787944",
+   "navn": "Katapult Accelerator AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/916787944/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "916989970",
+   "navn": "The Life Science Cluster",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/916989970/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "917091579",
+   "navn": "Filminvest AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/917091579/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "917361681",
+   "navn": "Malthe Winje AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/917361681/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "917374988",
    "navn": "Vy Tog AS",
    "aar": 2025,
@@ -1773,10 +3159,24 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "917387079",
+   "navn": "Mf Vitenskapelig Høyskole Sti",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/917387079/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "917438374",
    "navn": "Hav Line AS",
    "aar": 2024,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/917438374/2024",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "917537534",
+   "navn": "Hydro Aluminium AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/917537534/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -1794,10 +3194,38 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "918021205",
+   "navn": "Melahuset AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/918021205/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "918158073",
    "navn": "Nors Care AS",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/918158073/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "918274219",
+   "navn": "Hydrogen Mem-Tech AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/918274219/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "918293876",
+   "navn": "Wang Ung Sandefjord AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/918293876/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "918473114",
+   "navn": "Wang Ung Follo AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/918473114/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -1808,10 +3236,38 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "918751815",
+   "navn": "Sios Svalbard AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/918751815/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "918881344",
+   "navn": "Pone Biometrics AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/918881344/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "919036508",
+   "navn": "Faktisk.no AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/919036508/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "919303808",
    "navn": "Sintef AS",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/919303808/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "919366060",
+   "navn": "Siemens Mobility AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/919366060/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -1829,6 +3285,27 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "919426004",
+   "navn": "Finance Innovation",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/919426004/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "919527153",
+   "navn": "Norwegian Wood Cluster SA",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/919527153/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "919661763",
+   "navn": "Upkip AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/919661763/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "919737476",
    "navn": "Eitzen Avanti AS",
    "aar": 2025,
@@ -1843,10 +3320,73 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "919904410",
+   "navn": "Aquabyte AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/919904410/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "919941839",
+   "navn": "Rem Maritime Crew AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/919941839/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "920039790",
+   "navn": "Construction City Cluster AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/920039790/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "920181732",
+   "navn": "Energy Transition Norway SA",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/920181732/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "920222315",
+   "navn": "Biss Gausel Sti",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/920222315/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "920314988",
+   "navn": "Childrens International School Sarpsborg AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/920314988/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "920498280",
+   "navn": "Volda Handelspark AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/920498280/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "920592481",
+   "navn": "Empower New Energy AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/920592481/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "920652964",
    "navn": "Pixii AS",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/920652964/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "920720137",
+   "navn": "Sensor Innovation AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/920720137/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -1857,10 +3397,24 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "920915086",
+   "navn": "Uncrew Robotics AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/920915086/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "921196164",
    "navn": "Ll Det Norske Teatret",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/921196164/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "921652038",
+   "navn": "W-Sense AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/921652038/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -1871,10 +3425,24 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "921757131",
+   "navn": "Uno-X Mobility Norge AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/921757131/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "921823134",
    "navn": "Ragn-Sells Havbruk AS",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/921823134/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "922218277",
+   "navn": "Völur AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/922218277/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -1899,6 +3467,20 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "922590265",
+   "navn": "Parqio AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/922590265/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "922629323",
+   "navn": "Sunday Power AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/922629323/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "923146520",
    "navn": "Hyfer AS",
    "aar": 2025,
@@ -1910,6 +3492,34 @@
    "navn": "Hk Crew AS",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/923151508/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "923471065",
+   "navn": "Trefadder AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/923471065/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "923681078",
+   "navn": "Forlaget Oktober AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/923681078/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "923723854",
+   "navn": "Oripatch AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/923723854/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "923724826",
+   "navn": "Opera Østfold AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/923724826/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -1934,6 +3544,13 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "924033606",
+   "navn": "Powered By Telemark",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/924033606/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "924209089",
    "navn": "Plug AS",
    "aar": 2025,
@@ -1941,10 +3558,38 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "924962364",
+   "navn": "Asistobe AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/924962364/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "925200719",
+   "navn": "Saren Energy AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/925200719/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "925751359",
    "navn": "Photoncycle AS",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/925751359/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "925767522",
+   "navn": "Hystar AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/925767522/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "925772364",
+   "navn": "Roadguard AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/925772364/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -1969,10 +3614,31 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "926677780",
+   "navn": "Shapemaker AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/926677780/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "927025965",
    "navn": "Node Pharma AS",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/927025965/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "927344114",
+   "navn": "Raufoss Development AS",
+   "aar": 2024,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/927344114/2024",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "927347407",
+   "navn": "Navio Mobility Group AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/927347407/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -1990,6 +3656,13 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "928683869",
+   "navn": "Ready Anlegg AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/928683869/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "928807908",
    "navn": "Fastcharge AS",
    "aar": 2025,
@@ -2004,10 +3677,24 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "929347560",
+   "navn": "Endra AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/929347560/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "929464842",
    "navn": "Rå Biopark AS",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/929464842/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "929530128",
+   "navn": "Newbringer AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/929530128/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -2029,6 +3716,13 @@
    "navn": "Aker Solutions AS",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/929877950/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "930210404",
+   "navn": "Rubicon Produksjon AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/930210404/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -2074,10 +3768,24 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "931193600",
+   "navn": "Nordic Marine Power AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/931193600/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "931661558",
    "navn": "Lh2 Shipping AS",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/931661558/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "932064111",
+   "navn": "Zenit Science AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/932064111/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -2088,10 +3796,31 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "932201070",
+   "navn": "Andfjord Salmon AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/932201070/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "932212471",
+   "navn": "Signal Marked AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/932212471/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "932378604",
    "navn": "Gmi Rederi AS",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/932378604/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "932483203",
+   "navn": "Biolast AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/932483203/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -2116,6 +3845,13 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "934230167",
+   "navn": "Kompetansesenteret for Robotteknologi AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/934230167/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "935023858",
    "navn": "N2 Plasma Tech AS",
    "aar": 2025,
@@ -2130,6 +3866,13 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "935305314",
+   "navn": "Stiftinga Det Norske Samlaget",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/935305314/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "935627761",
    "navn": "Stiftelsen Lese",
    "aar": 2025,
@@ -2137,10 +3880,45 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "936768148",
+   "navn": "Sol Smolt AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/936768148/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "937843860",
+   "navn": "Biomar A.s.",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/937843860/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "938752648",
+   "navn": "Nortura SA",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/938752648/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "938835969",
+   "navn": "Central Jamaat-E Ahl-E Sunnat Norge",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/938835969/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "940190738",
    "navn": "Lhl, Landsforeningen for Hjerte, Lunge og Hjerneslag",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/940190738/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "940325501",
+   "navn": "Det Norske Misjonsselskap",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/940325501/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -2179,10 +3957,31 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "944671102",
+   "navn": "Syvendedags Adventistkirken - Den Norske Union",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/944671102/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "945063297",
+   "navn": "Motlys AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/945063297/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "945098775",
    "navn": "Ayvens Norge AS",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/945098775/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "945457546",
+   "navn": "Norsk Revmatikerforbund",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/945457546/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -2228,6 +4027,13 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "948639238",
+   "navn": "Stiftelsen Telemarksforsking",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/948639238/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "950037687",
    "navn": "Stiftelsen Norsk Institutt for Naturforskning Nina",
    "aar": 2025,
@@ -2235,10 +4041,24 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "953157217",
+   "navn": "Lundeby Eiendom AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/953157217/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "955378024",
    "navn": "Stiftelsen Lillehammer Museum",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/955378024/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "955996836",
+   "navn": "Vest-Telemark Kraftlag AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/955996836/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -2256,10 +4076,31 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "956708923",
+   "navn": "Islamic Cultural Centre Norway",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/956708923/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "957214479",
    "navn": "Carte Blanche AS",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/957214479/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "957494013",
+   "navn": "J Karlsen Gartneri AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/957494013/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "958254318",
+   "navn": "Stiftelsen Norges Geotekniske Institutt",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/958254318/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -2298,6 +4139,20 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "963866240",
+   "navn": "Stiftelsen Klar Tale",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/963866240/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "963878249",
+   "navn": "Shawcor Norway AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/963878249/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "963886705",
    "navn": "Operaen i Kristiansund AS",
    "aar": 2025,
@@ -2319,10 +4174,45 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "968360302",
+   "navn": "Schlumberger Norge AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/968360302/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "969989336",
+   "navn": "Norges Håndballforbund",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/969989336/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "969990695",
    "navn": "Forskningsstiftelsen Fafo",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/969990695/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "970103082",
+   "navn": "Stiftelsen Døves Media",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/970103082/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "970167994",
+   "navn": "Fortidsminneforeningen",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/970167994/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "970196544",
+   "navn": "Romsdalsmuseet Sti",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/970196544/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -2333,10 +4223,24 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "970916482",
+   "navn": "Ryfylkemuseet Sti",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/970916482/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "970946047",
    "navn": "Telemark Museum Sti",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/970946047/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "971021160",
+   "navn": "Rådgivning Om Spiseforstyrrelser",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971021160/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -2354,6 +4258,34 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "971125853",
+   "navn": "Stiftinga Nynorsk Pressekontor",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971125853/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "971160047",
+   "navn": "Norges Musikkorps Forbund",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971160047/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "971162015",
+   "navn": "Vitensenteret Sti",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971162015/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "971255730",
+   "navn": "Vitenparken Campus Ås Sti",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971255730/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "971259302",
    "navn": "Adhd Norge",
    "aar": 2025,
@@ -2365,6 +4297,20 @@
    "navn": "Norsk Friluftsliv",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971262834/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "971272961",
+   "navn": "Stiftelsen Det Norske Kammerorkester",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971272961/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "971276223",
+   "navn": "Nordic Black Theatre Sti",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971276223/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -2389,6 +4335,13 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "971434767",
+   "navn": "Stiftelsen Frambu",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971434767/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "971492414",
    "navn": "Norsk Industriarbeidermuseum Sti",
    "aar": 2025,
@@ -2400,6 +4353,13 @@
    "navn": "Nordnorsk Kunstmuseum Sti",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971492589/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "971492627",
+   "navn": "Stiftelsen Den Tysk-Norske Skolen i Oslo",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971492627/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -2417,10 +4377,87 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "971519479",
+   "navn": "Stiftelsen Steinerskolen i Fredrikstad",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971519479/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "971521902",
+   "navn": "Stiftelsen Steinerskolen i Bærum",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971521902/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "971523212",
+   "navn": "Rudolf Steinerskolen Lørenskog Sti",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971523212/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "971525843",
    "navn": "Fri - Foreningen for Kjønns- og Seksualitetsmangfold",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971525843/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "971526246",
+   "navn": "Rudolf Steinerskolen i Oslo Sti",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971526246/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "971526459",
+   "navn": "Ryenberget Skole",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971526459/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "971533110",
+   "navn": "Stiftelsen Steinerskolen På Hedemarken",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971533110/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "971537779",
+   "navn": "Stiftelsen Oslo Montessoriskole",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971537779/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "971546417",
+   "navn": "Stiftelsen Hedemarken Friskole -Ungdom i Oppdrags Kristne Grunnskole",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971546417/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "971548215",
+   "navn": "St. Franciskus Skole",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971548215/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "971554940",
+   "navn": "Steinerskolen i Stavanger Sti",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971554940/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "971561335",
+   "navn": "Rudolf Steinerskolen i Bergen Sti",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971561335/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -2438,6 +4475,27 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "974412020",
+   "navn": "Stiftelsen International School Of Bergen",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/974412020/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "974804344",
+   "navn": "BLå Kors Kristiansand",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/974804344/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "975370925",
+   "navn": "Olavsfestdagene i Trondheim Sti",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/975370925/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "975372677",
    "navn": "Norsk Senter for Folkemusikk og Folkedans Sti",
    "aar": 2025,
@@ -2452,10 +4510,24 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "975967093",
+   "navn": "Macks Ølbryggeri AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/975967093/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "976013263",
    "navn": "Nynorsk Kultursentrum, Musea for Skriftkultur Sti",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/976013263/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "976076850",
+   "navn": "Betong Øst AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/976076850/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -2480,6 +4552,41 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "976596471",
+   "navn": "Stiftelsen Møre Barne- og Ungdomsskule, Ålesund",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/976596471/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "976741307",
+   "navn": "Kagge Forlag AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/976741307/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "976837622",
+   "navn": "Association Du Lycee Francais Rene Cassin D'oslo",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/976837622/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "976944968",
+   "navn": "Eltorque AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/976944968/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "976948394",
+   "navn": "Vy Buss AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/976948394/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "976967631",
    "navn": "Telenor Norge AS",
    "aar": 2025,
@@ -2491,6 +4598,13 @@
    "navn": "Sma Mineral AS",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/977048931/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "977097495",
+   "navn": "Leger Uten Grenser Norge Medecins Sans Frontieres Norway",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/977097495/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -2522,10 +4636,45 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "977326982",
+   "navn": "Drammens Museum for Kunst og Kulturhistorie Fylkesmuseum og Galleri for Buskerud Sti",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/977326982/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "977456436",
+   "navn": "Skauen Kristelige Skole",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/977456436/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "978602681",
    "navn": "K Sætre Rederi AS",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/978602681/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "979422679",
+   "navn": "Lede AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/979422679/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "979554796",
+   "navn": "Stiftelsen Montessoriskolen Lyse",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/979554796/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "979602669",
+   "navn": "Stiftelsen Midtnorsk Jazzsenter",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/979602669/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -2543,6 +4692,27 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "979706596",
+   "navn": "Islandske Kirken i Norge",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/979706596/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "979747187",
+   "navn": "Steinerskolen i Vestfold Sti",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/979747187/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "979750730",
+   "navn": "Kongsberg Maritime AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/979750730/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "980184234",
    "navn": "Paradox Rettigheter AS",
    "aar": 2025,
@@ -2554,6 +4724,27 @@
    "navn": "Eramet Norway AS",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/980518647/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "980722805",
+   "navn": "Deepocean AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/980722805/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "980844072",
+   "navn": "Østensjø Rederi AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/980844072/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "981023633",
+   "navn": "Stiftelsen Vikersund Hoppsenter",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/981023633/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -2571,6 +4762,27 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "981502949",
+   "navn": "Bioform AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/981502949/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "981575679",
+   "navn": "Åkp AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/981575679/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "981928989",
+   "navn": "Det Serbiske Ortodokse Kirkesamfund i Norge Hl Vasilije Ostroski Menighet",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/981928989/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "982222559",
    "navn": "Andøya Space Education AS",
    "aar": 2025,
@@ -2582,6 +4794,27 @@
    "navn": "Isiflo AS",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/982236177/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "982441153",
+   "navn": "Rennebu Dører AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/982441153/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "982587190",
+   "navn": "First Scandinavia Sti",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/982587190/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "982696186",
+   "navn": "Brageteatret - Regionteater for Buskerud AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/982696186/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -2599,6 +4832,20 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "983228364",
+   "navn": "Det Islamske Forbundet",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/983228364/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "983228488",
+   "navn": "Module Solutions & Systems AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/983228488/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "983957781",
    "navn": "Storm Studios AS",
    "aar": 2025,
@@ -2613,6 +4860,13 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "984179782",
+   "navn": "Steinerskolen i Trondheim",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/984179782/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "984285310",
    "navn": "Island Offshore Management AS",
    "aar": 2025,
@@ -2620,10 +4874,52 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "984545576",
+   "navn": "Stiftelsen Kongsberg International School",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/984545576/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "984705239",
+   "navn": "Signal Bredbånd AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/984705239/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "984862296",
    "navn": "Nydalen Energi AS",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/984862296/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "984906730",
+   "navn": "Kongsberg Innovasjon AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/984906730/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "984913885",
+   "navn": "Stiftelsen Nordnorsk Vitensenter",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/984913885/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "985204454",
+   "navn": "Universitetssenteret På Svalbard AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/985204454/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "985231931",
+   "navn": "Stiftinga Vest-Telemark Museum",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/985231931/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -2648,6 +4944,34 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "985458030",
+   "navn": "Stiftelsen Steinerskolen i Arendal",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/985458030/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "985519250",
+   "navn": "Varanger Kraftentreprenør AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/985519250/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "985550999",
+   "navn": "Barnekreftforeningen",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/985550999/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "985803730",
+   "navn": "Hotell Ullensvang Eiendom AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/985803730/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "985828806",
    "navn": "Regnskogfondet",
    "aar": 2025,
@@ -2662,6 +4986,34 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "986164901",
+   "navn": "Rise Pfi AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/986164901/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "986343113",
+   "navn": "Fafo Institutt for Arbeidslivs- og Velferdsforskning AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/986343113/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "986480420",
+   "navn": "Østnorsk Filmsenter AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/986480420/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "986564969",
+   "navn": "Stiftelsen Jødisk Museum i Oslo",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/986564969/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "986678298",
    "navn": "Briskeby Videregående Skole AS",
    "aar": 2025,
@@ -2673,6 +5025,20 @@
    "navn": "Kupa AS",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/986954848/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "987017708",
+   "navn": "Stiftelsen Møre Barne- og Ungdomsskule",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/987017708/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "987107022",
+   "navn": "Randsfjordmuseet AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/987107022/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -2694,6 +5060,13 @@
    "navn": "Helse Vest Ikt AS",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/987601787/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "987669799",
+   "navn": "Stiftelsen Unge Viken Teater",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/987669799/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -2725,6 +5098,48 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "988488402",
+   "navn": "Midtnorsk Filmsenter AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/988488402/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "988525634",
+   "navn": "Haugalandmuseet AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/988525634/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "989066374",
+   "navn": "Sandnes Friskole AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/989066374/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "989077554",
+   "navn": "Foreningen Danielsen Ungdomsskole Bergen",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/989077554/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "989077716",
+   "navn": "Danielsen Barne- og Ungdomsskule Sotra",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/989077716/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "989099736",
+   "navn": "Oasen Skole Birkelid AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/989099736/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "989146726",
    "navn": "Ulven AS",
    "aar": 2025,
@@ -2753,10 +5168,31 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "989560360",
+   "navn": "Mølleparken 2 AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/989560360/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "989695983",
+   "navn": "Granly Skole",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/989695983/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "989714309",
    "navn": "Nordlandsforskning AS",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/989714309/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "989861751",
+   "navn": "Norsus Norsk Institutt for Bærekraftsforskning AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/989861751/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -2771,6 +5207,48 @@
    "navn": "Filmkraft Rogaland AS",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/990279772/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "990366128",
+   "navn": "Stiftelsen Norsk Skogfinsk Museum",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/990366128/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "990480249",
+   "navn": "Carpus Holding AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/990480249/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "990599068",
+   "navn": "Norges Toppidrettsgymnas Ungdomsskole Bærum AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/990599068/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "990634289",
+   "navn": "Erv Teknikk AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/990634289/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "990652821",
+   "navn": "Sea1 Offshore Crew AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/990652821/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "991068503",
+   "navn": "Oslo Cancer Cluster SA",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/991068503/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -2802,10 +5280,59 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "992188030",
+   "navn": "Odfjell Management AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/992188030/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "992459190",
+   "navn": "Stiftelsen Guts",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/992459190/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "992600713",
+   "navn": "Lundstad Grønt AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/992600713/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "993006661",
    "navn": "Noref Senter for Internasjonal Konfliktløsning Sti",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/993006661/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "993011207",
+   "navn": "Sørnorsk Filmsenter AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/993011207/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "993130532",
+   "navn": "Geno R&d AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/993130532/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "993272590",
+   "navn": "Forus Friskole AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/993272590/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "993406392",
+   "navn": "Stiftelsen Pahn - Performing Arts Hub Norway/Pahn - Senter for Scenekunst Norge",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/993406392/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -2830,6 +5357,13 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "994273086",
+   "navn": "Manufacturing Technology Norwegian Catapult AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/994273086/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "994443739",
    "navn": "Melbu Systems AS",
    "aar": 2025,
@@ -2851,6 +5385,20 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "995717638",
+   "navn": "Eidesvik Maritime AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/995717638/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "996296490",
+   "navn": "Blue Ctrl AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/996296490/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "996380041",
    "navn": "Nks Jæren Distriktspsykiatriske Senter AS",
    "aar": 2025,
@@ -2858,10 +5406,31 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "996548562",
+   "navn": "Stiftelsen Arendal International School",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/996548562/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "996678628",
+   "navn": "Danielsen Ungdomsskule Frekhaug AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/996678628/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "996732673",
    "navn": "Norske Skog Skogn AS",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/996732673/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "996741206",
+   "navn": "Childrens International School Fredrikstad AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/996741206/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
@@ -2879,6 +5448,48 @@
    "grunn": "fant ikke lønn til daglig leder i noten"
   },
   {
+   "orgnr": "998068266",
+   "navn": "Safran Sensing Technologies Norway AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/998068266/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "998084288",
+   "navn": "Danielsen Ungdomsskole Karmøy AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/998084288/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "998152011",
+   "navn": "Stiftelsen Asker International School",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/998152011/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "998191459",
+   "navn": "Norlights International School Oslo AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/998191459/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "998192323",
+   "navn": "Coreall AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/998192323/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "998437172",
+   "navn": "Arktisk Film Norge Invest AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/998437172/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
    "orgnr": "999110029",
    "navn": "Music Norway Sti",
    "aar": 2025,
@@ -2890,6 +5501,13 @@
    "navn": "Uniqon Protection AS",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/999520081/2025",
+   "grunn": "fant ikke lønn til daglig leder i noten"
+  },
+  {
+   "orgnr": "999653030",
+   "navn": "Arctic Race Of Norway AS",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/999653030/2025",
    "grunn": "fant ikke lønn til daglig leder i noten"
   }
  ]

@@ -176,7 +176,13 @@ def tolk(sider, lk=None):
         # overskriften er et kolonnehode for daglig leder og styret («Administrerende direktør  Styret»): da er det lederens lønn.
         hode = f["linje"].split(" | ")[0]
         kolonnehode = bool(re.search(r"styre", hode, re.I)) and not re.search(r"note|lønnskostnad|godtgjørelser? til", hode, re.I) and len(hode) < 80
-        hel = lk and (f["lonn"] > 0.5 * lk or (not kolonnehode and 0.5 <= f["lonn"] * 1000 / lk <= 1.25))
+        hel = lk and (f["lonn"] > 0.4 * lk or (not kolonnehode and 0.5 <= f["lonn"] * 1000 / lk <= 1.25))
+        linje = f["linje"].split(" | ")[-1]
+        # Ikke lønn til daglig leder: avsatt etterlønn, samlet for flere ledere, eller en linje med hele lønnskostnaden
+        if re.search(r"etterlønn|sluttvederlag|avsatt", linje, re.I) or re.search(r"øvrige|til sammen", linje, re.I):
+            continue
+        if re.match(r"\s*lønnskostnad", linje, re.I) and not kolonnehode:
+            continue
         # under 450 000 kr er oftest feillest OCR, deltid eller del av året: tas ikke med
         if 450_000 <= f["lonn"] <= 10_000_000 and not hel:
             return f
