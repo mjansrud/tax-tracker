@@ -600,7 +600,7 @@ function panelNode(n: RNode) {
     ${(G.ledere?.[n.id] ?? []).length ? `<h3>Lederlønn${G.ledere[n.id].length > 5 ? ` (${G.ledere[n.id].length} ledere, de 5 høyeste)` : ''}</h3><ul class="lst">${G.ledere[n.id].map((i) => G.lederlonn[i]).sort((a, b) => (b.total ?? 0) - (a.total ?? 0)).slice(0, 5).map((l) => `<li><span style="flex:1;color:inherit;white-space:normal">${esc(l.rolle)}${l.navn ? ', ' + esc(l.navn) : ''} (${l.aar})</span><span>${l.total ? `<a href="${esc(l.kilde)}" rel="noopener">${fmtKr(l.total)}</a>` : '–'}</span></li>`).join('')}</ul>${G.ledere[n.id].length > 5 ? '<p class="sub"><a href="#lederlonn">Se alle i lederlønnstabellen</a></p>' : ''}` : ''}
     ${n.id === 'mottaker-kommunene' ? kostraPanel() : ''}
     ${kommunePanel(n)}
-    ${fylkePanel(n.id)}
+    ${fylkePanel(n.id)}${n.orgType === 'fylkeskommune' && n.kommune ? fylkeKommuner(n.kommune.kode.slice(0, 2), n.navn.replace(/ fylkeskommune$/i, '')) : ''}
     ${stottePanel(n.id)}
     ${kjoperPanel(n.id)}
     ${virkPanel(n.id)}
@@ -1523,6 +1523,22 @@ function kommunePanel(n: RNode) {
       return `<p class="sub">I tillegg fikk ${l.antall.toLocaleString('nb-NO')} jordbruksforetak i kommunen ${fmtKr(l.sum)} i produksjons- og avløsertilskudd fra staten (søknadsår ${L.aar}, <a href="${esc(G.kilder[L.kilde]?.url ?? '')}" rel="noopener">Landbruksdirektoratet</a>).${byId.has(fy) ? ` <a href="#n-${fy}">Se foretakene i fylket</a>.` : ''}</p>`; })()}
     <p class="sub">Rammetilskudd${per(k.ramme)}. Beløpet øverst er rammetilskuddet og momskompensasjonen i ${G.meta.aar}-budsjettet, fordelt etter mottakerens andel i ${y}, så det er et anslag. Se «Pengene kommer fra» under. Tallene i denne lista er fra kommuneregnskapet.</p>
     ${n.type === 'mottaker' && n.id.startsWith('kommune-') ? kommuneHtml(k.kode, true) : ''}`;
+}
+
+/** Kommunene i fylket: rammetilskudd og skatt per innbygger fra kommuneregnskapet, mot landet. For representanter fra fylket. */
+function fylkeKommuner(fnr: string, fylke: string) {
+  const alle = [...byId.values()].filter((x) => x.orgType === 'kommune' && x.kommune?.innbyggere && x.kommune.ramme);
+  const K = alle.filter((x) => x.kommune!.kode.slice(0, 2) === fnr);
+  if (K.length < 2 || !G.kostra) return '';
+  const sum = (L: typeof alle, f: (k: NonNullable<RNode['kommune']>) => number | null) => L.reduce((t, x) => t + (f(x.kommune!) ?? 0), 0);
+  const inn = sum(K, (k) => k.innbyggere), innL = sum(alle, (k) => k.innbyggere);
+  const r = sum(K, (k) => k.ramme) / inn, rL = sum(alle, (k) => k.ramme) / innL, sk = sum(K, (k) => k.skatt) / inn, skL = sum(alle, (k) => k.skatt) / innL;
+  const mot = (a: number, b: number) => { const d = a / b - 1; return Math.abs(d) < 0.005 ? 'omtrent som landet' : `${pct(Math.abs(d))} ${d > 0 ? 'over' : 'under'} landet`; };
+  const rader = K.map((x) => ({ x, r: x.kommune!.ramme! / x.kommune!.innbyggere!, s: (x.kommune!.skatt ?? 0) / x.kommune!.innbyggere! })).sort((a, b) => b.r - a.r);
+  return `<h3>Kommunene i ${esc(fylke)} (${G.kostra.aar})</h3>
+    <p>De ${K.length} kommunene har ${inn.toLocaleString('nb-NO')} innbyggere og fikk <b>${fmtKr(sum(K, (k) => k.ramme))}</b> i rammetilskudd fra staten, ${nok(r)} per innbygger (${mot(r, rL)}). Skatten de fikk inn var ${nok(sk)} per innbygger (${mot(sk, skL)}).</p>
+    <details><summary>Alle kommunene, etter rammetilskudd per innbygger</summary><div class="scroll"><table class="ktab tight"><thead><tr><th>Kommune</th><th class="num">Ramme&shy;tilskudd</th><th class="num">Skatt</th></tr></thead><tbody>${rader.map((y) => `<tr><td><a href="#n-${esc(y.x.id)}">${esc(y.x.navn)}</a></td><td class="num">${nok(y.r)}</td><td class="num">${nok(y.s)}</td></tr>`).join('')}<tr class="ydtot"><td>Landet</td><td class="num">${nok(rL)}</td><td class="num">${nok(skL)}</td></tr></tbody></table></div></details>
+    <p class="sub">Kroner per innbygger fra kommuneregnskapet. Rammetilskuddet jevner ut forskjeller i skatteinntekter og i hva tjenestene koster, så kommuner med lite skatt, spredt bosetting eller mange eldre får mer. Høyt rammetilskudd er derfor ikke et tegn på høy pengebruk.</p>`;
 }
 
 function fylkePanel(id: string) {
