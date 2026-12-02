@@ -1,0 +1,231 @@
+{
+ "generert": "2026-12-01",
+ "skript": "analyse/tidsserier.py",
+ "serier": [
+  {
+   "type": "revisjon",
+   "analyse": "riksrevisjonen-forbehold",
+   "enhet": "antall",
+   "tittel": "Årsregnskap Riksrevisjonen ikke kunne godkjenne fullt ut",
+   "forklaring": "Antall statlige årsregnskap med forbehold eller uten uttalelse fra Riksrevisjonen, per regnskapsår.",
+   "punkter": [
+    {
+     "ar": 2019,
+     "verdi": 1,
+     "av": 230
+    },
+    {
+     "ar": 2020,
+     "verdi": 1,
+     "av": 233
+    },
+    {
+     "ar": 2021,
+     "verdi": 5,
+     "av": 235
+    },
+    {
+     "ar": 2022,
+     "verdi": 5,
+     "av": 236
+    },
+    {
+     "ar": 2023,
+     "verdi": 7,
+     "av": 235
+    },
+    {
+     "ar": 2024,
+     "verdi": 10,
+     "av": 230
+    },
+    {
+     "ar": 2025,
+     "verdi": 9,
+     "av": 233
+    }
+   ]
+  },
+  {
+   "type": "konsulenter",
+   "analyse": "konsulenter-staten",
+   "enhet": "kr",
+   "tittel": "Statens konsulentkjøp, i 2025-kroner",
+   "forklaring": "Alle statlige virksomheter i bevilgningsregnskapet, artskonto 670–673, justert med konsumprisindeksen.",
+   "punkter": [
+    {
+     "ar": 2021,
+     "verdi": 13902923926
+    },
+    {
+     "ar": 2022,
+     "verdi": 13304002851
+    },
+    {
+     "ar": 2023,
+     "verdi": 13029732241
+    },
+    {
+     "ar": 2024,
+     "verdi": 12397027409
+    },
+    {
+     "ar": 2025,
+     "verdi": 12920429539
+    }
+   ]
+  },
+  {
+   "type": "lonnsvekst",
+   "analyse": "staten-vokser",
+   "enhet": "kr",
+   "tittel": "Statens lønnskostnader, i 2025-lønnsnivå",
+   "forklaring": "Virksomheter med lønnskostnader alle fem årene, artskonto 500–516, justert med SSBs årslønnsindeks. Økningen er altså mer enn vanlig lønnsvekst.",
+   "punkter": [
+    {
+     "ar": 2021,
+     "verdi": 93721113733
+    },
+    {
+     "ar": 2022,
+     "verdi": 95088371601
+    },
+    {
+     "ar": 2023,
+     "verdi": 95845192123
+    },
+    {
+     "ar": 2024,
+     "verdi": 97293623729
+    },
+    {
+     "ar": 2025,
+     "verdi": 102557354785
+    }
+   ]
+  },
+  {
+   "type": "konkurranse",
+   "analyse": "ett-tilbud",
+   "enhet": "%",
+   "tittel": "Andel kontrakter med bare ett tilbud",
+   "forklaring": "Delkontrakter over EØS-terskelen kunngjort i TED, med norsk oppdragsgiver. TED har tall for antall tilbud fra 2024.",
+   "punkter": [
+    {
+     "ar": 2024,
+     "verdi": 18.8,
+     "av": 2540
+    },
+    {
+     "ar": 2025,
+     "verdi": 18.1,
+     "av": 3255
+    }
+   ]
+  },
+  {
+   "type": "direkte",
+   "analyse": "uten-konkurranse",
+   "enhet": "antall",
+   "tittel": "Varslede kjøp uten konkurranse",
+   "forklaring": "Intensjonskunngjøringer (VEAT) om direkte tildeling i TED, norske oppdragsgivere.",
+   "punkter": [
+    {
+     "ar": 2024,
+     "verdi": 489
+    },
+    {
+     "ar": 2025,
+     "verdi": 371
+    }
+   ]
+  },
+  {
+   "type": "budsjett",
+   "analyse": "overslag-samme-retning",
+   "enhet": "kr",
+   "tittel": "Regelstyrte ordninger: brukt mer (+) eller mindre (−) enn vedtatt i desember",
+   "forklaring": "Alle overslagsbevilgninger, regnskap minus saldert budsjett, summert per år. Ikke justert for prisstigning.",
+   "punkter": [
+    {
+     "ar": 2021,
+     "verdi": 14574558000
+    },
+    {
+     "ar": 2022,
+     "verdi": 56048626000
+    },
+    {
+     "ar": 2023,
+     "verdi": 28027910000
+    },
+    {
+     "ar": 2024,
+     "verdi": 15278644000
+    },
+    {
+     "ar": 2025,
+     "verdi": 16774529000
+    }
+   ]
+  },
+  {
+   "type": "bevilget",
+   "analyse": "brukt-mer-enn-bevilget",
+   "enhet": "kr",
+   "tittel": "Brukt mer enn bevilget, alle poster",
+   "forklaring": "Summen for alle utgiftsposter som gikk over samlet bevilgning etter fullmaktene vi ser, ikke bare postene på listen.",
+   "punkter": [
+    {
+     "ar": 2021,
+     "verdi": 1414948000
+    },
+    {
+     "ar": 2022,
+     "verdi": 364320000
+    },
+    {
+     "ar": 2023,
+     "verdi": 1362947000
+    },
+    {
+     "ar": 2024,
+     "verdi": 1050038000
+    },
+    {
+     "ar": 2025,
+     "verdi": 569098000
+    }
+   ]
+  },
+  {
+   "type": "ubrukt",
+   "analyse": "ubrukt-overfort",
+   "enhet": "kr",
+   "tittel": "Ubrukte bevilgninger overført til året etter",
+   "forklaring": "Summen av «overført fra i fjor» i DFØs utgiftsrapport for året etter. Ikke justert for prisstigning.",
+   "punkter": [
+    {
+     "ar": 2021,
+     "verdi": 26877642000
+    },
+    {
+     "ar": 2022,
+     "verdi": 21648438000
+    },
+    {
+     "ar": 2023,
+     "verdi": 20803386000
+    },
+    {
+     "ar": 2024,
+     "verdi": 22821878000
+    },
+    {
+     "ar": 2025,
+     "verdi": 34439179000
+    }
+   ]
+  }
+ ]
+}

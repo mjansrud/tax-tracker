@@ -14,6 +14,8 @@ interface Rad {
   navn: string;
   /** Intern lenke (#n-…, #p-…, #o-…) eller tom */
   lenke: string;
+  /** Lenke til siden med alle avvikene for samme virksomhet, når den står på flere lister */
+  samlet?: string;
   /** Én eller to setninger som sier hva avviket er */
   tekst: string;
   /** Tallet raden rangeres etter, vist til høyre */
@@ -34,6 +36,36 @@ interface Type {
   data?: { tittel: string; url: string }[];
   /** Underfiltre, med egen adresse /effektivitet/<type>/<id> */
   under?: { id: string; chip: string; regel: string }[];
+  /** Utviklingen år for år (data/innsikt/tidsserier.json) */
+  serie?: Serie;
+}
+interface Serie { type: string; analyse: string; enhet: 'kr' | 'antall' | '%'; tittel: string; forklaring: string; punkter: { ar: number; verdi: number; av?: number }[] }
+
+/** Verdien med enhet, kort: «13,9 mrd kr», «18,8 %», «9 av 230». */
+const serieVerdi = (s: Serie, p: Serie['punkter'][number]) => s.enhet === 'kr' ? `${p.verdi < 0 ? '−' : ''}${kroner(Math.abs(p.verdi))}`
+  : s.enhet === '%' ? `${nf(p.verdi)} %` : p.av ? `${nf(p.verdi, 0)} av ${nf(p.av, 0)}` : nf(p.verdi, 0);
+
+/** Søylediagram for én serie: én farge, siste år markert, verdi på første og siste søyle, tallene i en tabell under. */
+function serieHtml(s: Serie): string {
+  const P = s.punkter, n = P.length;
+  if (n < 2) return '';
+  const W = 320, H = 96, top = 18, bunn = 18, gap = n <= 5 ? 10 : 6;
+  const maks = Math.max(...P.map((p) => p.verdi), 0), min = Math.min(...P.map((p) => p.verdi), 0);
+  const y = (v: number) => top + (H - top - bunn) * (maks - v) / ((maks - min) || 1);
+  const bw = (W - gap * (n - 1)) / n;
+  const forste = P[0], siste = P[n - 1];
+  const endring = siste.verdi === forste.verdi ? 'uendret' : siste.verdi > forste.verdi ? 'opp' : 'ned';
+  const bar = P.map((p, i) => {
+    const x = i * (bw + gap), y0 = y(0), y1 = y(p.verdi), h = Math.max(1, Math.abs(y0 - y1)), yy = Math.min(y0, y1);
+    const vis = i === 0 || i === n - 1;
+    return `<g class="tsb${i === n - 1 ? ' tsn' : ''}"><title>${p.ar}: ${esc(serieVerdi(s, p))}</title>
+      <path d="M${x},${yy + h}V${yy + 4}a4,4 0 0 1 4,-4H${x + bw - 4}a4,4 0 0 1 4,4V${yy + h}Z"/>
+      ${vis ? `<text x="${i === 0 ? x : x + bw}" y="${yy - 5}" text-anchor="${i === 0 ? 'start' : 'end'}" class="tsv">${esc(serieVerdi(s, p))}</text>` : ''}
+      <text x="${x + bw / 2}" y="${H - 4}" text-anchor="middle" class="tsa">${p.ar}</text></g>`;
+  }).join('');
+  return `<figure class="ts"><figcaption><b>Utviklingen:</b> ${esc(s.tittel)}. Fra ${esc(serieVerdi(s, forste))} i ${forste.ar} til ${esc(serieVerdi(s, siste))} i ${siste.ar} (${endring}).</figcaption>
+    <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(s.tittel)}, ${P.map((p) => `${p.ar}: ${serieVerdi(s, p)}`).join(', ')}">${bar}<line x1="0" x2="${W}" y1="${y(0)}" y2="${y(0)}" class="tsl"/></svg>
+    <details class="small"><summary>Tallene</summary><table class="tst"><tbody>${P.map((p) => `<tr><td>${p.ar}</td><td>${esc(serieVerdi(s, p))}</td></tr>`).join('')}</tbody></table><p>${esc(s.forklaring)} <a href="${fil('data/innsikt/tidsserier.json')}">Data</a></p></details></figure>`;
 }
 
 const REPO = 'https://github.com/mjansrud/tax-tracker/blob/main/';
@@ -474,6 +506,12 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
     });
   }
 
+  // Utviklingen år for år, der vi har den
+  try {
+    const ts = await hentJson('data/innsikt/tidsserier.json');
+    for (const se of ts.serier as Serie[]) { const t = typer.find((x) => x.id === se.type); if (t) t.serie = se; }
+  } catch { /* uten tidsserier vises listene som før */ }
+
   return { typer: typer.filter((t) => t.rader.length), innsikt: idx };
 }
 
@@ -532,7 +570,7 @@ const kildeLenke = (k?: Kilde) => (k ? `<a href="${esc(k.url)}" rel="noopener">K
 function radHtml(r: Rad, i: number) {
   const navn = r.lenke ? `<a class="avt" href="${esc(r.lenke)}">${esc(r.navn)}</a>` : `<span class="avt">${esc(r.navn)}</span>`;
   return `<li class="av"><span class="avn" aria-hidden="true">${i + 1}</span>
-    <div class="avb">${navn}<p>${esc(r.tekst)} ${kildeLenke(r.kilde)}</p></div>
+    <div class="avb">${navn}<p>${esc(r.tekst)} ${kildeLenke(r.kilde)}${r.samlet ? ` · <a href="${esc(r.samlet)}">Alle avvik samlet</a>` : ''}</p></div>
     <div class="avv"><b>${esc(r.tall)}</b>${r.under ? `<small>${esc(r.under)}</small>` : ''}</div></li>`;
 }
 const typeLenke = (t: Type) => `#/effektivitet/${t.id}`;
@@ -551,7 +589,42 @@ function metodeHtml(t: Type) {
 }
 
 /** Valgt type fra adressen: /effektivitet/<type>. */
-const valgt = () => { const m = /^\/effektivitet\/([a-z-]+(?:\/[a-z-]+)?)$/.exec(rute()); return m ? m[1] : 'alle'; };
+const valgt = () => { const m = /^\/effektivitet\/([a-z-]+(?:\/[a-z0-9-]+)?)$/.exec(rute()); return m ? m[1] : 'alle'; };
+
+/** Alle avvik for én virksomhet, kapittel eller mottaker, samlet på lenken til pengestrømmen. */
+interface Etat { slug: string; lenke: string; navn: string; treff: { t: Type; r: Rad; plass: number }[] }
+const slugAv = (t: string) => t.toLowerCase().replace(/æ/g, 'ae').replace(/[øö]/g, 'o').replace(/å/g, 'a').normalize('NFKD').replace(/[̀-ͯ]/g, '')
+  .replace(/\s*\((kap|post)\.?[^)]*\)/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
+function lagEtater(typer: Type[]) {
+  const per = new Map<string, Etat>(), slug = new Map<string, Etat>();
+  for (const t of typer) {
+    if (t.id === 'flere') continue; // «På flere lister» er de andre listene lagt sammen
+    t.rader.forEach((r, i) => {
+      const k = r.lenke.replace(/^#/, '');
+      if (!k) return;
+      let e = per.get(k);
+      if (!e) {
+        let s = slugAv(r.navn.replace(/\s*\(.*\)$/, '')) || k, n = 2;
+        while (slug.has(s)) s = `${slugAv(r.navn.replace(/\s*\(.*\)$/, ''))}-${n++}`;
+        e = { slug: s, lenke: r.lenke, navn: r.navn, treff: [] };
+        per.set(k, e); slug.set(s, e);
+      }
+      e.treff.push({ t, r, plass: i + 1 });
+    });
+  }
+  return { per, slug };
+}
+const etatLenke = (e: Etat) => `#/effektivitet/etat/${e.slug}`;
+
+function etatHtml(e: Etat): string {
+  const treff = e.treff.slice().sort((a, b) => a.plass / a.t.rader.length - b.plass / b.t.rader.length);
+  return `<div class="avgr"><h3>${esc(e.navn)}</h3>
+    <p class="avk">Står på ${treff.length === 1 ? 'én liste' : `${treff.length} lister`} over avvik. Et avvik er et spørsmål verdt å stille, ikke en konklusjon. Hver liste har sin egen regel, som står ved listen.</p>
+    <p class="avr"><a href="${esc(e.lenke)}">Se ${esc(e.navn)} i pengestrømmen ›</a></p>
+    <ol class="avl avetat">${treff.map(({ t, r, plass }) => `<li class="av"><span class="avn" aria-hidden="true"></span>
+      <div class="avb"><a class="avt" href="${typeLenke(t)}">${esc(t.chip)}, nr. ${plass} av ${t.rader.length}</a><p>${esc(r.tekst)} ${kildeLenke(r.kilde)}</p></div>
+      <div class="avv"><b>${esc(r.tall)}</b>${r.under ? `<small>${esc(r.under)}</small>` : ''}</div></li>`).join('')}</ol></div>`;
+}
 
 export async function setupAvvik(c: AvvikCtx) {
   const liste = document.getElementById('avliste')!, chips = document.getElementById('avchips')!, hf = document.getElementById('hovedfunn')!;
@@ -580,11 +653,24 @@ export async function setupAvvik(c: AvvikCtx) {
   hf.insertAdjacentHTML('afterend', `<p class="small sub hfdato">${dato ? `Datagrunnlaget ble sist oppdatert ${esc(dato)}. ` : ''}Hvert tall lenker til den offentlige kilden det kommer fra.</p>`);
 
   document.getElementById('avmetode')!.innerHTML = typer.map(metodeHtml).join('');
-  setupKontekst(typer);
+  const etater = lagEtater(typer);
+  for (const t of typer) for (const r of t.rader) {
+    const e = etater.per.get(r.lenke.replace(/^#/, ''));
+    if (e && (e.treff.length > 1 || t.id === 'flere')) r.samlet = etatLenke(e);
+  }
+  setupKontekst(typer, etater.per);
 
   let forrige = valgt(), forrigeType = forrige.split('/')[0];
   const tegn = () => {
     const [v, uv] = forrige.split('/'), t = typer.find((x) => x.id === v), u = t?.under?.find((x) => x.id === uv);
+    if (v === 'etat') {
+      chips.innerHTML = `<a href="#/effektivitet">Alle</a>` + typer.map((x) => `<a href="${typeLenke(x)}">${esc(x.chip)} <span>${x.rader.length}</span></a>`).join('');
+      const e = etater.slug.get(uv ?? '');
+      liste.innerHTML = e ? etatHtml(e) : '<div class="avgr"><p class="sub">Fant ingen avvik med det navnet. <a href="#/effektivitet">Se alle avvik</a>.</p></div>';
+      aktive = [];
+      document.title = `${e ? `Avvik: ${e.navn}` : 'Avvik'} – Skatteflyt`;
+      return;
+    }
     chips.innerHTML = `<a href="#/effektivitet" ${(!t) ? 'aria-current="true"' : ''}>Alle</a>` + typer.map((x) => `<a href="${typeLenke(x)}" ${(x === t) ? 'aria-current="true"' : ''}>${esc(x.chip)} <span>${x.rader.length}</span></a>`).join('');
     // På mobil er typene én rad som rulles sidelengs: vis den valgte uten å rulle siden
     const valgt = chips.querySelector<HTMLElement>('[aria-current]');
@@ -606,7 +692,7 @@ export async function setupAvvik(c: AvvikCtx) {
     // Lange lister får søk på navn, og vises 50 om gangen så mobilen ikke får en vegg på flere hundre rader
     const sok = rader.length > FORSTE ? `<label class="avsok"><span class="vh">Søk i listen</span><input id="avsok" type="search" placeholder="Søk etter navn i listen (${rader.length})" autocomplete="off"></label>` : '';
     liste.innerHTML = `<div class="avgr"><h3>${esc(t.tittel)}</h3><p class="avk">${esc(t.klart)}</p>${sub}<p class="avr"><b>Regel:</b> ${esc(u ? u.regel : t.regel)} Rangert etter ${esc(t.rang.charAt(0).toLowerCase() + t.rang.slice(1))}. <a href="#metode-${t.id}">Slik er det beregnet</a></p>
-      ${sok}<div id="avrader"></div><p class="small avdl"><button class="lnk" id="avcsv">Last ned listen (CSV)</button> med navn, tall, forklaring og kilde for hver rad.</p></div>`;
+      ${t.serie ? serieHtml(t.serie) : ''}${sok}<div id="avrader"></div><p class="small avdl"><button class="lnk" id="avcsv">Last ned listen (CSV)</button> med navn, tall, forklaring og kilde for hver rad.</p></div>`;
     aktive = rader; antall = FORSTE; tegnRader('');
     document.title = `${u ? `${t.tittel}: ${u.chip.toLowerCase()}` : t.tittel} – Skatteflyt`;
   };
@@ -652,7 +738,7 @@ export async function setupAvvik(c: AvvikCtx) {
 
 /** «Dette avviket gjelder her»: når noden, prosjektet eller mottakeren i pengestrømmen står på avvikslisten, vises det
  * over strømmen, med lenke tilbake til listen. Gjelder både den som kommer fra listen og den som klikker seg ned i treet. */
-function setupKontekst(typer: Type[]) {
+function setupKontekst(typer: Type[], etater: Map<string, Etat>) {
   const per = new Map<string, { t: Type; r: Rad; plass: number }[]>();
   for (const t of typer) t.rader.forEach((r, i) => {
     const k = r.lenke.replace(/^#/, '');
@@ -678,7 +764,7 @@ function setupKontekst(typer: Type[]) {
     el.innerHTML = `<p class="avkh">Står på avvikslisten</p>
       <p><b>${esc(t.chip)}, nr. ${plass} av ${t.rader.length}:</b> ${esc(r.tekst)} <span class="avkt">${esc(r.tall)}${r.under ? ` ${esc(r.under)}` : ''}</span></p>
       ${andre.length ? `<p>Også på listen: ${andre.map((x) => `<a href="${typeLenke(x.t)}">${esc(x.t.chip.toLowerCase())}</a> (nr. ${x.plass})`).join(', ')}.</p>` : ''}
-      <p class="avkn"><a href="${typeLenke(t)}">Tilbake til listen</a> · ${kildeLenke(r.kilde)} · Et avvik er et spørsmål verdt å stille, ikke en konklusjon.</p>`;
+      <p class="avkn"><a href="${typeLenke(t)}">Tilbake til listen</a>${etater.get(rute()) ? ` · <a href="${etatLenke(etater.get(rute())!)}">Alle avvik samlet</a>` : ''} · ${kildeLenke(r.kilde)} · Et avvik er et spørsmål verdt å stille, ikke en konklusjon.</p>`;
   };
   addEventListener('hashchange', vis);
   addEventListener('popstate', vis);

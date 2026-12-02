@@ -12,7 +12,7 @@ from pathlib import Path
 
 HER = Path(__file__).resolve().parent
 UT = HER.parent / 'data/innsikt'
-ANALYSER = ['treffsikkerhet.py', 'merutgifter.py', 'konsulenter.py', 'konkurranse.py', 'lonnsvekst.py', 'riksrevisjonen.py', 'profiler.py']  # profiler.py må være sist
+ANALYSER = ['treffsikkerhet.py', 'merutgifter.py', 'konsulenter.py', 'konkurranse.py', 'lonnsvekst.py', 'riksrevisjonen.py', 'tidsserier.py', 'profiler.py']  # profiler.py må være sist
 
 sys.path.insert(0, str(HER))
 from felles import datagrunnlag_dato  # noqa: E402
@@ -21,7 +21,7 @@ for a in ANALYSER:
 
 # Rekkefølgen her er rekkefølgen funnene vises i (viktigst først).
 REKKEFØLGE = ['flere-signaler', 'overslag-samme-retning', 'brukt-mer-enn-bevilget', 'ubrukt-overfort', 'brukt-mindre-enn-vedtatt', 'ett-tilbud', 'uten-konkurranse', 'dominerende-leverandorer', 'eneste-tilbyder', 'staten-vokser', 'konsulenter-staten', 'riksrevisjonen-forbehold']
-funn = {p.stem: json.loads(p.read_text()) for p in UT.glob('*.json') if p.stem != 'index'}
+funn = {p.stem: json.loads(p.read_text()) for p in UT.glob('*.json') if p.stem not in ('index', 'tidsserier')}
 ukjent = sorted(set(funn) - set(REKKEFØLGE))
 if ukjent:
     raise SystemExit(f'Funn uten plass i REKKEFØLGE: {ukjent}')
