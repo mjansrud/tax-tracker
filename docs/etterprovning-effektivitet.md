@@ -70,13 +70,42 @@ Typen «Uten konkurranse» (`/effektivitet/direkte`) teller intensjonskunngjøri
 | Barne-, ungdoms- og familiedirektoratet | 13 | 13 (pluss 2 med annen prosedyre) | Stemmer |
 | Oslo universitetssykehus | 38 | 39 | Én kunngjøring mer i TED i dag. Den er enten publisert etter at grunnlaget ble hentet, eller har en annen oppdragsgiver oppført først (fellesinnkjøp). Rangeringen endres ikke |
 
+## Ny type: mer enn bevilget (2. desember 2026)
+
+Typen «Mer enn bevilget» (`/effektivitet/bevilget`) bruker analysen `brukt-mer-enn-bevilget` (`analyse/merutgifter.py`). Den trengte en ny kilde: DFØs inntektsrapporter for desember 2021–2025 (`data/innsikt/grunnlag/dfo-inntekter-*.csv`), slik at merinntekter kan trekkes fra før en overskridelse telles.
+
+**Kontroll mot Riksrevisjonen.** Riksrevisjonen fant uhjemlede merutgifter på «over 960 millioner kroner» i 2024 ([Revisjon av statsregnskapet for 2024](https://www.riksrevisjonen.no/globalassets/rapporter/no-2025-2026/revisjon-av-statsregnskapet-for-2024.pdf), figur 3). Metoden vår gir 1,0 mrd kr for samme år. Per departement (mill kr; departement er lagt på etter kapittelnummer):
+
+| Departement | Riksrevisjonen | Metoden |
+|---|---|---|
+| Arbeids- og inkluderingsdepartementet | 507,9 | 585,6 |
+| Barne- og familiedepartementet | 146,8 | 117,8 |
+| Justis- og beredskapsdepartementet | 124,4 | 119,7 |
+| Helse- og omsorgsdepartementet | 88,3 | 85,2 |
+| Klima- og miljødepartementet | 37,7 | 41,8 |
+| Digitaliserings- og forvaltningsdepartementet | 40,4 | 17,3 |
+| Forsvarsdepartementet | 2,7 | 32,7 |
+
+Riksrevisjonen nevner selv kap. 634 post 76 (tiltak for arbeidssøkere) og folketrygdpostene for hjelpemidler, spesialisthelsetjenesten og helsetjenester i kommunene, som vi også finner. Største forskjell er kap. 1791 Redningshelikoptertjenesten (Forsvarsdepartementet), som ser ut til å ha hatt en hjemmel som ikke står i postnavnet. Det står som forbehold.
+
+**Stikkprøve mot DFØs originalfiler** (utgifter og inntekter, uformatert):
+
+| Post | År | Samlet bevilgning | Regnskap | Over | Merinntekt å trekke fra | Resultat |
+|---|---|---|---|---|---|---|
+| 466.01 Særskilte straffesaksutgifter | 2024 | 1 533 162 | 1 642 680 | 109 518 | Ingen (kap. 3466 finnes ikke) | Stemmer |
+| 2661.74 Tilskudd til biler | 2024 | 875 000 | 1 007 513 | 132 513 | Ingen (folketrygdpost) | Stemmer |
+| 2711.76 Private laboratorier og røntgeninstitutt | 2024 | 1 450 000 | 1 481 871 | 31 871 | Ingen | Stemmer |
+| 2756.71 Helsetjenester i utlandet | 2025 | 625 000 | 788 149 | 163 149 | Ingen | Stemmer |
+| 2756.72 Helsetjenester til utenlandsboende | 2025 | 425 000 | 478 032 | 53 032 | Ingen | Stemmer |
+
+Tall i 1 000 kr. Postene har ikke stikkordet «overslagsbevilgning» i DFØs filer. `scripts/avvik.test.ts` sjekker at hver rad i CSV-en går opp (over = regnskap − bevilgning, og det som står igjen = over − det som er dekket).
+
 ## Vurdert, men ikke tatt med (2. desember 2026)
 
 Disse typene ble prøvd på dataene og holdt ikke mål. De kan tas opp igjen hvis grunnlaget blir bedre.
 
 | Type | Hvorfor ikke |
 |---|---|
-| Budsjettsprekker per etat | Overskridelsene på driftspostene er for det meste merinntektsfullmakter (etaten får bruke mer når den tjener mer). Det må nettes mot inntektene før det kan kalles en sprekk. |
 | Tilskudd per innbygger mellom kommuner | Forskjellene er villet i inntektssystemet (avstand, alder, bosetting), og KOSTRA-tallene vi har, mangler for mange kommuner. |
 | Dominerende leverandør i et marked | Med alle tildelinger ser enkelte markeder konsentrerte ut (AVARN Security vant 18 av 35 vaktkunngjøringer), men det skyldes rammeavtaler med mange vinnere. Med bare kunngjøringer med én vinner er det ingen markeder med minst 20 kunngjøringer der én leverandør har mer enn 30 %, bortsett fra ett marked med én oppdragsgiver. |
 | Representasjon og gaver | Summen er liten (120 mill kr i 2025) og føres ulikt. 2021 var et koronaår, så veksten fra 2021 sier lite. |

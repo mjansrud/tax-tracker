@@ -1,0 +1,186 @@
+{
+ "id": "brukt-mer-enn-bevilget",
+ "tema": "Budsjett mot regnskap",
+ "tittel": "12 utgiftsposter brukte mer enn Stortinget bevilget i minst to av årene 2021–2025",
+ "tall": {
+  "verdi": 12,
+  "enhet": "poster",
+  "tekst": "12 poster over bevilgningen i minst to år, til sammen 2,1 mrd. kr"
+ },
+ "ingress": "Etter bevilgningsreglementet kan staten ikke bruke mer enn Stortinget har bevilget, med mindre Stortinget har gitt en fullmakt. Vi har sammenlignet regnskapet med samlet bevilgning for hver utgiftspost i 2021–2025, og trukket fra overskridelser som kan forklares med fullmakter som står i dataene. 12 poster brukte likevel minst 10 mill. kr mer enn bevilget i minst to av årene, til sammen 2,1 mrd. kr. 9 av dem er ytelser i folketrygden som mangler stikkordet «overslagsbevilgning». Størst er legemidler (kap. 2751 post 70), med 374 mill. kr over bevilgningen.",
+ "hvorfor_viktig": "Stortinget bestemmer hvor mye hver post kan bruke. Når en post går over år etter år, uten at bevilgningen justeres eller posten får stikkordet «overslagsbevilgning», har Stortinget i praksis mindre kontroll med pengene. Riksrevisjonen fant uhjemlede merutgifter for over 960 mill. kr i 2024.",
+ "metode": "Regnskap og samlet bevilgning (vedtak gjennom året pluss overført fra året før) per utgiftspost fra DFØ sine desemberrapporter. Fra overskridelsen trekker vi det som kan dekkes av fullmakter vi ser i dataene: ubrukte midler på poster som etter stikkordet kan nyttes under posten, merinntekter på inntektskapitlet som hører til (kapittel pluss 3000) for driftspostene 01–29, og inntil 5 % av bevilgningen på investeringspostene 30–49. Overslagsbevilgninger, kap. 2400–2499 (statsbanker og forvaltningsbedrifter), Statens pensjonsfond utland, SDØE og postene 89–99 er ikke med. En post kommer på listen når den brukte minst 10 mill. kr mer enn bevilget i minst 2 av de fem årene. Kontroll: for 2024 gir metoden 1,0 mrd. kr til sammen, mot Riksrevisjonens «over 960 millioner kroner» uhjemlede merutgifter.",
+ "tabell": [
+  {
+   "Post": "2751.70 Legemidler mv.: Legemidler",
+   "År over bevilgningen": "2021, 2023",
+   "Til sammen": "374 mill. kr"
+  },
+  {
+   "Post": "2756.71 Andre helsetjenester: Helsetjenester i utlandet mv.",
+   "År over bevilgningen": "2021, 2023, 2025",
+   "Til sammen": "366 mill. kr"
+  },
+  {
+   "Post": "2752.72 Refusjon av egenbetaling: Egenandelstak",
+   "År over bevilgningen": "2021, 2023",
+   "Til sammen": "289 mill. kr"
+  },
+  {
+   "Post": "2661.75 Grunn- og hjelpestønad, hjelpemidler mv.: Bedring av funksjonsevnen, hjelpemidler",
+   "År over bevilgningen": "2022, 2023, 2024",
+   "Til sammen": "277 mill. kr"
+  },
+  {
+   "Post": "2661.77 Grunn- og hjelpestønad, hjelpemidler mv.: Ortopediske hjelpemidler",
+   "År over bevilgningen": "2021, 2022, 2023",
+   "Til sammen": "197 mill. kr"
+  },
+  {
+   "Post": "2661.74 Grunn- og hjelpestønad, hjelpemidler mv.: Tilskudd til biler",
+   "År over bevilgningen": "2022, 2024",
+   "Til sammen": "172 mill. kr"
+  },
+  {
+   "Post": "466.01 Særskilte straffesaksutgifter m.m.: Driftsutgifter",
+   "År over bevilgningen": "2023, 2024",
+   "Til sammen": "134 mill. kr"
+  },
+  {
+   "Post": "2711.76 Spesialisthelsetjeneste mv.: Private laboratorier og røntgeninstitutt",
+   "År over bevilgningen": "2021, 2023, 2024",
+   "Til sammen": "118 mill. kr"
+  },
+  {
+   "Post": "2756.72 Andre helsetjenester: Helsetjenester til utenlandsboende mv.",
+   "År over bevilgningen": "2023, 2025",
+   "Til sammen": "81 mill. kr"
+  },
+  {
+   "Post": "1428.50 Enova SF: Overføring til Klima- og energifondet",
+   "År over bevilgningen": "2021, 2024",
+   "Til sammen": "65 mill. kr"
+  },
+  {
+   "Post": "1791.01 Redningshelikoptertjenesten: Driftsutgifter",
+   "År over bevilgningen": "2023, 2024",
+   "Til sammen": "43 mill. kr"
+  },
+  {
+   "Post": "2661.76 Grunn- og hjelpestønad, hjelpemidler mv.: Bedring av funksjonsevnen, hjelpemidler som tjenester",
+   "År over bevilgningen": "2021, 2023",
+   "Til sammen": "30 mill. kr"
+  }
+ ],
+ "kilder": [
+  {
+   "tittel": "DFØ, statsregnskapet desember 2021: Utgifter (uformatert)",
+   "url": "https://www.dfo.no/sites/default/files/2022-03/Utgifter%20desember%202021%20uredigert.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2021",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DFØ, statsregnskapet desember 2021: Inntekter (uformatert)",
+   "url": "https://www.dfo.no/sites/default/files/2022-03/Inntekter%20desember%202021%20uredigert.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2021",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DFØ, statsregnskapet desember 2022: Utgifter (uformatert)",
+   "url": "https://www.dfo.no/sites/default/files/2023-02/Utgifter%20desember%202022%20uredigert.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2022",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DFØ, statsregnskapet desember 2022: Inntekter (uformatert)",
+   "url": "https://www.dfo.no/sites/default/files/2023-02/Inntekter%20desember%202022%20uredigert.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2022",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DFØ, statsregnskapet desember 2023: Utgifter (uformatert)",
+   "url": "https://www.dfo.no/sites/default/files/2024-05/Utgifter_til_staten_desember_2023_%28uformatert%29.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2023",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DFØ, statsregnskapet desember 2023: Inntekter (uformatert)",
+   "url": "https://www.dfo.no/sites/default/files/2024-05/Inntekter_til_staten_desember_2023_%28uformatert%29.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2023",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DFØ, statsregnskapet desember 2024: Utgifter (uformatert)",
+   "url": "https://www.dfo.no/sites/default/files/2025-03/utgifter_til_staten_2024-uformatert.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2024",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DFØ, statsregnskapet desember 2024: Inntekter (uformatert)",
+   "url": "https://www.dfo.no/sites/default/files/2025-03/inntekter_til_staten_2024-uformatert.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2024",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DFØ, statsregnskapet desember 2025: Utgifter (uformatert)",
+   "url": "https://www.dfo.no/sites/default/files/2026-02/utgifter_til_staten_desember_2025-uformatert.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2025",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DFØ, statsregnskapet desember 2025: Inntekter (uformatert)",
+   "url": "https://www.dfo.no/sites/default/files/2026-02/inntekter_til_staten_desember_2025-uformatert.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2025",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "Riksrevisjonen: Revisjon av statsregnskapet for 2024 (Dokument 1 (2025–2026)), kapittel 6.2",
+   "url": "https://www.riksrevisjonen.no/globalassets/rapporter/no-2025-2026/revisjon-av-statsregnskapet-for-2024.pdf"
+  }
+ ],
+ "forbehold": [
+  "Noen fullmakter står i budsjettvedtakene (romertallsvedtak) og ikke i postnavnet. En post på listen kan derfor ha hatt hjemmel vi ikke ser. Departementets forklaring i statsregnskapet avgjør.",
+  "Merinntekter er koblet på kapittelnummer pluss 3000. Noen fullmakter gjelder andre inntektskapitler.",
+  "Folketrygdpostene uten stikkordet «overslagsbevilgning» er regelstyrte, så overskridelsen skyldes ofte flere mottakere enn ventet."
+ ],
+ "legitime_forklaringer": [
+  "Rettighetsbaserte ytelser (hjelpemidler, helsetjenester i utlandet, egenandelstak) må betales selv om bevilgningen er brukt opp.",
+  "Aktiviteten kan bli høyere enn ventet sent på året, etter at Stortinget har gjort sitt siste vedtak (nysalderingen).",
+  "Departementet kan ha fått samtykke til overskridelse i et eget vedtak."
+ ],
+ "vinkler_for_presse": [
+  "Hvorfor får ikke postene som går over år etter år, stikkordet «overslagsbevilgning» eller en høyere bevilgning?",
+  "Hvilke forklaringer gir departementet i statsregnskapet (Meld. St. 3) for postene på listen?",
+  "Riksrevisjonen fant over 960 mill. kr i uhjemlede merutgifter i 2024. Hvilke departementer gjelder det, og hva er gjort?"
+ ],
+ "etterprov": "CSV-en har én rad per post og år med overskridelse, og viser hvor mye som er dekket av andre poster, merinntekter og 5-prosentregelen. Sjekk regnskap og samlet bevilgning i DFØ sin utgiftsrapport for desember (kolonnene «Samlet bevilgning» og «Regnskap HIÅ»), og merinntektene i inntektsrapporten.",
+ "skript": "analyse/merutgifter.py",
+ "lenker": {
+  "poster": [
+   "2751-70",
+   "2756-71",
+   "2752-72",
+   "2661-75",
+   "2661-77",
+   "2661-74",
+   "466-1",
+   "2711-76",
+   "2756-72",
+   "1428-50",
+   "1791-1",
+   "2661-76"
+  ]
+ },
+ "csv": "data/innsikt/brukt-mer-enn-bevilget.csv",
+ "grunnlag_hentet": "2026-12-01"
+}

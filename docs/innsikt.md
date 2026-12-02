@@ -20,6 +20,7 @@ Stabile adresser på nettsiden: `data/innsikt/index.json`, `data/innsikt/<id>.js
 
 - [Forsvarsmateriell når terskelen i alle fire indikatorene: konsulentvekst, ett tilbud, lønnsvekst og direkte kjøp](#flere-signaler)
 - [12 regelstyrte ordninger kostet mer enn Stortinget vedtok i desember, hvert eneste år 2021–2025](#overslag-samme-retning)
+- [12 utgiftsposter brukte mer enn Stortinget bevilget i minst to av årene 2021–2025](#brukt-mer-enn-bevilget)
 - [34,4 mrd. kr av bevilgningene for 2025 ble ikke brukt og er overført til 2026, det høyeste på minst seks år](#ubrukt-overfort)
 - [5 budsjettkapitler brukte minst 10 % mindre enn Stortinget vedtok, fem år på rad](#brukt-mindre-enn-vedtatt)
 - [Nesten hver femte offentlige kontrakt over EØS-terskelen fikk bare ett tilbud](#ett-tilbud)
@@ -143,6 +144,60 @@ For regelstyrte ordninger som trygd og stønader vedtar Stortinget et anslag (ov
 - … og 9 filer til fra samme kilde (se JSON)
 
 Data: [`data/innsikt/overslag-samme-retning.csv`](../data/innsikt/overslag-samme-retning.csv) · Skript: [`analyse/treffsikkerhet.py`](../analyse/treffsikkerhet.py) · Grunnlag hentet 2026-12-01
+
+<a id="brukt-mer-enn-bevilget"></a>
+### 12 utgiftsposter brukte mer enn Stortinget bevilget i minst to av årene 2021–2025
+
+**12 poster over bevilgningen i minst to år, til sammen 2,1 mrd. kr**
+
+Etter bevilgningsreglementet kan staten ikke bruke mer enn Stortinget har bevilget, med mindre Stortinget har gitt en fullmakt. Vi har sammenlignet regnskapet med samlet bevilgning for hver utgiftspost i 2021–2025, og trukket fra overskridelser som kan forklares med fullmakter som står i dataene. 12 poster brukte likevel minst 10 mill. kr mer enn bevilget i minst to av årene, til sammen 2,1 mrd. kr. 9 av dem er ytelser i folketrygden som mangler stikkordet «overslagsbevilgning». Størst er legemidler (kap. 2751 post 70), med 374 mill. kr over bevilgningen.
+
+*Hvorfor det betyr noe:* Stortinget bestemmer hvor mye hver post kan bruke. Når en post går over år etter år, uten at bevilgningen justeres eller posten får stikkordet «overslagsbevilgning», har Stortinget i praksis mindre kontroll med pengene. Riksrevisjonen fant uhjemlede merutgifter for over 960 mill. kr i 2024.
+
+| Post | År over bevilgningen | Til sammen |
+|---|---|---|
+| 2751.70 Legemidler mv.: Legemidler | 2021, 2023 | 374 mill. kr |
+| 2756.71 Andre helsetjenester: Helsetjenester i utlandet mv. | 2021, 2023, 2025 | 366 mill. kr |
+| 2752.72 Refusjon av egenbetaling: Egenandelstak | 2021, 2023 | 289 mill. kr |
+| 2661.75 Grunn- og hjelpestønad, hjelpemidler mv.: Bedring av funksjonsevnen, hjelpemidler | 2022, 2023, 2024 | 277 mill. kr |
+| 2661.77 Grunn- og hjelpestønad, hjelpemidler mv.: Ortopediske hjelpemidler | 2021, 2022, 2023 | 197 mill. kr |
+| 2661.74 Grunn- og hjelpestønad, hjelpemidler mv.: Tilskudd til biler | 2022, 2024 | 172 mill. kr |
+| 466.01 Særskilte straffesaksutgifter m.m.: Driftsutgifter | 2023, 2024 | 134 mill. kr |
+| 2711.76 Spesialisthelsetjeneste mv.: Private laboratorier og røntgeninstitutt | 2021, 2023, 2024 | 118 mill. kr |
+| 2756.72 Andre helsetjenester: Helsetjenester til utenlandsboende mv. | 2023, 2025 | 81 mill. kr |
+| 1428.50 Enova SF: Overføring til Klima- og energifondet | 2021, 2024 | 65 mill. kr |
+| 1791.01 Redningshelikoptertjenesten: Driftsutgifter | 2023, 2024 | 43 mill. kr |
+| 2661.76 Grunn- og hjelpestønad, hjelpemidler mv.: Bedring av funksjonsevnen, hjelpemidler som tjenester | 2021, 2023 | 30 mill. kr |
+
+**Metode.** Regnskap og samlet bevilgning (vedtak gjennom året pluss overført fra året før) per utgiftspost fra DFØ sine desemberrapporter. Fra overskridelsen trekker vi det som kan dekkes av fullmakter vi ser i dataene: ubrukte midler på poster som etter stikkordet kan nyttes under posten, merinntekter på inntektskapitlet som hører til (kapittel pluss 3000) for driftspostene 01–29, og inntil 5 % av bevilgningen på investeringspostene 30–49. Overslagsbevilgninger, kap. 2400–2499 (statsbanker og forvaltningsbedrifter), Statens pensjonsfond utland, SDØE og postene 89–99 er ikke med. En post kommer på listen når den brukte minst 10 mill. kr mer enn bevilget i minst 2 av de fem årene. Kontroll: for 2024 gir metoden 1,0 mrd. kr til sammen, mot Riksrevisjonens «over 960 millioner kroner» uhjemlede merutgifter.
+
+**Forbehold.**
+
+- Noen fullmakter står i budsjettvedtakene (romertallsvedtak) og ikke i postnavnet. En post på listen kan derfor ha hatt hjemmel vi ikke ser. Departementets forklaring i statsregnskapet avgjør.
+- Merinntekter er koblet på kapittelnummer pluss 3000. Noen fullmakter gjelder andre inntektskapitler.
+- Folketrygdpostene uten stikkordet «overslagsbevilgning» er regelstyrte, så overskridelsen skyldes ofte flere mottakere enn ventet.
+
+**Mulige legitime forklaringer.**
+
+- Rettighetsbaserte ytelser (hjelpemidler, helsetjenester i utlandet, egenandelstak) må betales selv om bevilgningen er brukt opp.
+- Aktiviteten kan bli høyere enn ventet sent på året, etter at Stortinget har gjort sitt siste vedtak (nysalderingen).
+- Departementet kan ha fått samtykke til overskridelse i et eget vedtak.
+
+**Tips til journalister.**
+
+- Hvorfor får ikke postene som går over år etter år, stikkordet «overslagsbevilgning» eller en høyere bevilgning?
+- Hvilke forklaringer gir departementet i statsregnskapet (Meld. St. 3) for postene på listen?
+- Riksrevisjonen fant over 960 mill. kr i uhjemlede merutgifter i 2024. Hvilke departementer gjelder det, og hva er gjort?
+
+**Slik etterprøver du.** CSV-en har én rad per post og år med overskridelse, og viser hvor mye som er dekket av andre poster, merinntekter og 5-prosentregelen. Sjekk regnskap og samlet bevilgning i DFØ sin utgiftsrapport for desember (kolonnene «Samlet bevilgning» og «Regnskap HIÅ»), og merinntektene i inntektsrapporten.
+
+**Kilder.**
+
+- [DFØ, statsregnskapet desember 2021: Utgifter (uformatert)](https://www.dfo.no/sites/default/files/2022-03/Utgifter%20desember%202021%20uredigert.xlsx)
+- [DFØ, statsregnskapet desember 2021: Inntekter (uformatert)](https://www.dfo.no/sites/default/files/2022-03/Inntekter%20desember%202021%20uredigert.xlsx)
+- … og 9 filer til fra samme kilde (se JSON)
+
+Data: [`data/innsikt/brukt-mer-enn-bevilget.csv`](../data/innsikt/brukt-mer-enn-bevilget.csv) · Skript: [`analyse/merutgifter.py`](../analyse/merutgifter.py) · Grunnlag hentet 2026-12-01
 
 <a id="ubrukt-overfort"></a>
 ### 34,4 mrd. kr av bevilgningene for 2025 ble ikke brukt og er overført til 2026, det høyeste på minst seks år
