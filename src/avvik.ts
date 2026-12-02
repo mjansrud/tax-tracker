@@ -76,7 +76,7 @@ const UNDER_ID: Record<string, string> = { 'margin-offentlig': 'hoy-margin', 'un
 const UNDER_CHIP: Record<string, string> = { 'margin-offentlig': 'Høy margin', 'underskudd-offentlig': 'Underskudd flere år', 'lonn-hoy': 'Høy lønn per ansatt', status: 'Konkurs eller avvikling', konkurranse: 'Lite konkurranse' };
 
 // Rekkefølgen er den samme i hovedfunnene og i listen: det tyngste først (Riksrevisjonen), det mest tekniske sist
-const REKKEFOLGE = ['revisjon', 'prosjekter', 'konsulenter', 'lonnsvekst', 'konkurranse', 'direkte', 'leverandorer', 'budsjett', 'ubrukt', 'mottakere', 'lederlonn'];
+const REKKEFOLGE = ['revisjon', 'prosjekter', 'konsulenter', 'lonnsvekst', 'konkurranse', 'direkte', 'leverandorer', 'budsjett', 'ubrukt', 'mottakere', 'lederlonn', 'flere'];
 
 async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
   const { G, byId } = c;
@@ -412,6 +412,38 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
     }
   }
   typer.sort((a, b) => REKKEFOLGE.indexOf(a.id) - REKKEFOLGE.indexOf(b.id));
+  // Til slutt: hvem går igjen på flere av listene over? Koblet på lenken til pengestrømmen (samme virksomhet, samme node).
+  // Ingen ny regel, bare listene lagt oppå hverandre. Bare lister der hver rad er en virksomhet: budsjettlistene gjelder
+  // kapitler og poster, prosjektene er prosjekter, og mottakerlisten er et register over mange regler.
+  const VIRKSOMHETSLISTER = new Set(['revisjon', 'konsulenter', 'lonnsvekst', 'konkurranse', 'direkte', 'leverandorer', 'lederlonn']);
+  {
+    const per = new Map<string, { navn: string; treff: { t: Type; plass: number }[] }>();
+    for (const t of typer) {
+      if (!VIRKSOMHETSLISTER.has(t.id)) continue;
+      t.rader.forEach((r, i) => {
+        if (!r.lenke || !r.lenke.startsWith('#')) return;
+        const p = per.get(r.lenke) ?? { navn: r.navn, treff: [] };
+        if (!p.treff.some((x) => x.t === t)) p.treff.push({ t, plass: i + 1 });
+        per.set(r.lenke, p);
+      });
+    }
+    const rows = [...per.entries()].filter(([, p]) => p.treff.length >= 2);
+    if (rows.length) typer.push({
+      id: 'flere', chip: 'På flere lister', tittel: 'Virksomheter som går igjen på flere lister',
+      klart: 'Hver liste over viser én type avvik. Her er de som står på minst to av dem. Det betyr ikke at noe er galt, men det er ofte der det er mest å spørre om.',
+      regel: 'Virksomheter som står på minst to av listene for revisjon, konsulenter, lønnskostnader, ett tilbud, uten konkurranse, eneste tilbyder og lederlønn. Budsjett-, prosjekt- og mottakerlistene er ikke med, fordi radene der er kapitler, prosjekter eller et eget register.',
+      rang: 'Antall lister, deretter beste plassering',
+      rader: rows.map(([lenke, p]) => ({
+        navn: p.navn, lenke,
+        tekst: `Står på ${p.treff.length} lister: ${p.treff.map((x) => `${x.t.chip.toLowerCase()} (nr. ${x.plass})`).join(', ')}.`,
+        tall: `${p.treff.length} lister`, under: p.treff.map((x) => x.t.chip).join(' · '),
+        sort: p.treff.length * 1000 - Math.min(...p.treff.map((x) => x.plass)),
+      })).sort((a, b) => b.sort - a.sort),
+      metode: 'Radene i alle de andre listene er koblet på lenken til pengestrømmen, som igjen bygger på organisasjonsnummeret. En virksomhet telles én gang per liste. Hver liste har sin egen regel og kilde, som står under listen for typen.',
+      kilder: [],
+    });
+  }
+
   return { typer: typer.filter((t) => t.rader.length), innsikt: idx };
 }
 
