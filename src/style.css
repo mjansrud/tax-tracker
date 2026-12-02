@@ -464,3 +464,22 @@ svg text.forste{fill:var(--accink);font-size:12px;font-weight:500;animation:fors
 
 /* Bare for skjermlesere */
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* Sammenlign */
+.samgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.samkort{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;min-width:0}
+.samkort h2{font-size:22px;margin:4px 0}.samkort h2 a{color:var(--ink);text-decoration:none}.samkort h2 a:hover{text-decoration:underline}
+.samkort .amount{font-size:32px;margin:6px 0 2px}
+.samvelg{position:relative;margin-bottom:12px}
+.samvelg input{width:100%;font:inherit;font-size:16px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.samtreff{position:absolute;z-index:5;left:0;right:0;top:100%;margin:4px 0 0;padding:4px;list-style:none;background:var(--bg);border:1px solid var(--line);border-radius:8px;box-shadow:0 8px 24px rgb(0 0 0/.12)}
+.samtreff button{display:block;width:100%;text-align:left;font:inherit;font-size:15px;padding:6px 8px;border:0;border-radius:6px;background:none;color:var(--ink);cursor:pointer}
+.samtreff button span{display:block;font-size:13px;color:var(--mut)}
+.samtreff button:hover,.samtreff button.on{background:var(--soft,rgb(0 0 0/.05))}
+.samaar select{font:inherit;margin-left:6px}
+.samsetn{font-size:18px;max-width:70ch}
+.samfor a{display:inline-block;margin:0 8px 6px 0}
+.samlnk{margin:6px 0 0}
+.samkort h3{margin-top:18px}
+#sam .ktab th,#sam .ktab td{white-space:nowrap}#sam .ktab td:first-child{white-space:normal}
+@media(max-width:600px){.samgrid{gap:8px}.samkort{padding:10px}.samkort h2{font-size:17px}.samkort .amount{font-size:22px}.samkort .lst{font-size:13px}}

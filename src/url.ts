@@ -34,6 +34,7 @@ export function pen(r: string): string {
   if (r.startsWith('p-')) { const s = R?.prosjektSlug(r.slice(2)); return s ? 'prosjekt/' + s : '#' + r; }
   if (r.startsWith('o-')) { const nr = r.slice(2); return 'mottaker/' + (R?.orgSlug(nr) ?? nr); }
   if (r.startsWith('innsikt/')) return 'effektivitet/funn/' + r.slice(8);
+  if (r === '/sammenlign' || r.startsWith('/sammenlign/')) return r.slice(1);
   if (r === 'b') return 'bistand';
   if (r.startsWith('b/')) return 'bistand/' + r.slice(2);
   if (/^\/effektivitet\/[a-z-]+(\/[a-z-]+)?$/.test(r)) return r.slice(1); // en type avvik: /effektivitet/konsulenter, /effektivitet/mottakere/hoy-lonn
@@ -56,6 +57,7 @@ export function rute(): string {
   if (a === 'effektivitet') return b[0] === 'funn' && b[1] ? 'innsikt/' + b[1] : h || (b[0] ? '/effektivitet/' + b.slice(0, 2).join('/') : '/effektivitet');
   if (a === 'tabeller') return h || '/data';
   if (a === 'bistand') return b.length ? 'b/' + b.join('/') : 'b';
+  if (a === 'sammenlign') return '/sammenlign' + (b.length ? '/' + b.join('/') : '');
   return h;
 }
 

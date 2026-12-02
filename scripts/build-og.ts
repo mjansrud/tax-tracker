@@ -25,6 +25,9 @@ const AAR = G.meta.aar;
 const sett = (h: string, re: RegExp, ny: string) => { if (!re.test(h)) throw new Error('Fant ikke ' + re); return h.replace(re, ny); };
 function side(rel: string, tittel: string, ogTittel: string, beskr: string) {
   let h = html;
+  // Fast <base> før alt annet: nettleseren forhåndslaster skript og data før skriptet som setter <base> har kjørt,
+  // og uten denne ble /folg-pengene/assets/… hentet forgjeves (404) på hver delt lenke
+  h = sett(h, /<meta charset="[^"]*">/i, `$&<base href="${new URL(SITE!).pathname}">`);
   h = sett(h, /<title>[^<]*<\/title>/, `<title>${esc(tittel)}</title>`);
   h = sett(h, /(<meta property="og:title" content=")[^"]*/, `$1${esc(ogTittel)}`);
   h = sett(h, /(<meta property="og:description" content=")[^"]*/, `$1${esc(beskr)}`);
@@ -56,4 +59,5 @@ side('effektivitet', 'Effektivitet og avvik – Skatteflyt', 'Effektivitet og av
   'Hvor brukes pengene annerledes enn planlagt? Kostnadsvekst, budsjettavvik og revisjonsfunn, med kilde og utregning på hvert tall.');
 side('tabeller', 'Tabeller, data og metode – Skatteflyt', 'Tabeller, data og metode', 'Alle tall bak Skatteflyt, med kilder, metode og nedlasting.');
 side('bistand', 'Bistand – Skatteflyt', 'Norsk bistand, avtale for avtale', 'Følg bistandspengene fra budsjettposten til organisasjonen, landet og avtalen, slik Norad publiserer dem.');
-console.log(`Forhåndsvisning: ${antall + 3} sider`);
+side('sammenlign', 'Sammenlign – Skatteflyt', 'Sammenlign to deler av statsbudsjettet', 'Sett to departementer, kommuner eller år side om side, med kilde på hvert tall.');
+console.log(`Forhåndsvisning: ${antall + 4} sider`);

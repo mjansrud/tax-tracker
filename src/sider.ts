@@ -8,6 +8,7 @@ export const SIDER: Record<string, string> = {
   effektivitet: 'Effektivitet og avvik',
   data: 'Tabeller, data og metode',
   bistand: 'Bistand',
+  sammenlign: 'Sammenlign',
 };
 /** Sider fra før forenklingen, slik at lenker som er delt fortsatt virker. */
 const GAMLE: Record<string, string> = {

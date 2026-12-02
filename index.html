@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>
   // Lesbare adresser (/folg-pengene/…, /mottaker/…): alle relative lenker og filer skal hentes fra roten av nettstedet.
-  (function () { var p = location.pathname, m = p.match(/^(.*?\/)(folg-pengene|mottaker|prosjekt|effektivitet|tabeller|bistand)(\/|$)/);
+  (function () { var p = location.pathname, m = p.match(/^(.*?\/)(folg-pengene|mottaker|prosjekt|effektivitet|tabeller|bistand|sammenlign)(\/|$)/);
     document.write('<base href="' + (m ? m[1] : p.replace(/[^/]*$/, '')) + '">'); })();
 </script>
 <title>Skatteflyt – hvor går skatten?</title>
@@ -50,6 +50,13 @@
   <li><a href="#/effektivitet">Effektivitet og avvik</a></li>
 </ul></div></nav>
 <main id="innhold" tabindex="-1">
+  <section class="band" id="sammenlign" data-page="sammenlign" aria-labelledby="samh">
+    <div class="in">
+      <h1 id="samh">Sammenlign</h1>
+      <p class="intro">Velg to deler av budsjettet, for eksempel to departementer, to kommuner eller det samme kapitlet i to år. Adressen kan deles.</p>
+      <div id="sam"></div>
+    </div>
+  </section>
   <section class="band slos-head" id="effektivitet" data-page="effektivitet" aria-labelledby="slosh">
     <div class="in">
       <h1 id="slosh">Effektivitet og avvik</h1>
