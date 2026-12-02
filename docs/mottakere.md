@@ -72,6 +72,8 @@ python3 -I innhenter/ideelt_regnskap.py --antall 200   # krever poppler og tesse
 
 Til venstre står hvor pengene kom fra. Til høyre står hvor de går videre: mottakerne av tilskudd og støtte eller leverandørene når mottakeren selv gir eller kjøper (Enova, Nav), ellers aktivitetsregnskapet (ideelle organisasjoner) eller lønn, andre kostnader og driftsresultat fra selskapsregnskapet. Bredden til høyre er fordelingen av mottakerens egne penger lagt på det offentlige beløpet til venstre; beløpene som står, er de faktiske (`pengeneUt` i `src/mottakere.ts`).
 
+Begge sider kan deles opp på flere måter, valgt med knapper over diagrammet og lagret i adressen. Til venstre (`?fordelt=`): giver (standard), type (tilskudd, bevilgning, kontrakter med staten eller kommuner og så videre), stat eller kommune, og år, der kontrakter står samlet fordi de gjelder flere år. Til høyre (`?videre=`): mottakere videre, leverandører og regnskapsposter, når mottakeren har mer enn én av dem. En knapp vises bare når den gir en annen oppdeling enn de andre (`fraDims` og `videreDims`). Summen til venstre er den samme uansett oppdeling.
+
 ## Avviksregler
 
 Seks faste regler (`REGLER` i `build-mottakere.ts`), hver med terskel og mulige forklaringer. Andeler over 150 % av inntektene (penger som videreformidles eller forvaltes, som Petoro) brukes ikke i reglene. Et avvik er et utgangspunkt for spørsmål, ikke en konklusjon.

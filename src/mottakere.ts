@@ -141,27 +141,43 @@ export function profilHtml(p: Profil, meta: Meta, kildeUrl: (k: string) => strin
     <p class="src">Om mottakeren: <a href="${brreg(p.orgnr)}" rel="noopener">Enhetsregisteret</a> (hentet ${esc(meta.brreg ?? '')}). Metode: docs/mottakere.md.</p>`;
 }
 
-/** Høyresiden i pengestrømmen for en mottaker: hvor pengene går videre. Først mottakerne under en node som er koblet til
- * org.nr. (tilskudd og støtte videre, eller leverandører), ellers regnskapet: aktivitetsregnskapet for ideelle organisasjoner,
- * eller lønn, andre kostnader og resultat fra selskapsregnskapet. Bredden er andelen av mottakerens egne penger, lagt på
- * det offentlige beløpet til venstre; beløpene som står, er de faktiske. */
-export function pengeneUt(p: Profil, I: Indeks, inn: number): { right: { node: { id: string; label: string; value: number; clickable: boolean; title?: string }; value: number; vis: number }[]; hint: string } | null {
-  const ut = (l: [string, string, number, boolean][], hint: string) => {
+/** Høyresiden i pengestrømmen for en mottaker: hvor pengene går videre. Tre mulige oppdelinger, etter hva som finnes:
+ * tilskudd og støtte videre fra en node som er koblet til org.nr., leverandører (kontrakter i TED), og regnskapet
+ * (aktivitetsregnskapet for ideelle organisasjoner, ellers lønn, andre kostnader og resultat fra selskapsregnskapet).
+ * Bredden er andelen av mottakerens egne penger, lagt på det offentlige beløpet til venstre; beløpene som står, er de faktiske. */
+export type UtDim = 'mottakere' | 'leverandorer' | 'regnskap';
+type Ut = { right: { node: { id: string; label: string; value: number; clickable: boolean; title?: string }; value: number; vis: number }[]; hint: string };
+function underFor(p: Profil, I: Indeks): Under | null {
+  const noder = Object.entries(I.noder).filter(([, o]) => o === p.orgnr).map(([n]) => n);
+  const us = noder.map((n) => I.under?.[n]).filter((x): x is Under => !!x);
+  return us.find((x) => x.a?.length && x.k?.length) ?? us.find((x) => x.a?.length || x.k?.length) ?? null;
+}
+const regnskapFor = (p: Profil) => (p.r ?? []).find((x) => x.type === 'selskap' && x.valuta === 'NOK' && x.inntekter && x.kostnader != null) ?? null;
+/** Oppdelingene som finnes for høyresiden, i den rekkefølgen de vises. Den første er standard. */
+export function videreDims(p: Profil, I: Indeks): { id: UtDim; navn: string }[] {
+  const u = underFor(p, I), d: { id: UtDim; navn: string }[] = [];
+  if (u?.a?.length) d.push({ id: 'mottakere', navn: 'Mottakere videre' });
+  if (u?.k?.length) d.push({ id: 'leverandorer', navn: 'Leverandører' });
+  if (p.ideell?.felt?.sumForbrukt || regnskapFor(p)) d.push({ id: 'regnskap', navn: 'Regnskapsposter' });
+  return d;
+}
+export function pengeneUt(p: Profil, I: Indeks, inn: number, dim?: string): Ut | null {
+  const ut = (l: [string, string, number, boolean][], hint: string): Ut | null => {
     const tot = l.reduce((t, x) => t + Math.max(0, x[2]), 0);
     if (!(tot > 0)) return null;
     const skala = inn > 0 ? inn / tot : 1;
     return { right: l.filter((x) => x[2] > 0).map(([id, label, v, klikk]) => ({ node: { id, label, value: v, clickable: klikk, title: label }, value: v * skala, vis: v })), hint };
   };
-  const noder = Object.entries(I.noder).filter(([, o]) => o === p.orgnr).map(([n]) => n);
-  const u = noder.map((n) => I.under?.[n]).find((x) => x && (x.a?.length || x.k?.length));
-  if (u) {
-    const aarlig = !!u.a?.length, liste = (aarlig ? u.a : u.k) ?? [], rest = (aarlig ? u.ar : u.kr) ?? [0, 0];
+  const ds = videreDims(p, I), valgt = ds.find((x) => x.id === dim)?.id ?? ds[0]?.id;
+  if (valgt === 'mottakere' || valgt === 'leverandorer') {
+    const u = underFor(p, I)!, aarlig = valgt === 'mottakere', liste = (aarlig ? u.a : u.k) ?? [], rest = (aarlig ? u.ar : u.kr) ?? [0, 0];
     const l: [string, string, number, boolean][] = liste.slice(0, 12).map(([o, n, b]) => ['org-' + o, n, b, true]);
     const restSum = liste.slice(12).reduce((t, x) => t + x[2], 0) + rest[1];
     if (restSum > 0) l.push(['ut-ovrige', `Øvrige (${(liste.length - 12 + rest[0]).toLocaleString('nb-NO')})`, restSum, false]);
     return ut(l, aarlig ? `Til høyre: hvem ${p.navn} ga tilskudd eller støtte til${u.aAar ? ` i ${u.aAar}` : ''}. Klikk på et navn for å følge pengene videre.`
       : `Til høyre: leverandørene ${p.navn} har tildelt mest kontraktsverdi siden ${u.kFra ?? '2023'} (TED). Kontraktsverdi gjelder ofte flere år, så bredden viser bare fordelingen. Klikk på et navn for å følge pengene videre.`);
   }
+  if (valgt !== 'regnskap') return null;
   const f = p.ideell?.felt;
   if (f?.sumForbrukt) {
     const formaal = f.formaal ?? f.kostFormaal ?? f.kostFormaalAktiviteter;
@@ -169,25 +185,42 @@ export function pengeneUt(p: Profil, I: Indeks, inn: number): { right: { node: {
       ['ut-annet', 'Andre kostnader', f.annet ?? 0, false], ['ut-resultat', 'Overskudd (til formålskapitalen)', Math.max(0, f.aarsresultat ?? 0), false]],
       `Til høyre: hva ${p.navn} brukte alle sine midler på i ${p.ideell!.aar}, fra aktivitetsregnskapet. Bredden er fordelingen, lagt på det offentlige beløpet til venstre.`);
   }
-  const r = (p.r ?? []).find((x) => x.type === 'selskap' && x.valuta === 'NOK' && x.inntekter);
-  if (r && r.kostnader != null) {
-    const lonn = r.lonn ?? 0, andre = Math.max(0, r.kostnader - lonn);
-    return ut([['ut-lonn', 'Lønn og sosiale kostnader', lonn, false], ['ut-andre', 'Varer, tjenester og andre kostnader', andre, false], ['ut-resultat', 'Driftsresultat', Math.max(0, r.driftsresultat ?? 0), false]],
-      `Til høyre: hva ${p.navn} brukte inntektene sine på i ${r.aar}, fra selskapsregnskapet. Offentlige penger blandes med andre inntekter, så bredden viser bare fordelingen.`);
-  }
-  return null;
+  const r = regnskapFor(p)!;
+  const lonn = r.lonn ?? 0, andre = Math.max(0, r.kostnader! - lonn);
+  return ut([['ut-lonn', 'Lønn og sosiale kostnader', lonn, false], ['ut-andre', 'Varer, tjenester og andre kostnader', andre, false], ['ut-resultat', 'Driftsresultat', Math.max(0, r.driftsresultat ?? 0), false]],
+    `Til høyre: hva ${p.navn} brukte inntektene sine på i ${r.aar}, fra selskapsregnskapet. Offentlige penger blandes med andre inntekter, så bredden viser bare fordelingen.`);
 }
 
-/** Venstresiden i pengestrømmen: hvor pengene kom fra, gruppert per node eller giver */
-export function kilderTilMottaker(p: Profil): { id: string; node: string | null; label: string; value: number }[] {
+/** Venstresiden i pengestrømmen: hvor pengene kom fra. Standard er per giver (node eller navn); de andre oppdelingene
+ * slår sammen de samme strømmene etter type, forvaltningsnivå eller år. */
+export type FraDim = 'giver' | 'type' | 'niva' | 'aar';
+const NIVA: Record<string, string> = { stat: 'Staten', kommune: 'Kommuner og fylkeskommuner', bistand: 'Bistand (Norad)', skatt: 'Skattefordel' };
+const nivaFor = (s: Strom) => s.type === 'bistand' ? 'bistand' : s.type === 'kontrakt-kommune' || /^(kommune|fylke)-/.test(s.node ?? '') ? 'kommune' : 'stat';
+const aarFor = (s: Strom) => (s.art === 'kontrakt' ? `Kontrakter siden ${s.fraPeriode ?? '2023'}` : s.aar != null ? String(s.aar) : 'Uten år');
+const nokkel: Record<Exclude<FraDim, 'giver'>, (s: Strom) => [string, string]> = {
+  type: (s) => ['type-' + s.type, TYPE[s.type] ?? s.type],
+  niva: (s) => { const n = nivaFor(s); return ['niva-' + n, NIVA[n]]; },
+  aar: (s) => { const a = aarFor(s); return ['aar-' + a, a]; },
+};
+export function fraDims(p: Profil): { id: FraDim; navn: string }[] {
+  const s = p.s.filter((x) => x.art !== 'skatt' && x.belop > 0), ant = (k: (s: Strom) => [string, string]) => new Set(s.map((x) => k(x)[0])).size;
+  const d: { id: FraDim; navn: string }[] = [{ id: 'giver', navn: 'Giver' }];
+  if (ant(nokkel.type) > 1) d.push({ id: 'type', navn: 'Type' });
+  const nt = ant(nokkel.type), nn = ant(nokkel.niva), begge = ant((x) => [nokkel.type(x)[0] + nokkel.niva(x)[0], '']);
+  if (nn > 1 && !(nn === nt && begge === nt)) d.push({ id: 'niva', navn: 'Stat eller kommune' });
+  if (ant(nokkel.aar) > 1) d.push({ id: 'aar', navn: 'År' });
+  return d;
+}
+export function kilderTilMottaker(p: Profil, dim: string = 'giver'): { id: string; node: string | null; label: string; value: number }[] {
   const m = new Map<string, { id: string; node: string | null; label: string; value: number }>();
+  const k = dim in nokkel ? nokkel[dim as keyof typeof nokkel] : null;
   for (const s of p.s) {
     if (s.art === 'skatt' || !(s.belop > 0)) continue;
-    const id = s.node ?? 'fra-' + s.fra;
-    const e = m.get(id) ?? { id, node: s.node ?? null, label: s.fra, value: 0 };
+    const [id, label, node] = k ? [...k(s), null] : [s.node ?? 'fra-' + s.fra, s.fra, s.node ?? null];
+    const e = m.get(id) ?? { id, node, label, value: 0 };
     e.value += s.belop; m.set(id, e);
   }
-  return [...m.values()].sort((a, b) => b.value - a.value);
+  return [...m.values()].sort((a, b) => (dim === 'aar' ? a.label.localeCompare(b.label, 'nb') : b.value - a.value));
 }
 
 // ---------- Oversikten på «Effektivitet og avvik» ----------
