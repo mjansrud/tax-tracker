@@ -296,7 +296,7 @@ body:not([data-side="budsjett"]) #hero{display:none}
 body:not([data-side="budsjett"]) .mytax{display:none}
 body[data-side=bistand] #flyt .pageh{display:none}
 
-/* Sløsingssiden og datasiden */
+/* Effektivitetssiden og datasiden */
 .slos-head,.data-head{padding-bottom:8px}
 .slos-head h1,.data-head h1{font-size:clamp(30px,4vw,44px);margin:0 0 10px}
 .chips.jump a{text-decoration:none}

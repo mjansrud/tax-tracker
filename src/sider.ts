@@ -4,13 +4,13 @@
 
 export const SIDER: Record<string, string> = {
   budsjett: 'Hvor går skatten?',
-  slosing: 'Hvor sløses det?',
+  effektivitet: 'Effektivitet og avvik',
   data: 'Tabeller, data og metode',
   bistand: 'Bistand',
 };
 /** Sider fra før forenklingen, slik at lenker som er delt fortsatt virker. */
 const GAMLE: Record<string, string> = {
-  forside: 'budsjett', prosjekter: 'slosing', innkjop: 'slosing', funn: 'slosing',
+  forside: 'budsjett', prosjekter: 'effektivitet', innkjop: 'effektivitet', funn: 'effektivitet',
   stotte: 'data', kommune: 'data', lederlonn: 'data', metode: 'data',
 };
 /** Gamle sider som nå er en del av en større side: rull til seksjonen. */
@@ -25,7 +25,7 @@ export function sideFor(h: string): string | null {
   if (h === '' || h === '/') return 'budsjett';
   if (h.startsWith('/')) { const p = h.slice(1).split(/[/?]/)[0]; return p in SIDER ? p : GAMLE[p] ?? 'budsjett'; }
   if (/^[npo]-/.test(h)) return 'budsjett';
-  if (h.startsWith('innsikt/') || h.startsWith('s-')) return 'slosing';
+  if (h.startsWith('innsikt/') || h.startsWith('s-')) return 'effektivitet';
   if (h === 'b' || h.startsWith('b/')) return 'bistand';
   const el = document.getElementById(h);
   return el?.closest<HTMLElement>('[data-page]')?.dataset.page?.split(' ')[0] ?? null;
