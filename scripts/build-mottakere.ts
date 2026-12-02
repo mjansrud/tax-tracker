@@ -189,7 +189,7 @@ for (const p of profiler) {
 // ---------- Kontroller ----------
 const feil: string[] = [];
 for (const p of profiler) {
-  for (const s of p.s) if (!G.kilder[s.kilde]) feil.push(`${p.orgnr}: ukjent kilde ${s.kilde}`);
+  for (const s of p.s) if (!G.kilder[s.kilde] && s.kilde !== 'bistand-norad') feil.push(`${p.orgnr}: ukjent kilde ${s.kilde}`);
   for (const [k, i] of Object.entries(p.ind)) if (!Number.isFinite(i.v)) feil.push(`${p.orgnr}: ${k} er ikke et tall`);
 }
 // Summen av bevilgningsstrømmene til mottakere med org.nr. kan ikke overstige det som flyter inn til dem i grafen
@@ -216,7 +216,8 @@ const meta = {
       enhetsregisteret: { tittel: 'Brønnøysundregistrene: Enhetsregisteret', url: 'https://data.brreg.no/enhetsregisteret/oppslag/enheter', hentet },
       regnskapsregisteret: { tittel: 'Brønnøysundregistrene: Regnskapsregisteret (årsregnskap)', url: 'https://data.brreg.no/regnskapsregisteret/regnskap/', hentet },
       lederlonn: { tittel: 'Lederlønn i offentlig eide virksomheter (Skatteflyt, primærkilder per tall)', url: 'https://github.com/mjansrud/tax-tracker/blob/main/docs/lederlonn.md' },
-      ...Object.fromEntries([...kilderBrukt].map((k) => [k, G.kilder[k]])),
+      ...Object.fromEntries([...kilderBrukt].filter((k) => G.kilder[k]).map((k) => [k, G.kilder[k]])),
+      ...(kilderBrukt.has('bistand-norad') ? { 'bistand-norad': readJson<any>('public/data/bistand.json').kilder.norad } : {}),
     },
     naering: Object.fromEntries([...naceNavn].sort()),
     peer: peerStat,
@@ -243,6 +244,9 @@ const r3 = (x: number) => Number(x.toPrecision(4));
 const nodeTilOrg: Record<string, string> = {};
 for (const p of profiler) for (const s of p.s) if (s.type === 'bevilgning') { const f = G.flyt.find((x: any) => x.fra === s.node && x.belop === s.belop); if (f) nodeTilOrg[f.til] = p.orgnr; }
 for (const v of G.virksomheter ?? []) if (v.node && profiler.some((p) => p.orgnr === v.orgnr)) nodeTilOrg[v.node] ??= v.orgnr;
+// Noder i strømmen som har org.nr. selv (kulturmottakere, jordbruksforetak, organisasjoner med tilskudd), helseforetak og universiteter
+{ const har = new Set(profiler.map((p) => p.orgnr));
+  for (const n of Object.values<any>(G.noder)) { const o = n.orgnr ?? n.helse?.orgnr; if (n.type === 'mottaker' && gyldig(o) && har.has(o)) nodeTilOrg[n.id] ??= o; } }
 // Lesbare adresser (/mottaker/<slug>): navnet uten selskapsform. Er navnet tatt av en større mottaker, legges org.nr. til.
 const slugs = new Map<string, string>(), brukt = new Set<string>();
 for (const p of profiler) {
