@@ -42,7 +42,7 @@ function byPostgroup(id: string): Record<string, number> {
   if (pgMemo.has(id)) return pgMemo.get(id)!;
   const acc: Record<string, number> = {};
   const n = byId.get(id)!;
-  if (n.type === 'post' && n.postgruppe) acc[n.postgruppe] = value(n);
+  if (n.type === 'post' && n.postgruppe) acc[n.postgruppe] = baseValue(n); // alltid budsjettåret, så minnet gjelder uansett valgt år
   else for (const f of outF.get(id) ?? []) {
     if (byId.get(f.til)!.type === 'mottaker') continue;
     const sub = byPostgroup(f.til);
@@ -82,7 +82,7 @@ function pgBar(id: string) {
   const tot = Object.values(g).reduce((a, b) => a + b, 0);
   if (!tot || byId.get(id)!.type === 'post') return '';
   const rows = Object.entries(g).sort((a, b) => b[1] - a[1]);
-  return `<h3>Hvem får pengene?</h3><div class="pgbar">${rows.map(([k, v]) => `<i style="flex:${v / tot};background:${PG[k][2]}" title="${esc(PG[k][0])}: ${pct(v / tot)}"></i>`).join('')}</div>
+  return `<h3>Hvem får pengene?${tidligereAar() ? ` (fordelingen i ${G.meta.aar})` : ''}</h3><div class="pgbar">${rows.map(([k, v]) => `<i style="flex:${v / tot};background:${PG[k][2]}" title="${esc(PG[k][0])}: ${pct(v / tot)}"></i>`).join('')}</div>
     <ul class="lst pgl">${rows.map(([k, v]) => `<li><span class="sw" style="background:${PG[k][2]}"></span><span style="flex:1;color:inherit" title="${esc(PG[k][1])}">${esc(PG[k][0])}</span><span>${pct(v / tot)}</span></li>`).join('')}</ul>
     <p class="sub">Inndelingen følger postnummeret i budsjettet, som viser hvem pengene går til.</p>`;
 }
@@ -450,9 +450,14 @@ function sigCard(s: Signal, withGo = false) {
 
 function list(title: string, flows: Flyt[], key: 'fra' | 'til', max = 8) {
   if (!flows.length) return '';
-  const rows = flows.slice(0, max).map((f) => { const n = byId.get(f[key])!; return `<li><button data-go="${esc(n.id)}">${esc(label(n))}</button><span>${fmtKr(f.belop)}</span></li>`; }).join('');
-  const more = flows.length > max ? `<li><span>og ${flows.length - max} til</span><span></span></li>` : '';
-  return `<h3>${title}</h3><ul class="lst">${rows}${more}</ul>`;
+  // Et tidligere år: beløpene for det året (bare budsjettnodene har tall bakover), største først
+  const tidl = tidligereAar();
+  const kr = (f: Flyt) => (!tidl ? f.belop : key === 'til' ? value(byId.get(f.til)!) : flows.length === 1 ? value(byId.get(f.til)!) : NaN);
+  const fl = tidl ? flows.filter((f) => !(kr(f) === 0)).sort((a, b) => (kr(b) || 0) - (kr(a) || 0)) : flows;
+  if (!fl.length) return '';
+  const rows = fl.slice(0, max).map((f) => { const n = byId.get(f[key])!; return `<li><button data-go="${esc(n.id)}">${esc(label(n))}</button><span>${Number.isNaN(kr(f)) ? '' : fmtKr(kr(f))}</span></li>`; }).join('');
+  const more = fl.length > max ? `<li><span>og ${fl.length - max} til</span><span></span></li>` : '';
+  return `<h3>${title}${tidl ? ` i ${AAR}` : ''}</h3><ul class="lst">${rows}${more}</ul>`;
 }
 
 /** Bistandskapitler: lenke ned til avtalene og hvem som fikk pengene (src/bistand.ts). */
@@ -959,7 +964,7 @@ function spent(n: RNode) {
   const rows = Object.entries(R).sort(([a], [b]) => Number(b) - Number(a)).map(([y, r]) => {
     const andel = r.bevilget > 0 ? r.regnskap / r.bevilget : 0;
     const tid = r.mnd < 12 ? r.mnd / 12 : 1;
-    const sal = n.historikk?.[y] ?? (Number(y) === G.meta.aar ? value(n) : undefined);
+    const sal = n.historikk?.[y] ?? (Number(y) === G.meta.aar ? baseValue(n) : undefined);
     const over = andel > 1.005;
     const kilde = G.kilder[`regnskap${y}`];
     return `<div class="spent"><p class="sl"><b>${y}${r.mnd < 12 ? `, hittil per ${MNDN[r.mnd - 1]}` : ''}</b><span>${fmtKr(r.regnskap)} av ${fmtKr(r.bevilget)}</span></p>
