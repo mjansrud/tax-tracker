@@ -945,6 +945,7 @@ function setupSearch() {
   const extraOf = () => groupedSignals(G.signaler.filter((s) => s.styrke !== 'ukjent')).map((s) => ({ id: s.noder[0], navn: s.tittel, sub: 'Signal', txt: `${s.tittel} ${s.sammendrag}` }))
     .concat([{ id: '#endring', navn: `Største økninger og nedganger fra ${G.meta.aar - 1} til ${G.meta.aar}`, sub: 'Tabell', txt: 'endring endringer økning økninger økt kutt kuttet nedgang reduksjon redusert fra i fjor største økning største kutt vekst' },
       { id: '#/effektivitet', navn: 'Effektivitet og avvik: revisjonsfunn, kostnadsvekst, konsulenter og innkjøp', sub: 'Side', txt: 'sløsing sløseri bortkastet misbruk ineffektiv ineffektivitet avvik revisjon riksrevisjonen' }])
+    .concat([{ id: '#dinskatt', navn: 'Hva betyr dette for deg? Se hvor skatten din går', sub: 'Regn ut', txt: 'min skatt skatten min din skatt min lønn regn ut kalkulator hvor går skatten min hva betaler jeg' }])
     .concat([{ id: '#forslag', navn: `Budsjettet for ${forslagAar}: regjeringens forslag og partienes alternativer`, sub: 'Tabell', txt: `${forslagAar} forslag alternativt alternative budsjett budsjetter partiene rammeområder rammevedtak finansinnstillingen regjeringens forslag` }]);
   const SYNONYM: Record<string, string> = { 'sykelønn': 'sykepenger', statsbudsjettet: 'statskassen', statsbudsjett: 'statskassen', budsjettet: 'statskassen',
     trygd: 'folketrygden', arbeidsledighet: 'dagpenger', ledighetstrygd: 'dagpenger',
@@ -968,6 +969,7 @@ function setupSearch() {
     tannlege: 'tannhelsetjenester', tannlegen: 'tannhelsetjenester', tannhelse: 'tannhelsetjenester', foreldrepermisjon: 'foreldrepenger', permisjon: 'foreldrepenger', pappaperm: 'foreldrepenger', mammaperm: 'foreldrepenger',
     brannvesen: 'rammetilskudd til kommuner', brannvesenet: 'rammetilskudd til kommuner', ambulanse: 'regionale helseforetak', ambulansen: 'regionale helseforetak',
     innvandring: 'integrering', innvandrere: 'integrering', elbilstøtte: 'enova', elbil: 'enova', bønder: 'landbruk', bonde: 'landbruk', bøndene: 'landbruk',
+    formuesskatt: 'skatt på formue og inntekt', formueskatt: 'skatt på formue og inntekt', inntektsskatt: 'skatt på formue og inntekt', pensjon: 'alderdom',
     bistand: 'utenriks og bistand', bistanden: 'utenriks og bistand', vei: 'statens vegvesen', veier: 'statens vegvesen', veg: 'statens vegvesen', vegvesenet: 'statens vegvesen' };
   // Kort forklaring når et hverdagsord peker et annet sted enn man kanskje venter
   const SYNFORKLARING: Record<string, string> = {
