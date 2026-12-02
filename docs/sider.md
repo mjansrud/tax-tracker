@@ -36,6 +36,8 @@ Adressefeltet viser lesbare stier (`src/url.ts`). Internt brukes fortsatt de kor
 
 GitHub Pages har ingen ruting på tjenersiden, så byggesteget kopierer `index.html` til `404.html`. Et lite skript øverst i `index.html` setter `<base>` til roten av nettstedet, slik at filer og data hentes riktig fra alle stier. Gamle `#`-lenker gjøres om til lesbare adresser når siden åpnes, og interne `href="#…"`-lenker fanges opp og vises som lesbare adresser.
 
+**Forhåndsvisning av delte lenker.** Slack, Facebook, LinkedIn og Messenger kjører ikke JavaScript og godtar ikke svar med status 404. Derfor lager `scripts/build-og.ts` en kopi av `index.html` for hver node i «Følg pengene», hvert prosjekt og hovedsidene (`effektivitet`, `tabeller`, `bistand`), både som `sti/index.html` og `sti.html`, med egen `<title>`, `og:title` («Forsvar: 180 mrd»), `og:description` og `og:url`. Stiene regnes ut med samme kode som appen (`src/sti.ts`). Om lag 4 600 sider; filene er nesten like og pakkes til om lag 7 MB for opplasting. Mottakersider (`/mottaker/…`) får fortsatt den generelle forhåndsvisningen.
+
 ### Valg i adressen
 
 | Parameter | Betyr |
