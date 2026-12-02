@@ -60,7 +60,12 @@ export function rute(): string {
 
 const meld = () => dispatchEvent(new HashChangeEvent('hashchange'));
 /** Adressen for en rute, med spørringen (for eksempel ?ar=2024) beholdt. */
-const full = (r: string) => { const p = pen(r), i = p.indexOf('#'); return rot() + (i < 0 ? p : p.slice(0, i)) + location.search + (i < 0 ? '' : p.slice(i)); };
+const full = (r: string) => {
+  const p = pen(r), i = p.indexOf('#'), q = new URLSearchParams(location.search);
+  if (r !== rute()) q.delete('fordelt'); // dimensjonen gjelder bare noden den ble valgt på
+  const sq = q.toString();
+  return rot() + (i < 0 ? p : p.slice(0, i)) + (sq ? '?' + sq : '') + (i < 0 ? '' : p.slice(i));
+};
 const skriv = (r: string, push: boolean) => {
   const url = full(r);
   if (url === location.pathname + location.search + location.hash) return false;
