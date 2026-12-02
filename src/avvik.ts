@@ -155,7 +155,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
         return {
           navn: g.navn, lenke: `#p-${g.id}`,
           tekst: `Kostnadsrammen økte fra ${mrd(g.first.belop_mrd)} mrd kr (${aar(g.first.dato)}) til ${mrd(g.last.belop_mrd)} mrd kr (${aar(g.last.dato)}), ${pct(nom)} i kroner.${real != null && g.lastNominal ? ' Siste ramme inkluderer forventet prisvekst, så den reelle økningen er trolig mindre.' : ''}`,
-          tall: real != null ? `${g.lastNominal ? 'under ' : ''}${real >= 0 ? '+' : '−'}${pct(Math.abs(real))}` : `+${pct(nom)}`,
+          tall: real != null ? `${g.lastNominal ? 'inntil ' : ''}${real >= 0 ? '+' : '−'}${pct(Math.abs(real))}` : `+${pct(nom)}`,
           under: real != null ? 'justert for prisstigning' : 'i kroner, ikke prisjustert', sort: real ?? nom, kilde: g.lastK,
         };
       }),
