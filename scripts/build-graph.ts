@@ -698,7 +698,7 @@ let tilskudd: any = null;
 
 // 6. Signaler (manuelt kuraterte, med kilde)
 const signaler: Signal[] = [...readJson<any[]>('data/seed/signaler.json'), ...(existsSync(join(ROOT, 'data/seed/bistand/signaler.json')) ? readJson<any[]>('data/seed/bistand/signaler.json') : [])].map((s) => ({
-  ...s, kilder: [s.kilde],
+  ...s, kilder: s.kilder ?? [s.kilde], // kilder: primærkilden først, så omtale som har detaljer primærkilden ikke har på forsiden
 }));
 
 // 7. Prosjekter (data/prosjekter/*.json, skjema i docs/prosjektmodell.md)

@@ -19,7 +19,15 @@
     "sammendrag": "Riksrevisjonen undersøkte gjennomføringen av materiellinvesteringer i forsvarssektoren og kalte svakhetene «sterkt kritikkverdige», det sterkeste kritikknivået. Ett prosjekt for pansrede kjøretøy hadde vart i 18 år uten å være fullført. Forsinkelser bidrar ifølge Riksrevisjonen til høyere kostnader.",
     "tall": [{"etikett": "Levert til forventet tid", "verdi": "6 av 38"}, {"etikett": "Kritikknivå", "verdi": "Sterkt kritikkverdig"}],
     "mulige_forklaringer": "Store forsvarsanskaffelser er komplekse, avhenger av utenlandske leverandører og har vært påvirket av økt etterspørsel etter forsvarsmateriell.",
-    "kilde": {"tittel": "Altinget om Riksrevisjonens rapport «Gjennomføring av materiellinvesteringer i forsvarssektoren»", "url": "https://www.altinget.no/lovebakken/artikkel/riksrevisjonen-retter-sterk-kritikk-mot-forsvaret-et-prosjekt-har-vart-i-18-aar", "dato": "2024-06-20"}
+    "kilde": {
+      "tittel": "Riksrevisjonen: Gjennomføring av materiellinvesteringer i forsvarssektoren (Dokument 3:16 (2023–2024))",
+      "url": "https://www.riksrevisjonen.no/rapporter-mappe/no-2023-2024/gjennomforing-av-materiellinvesteringer-i-forsvarssektoren/",
+      "dato": "2024-06-20"
+    },
+    "kilder": [
+      { "tittel": "Riksrevisjonen: Gjennomføring av materiellinvesteringer i forsvarssektoren (Dokument 3:16 (2023–2024))", "url": "https://www.riksrevisjonen.no/rapporter-mappe/no-2023-2024/gjennomforing-av-materiellinvesteringer-i-forsvarssektoren/", "dato": "2024-06-20" },
+      { "tittel": "Altinget om rapporten, med prosjektet som har vart i 18 år", "url": "https://www.altinget.no/lovebakken/artikkel/riksrevisjonen-retter-sterk-kritikk-mot-forsvaret-et-prosjekt-har-vart-i-18-aar", "dato": "2024-06-20" }
+    ]
   },
   {
     "id": "konsulenter-staten-2024",
