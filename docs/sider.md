@@ -30,7 +30,7 @@ Adressefeltet viser lesbare stier (`src/url.ts`). Internt brukes fortsatt de kor
 | `/folg-pengene/folketrygden/uforhet/uforetrygd` | En node i treet. Stien er navnene fra toppen og ned. Der to søsken heter det samme, får de postnummer eller kapittel på slutten. |
 | `/mottaker/norsk-rikskringkasting` | Mottakerprofilen (slug fra mottakerregisteret, ellers `navn-orgnr`) |
 | `/prosjekt/fornebubanen` | Et prosjekt |
-| `/effektivitet`, `/effektivitet/<type>`, `/effektivitet/<type>/<regel>`, `/effektivitet/funn/<id>` | Effektivitet og avvik, én type avvik (`revisjon`, `prosjekter`, `konsulenter`, `lonnsvekst`, `konkurranse`, `leverandorer`, `budsjett`, `ubrukt`, `mottakere`, `lederlonn`), et underfilter (for eksempel `mottakere/hoy-lonn` eller `revisjon/undersokelser`), og et analysefunn |
+| `/effektivitet`, `/effektivitet/<type>`, `/effektivitet/<type>/<regel>`, `/effektivitet/funn/<id>` | Effektivitet og avvik, én type avvik (`revisjon`, `prosjekter`, `konsulenter`, `lonnsvekst`, `konkurranse`, `direkte`, `leverandorer`, `budsjett`, `ubrukt`, `mottakere`, `lederlonn`), et underfilter (for eksempel `mottakere/hoy-lonn` eller `revisjon/undersokelser`), og et analysefunn |
 | `/tabeller#lederlonn` | Tabeller, data og metode, rullet til en seksjon |
 | `/bistand/…` | Bistandssporet |
 

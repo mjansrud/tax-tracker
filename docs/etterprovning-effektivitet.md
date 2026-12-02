@@ -58,3 +58,14 @@ Typen «Lønnskostnader» (`/effektivitet/lonnsvekst`) bruker analysen `staten-v
 | Helsedirektoratet | 983544622 | 836 935 994 kr | 836 935 994 kr | Stemmer |
 
 Veksten ut over lønnsveksten er også regnet om for Forsvarsbygg: 1 778,8 mill / 1 021,1 mill / (171,4 / 141,0) = 1,433, altså 43 %, som i listen. Indeksen er SSBs årslønnsindeks (tabell 09786) i `data/innsikt/grunnlag/ssb-lonn.csv`.
+
+## Ny type: uten konkurranse (2. desember 2026)
+
+Typen «Uten konkurranse» (`/effektivitet/direkte`) teller intensjonskunngjøringer (VEAT) med prosedyren «negotiated without prior call for competition» per oppdragsgiver, fra analysen `uten-konkurranse`. Antallet er sjekket mot TEDs søke-API (oppdragsgiverens organisasjonsnummer, kunngjøringstype VEAT, 2024–2025).
+
+| Oppdragsgiver | Listen | TED (neg-wo-call) | Resultat |
+|---|---|---|---|
+| Miljødirektoratet | 16 | 16 | Stemmer |
+| Statens vegvesen | 10 | 10 (pluss 1 med annen prosedyre) | Stemmer |
+| Barne-, ungdoms- og familiedirektoratet | 13 | 13 (pluss 2 med annen prosedyre) | Stemmer |
+| Oslo universitetssykehus | 38 | 39 | Én kunngjøring mer i TED i dag. Den er enten publisert etter at grunnlaget ble hentet, eller har en annen oppdragsgiver oppført først (fellesinnkjøp). Rangeringen endres ikke |
