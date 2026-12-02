@@ -4,7 +4,7 @@
 // Adresser: /effektivitet viser alle typene, /effektivitet/<type> én type (for eksempel /effektivitet/konsulenter).
 import type { Graph, GNode, Kilde } from './types.ts';
 import { fmtKr, pct, kr, esc } from './format.ts';
-import { rute } from './url.ts';
+import { rute, lenke } from './url.ts';
 import { projectGrowth, KPI_KILDE } from './stories.ts';
 import * as mott from './mottakere.ts';
 
@@ -55,6 +55,8 @@ function csv(t: string): Record<string, string>[] {
   const k = h.split(';');
   return ls.map((l) => { const v = l.split(';'); return Object.fromEntries(k.map((x, i) => [x, v[i] ?? ''])); });
 }
+/** Den nyeste kilden som passer, så raden lenker til tallet sitt og ikke til en hjelpekilde (som KPI). */
+const siste = (ks: Kilde[] | undefined, re: RegExp) => (ks ?? []).filter((k) => re.test(k.tittel)).at(-1) ?? ks?.at(-1);
 const tall = (s: string) => (s === '' || s == null ? NaN : Number(s));
 
 // ---------- Typene ----------
@@ -124,7 +126,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
         return {
           navn: navn === r.kapittelnavn ? navn : `${navn} (${r.kapittelnavn})`, lenke: id ? `#n-${id}` : '',
           tekst: `${over === n ? `Kostet mer enn vedtatt alle ${n} årene, mellom ${nf(lo)} og ${nf(hi)} % over per år.` : `Kostet mer enn vedtatt ${over} av ${n} år.`}${endret > 0 ? ` Stortinget økte bevilgningen underveis med til sammen ${kroner(endret)}.` : ''}`,
-          tall: `+${kroner(sum)}`, under: `over vedtatt, ${per}`, sort: sum, kilde: overJ.kilder?.[overJ.kilder.length - 1],
+          tall: `+${kroner(sum)}`, under: `over vedtatt, ${per}`, sort: sum, kilde: siste(overJ.kilder, /Utgifter/),
         };
       }).sort((a, b) => b.sort - a.sort),
       metode: overJ.metode, forbehold: overJ.forbehold, forklaringer: overJ.legitime_forklaringer, kilder: overJ.kilder ?? [], data: csvLenke(overJ),
@@ -202,7 +204,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
         return {
           navn: r.virksomhet, lenke: id ? `#n-${id}` : '',
           tekst: `Fra ${kroner(fra)} i ${a0} til ${kroner(til)} i ${a1}. Justert for prisstigning er det ${pct(tall(r.realvekst_pst) / 100)} mer.${Number.isFinite(andel) ? ` Det tilsvarer ${nf(andel, 0)} kr per 100 kr i lønn.` : ''}`,
-          tall: `+${kroner(tall(r.endring_faste_kr))}`, under: `i faste kroner siden ${a0}`, sort: tall(r.endring_faste_kr), kilde: konsJ.kilder?.at(-1),
+          tall: `+${kroner(tall(r.endring_faste_kr))}`, under: `i faste kroner siden ${a0}`, sort: tall(r.endring_faste_kr), kilde: siste(konsJ.kilder, /Rådata/),
         };
       }).sort((a, b) => b.sort - a.sort),
       metode: konsJ.metode, forbehold: konsJ.forbehold, forklaringer: konsJ.legitime_forklaringer, kilder: konsJ.kilder ?? [], data: csvLenke(konsJ),
@@ -393,7 +395,7 @@ export async function setupAvvik(c: AvvikCtx) {
   let forrige = valgt(), forrigeType = forrige.split('/')[0];
   const tegn = () => {
     const [v, uv] = forrige.split('/'), t = typer.find((x) => x.id === v), u = t?.under?.find((x) => x.id === uv);
-    chips.innerHTML = `<a href="#/effektivitet" role="button" aria-pressed="${!t}">Alle</a>` + typer.map((x) => `<a href="${typeLenke(x)}" role="button" aria-pressed="${x === t}">${esc(x.chip)} <span>${x.rader.length}</span></a>`).join('');
+    chips.innerHTML = `<a href="#/effektivitet" ${(!t) ? 'aria-current="true"' : ''}>Alle</a>` + typer.map((x) => `<a href="${typeLenke(x)}" ${(x === t) ? 'aria-current="true"' : ''}>${esc(x.chip)} <span>${x.rader.length}</span></a>`).join('');
     if (!t) {
       liste.innerHTML = typer.map((x) => `<div class="avgr"><h3>${esc(x.tittel)}</h3><p class="avk">${esc(x.klart)}</p>
         <ol class="avl">${x.rader.slice(0, PER_TYPE).map(radHtml).join('')}</ol>
@@ -401,11 +403,11 @@ export async function setupAvvik(c: AvvikCtx) {
       return;
     }
     const rader = u ? t.rader.filter((r) => r.grupper?.includes(u.id)) : t.rader;
-    const sub = t.under?.length ? `<div class="chips avsub" role="group" aria-label="Velg regel"><a href="${typeLenke(t)}" role="button" aria-pressed="${!u}">Alle ${t.rader.length}</a>${t.under.map((x) => `<a href="${typeLenke(t)}/${x.id}" role="button" aria-pressed="${x === u}">${esc(x.chip)} <span>${t.rader.filter((r) => r.grupper?.includes(x.id)).length}</span></a>`).join('')}</div>` : '';
+    const sub = t.under?.length ? `<div class="chips avsub" role="group" aria-label="Velg regel"><a href="${typeLenke(t)}" ${(!u) ? 'aria-current="true"' : ''}>Alle ${t.rader.length}</a>${t.under.map((x) => `<a href="${typeLenke(t)}/${x.id}" ${(x === u) ? 'aria-current="true"' : ''}>${esc(x.chip)} <span>${t.rader.filter((r) => r.grupper?.includes(x.id)).length}</span></a>`).join('')}</div>` : '';
     // Lange lister får søk på navn, og vises 50 om gangen så mobilen ikke får en vegg på flere hundre rader
     const sok = rader.length > FORSTE ? `<label class="avsok"><span class="vh">Søk i listen</span><input id="avsok" type="search" placeholder="Søk etter navn i listen (${rader.length})" autocomplete="off"></label>` : '';
     liste.innerHTML = `<div class="avgr"><h3>${esc(t.tittel)}</h3><p class="avk">${esc(t.klart)}</p>${sub}<p class="avr"><b>Regel:</b> ${esc(u ? u.regel : t.regel)} Rangert etter ${esc(t.rang.charAt(0).toLowerCase() + t.rang.slice(1))}. <a href="#metode-${t.id}">Slik er det beregnet</a></p>
-      ${sok}<div id="avrader"></div></div>`;
+      ${sok}<div id="avrader"></div><p class="small avdl"><button class="lnk" id="avcsv">Last ned listen (CSV)</button> med navn, tall, forklaring og kilde for hver rad.</p></div>`;
     aktive = rader; antall = FORSTE; tegnRader('');
     document.title = `${u ? `${t.tittel}: ${u.chip.toLowerCase()}` : t.tittel} – Skatteflyt`;
   };
@@ -420,6 +422,14 @@ export async function setupAvvik(c: AvvikCtx) {
       ${!n && treff.length > vis.length ? `<button class="more" id="avalle">Vis ${Math.min(50, treff.length - vis.length)} til (${vis.length} av ${treff.length})</button>` : ''}`;
   };
   liste.addEventListener('click', (e) => { if ((e.target as Element).id === 'avalle') { antall += 50; tegnRader(''); } });
+  // Listen som CSV: det journalister trenger for å sjekke og bruke radene videre
+  liste.addEventListener('click', (e) => {
+    if ((e.target as Element).id !== 'avcsv') return;
+    const q = (x: string) => `"${String(x ?? '').replace(/"/g, '""')}"`;
+    const rows = [['plass', 'navn', 'tall', 'forklaring', 'beskrivelse', 'kilde', 'lenke'], ...aktive.map((r, i) => [String(i + 1), r.navn, r.tall, r.under ?? '', r.tekst, r.kilde?.url ?? '', r.lenke ? lenke(r.lenke.slice(1)) : ''])];
+    const blob = new Blob(['\ufeff' + rows.map((r) => r.map(q).join(';')).join('\r\n')], { type: 'text/csv;charset=utf-8' });
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `avvik-${forrige.replace('/', '-')}.csv`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  });
   liste.addEventListener('input', (e) => { const i = e.target as HTMLInputElement; if (i.id === 'avsok') tegnRader(i.value); });
   // Når du velger en type (fra et hovedfunn eller en annen side), rulles listen fram hvis den ikke synes
   const tilListen = () => { const a = document.getElementById('avvik')!; if (a.getBoundingClientRect().top > innerHeight * 0.6 || a.getBoundingClientRect().bottom < 80) a.scrollIntoView({ block: 'start' }); };

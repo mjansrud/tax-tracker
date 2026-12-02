@@ -404,7 +404,7 @@ body.dyplenke .hero .lead,body.dyplenke .hero .prov,body.dyplenke .hero .hundred
 .avchips a,.avsub a{min-height:40px;padding:6px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;gap:6px}
 .avchips a span,.avsub a span{font-size:13px;color:var(--mut)}
 .avchips a:hover,.avsub a:hover{border-color:var(--ink)}
-.avchips a[aria-pressed=true],.avsub a[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}.avchips a[aria-pressed=true] span,.avsub a[aria-pressed=true] span{color:inherit;opacity:.75}
+.avchips a[aria-current],.avsub a[aria-current]{background:var(--ink);color:var(--bg);border-color:var(--ink)}.avchips a[aria-current] span,.avsub a[aria-current] span{color:inherit;opacity:.75}
 #avliste{margin-top:18px}
 .avgr{margin:0 0 30px}
 .avgr h3{font-size:20px;margin:0 0 4px}
@@ -439,3 +439,5 @@ svg g.ico{color:var(--mut);fill:none;stroke:currentColor;stroke-width:2;stroke-l
 .avkh{margin:0;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--accink)}
 .avkt{white-space:nowrap;font-weight:600}.avkn{margin:6px 0 0;color:var(--mut);font-size:13px}.avkn a{color:var(--mut)}
 .avsok{display:block;margin:10px 0 8px}.avsok input{width:min(420px,100%);min-height:44px;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:16px}
+
+.avdl{margin-top:10px}.avdl .lnk{background:none;border:0;padding:0;color:var(--ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer;font-size:14px}
