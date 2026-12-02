@@ -5,7 +5,7 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 ## Pågår
 
 ## Neste
-- [ ] Flere stønader på valgbare dimensjoner (mønsteret fra uføretrygd, AAP og alderspensjon): alderspensjon per kommune (Nav), dagpenger (Nav), sosialhjelp (kommunalt, SSB 08900/05082), barnetrygd og kontantstøtte. Diagnose for alle aldre hvis Nav publiserer det.
+- [ ] Flere stønader på valgbare dimensjoner (mønsteret fra uføretrygd, AAP og alderspensjon): dagpenger (Nav ARBS051 kjønn og alder, ARBS052 fylke og kommune; andelen der er andel av de helt ledige, ikke av befolkningen, så kommunetabellen og fylkeslisten må skille på det), barnetrygd og kontantstøtte (Nav KON001x per kommune). Diagnose for alle aldre hvis Nav publiserer det.
 - [ ] Innsikt: kommuner som skiller seg ut når utgiftsbehovet (kostnadsnøkkelen) er tatt med.
 - [ ] Innsikt: kostnadsvekst i statlige investeringsprosjekter (styringsramme mot prognose i Prop. 1 S).
 - [ ] De største postene som ikke er fulgt til mottaker (vises under «Hvor langt kan pengene følges?»): integreringstilskudd per kommune (kap. 671.60, 17 mrd). IMDi viser utbetalinger per kommune på imdi.no, men har ikke et dokumentert, åpent datasett; spør IMDi om uttrekk.
@@ -19,6 +19,9 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 - [ ] Mobil: alle tabellene er gjennomgått på 390 px og har ikke sidescroll. Gjenstår: kommunetabellen med mange tjenester er lang; vurder å folde ut underkategoriene.
 
 ## Ferdig
+- [x] Alderspensjon: snitt per år (Nav PST020) og antall per kommune (PST011), også i kommunepanelet
+- [x] Økonomisk sosialhjelp per kommune og fylke mot landet (SSB 14019), i kommune- og fylkespanelet
+- [x] Brukertest 2. desember: navn i flyttreet deles på naturlige steder og over tre linjer, skattefeltet sier at det er skatten til staten, sammenligningen uten overlapp på mobil, søk på sosialhjelp, bistand og vei
 - [x] Uføretrygd og AAP: «Fylke (aldersjustert)», direkte standardisert mot landets alderssammensetning
 - [x] Uføretrygd og AAP: «Kommune (aldersjustert)». AAP direkte (SSB 13061), uføretrygd indirekte med folketallet per kommune og alder
 - [x] Mørk modus (følger systemvalget) og tastaturnavigasjon i flyten
