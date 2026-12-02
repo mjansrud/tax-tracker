@@ -344,3 +344,8 @@ details.avvik summary{cursor:pointer;font-weight:600}
 button.mer{min-height:40px;padding:6px 16px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
 details.metode{margin-top:16px}details.metode summary{cursor:pointer;font-weight:600}
 @media (max-width:700px){.mtab .mhide{display:none}.mfilter select{max-width:100%}}
+/* Nivået under / her stopper sporet */
+.under{margin:14px 0;padding:12px 14px;border-radius:10px;background:var(--soft);border-left:3px solid var(--acc,#257de0)}
+.under h3{margin:0 0 4px;font-size:15px}
+.under p{margin:0 0 4px;font-size:14px}
+.under.stopp{border-left-color:var(--mut)}
