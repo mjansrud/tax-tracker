@@ -512,3 +512,11 @@ svg text.forste{fill:var(--accink);font-size:12px;font-weight:500;animation:fors
 .fslalle .fsl th,.fslalle .fsl td{font-size:13px}
 @media (max-width:600px){.fslvelg select{display:block;margin:6px 0 0;width:100%}}
 @media (max-width:600px){#fsltab th:first-child,#fsltab td:first-child,#fsltab th:nth-child(4),#fsltab td:nth-child(4),#fsltab .sure{display:none}#fsltab{font-size:13px}#fsltab td,#fsltab th{padding:6px 3px}}
+.dinskatt{margin:14px 0 18px;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:var(--card,transparent);max-width:720px}
+.dinskatt h2{font-size:18px;margin:0 0 6px}
+.dinskatt label{display:block;font-size:15px;margin-bottom:6px}
+.dinskatt input{font:inherit;font-size:16px;padding:8px 10px;width:100%;max-width:280px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+.dsres{margin:10px 0 4px}
+.dsreg summary{cursor:pointer;font-size:14px}
+.dsreg ul{margin:6px 0;padding-left:18px;font-size:14px}
+.dsreg li{margin:2px 0}

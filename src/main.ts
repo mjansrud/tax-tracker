@@ -13,6 +13,7 @@ import { setupShare, perCapTxt, projectGrowth, population, KPI_KILDE, KPI_AAR } 
 import { setupAvvik } from './avvik.ts';
 import { setupSammenlign } from './sammenlign.ts';
 import { setupForslag, forslagAar } from './forslag.ts';
+import { beregnSkatt, dinSkattHtml } from './dinskatt.ts';
 
 const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
 
@@ -1648,6 +1649,17 @@ async function main() {
     try { localStorage.setItem('skatteflyt:skatt', ti.value); } catch { /* ignorer */ }
     const n = byId.get(current); if (n && n.type !== 'prosjekt') { panelNode(n); flow.render(view(n.id), false); }
   });
+  // «Hva betyr dette for deg?»: lønn → skatt til staten (src/dinskatt.ts), som fyller inn «Din skatt i året»
+  const lonnInp = $<HTMLInputElement>('lonn');
+  const visLonn = (oppdater: boolean) => {
+    const l = Number(lonnInp.value.replace(/[^\d]/g, '')) || 0;
+    if (!l) { $('dsut').innerHTML = ''; return; }
+    const sk = beregnSkatt(l);
+    $('dsut').innerHTML = dinSkattHtml(sk);
+    if (oppdater) { ti.value = Math.round(sk.staten).toLocaleString('nb-NO'); ti.dispatchEvent(new Event('input')); }
+  };
+  try { const l = localStorage.getItem('skatteflyt:lonn'); if (l) { lonnInp.value = l; visLonn(false); } } catch { /* privat modus */ }
+  lonnInp.addEventListener('input', () => { visLonn(true); try { localStorage.setItem('skatteflyt:lonn', lonnInp.value); } catch { /* ignorer */ } });
   let oversikt = false;
   // Mottakertabellen henter hele mottakerregisteret, så den lastes først når siden den ligger på vises
   const visOversikt = (side: string) => { if (side !== 'data' || oversikt) return; oversikt = true;
