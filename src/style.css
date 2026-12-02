@@ -387,3 +387,5 @@ details.metode{margin-top:16px}details.metode summary{cursor:pointer;font-weight
 svg tspan.din{fill:var(--ink);font-weight:600}
 .dinhint b{color:var(--ink)}
 body[data-side=bistand] .aarvalg{display:none} /* bistandsdataene har sitt eget år */
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media (max-width:600px){.mtab .sure{white-space:normal;min-width:7em}}
