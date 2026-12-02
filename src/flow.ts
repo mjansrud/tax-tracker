@@ -62,6 +62,9 @@ export class Flow {
   private reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   private view?: View;
   private first = true;
+  /** Har brukeren klikket på en node før? Til da vises et lite hint over valgene til høyre. */
+  private klikket = (() => { try { return !!localStorage.getItem('skatteflyt:klikket'); } catch { return false; } })();
+  private husk() { if (this.klikket) return; this.klikket = true; try { localStorage.setItem('skatteflyt:klikket', '1'); } catch { /* privat modus */ } this.svg.selectAll('text.forste').remove(); }
 
   constructor(svgEl: SVGSVGElement, private canvas: HTMLCanvasElement, private stage: HTMLElement, private go: (id: string) => void) {
     this.svg = select(svgEl);
@@ -73,11 +76,11 @@ export class Flow {
     document.addEventListener('visibilitychange', () => { if (!document.hidden) this.loop(); });
     svgEl.addEventListener('click', (e) => {
       const g = (e.target as Element).closest('g.k') as SVGGElement | null;
-      if (g?.dataset.id) this.go(g.dataset.id);
+      if (g?.dataset.id) { this.husk(); this.go(g.dataset.id); }
     });
     svgEl.addEventListener('keydown', (e) => {
       const g = (e.target as Element).closest('g.k') as SVGGElement | null;
-      if (g?.dataset.id && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); this.tastatur = true; this.go(g.dataset.id); }
+      if (g?.dataset.id && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); this.husk(); this.tastatur = true; this.go(g.dataset.id); }
     });
     svgEl.addEventListener('pointerover', (e) => this.hl((e.target as Element).closest('g.k')?.getAttribute('data-key') ?? null));
     svgEl.addEventListener('pointerleave', () => this.hl(null));
@@ -218,6 +221,13 @@ export class Flow {
     cm.transition(t as any).attr('transform', `translate(${xM},${my})`);
     cm.select('rect').transition(t as any).attr('height', mh);
     cm.raise();
+    // Første besøk: et diskret hint over valgene til høyre. Forsvinner for godt etter første klikk.
+    const vis = !this.klikket && view.right.some((l) => l.node.clickable);
+    const hint = svg.selectAll<SVGTextElement, number>('text.forste').data(vis ? [1] : []);
+    hint.exit().remove();
+    hint.enter().append('text').attr('class', 'forste').attr('aria-hidden', 'true').merge(hint)
+      .attr('x', narrow ? xR + nw + 8 : W - 4).attr('text-anchor', narrow ? 'start' : 'end').attr('y', offR - 10).text(narrow ? 'Trykk på et navn ↓' : 'Klikk på et navn for å følge pengene ↓');
+
     // Åpnet med tastaturet: noden som hadde fokus, er borte, så fokus flyttes til det første valget videre ned (ellers første valg tilbake)
     if (this.tastatur) {
       this.tastatur = false;
