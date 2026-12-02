@@ -6,4 +6,7 @@ public/data/graph.json
 public/data/detaljer.json
 innhenter/.cache/
 __pycache__/
+public/data/bistand.json
+public/data/bistand-tekst.json
+public/data/bistand-historikk.json
 public/data/innsikt/
