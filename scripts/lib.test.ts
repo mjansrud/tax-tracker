@@ -67,7 +67,7 @@ test('Støtteregisteret: Enova har navngitte mottakere og summen stemmer', () =>
   const g = lesGraf();
   const e = g.stotte?.givere.find((x: any) => x.navn === 'ENOVA SF');
   assert.ok(e, 'Enova mangler');
-  assert.equal(e.node, 'kap-1428');
+  assert.equal(e.node, 'post-1428-50'); // bladnoden, så mottakerne kan drilles fra posten
   assert.ok(e.mottakere.length > 50);
   const s = e.mottakere.reduce((a: number, m: any) => a + m.sum, 0) + e.resten.sum;
   assert.ok(Math.abs(s - e.sum) < 1000, `${s} ≠ ${e.sum}`);

@@ -16,6 +16,20 @@ const regnskap: Record<string, any[] | null> = has('data/seed/brreg/regnskap.jso
 const hentet = has('data/seed/brreg/hentet.json') ? readJson<any>('data/seed/brreg/hentet.json').hentet : null;
 const LL = readJson<any>('data/lederlonn/lederlonn.json');
 
+// Regnskapsregisteret har enkelte år oppgitt i feil enhet (1 000 ganger for høyt). Et år der inntektene er mer enn
+// rundt 1 000 ganger medianen av de andre årene (500–2 000), forkastes og merkes, slik at vekst og summer over år ikke blir feil.
+const forkastet: string[] = [];
+function enhetsfeil(rr: any[] | null): any[] | null {
+  if (!rr) return rr;
+  return rr.filter((x) => {
+    const andre = rr.filter((y) => y !== x && y.type === x.type && y.inntekter > 0).map((y) => y.inntekter).sort((a, b) => a - b);
+    if (!(x.inntekter > 0) || andre.length === 0) return true;
+    const med = andre[Math.floor(andre.length / 2)];
+    const f = x.inntekter / med, feil = f > 500 && f < 2000; // rundt 1 000, ikke vanlig vekst
+    if (feil) forkastet.push(`${x.journalnr ?? '?'} (${x.aar})`);
+    return !feil;
+  });
+}
 const rå = samleStrommer(G);
 for (const l of LL.registreringer ?? []) if (gyldig(l.orgnr) && !rå.has(l.orgnr)) rå.set(l.orgnr, { orgnr: l.orgnr, navn: l.organisasjon, strommer: [], prosjekter: [], kilder: new Set() });
 
@@ -38,8 +52,22 @@ for (const l of LL.registreringer ?? []) {
   if (!gyldig(l.orgnr) || l.belop_kr?.total_godtgjorelse == null) continue;
   const a = ledere.get(l.orgnr) ?? []; a.push(l); ledere.set(l.orgnr, a);
 }
+// Lønn til daglig leder lest fra noten i årsregnskapet (innhenter/lederlonn_regnskap.py), der lederlønnsdataene ikke har tall
+const AR = has('data/lederlonn/aarsregnskap.json') ? readJson<any>('data/lederlonn/aarsregnskap.json') : null;
+const fraRegnskap = new Map<string, any>((AR?.rader ?? []).filter((r: any) => gyldig(r.orgnr)).map((r: any) => [r.orgnr, r]));
 const lederFor = (orgnr: string) => {
   const a = ledere.get(orgnr) ?? [];
+  const r0 = fraRegnskap.get(orgnr);
+  // Pensjon eller annen godtgjørelse større enn lønnen er trolig en sumlinje for hele virksomheten
+  const ar = r0 && { ...r0, pensjon: r0.pensjon > r0.lonn ? null : r0.pensjon, annet: r0.annet > r0.lonn ? null : r0.annet };
+  if (ar) ar.total = ar.lonn + (ar.pensjon ?? 0) + (ar.annet ?? 0);
+  if (!a.length && ar) {
+    const kr = (v: number) => v.toLocaleString('nb-NO').replace(/\s/g, ' ');
+    const deler = [`lønn ${kr(ar.lonn)}`, ar.pensjon != null ? `pensjon ${kr(ar.pensjon)}` : '', ar.annet != null ? `annen godtgjørelse ${kr(ar.annet)}` : ''].filter(Boolean);
+    return [{ rolle: ar.rolle, navn: '', aar: ar.aar, helaar: true, total: ar.total, fast: ar.lonn, topp: true, url: ar.url, kilde: 'aarsregnskap',
+      kildeTekst: `noten om lønnskostnader i årsregnskapet for ${ar.aar}, side ${ar.side}`,
+      merknad: `Lest ${ar.metode === 'ocr' ? 'med tekstgjenkjenning (OCR) ' : ''}fra linjen «${ar.linje}». Med i summen: ${deler.join(', ')} kr.` }];
+  }
   const sist = Math.max(...a.map((l) => l.aar));
   return a.filter((l) => l.aar === sist).sort((x, y) => (x.rolle_niva === 'toppleder' ? -1 : 0) - (y.rolle_niva === 'toppleder' ? -1 : 0) || y.belop_kr.total_godtgjorelse - x.belop_kr.total_godtgjorelse)
     .map((l) => ({ rolle: l.rolle, navn: l.navn, aar: l.aar, helaar: l.helaar !== false, total: l.belop_kr.total_godtgjorelse, fast: l.belop_kr.fast_lonn ?? null, topp: l.rolle_niva === 'toppleder', url: l.kilde_url, kilde: l.kilde_id }));
@@ -77,7 +105,7 @@ for (const [orgnr, o] of rå) {
   const kontraktStrom = o.strommer.filter((s) => s.art === 'kontrakt');
   const kontrakt = ks ? ks.stat + ks.kommune : kontraktStrom.reduce((t, s) => t + s.belop, 0);
   const kontraktDelt = ks ? ks.delt : kontraktStrom.reduce((t, s) => t + (s.delt ?? 0), 0);
-  const rr = regnskap[orgnr] ?? null;
+  const rr = enhetsfeil(regnskap[orgnr] ?? null);
   profiler.push({
     orgnr, navn: titleCase(e.navn ?? o.navn ?? orgnr), form: e.form ?? null, formNavn: e.formNavn ?? null, nace: e.nace ?? null, naceNavn: e.naceNavn ?? null,
     sektor: e.sektorNavn ?? null, kommune: e.kommune ? titleCase(e.kommune) : null, ansatte: e.ansatte ?? null, stiftet: e.stiftet ?? null,
@@ -113,7 +141,8 @@ for (const p of profiler) {
     if (eldst && eldst.aar < siste.aar && eldst.inntekter > 0) p.ind.vekst = { v: (siste.inntekter / eldst.inntekter) ** (1 / (siste.aar - eldst.aar)) - 1 };
     if (siste.egenkapital != null && siste.eiendeler) p.ind.ekAndel = { v: siste.egenkapital / siste.eiendeler };
   }
-  const top = p.ledere.find((l) => l.topp && l.helaar) ?? p.ledere.find((l) => l.topp);
+  // Bare toppledere som satt hele året: delårslønn med sluttvederlag gir ikke et sammenlignbart tall
+  const top = p.ledere.find((l) => l.topp && l.helaar);
   if (top) {
     if (p.ind.lonnPerAnsatt) p.ind.lederMotSnitt = { v: top.total / p.ind.lonnPerAnsatt.v };
     if (siste) p.ind.lederPerMrd = { v: top.total / (siste.inntekter / 1e9) };
@@ -210,12 +239,14 @@ if (feil.length) { console.error(feil.slice(0, 20).join('\n')); throw new Error(
 profiler.sort((a, b) => b.s.reduce((t, s) => t + (s.art === 'skatt' ? 0 : s.belop), 0) - a.s.reduce((t, s) => t + (s.art === 'skatt' ? 0 : s.belop), 0));
 const kilderBrukt = new Set(profiler.flatMap((p) => p.s.map((s) => s.kilde)));
 const meta = {
+    forkastedeRegnskap: forkastet,
     generert: new Date().toISOString().slice(0, 10), brreg: hentet, antall: profiler.length,
     medRegnskap: profiler.filter((p) => selskap(p).length).length, medLeder: profiler.filter((p) => p.ledere.length).length,
     kilder: {
       enhetsregisteret: { tittel: 'Brønnøysundregistrene: Enhetsregisteret', url: 'https://data.brreg.no/enhetsregisteret/oppslag/enheter', hentet },
       regnskapsregisteret: { tittel: 'Brønnøysundregistrene: Regnskapsregisteret (årsregnskap)', url: 'https://data.brreg.no/regnskapsregisteret/regnskap/', hentet },
       lederlonn: { tittel: 'Lederlønn i offentlig eide virksomheter (Skatteflyt, primærkilder per tall)', url: 'https://github.com/mjansrud/tax-tracker/blob/main/docs/lederlonn.md' },
+      ...(AR ? { aarsregnskap: { tittel: AR.kilde.tittel, url: 'https://data.brreg.no/regnskapsregisteret/regnskap/', beregning: AR.metode } } : {}),
       ...Object.fromEntries([...kilderBrukt].filter((k) => G.kilder[k]).map((k) => [k, G.kilder[k]])),
       ...(kilderBrukt.has('bistand-norad') ? { 'bistand-norad': readJson<any>('public/data/bistand.json').kilder.norad } : {}),
     },
@@ -256,7 +287,7 @@ for (const p of profiler) {
 const FELT = ['slug', 'orgnr', 'navn', 'nace', 'kommune', 'form', 'aarSum', 'aarAar', 'kontrakt', 'skatt', 'inntekter', 'regnAar', 'ansatte', 'margin', 'marginPct', 'lonnPerAnsatt', 'lonnPct', 'offAndel', 'kontraktAndel', 'lederMotSnitt', 'leder', 'avvik', 'status'];
 const rader = profiler.map((p) => {
   const siste = selskap(p)[0]; const år = Object.keys(p.sum.aar).map(Number).sort((a, b) => b - a)[0];
-  const top = p.ledere.find((l) => l.topp);
+  const top = p.ledere.find((l) => l.topp && l.helaar);
   return [slugs.get(p.orgnr), p.orgnr, p.navn, p.nace, p.kommune, p.form, år ? Math.round(p.sum.aar[år]) : 0, år ?? null, Math.round(p.sum.kontrakt), Math.round(p.sum.skatt),
     siste?.inntekter ?? null, siste?.aar ?? null, p.ansatte, p.ind.margin ? r3(p.ind.margin.v) : null, p.ind.margin?.peer?.pct ?? null,
     p.ind.lonnPerAnsatt ? Math.round(p.ind.lonnPerAnsatt.v) : null, p.ind.lonnPerAnsatt?.peer?.pct ?? null, p.ind.offAndel ? r3(p.ind.offAndel.v) : null,

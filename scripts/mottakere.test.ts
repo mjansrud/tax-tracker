@@ -56,3 +56,8 @@ test('teatre og museer får sitt navngitte tilskudd fra statsbudsjettet', { skip
   assert.ok(s.belop > 2e8 && s.belop <= 281_900_000, 'beløpet følger proposisjonen (281,9 mill. kr), skalert ned om posten er mindre');
   assert.equal(indeks.noder['tilsk-nasjonalmuseet'], '985686092');
 });
+
+test('regnskapsår i feil enhet (1 000 ganger for høyt) forkastes', { skip: !finnes }, () => {
+  const p = profil('983974791'); // Helse Nord-Trøndelag HF, 2023 oppgitt i feil enhet i Regnskapsregisteret
+  for (const r of p.r ?? []) assert.ok(r.inntekter < 1e11, `${r.aar}: ${r.inntekter}`);
+});

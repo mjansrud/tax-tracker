@@ -29,6 +29,14 @@ Fordelinger i strømmen som er laget fra en mottakerliste (`kultur`, `tilskudd-f
 
 Metode for hvert nøkkeltall står i `meta.metode` i indeksen og vises på siden. Selskapsregnskapet brukes (ikke konsern), fordi antall ansatte gjelder den juridiske enheten. Sammenligningsgruppen er de andre mottakerne i samme næring (to sifre i SN2007), med minst 8 i gruppen. Gruppen er bare virksomheter som får offentlige penger.
 
+### Lederlønn fra årsregnskapet
+
+Regnskapsloven krever at noten om lønnskostnader oppgir godtgjørelsen til daglig leder. Brønnøysundregistrene gir ut en kopi av hvert innsendt årsregnskap som PDF (`https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/{orgnr}/{år}`). `innhenter/lederlonn_regnskap.py` tar mottakerne som får mest offentlige penger, henter siste årsregnskap og finner lønnslinjen under overskriften om daglig leder. Skannede PDF-er leses med tesseract (norsk). Pensjon og annen godtgjørelse tas med når de står i samme tabell. Hvert tall lagres med linjen og sidetallet det er lest fra, og vises under «Slik er det regnet», så det kan sjekkes mot PDF-en. Linjer som ikke kan tolkes sikkert, lagres som «ikke funnet». Et tall forkastes når det ligner hele lønnskostnaden (over halvparten av den, eller omtrent lik den målt i 1 000 kr), og når det er under 450 000 kr, fordi så lave tall oftest er feillest tekst, deltid eller del av året. Bare toppledere som satt hele året, brukes i nøkkeltallene. `innhenter/tests/test_lederlonn_regnskap.py` tester tolkningen. Tall fra lederlønnsdataene i `data/lederlonn/lederlonn.json` (primærkilder) går foran.
+
+```
+python3 -I innhenter/lederlonn_regnskap.py --antall 300   # krever poppler og tesseract-ocr-nor
+```
+
 ## Avviksregler
 
 Seks faste regler (`REGLER` i `build-mottakere.ts`), hver med terskel og mulige forklaringer. Andeler over 150 % av inntektene (penger som videreformidles eller forvaltes, som Petoro) brukes ikke i reglene. Et avvik er et utgangspunkt for spørsmål, ikke en konklusjon.

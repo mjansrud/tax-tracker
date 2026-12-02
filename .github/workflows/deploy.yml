@@ -18,6 +18,8 @@ jobs:
         with: { node-version: 22, cache: npm }
       - run: npm ci
       - run: npm test
+      - name: Tolkningen av lønnsnoten i årsregnskap
+        run: python3 -I innhenter/tests/test_lederlonn_regnskap.py
       - name: Innsiktsfunnene kan gjenskapes fra grunnlaget
         run: python3 -I analyse/bygg.py && git diff --exit-code -- data/innsikt docs/innsikt.md
       - run: npm run build
