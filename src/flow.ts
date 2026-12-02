@@ -5,8 +5,9 @@ import 'd3-transition';
 import { easeCubicInOut } from 'd3-ease';
 import { interpolateNumber } from 'd3-interpolate';
 import { fmtKr } from './format.ts';
+import { IKON } from './ikoner.ts';
 
-export interface VNode { id: string; label: string; value: number; clickable: boolean; flag?: boolean; calc?: boolean; title?: string; /** Din del av skatten, for eksempel «3 700 kr», vist i fet skrift etter beløpet. */ din?: string }
+export interface VNode { id: string; label: string; value: number; clickable: boolean; flag?: boolean; calc?: boolean; title?: string; /** Din del av skatten, for eksempel «3 700 kr», vist i fet skrift etter beløpet. */ din?: string; /** Nøkkel i IKON (src/ikoner.ts) */ icon?: string }
 /** value styrer bredden på strømmen; vis er beløpet som skrives (når bredden er skalert, for eksempel kontraktsverdier over flere år) */
 export interface VLink { node: VNode; value: number; vis?: number }
 export interface View { center: VNode; left: VLink[]; right: VLink[] }
@@ -20,19 +21,33 @@ const bez = (p0: number, p1: number, p2: number, p3: number, t: number) => {
   const u = 1 - t;
   return u * u * u * p0 + 3 * u * u * t * p1 + 3 * u * t * t * p2 + t * t * t * p3;
 };
+// Bredden på en tekst i pengestrømmen (13 px Inter), målt med et lerret. Før skriften er lastet brukes reserveskriften,
+// og strømmen tegnes på nytt når skriften er klar (se setupFont i Flow).
+let malCtx: CanvasRenderingContext2D | null = null;
+const bredde = (s: string) => {
+  if (!malCtx) { malCtx = document.createElement('canvas').getContext('2d'); if (malCtx) malCtx.font = '13px Inter, sans-serif'; }
+  return malCtx ? malCtx.measureText(s).width : s.length * 6.9;
+};
+/** Kutter teksten med … så den får plass i px. */
+const cut = (s: string, px: number) => {
+  if (bredde(s) <= px) return s;
+  let k = s.length - 1;
+  while (k > 3 && bredde(s.slice(0, k).trimEnd() + '…') > px) k--;
+  return s.slice(0, k).trimEnd() + '…';
+};
 /** Et langt navn på to linjer, delt mellom ord, når det er plass i høyden. Ellers én linje, kuttet. */
 const linjer = (s: string, px: number, plass: number): string[] => {
-  const n = Math.max(5, Math.floor(px / 6.9));
-  // Anslaget på 6,9 px per tegn er romslig, så et navn som bare er litt for langt («Statskassen ›») får stå på én linje
-  if (s.length <= n + 2 || plass < 46) return [s.length <= n + 2 ? s : cut(s, px)];
-  let i = s.lastIndexOf(' ', n), bindestrek = false;
-  if (i < n / 3) { i = n - 1; bindestrek = true; } // ingen fornuftig ordgrense: del midt i ordet
-  const a = s.slice(0, i).trim(), r = s.slice(i).trim();
-  return [bindestrek ? a + '-' : a, cut(r, px)];
-};
-const cut = (s: string, px: number) => {
-  const n = Math.max(5, Math.floor(px / 6.9));
-  return s.length > n ? s.slice(0, n - 1) + '…' : s;
+  if (bredde(s) <= px) return [s];
+  if (plass < 46) return [cut(s, px)];
+  // Siste ordgrense der første linje får plass
+  let i = -1;
+  for (let j = s.indexOf(' '); j > 0; j = s.indexOf(' ', j + 1)) { if (bredde(s.slice(0, j)) <= px) i = j; else break; }
+  if (i > 0 && s.slice(i).trim() !== '›') return [s.slice(0, i), cut(s.slice(i).trim(), px)];
+  if (i > 0) return [s]; // bare «›» igjen: la det stikke litt ut heller enn å kutte navnet
+  // Første ord er for langt: del det med bindestrek
+  let k = s.length - 1;
+  while (k > 3 && bredde(s.slice(0, k) + '-') > px) k--;
+  return [s.slice(0, k) + '-', cut(s.slice(k), px)];
 };
 
 interface Lay { id: string; key: string; v: number; side: 'L' | 'R'; x: number; y: number; h: number; slot: number; n: VNode; p: P }
@@ -52,6 +67,8 @@ export class Flow {
     this.svg = select(svgEl);
     this.ctx = canvas.getContext('2d')!;
     const ro = new ResizeObserver(() => { if (this.view) this.render(this.view, false); });
+    // Navnene måles med skriften; tegn på nytt når Inter er lastet, så målene stemmer
+    document.fonts?.ready.then(() => { malCtx = null; if (this.view) this.render(this.view, false); });
     ro.observe(stage);
     document.addEventListener('visibilitychange', () => { if (!document.hidden) this.loop(); });
     svgEl.addEventListener('click', (e) => {
@@ -132,7 +149,14 @@ export class Flow {
     });
 
     // Sidenoder
-    const textW = (d: Lay) => (d.side === 'L' ? labL - 14 : labR - 14) - (d.n.flag ? 14 : 0);
+    // Plass til ikonet (14 px + luft), bare på en side som er bred nok (ikke på mobil, der navnene trenger plassen; der står ikonet i panelet)
+    // Har alle på en side samme ikon (for eksempel en liste med kommuner), sier ikonet ingenting nytt: dropp det
+    const ensartet = (side: 'L' | 'R') => { const ks = lays.filter((d) => d.side === side && d.n.icon).map((d) => d.n.icon!); return ks.length >= 3 && ks.every((k) => k === ks[0]); };
+    const uten = { L: ensartet('L'), R: ensartet('R') };
+    const ik = (d: Lay) => (d.n.icon && IKON[d.n.icon] && !narrow && !uten[d.side] ? 18 : 0);
+    const textW = (d: Lay) => (d.side === 'L' ? labL - 14 : labR - 14) - (d.n.flag ? 14 : 0) - ik(d);
+    // Navnet og beløpet starter etter flagget og ikonet (til høyre), eller slutter før dem (til venstre)
+    const tx = (d: Lay) => (d.side === 'R' ? nw + 8 + (d.n.flag ? 14 : 0) + ik(d) : -8 - (d.n.flag ? 14 : 0) - ik(d));
     const rader = (d: Lay) => linjer(d.n.label + (d.n.clickable ? ' ›' : ''), textW(d), Math.max(d.h, d.slot)).length;
     const nodes = svg.selectAll<SVGGElement, Lay>('g.side').data(lays, (d) => d.key);
     nodes.exit().transition(t as any).style('opacity', 0).remove();
@@ -141,6 +165,7 @@ export class Flow {
     ne.append('rect').attr('class', 'hit'); // usynlig trykkflate over hele navnet og beløpet, så et trykk på mobil ikke bommer
     ne.append('rect').attr('class', 'n').attr('width', nw);
     ne.append('circle').attr('class', 'flag').attr('r', 4);
+    ne.append('g').attr('class', 'ico').attr('aria-hidden', 'true');
     ne.append('text').attr('class', 'nm');
     ne.append('text').attr('class', 'v');
     ne.append('title');
@@ -158,8 +183,12 @@ export class Flow {
       .attr('y', (d) => Math.min(0, Math.max(d.h, d.slot) / 2 - 18)).attr('height', (d) => Math.max(d.h, d.slot, 36));
     nm.select('circle').style('display', (d) => (d.n.flag ? null : 'none'))
       .attr('cx', (d) => (d.side === 'R' ? nw + 12 : -12)).attr('cy', (d) => Math.max(d.h, d.slot) / 2 - 6);
+    nm.select<SVGGElement>('g.ico')
+      .style('display', (d) => (ik(d) ? null : 'none'))
+      .attr('transform', (d) => `translate(${d.side === 'R' ? nw + 8 + (d.n.flag ? 14 : 0) : -8 - (d.n.flag ? 14 : 0) - 14},${Math.max(d.h, d.slot) / 2 - 2 - (rader(d) - 1) * 8 - 11.5}) scale(${14 / 24})`)
+      .each(function (d) { const k = d.n.icon ?? ''; if (this.dataset.k !== k) { this.dataset.k = k; this.innerHTML = IKON[k] ?? ''; } });
     nm.select('text.nm')
-      .attr('x', (d) => (d.side === 'R' ? nw + 8 + (d.n.flag ? 14 : 0) : -8 - (d.n.flag ? 14 : 0)))
+      .attr('x', tx)
       .attr('y', (d) => Math.max(d.h, d.slot) / 2 - 2 - (rader(d) - 1) * 8)
       .attr('text-anchor', (d) => (d.side === 'R' ? 'start' : 'end'))
       .each(function (d) {
@@ -168,7 +197,7 @@ export class Flow {
         ls.forEach((l, i) => el.append('tspan').attr('x', x).attr('dy', i ? 15 : 0).text(l));
       });
     nm.select('text.v')
-      .attr('x', (d) => (d.side === 'R' ? nw + 8 + (d.n.flag ? 14 : 0) : -8 - (d.n.flag ? 14 : 0)))
+      .attr('x', tx)
       .attr('y', (d) => Math.max(d.h, d.slot) / 2 + 14 + (rader(d) - 1) * 8)
       .attr('text-anchor', (d) => (d.side === 'R' ? 'start' : 'end'))
       .text((d) => fmtKr(d.v) + (d.n.calc && d.side === 'R' && !d.n.din ? ' · beregnet' : ''))
