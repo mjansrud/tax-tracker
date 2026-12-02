@@ -963,7 +963,9 @@ function setupSearch() {
     eldreomsorg: 'rammetilskudd til kommuner', eldreomsorgen: 'rammetilskudd til kommuner', sykehjem: 'rammetilskudd til kommuner', hjemmetjenester: 'rammetilskudd til kommuner',
     forsvarsbudsjettet: 'forsvar', kampfly: 'forsvarsmateriell', fregatter: 'forsvarsmateriell', ubater: 'forsvarsmateriell', 'u-båter': 'forsvarsmateriell',
     pressestøtte: 'mediestøtte', produksjonstilskudd: 'mediestøtte', veibygging: 'riksveiinvesteringer', veiutbygging: 'riksveiinvesteringer', motorvei: 'riksveiinvesteringer',
-    barnehageplass: 'barnehager', psykiatri: 'psykisk helse' };
+    barnehageplass: 'barnehager', psykiatri: 'psykisk helse',
+    sosialhjelp: 'rammetilskudd til kommuner', sosialhjelpen: 'rammetilskudd til kommuner', 'økonomisk sosialhjelp': 'rammetilskudd til kommuner', sosialstønad: 'rammetilskudd til kommuner',
+    bistand: 'utenriks og bistand', bistanden: 'utenriks og bistand', vei: 'statens vegvesen', veier: 'statens vegvesen', veg: 'statens vegvesen', vegvesenet: 'statens vegvesen' };
   // Kort forklaring når et hverdagsord peker et annet sted enn man kanskje venter
   const SYNFORKLARING: Record<string, string> = {
     lærer: 'Lærere i grunnskolen lønnes av kommunene, som betaler med skatt og rammetilskudd fra staten.',
@@ -980,7 +982,11 @@ function setupSearch() {
     fregatter: 'Kampfly, fregatter og annet forsvarsmateriell kjøpes over kapitlet for forsvarsmateriell.',
     allmennlegehjelp: 'Fastlegene får betalt av kommunen og av folketrygden (allmennlegehjelp).',
     bompenge: 'Bompengene betales direkte til bompengeselskapene og står ikke i statsbudsjettet. Her er statens tilskudd til lavere takster.',
-    merverdiavgift: 'Momsen på mat er en del av merverdiavgiften.' };
+    merverdiavgift: 'Momsen på mat er en del av merverdiavgiften.',
+    sosialhjelp: 'Sosialhjelpen betales av kommunene, med skatt og rammetilskudd fra staten. Velg en kommune for å se hvor mye den betalte ut.',
+    sosialhjelpen: 'Sosialhjelpen betales av kommunene, med skatt og rammetilskudd fra staten. Velg en kommune for å se hvor mye den betalte ut.',
+    'økonomisk sosialhjelp': 'Sosialhjelpen betales av kommunene, med skatt og rammetilskudd fra staten. Velg en kommune for å se hvor mye den betalte ut.',
+    sosialstønad: 'Sosialhjelpen betales av kommunene, med skatt og rammetilskudd fra staten. Velg en kommune for å se hvor mye den betalte ut.' };
   type Hit = { id: string; navn: string; sub: string };
   let sel = 0, res: Hit[] = [];
   const show = () => {
