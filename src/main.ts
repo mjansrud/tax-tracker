@@ -781,8 +781,10 @@ async function orgRoute(orgnr: string) {
   const tot = fra.reduce((t, f) => t + f.value, 0);
   $('hint').textContent = 'Til venstre: hvor pengene kom fra. Årlige tilskudd og bevilgninger og tildelt kontraktsverdi over flere år vises sammen her, men holdes adskilt i tallene i panelet.';
   if (($('flow') as any).querySelector('rect:not(.n):not(.hit)')) ($('flow') as any).replaceChildren();
-  flow.render({ center: { id: 'org-' + orgnr, label: p.navn, value: Math.max(tot, 1), clickable: false }, left: left as any, right: [] });
-  const sl = $('slutt'); sl.hidden = false; sl.innerHTML = '<b>Her ender pengestrømmen</b>Dette er mottakeren. I panelet ser du hva den har fått fra hvem, regnskapet og hvordan den står seg mot like aktører.';
+  const ut = mott.pengeneUt(p, I, tot);
+  flow.render({ center: { id: 'org-' + orgnr, label: p.navn, value: Math.max(tot, 1), clickable: false }, left: left as any, right: (ut?.right ?? []) as any });
+  if (ut) $('hint').textContent = 'Til venstre: hvor pengene kom fra. ' + ut.hint;
+  const sl = $('slutt'); sl.hidden = !!ut; sl.innerHTML = '<b>Her ender pengestrømmen</b>Dette er mottakeren. I panelet ser du hva den har fått fra hvem, regnskapet og hvordan den står seg mot like aktører.';
   $('panel').innerHTML = mott.profilHtml(p, I.meta, (k) => G.kilder[k]?.url ?? I.meta.kilder[k]?.url ?? '') + `<p class="src"><button class="share" data-share="o-${orgnr}">Del lenke hit</button></p>`;
   settNodeTittel(`${p.navn} – Skatteflyt`);
 }

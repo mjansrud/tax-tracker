@@ -18,7 +18,7 @@ export interface Bistand {
   meta: { aar: number; total: number; usdnok?: number; avtaler: number; partnere: number; generert: string };
   kilder: Record<string, { tittel: string; url: string; hentet?: string }>;
   kapitler: Record<string, { navn: string; poster: Record<string, string> }>;
-  partnere: { navn: string; gruppe: string }[];
+  partnere: { navn: string; gruppe: string; orgnr?: string }[];
   avtaler: Avtale[];
   detaljer: Record<string, Detalj>;
   ocha: Record<string, Fond>;
@@ -304,7 +304,7 @@ function panelOversikt(b: Bistand, s: State, as: Avtale[], d: Dim, gs: Grp[], to
     ${!t.length ? `<p class="sub">Summen (${fmtKr(b.meta.total)}) er kontrollert mot Norads publiserte totaltall. Bistand regnes etter OECDs regler, så den omfatter også for eksempel utgifter til flyktninger i Norge og bistand over andre departementer, og den følger utbetalingsåret.</p>` : ''}`;
 }
 
-function partnerInfo(b: Bistand, p: { navn: string; gruppe: string }, as: Avtale[], s: State) {
+function partnerInfo(b: Bistand, p: { navn: string; gruppe: string; orgnr?: string }, as: Avtale[], s: State) {
   const idx = b.partnere.indexOf(p);
   const via = as.filter((a) => a.g >= 0);
   const iati = b.iati.perPartner[idx] ?? [];
@@ -313,6 +313,7 @@ function partnerInfo(b: Bistand, p: { navn: string; gruppe: string }, as: Avtale
   const sumAlle = alle.reduce((t, a) => t + a.kr, 0);
   const filtrert = Object.keys(s).some((k) => k !== 'p' && k !== 'g');
   return `<p class="sub">${esc(p.gruppe)}${filtrert ? `. Totalt i ${b.meta.aar}, alle poster: <a href="#${esc(hash({ p: s.p }))}">${fmtKr(sumAlle)}</a>` : ''}</p>
+    ${p.orgnr ? `<p><a href="#o-${p.orgnr}">Regnskap, administrasjon og alt ${esc(p.navn)} får fra det offentlige ›</a></p>` : ''}
     ${via.length ? `<p class="sub">${via.length} av avtalene gjennomføres av en annen organisasjon. <a href="#${esc(hash({ ...s, g: 'gjennomforer' }))}">Se hvem</a>.</p>` : ''}
     ${fond.length ? `<h3>Videre fra FNs landfond</h3><ul class="lst">${fond.sort((a, b) => b[1].norge_nok - a[1].norge_nok).map(([id, f]) => `<li><a href="#${esc(hash({ ...s, a: f.avtaler[0] }))}" style="flex:1;padding:9px 0">${esc(f.navn)}</a><span>${fmtKr(f.norge_nok)} · ${f.org.length} org.</span></li>`).join('')}</ul>` : ''}
     ${iati.length ? iatiListe(b, iati, p.navn) : ''}

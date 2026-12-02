@@ -2,7 +2,7 @@
 // Stopper med feil hvis summene ikke stemmer med Norads publiserte totaltall. Se docs/bistand.md.
 import { writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { ROOT, readJson } from './lib.ts';
+import { ROOT, readJson, readCsv } from './lib.ts';
 
 const DIR = 'data/seed/bistand';
 const meta = readJson<any>(`${DIR}/meta.json`);
@@ -273,6 +273,12 @@ const historikk = existsSync(join(ROOT, histFil)) ? (() => {
   return { aar, felt: ['aar', 'kap', 'post', 'partner', 'gruppe', 'land', 'omrade', 'kr'], strenger, rader };
 })() : null;
 if (feil.length) { console.error('Kontroll feilet (bistand):\n - ' + feil.join('\n - ')); process.exit(1); }
+
+// Org.nr. for norske partnere (data/seed/bistand-orgnr.csv, fra fetch-brreg-mottakere.ts), så partnersiden kan lenke til mottakerprofilen
+if (existsSync(join(ROOT, 'data/seed/bistand-orgnr.csv'))) {
+  const nr = new Map(readCsv('data/seed/bistand-orgnr.csv').filter((r) => /^\d{9}$/.test(r.orgnr)).map((r) => [r.partner, r.orgnr]));
+  for (const p of partnere as { navn: string; gruppe: string; orgnr?: string }[]) if (nr.has(p.navn)) p.orgnr = nr.get(p.navn);
+}
 
 const ut = {
   meta: { aar: AAR, total: Math.round(total), usdnok: Math.round(kurs * 1000) / 1000, avtaler: liste.length, partnere: partnere.length, generert: new Date().toISOString() },
