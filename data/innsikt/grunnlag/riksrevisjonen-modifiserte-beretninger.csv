@@ -1,0 +1,39 @@
+regnskapsaar;virksomhet;departement;type;kilde;sted
+2019;Forsvaret;FD;forbehold;Dokument 1 (2020–2021);Tabell 2
+2020;Forsvaret;FD;forbehold;Dokument 1 (2024–2025);Tabell 11 (FD 2020 = 1) og Dokument 1 (2021–2022) kap. 4.1.3
+2021;Eksportfinansiering Norge;NFD;forbehold;Dokument 1 (2022–2023);kap. 4.1.4
+2021;Norges forskningsråd;KD;forbehold;Dokument 1 (2022–2023);kap. 4.1.4
+2021;Statens vegvesen;SD;forbehold;Dokument 1 (2022–2023);kap. 4.1.4
+2021;Kystverket;SD;forbehold;Dokument 1 (2022–2023);kap. 4.1.4
+2021;Forsvaret;FD;forbehold (revisjonen kunne ikke gjennomføres fullt ut);Dokument 1 (2022–2023);kap. 4.1.1 og 4.1.4 («Vi har også tatt forbehold i et årsregnskap» på grunn av pandemien)
+2022;Folkehelseinstituttet;HOD;kan ikke uttale seg;Dokument 1 (2023–2024);kap. 4.1.5
+2022;Statens kartverk;KDD;forbehold;Dokument 1 (2023–2024);kap. 4.1.5
+2022;Norsk kulturfond;KUD;forbehold;Dokument 1 (2023–2024);kap. 4.1.5
+2022;Sikt;KD;forbehold;Dokument 1 (2023–2024);kap. 4.1.5
+2022;Registerenheten i Brønnøysund;NFD;forbehold;Dokument 1 (2023–2024);kap. 4.1.5
+2023;Statistisk sentralbyrå;FIN;forbehold;Dokument 1 (2024–2025);kap. 4.1.5
+2023;Forsvaret;FD;forbehold;Dokument 1 (2024–2025);kap. 4.1.5
+2023;Forsvarsbygg;FD;forbehold;Dokument 1 (2024–2025);kap. 4.1.5
+2023;Helsedirektoratet;HOD;forbehold;Dokument 1 (2024–2025);kap. 4.1.5
+2023;Kriminalomsorgsdirektoratet;JD;forbehold;Dokument 1 (2024–2025);kap. 4.1.5
+2023;Norsk Polarinstitutt;KLD;forbehold;Dokument 1 (2024–2025);kap. 4.1.5
+2023;Havforskningsinstituttet;NFD;forbehold;Dokument 1 (2024–2025);kap. 4.1.5
+2024;Arbeids- og velferdsetaten (Nav);AID;forbehold;Årlig rapport til Stortinget om regnskapsrevisjon 2024;Revisjonsberetning med forbehold for ti årsregnskap
+2024;Forsvaret;FD;forbehold;Årlig rapport til Stortinget om regnskapsrevisjon 2024;Revisjonsberetning med forbehold for ti årsregnskap
+2024;Forsvarsbygg;FD;forbehold;Årlig rapport til Stortinget om regnskapsrevisjon 2024;Revisjonsberetning med forbehold for ti årsregnskap
+2024;Direktoratet for medisinske produkter;HOD;forbehold;Årlig rapport til Stortinget om regnskapsrevisjon 2024;Revisjonsberetning med forbehold for ti årsregnskap
+2024;Folkehelseinstituttet;HOD;forbehold;Årlig rapport til Stortinget om regnskapsrevisjon 2024;Revisjonsberetning med forbehold for ti årsregnskap
+2024;Kriminalomsorgsdirektoratet;JD;forbehold;Årlig rapport til Stortinget om regnskapsrevisjon 2024;Revisjonsberetning med forbehold for ti årsregnskap
+2024;Svalbards miljøvernfond;KLD;forbehold;Årlig rapport til Stortinget om regnskapsrevisjon 2024;Revisjonsberetning med forbehold for ti årsregnskap
+2024;Mattilsynet;LMD;forbehold;Årlig rapport til Stortinget om regnskapsrevisjon 2024;Revisjonsberetning med forbehold for ti årsregnskap
+2024;Havforskningsinstituttet;NFD;forbehold;Årlig rapport til Stortinget om regnskapsrevisjon 2024;Revisjonsberetning med forbehold for ti årsregnskap
+2024;Statens vegvesen;SD;forbehold;Årlig rapport til Stortinget om regnskapsrevisjon 2024;Revisjonsberetning med forbehold for ti årsregnskap
+2025;Arbeids- og velferdsetaten (Nav);AID;kan ikke uttale seg;Årlig rapport til Stortinget om regnskapsrevisjon 2025;To kan vi ikke uttale oss om
+2025;Forsvarsbygg;FD;kan ikke uttale seg;Årlig rapport til Stortinget om regnskapsrevisjon 2025;To kan vi ikke uttale oss om
+2025;Forsvaret;FD;forbehold;Årlig rapport til Stortinget om regnskapsrevisjon 2025;Sju årsregnskaper har fått revisjonsberetninger med forbehold
+2025;Forsvarets forskningsinstitutt;FD;forbehold;Årlig rapport til Stortinget om regnskapsrevisjon 2025;Sju årsregnskaper har fått revisjonsberetninger med forbehold
+2025;Forsvarsmateriell;FD;forbehold;Årlig rapport til Stortinget om regnskapsrevisjon 2025;Sju årsregnskaper har fått revisjonsberetninger med forbehold
+2025;Folkehelseinstituttet;HOD;forbehold;Årlig rapport til Stortinget om regnskapsrevisjon 2025;Sju årsregnskaper har fått revisjonsberetninger med forbehold
+2025;Havforskningsinstituttet;NFD;forbehold;Årlig rapport til Stortinget om regnskapsrevisjon 2025;Sju årsregnskaper har fått revisjonsberetninger med forbehold
+2025;Statens pensjonskasse;AID;forbehold;Årlig rapport til Stortinget om regnskapsrevisjon 2025;Sju årsregnskaper har fått revisjonsberetninger med forbehold
+2025;Skatteetaten;FIN;forbehold;Årlig rapport til Stortinget om regnskapsrevisjon 2025;Sju årsregnskaper har fått revisjonsberetninger med forbehold

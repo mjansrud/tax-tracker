@@ -5,6 +5,8 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 ## Pågår
 
 ## Neste
+- [ ] Innsikt: kommuner som skiller seg ut når utgiftsbehovet (kostnadsnøkkelen) er tatt med.
+- [ ] Innsikt: kostnadsvekst i statlige investeringsprosjekter (styringsramme mot prognose i Prop. 1 S).
 - [ ] De største postene som ikke er fulgt til mottaker (vises under «Hvor langt kan pengene følges?»): integreringstilskudd per kommune.
 - [ ] Tilskudd (post 70–89) til navngitte mottakere: pristilskudd i jordbruket (post 1150.73), Norad (bistandstråden). Kulturrådet og direkte tilskudd i jordbruket er ferdig. Én kilde om gangen, med kontrollsum mot posten.
 - [ ] Bistand (kap. 150–172) ned til organisasjon og land (egen tråd, Norads statistikk).
@@ -35,6 +37,7 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 - [x] Fylkeskommunene: netto driftsutgifter per tjenesteområde mot typisk fylkeskommune (KOSTRA 12163)
 - [x] Momskompensasjon (kap. 1632.61) fordelt på kommunene og fylkeskommunene etter KOSTRA art 729
 - [x] Innsatsstyrt finansiering og momskompensasjon i helse fordelt på RHF-ene (beregnet etter SSB 14022), og videre til helseforetakene
+- [x] Innsikt: ti kildebelagte funn med metode, forbehold, CSV og presseinngang (`data/innsikt/`, `docs/innsikt.md`).
 - [x] Røyktest i CI (scripts/smoke.sh): siden åpnes i headless Chrome på flere ruter før publisering, så en krasj stopper deployen
 - [x] Universiteter og høyskoler: post 260.50 fordelt på institusjonene etter bevilgningsinntekten fra KD (DBH tabell 700)
 - [x] «Hvor langt kan pengene følges?»: hele forbruket klassifisert, med de største postene som mangler mottaker. NRK, Bane NOR og långivere til staten lagt til som mottakere.

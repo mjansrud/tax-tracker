@@ -1,0 +1,150 @@
+{
+ "id": "brukt-mindre-enn-vedtatt",
+ "tema": "Budsjett mot regnskap",
+ "tittel": "5 budsjettkapitler brukte minst 10 % mindre enn Stortinget vedtok, fem år på rad",
+ "tall": {
+  "verdi": 6275838000,
+  "enhet": "kr",
+  "tekst": "6,3 mrd. kr mindre enn vedtatt i 5 kapitler, 2021–2025"
+ },
+ "ingress": "Av 240 kapitler med over 100 mill. kr i budsjettet for 2025 og tall for alle fem årene, traff 38 innenfor ±5 % av vedtaket hvert år. 5 kapitler brukte derimot minst 10 % mindre enn vedtatt hvert eneste år 2021–2025, til sammen 6,3 mrd. kr. Størst er redningshelikoptertjenesten (3,9 mrd. kr).",
+ "hvorfor_viktig": "Penger som vedtas, men ikke brukes, er bundet opp og kunne vært prioritert til noe annet det året. Når det skjer fem år på rad, er det et spørsmål om bevilgningen er riktig dimensjonert.",
+ "metode": "Saldert budsjett og regnskap summeres per kapittel for postene 01–89 (utlån og kapitalposter 90–99 er utelatt). Bare kapitler som hadde saldert budsjett alle fem årene, og minst 100 mill. kr i 2025, er med. Kapittel 2309 Tilfeldige utgifter er tatt ut fordi det er en reserve som etter formålet sjelden brukes. Vi summerer per kapittel og ikke per post, fordi mange poster kan brukes under hverandre («kan nyttes under post …»).",
+ "tabell": [
+  {
+   "Kapittel": "454 Redningshelikoptertjenesten",
+   "Vedtatt 2025": "2,2 mrd. kr",
+   "Brukt 2025": "1,9 mrd. kr",
+   "Mindre enn vedtatt, 2021–2025": "3,9 mrd. kr",
+   "Avvik per år": "−42 % til −14 %"
+  },
+  {
+   "Kapittel": "470 Fri rettshjelp",
+   "Vedtatt 2025": "974 mill. kr",
+   "Brukt 2025": "771 mill. kr",
+   "Mindre enn vedtatt, 2021–2025": "810 mill. kr",
+   "Avvik per år": "−25 % til −14 %"
+  },
+  {
+   "Kapittel": "907 Norsk nukleær dekommisjonering",
+   "Vedtatt 2025": "730 mill. kr",
+   "Brukt 2025": "657 mill. kr",
+   "Mindre enn vedtatt, 2021–2025": "710 mill. kr",
+   "Avvik per år": "−37 % til −10 %"
+  },
+  {
+   "Kapittel": "604 Utviklingstiltak i arbeids- og velferdsforvaltningen",
+   "Vedtatt 2025": "445 mill. kr",
+   "Brukt 2025": "300 mill. kr",
+   "Mindre enn vedtatt, 2021–2025": "567 mill. kr",
+   "Avvik per år": "−37 % til −13 %"
+  },
+  {
+   "Kapittel": "1148 Naturskade - erstatninger",
+   "Vedtatt 2025": "136 mill. kr",
+   "Brukt 2025": "123 mill. kr",
+   "Mindre enn vedtatt, 2021–2025": "318 mill. kr",
+   "Avvik per år": "−79 % til −10 %"
+  }
+ ],
+ "kilder": [
+  {
+   "tittel": "DFØ, statsregnskapet desember 2021: Bevilgningshistorikk",
+   "url": "https://www.dfo.no/sites/default/files/2022-03/Bevilgningshistorikk%20desember%202021.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2021",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DFØ, statsregnskapet desember 2021: Utgifter (uformatert)",
+   "url": "https://www.dfo.no/sites/default/files/2022-03/Utgifter%20desember%202021%20uredigert.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2021",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DFØ, statsregnskapet desember 2022: Bevilgningshistorikk",
+   "url": "https://www.dfo.no/sites/default/files/2023-02/Bevilgningshistorikk%20desember%202022.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2022",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DFØ, statsregnskapet desember 2022: Utgifter (uformatert)",
+   "url": "https://www.dfo.no/sites/default/files/2023-02/Utgifter%20desember%202022%20uredigert.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2022",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DFØ, statsregnskapet desember 2023: Bevilgningshistorikk",
+   "url": "https://www.dfo.no/sites/default/files/2024-05/Bevilgningshistorikk%20desember%202023.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2023",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DFØ, statsregnskapet desember 2023: Utgifter (uformatert)",
+   "url": "https://www.dfo.no/sites/default/files/2024-05/Utgifter_til_staten_desember_2023_%28uformatert%29.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2023",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DFØ, statsregnskapet desember 2024: Bevilgningshistorikk",
+   "url": "https://www.dfo.no/sites/default/files/2025-03/bevilgningshistorikk-desember-2024.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2024",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DFØ, statsregnskapet desember 2024: Utgifter (uformatert)",
+   "url": "https://www.dfo.no/sites/default/files/2025-03/utgifter_til_staten_2024-uformatert.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2024",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DFØ, statsregnskapet desember 2025: Bevilgningshistorikk",
+   "url": "https://www.dfo.no/sites/default/files/2026-02/bevilgningshistorikk-desember-2025.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2025",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "DFØ, statsregnskapet desember 2025: Utgifter (uformatert)",
+   "url": "https://www.dfo.no/sites/default/files/2026-02/utgifter_til_staten_desember_2025-uformatert.xlsx",
+   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2025",
+   "hentet": "2026-12-01",
+   "lisens": "NLOD"
+  }
+ ],
+ "forbehold": [
+  "Ubrukte midler på poster merket «kan overføres» kan tas med til neste år. De er derfor utsatt, ikke nødvendigvis spart.",
+  "Sammenligningen er mot saldert budsjett. Stortinget har i flere tilfeller selv redusert bevilgningen i løpet av året.",
+  "Midler som etter vedtak kan brukes under et annet kapittel, blir regnskapsført der og vises her som mindreforbruk."
+ ],
+ "legitime_forklaringer": [
+  "Store anskaffelser (som nye redningshelikoptre) blir forsinket hos leverandøren, og betalingene flyttes.",
+  "Rettighetsbaserte ordninger (som fri rettshjelp og naturskadeerstatning) avhenger av hvor mange som søker.",
+  "Langsiktige prosjekter (som nukleær opprydding og IT-utvikling i Nav) har usikker framdrift."
+ ],
+ "vinkler_for_presse": [
+  "Redningshelikoptrene: hvor langt er leveransene, og hva har forsinkelsene kostet?",
+  "Fri rettshjelp: brukes mindre enn vedtatt hvert år, samtidig som inntektsgrensene er omdiskutert. Hvorfor?",
+  "Hvorfor justeres ikke bevilgningen ned når mindreforbruket gjentar seg?"
+ ],
+ "etterprov": "Last ned CSV-en med saldert og regnskap per kapittel og år. Velg et kapittel og sjekk postene i DFØ sin bevilgningshistorikk (linjen «Saldert budsjett») og utgiftsrapporten for desember (kolonnen «Regnskap HIÅ»).",
+ "skript": "analyse/treffsikkerhet.py",
+ "lenker": {
+  "kapitler": [
+   454,
+   470,
+   907,
+   604,
+   1148
+  ]
+ },
+ "csv": "data/innsikt/brukt-mindre-enn-vedtatt.csv",
+ "grunnlag_hentet": "2026-12-01"
+}

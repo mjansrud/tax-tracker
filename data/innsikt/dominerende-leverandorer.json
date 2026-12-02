@@ -1,0 +1,148 @@
+{
+ "id": "dominerende-leverandorer",
+ "tema": "Konkurranse",
+ "tittel": "I enkelte markeder vinner én leverandør nesten halvparten av de offentlige konkurransene",
+ "tall": {
+  "verdi": 51.4,
+  "enhet": "%",
+  "tekst": "AVARN SECURITY AS vant 18 av 35 tildelinger av vakttjenester"
+ },
+ "ingress": "Av 5572 tildelingskunngjøringer over EØS-terskelen i 2024–2025 har vi sett på hvem som vinner innen hvert marked. I markeder med minst 30 tildelinger er det størst konsentrasjon innen vakttjenester, der AVARN SECURITY AS vant 18 av 35 (51 %). På tvers av markeder er det de store rådgivings- og IT-selskapene som vinner hos flest ulike oppdragsgivere: NORCONSULT NORGE AS hos 65 og HRP AS hos 64.",
+ "hvorfor_viktig": "Når én leverandør vinner en stor del av konkurransene i et marked, kan det bety at leverandøren er best og billigst, men også at markedet har få aktører. Over tid kan det gi høyere priser for det offentlige.",
+ "metode": "Tildelingskunngjøringer i TED 2024–2025 med norsk oppdragsgiver og oppgitt vinner. Marked er de fire første sifrene i hovedkategorien (CPV). En leverandør telles én gang per kunngjøring, også når den vinner flere delkontrakter. Leverandører identifiseres med organisasjonsnummeret oppgitt i kunngjøringen, og navnet hentes fra Enhetsregisteret. Rammeavtaler med flere leverandører gir flere vinnere på samme kunngjøring. Tabellen viser markeder med minst 30 kunngjøringer.",
+ "tabell": [
+  {
+   "Marked (CPV)": "Vakttjenester (7971)",
+   "Største leverandør": "AVARN SECURITY AS",
+   "Vunnet": "18 av 35",
+   "Andel": "51 %"
+  },
+  {
+   "Marked (CPV)": "Arkitekt-, ingeniør- og inspeksjonstjenester (generelt) (7100)",
+   "Største leverandør": "ASPLAN VIAK AS",
+   "Vunnet": "39 av 93",
+   "Andel": "42 %"
+  },
+  {
+   "Marked (CPV)": "Bemanning og vikartjenester (7962)",
+   "Største leverandør": "BONLIVA AS",
+   "Vunnet": "19 av 49",
+   "Andel": "39 %"
+  },
+  {
+   "Marked (CPV)": "Kjøretøy og transportutstyr (3410)",
+   "Største leverandør": "AYVENS NORGE AS",
+   "Vunnet": "11 av 30",
+   "Andel": "37 %"
+  },
+  {
+   "Marked (CPV)": "Avfallstjenester (9050)",
+   "Største leverandør": "NORSK GJENVINNING AS",
+   "Vunnet": "14 av 43",
+   "Andel": "33 %"
+  },
+  {
+   "Marked (CPV)": "Medisinsk utstyr og legemidler (3314)",
+   "Største leverandør": "MEDIPLAST AS",
+   "Vunnet": "9 av 30",
+   "Andel": "30 %"
+  },
+  {
+   "Marked (CPV)": "Forretningstjenester og rådgivning (7960)",
+   "Største leverandør": "ADECCO NORGE AS",
+   "Vunnet": "11 av 37",
+   "Andel": "30 %"
+  },
+  {
+   "Marked (CPV)": "Avløp, avfall, renhold og miljø (9091)",
+   "Største leverandør": "4SERVICE EIR RENHOLD AS",
+   "Vunnet": "22 av 76",
+   "Andel": "29 %"
+  }
+ ],
+ "tabell_tittel": "Markeder med høyest andel til én leverandør (minst 30 tildelinger)",
+ "tabell_under": [
+  {
+   "Leverandør": "NORCONSULT NORGE AS",
+   "Ulike oppdragsgivere": 65,
+   "Tildelinger": 114
+  },
+  {
+   "Leverandør": "HRP AS",
+   "Ulike oppdragsgivere": 64,
+   "Tildelinger": 98
+  },
+  {
+   "Leverandør": "ASPLAN VIAK AS",
+   "Ulike oppdragsgivere": 62,
+   "Tildelinger": 93
+  },
+  {
+   "Leverandør": "ATEA AS",
+   "Ulike oppdragsgivere": 57,
+   "Tildelinger": 83
+  },
+  {
+   "Leverandør": "MULTICONSULT NORGE AS",
+   "Ulike oppdragsgivere": 47,
+   "Tildelinger": 68
+  },
+  {
+   "Leverandør": "SWECO NORGE AS",
+   "Ulike oppdragsgivere": 41,
+   "Tildelinger": 76
+  },
+  {
+   "Leverandør": "SOFTWAREONE AS",
+   "Ulike oppdragsgivere": 40,
+   "Tildelinger": 57
+  },
+  {
+   "Leverandør": "BRAVIDA NORGE AS",
+   "Ulike oppdragsgivere": 39,
+   "Tildelinger": 54
+  },
+  {
+   "Leverandør": "PRICEWATERHOUSECOOPERS AS",
+   "Ulike oppdragsgivere": 38,
+   "Tildelinger": 51
+  },
+  {
+   "Leverandør": "AFRY NORWAY ADVISORY AS",
+   "Ulike oppdragsgivere": 37,
+   "Tildelinger": 66
+  }
+ ],
+ "tabell_under_tittel": "Leverandører som vinner hos flest ulike oppdragsgivere",
+ "kilder": [
+  {
+   "tittel": "TED (Tenders Electronic Daily), Search API v3: norske tildelingskunngjøringer",
+   "url": "https://docs.ted.europa.eu/api/latest/search.html",
+   "lisens": "Gjenbruk tillatt (EU-kommisjonens beslutning 2011/833/EU)"
+  },
+  {
+   "tittel": "Enhetsregisteret (Brønnøysundregistrene): organisasjonsform og sektor for oppdragsgiverne",
+   "url": "https://data.brreg.no/enhetsregisteret/api/docs/index.html",
+   "lisens": "NLOD"
+  }
+ ],
+ "forbehold": [
+  "Bare kontrakter over EØS-terskelen er med. Markedsandel her er andel av kunngjøringer, ikke av kroner.",
+  "CPV-kodene velges av oppdragsgiveren og kan være upresise, så markedene er grove.",
+  "Samme selskap kan ha flere organisasjonsnumre (for eksempel hovedenhet og datterselskap) og telles da hver for seg."
+ ],
+ "legitime_forklaringer": [
+  "Noen leverandører har landsdekkende kapasitet som få andre kan tilby (for eksempel vakt og vaskeri for sykehus).",
+  "Rammeavtaler gjennom innkjøpssamarbeid gjør at samme leverandør vinner hos mange.",
+  "En leverandør kan vinne mye fordi den faktisk er billigst og best."
+ ],
+ "vinkler_for_presse": [
+  "Hvor mange tilbydere var det i konkurransene den største leverandøren vant? Koble med funnet om ett tilbud.",
+  "Har prisene i markedet utviklet seg annerledes enn i markeder med flere aktører?",
+  "Konkurransetilsynet kan ha vurdert enkelte av markedene."
+ ],
+ "etterprov": "CSV-en har ett marked per rad med største leverandør og andel. Grunnlaget (ted-tildelinger-*.csv) har vinnerne per kunngjøring.",
+ "skript": "analyse/konkurranse.py",
+ "csv": "data/innsikt/dominerende-leverandorer.csv",
+ "grunnlag_hentet": "2026-12-01"
+}

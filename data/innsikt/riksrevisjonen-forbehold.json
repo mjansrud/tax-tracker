@@ -1,0 +1,215 @@
+{
+ "id": "riksrevisjonen-forbehold",
+ "tema": "Kontroll",
+ "tittel": "Riksrevisjonen godkjente ikke 9 statlige årsregnskap uten forbehold for 2025, mot 1 for 2019. 4 av dem er under Forsvarsdepartementet",
+ "tall": {
+  "verdi": 9,
+  "enhet": "årsregnskap",
+  "tekst": "9 av 233 årsregnskap for 2025"
+ },
+ "ingress": "Riksrevisjonen reviderer hvert år rundt 230–236 årsregnskap i staten. Nesten alle er uten vesentlige feil. Men antallet som får revisjonsberetning med forbehold, eller der Riksrevisjonen ikke kan uttale seg i det hele tatt, har økt: fra 1 for både 2019 og 2020 til 10 for 2024 og 9 for 2025. I snitt var det 2,3 i året for 2019–2021 og 8,7 for 2023–2025. Forsvaret har fått forbehold for 6 av de 7 regnskapsårene. For 2025 gjelder 4 av 9 saker Forsvarsdepartementets område: Forsvaret, Forsvarsbygg, Forsvarsmateriell og Forsvarets forskningsinstitutt. 3 virksomheter har fått merknad tre år på rad: Forsvaret, Forsvarsbygg og Havforskningsinstituttet.",
+ "hvorfor_viktig": "Regnskapene er grunnlaget for at Stortinget kan kontrollere at pengene brukes slik det er vedtatt. Når samme virksomhet får forbehold flere år på rad, kan det tyde på at problemene ikke er løst. For 2025 skriver Riksrevisjonen også at det er usikkerhet om vesentlige beløp i statsregnskapet, knyttet til Nav, Forsvarsbygg og Skatteetaten.",
+ "metode": "For 2019–2023 har vi talt virksomhetene som er navngitt i kapitlet om finansiell revisjon i hvert års Dokument 1, og kontrollert mot Riksrevisjonens tabell over årsregnskap med vesentlige feil og mangler (tabell 11 i Dokument 1 (2024–2025)). I tillegg teller vi forbeholdet om Forsvarets regnskap for 2021, som Riksrevisjonen tok fordi revisjonen ikke kunne gjennomføres fullt ut under pandemien. For 2024 og 2025 bruker vi listene i de årlige rapportene. Både «revisjonsberetning med forbehold» og «kan ikke uttale oss» er talt med. Hver rad i grunnlaget har kilde og kapittel.",
+ "tabell": [
+  {
+   "Regnskapsår": "2019",
+   "Reviderte årsregnskap": "230",
+   "Med forbehold eller uten konklusjon": "1",
+   "Andel": "0,4 %",
+   "Herav Forsvarsdepartementets område": "1"
+  },
+  {
+   "Regnskapsår": "2020",
+   "Reviderte årsregnskap": "233",
+   "Med forbehold eller uten konklusjon": "1",
+   "Andel": "0,4 %",
+   "Herav Forsvarsdepartementets område": "1"
+  },
+  {
+   "Regnskapsår": "2021",
+   "Reviderte årsregnskap": "235",
+   "Med forbehold eller uten konklusjon": "5",
+   "Andel": "2,1 %",
+   "Herav Forsvarsdepartementets område": "1"
+  },
+  {
+   "Regnskapsår": "2022",
+   "Reviderte årsregnskap": "236",
+   "Med forbehold eller uten konklusjon": "5",
+   "Andel": "2,1 %",
+   "Herav Forsvarsdepartementets område": "0"
+  },
+  {
+   "Regnskapsår": "2023",
+   "Reviderte årsregnskap": "235",
+   "Med forbehold eller uten konklusjon": "7",
+   "Andel": "3,0 %",
+   "Herav Forsvarsdepartementets område": "2"
+  },
+  {
+   "Regnskapsår": "2024",
+   "Reviderte årsregnskap": "230",
+   "Med forbehold eller uten konklusjon": "10",
+   "Andel": "4,3 %",
+   "Herav Forsvarsdepartementets område": "2"
+  },
+  {
+   "Regnskapsår": "2025",
+   "Reviderte årsregnskap": "233",
+   "Med forbehold eller uten konklusjon": "9",
+   "Andel": "3,9 %",
+   "Herav Forsvarsdepartementets område": "4"
+  }
+ ],
+ "tabell_tittel": "Årsregnskap med forbehold eller uten konklusjon per år",
+ "tabell_under": [
+  {
+   "Virksomhet": "Forsvaret",
+   "Departement": "Forsvarsdepartementet",
+   "Antall år": "6",
+   "År": "2019, 2020, 2021, 2023, 2024, 2025"
+  },
+  {
+   "Virksomhet": "Folkehelseinstituttet",
+   "Departement": "Helse- og omsorgsdepartementet",
+   "Antall år": "3",
+   "År": "2022, 2024, 2025"
+  },
+  {
+   "Virksomhet": "Forsvarsbygg",
+   "Departement": "Forsvarsdepartementet",
+   "Antall år": "3",
+   "År": "2023, 2024, 2025"
+  },
+  {
+   "Virksomhet": "Havforskningsinstituttet",
+   "Departement": "Nærings- og fiskeridepartementet",
+   "Antall år": "3",
+   "År": "2023, 2024, 2025"
+  },
+  {
+   "Virksomhet": "Arbeids- og velferdsetaten (Nav)",
+   "Departement": "Arbeids- og inkluderingsdepartementet",
+   "Antall år": "2",
+   "År": "2024, 2025"
+  },
+  {
+   "Virksomhet": "Kriminalomsorgsdirektoratet",
+   "Departement": "Justis- og beredskapsdepartementet",
+   "Antall år": "2",
+   "År": "2023, 2024"
+  },
+  {
+   "Virksomhet": "Statens vegvesen",
+   "Departement": "Samferdselsdepartementet",
+   "Antall år": "2",
+   "År": "2021, 2024"
+  }
+ ],
+ "tabell_under_tittel": "Virksomheter som har fått forbehold to år eller mer",
+ "serie": {
+  "aar": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "modifiserte": [
+   1,
+   1,
+   5,
+   5,
+   7,
+   10,
+   9
+  ],
+  "herav_forsvar": [
+   1,
+   1,
+   1,
+   0,
+   2,
+   2,
+   4
+  ],
+  "herav_kan_ikke_uttale_seg": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   2
+  ],
+  "reviderte": [
+   230,
+   233,
+   235,
+   236,
+   235,
+   230,
+   233
+  ]
+ },
+ "kilder": [
+  {
+   "tittel": "Riksrevisjonen: Dokument 1 (2020–2021), revisjonen av 2019",
+   "url": "https://stortinget.no/globalassets/pdf/dokumentserien/2020-2021/dok1-202021.pdf"
+  },
+  {
+   "tittel": "Riksrevisjonen: Dokument 1 (2021–2022), revisjonen av 2020",
+   "url": "https://stortinget.no/globalassets/pdf/dokumentserien/2021-2022/dok1-202122.pdf"
+  },
+  {
+   "tittel": "Riksrevisjonen: Dokument 1 (2022–2023), revisjonen av 2021",
+   "url": "https://stortinget.no/globalassets/pdf/dokumentserien/2022-2023/dok1-202223.pdf"
+  },
+  {
+   "tittel": "Riksrevisjonen: Dokument 1 (2023–2024), revisjonen av 2022",
+   "url": "https://stortinget.no/globalassets/pdf/dokumentserien/2023-2024/dok1-202324.pdf"
+  },
+  {
+   "tittel": "Riksrevisjonen: Dokument 1 (2024–2025), revisjonen av 2023 (tabell 11 viser 2019–2023 per departement)",
+   "url": "https://stortinget.no/globalassets/pdf/dokumentserien/2024-2025/dok1-202425.pdf"
+  },
+  {
+   "tittel": "Riksrevisjonen: Årlig rapport til Stortinget om regnskapsrevisjon 2024 (11.11.2025)",
+   "url": "https://www.riksrevisjonen.no/rapporter-mappe/no-2025-2026/arlig-rapport-til-stortinget-om-regnskapsrevisjon-2024/"
+  },
+  {
+   "tittel": "Riksrevisjonen: Årlig rapport til Stortinget om regnskapsrevisjon 2025 (10.11.2026)",
+   "url": "https://www.riksrevisjonen.no/rapporter-mappe/no-2026-2027/arlig-rapport-til-stortinget-om-regnskapsrevisjon-2025/"
+  }
+ ],
+ "forbehold": [
+  "Et forbehold gjelder bestemte poster i regnskapet, ikke hele regnskapet. Det betyr ikke at penger er borte eller misbrukt.",
+  "Tallene er hentet for hånd fra rapporter med ulikt format. Tabell 11 i Dokument 1 (2024–2025) har en summerad for 2022 som viser 5, mens departementstallene i samme tabell summerer til 6. Vi har talt virksomhetene som er navngitt i Dokument 1 (2023–2024), som er 5.",
+  "Vi har ikke undersøkt om Riksrevisjonens revisjonsmetode er endret i perioden. Legger revisjonen mer vekt på for eksempel kontroll av IT-systemer enn før, kan noe av økningen skyldes strengere revisjon og ikke dårligere regnskap.",
+  "Antallet er lite, så ett eller to regnskap fra eller til gir store prosentvise utslag."
+ ],
+ "legitime_forklaringer": [
+  "Forsvarssektoren har fått mye større budsjetter og flere store anskaffelser på kort tid, noe som gir mer press på økonomifunksjonen.",
+  "Omorganiseringer og nye IT-systemer (for eksempel nye lager- og økonomisystemer) gir ofte feil i overgangsåret.",
+  "Pandemien gjorde det umulig å revidere graderte opplysninger i Forsvaret fullt ut i 2020 og 2021.",
+  "Flere forbehold gjelder statlige regnskapsstandarder (periodisering, varelager, avsetninger) som ikke påvirker hva som er brukt av bevilgningen."
+ ],
+ "vinkler_for_presse": [
+  "Forsvaret har fått forbehold nesten hvert år siden 2019. Hva har departementet gjort, og hva sier de om når det blir løst?",
+  "Fire av ni saker for 2025 er under Forsvarsdepartementet samtidig som forsvarsbudsjettet vokser kraftig. Har økonomistyringen holdt tritt?",
+  "Nav og Skatteetaten: Riksrevisjonen kan ikke bekrefte store utbetalinger og innbetalinger på grunn av svak kontroll i IT-systemene. Hvem har ansvaret?",
+  "Forsvarsbygg og Havforskningsinstituttet har fått forbehold tre år på rad, Folkehelseinstituttet tre av de fire siste årene. Hva er gjort?"
+ ],
+ "etterprov": "CSV-en har én rad per årsregnskap med kilde og kapittel. Åpne Dokument 1 for året (lenkene under) og les kapitlet om finansiell revisjon, eller sidene om regnskapsrevisjon 2024 og 2025 på riksrevisjonen.no.",
+ "lenker": [
+  {
+   "tittel": "Riksrevisjonens rapporter",
+   "url": "https://www.riksrevisjonen.no/rapporter/"
+  }
+ ],
+ "skript": "analyse/riksrevisjonen.py",
+ "csv": "data/innsikt/riksrevisjonen-forbehold.csv",
+ "grunnlag_hentet": "2026-12-01"
+}
