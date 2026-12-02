@@ -965,6 +965,9 @@ function setupSearch() {
     pressestøtte: 'mediestøtte', produksjonstilskudd: 'mediestøtte', veibygging: 'riksveiinvesteringer', veiutbygging: 'riksveiinvesteringer', motorvei: 'riksveiinvesteringer',
     barnehageplass: 'barnehager', psykiatri: 'psykisk helse',
     sosialhjelp: 'rammetilskudd til kommuner', sosialhjelpen: 'rammetilskudd til kommuner', 'økonomisk sosialhjelp': 'rammetilskudd til kommuner', sosialstønad: 'rammetilskudd til kommuner',
+    tannlege: 'tannhelsetjenester', tannlegen: 'tannhelsetjenester', tannhelse: 'tannhelsetjenester', foreldrepermisjon: 'foreldrepenger', permisjon: 'foreldrepenger', pappaperm: 'foreldrepenger', mammaperm: 'foreldrepenger',
+    brannvesen: 'rammetilskudd til kommuner', brannvesenet: 'rammetilskudd til kommuner', ambulanse: 'regionale helseforetak', ambulansen: 'regionale helseforetak',
+    innvandring: 'integrering', innvandrere: 'integrering', elbilstøtte: 'enova', elbil: 'enova', bønder: 'landbruk', bonde: 'landbruk', bøndene: 'landbruk',
     bistand: 'utenriks og bistand', bistanden: 'utenriks og bistand', vei: 'statens vegvesen', veier: 'statens vegvesen', veg: 'statens vegvesen', vegvesenet: 'statens vegvesen' };
   // Kort forklaring når et hverdagsord peker et annet sted enn man kanskje venter
   const SYNFORKLARING: Record<string, string> = {
@@ -986,6 +989,13 @@ function setupSearch() {
     sosialhjelp: 'Sosialhjelpen betales av kommunene, med skatt og rammetilskudd fra staten. Velg en kommune for å se hvor mye den betalte ut.',
     sosialhjelpen: 'Sosialhjelpen betales av kommunene, med skatt og rammetilskudd fra staten. Velg en kommune for å se hvor mye den betalte ut.',
     'økonomisk sosialhjelp': 'Sosialhjelpen betales av kommunene, med skatt og rammetilskudd fra staten. Velg en kommune for å se hvor mye den betalte ut.',
+    brannvesen: 'Brannvesenet drives av kommunene, som betaler med skatt og rammetilskudd fra staten.',
+    brannvesenet: 'Brannvesenet drives av kommunene, som betaler med skatt og rammetilskudd fra staten.',
+    ambulanse: 'Ambulansetjenesten drives av helseforetakene, som får pengene gjennom de regionale helseforetakene.',
+    ambulansen: 'Ambulansetjenesten drives av helseforetakene, som får pengene gjennom de regionale helseforetakene.',
+    elbilstøtte: 'Elbilfordelene er mest fritak for avgifter, som ikke står som utgift i budsjettet. Her er Enova, som gir støtte til klimatiltak.',
+    elbil: 'Elbilfordelene er mest fritak for avgifter, som ikke står som utgift i budsjettet. Her er Enova, som gir støtte til klimatiltak.',
+    tannlege: 'Voksne betaler som regel tannlegen selv. Staten betaler tannhelsetjenesten for barn og noen grupper, og gir stønad over folketrygden.',
     sosialstønad: 'Sosialhjelpen betales av kommunene, med skatt og rammetilskudd fra staten. Velg en kommune for å se hvor mye den betalte ut.' };
   type Hit = { id: string; navn: string; sub: string };
   let sel = 0, res: Hit[] = [];
