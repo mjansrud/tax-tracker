@@ -1703,6 +1703,25 @@ async function main() {
   const sam = setupSammenlign({ G, byId, outF, inF, baseValue, byPostgroup, PG, perCapTxt: (v) => perCapTxt(G, v), sti: (id) => resolver.nodeSti(id), fraSti: (seg) => resolver.nodeFra(seg),
     typeTxt: (n) => (n.type === 'kapittel' && n.kap ? `Kapittel ${n.kap}` : n.type === 'post' ? `Post ${n.post} i kapittel ${n.kap}` : n.type === 'mottaker' && n.orgType ? n.orgType[0].toUpperCase() + n.orgType.slice(1) : TYPE[n.type]) });
   if (document.body.dataset.side === 'data') visOversikt('data');
+  // Detaljene legges inn først når resten av siden er satt opp (se under)
+  let oppsettFerdig!: () => void; const oppsett = new Promise<void>((ok) => { oppsettFerdig = ok; });
+  const detaljer = Promise.all([det, oppsett]).then(([d]) => {
+    Object.assign(G, d);
+    buildOrgs();
+    setupKommune();
+    setupSpent();
+    setupConsultants();
+    setupStotte();
+    setupInnkjop();
+    setupYtelseDim();
+    setupAvvik({ G, byId, label }); // konsulentlisten trenger detaljene
+    sam?.tegn(); // kommunetallene (KOSTRA) kommer med detaljene
+  });
+  addEventListener('hashchange', () => { if (rute().startsWith('o-')) detaljer.then(route); else route(); });
+  // En lenke til pengestrømmen tegnes før resten av siden (forklaringer, tabeller, kilder) bygges, så den vises raskere.
+  // Andre sider kan peke til innhold som bygges under, så de vises først etterpå.
+  const tidlig = ['budsjett', 'bistand'].includes(document.body.dataset.side ?? '') && !rute().startsWith('o-');
+  if (tidlig) { route(); klar(); await new Promise((ok) => setTimeout(ok)); }
   setupLead();
   setupInnsikt();
   setupSearch();
@@ -1726,22 +1745,8 @@ async function main() {
   if (G.meta.commit) { const v = $('versjon'); v.hidden = false;
     v.innerHTML = `<b>Vis til en fast versjon:</b> tallene du ser, er bygget ${new Date(G.meta.generert).toLocaleDateString('nb-NO', { day: 'numeric', month: 'long', year: 'numeric' })} fra versjon <a href="https://github.com/mjansrud/tax-tracker/tree/${esc(G.meta.commit)}" rel="noopener"><code>${esc(G.meta.commit.slice(0, 7))}</code></a> av koden og dataene. Oppgi den når du siterer, så kan andre bygge nøyaktig de samme tallene.`;
     $('meta').textContent += ` Versjon ${G.meta.commit.slice(0, 7)}.`; }
-  const detaljer = det.then((d) => {
-    Object.assign(G, d);
-    buildOrgs();
-    setupKommune();
-    setupSpent();
-    setupConsultants();
-    setupStotte();
-    setupInnkjop();
-    setupYtelseDim();
-    setupAvvik({ G, byId, label }); // konsulentlisten trenger detaljene
-    sam?.tegn(); // kommunetallene (KOSTRA) kommer med detaljene
-  });
-  addEventListener('hashchange', () => { if (rute().startsWith('o-')) detaljer.then(route); else route(); });
-  if (rute().startsWith('o-')) await detaljer;
-  route();
-  klar();
+  oppsettFerdig();
+  if (!tidlig) { if (rute().startsWith('o-')) await detaljer; route(); klar(); }
   await detaljer;
   // Panelet kan ha detaljer (støtte, innkjøp, kommunetall) som kom etter første visning
   const n = byId.get(current); if (n && n.type !== 'prosjekt') { panelNode(n); flow.render(view(n.id)); dimChips(n); const kv = kxValg(n); if (kv.length) settNodeTittel(`${visNavn(n)}: ${kxTekst(kv)} – Skatteflyt`); }
