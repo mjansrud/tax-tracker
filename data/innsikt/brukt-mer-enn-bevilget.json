@@ -1,15 +1,15 @@
 {
  "id": "brukt-mer-enn-bevilget",
  "tema": "Budsjett mot regnskap",
- "tittel": "12 utgiftsposter brukte mer enn Stortinget bevilget i minst to av årene 2021–2025",
+ "tittel": "14 utgiftsposter brukte mer enn Stortinget bevilget i minst to av årene 2021–2025",
  "tall": {
-  "verdi": 12,
+  "verdi": 14,
   "enhet": "poster",
-  "tekst": "12 poster over bevilgningen i minst to år, til sammen 2,1 mrd. kr"
+  "tekst": "14 poster over bevilgningen i minst to år, til sammen 2,4 mrd. kr"
  },
- "ingress": "Etter bevilgningsreglementet kan staten ikke bruke mer enn Stortinget har bevilget, med mindre Stortinget har gitt en fullmakt. Vi har sammenlignet regnskapet med samlet bevilgning for hver utgiftspost i 2021–2025, og trukket fra overskridelser som kan forklares med fullmakter som står i dataene. 12 poster brukte likevel minst 10 mill. kr mer enn bevilget i minst to av årene, til sammen 2,1 mrd. kr. 9 av dem er ytelser i folketrygden som mangler stikkordet «overslagsbevilgning». Størst er legemidler (kap. 2751 post 70), med 374 mill. kr over bevilgningen.",
+ "ingress": "Etter bevilgningsreglementet kan staten ikke bruke mer enn Stortinget har bevilget, med mindre Stortinget har gitt en fullmakt. Vi har sammenlignet regnskapet med samlet bevilgning for hver utgiftspost i 2021–2025, og trukket fra overskridelser som kan forklares med fullmakter som står i dataene. 14 poster brukte likevel minst 10 mill. kr mer enn bevilget i minst to av årene, til sammen 2,4 mrd. kr. 9 av dem er ytelser i folketrygden som mangler stikkordet «overslagsbevilgning». Størst er legemidler (kap. 2751 post 70), med 374 mill. kr over bevilgningen.",
  "hvorfor_viktig": "Stortinget bestemmer hvor mye hver post kan bruke. Når en post går over år etter år, uten at bevilgningen justeres eller posten får stikkordet «overslagsbevilgning», har Stortinget i praksis mindre kontroll med pengene. Riksrevisjonen fant uhjemlede merutgifter for over 960 mill. kr i 2024.",
- "metode": "Regnskap og samlet bevilgning (vedtak gjennom året pluss overført fra året før) per utgiftspost fra DFØ sine desemberrapporter. Fra overskridelsen trekker vi det som kan dekkes av fullmakter vi ser i dataene: ubrukte midler på poster som etter stikkordet kan nyttes under posten, merinntekter på inntektskapitlet som hører til (kapittel pluss 3000) for driftspostene 01–29, og inntil 5 % av bevilgningen på investeringspostene 30–49. Overslagsbevilgninger, kap. 2400–2499 (statsbanker og forvaltningsbedrifter), Statens pensjonsfond utland, SDØE og postene 89–99 er ikke med. En post kommer på listen når den brukte minst 10 mill. kr mer enn bevilget i minst 2 av de fem årene. Kontroll: for 2024 gir metoden 1,0 mrd. kr til sammen, mot Riksrevisjonens «over 960 millioner kroner» uhjemlede merutgifter.",
+ "metode": "Regnskap og samlet bevilgning (vedtak gjennom året pluss overført fra året før) per utgiftspost fra DFØ sine desemberrapporter. Fra overskridelsen trekker vi det som kan dekkes av fullmakter vi ser i dataene: ubrukte midler på poster som etter stikkordet kan nyttes under posten, merinntekter på inntektspostene Stortinget har gitt merinntektsfullmakt mot i budsjettvedtaket (fra budsjettinnstillingene på stortinget.no), og inntil 5 % av bevilgningen på investeringspostene 30–49. Overslagsbevilgninger, kap. 2400–2499 (statsbanker og forvaltningsbedrifter), Statens pensjonsfond utland, SDØE og postene 89–99 er ikke med. En post kommer på listen når den brukte minst 10 mill. kr mer enn bevilget i minst 2 av de fem årene. Kontroll: for 2024 gir metoden 1 050 mill. kr til sammen, mot Riksrevisjonens «over 960 millioner kroner» uhjemlede merutgifter.",
  "tabell": [
   {
    "Post": "2751.70 Legemidler mv.: Legemidler",
@@ -52,6 +52,21 @@
    "Til sammen": "118 mill. kr"
   },
   {
+   "Post": "451.01 Direktoratet for samfunnssikkerhet og beredskap: Driftsutgifter",
+   "År over bevilgningen": "2021, 2022",
+   "Til sammen": "106 mill. kr"
+  },
+  {
+   "Post": "1791.01 Redningshelikoptertjenesten: Driftsutgifter",
+   "År over bevilgningen": "2021, 2022, 2023, 2024",
+   "Til sammen": "90 mill. kr"
+  },
+  {
+   "Post": "855.22 Statlig forvaltning av barnevernet: Kjøp av private barnevernstjenester, kan nyttes under post 1",
+   "År over bevilgningen": "2023, 2024",
+   "Til sammen": "89 mill. kr"
+  },
+  {
    "Post": "2756.72 Andre helsetjenester: Helsetjenester til utenlandsboende mv.",
    "År over bevilgningen": "2023, 2025",
    "Til sammen": "81 mill. kr"
@@ -60,11 +75,6 @@
    "Post": "1428.50 Enova SF: Overføring til Klima- og energifondet",
    "År over bevilgningen": "2021, 2024",
    "Til sammen": "65 mill. kr"
-  },
-  {
-   "Post": "1791.01 Redningshelikoptertjenesten: Driftsutgifter",
-   "År over bevilgningen": "2023, 2024",
-   "Til sammen": "43 mill. kr"
   },
   {
    "Post": "2661.76 Grunn- og hjelpestønad, hjelpemidler mv.: Bedring av funksjonsevnen, hjelpemidler som tjenester",
@@ -144,13 +154,17 @@
    "lisens": "NLOD"
   },
   {
+   "tittel": "Stortinget: budsjettinnstillingene 2021–2025 (Innst. 5–16 S), merinntektsfullmakter",
+   "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/"
+  },
+  {
    "tittel": "Riksrevisjonen: Revisjon av statsregnskapet for 2024 (Dokument 1 (2025–2026)), kapittel 6.2",
    "url": "https://www.riksrevisjonen.no/globalassets/rapporter/no-2025-2026/revisjon-av-statsregnskapet-for-2024.pdf"
   }
  ],
  "forbehold": [
   "Noen fullmakter står i budsjettvedtakene (romertallsvedtak) og ikke i postnavnet. En post på listen kan derfor ha hatt hjemmel vi ikke ser. Departementets forklaring i statsregnskapet avgjør.",
-  "Merinntekter er koblet på kapittelnummer pluss 3000. Noen fullmakter gjelder andre inntektskapitler.",
+  "Merinntektsfullmaktene er lest fra budsjettinnstillingene. Fullmakter gitt senere i året (revidert budsjett, nysaldering) er ikke med.",
   "Folketrygdpostene uten stikkordet «overslagsbevilgning» er regelstyrte, så overskridelsen skyldes ofte flere mottakere enn ventet."
  ],
  "legitime_forklaringer": [
@@ -175,9 +189,11 @@
    "2661-74",
    "466-1",
    "2711-76",
+   "451-1",
+   "1791-1",
+   "855-22",
    "2756-72",
    "1428-50",
-   "1791-1",
    "2661-76"
   ]
  },
