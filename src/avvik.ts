@@ -43,7 +43,7 @@ const mrd = (x: number) => nf(x, 1);
 const stor = (t: string) => t[0].toUpperCase() + t.slice(1);
 /** «SYKEHUSINNKJØP HF» → «Sykehusinnkjøp HF». Navn med små bokstaver beholdes. */
 const navnFra = (t: string) => (t === t.toUpperCase() ? t.toLowerCase().replace(/(^|[\s\-(/])(\p{L})/gu, (_, a, b) => a + b.toUpperCase())
-  .replace(/\b(As|Asa|Sf|Hf|Rhf|Iks|Ks|Da|Nav|Ntnu|Uit|Nve|Fhi)\b/g, (x) => x.toUpperCase()) : t);
+  .replace(/\b(As|Asa|Sa|Ba|Ans|Nuf|Kf|Sf|Hf|Rhf|Iks|Ks|Da|Nav|Ntnu|Uit|Nve|Fhi)\b/g, (x) => x.toUpperCase()) : t).replace(/(?<=\S) (Kommune|Fylkeskommune)\b/g, (_, k) => ` ${k.toLowerCase()}`);
 /** Kroner med enhet: «12,7 mrd kr», «820 mill kr». */
 const kroner = (x: number) => { const t = fmtKr(x); return /kr$/.test(t) ? t : `${t} kr`; };
 
@@ -74,11 +74,11 @@ const UNDER_ID: Record<string, string> = { 'margin-offentlig': 'hoy-margin', 'un
 const UNDER_CHIP: Record<string, string> = { 'margin-offentlig': 'Høy margin', 'underskudd-offentlig': 'Underskudd flere år', 'lonn-hoy': 'Høy lønn per ansatt', status: 'Konkurs eller avvikling', konkurranse: 'Lite konkurranse' };
 
 // Rekkefølgen er den samme i hovedfunnene og i listen: det tyngste først (Riksrevisjonen), det mest tekniske sist
-const REKKEFOLGE = ['revisjon', 'prosjekter', 'konsulenter', 'konkurranse', 'leverandorer', 'budsjett', 'ubrukt', 'mottakere', 'lederlonn'];
+const REKKEFOLGE = ['revisjon', 'prosjekter', 'konsulenter', 'lonnsvekst', 'konkurranse', 'leverandorer', 'budsjett', 'ubrukt', 'mottakere', 'lederlonn'];
 
 async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
   const { G, byId } = c;
-  const [idx, overJ, overC, ettJ, ettC, konsJ, konsC, rrJ, rrC, enJ, enC, ubJ, ubC, I] = await Promise.all([
+  const [idx, overJ, overC, ettJ, ettC, konsJ, konsC, rrJ, rrC, enJ, enC, ubJ, ubC, svJ, svC, I] = await Promise.all([
     hentJson('data/innsikt/index.json'),
     hentJson('data/innsikt/overslag-samme-retning.json'), hentTekst('data/innsikt/overslag-samme-retning.csv'),
     hentJson('data/innsikt/ett-tilbud.json'), hentTekst('data/innsikt/ett-tilbud.csv'),
@@ -86,6 +86,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
     hentJson('data/innsikt/riksrevisjonen-forbehold.json'), hentTekst('data/innsikt/riksrevisjonen-forbehold.csv'),
     hentJson('data/innsikt/eneste-tilbyder.json'), hentTekst('data/innsikt/eneste-tilbyder.csv'),
     hentJson('data/innsikt/brukt-mindre-enn-vedtatt.json'), hentTekst('data/innsikt/brukt-mindre-enn-vedtatt.csv'),
+    hentJson('data/innsikt/staten-vokser.json'), hentTekst('data/innsikt/staten-vokser.csv'),
     mott.lastIndeks().catch(() => null),
   ]);
 
@@ -189,6 +190,30 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
       forbehold: ['Rammene er ofte oppgitt i ulike prisnivåer, og byggekostnadene har i noen år steget mer enn KPI.', 'En ramme kan økes fordi prosjektet er utvidet eller endret, ikke bare fordi det ble dyrere.'],
       forklaringer: ['Prosjektet er utvidet eller endret etter vedtak i Stortinget.', 'Markedet for bygg og anlegg ble dyrere enn antatt.'],
       kilder: [...new Map(gr.flatMap((g) => [g.firstK, g.lastK]).filter(Boolean).map((k) => [k!.url, k!])).values(), KPI_KILDE],
+    });
+  }
+
+  // 2b. Statlige virksomheter der lønnskostnadene har vokst mye mer enn lønnsveksten (flere årsverk, høyere stillinger, overtid)
+  {
+    const MIN = 2e8, VEKST = 20;
+    const aar = Object.keys(csv(svC)[0] ?? {}).map((k) => /^lonn_(\d{4})_kr$/.exec(k)?.[1]).filter(Boolean) as string[];
+    const [a0, a1] = [aar[0], aar.at(-1)!];
+    const rows = csv(svC).filter((r) => tall(r.volumvekst_pst) >= VEKST && tall(r[`lonn_${a0}_kr`]) >= MIN);
+    typer.push({
+      id: 'lonnsvekst', chip: 'Lønnskostnader', tittel: 'Statlige virksomheter der lønnskostnadene har vokst mest',
+      klart: 'Lønnskostnadene har økt mye mer enn den vanlige lønnsveksten i Norge. Det betyr flere ansatte, høyere stillinger eller mer overtid. Veksten kan være vedtatt av Stortinget, for eksempel i forsvaret, men den viser hvor staten vokser.',
+      regel: `Lønnskostnadene økte minst ${VEKST} % mer enn lønnsveksten fra ${a0} til ${a1}, og var minst ${fmtKr(MIN)} kr i ${a0}.`,
+      rang: `Økning ut over lønnsveksten, ${a0}–${a1}`,
+      rader: rows.map((r) => {
+        const navn = r.virksomhet.replace(/\s*\(ført under.*\)$/, '');
+        const lenke = orgLenke(r.orgnr) || ((id) => (id ? `#n-${id}` : ''))(nodeForNavn(navn));
+        return {
+          navn, lenke,
+          tekst: `Lønnskostnadene økte fra ${kroner(tall(r[`lonn_${a0}_kr`]))} i ${a0} til ${kroner(tall(r[`lonn_${a1}_kr`]))} i ${a1}. Det er ${nf(tall(r.volumvekst_pst), 0)} % mer enn lønnsveksten skulle tilsi.`,
+          tall: `+${kroner(tall(r.volumokning_2025_kr))}`, under: `ut over lønnsveksten, ${a0}–${a1}`, sort: tall(r.volumokning_2025_kr), kilde: siste(svJ.kilder, /Rådata/),
+        };
+      }).sort((a, b) => b.sort - a.sort),
+      metode: svJ.metode, forbehold: svJ.forbehold, forklaringer: svJ.legitime_forklaringer, kilder: svJ.kilder ?? [], data: csvLenke(svJ),
     });
   }
 
