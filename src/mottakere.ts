@@ -134,7 +134,7 @@ const VISNINGER: { id: string; navn: string; tekst: string; filter: (r: Rad) => 
   { id: 'margin', navn: 'Høyest margin med offentlige penger', tekst: 'Driftsmargin blant mottakere der minst 30 % av inntektene er offentlige penger (tilskudd og bevilgninger, eller kontrakter per år). Minst 10 millioner kroner i driftsinntekter.',
     filter: (r) => r.margin != null && (r.inntekter ?? 0) >= 1e7 && Math.max(r.offAndel && r.offAndel <= 1.5 ? r.offAndel : 0, r.kontraktAndel && r.kontraktAndel <= 1.5 ? r.kontraktAndel : 0) >= 0.3, sort: (r) => r.margin!, kol: ['Off. andel', (r) => p1(Math.max(r.offAndel && r.offAndel <= 1.5 ? r.offAndel : 0, r.kontraktAndel && r.kontraktAndel <= 1.5 ? r.kontraktAndel : 0))] },
   { id: 'lonn', navn: 'Høyest lønnskostnad per ansatt', tekst: 'Lønnskostnad (med pensjon og arbeidsgiveravgift) per ansatt i Enhetsregisteret, blant mottakere med minst 20 ansatte og minst 1 million kroner i offentlige penger.',
-    filter: (r) => r.lonnPerAnsatt != null && (r.ansatte ?? 0) >= 20 && r.aarSum + r.kontrakt >= 1e6, sort: (r) => r.lonnPerAnsatt!, kol: ['I næringen', (r) => (r.lonnPct != null ? `høyere enn ${r.lonnPct} % av like aktører` : '–')] },
+    filter: (r) => r.lonnPerAnsatt != null && (r.ansatte ?? 0) >= 20 && r.aarSum + r.kontrakt >= 1e6, sort: (r) => r.lonnPerAnsatt!, kol: ['I næringen', (r) => (r.lonnPct != null ? `høyere enn ${r.lonnPct}\u00a0% av like aktører` : '–')] },
   { id: 'leder', navn: 'Høyest lederlønn mot ansatte', tekst: 'Topplederens samlede godtgjørelse delt på lønnskostnad per ansatt i samme virksomhet. Bare virksomheter med offentlig oppgitt lederlønn.',
     filter: (r) => r.lederMotSnitt != null, sort: (r) => r.lederMotSnitt!, kol: ['Toppleder', (r) => (r.leder ? fmtKr(r.leder) : '–')] },
 ];
@@ -169,7 +169,7 @@ export async function setupOversikt(root: HTMLElement) {
     tab.innerHTML = `<thead><tr><th>Mottaker</th><th class="num">Tilskudd og bevilgninger</th><th class="num mhide">Driftsinntekter</th><th class="num">Driftsmargin</th><th class="num mhide">Lønn per ansatt</th><th class="num">${V.kol[0]}</th></tr></thead><tbody>${
       l.slice(0, antall).map((r) => `<tr><td><a href="#o-${r.orgnr}">${esc(r.navn)}</a><div class="sure">${esc(M.naering[r.nace?.slice(0, 2) ?? ''] ?? '')}${r.kommune ? `, ${esc(r.kommune)}` : ''}${r.status ? `, <span class="warn">${esc(r.status)}</span>` : ''}</div>${r.avvik ? `<div class="sure warn">${esc(rTxt(r))}</div>` : ''}</td>
         <td class="num">${r.aarSum ? `${fmtKr(r.aarSum)}<div class="sure">${r.aarAar}</div>` : '–'}</td><td class="num mhide">${r.inntekter != null ? `${fmtKr(r.inntekter)}<div class="sure">${r.regnAar}</div>` : '–'}</td>
-        <td class="num">${r.margin != null ? `${p1(r.margin)}${r.marginPct != null ? `<div class="sure">høyere enn ${r.marginPct} % av like aktører</div>` : ''}` : '–'}</td>
+        <td class="num">${r.margin != null ? `${p1(r.margin)}${r.marginPct != null ? `<div class="sure">høyere enn ${r.marginPct}&nbsp;% av like aktører</div>` : ''}` : '–'}</td>
         <td class="num mhide">${r.lonnPerAnsatt != null ? fmtKr(r.lonnPerAnsatt) : '–'}</td><td class="num">${V.id === 'leder' && r.lederMotSnitt ? ganger(r.lederMotSnitt) + `<div class="sure">${r.leder ? fmtKr(r.leder) : ''}</div>` : V.kol[1](r)}</td></tr>`).join('')
     }</tbody>`;
     if (!l.length) tab.innerHTML = '<tbody><tr><td>Ingen mottakere passer filteret.</td></tr></tbody>';
