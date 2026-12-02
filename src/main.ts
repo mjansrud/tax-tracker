@@ -499,13 +499,23 @@ function yours(n: RNode) {
   return `<div class="yours">Av din skatt: <b>${kr((value(n) / G.meta.forbruk) * tax)}</b> i året</div>`;
 }
 
+/** Når signalet ikke har en egen forklaring, vises en generell for typen, merket som generell. */
+const GENERELL: Record<string, string> = {
+  revisjon: 'Riksrevisjonens merknader gjelder ofte rutiner, kontroll og dokumentasjon. En merknad betyr ikke i seg selv at penger er tapt.',
+  overskridelse: 'Kostnader kan øke fordi prosjektet er utvidet eller endret, fordi bygg og anlegg har blitt dyrere enn vanlig prisstigning, eller fordi anslaget var for lavt fra start.',
+  forsinkelse: 'Store prosjekter kan bli forsinket av endret omfang, krevende grunnforhold, leverandørproblemer eller bevisste valg om å utsette for å holde kostnadene nede.',
+  konkurranse: 'Spesialiserte leveranser har få aktuelle leverandører, og få tilbud kan likevel gi riktig pris.',
+  konsulenter: 'Innleid kompetanse kan være billigere enn å ansette for kortvarige behov, for eksempel i store IT- og byggeprosjekter.',
+  kontrakt: 'Kontrakter endres ofte fordi behovet endrer seg underveis.',
+  annet: 'Tallet sier ikke alene om pengene er brukt godt eller dårlig.',
+};
 function sigCard(s: Signal, withGo = false) {
   const tall = s.tall?.length ? `<dl>${s.tall.map((t) => `<div><dt>${esc(t.etikett)}</dt><dd>${esc(t.verdi)}</dd></div>`).join('')}</dl>` : '';
   const src = s.kilder.map((k) => `<a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a>`).join(' · ');
   return `<article class="sig ${s.styrke === 'ukjent' ? 'ukjent' : s.styrke === 'lav' ? 'lav' : ''}">
     <span class="tag">${esc(SIGTYPE[s.type] ?? s.type)}</span>${s.styrke === 'ukjent' ? '<span class="tag calc">Hull i dataene</span>' : ''}
     <h4>${esc(s.tittel)}</h4><p>${esc(s.sammendrag)}</p>${tall}
-    ${s.mulige_forklaringer ? `<p class="why"><b>Kan ha en god grunn:</b> ${esc(s.mulige_forklaringer)}</p>` : ''}
+    ${s.mulige_forklaringer ? `<p class="why"><b>Kan ha en god grunn:</b> ${esc(s.mulige_forklaringer)}</p>` : GENERELL[s.type] ? `<p class="why"><b>Kan ha en god grunn</b> (generelt for denne typen signal, ikke undersøkt for akkurat dette)<b>:</b> ${esc(GENERELL[s.type])}</p>` : ''}
     ${src ? `<p class="s">Kilde: ${src}${s.sikkerhet ? ` · Sikkerhet: ${esc(s.sikkerhet)}` : ''}</p>` : ''}
     ${withGo ? `<button class="go" data-go="${esc(s.noder[0])}">Vis i flyten ›</button>` : ''}</article>`;
 }
@@ -1713,6 +1723,10 @@ async function main() {
   const li = (k: { url: string; tittel: string }) => `<li><a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a></li>`;
   $('sources').innerHTML = other.map(li).join('') + (ted.length ? `<li><details><summary>${ted.length} kunngjøringer fra TED (EUs database for offentlige anskaffelser)</summary><ul>${ted.map(li).join('')}</ul></details></li>` : '');
   $('meta').textContent = `${G.meta.budsjett}. Data bygget ${new Date(G.meta.generert).toLocaleDateString('nb-NO')}. ${Object.keys(G.noder).length} noder og ${G.signaler.length} signaler.`;
+  // Fast versjon å vise til: commit-en dataene ble bygget fra, med lenke til nøyaktig den koden og de dataene
+  if (G.meta.commit) { const v = $('versjon'); v.hidden = false;
+    v.innerHTML = `<b>Vis til en fast versjon:</b> tallene du ser, er bygget ${new Date(G.meta.generert).toLocaleDateString('nb-NO', { day: 'numeric', month: 'long', year: 'numeric' })} fra versjon <a href="https://github.com/mjansrud/tax-tracker/tree/${esc(G.meta.commit)}" rel="noopener"><code>${esc(G.meta.commit.slice(0, 7))}</code></a> av koden og dataene. Oppgi den når du siterer, så kan andre bygge nøyaktig de samme tallene.`;
+    $('meta').textContent += ` Versjon ${G.meta.commit.slice(0, 7)}.`; }
   const detaljer = det.then((d) => {
     Object.assign(G, d);
     buildOrgs();

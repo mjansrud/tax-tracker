@@ -1,6 +1,7 @@
 // Bygger public/data/graph.json fra data/seed, data/prosjekter og eventuelle hentede data i data/raw.
 // Stopper med feil hvis en kontrollsum ikke stemmer: heller ingen oppdatering enn feil tall.
 import { writeFileSync, mkdirSync, existsSync } from 'node:fs';
+import { execSync } from 'node:child_process';
 import { join } from 'node:path';
 import { ROOT, readCsv, readJson, listJson, slug, num } from './lib.ts';
 import type { Graph, GNode, Flyt, Relasjon, Signal, Kilde, SignalType } from '../src/types.ts';
@@ -890,8 +891,11 @@ if (feil.length) {
   process.exit(1);
 }
 
+// Versjonen som bygges, så et sitat kan vise til nøyaktig de samme tallene (GitHub Actions setter GITHUB_SHA)
+const COMMIT = (() => { if (process.env.GITHUB_SHA) return process.env.GITHUB_SHA; try { return execSync('git rev-parse HEAD', { cwd: ROOT }).toString().trim(); } catch { return undefined; } })();
+
 const graph: Graph = {
-  meta: { aar: AAR, generert: new Date().toISOString(), budsjett: 'Saldert budsjett 2026', total: ut, forbruk, versjon: '0.2' },
+  meta: { aar: AAR, generert: new Date().toISOString(), budsjett: 'Saldert budsjett 2026', total: ut, forbruk, versjon: '0.2', commit: COMMIT },
   kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, direktorer, kostra, virksomheter, stotte, ytelser, kjopere, leverandorer, leverandorerKommunal, landbruk, uh, tilskudd, ytelseDimensjoner, veikostnad, fylker: fylkeTall, dekning, ufulgt: ufulgt.sort((a, b) => b.belop - a.belop).slice(0, 20), kontroll: { antall: kontroller, bygget: new Date().toISOString().slice(0, 10) },
 };
 mkdirSync(join(ROOT, 'public/data'), { recursive: true });
