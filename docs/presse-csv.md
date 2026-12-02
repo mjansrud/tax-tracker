@@ -44,6 +44,7 @@ Filen heter `avvik-<type>-<dato>.csv`. Fra «Alle» får du alle listene i én f
 | `universiteter` | Universiteter | Hvor langt driftskostnaden ligger fra det studiepoeng og publiseringspoeng tilsier, som andel (0,37 = 37 % over) |
 | `skoler` | Skoler | Hvor mye mer (+) eller mindre (−) kommunen bruker på grunnskolen per innbygger 6–15 år enn midten av like kommuner, som andel |
 | `sykehjem` | Sykehjem | Hvor mye mer (+) eller mindre (−) en kommunal sykehjemsplass koster enn midten av like kommuner, som andel |
+| `barnehage` | Barnehage | Hvor mye mer (+) eller mindre (−) en plass i kommunal barnehage koster enn midten av like kommuner, som andel |
 | `mottakere` | Mottakere | Offentlige penger til mottakeren (tilskudd, bevilgninger og kontrakter), kr. 0 betyr at beløpet ikke er oppgitt i kildene, ikke at mottakeren fikk 0 kr |
 | `lederlonn` | Lederlønn | Topplederens godtgjørelse delt på lønnskostnaden per ansatt |
 | `flere` | På flere lister | (tom) Antall lister står i `tall` |
@@ -95,6 +96,12 @@ for begge årene. `avvik` er «høyere», «lavere» eller tom. Modellen står i
 årene med midten av like kommuner, og legetimer og fysioterapitimer per beboer per uke, andel langtidsbeboere vurdert av lege
 og andel enerom med bad, hver med midten av like kommuner ved siden av. `avvik` er tom eller sier hvilken retning
 («dyrere og svakere», «dyrere uten mer helsehjelp» og så videre). Reglene står i JSON-filene (`regel`).
+
+## Barnehagene (`data/innsikt/barnehage.csv`)
+
+Én rad per kommune med kostnad per barn i kommunal barnehage for de to siste årene, midten av like kommuner og forskjellen i
+prosent, barn per årsverk i grunnbemanningen og andel barnehagelærere, hver med midten av like kommuner ved siden av. `avvik` er
+tom, «dyrere uten flere voksne» eller «billigere med færre voksne». Regelen står i `data/innsikt/barnehage.json` (`regel`).
 
 ## Funnene (`data/innsikt/<id>.csv`)
 

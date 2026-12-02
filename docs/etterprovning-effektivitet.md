@@ -289,3 +289,50 @@ grensen på 10 %, så den er ikke på listen. Testene (`scripts/avvik.test.ts`) 
 samme kostnad som grunnlaget og at avviksmerket følger regelen.
 
 Ingen feil funnet.
+
+## Brukertest for en leser uten forkunnskap, og barnehage
+
+Vi gikk gjennom /effektivitet på mobil og desktop som en politiker som ikke kjenner fagordene. Dette stoppet lesingen:
+
+- **Oversikten hadde 20 lister etter hverandre uten sammenheng.** Den er nå delt i fire grupper med én setning om hva gruppen
+  handler om: budsjett og regnskap, innkjøp og drift i staten, sammenlignet med like, og mottakere av offentlige penger.
+  «Din kommune» er et eget kort i gruppen med like kommuner.
+- **Kortene forklarte ikke hva listen var.** Første setning i forklaringen var ofte en bakgrunnssetning («De tolv
+  politidistriktene har samme oppdrag»). Hvert kort har nå én setning i klart språk som sier hva du ser.
+- **Tallene sto alene.** «Helse Møre og Romsdal +110 %» sa ikke hva som var 110 % høyere. Hver rad i oversikten viser nå hva
+  tallet betyr («flere som venter for lenge enn de andre»).
+- **Fagord i hovedfunnene:** «over EØS-terskelen» er byttet med «store kontrakter», «regelstyrte ordninger» med «trygde- og
+  stønadsordninger» og «i faste kroner» med «justert for prisstigning». Sykehuslisten sier «per gjennomsnittlige behandling
+  (DRG-poeng)», «pasienter med fysisk sykdom (somatikk)» og «fikk behandling senere enn fristen».
+- **Ingen hovedfunn handlet om kommunene.** Funnet om skolene er lagt til som det sjette.
+
+**Barnehage** (`/effektivitet/barnehage`) sammenligner korrigerte brutto driftsutgifter per barn i kommunal barnehage (SSB tabell
+12379) med midten av like kommuner, og ser det opp mot barn per årsverk i grunnbemanningen i kommunale barnehager (Udirs
+barnehagestatistikk, BASIL-rapport 1). Lønn er det meste av kostnaden, og i 15 av de 19 kommunene som er minst 20 % dyrere begge
+årene, har barna også flere voksne rundt seg. Listen viser de fire der det ikke er slik, og to som er mye billigere med færre
+voksne. Andelen barnehagelærere (BASIL-rapport 16) står ved siden av. Oslo står på fylkesnivå i Udirs tall (bydelene er på
+kommunenivå), så Oslo hentes derfra.
+
+**Barnevern** er ikke med. SSB publiserer kostnad per barn per kommune, men saksbehandlingstid og fristbrudd bare per fylke. Uten
+et mål på hva barna får, blir en sammenligning bare et bilde av hvor mange barn som trenger hjelp. Barnevernsutgiftene per
+kommune står allerede i kommunesammenligningen.
+
+### Stikkprøve: ti rader fra barnehagelisten
+
+Seks tilfeldige kommuner uten avvik og fire av de seks med avvik (frø 202612021). Kostnaden er hentet på nytt fra SSB som CSV, og
+bemanningen på nytt fra Udir for bare 2025.
+
+| Kommune | Avvik | I CSV-en | Hentet på nytt | Stemmer |
+|---|---|---|---|---|
+| Levanger | – | 311 872 kr, 5,7 barn per årsverk | 311 872 kr, 5,7 | Ja |
+| Jevnaker | – | 307 836 kr, 5,5 | 307 836 kr, 5,5 | Ja |
+| Tønsberg | – | 293 437 kr, 5,7 | 293 437 kr, 5,7 | Ja |
+| Grong | – | 314 307 kr, 5,1 | 314 307 kr, 5,1 | Ja |
+| Verdal | – | 279 614 kr, 5,9 | 279 614 kr, 5,9 | Ja |
+| Ringebu | – | 298 131 kr, 5,7 | 298 131 kr, 5,7 | Ja |
+| Haugesund | dyrere uten flere voksne | 402 073 kr, 5,9 | 402 073 kr, 5,9 | Ja |
+| Karmøy | dyrere uten flere voksne | 366 928 kr, 5,9 | 366 928 kr, 5,9 | Ja |
+| Flakstad | billigere med færre voksne | 260 613 kr, 5,6 | 260 613 kr, 5,6 | Ja |
+| Flå | billigere med færre voksne | 224 589 kr, 5,4 | 224 589 kr, 5,4 | Ja |
+
+Ingen feil funnet.

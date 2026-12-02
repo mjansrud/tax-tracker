@@ -1,0 +1,108 @@
+{
+ "id": "barnehage",
+ "tema": "Kommuner",
+ "tittel": "I 15 av 19 kommuner der en plass i kommunal barnehage koster minst 20 % mer enn i like kommuner, har barna flere voksne rundt seg. I 4 har de ikke det",
+ "tall": {
+  "verdi": 6,
+  "enhet": "kommuner",
+  "tekst": "6 kommuner skiller seg ut på kostnad og bemanning i barnehagen"
+ },
+ "ingress": "En plass i kommunal barnehage kostet 308 000 kr i midten av kommunene i 2025. Vi har sammenlignet hver kommune med like kommuner i samme KOSTRA-gruppe, og sett kostnaden opp mot hvor mange barn det er per voksen. 19 kommuner betalte minst 20 % mer per barn både i 2024 og 2025. I 15 av dem hadde barna flere voksne rundt seg enn i like kommuner, så pengene ser ut til å gå til bemanning. Haugesund betalte 32 % mer enn like kommuner uten flere voksne per barn.",
+ "hvorfor_viktig": "Barnehagen er en av de største utgiftene i kommunene. Lønn er det meste av kostnaden, så en dyr barnehage uten flere voksne per barn er et naturlig sted å spørre hva pengene går til.",
+ "metode": "Korrigerte brutto driftsutgifter til barnehager (funksjon 201, 211 og 221) per barn i kommunal barnehage fra KOSTRA (SSB tabell 12379), 2024 og 2025. Hver kommune sammenlignes med midten (medianen) av de andre kommunene i samme KOSTRA-gruppe (Oslo med gruppe 12). Bemanning er barn per årsverk i grunnbemanningen i kommunale barnehager per 15. desember 2025, fra Udirs barnehagestatistikk. Barn under tre år teller som to. Avvik: plassen koster minst 20 % mer enn i like kommuner begge årene, og det er like mange eller flere barn per årsverk enn i midten av like kommuner. Eller: minst 20 % billigere begge årene, og minst 15 % flere barn per årsverk.",
+ "tabell": [
+  {
+   "Kommune": "Haugesund",
+   "Kr per barn, 2025": "402 000 kr",
+   "Like kommuner": "306 000 kr",
+   "Forskjell": "32 %",
+   "Barn per årsverk (like)": "5,9 (5,7)"
+  },
+  {
+   "Kommune": "Iveland",
+   "Kr per barn, 2025": "409 000 kr",
+   "Like kommuner": "317 000 kr",
+   "Forskjell": "29 %",
+   "Barn per årsverk (like)": "5,4 (4,9)"
+  },
+  {
+   "Kommune": "Sykkylven",
+   "Kr per barn, 2025": "366 000 kr",
+   "Like kommuner": "293 000 kr",
+   "Forskjell": "25 %",
+   "Barn per årsverk (like)": "5,7 (5,7)"
+  },
+  {
+   "Kommune": "Karmøy",
+   "Kr per barn, 2025": "367 000 kr",
+   "Like kommuner": "306 000 kr",
+   "Forskjell": "20 %",
+   "Barn per årsverk (like)": "5,9 (5,7)"
+  }
+ ],
+ "tabell_tittel": "Dyrere per barn, uten flere voksne",
+ "tabell_under": [
+  {
+   "Kommune": "Flakstad",
+   "Kr per barn, 2025": "261 000 kr",
+   "Like kommuner": "328 000 kr",
+   "Forskjell": "−20 %",
+   "Barn per årsverk (like)": "5,6 (4,5)"
+  },
+  {
+   "Kommune": "Flå",
+   "Kr per barn, 2025": "225 000 kr",
+   "Like kommuner": "328 000 kr",
+   "Forskjell": "−31 %",
+   "Barn per årsverk (like)": "5,4 (4,5)"
+  }
+ ],
+ "tabell_under_tittel": "Billigere per barn, med færre voksne",
+ "kilder": [
+  {
+   "tittel": "SSB tabell 12379: Utgifter til barnehager, nøkkeltall (KOSTRA)",
+   "url": "https://www.ssb.no/statbank/table/12379",
+   "hentet": "2026-06-15",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "Udir: Barnehagestatistikk (BASIL), barn per årsverk i grunnbemanningen og årsverk etter utdanning, kommunale barnehager",
+   "url": "https://statistikkportalen.udir.no/bhg/",
+   "hentet": "2026-12-02",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "SSB KLASS 112: KOSTRA-kommunegruppering",
+   "url": "https://www.ssb.no/klass/klassifikasjoner/112",
+   "lisens": "NLOD"
+  }
+ ],
+ "forbehold": [
+  "Kostnaden gjelder bare kommunale barnehager. I mange kommuner går de fleste barna i private barnehager, som ikke er med her.",
+  "Små kommuner med få barn og én eller to barnehager får høy kostnad per barn av faste utgifter som styrer, lokaler og åpningstid.",
+  "Kostnaden omfatter også styrket tilbud til barn med særskilte behov og lokaler og skyss. Mange barn med ekstra hjelp gir høyere kostnad uten at grunnbemanningen blir bedre.",
+  "Bemanningen er målt én dag i året (15. desember), mens kostnaden gjelder hele året.",
+  "Andelen barnehagelærere står i CSV-en, men er ikke med i regelen. Pedagognormen setter et gulv, og de fleste kommuner ligger nær det."
+ ],
+ "legitime_forklaringer": [
+  "Mange barn med ekstra hjelp (styrket tilbud) gir høyere kostnad per barn.",
+  "Nye barnehagebygg gir høye husleie- og avskrivningskostnader i noen år.",
+  "Høy ansiennitet blant de ansatte gir høyere lønn uten flere voksne."
+ ],
+ "vinkler_for_presse": [
+  "Haugesund: hva gjør plassene dyre når barna ikke har flere voksne rundt seg?",
+  "Hvor mye av kostnaden går til lokaler, og hvor mye til styrket tilbud?",
+  "Hvordan holder kommunene med lav kostnad og god bemanning det nede?"
+ ],
+ "etterprov": "SSB tabell 12379: «Korrigerte brutto driftsutgifter til barnehager samlet (f201, f211, f221) per barn i kommunal barnehage». Bemanning: Udirs statistikkportal, barnehage, «Barn per årsverk i grunnbemanningen», eierform kommunal.",
+ "skript": "analyse/barnehage.py",
+ "aar": 2025,
+ "kostra_oppdatert": "2026-06-15",
+ "hentet": "2026-12-02",
+ "regel": {
+  "grense": 0.2,
+  "faerre_voksne": 0.15
+ },
+ "csv": "data/innsikt/barnehage.csv",
+ "grunnlag_hentet": "2026-12-01"
+}
