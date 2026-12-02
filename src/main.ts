@@ -1433,7 +1433,7 @@ function kommuneHtml(kode: string, panel = false) {
   }).join('');
   if (panel) return `<h3>Hva kommunen bruker per innbygger (${K.aar})</h3>
     <table class="ktab"><thead><tr><th>Tjeneste</th><th class="num">Kommunen</th><th class="num">Typisk</th></tr></thead><tbody>${rows}</tbody></table>
-    <p class="sub">Til sammen ${nok(sumK)} per innbygger, mot ${nok(sumM)} i en typisk kommune. Oransje betyr minst 50 % over typisk kommune. Små kommuner, spredt bosetting og alderssammensetning gir store forskjeller, så høye tall er et spørsmål, ikke en dom. <a href="#kommune">Sammenlign</a></p>${utviklingKort(kode)}`;
+    <p class="sub">Til sammen ${nok(sumK)} per innbygger, mot ${nok(sumM)} i en typisk kommune. Oransje betyr minst 50 % over typisk kommune. Små kommuner, spredt bosetting og alderssammensetning gir store forskjeller, så høye tall er et spørsmål, ikke en dom. <a href="#kommune">Sammenlign</a></p>${utviklingKort(kode)}${kommuneYtelser(k.navn, true)}`;
   return `<h3>${esc(k.navn)} <span class="sub">(kommunenr. ${kode})</span></h3>
     <p>Netto driftsutgifter per innbygger i ${K.aar}: <b>${nok(sumK)}</b>. Snittet for hele landet er ${nok(sumL)}, og den typiske kommunen bruker ${nok(sumM)}.</p>
     <div class="scroll"><table class="ktab"><thead><tr><th>Tjeneste, kr per innbygger</th><th class="num">${esc(k.navn)}</th><th class="num">Snitt i landet</th><th class="num">Typisk kommune</th><th class="kbar"><span class="vh">Stolpe</span></th></tr></thead><tbody>${rows}</tbody></table></div>
@@ -1453,7 +1453,7 @@ function utviklingKort(kode: string) {
 }
 
 /** Uføretrygd og AAP i kommunen mot landet, med og uten aldersjustering. Ytelsene betales av staten (folketrygden). */
-function kommuneYtelser(navn: string) {
+function kommuneYtelser(navn: string, kompakt = false) {
   const deler = (n: string) => n.split(' - ').map((x) => x.trim().toLowerCase());
   const finn = (d: YtelseDim | undefined) => d?.rader.find((r) => r.navn === navn) ?? d?.rader.find((r) => deler(r.navn).some((x) => deler(navn).includes(x)));
   const rader = (G.ytelseDimensjoner?.ytelser ?? []).map((y) => {
@@ -1464,8 +1464,8 @@ function kommuneYtelser(navn: string) {
   if (!rader.length) return '';
   const p1 = (x: number) => `${x.toLocaleString('nb-NO', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} %`;
   return `<h4>Uføretrygd og AAP i ${esc(navn)}</h4>
-    <div class="scroll"><table class="ktab kutv"><thead><tr><th>Ytelse</th><th class="num fm">Mottakere</th><th class="num">Andel</th><th class="num">Justert for alder</th><th class="num">Landet</th></tr></thead><tbody>${rader.map((x) => `<tr><td><a href="#n-${esc(x.y.node)}">${esc(x.y.navn === 'Arbeidsavklaringspenger' ? 'Arbeidsavklarings\u00adpenger (AAP)' : x.y.navn)}</a></td><td class="num fm">${x.r.antall.toLocaleString('nb-NO')}</td><td class="num"><b>${p1(x.r.prosent!)}</b></td><td class="num">${x.j?.prosent != null ? p1(x.j.prosent) : '–'}</td><td class="num">${p1(x.land)}</td></tr>`).join('')}</tbody></table></div>
-    <p class="sub">Andel av befolkningen 18–67 år som får ytelsen. Staten betaler begge over folketrygden, ikke kommunen. «Justert for alder» viser andelen kommunen ville hatt med samme alderssammensetning som landet, så en kommune med mange eldre ikke ser høy ut bare av den grunn. Forskjeller sier ikke noe om hvorfor: helse, utdanning og arbeidsmarked henger sammen. Kilder: ${rader.map((x) => `<a href="${esc(x.km.kilde.url)}" rel="noopener">${esc(x.km.kilde.tittel)}</a> (${esc(x.km.aar)})`).join(', ')}. Metoden står under «Kommune (aldersjustert)» på hver ytelse.</p>`;
+    <div class="scroll"><table class="ktab kutv"><thead><tr><th>Ytelse</th>${kompakt ? '' : '<th class="num fm">Mottakere</th>'}<th class="num">Andel</th><th class="num">Justert for alder</th><th class="num">Landet</th></tr></thead><tbody>${rader.map((x) => `<tr><td><a href="#n-${esc(x.y.node)}">${esc(x.y.navn === 'Arbeidsavklaringspenger' ? (kompakt ? 'AAP' : 'Arbeidsavklarings\u00adpenger (AAP)') : x.y.navn)}</a></td>${kompakt ? '' : `<td class="num fm">${x.r.antall.toLocaleString('nb-NO')}</td>`}<td class="num"><b>${p1(x.r.prosent!)}</b></td><td class="num">${x.j?.prosent != null ? p1(x.j.prosent) : '–'}</td><td class="num">${p1(x.land)}</td></tr>`).join('')}</tbody></table></div>
+    ${kompakt ? `<p class="sub">Andel av befolkningen 18–67 år. Staten betaler ytelsene over folketrygden. «Justert for alder» er andelen med samme alderssammensetning som landet. <a href="#kommune">Mer om tallene</a></p>` : `<p class="sub">Andel av befolkningen 18–67 år som får ytelsen. Staten betaler begge over folketrygden, ikke kommunen. «Justert for alder» viser andelen kommunen ville hatt med samme alderssammensetning som landet, så en kommune med mange eldre ikke ser høy ut bare av den grunn. Forskjeller sier ikke noe om hvorfor: helse, utdanning og arbeidsmarked henger sammen. Kilder: ${rader.map((x) => `<a href="${esc(x.km.kilde.url)}" rel="noopener">${esc(x.km.kilde.tittel)}</a> (${esc(x.km.aar)})`).join(', ')}. Metoden står under «Kommune (aldersjustert)» på hver ytelse.</p>`}`;
 }
 
 /** Netto driftsutgifter per innbygger de siste årene, kommunen mot landet (løpende kroner). */
