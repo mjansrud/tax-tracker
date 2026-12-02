@@ -51,3 +51,5 @@ GitHub Pages har ingen ruting på tjenersiden, så byggesteget kopierer `index.h
 ## Avvikslisten
 
 Hver type avvik i `src/avvik.ts` har en fast regel (lik for alle, satt før vi så resultatet), et rangeringsmål og kilder. Typene leser tallene fra analysene i `data/innsikt/` (CSV-ene), prosjektrammene i `graph.json` og mottakerregisteret (`data/mottakere/indeks.json`). Ny type: legg den til i `lagTyper()` og i `REKKEFOLGE`. Tonen er nøktern: et avvik er et spørsmål, ikke en dom, og ordet «sløsing» brukes ikke.
+
+«Alle» viser ett kort per type med de tre største. Hele listen for en type har søk, 50 rader om gangen og nedlasting som CSV. I «Alle» lastes alle listene ned i én fil, med typen i første kolonne. «På flere lister» (`flere`) er ingen egen regel: den legger listene der hver rad er en virksomhet oppå hverandre, koblet på lenken til pengestrømmen. Stikkprøvene for hver type står i `docs/etterprovning-effektivitet.md`, og `scripts/avvik.test.ts` sjekker at tallene i overskriftene stemmer med listene.
