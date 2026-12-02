@@ -409,12 +409,19 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
   // Navnene skrives litt ulikt i kildene («Høgskolen i Molde, vitenskapelig høgskole i logistikk», «… (NMBU)»), så første del av navnet holder
   const norm = (t: string) => t.toLowerCase().replace(/\(.*\)|,.*$/g, '').replace(/\bhf\b|\bi\b|[^a-zæøå]/g, '');
   const nodeMed = (pref: string, navn: string) => [...byId.values()].find((g) => g.id.startsWith(pref) && norm(g.navn) === norm(navn))?.id ?? nodeForNavn(navn);
-  const fortegn = (x: number) => `${x >= 0 ? '+' : '−'}${nf(Math.abs(x) * 100, 0)}\u00a0%`;
+  const fortegn = (x: number) => `${Math.round(x * 100) === 0 ? '' : x > 0 ? '+' : '−'}${nf(Math.abs(x) * 100, 0)}\u00a0%`;
   const hele = (x: number) => `${nf(Math.round(x / 1000) * 1000, 0)} kr`;
   if (hfJ && hfC) {
     const { kostnad: ak, ventetid: av, fristbrudd: af } = hfJ.aar as { kostnad: number; ventetid: number; fristbrudd: number };
     const G_ = hfJ.regel as Record<string, number>;
-    const rows = csv(hfC).filter((r) => r.avvik_kostnad || r.avvik_ventetid || r.avvik_fristbrudd);
+    const alle = csv(hfC).filter((r) => r.med_i_sammenligningen === 'True');
+    const rows = alle.filter((r) => r.avvik_kostnad || r.avvik_ventetid || r.avvik_fristbrudd);
+    // Kostnaden avhenger mye av bosettingen. Derfor vises også forskjellen mot de andre foretakene i samme helseregion.
+    const median = (x: number[]) => { const s = [...x].sort((a, b) => a - b), m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
+    const iRegionen = (r: Record<string, string>) => {
+      const andre = alle.filter((x) => x.region === r.region && x !== r).map((x) => tall(x[`kostnad_per_drg_poeng_${ak}_kr`]));
+      return andre.length >= 2 ? tall(r[`kostnad_per_drg_poeng_${ak}_kr`]) / median(andre) - 1 : null;
+    };
     const MAAL = { kostnad: ['dyrere per behandling', 'billigere per behandling'], ventetid: ['lengre ventetid', 'kortere ventetid'], fristbrudd: ['flere som venter for lenge', 'færre som venter for lenge'] } as const;
     typer.push({
       id: 'helseforetak', chip: 'Sykehus', tittel: 'Helseforetak som skiller seg ut fra de andre',
@@ -433,8 +440,8 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
         const id = nodeMed('hf-', r.helseforetak);
         return {
           navn, lenke: id ? `#n-${id}` : '',
-          tekst: `${navn} brukte ${nf(k, 0)} kr per gjennomsnittlige behandling (DRG-poeng) i ${ak}, mot ${nf(km, 0)} kr i midten av de andre foretakene (${fortegn(rel.kostnad)}). Pasienter med fysisk sykdom (somatikk) ventet i snitt ${nf(v, 0)} dager i ${av}, mot ${nf(vm, 0)} dager. ${nf(f, 1)} % fikk behandling senere enn fristen de hadde krav på i ${af}, mot ${nf(fm, 1)} %.`,
-          tall: fortegn(rel[vis]), under: `${MAAL[vis][rel[vis] > 0 ? 0 : 1]} enn de andre${ugunstig.length > 1 ? `, og ${ugunstig.filter((m) => m !== vis).map((m) => `${MAAL[m][0]} (${fortegn(rel[m])})`).join(' og ')}` : ''}`, sort: ugunstig.length * 10 + Math.abs(rel[vis]),
+          tekst: `${navn} brukte ${nf(k, 0)} kr per gjennomsnittlige behandling (DRG-poeng) i ${ak}, mot ${nf(km, 0)} kr i midten av de andre foretakene (${fortegn(rel.kostnad)})${r.avvik_kostnad && iRegionen(r) != null ? `, og ${Math.abs(iRegionen(r)!) < 0.01 ? 'omtrent det samme som' : `${fortegn(iRegionen(r)!)} mot`} midten av de andre foretakene i Helse ${r.region}` : ''}. Pasienter med fysisk sykdom (somatikk) ventet i snitt ${nf(v, 0)} dager i ${av}, mot ${nf(vm, 0)} dager. ${nf(f, 1)} % fikk behandling senere enn fristen de hadde krav på i ${af}, mot ${nf(fm, 1)} %.`,
+          tall: fortegn(rel[vis]), under: `${MAAL[vis][rel[vis] > 0 ? 0 : 1]} enn de andre${vis === 'kostnad' && iRegionen(r) != null && Math.abs(iRegionen(r)!) < G_.kostnad ? `, men ikke mot de andre i Helse ${r.region}` : ''}${ugunstig.length > 1 ? `, og ${ugunstig.filter((m) => m !== vis).map((m) => `${MAAL[m][0]} (${fortegn(rel[m])})`).join(' og ')}` : ''}`, sort: ugunstig.length * 10 + Math.abs(rel[vis]),
           kilde: (hfJ.kilder as Kilde[])[vis === 'kostnad' ? 0 : vis === 'ventetid' ? 1 : 2], verdi: Math.round(rel[vis] * 1000) / 1000,
         };
       }).sort((a, b) => b.sort - a.sort),
