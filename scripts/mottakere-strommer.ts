@@ -57,7 +57,10 @@ export function orgnrForNode(n: any, map: Map<string, string>, kommuner: Map<str
   if (!n || n.type !== 'mottaker' || IKKE_MOTTAKER.test(n.id)) return null;
   if (gyldig(n.orgnr)) return n.orgnr;
   if (gyldig(n.helse?.orgnr)) return n.helse.orgnr;
-  if (n.kommune?.kode && kommuner.has(n.kommune.kode)) return kommuner.get(n.kommune.kode)!;
+  const kode: string | undefined = n.kommune?.kode;
+  // Fylkeskommuner har kode 3300 i strømmen og 33 i Enhetsregisteret
+  if (kode && kommuner.has(kode)) return kommuner.get(kode)!;
+  if (kode && /^\d\d00$/.test(kode) && kommuner.has(kode.slice(0, 2))) return kommuner.get(kode.slice(0, 2))!;
   return map.get(n.id) ?? null;
 }
 
