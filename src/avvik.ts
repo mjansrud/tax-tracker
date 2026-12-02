@@ -420,11 +420,12 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
     const R = mott.rader(I);
     const regel = (id: string) => meta.regler.find((r) => r.id === id);
     const ord = (p: number | null) => (p == null ? '' : p >= 50 ? `, høyere enn ${p} % av like aktører` : `, lavere enn ${100 - p} % av like aktører`);
-    const penger = (r: mott.Rad) => [r.aarSum ? `${kroner(r.aarSum)} i tilskudd og bevilgninger${r.aarAar ? ` (${r.aarAar})` : ''}` : '', r.kontrakt ? `kontrakter for ${kroner(r.kontrakt)}` : ''].filter(Boolean).join(' og ');
+    // aarBeregnet: minst halvparten av beløpet er en beregnet andel av en større post (for eksempel kjøp av togtjenester), ikke et beløp som står i kilden
+    const penger = (r: mott.Rad) => [r.aarSum ? `${(r as mott.Rad & { aarBeregnet?: boolean }).aarBeregnet ? 'anslagsvis ' : ''}${kroner(r.aarSum)} i tilskudd og bevilgninger${r.aarAar ? ` (${r.aarAar})` : ''}` : '', r.kontrakt ? `kontrakter for ${kroner(r.kontrakt)}` : ''].filter(Boolean).join(' og ');
     const beskriv: Record<string, (r: mott.Rad) => string> = {
       'margin-offentlig': (r) => `Driftsmargin ${pct(r.margin ?? 0)}${ord(r.marginPct)}, med mye offentlige penger`,
       'underskudd-offentlig': (r) => `Underskudd i drift flere år på rad med mye offentlige penger (driftsmargin ${r.margin != null ? `${r.margin < 0 ? '−' : ''}${pct(Math.abs(r.margin))}` : 'ukjent'})`,
-      'lonn-hoy': (r) => `Lønnskostnad ${kroner(r.lonnPerAnsatt ?? 0)} per ansatt${ord(r.lonnPct)}`,
+      'lonn-hoy': (r) => `Lønnskostnad ${kroner(Math.round((r.lonnPerAnsatt ?? 0) / 1e3) * 1e3)} per ansatt${ord(r.lonnPct)}`,
       status: (r) => `Registrert som ${(r.status ?? 'slettet').toLowerCase()} i Enhetsregisteret etter å ha fått offentlige penger`,
       konkurranse: () => 'Minst halvparten av kontraktene fikk bare ett tilbud eller ble tildelt uten konkurranse',
     };
@@ -442,7 +443,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
         return {
           navn: akronym(r.navn), lenke: orgLenke(r.orgnr),
           tekst: `${av.map((a) => beskriv[a](r)).join('. ')}.${penger(r) ? ` Får ${penger(r)}.` : ''}`,
-          tall: kroner(r.aarSum + r.kontrakt), under: 'offentlige penger', sort: r.aarSum + r.kontrakt, kilde: rrk(r.orgnr), grupper: av.map((a) => UNDER_ID[a]),
+          tall: kroner(r.aarSum + r.kontrakt), under: (r as mott.Rad & { aarBeregnet?: boolean }).aarBeregnet ? 'offentlige penger, delvis anslått' : 'offentlige penger', sort: r.aarSum + r.kontrakt, kilde: rrk(r.orgnr), grupper: av.map((a) => UNDER_ID[a]),
         };
       }).sort((a, b) => b.sort - a.sort),
       metode: `${reglerM.map((id) => `${regel(id)!.tittel}: ${regel(id)!.regel}`).join(' ')} ${meta.metode.peer}`,
@@ -459,7 +460,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
         .filter(({ ld }) => !ld || ld.helaar);
       typer.push({
         id: 'lederlonn', chip: 'Lederlønn', tittel: 'Toppledere som tjener langt mer enn sine egne ansatte',
-      klart: 'Toppledere i offentlig eide selskaper som får mange ganger så mye som det en ansatt i snitt koster virksomheten.',
+      klart: 'Toppledere i selskaper og stiftelser som får offentlige penger, og som får mange ganger så mye som det en ansatt i snitt koster virksomheten.',
         regel: lr.regel, rang: 'Topplederens godtgjørelse delt på lønnskostnaden per ansatt',
         rader: l.map(({ r, ld }) => ({
           navn: r.navn, lenke: `#o-${r.orgnr}`,
