@@ -387,7 +387,7 @@ details.metode{margin-top:16px}details.metode summary{cursor:pointer;font-weight
 @media (max-width:600px){html{scroll-padding-top:150px}}
 .hit{fill:transparent;pointer-events:all}
 .prov{margin-top:12px;font-size:15px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline}.prov a{color:inherit;text-decoration:underline;text-underline-offset:3px}.prov a:hover{text-decoration-thickness:2px}
-@media (max-width:600px){.prov{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;scrollbar-width:none;margin-inline:-16px;padding-inline:16px}.prov>*{flex-shrink:0}}
+@media (max-width:600px){.prov{flex-direction:column;align-items:flex-start;gap:10px}.prov a{min-height:24px}}
 svg tspan.din{fill:var(--ink);font-weight:600}
 .dinhint b{color:var(--ink)}
 body[data-side=bistand] .aarvalg{display:none} /* bistandsdataene har sitt eget år */

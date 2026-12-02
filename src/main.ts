@@ -890,6 +890,7 @@ function route() {
   if (current && h && !/^[npo]-/.test(h)) return; // anker på siden, ikke en node
   if (h.startsWith('o-')) { if (current !== 'org-' + h.slice(2)) orgRoute(h.slice(2)); return; }
   let id = h.startsWith('n-') || h.startsWith('p-') ? h.slice(2) : 'statskassen';
+  if (!byId.has(id) && byId.has('prosjekt-' + id)) id = 'prosjekt-' + id; // #p-fornebubanen er lettere å skrive enn #p-prosjekt-fornebubanen
   if (!byId.has(id)) id = 'statskassen';
   if (id === current && kxKey() === sistKx) return;
   current = id; sistKx = kxKey();
