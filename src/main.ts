@@ -4,6 +4,7 @@ import { Flow, type View, type VLink, type VNode } from './flow.ts';
 import { fmtKr, pct, kr, esc } from './format.ts';
 import * as bistand from './bistand.ts';
 import { setupInnsikt } from './innsikt.ts';
+import { setupSider, settNodeTittel, naarSideVises } from './sider.ts';
 import { buildStories, storyCard, setupShare, perCapTxt, projectGrowth, population, KPI_KILDE, KPI_AAR } from './stories.ts';
 
 const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
@@ -342,7 +343,7 @@ function panelProject(id: string) {
 // ---------- Ruting ----------
 let current = '';
 function go(id: string) {
-  if (id.startsWith('#')) { const el = document.getElementById(id.slice(1)); if (el?.hidden) el.hidden = false; location.hash = id.slice(1); el?.scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
+  if (id.startsWith('#')) { location.hash = id.slice(1); return; }
   location.hash = id.startsWith('org-') ? 'o-' + id.slice(4) : (id.startsWith('prosjekt-') ? 'p-' : 'n-') + id;
 }
 
@@ -406,19 +407,22 @@ function orgRoute(orgnr: string) {
     ${o.kontrakter.length ? `<h3>Kontrakter i store prosjekter</h3><ul class="lst">${o.kontrakter.map((k) => `<li><span style="flex:1;color:inherit;white-space:normal"><button data-go="${esc(k.prosjekt)}">${esc(byId.get(k.prosjekt)?.navn ?? k.prosjekt)}</button><div class="sure">${esc(k.navn)}${!k.belop && k.enhet ? `. Timepris/enhetspris oppgitt: ${kr(k.enhet)}` : ''}</div></span><span>${k.belop ? fmtKr(k.belop) + (k.delt ? '*' : '') : '–'}</span></li>`).join('')}</ul>${o.kontrakter.some((k) => k.delt) ? '<p class="sub">* Rammeavtale delt mellom flere leverandører. Beløpet er den samlede rammen.</p>' : ''}` : ''}
     ${o.node ? `<p><button data-go="${esc(o.node)}">Se virksomheten i budsjettet</button></p>` : ''}
     <p class="src">Mer om selskapet: <a href="${brreg(orgnr)}" rel="noopener">Enhetsregisteret</a>${S && o.stotte.length ? ' · Støtte: ' + [...new Set(o.stotte.map((s) => s.kilde ?? S.kilde))].map((k) => `<a href="${esc(G.kilder[k]?.url ?? '')}" rel="noopener">${({ kultur: 'Kulturdirektoratets vedtaksliste', landbruk: 'Landbruksdirektoratet' } as Record<string, string>)[k] ?? 'Støtteregisteret'}</a>`).join(' · ') : ''}</p>`;
-  document.title = `${o.navn} – Skatteflyt`;
+  settNodeTittel(`${o.navn} – Skatteflyt`);
 }
 function route() {
   const h = location.hash.slice(1);
-  if (h === 'b' || h.startsWith('b/')) {
-    if (current === 'b:' + h) return;
-    current = 'b:' + h;
-    bistand.route(h, { flow, panel: $('panel'), crumbs: $('crumbs'), hint: $('hint'), svg: $('flow') as unknown as SVGSVGElement,
+  if (h === 'b' || h.startsWith('b/') || h === '/bistand') {
+    const bh = h === '/bistand' ? 'b' : h;
+    if (current === 'b:' + bh) return;
+    current = 'b:' + bh;
+    bistand.route(bh, { flow, panel: $('panel'), crumbs: $('crumbs'), hint: $('hint'), svg: $('flow') as unknown as SVGSVGElement,
       node: (id) => byId.get(id), value: (id) => (byId.has(id) ? value(byId.get(id)!) : 0),
       signaler: (id) => (sigBy.get(id) ?? []).map((s) => sigCard(s)).join('') })
       .catch((e) => { $('panel').innerHTML = `<p>Noe gikk galt: ${esc(e.message)}.</p>`; });
     return;
   }
+  // Fra bistand til budsjettsiden: vis statsbudsjettet igjen i pengestrømmen.
+  if (current.startsWith('b:') && h === '/budsjett') current = '';
   if (current && h && !/^[npo]-/.test(h)) return; // anker på siden, ikke en node
   if (h.startsWith('o-')) { if (current !== 'org-' + h.slice(2)) orgRoute(h.slice(2)); return; }
   let id = h.startsWith('n-') || h.startsWith('p-') ? h.slice(2) : 'statskassen';
@@ -438,7 +442,7 @@ function route() {
     flow.render(view(id));
     panelNode(n);
   }
-  document.title = `${n.navn} – Skatteflyt`;
+  settNodeTittel(`${n.navn} – Skatteflyt`);
 }
 
 // ---------- Søk ----------
@@ -906,6 +910,8 @@ function setupLeaders() {
   $('llmore').addEventListener('click', () => { all = !all; draw(); });
   draw();
   llPlot(rows);
+  // Grafen trenger bredden sin, som er 0 mens siden er skjult
+  naarSideVises((side) => { if (side === 'lederlonn') llPlot(rows); });
 }
 
 // Spredningsplott: toppledernes godtgjørelse mot antall ansatte (log-akse), farget per sektor
@@ -1022,24 +1028,6 @@ function drawWhatIf(d: HTMLElement) {
 document.addEventListener('input', (e) => { const d = (e.target as Element).closest('.whatif') as HTMLElement | null; if (d) drawWhatIf(d); });
 document.addEventListener('toggle', (e) => { const d = e.target as HTMLElement; if (d.classList?.contains('whatif')) drawWhatIf(d); }, true);
 
-// ---------- Innholdsmeny ----------
-/** Markerer seksjonen du er i, og skjuler lenker til seksjoner som er skjult. */
-function setupToc() {
-  const links = [...document.querySelectorAll<HTMLAnchorElement>('.toc a')];
-  const sync = () => links.forEach((a) => { const t = document.getElementById(a.hash.slice(1)); a.parentElement!.hidden = !t || t.hidden; });
-  sync();
-  const mo = new MutationObserver(sync);
-  links.forEach((a) => { const t = document.getElementById(a.hash.slice(1)); if (t) mo.observe(t, { attributes: true, attributeFilter: ['hidden'] }); });
-  const io = new IntersectionObserver((es) => {
-    for (const e of es) if (e.isIntersecting) {
-      links.forEach((a) => a.toggleAttribute('aria-current', a.hash === '#' + e.target.id));
-      const cur = links.find((a) => a.hash === '#' + e.target.id);
-      cur?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
-    }
-  }, { rootMargin: '-45% 0px -50% 0px' });
-  links.forEach((a) => { const t = document.getElementById(a.hash.slice(1)); if (t) io.observe(t); });
-}
-
 // ---------- Visste du at ----------
 function setupStories() {
   const ORDER = ['per-innbygger', 'nav-forbehold', 'kostnadsvekst', 'ubrukt', 'konsulenter', 'bedriftsstotte', 'ett-tilbud', 'helseplattformen', 'lederlonn'];
@@ -1093,7 +1081,7 @@ async function main() {
   });
   document.addEventListener('click', (e) => {
     const b = (e.target as Element).closest('[data-go]') as HTMLElement | null;
-    if (b && !b.closest('#hits')) { go(b.dataset.go!); if (b.closest('#cards, #stories, #prosjekter')) $('crumbs').scrollIntoView({ behavior: 'smooth' }); }
+    if (b && !b.closest('#hits')) go(b.dataset.go!);
   });
   const ti = $<HTMLInputElement>('tax');
   try { const s = localStorage.getItem('skatteflyt:skatt'); if (s) ti.value = s; } catch { /* privat modus */ }
@@ -1104,9 +1092,9 @@ async function main() {
     try { localStorage.setItem('skatteflyt:skatt', ti.value); } catch { /* ignorer */ }
     const n = byId.get(current); if (n && n.type !== 'prosjekt') panelNode(n);
   });
+  setupSider();
   setupStories();
   setupInnsikt();
-  setupToc();
   setupSearch();
   setupProjects();
   setupShare();
@@ -1137,8 +1125,6 @@ async function main() {
   if (location.hash.startsWith('#o-')) await detaljer;
   route();
   const h = location.hash.slice(1);
-  if (h && !/^[np]-/.test(h)) document.getElementById(h)?.scrollIntoView();
-  else if (h && h !== 'n-statskassen') $('crumbs').scrollIntoView();
   await detaljer;
   if (h.startsWith('s-')) document.getElementById(h)?.scrollIntoView();
   // Panelet kan ha detaljer (støtte, innkjøp, kommunetall) som kom etter første visning
