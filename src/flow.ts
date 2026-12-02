@@ -115,11 +115,13 @@ export class Flow {
     const xL = labL + (view.left.length ? 0 : 0);
     const xR = W - labR - nw;
     const xM = view.left.length && view.right.length ? (xL + nw + xR) / 2 - nw / 2 : view.left.length ? W - Math.max(120, W * 0.25) : Math.max(8, W * 0.06);
-    const stack = (links: VLink[]) => {
+    // På smal skjerm får et navn som ikke får plass på én linje, høyde nok til to linjer i stedet for å bli kuttet
+    const toLinjer = (l: VLink, lab: number) => narrow && bredde(l.node.label + (l.node.clickable ? ' ›' : '')) > lab - 14 - (l.node.flag ? 14 : 0);
+    const stack = (links: VLink[], lab: number) => {
       let y = 0;
-      return links.map((l) => { const h = Math.max(1.2, l.value * k); const s = Math.max(h, slot); const o = { l, h, y, s }; y += s + gap; return o; });
+      return links.map((l) => { const h = Math.max(1.2, l.value * k); const s = Math.max(h, toLinjer(l, lab) ? 48 : slot); const o = { l, h, y, s }; y += s + gap; return o; });
     };
-    const L = stack(view.left), R = stack(view.right);
+    const L = stack(view.left, labL), R = stack(view.right, labR);
     const colH = (a: { y: number; s: number }[]) => (a.length ? a[a.length - 1].y + a[a.length - 1].s : 0);
     const mh = Math.max(4, view.center.value * k);
     const H = Math.max(baseH, top + Math.max(colH(L), colH(R), mh) + 24);
