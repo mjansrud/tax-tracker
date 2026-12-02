@@ -18157,16 +18157,25 @@
       {
        "navn": "Kvinner",
        "antall": 526113,
-       "prosent": 78.9
+       "prosent": 78.9,
+       "snitt": 287071
       },
       {
        "navn": "Menn",
        "antall": 497078,
-       "prosent": 81.5
+       "prosent": 81.5,
+       "snitt": 335194
       }
      ],
      "rekkefolge": "fast",
      "maal": "Andel av befolkningen i gruppen",
+     "snittKilde": {
+      "tittel": "Nav: PST020 Utbetalt alderspensjon. Kjønn, alder og fylke. Gjennomsnittlig årlig beløp",
+      "url": "https://www.nav.no/no/nav-og-samfunn/statistikk/pensjon-statistikk/alderspensjon",
+      "data": "https://www.nav.no/_/attachment/download/f061f03d-4168-4a7c-95fc-b9548dcd9306:808480546bbe69b054c3687f97b33d82fbd13728/2025_4kv_PST020%20Utbetalt%20alderspensjon.%20Kjonn,%20alder%20og%20fylke.%20Aar.%20Tidsserie.xlsx"
+     },
+     "snittAar": "2025",
+     "snittLand": 310684,
      "total": {
       "antall": 1023191,
       "prosent": 80.1
@@ -18305,86 +18314,1913 @@
       {
        "navn": "Østfold",
        "antall": 63915,
-       "prosent": 80.5
+       "prosent": 80.5,
+       "snitt": 317620
       },
       {
        "navn": "Akershus",
        "antall": 122712,
-       "prosent": 78
+       "prosent": 78,
+       "snitt": 338055
       },
       {
        "navn": "Oslo - Oslove",
        "antall": 89415,
-       "prosent": 75
+       "prosent": 75,
+       "snitt": 342882
       },
       {
        "navn": "Innlandet",
        "antall": 87719,
-       "prosent": 81.8
+       "prosent": 81.8,
+       "snitt": 310298
       },
       {
        "navn": "Buskerud",
        "antall": 53121,
-       "prosent": 80.7
+       "prosent": 80.7,
+       "snitt": 320416
       },
       {
        "navn": "Vestfold",
        "antall": 54459,
-       "prosent": 80.8
+       "prosent": 80.8,
+       "snitt": 322537
       },
       {
        "navn": "Telemark",
        "antall": 39219,
-       "prosent": 82
+       "prosent": 82,
+       "snitt": 318430
       },
       {
        "navn": "Agder",
        "antall": 60214,
-       "prosent": 80.4
+       "prosent": 80.4,
+       "snitt": 317425
       },
       {
        "navn": "Rogaland",
        "antall": 82619,
-       "prosent": 80.7
+       "prosent": 80.7,
+       "snitt": 323258
       },
       {
        "navn": "Vestland",
        "antall": 121516,
-       "prosent": 81.2
+       "prosent": 81.2,
+       "snitt": 321929
       },
       {
        "navn": "Møre og Romsdal",
        "antall": 57135,
-       "prosent": 82.2
+       "prosent": 82.2,
+       "snitt": 315376
       },
       {
        "navn": "Trøndelag - Trööndelage",
        "antall": 90891,
-       "prosent": 80.9
+       "prosent": 80.9,
+       "snitt": 317313
       },
       {
        "navn": "Nordland - Nordlánnda",
        "antall": 52859,
-       "prosent": 80.9
+       "prosent": 80.9,
+       "snitt": 317983
       },
       {
        "navn": "Troms - Romsa - Tromssa",
        "antall": 33014,
-       "prosent": 80
+       "prosent": 80,
+       "snitt": 323307
       },
       {
        "navn": "Finnmark - Finnmárku - Finmarkku",
        "antall": 14383,
-       "prosent": 79.1
+       "prosent": 79.1,
+       "snitt": 318357
       }
      ],
      "rekkefolge": "antall",
      "maal": "Andel av befolkningen i gruppen",
      "merknad": "Andel av befolkningen 62 år og eldre. Bare pensjonister som er registrert bosatt i Norge er fordelt på fylke.",
+     "snittKilde": {
+      "tittel": "Nav: PST020 Utbetalt alderspensjon. Kjønn, alder og fylke. Gjennomsnittlig årlig beløp",
+      "url": "https://www.nav.no/no/nav-og-samfunn/statistikk/pensjon-statistikk/alderspensjon",
+      "data": "https://www.nav.no/_/attachment/download/f061f03d-4168-4a7c-95fc-b9548dcd9306:808480546bbe69b054c3687f97b33d82fbd13728/2025_4kv_PST020%20Utbetalt%20alderspensjon.%20Kjonn,%20alder%20og%20fylke.%20Aar.%20Tidsserie.xlsx"
+     },
+     "snittAar": "2025",
+     "snittLand": 310684,
      "total": {
       "antall": 1023191,
       "prosent": 80.1
      }
+    },
+    {
+     "id": "kommune",
+     "navn": "Kommune",
+     "aar": "2026",
+     "kilde": {
+      "tittel": "Nav: PST011 Antall alderspensjonister fordelt på kommune",
+      "url": "https://www.nav.no/no/nav-og-samfunn/statistikk/pensjon-statistikk/alderspensjon",
+      "data": "https://www.nav.no/_/attachment/download/85a6fb22-b979-4d22-8899-26ad6e740de6:992a89fe05d46d0d845f7ac48515680847a33eda/3kv_2026_PST011%20Antall%20alderspensjonister%20fordelt%20p%C3%A5%20kommune.%20Tidsserie.xlsx"
+     },
+     "uttrekk": "Per september 2026",
+     "rader": [
+      {
+       "navn": "Halden",
+       "antall": 7040,
+       "prosent": 82.4
+      },
+      {
+       "navn": "Moss",
+       "antall": 10966,
+       "prosent": 81.1
+      },
+      {
+       "navn": "Sarpsborg",
+       "antall": 11663,
+       "prosent": 82
+      },
+      {
+       "navn": "Fredrikstad",
+       "antall": 17767,
+       "prosent": 81.9
+      },
+      {
+       "navn": "Hvaler",
+       "antall": 1558,
+       "prosent": 84.4
+      },
+      {
+       "navn": "Råde",
+       "antall": 1735,
+       "prosent": 83.2
+      },
+      {
+       "navn": "Våler (Østfold)",
+       "antall": 937,
+       "prosent": 79.5
+      },
+      {
+       "navn": "Skiptvet",
+       "antall": 778,
+       "prosent": 81.4
+      },
+      {
+       "navn": "Indre Østfold",
+       "antall": 9294,
+       "prosent": 80.8
+      },
+      {
+       "navn": "Rakkestad",
+       "antall": 1902,
+       "prosent": 83.8
+      },
+      {
+       "navn": "Marker",
+       "antall": 942,
+       "prosent": 81.8
+      },
+      {
+       "navn": "Aremark",
+       "antall": 364,
+       "prosent": 84.1
+      },
+      {
+       "navn": "Bærum",
+       "antall": 23290,
+       "prosent": 77.3
+      },
+      {
+       "navn": "Asker",
+       "antall": 17735,
+       "prosent": 78.4
+      },
+      {
+       "navn": "Lillestrøm",
+       "antall": 14451,
+       "prosent": 78.7
+      },
+      {
+       "navn": "Nordre Follo",
+       "antall": 11231,
+       "prosent": 79.8
+      },
+      {
+       "navn": "Ullensaker",
+       "antall": 6072,
+       "prosent": 79.6
+      },
+      {
+       "navn": "Nesodden",
+       "antall": 3872,
+       "prosent": 78.8
+      },
+      {
+       "navn": "Frogn",
+       "antall": 3739,
+       "prosent": 80.1
+      },
+      {
+       "navn": "Vestby",
+       "antall": 3542,
+       "prosent": 81.2
+      },
+      {
+       "navn": "Ås",
+       "antall": 3333,
+       "prosent": 78.8
+      },
+      {
+       "navn": "Enebakk",
+       "antall": 1899,
+       "prosent": 80.3
+      },
+      {
+       "navn": "Lørenskog",
+       "antall": 7599,
+       "prosent": 79.1
+      },
+      {
+       "navn": "Rælingen",
+       "antall": 2797,
+       "prosent": 77.5
+      },
+      {
+       "navn": "Aurskog-Høland",
+       "antall": 3907,
+       "prosent": 83.7
+      },
+      {
+       "navn": "Nes",
+       "antall": 4517,
+       "prosent": 80.9
+      },
+      {
+       "navn": "Gjerdrum",
+       "antall": 1302,
+       "prosent": 79.1
+      },
+      {
+       "navn": "Nittedal",
+       "antall": 3944,
+       "prosent": 78.8
+      },
+      {
+       "navn": "Lunner",
+       "antall": 1971,
+       "prosent": 82.3
+      },
+      {
+       "navn": "Jevnaker",
+       "antall": 1500,
+       "prosent": 82
+      },
+      {
+       "navn": "Nannestad",
+       "antall": 2294,
+       "prosent": 80.9
+      },
+      {
+       "navn": "Eidsvoll",
+       "antall": 4767,
+       "prosent": 80.9
+      },
+      {
+       "navn": "Hurdal",
+       "antall": 654,
+       "prosent": 80.5
+      },
+      {
+       "navn": "Kongsvinger",
+       "antall": 4477,
+       "prosent": 82.9
+      },
+      {
+       "navn": "Hamar",
+       "antall": 7508,
+       "prosent": 83.1
+      },
+      {
+       "navn": "Lillehammer",
+       "antall": 6286,
+       "prosent": 82.6
+      },
+      {
+       "navn": "Gjøvik",
+       "antall": 6590,
+       "prosent": 82.6
+      },
+      {
+       "navn": "Ringsaker",
+       "antall": 7629,
+       "prosent": 81.8
+      },
+      {
+       "navn": "Løten",
+       "antall": 1766,
+       "prosent": 82.4
+      },
+      {
+       "navn": "Stange",
+       "antall": 4630,
+       "prosent": 81.6
+      },
+      {
+       "navn": "Nord-Odal",
+       "antall": 1359,
+       "prosent": 83.6
+      },
+      {
+       "navn": "Sør-Odal",
+       "antall": 1892,
+       "prosent": 81
+      },
+      {
+       "navn": "Eidskog",
+       "antall": 1720,
+       "prosent": 84.1
+      },
+      {
+       "navn": "Grue",
+       "antall": 1366,
+       "prosent": 84.8
+      },
+      {
+       "navn": "Åsnes",
+       "antall": 2076,
+       "prosent": 85.4
+      },
+      {
+       "navn": "Våler (Innlandet)",
+       "antall": 1008,
+       "prosent": 81.7
+      },
+      {
+       "navn": "Elverum",
+       "antall": 4723,
+       "prosent": 83.3
+      },
+      {
+       "navn": "Trysil",
+       "antall": 1703,
+       "prosent": 83.4
+      },
+      {
+       "navn": "Åmot",
+       "antall": 995,
+       "prosent": 84.9
+      },
+      {
+       "navn": "Stor-Elvdal",
+       "antall": 672,
+       "prosent": 80.3
+      },
+      {
+       "navn": "Rendalen",
+       "antall": 570,
+       "prosent": 81.2
+      },
+      {
+       "navn": "Engerdal",
+       "antall": 399,
+       "prosent": 83.3
+      },
+      {
+       "navn": "Tolga",
+       "antall": 359,
+       "prosent": 79.2
+      },
+      {
+       "navn": "Tynset",
+       "antall": 1314,
+       "prosent": 83.6
+      },
+      {
+       "navn": "Alvdal",
+       "antall": 577,
+       "prosent": 80.4
+      },
+      {
+       "navn": "Folldal",
+       "antall": 460,
+       "prosent": 83.6
+      },
+      {
+       "navn": "Os",
+       "antall": 490,
+       "prosent": 82.8
+      },
+      {
+       "navn": "Dovre",
+       "antall": 729,
+       "prosent": 83.4
+      },
+      {
+       "navn": "Lesja",
+       "antall": 511,
+       "prosent": 80.5
+      },
+      {
+       "navn": "Skjåk",
+       "antall": 638,
+       "prosent": 86.6
+      },
+      {
+       "navn": "Lom",
+       "antall": 607,
+       "prosent": 83.8
+      },
+      {
+       "navn": "Vågå",
+       "antall": 917,
+       "prosent": 84.3
+      },
+      {
+       "navn": "Nord-Fron",
+       "antall": 1496,
+       "prosent": 85.3
+      },
+      {
+       "navn": "Sel",
+       "antall": 1506,
+       "prosent": 84.7
+      },
+      {
+       "navn": "Sør-Fron",
+       "antall": 743,
+       "prosent": 82.2
+      },
+      {
+       "navn": "Ringebu",
+       "antall": 1123,
+       "prosent": 83.9
+      },
+      {
+       "navn": "Øyer",
+       "antall": 1142,
+       "prosent": 80.6
+      },
+      {
+       "navn": "Gausdal",
+       "antall": 1504,
+       "prosent": 82.5
+      },
+      {
+       "navn": "Østre Toten",
+       "antall": 3505,
+       "prosent": 83.2
+      },
+      {
+       "navn": "Vestre Toten",
+       "antall": 3036,
+       "prosent": 84
+      },
+      {
+       "navn": "Gran",
+       "antall": 3254,
+       "prosent": 82.4
+      },
+      {
+       "navn": "Søndre Land",
+       "antall": 1396,
+       "prosent": 81.3
+      },
+      {
+       "navn": "Nordre Land",
+       "antall": 1651,
+       "prosent": 83.1
+      },
+      {
+       "navn": "Sør-Aurdal",
+       "antall": 771,
+       "prosent": 82.1
+      },
+      {
+       "navn": "Etnedal",
+       "antall": 340,
+       "prosent": 77.1
+      },
+      {
+       "navn": "Nord-Aurdal",
+       "antall": 1635,
+       "prosent": 83
+      },
+      {
+       "navn": "Vestre Slidre",
+       "antall": 504,
+       "prosent": 79.1
+      },
+      {
+       "navn": "Øystre Slidre",
+       "antall": 812,
+       "prosent": 83.1
+      },
+      {
+       "navn": "Vang",
+       "antall": 400,
+       "prosent": 83.3
+      },
+      {
+       "navn": "Drammen",
+       "antall": 19007,
+       "prosent": 80.9
+      },
+      {
+       "navn": "Kongsberg",
+       "antall": 5838,
+       "prosent": 82.1
+      },
+      {
+       "navn": "Ringerike",
+       "antall": 7048,
+       "prosent": 83.4
+      },
+      {
+       "navn": "Hole",
+       "antall": 1430,
+       "prosent": 81
+      },
+      {
+       "navn": "Lier",
+       "antall": 4905,
+       "prosent": 78.8
+      },
+      {
+       "navn": "Øvre Eiker",
+       "antall": 3991,
+       "prosent": 81.6
+      },
+      {
+       "navn": "Modum",
+       "antall": 3308,
+       "prosent": 82.1
+      },
+      {
+       "navn": "Krødsherad",
+       "antall": 553,
+       "prosent": 81.8
+      },
+      {
+       "navn": "Flå",
+       "antall": 264,
+       "prosent": 83.5
+      },
+      {
+       "navn": "Nesbyen",
+       "antall": 903,
+       "prosent": 85.2
+      },
+      {
+       "navn": "Gol",
+       "antall": 1123,
+       "prosent": 84.5
+      },
+      {
+       "navn": "Hemsedal",
+       "antall": 442,
+       "prosent": 79.2
+      },
+      {
+       "navn": "Ål",
+       "antall": 1156,
+       "prosent": 81
+      },
+      {
+       "navn": "Hol",
+       "antall": 1118,
+       "prosent": 83.4
+      },
+      {
+       "navn": "Sigdal",
+       "antall": 917,
+       "prosent": 84.4
+      },
+      {
+       "navn": "Flesberg",
+       "antall": 626,
+       "prosent": 80.3
+      },
+      {
+       "navn": "Rollag",
+       "antall": 391,
+       "prosent": 81.5
+      },
+      {
+       "navn": "Nore og Uvdal",
+       "antall": 645,
+       "prosent": 82.8
+      },
+      {
+       "navn": "Horten",
+       "antall": 6196,
+       "prosent": 82.6
+      },
+      {
+       "navn": "Holmestrand",
+       "antall": 5641,
+       "prosent": 82
+      },
+      {
+       "navn": "Tønsberg",
+       "antall": 11777,
+       "prosent": 81
+      },
+      {
+       "navn": "Sandefjord",
+       "antall": 13751,
+       "prosent": 82.4
+      },
+      {
+       "navn": "Larvik",
+       "antall": 11440,
+       "prosent": 83.4
+      },
+      {
+       "navn": "Færder",
+       "antall": 6500,
+       "prosent": 80.7
+      },
+      {
+       "navn": "Porsgrunn",
+       "antall": 7882,
+       "prosent": 83.2
+      },
+      {
+       "navn": "Skien",
+       "antall": 11911,
+       "prosent": 82.8
+      },
+      {
+       "navn": "Notodden",
+       "antall": 3036,
+       "prosent": 81.8
+      },
+      {
+       "navn": "Siljan",
+       "antall": 546,
+       "prosent": 83.4
+      },
+      {
+       "navn": "Bamble",
+       "antall": 3415,
+       "prosent": 84.3
+      },
+      {
+       "navn": "Kragerø",
+       "antall": 2760,
+       "prosent": 83.4
+      },
+      {
+       "navn": "Drangedal",
+       "antall": 924,
+       "prosent": 81.2
+      },
+      {
+       "navn": "Nome",
+       "antall": 1507,
+       "prosent": 81.2
+      },
+      {
+       "navn": "Midt-Telemark",
+       "antall": 2276,
+       "prosent": 83.3
+      },
+      {
+       "navn": "Seljord",
+       "antall": 726,
+       "prosent": 82.3
+      },
+      {
+       "navn": "Hjartdal",
+       "antall": 400,
+       "prosent": 80.8
+      },
+      {
+       "navn": "Tinn",
+       "antall": 1432,
+       "prosent": 82.6
+      },
+      {
+       "navn": "Kviteseid",
+       "antall": 637,
+       "prosent": 81.6
+      },
+      {
+       "navn": "Nissedal",
+       "antall": 398,
+       "prosent": 83.3
+      },
+      {
+       "navn": "Fyresdal",
+       "antall": 313,
+       "prosent": 83
+      },
+      {
+       "navn": "Tokke",
+       "antall": 542,
+       "prosent": 80.8
+      },
+      {
+       "navn": "Vinje",
+       "antall": 909,
+       "prosent": 84
+      },
+      {
+       "navn": "Risør",
+       "antall": 1765,
+       "prosent": 82.3
+      },
+      {
+       "navn": "Grimstad",
+       "antall": 4444,
+       "prosent": 81.9
+      },
+      {
+       "navn": "Arendal",
+       "antall": 9733,
+       "prosent": 81.6
+      },
+      {
+       "navn": "Kristiansand",
+       "antall": 19824,
+       "prosent": 80.3
+      },
+      {
+       "navn": "Lindesnes",
+       "antall": 4968,
+       "prosent": 83
+      },
+      {
+       "navn": "Farsund",
+       "antall": 2268,
+       "prosent": 85.2
+      },
+      {
+       "navn": "Flekkefjord",
+       "antall": 2011,
+       "prosent": 81.3
+      },
+      {
+       "navn": "Gjerstad",
+       "antall": 619,
+       "prosent": 84.3
+      },
+      {
+       "navn": "Vegårshei",
+       "antall": 433,
+       "prosent": 79.6
+      },
+      {
+       "navn": "Tvedestrand",
+       "antall": 1581,
+       "prosent": 83.2
+      },
+      {
+       "navn": "Froland",
+       "antall": 1092,
+       "prosent": 82.4
+      },
+      {
+       "navn": "Lillesand",
+       "antall": 2335,
+       "prosent": 80.2
+      },
+      {
+       "navn": "Birkenes",
+       "antall": 909,
+       "prosent": 82.3
+      },
+      {
+       "navn": "Åmli",
+       "antall": 438,
+       "prosent": 83.4
+      },
+      {
+       "navn": "Iveland",
+       "antall": 245,
+       "prosent": 82.8
+      },
+      {
+       "navn": "Evje og Hornnes",
+       "antall": 817,
+       "prosent": 84.6
+      },
+      {
+       "navn": "Bygland",
+       "antall": 297,
+       "prosent": 83
+      },
+      {
+       "navn": "Valle",
+       "antall": 307,
+       "prosent": 88.7
+      },
+      {
+       "navn": "Bykle",
+       "antall": 178,
+       "prosent": 77.1
+      },
+      {
+       "navn": "Vennesla",
+       "antall": 2685,
+       "prosent": 81.4
+      },
+      {
+       "navn": "Åseral",
+       "antall": 174,
+       "prosent": 78.4
+      },
+      {
+       "navn": "Lyngdal",
+       "antall": 2028,
+       "prosent": 84.1
+      },
+      {
+       "navn": "Hægebostad",
+       "antall": 333,
+       "prosent": 85.4
+      },
+      {
+       "navn": "Kvinesdal",
+       "antall": 1262,
+       "prosent": 80.2
+      },
+      {
+       "navn": "Sirdal",
+       "antall": 372,
+       "prosent": 81
+      },
+      {
+       "navn": "Eigersund",
+       "antall": 3026,
+       "prosent": 83.3
+      },
+      {
+       "navn": "Stavanger",
+       "antall": 23870,
+       "prosent": 80
+      },
+      {
+       "navn": "Haugesund",
+       "antall": 7191,
+       "prosent": 82.3
+      },
+      {
+       "navn": "Sandnes",
+       "antall": 12423,
+       "prosent": 80.7
+      },
+      {
+       "navn": "Sokndal",
+       "antall": 771,
+       "prosent": 86.8
+      },
+      {
+       "navn": "Lund",
+       "antall": 710,
+       "prosent": 85.1
+      },
+      {
+       "navn": "Bjerkreim",
+       "antall": 521,
+       "prosent": 80.8
+      },
+      {
+       "navn": "Hå",
+       "antall": 3277,
+       "prosent": 83.7
+      },
+      {
+       "navn": "Klepp",
+       "antall": 3027,
+       "prosent": 83.5
+      },
+      {
+       "navn": "Time",
+       "antall": 3310,
+       "prosent": 83.2
+      },
+      {
+       "navn": "Gjesdal",
+       "antall": 1809,
+       "prosent": 81.7
+      },
+      {
+       "navn": "Sola",
+       "antall": 4327,
+       "prosent": 80.7
+      },
+      {
+       "navn": "Randaberg",
+       "antall": 1994,
+       "prosent": 81
+      },
+      {
+       "navn": "Strand",
+       "antall": 2445,
+       "prosent": 84.4
+      },
+      {
+       "navn": "Hjelmeland",
+       "antall": 605,
+       "prosent": 85
+      },
+      {
+       "navn": "Suldal",
+       "antall": 920,
+       "prosent": 85.5
+      },
+      {
+       "navn": "Sauda",
+       "antall": 1077,
+       "prosent": 86.1
+      },
+      {
+       "navn": "Kvitsøy",
+       "antall": 143,
+       "prosent": 88.3
+      },
+      {
+       "navn": "Bokn",
+       "antall": 202,
+       "prosent": 84.5
+      },
+      {
+       "navn": "Tysvær",
+       "antall": 2101,
+       "prosent": 84.6
+      },
+      {
+       "navn": "Karmøy",
+       "antall": 8089,
+       "prosent": 83.7
+      },
+      {
+       "navn": "Utsira",
+       "antall": 56,
+       "prosent": 73.7
+      },
+      {
+       "navn": "Vindafjord",
+       "antall": 1835,
+       "prosent": 81.8
+      },
+      {
+       "navn": "Bergen",
+       "antall": 48276,
+       "prosent": 80.2
+      },
+      {
+       "navn": "Kinn",
+       "antall": 3494,
+       "prosent": 80.3
+      },
+      {
+       "navn": "Etne",
+       "antall": 940,
+       "prosent": 85.8
+      },
+      {
+       "navn": "Sveio",
+       "antall": 1191,
+       "prosent": 85.4
+      },
+      {
+       "navn": "Bømlo",
+       "antall": 2433,
+       "prosent": 83.8
+      },
+      {
+       "navn": "Stord",
+       "antall": 3668,
+       "prosent": 84.5
+      },
+      {
+       "navn": "Fitjar",
+       "antall": 729,
+       "prosent": 86.6
+      },
+      {
+       "navn": "Tysnes",
+       "antall": 806,
+       "prosent": 86.6
+      },
+      {
+       "navn": "Kvinnherad",
+       "antall": 3164,
+       "prosent": 84.8
+      },
+      {
+       "navn": "Ullensvang",
+       "antall": 2761,
+       "prosent": 86
+      },
+      {
+       "navn": "Eidfjord",
+       "antall": 237,
+       "prosent": 81.4
+      },
+      {
+       "navn": "Ulvik",
+       "antall": 273,
+       "prosent": 80.3
+      },
+      {
+       "navn": "Voss",
+       "antall": 3733,
+       "prosent": 84.8
+      },
+      {
+       "navn": "Kvam",
+       "antall": 2122,
+       "prosent": 86.1
+      },
+      {
+       "navn": "Samnanger",
+       "antall": 616,
+       "prosent": 82.7
+      },
+      {
+       "navn": "Bjørnafjorden",
+       "antall": 4934,
+       "prosent": 83.7
+      },
+      {
+       "navn": "Austevoll",
+       "antall": 1080,
+       "prosent": 85.9
+      },
+      {
+       "navn": "Øygarden",
+       "antall": 7060,
+       "prosent": 83
+      },
+      {
+       "navn": "Askøy",
+       "antall": 4912,
+       "prosent": 82.9
+      },
+      {
+       "navn": "Vaksdal",
+       "antall": 893,
+       "prosent": 82.1
+      },
+      {
+       "navn": "Modalen",
+       "antall": 80,
+       "prosent": 75.5
+      },
+      {
+       "navn": "Osterøy",
+       "antall": 1751,
+       "prosent": 84.4
+      },
+      {
+       "navn": "Alver",
+       "antall": 6146,
+       "prosent": 84.6
+      },
+      {
+       "navn": "Austrheim",
+       "antall": 711,
+       "prosent": 84.2
+      },
+      {
+       "navn": "Fedje",
+       "antall": 153,
+       "prosent": 85
+      },
+      {
+       "navn": "Masfjorden",
+       "antall": 464,
+       "prosent": 83.9
+      },
+      {
+       "navn": "Gulen",
+       "antall": 550,
+       "prosent": 80.8
+      },
+      {
+       "navn": "Solund",
+       "antall": 212,
+       "prosent": 77.9
+      },
+      {
+       "navn": "Hyllestad",
+       "antall": 357,
+       "prosent": 82.6
+      },
+      {
+       "navn": "Høyanger",
+       "antall": 1017,
+       "prosent": 83.3
+      },
+      {
+       "navn": "Vik",
+       "antall": 700,
+       "prosent": 83.1
+      },
+      {
+       "navn": "Sogndal",
+       "antall": 2287,
+       "prosent": 81.2
+      },
+      {
+       "navn": "Aurland",
+       "antall": 377,
+       "prosent": 77.6
+      },
+      {
+       "navn": "Lærdal",
+       "antall": 537,
+       "prosent": 80.9
+      },
+      {
+       "navn": "Årdal",
+       "antall": 1331,
+       "prosent": 85.8
+      },
+      {
+       "navn": "Luster",
+       "antall": 1204,
+       "prosent": 82.1
+      },
+      {
+       "navn": "Askvoll",
+       "antall": 820,
+       "prosent": 84.1
+      },
+      {
+       "navn": "Fjaler",
+       "antall": 680,
+       "prosent": 85.5
+      },
+      {
+       "navn": "Sunnfjord",
+       "antall": 4277,
+       "prosent": 82.2
+      },
+      {
+       "navn": "Bremanger",
+       "antall": 894,
+       "prosent": 82.5
+      },
+      {
+       "navn": "Stad",
+       "antall": 2216,
+       "prosent": 84.4
+      },
+      {
+       "navn": "Gloppen",
+       "antall": 1431,
+       "prosent": 84.4
+      },
+      {
+       "navn": "Stryn",
+       "antall": 1539,
+       "prosent": 83.1
+      },
+      {
+       "navn": "Kristiansund",
+       "antall": 5416,
+       "prosent": 83.4
+      },
+      {
+       "navn": "Molde",
+       "antall": 7183,
+       "prosent": 82.7
+      },
+      {
+       "navn": "Ålesund",
+       "antall": 10849,
+       "prosent": 82.1
+      },
+      {
+       "navn": "Vanylven",
+       "antall": 924,
+       "prosent": 85.9
+      },
+      {
+       "navn": "Sande",
+       "antall": 605,
+       "prosent": 83.6
+      },
+      {
+       "navn": "Herøy (Møre og Romsdal)",
+       "antall": 1922,
+       "prosent": 81.1
+      },
+      {
+       "navn": "Ulstein",
+       "antall": 1639,
+       "prosent": 81.5
+      },
+      {
+       "navn": "Hareid",
+       "antall": 1049,
+       "prosent": 81.1
+      },
+      {
+       "navn": "Ørsta",
+       "antall": 2422,
+       "prosent": 84.1
+      },
+      {
+       "navn": "Stranda",
+       "antall": 1040,
+       "prosent": 85.7
+      },
+      {
+       "navn": "Sykkylven",
+       "antall": 1792,
+       "prosent": 85
+      },
+      {
+       "navn": "Sula",
+       "antall": 1724,
+       "prosent": 84.6
+      },
+      {
+       "navn": "Giske",
+       "antall": 1571,
+       "prosent": 81.1
+      },
+      {
+       "navn": "Vestnes",
+       "antall": 1684,
+       "prosent": 83.3
+      },
+      {
+       "navn": "Rauma",
+       "antall": 1717,
+       "prosent": 84.9
+      },
+      {
+       "navn": "Aukra",
+       "antall": 749,
+       "prosent": 83
+      },
+      {
+       "navn": "Averøy",
+       "antall": 1374,
+       "prosent": 83.7
+      },
+      {
+       "navn": "Gjemnes",
+       "antall": 659,
+       "prosent": 86.4
+      },
+      {
+       "navn": "Tingvoll",
+       "antall": 766,
+       "prosent": 80.4
+      },
+      {
+       "navn": "Sunndal",
+       "antall": 1787,
+       "prosent": 85.5
+      },
+      {
+       "navn": "Surnadal",
+       "antall": 1529,
+       "prosent": 84.3
+      },
+      {
+       "navn": "Smøla",
+       "antall": 547,
+       "prosent": 81.9
+      },
+      {
+       "navn": "Aure",
+       "antall": 907,
+       "prosent": 83
+      },
+      {
+       "navn": "Volda",
+       "antall": 2220,
+       "prosent": 81.9
+      },
+      {
+       "navn": "Fjord",
+       "antall": 674,
+       "prosent": 81.9
+      },
+      {
+       "navn": "Hustadvika",
+       "antall": 2893,
+       "prosent": 85
+      },
+      {
+       "navn": "Haram",
+       "antall": 2123,
+       "prosent": 83.4
+      },
+      {
+       "navn": "Trondheim - Tråante",
+       "antall": 33604,
+       "prosent": 80.6
+      },
+      {
+       "navn": "Steinkjer - Stïentje",
+       "antall": 5656,
+       "prosent": 83.1
+      },
+      {
+       "navn": "Namsos - Nåavmesjenjaelmie",
+       "antall": 3330,
+       "prosent": 81.8
+      },
+      {
+       "navn": "Frøya",
+       "antall": 919,
+       "prosent": 76.3
+      },
+      {
+       "navn": "Osen",
+       "antall": 273,
+       "prosent": 79.8
+      },
+      {
+       "navn": "Oppdal",
+       "antall": 1667,
+       "prosent": 83.1
+      },
+      {
+       "navn": "Rennebu",
+       "antall": 657,
+       "prosent": 83.7
+      },
+      {
+       "navn": "Røros - Rossen",
+       "antall": 1538,
+       "prosent": 84.6
+      },
+      {
+       "navn": "Holtålen",
+       "antall": 581,
+       "prosent": 85.4
+      },
+      {
+       "navn": "Midtre Gauldal",
+       "antall": 1313,
+       "prosent": 82.4
+      },
+      {
+       "navn": "Melhus",
+       "antall": 3214,
+       "prosent": 82.6
+      },
+      {
+       "navn": "Skaun",
+       "antall": 1392,
+       "prosent": 81.9
+      },
+      {
+       "navn": "Malvik",
+       "antall": 2264,
+       "prosent": 78.8
+      },
+      {
+       "navn": "Selbu",
+       "antall": 1024,
+       "prosent": 84.2
+      },
+      {
+       "navn": "Tydal",
+       "antall": 236,
+       "prosent": 80.5
+      },
+      {
+       "navn": "Meråker",
+       "antall": 624,
+       "prosent": 85.5
+      },
+      {
+       "navn": "Stjørdal",
+       "antall": 5129,
+       "prosent": 84
+      },
+      {
+       "navn": "Frosta",
+       "antall": 650,
+       "prosent": 81.3
+      },
+      {
+       "navn": "Levanger - Levangke",
+       "antall": 4333,
+       "prosent": 83
+      },
+      {
+       "navn": "Verdal",
+       "antall": 3435,
+       "prosent": 84.8
+      },
+      {
+       "navn": "Snåase - Snåsa",
+       "antall": 519,
+       "prosent": 80.2
+      },
+      {
+       "navn": "Lierne",
+       "antall": 365,
+       "prosent": 85.1
+      },
+      {
+       "navn": "Raarvihke - Røyrvik",
+       "antall": 129,
+       "prosent": 82.7
+      },
+      {
+       "navn": "Namsskogan",
+       "antall": 216,
+       "prosent": 78.8
+      },
+      {
+       "navn": "Grong",
+       "antall": 595,
+       "prosent": 82.3
+      },
+      {
+       "navn": "Høylandet",
+       "antall": 320,
+       "prosent": 83.3
+      },
+      {
+       "navn": "Overhalla",
+       "antall": 758,
+       "prosent": 82.6
+      },
+      {
+       "navn": "Flatanger",
+       "antall": 301,
+       "prosent": 77.4
+      },
+      {
+       "navn": "Leka",
+       "antall": 181,
+       "prosent": 82.6
+      },
+      {
+       "navn": "Inderøy",
+       "antall": 1614,
+       "prosent": 82.4
+      },
+      {
+       "navn": "Indre Fosen",
+       "antall": 2485,
+       "prosent": 85.4
+      },
+      {
+       "navn": "Heim",
+       "antall": 1556,
+       "prosent": 83.9
+      },
+      {
+       "navn": "Hitra",
+       "antall": 1065,
+       "prosent": 80.9
+      },
+      {
+       "navn": "Ørland",
+       "antall": 2252,
+       "prosent": 79.8
+      },
+      {
+       "navn": "Åfjord",
+       "antall": 1100,
+       "prosent": 82.5
+      },
+      {
+       "navn": "Orkland",
+       "antall": 4268,
+       "prosent": 83.4
+      },
+      {
+       "navn": "Nærøysund",
+       "antall": 1925,
+       "prosent": 80.4
+      },
+      {
+       "navn": "Rindal",
+       "antall": 509,
+       "prosent": 85.8
+      },
+      {
+       "navn": "Tromsø",
+       "antall": 12037,
+       "prosent": 78.2
+      },
+      {
+       "navn": "Harstad - Hárstták",
+       "antall": 5440,
+       "prosent": 82.5
+      },
+      {
+       "navn": "Kvæfjord",
+       "antall": 701,
+       "prosent": 80.1
+      },
+      {
+       "navn": "Dielddanuorri - Tjeldsund",
+       "antall": 1174,
+       "prosent": 83.8
+      },
+      {
+       "navn": "Ibestad",
+       "antall": 419,
+       "prosent": 81.5
+      },
+      {
+       "navn": "Gratangen - Rivtták",
+       "antall": 294,
+       "prosent": 82.4
+      },
+      {
+       "navn": "Loabák - Lavangen",
+       "antall": 259,
+       "prosent": 83.5
+      },
+      {
+       "navn": "Bardu",
+       "antall": 834,
+       "prosent": 85.8
+      },
+      {
+       "navn": "Salangen",
+       "antall": 518,
+       "prosent": 79.4
+      },
+      {
+       "navn": "Målselv",
+       "antall": 1389,
+       "prosent": 81.7
+      },
+      {
+       "navn": "Sørreisa",
+       "antall": 745,
+       "prosent": 82
+      },
+      {
+       "navn": "Dyrøy",
+       "antall": 326,
+       "prosent": 82.7
+      },
+      {
+       "navn": "Senja",
+       "antall": 3284,
+       "prosent": 81.3
+      },
+      {
+       "navn": "Balsfjord",
+       "antall": 1343,
+       "prosent": 81.8
+      },
+      {
+       "navn": "Karlsøy",
+       "antall": 656,
+       "prosent": 81.7
+      },
+      {
+       "navn": "Lyngen - Ivgu - Yykeä",
+       "antall": 802,
+       "prosent": 83.2
+      },
+      {
+       "navn": "Storfjord - Omasvuotna - Omasvuono",
+       "antall": 510,
+       "prosent": 83.7
+      },
+      {
+       "navn": "Gáivuotna - Kåfjord - Kaivuono",
+       "antall": 568,
+       "prosent": 84.3
+      },
+      {
+       "navn": "Skjervøy",
+       "antall": 601,
+       "prosent": 82.1
+      },
+      {
+       "navn": "Nordreisa - Ráisa - Raisi",
+       "antall": 1058,
+       "prosent": 80.2
+      },
+      {
+       "navn": "Kvænangen",
+       "antall": 314,
+       "prosent": 78.9
+      },
+      {
+       "navn": "Bodø",
+       "antall": 9606,
+       "prosent": 81.5
+      },
+      {
+       "navn": "Narvik",
+       "antall": 4849,
+       "prosent": 79.8
+      },
+      {
+       "navn": "Bindal",
+       "antall": 437,
+       "prosent": 84.9
+      },
+      {
+       "navn": "Sømna",
+       "antall": 482,
+       "prosent": 82.3
+      },
+      {
+       "navn": "Brønnøy",
+       "antall": 1639,
+       "prosent": 79.8
+      },
+      {
+       "navn": "Vega",
+       "antall": 327,
+       "prosent": 81.5
+      },
+      {
+       "navn": "Vevelstad",
+       "antall": 141,
+       "prosent": 87
+      },
+      {
+       "navn": "Herøy (Nordland)",
+       "antall": 450,
+       "prosent": 80.1
+      },
+      {
+       "navn": "Alstahaug",
+       "antall": 1684,
+       "prosent": 82.1
+      },
+      {
+       "navn": "Leirfjord",
+       "antall": 507,
+       "prosent": 79.7
+      },
+      {
+       "navn": "Vefsn",
+       "antall": 3012,
+       "prosent": 81.7
+      },
+      {
+       "navn": "Grane",
+       "antall": 378,
+       "prosent": 81.8
+      },
+      {
+       "navn": "Aarborte - Hattfjelldal",
+       "antall": 356,
+       "prosent": 81.1
+      },
+      {
+       "navn": "Dønna",
+       "antall": 388,
+       "prosent": 80.7
+      },
+      {
+       "navn": "Nesna",
+       "antall": 387,
+       "prosent": 79.6
+      },
+      {
+       "navn": "Hemnes",
+       "antall": 1098,
+       "prosent": 81.8
+      },
+      {
+       "navn": "Rana - Raane",
+       "antall": 5594,
+       "prosent": 81.6
+      },
+      {
+       "navn": "Lurøy",
+       "antall": 474,
+       "prosent": 82.9
+      },
+      {
+       "navn": "Træna",
+       "antall": 83,
+       "prosent": 82.2
+      },
+      {
+       "navn": "Rødøy",
+       "antall": 292,
+       "prosent": 82.7
+      },
+      {
+       "navn": "Meløy",
+       "antall": 1462,
+       "prosent": 83.8
+      },
+      {
+       "navn": "Gildeskål",
+       "antall": 575,
+       "prosent": 81
+      },
+      {
+       "navn": "Beiarn",
+       "antall": 324,
+       "prosent": 84.6
+      },
+      {
+       "navn": "Saltdal",
+       "antall": 1185,
+       "prosent": 84.1
+      },
+      {
+       "navn": "Fauske - Fuossko",
+       "antall": 2332,
+       "prosent": 82.4
+      },
+      {
+       "navn": "Sørfold - Fuolldá",
+       "antall": 514,
+       "prosent": 84.1
+      },
+      {
+       "navn": "Steigen",
+       "antall": 693,
+       "prosent": 82.4
+      },
+      {
+       "navn": "Lødingen",
+       "antall": 650,
+       "prosent": 84.2
+      },
+      {
+       "navn": "Evenes - Evenášši",
+       "antall": 405,
+       "prosent": 86.2
+      },
+      {
+       "navn": "Røst",
+       "antall": 126,
+       "prosent": 84
+      },
+      {
+       "navn": "Værøy",
+       "antall": 158,
+       "prosent": 83.6
+      },
+      {
+       "navn": "Flakstad",
+       "antall": 332,
+       "prosent": 86.2
+      },
+      {
+       "navn": "Vestvågøy",
+       "antall": 2365,
+       "prosent": 80.7
+      },
+      {
+       "navn": "Vågan",
+       "antall": 2071,
+       "prosent": 82.3
+      },
+      {
+       "navn": "Hadsel",
+       "antall": 1907,
+       "prosent": 81.8
+      },
+      {
+       "navn": "Bø",
+       "antall": 787,
+       "prosent": 83.5
+      },
+      {
+       "navn": "Øksnes",
+       "antall": 993,
+       "prosent": 81.9
+      },
+      {
+       "navn": "Sortland - Suortá",
+       "antall": 2162,
+       "prosent": 81.9
+      },
+      {
+       "navn": "Andøy",
+       "antall": 1182,
+       "prosent": 82.2
+      },
+      {
+       "navn": "Moskenes",
+       "antall": 248,
+       "prosent": 82.4
+      },
+      {
+       "navn": "Hábmer - Hamarøy",
+       "antall": 745,
+       "prosent": 83.1
+      },
+      {
+       "navn": "Alta",
+       "antall": 3380,
+       "prosent": 79.6
+      },
+      {
+       "navn": "Hammerfest - Hámmerfeasta",
+       "antall": 2016,
+       "prosent": 80.3
+      },
+      {
+       "navn": "Sør-Varanger",
+       "antall": 1980,
+       "prosent": 79.5
+      },
+      {
+       "navn": "Vadsø",
+       "antall": 1149,
+       "prosent": 78.6
+      },
+      {
+       "navn": "Kárášjohka - Karasjok",
+       "antall": 545,
+       "prosent": 77.5
+      },
+      {
+       "navn": "Guovdageaidnu - Kautokeino",
+       "antall": 587,
+       "prosent": 82.1
+      },
+      {
+       "navn": "Loppa",
+       "antall": 247,
+       "prosent": 84.3
+      },
+      {
+       "navn": "Hasvik",
+       "antall": 209,
+       "prosent": 79.8
+      },
+      {
+       "navn": "Måsøy",
+       "antall": 279,
+       "prosent": 77.3
+      },
+      {
+       "navn": "Nordkapp",
+       "antall": 666,
+       "prosent": 80.2
+      },
+      {
+       "navn": "Porsanger - Porsángu - Porsanki",
+       "antall": 953,
+       "prosent": 81.1
+      },
+      {
+       "navn": "Lebesby",
+       "antall": 280,
+       "prosent": 80.7
+      },
+      {
+       "navn": "Gamvik",
+       "antall": 224,
+       "prosent": 78.3
+      },
+      {
+       "navn": "Deatnu - Tana",
+       "antall": 682,
+       "prosent": 82.4
+      },
+      {
+       "navn": "Berlevåg",
+       "antall": 242,
+       "prosent": 87.4
+      },
+      {
+       "navn": "Båtsfjord",
+       "antall": 398,
+       "prosent": 80.6
+      },
+      {
+       "navn": "Vardø",
+       "antall": 477,
+       "prosent": 80
+      },
+      {
+       "navn": "Unjárga - Nesseby",
+       "antall": 254,
+       "prosent": 86.4
+      },
+      {
+       "navn": "Oslo - Oslove",
+       "antall": 90386,
+       "prosent": 75.8
+      }
+     ],
+     "rekkefolge": "antall",
+     "maal": "Andel av befolkningen 62 år og eldre (beregnet)",
+     "total": {
+      "antall": 1036026,
+      "prosent": 81.1
+     },
+     "merknad": "Antall fra Nav per september 2026. Andelen er beregnet med folketallet 62 år og eldre 1. januar 2026 (SSB 07459), så den kan avvike litt fra SSB sine egne andeler. Steder med mange eldre over 67 år har høyere andel, fordi nesten alle over 67 får alderspensjon."
     },
     {
      "id": "bosetting",
@@ -18400,17 +20236,25 @@
       {
        "navn": "Bosatt i Norge",
        "antall": 1023191,
-       "prosent": null
+       "prosent": null,
+       "snitt": null
       },
       {
        "navn": "Bor i utlandet",
        "antall": 105282,
-       "prosent": null
+       "prosent": null,
+       "snitt": 110224
       }
      ],
      "rekkefolge": "fast",
      "maal": null,
      "merknad": "Alderspensjon kan tas med til utlandet. «Bor i utlandet» er pensjonister som ikke er registrert bosatt i Norge. De andre inndelingene gjelder bare dem som bor i Norge.",
+     "snittKilde": {
+      "tittel": "Nav: PST020 Utbetalt alderspensjon. Kjønn, alder og fylke. Gjennomsnittlig årlig beløp",
+      "url": "https://www.nav.no/no/nav-og-samfunn/statistikk/pensjon-statistikk/alderspensjon",
+      "data": "https://www.nav.no/_/attachment/download/f061f03d-4168-4a7c-95fc-b9548dcd9306:808480546bbe69b054c3687f97b33d82fbd13728/2025_4kv_PST020%20Utbetalt%20alderspensjon.%20Kjonn,%20alder%20og%20fylke.%20Aar.%20Tidsserie.xlsx"
+     },
+     "snittAar": "2025",
      "total": {
       "antall": 1128473,
       "prosent": null

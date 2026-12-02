@@ -182,6 +182,50 @@ const alders: Dim[] = [];
     { merknad: 'SSB fordeler bare pensjonister fra 62 til 74 år etter landbakgrunn. Tallene er antall personer.' }));
   alders.push(dim('pensjonsgrad', 'Pensjonsgrad (62–74 år)', await ssb('11730', { Kjonn: 'Begge kjønn', Alder: '62-74 år' }, 'PensjonsGrad', { utelat: ['Alle pensjonsgrader'] }), 'fast',
     { merknad: 'Hvor stor del av pensjonen som tas ut. Med gradert uttak kan resten tas ut senere, og pensjonen blir da høyere per år.' }));
+  // Nav: snitt utbetalt per år etter kjønn, fylke og bosted (PST020), og antall per kommune (PST011)
+  const NAVP = 'https://www.nav.no/no/nav-og-samfunn/statistikk/pensjon-statistikk/alderspensjon';
+  const side = await (await hent(NAVP)).text();
+  const lenke = (kode: string) => { const h = side.match(new RegExp(`href="([^"]*${kode}[^"]*\\.xlsx)"`))?.[1]; if (!h) throw new Error(`Fant ikke Navs tabell ${kode}`); return 'https://www.nav.no' + h.replace(/&amp;/g, '&'); };
+  const lagre = async (url: string, navn: string) => { const dir = join(ROOT, 'data/raw'); mkdirSync(dir, { recursive: true }); const f = join(dir, navn); writeFileSync(f, Buffer.from(await (await hent(url)).arrayBuffer())); return f; };
+  {
+    const url = lenke('PST020'), f = await lagre(url, 'nav-alderspensjon-belop.xlsx');
+    const snittKilde = { tittel: 'Nav: PST020 Utbetalt alderspensjon. Kjønn, alder og fylke. Gjennomsnittlig årlig beløp', url: NAVP, data: url };
+    // Hvert ark: en rad med årstall, så rader med navn og ett tall per år. Bruker siste år.
+    const ark = (n: number) => { const r = readXlsx(f, n); const h = r.find((x) => x.filter((c) => typeof c === 'number' && c > 2000 && c < 2100).length > 3)!;
+      const col = h.reduce((a: number, c, i) => (typeof c === 'number' && c > 2000 && c < 2100 ? i : a), -1);
+      const navn = (x: (string | number | null)[]) => x.find((c) => typeof c === 'string') as string | undefined; // navnet står i ulik kolonne i hvert ark
+      return { aar: String(h[col]), rader: r.filter((x) => typeof x[col] === 'number' && navn(x) && x !== h).map((x) => ({ navn: navn(x)!.trim(), v: x[col] as number })) }; };
+    const kj = ark(3), fy = ark(4);
+    // «Kjønn og alder» har «I alt» først for kvinner og så for menn
+    const iAlt = kj.rader.filter((r) => r.navn === 'I alt').map((r) => r.v);
+    if (iAlt.length !== 2) throw new Error('PST020: fant ikke snitt for kvinner og menn');
+    const sett = (id: string, finn: (navn: string) => number | undefined) => { const d = alders.find((x) => x.id === id)!;
+      for (const r of d.rader) (r as any).snitt = Math.round(finn(r.navn) ?? NaN) || null;
+      Object.assign(d, { snittKilde, snittAar: kj.aar }); };
+    sett('kjonn', (n) => (n === 'Kvinner' ? iAlt[0] : n === 'Menn' ? iAlt[1] : undefined));
+    const del = (n: string) => n.split(' - ')[0].trim().toLowerCase();
+    sett('fylke', (n) => fy.rader.find((r) => del(r.navn) === del(n))?.v);
+    sett('bosetting', (n) => (n === 'Bor i utlandet' ? fy.rader.find((r) => r.navn === 'Utland')?.v : undefined));
+    const land = fy.rader.find((r) => r.navn === 'I alt')!.v;
+    for (const id of ['kjonn', 'fylke']) (alders.find((x) => x.id === id) as any).snittLand = Math.round(land);
+    if (alders.find((x) => x.id === 'fylke')!.rader.some((r: any) => !r.snitt)) throw new Error('PST020: snitt mangler for et fylke');
+  }
+  {
+    // Antall per kommune (september), og andel av folketallet 62 år og eldre 1. januar samme år (SSB 07459)
+    const url = lenke('PST011'), f = await lagre(url, 'nav-alderspensjon-kommune.xlsx');
+    const r = readXlsx(f, 2), h = r.find((x) => x.some((c) => c === 'Kommunenavn'))!;
+    const col = h.reduce((a: number, c, i) => (typeof c === 'number' && c > 2000 ? i : a), -1), aar = String(h[col]);
+    const kNr = h.findIndex((c) => c === 'Kommune-nummer'), kNavn = h.findIndex((c) => c === 'Kommunenavn');
+    const rader = r.filter((x) => /^\d{4}$/.test(String(x[kNr] ?? '')) && typeof x[col] === 'number' && (x[col] as number) > 0).map((x) => ({ kode: String(x[kNr]), navn: String(x[kNavn]).trim(), antall: x[col] as number }));
+    const b = await ssbKryss('07459', { Region: (c) => nyKommune(c), Kjonn: () => true, Alder: (c) => parseInt(c, 10) >= 62, ContentsCode: () => true }, aar);
+    const bef = new Map<string, number>(); for (const x of b.rows) bef.set(x.kode.Region, (bef.get(x.kode.Region) ?? 0) + (x.v ?? 0));
+    const kom = rader.filter((x) => bef.get(x.kode)).map((x) => ({ navn: x.navn, antall: x.antall, prosent: Math.round(x.antall / bef.get(x.kode)! * 1000) / 10 }));
+    if (kom.length < 340) throw new Error(`PST011: bare ${kom.length} kommuner med folketall`);
+    const sumA = kom.reduce((t, x) => t + x.antall, 0), sumB = rader.filter((x) => bef.get(x.kode)).reduce((t, x) => t + bef.get(x.kode)!, 0);
+    alders.splice(alders.findIndex((d) => d.id === 'fylke') + 1, 0, { id: 'kommune', navn: 'Kommune', aar, kilde: { tittel: 'Nav: PST011 Antall alderspensjonister fordelt på kommune', url: NAVP, data: url },
+      uttrekk: `Per september ${aar}`, rader: kom, rekkefolge: 'antall', maal: 'Andel av befolkningen 62 år og eldre (beregnet)', total: { antall: sumA, prosent: Math.round(sumA / sumB * 1000) / 10 },
+      merknad: `Antall fra Nav per september ${aar}. Andelen er beregnet med folketallet 62 år og eldre 1. januar ${aar} (SSB 07459), så den kan avvike litt fra SSB sine egne andeler. Steder med mange eldre over 67 år har høyere andel, fordi nesten alle over 67 får alderspensjon.` } as any);
+  }
   // Disse dekker en annen gruppe enn de andre (bare 62–74 år, eller også de som bor i utlandet), så totalen er summen av radene
   for (const d of alders) if (['bosetting', 'landbakgrunn', 'pensjonsgrad'].includes(d.id)) d.total = { antall: d.rader.reduce((a, r) => a + r.antall, 0), prosent: null };
 }
