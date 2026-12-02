@@ -1,0 +1,2529 @@
+{
+ "hentet": "2026-12-02",
+ "skoler": 281,
+ "elever": {
+  "gs": 31818,
+  "vgs": 1172
+ },
+ "kilde": {
+  "tittel": "Utdanningsdirektoratet: Nasjonalt skoleregister (NSR), private skoler med elevtall og skoleeier",
+  "url": "https://data-nsr.udir.no/swagger/index.html",
+  "data": "https://data-nsr.udir.no/v4/enheter"
+ },
+ "merknad": "Elevtallet er det NSR oppgir for skolen nå. En skole med både grunnskole og videregående deles etter antall trinn. NSR har ikke elevtall for de fleste private videregående skolene, så bare grunnskolene brukes.",
+ "eiere": [
+  {
+   "orgnr": "998152011",
+   "navn": "Stiftelsen Asker International School",
+   "gs": 626,
+   "vgs": 0,
+   "skoler": [
+    "Stiftelsen Asker International School"
+   ]
+  },
+  {
+   "orgnr": "971527056",
+   "navn": "St Sunniva skole",
+   "gs": 510,
+   "vgs": 0,
+   "skoler": [
+    "St Sunniva skole avd Undervisning"
+   ]
+  },
+  {
+   "orgnr": "971526246",
+   "navn": "Rudolf steinerskolen i Oslo Sti",
+   "gs": 366,
+   "vgs": 110,
+   "skoler": [
+    "Rudolf steinerskolen i Oslo Sti"
+   ]
+  },
+  {
+   "orgnr": "976837622",
+   "navn": "Association Du Lycee Francais Rene Cassin D'oslo",
+   "gs": 465,
+   "vgs": 0,
+   "skoler": [
+    "Lycee Francais Rene Cassin Doslo"
+   ]
+  },
+  {
+   "orgnr": "989077716",
+   "navn": "Danielsen barne- og ungdomsskule Sotra",
+   "gs": 441,
+   "vgs": 0,
+   "skoler": [
+    "Danielsen barne- og ungdomsskule Sotra"
+   ]
+  },
+  {
+   "orgnr": "976738454",
+   "navn": "Stiftelse Oslo International School",
+   "gs": 323,
+   "vgs": 97,
+   "skoler": [
+    "Oslo International School"
+   ]
+  },
+  {
+   "orgnr": "827111392",
+   "navn": "Kristelig gymnasium AS",
+   "gs": 408,
+   "vgs": 0,
+   "skoler": [
+    "Kristelig gymnasium AS grunnskole"
+   ]
+  },
+  {
+   "orgnr": "920222315",
+   "navn": "Biss Gausel Sti",
+   "gs": 400,
+   "vgs": 0,
+   "skoler": [
+    "Biss Gausel Sti"
+   ]
+  },
+  {
+   "orgnr": "913893352",
+   "navn": "Wang Ung Oslo AS",
+   "gs": 380,
+   "vgs": 0,
+   "skoler": [
+    "Wang Ung Oslo AS"
+   ]
+  },
+  {
+   "orgnr": "887091552",
+   "navn": "Oks friskole Sti",
+   "gs": 358,
+   "vgs": 0,
+   "skoler": [
+    "Oks friskole Sti"
+   ]
+  },
+  {
+   "orgnr": "960496671",
+   "navn": "International School Of Stavanger Sti",
+   "gs": 259,
+   "vgs": 78,
+   "skoler": [
+    "International School Of Stavanger avd Undervisning"
+   ]
+  },
+  {
+   "orgnr": "998182670",
+   "navn": "Kristen friskole AS",
+   "gs": 325,
+   "vgs": 0,
+   "skoler": [
+    "Kristen friskole AS"
+   ]
+  },
+  {
+   "orgnr": "971561688",
+   "navn": "St Paul skole",
+   "gs": 325,
+   "vgs": 0,
+   "skoler": [
+    "St Paul skole"
+   ]
+  },
+  {
+   "orgnr": "971521767",
+   "navn": "Stiftelsen Rudolf steinerskolen Nesodden",
+   "gs": 299,
+   "vgs": 0,
+   "skoler": [
+    "Rudolf steinerskolen stiftelsen avd Undervisning"
+   ]
+  },
+  {
+   "orgnr": "936269044",
+   "navn": "Birralee International School Trondheim AS",
+   "gs": 293,
+   "vgs": 0,
+   "skoler": [
+    "Birralee International School Trondheim AS avd skole"
+   ]
+  },
+  {
+   "orgnr": "989041827",
+   "navn": "Tryggheim Skular AS",
+   "gs": 288,
+   "vgs": 0,
+   "skoler": [
+    "Tryggheim ungdomsskule"
+   ]
+  },
+  {
+   "orgnr": "971492627",
+   "navn": "Stiftelsen Den Tysk-Norske skolen i Oslo",
+   "gs": 211,
+   "vgs": 70,
+   "skoler": [
+    "Stiftelsen Den Tysk-Norske skolen i Oslo avd grunnskole og videregående"
+   ]
+  },
+  {
+   "orgnr": "990599068",
+   "navn": "Norges Toppidrettsgymnas ungdomsskole Bærum AS",
+   "gs": 270,
+   "vgs": 0,
+   "skoler": [
+    "Norges Toppidrettsgymnas ungdomsskole Bærum AS"
+   ]
+  },
+  {
+   "orgnr": "989077554",
+   "navn": "Foreningen Danielsen ungdomsskole Bergen",
+   "gs": 270,
+   "vgs": 0,
+   "skoler": [
+    "Foreningen Danielsen ungdomsskole Bergen"
+   ]
+  },
+  {
+   "orgnr": "813436612",
+   "navn": "Childrens International School Moss AS",
+   "gs": 268,
+   "vgs": 0,
+   "skoler": [
+    "Children's International School Moss AS"
+   ]
+  },
+  {
+   "orgnr": "920314988",
+   "navn": "Childrens International School Sarpsborg AS",
+   "gs": 267,
+   "vgs": 0,
+   "skoler": [
+    "Childrens International School Sarpsborg AS"
+   ]
+  },
+  {
+   "orgnr": "977506832",
+   "navn": "Stiftelsen for steinerskolen på Nordstrand",
+   "gs": 264,
+   "vgs": 0,
+   "skoler": [
+    "Steinerskolen på Nordstrand"
+   ]
+  },
+  {
+   "orgnr": "984179782",
+   "navn": "Steinerskolen i Trondheim",
+   "gs": 263,
+   "vgs": 0,
+   "skoler": [
+    "Steinerskolen i Trondheim grunnskole"
+   ]
+  },
+  {
+   "orgnr": "871496722",
+   "navn": "Skagerak International School Sti",
+   "gs": 199,
+   "vgs": 60,
+   "skoler": [
+    "Skagerak International School Sti"
+   ]
+  },
+  {
+   "orgnr": "987769947",
+   "navn": "Bergen Kristne grunnskole",
+   "gs": 237,
+   "vgs": 0,
+   "skoler": [
+    "Bergen Kristne grunnskole"
+   ]
+  },
+  {
+   "orgnr": "971533110",
+   "navn": "Stiftelsen steinerskolen på Hedemarken",
+   "gs": 210,
+   "vgs": 24,
+   "skoler": [
+    "Helsepedagogisk steinerskole på Hedemarken",
+    "Steinerskolen på Hedemarken avd grunnskolen Ottestad"
+   ]
+  },
+  {
+   "orgnr": "976596471",
+   "navn": "Stiftelsen Møre barne- og Ungdomsskule, Ålesund",
+   "gs": 233,
+   "vgs": 0,
+   "skoler": [
+    "Stiftelsen Møre barne- og Ungdomsskule, Ålesund"
+   ]
+  },
+  {
+   "orgnr": "996741206",
+   "navn": "Childrens International School Fredrikstad AS",
+   "gs": 231,
+   "vgs": 0,
+   "skoler": [
+    "Childrens International School Fredrikstad AS"
+   ]
+  },
+  {
+   "orgnr": "818476272",
+   "navn": "Biss Sentrum AS",
+   "gs": 231,
+   "vgs": 0,
+   "skoler": [
+    "Biss Sentrum AS"
+   ]
+  },
+  {
+   "orgnr": "979747187",
+   "navn": "Steinerskolen i Vestfold Sti",
+   "gs": 230,
+   "vgs": 0,
+   "skoler": [
+    "Steinerskolen i Vestfold"
+   ]
+  },
+  {
+   "orgnr": "977456436",
+   "navn": "Skauen Kristelige skole",
+   "gs": 230,
+   "vgs": 0,
+   "skoler": [
+    "Skauen Kristelige skole"
+   ]
+  },
+  {
+   "orgnr": "886847262",
+   "navn": "Stiftelsen Trondheim International School",
+   "gs": 225,
+   "vgs": 0,
+   "skoler": [
+    "Stiftelsen Trondheim International School"
+   ]
+  },
+  {
+   "orgnr": "989099736",
+   "navn": "Oasen skole Birkelid AS",
+   "gs": 222,
+   "vgs": 0,
+   "skoler": [
+    "Oasen skole Birkelid AS"
+   ]
+  },
+  {
+   "orgnr": "971537779",
+   "navn": "Stiftelsen Oslo montessoriskole",
+   "gs": 220,
+   "vgs": 0,
+   "skoler": [
+    "Oslo montessoriskole"
+   ]
+  },
+  {
+   "orgnr": "915018084",
+   "navn": "Stiftelsen Romerike International School",
+   "gs": 215,
+   "vgs": 0,
+   "skoler": [
+    "Stiftelsen Romerike International School"
+   ]
+  },
+  {
+   "orgnr": "996548562",
+   "navn": "Stiftelsen Arendal International School",
+   "gs": 211,
+   "vgs": 0,
+   "skoler": [
+    "Arendal International School (Ais)"
+   ]
+  },
+  {
+   "orgnr": "998191459",
+   "navn": "Norlights International School Oslo AS",
+   "gs": 162,
+   "vgs": 48,
+   "skoler": [
+    "Norlights International School Oslo AS"
+   ]
+  },
+  {
+   "orgnr": "914128307",
+   "navn": "Drottningborg ungdomsskole AS",
+   "gs": 209,
+   "vgs": 0,
+   "skoler": [
+    "Drottningborg ungdomsskole AS"
+   ]
+  },
+  {
+   "orgnr": "971561335",
+   "navn": "Rudolf steinerskolen i Bergen Sti",
+   "gs": 157,
+   "vgs": 47,
+   "skoler": [
+    "Rudolf steinerskolen i Bergen Sti skolen"
+   ]
+  },
+  {
+   "orgnr": "U90099009",
+   "navn": "Den norske skole - Costa Blanca",
+   "gs": 155,
+   "vgs": 46,
+   "skoler": [
+    "Den norske skole - Costa Blanca"
+   ]
+  },
+  {
+   "orgnr": "992939257",
+   "navn": "Stiftelsen Tromsø International School",
+   "gs": 201,
+   "vgs": 0,
+   "skoler": [
+    "Stiftelsen Tromsø International School"
+   ]
+  },
+  {
+   "orgnr": "971546417",
+   "navn": "Stiftelsen Hedemarken friskole -Ungdom i Oppdrags Kristne grunnskole",
+   "gs": 200,
+   "vgs": 0,
+   "skoler": [
+    "Hedemarken friskole"
+   ]
+  },
+  {
+   "orgnr": "985922292",
+   "navn": "Stiftelsen International School Telemark",
+   "gs": 199,
+   "vgs": 0,
+   "skoler": [
+    "Stiftelsen International School Telemark"
+   ]
+  },
+  {
+   "orgnr": "974412020",
+   "navn": "Stiftelsen International School Of Bergen",
+   "gs": 199,
+   "vgs": 0,
+   "skoler": [
+    "International School Of Bergen"
+   ]
+  },
+  {
+   "orgnr": "971521902",
+   "navn": "Stiftelsen steinerskolen i Bærum",
+   "gs": 197,
+   "vgs": 0,
+   "skoler": [
+    "Steinerskolen i Bærum Grunnskoleundervisning"
+   ]
+  },
+  {
+   "orgnr": "922123470",
+   "navn": "Norges Toppidrettsgymnas ungdomsskole Bergen AS",
+   "gs": 196,
+   "vgs": 0,
+   "skoler": [
+    "Norges Toppidrettsgymnas ungdomsskole Bergen AS"
+   ]
+  },
+  {
+   "orgnr": "984545576",
+   "navn": "Stiftelsen Kongsberg International School",
+   "gs": 192,
+   "vgs": 0,
+   "skoler": [
+    "Stiftelsen Kongsberg International School"
+   ]
+  },
+  {
+   "orgnr": "816667232",
+   "navn": "Norges Realfagsungdomsskole Sandvika AS",
+   "gs": 192,
+   "vgs": 0,
+   "skoler": [
+    "Norges Realfagsungdomsskole Sandvika AS"
+   ]
+  },
+  {
+   "orgnr": "918473114",
+   "navn": "Wang Ung Follo AS",
+   "gs": 190,
+   "vgs": 0,
+   "skoler": [
+    "Wang Ung Follo AS"
+   ]
+  },
+  {
+   "orgnr": "916551045",
+   "navn": "Wang Romerike AS",
+   "gs": 95,
+   "vgs": 95,
+   "skoler": [
+    "Wang Romerike AS"
+   ]
+  },
+  {
+   "orgnr": "916598645",
+   "navn": "Norges Toppidrettsgymnas ungdomsskole Asker AS",
+   "gs": 188,
+   "vgs": 0,
+   "skoler": [
+    "Norges Toppidrettsgymnas ungdomsskole Asker AS"
+   ]
+  },
+  {
+   "orgnr": "971554940",
+   "navn": "Steinerskolen i Stavanger Sti",
+   "gs": 187,
+   "vgs": 0,
+   "skoler": [
+    "Steinerskolen Stavanger grunnskole"
+   ]
+  },
+  {
+   "orgnr": "971548215",
+   "navn": "St. Franciskus skole",
+   "gs": 187,
+   "vgs": 0,
+   "skoler": [
+    "St. Franciskus skole"
+   ]
+  },
+  {
+   "orgnr": "977154677",
+   "navn": "Stiftelsen steinerskolen på Skjold",
+   "gs": 180,
+   "vgs": 7,
+   "skoler": [
+    "Steinerskolen på Skjold Helseped Avdeling",
+    "Stiftelsen steinerskolen på Skjold"
+   ]
+  },
+  {
+   "orgnr": "995350076",
+   "navn": "Wang Tønsberg AS",
+   "gs": 93,
+   "vgs": 93,
+   "skoler": [
+    "Wang Tønsberg AS"
+   ]
+  },
+  {
+   "orgnr": "971522585",
+   "navn": "Steinerskolen i Asker Sti",
+   "gs": 184,
+   "vgs": 0,
+   "skoler": [
+    "Steinerskolen i Asker skole"
+   ]
+  },
+  {
+   "orgnr": "971519479",
+   "navn": "Stiftelsen steinerskolen i Fredrikstad",
+   "gs": 184,
+   "vgs": 0,
+   "skoler": [
+    "Steinerskolen i Fredrikstad"
+   ]
+  },
+  {
+   "orgnr": "913437497",
+   "navn": "Gjøvikregionen International School Sti",
+   "gs": 183,
+   "vgs": 0,
+   "skoler": [
+    "Gjøvikregionen International School Sti"
+   ]
+  },
+  {
+   "orgnr": "918293876",
+   "navn": "Wang Ung Sandefjord AS",
+   "gs": 182,
+   "vgs": 0,
+   "skoler": [
+    "Wang Ung Sandefjord AS"
+   ]
+  },
+  {
+   "orgnr": "996678628",
+   "navn": "Danielsen ungdomsskule Frekhaug AS",
+   "gs": 180,
+   "vgs": 0,
+   "skoler": [
+    "Danielsen ungdomsskule Frekhaug AS"
+   ]
+  },
+  {
+   "orgnr": "988114146",
+   "navn": "Wang Fredrikstad AS",
+   "gs": 90,
+   "vgs": 90,
+   "skoler": [
+    "Wang Fredrikstad AS"
+   ]
+  },
+  {
+   "orgnr": "989695983",
+   "navn": "Granly skole",
+   "gs": 180,
+   "vgs": 0,
+   "skoler": [
+    "Granly skole"
+   ]
+  },
+  {
+   "orgnr": "916551215",
+   "navn": "Wang Ung Stavanger AS",
+   "gs": 180,
+   "vgs": 0,
+   "skoler": [
+    "Wang Ung Stavanger AS"
+   ]
+  },
+  {
+   "orgnr": "916551231",
+   "navn": "Wang Ung Sandnes AS",
+   "gs": 180,
+   "vgs": 0,
+   "skoler": [
+    "Wang Ung Sandnes AS"
+   ]
+  },
+  {
+   "orgnr": "911730359",
+   "navn": "Kristen friskole Klippen AS",
+   "gs": 179,
+   "vgs": 0,
+   "skoler": [
+    "Kfskolen - Jørpeland"
+   ]
+  },
+  {
+   "orgnr": "985458030",
+   "navn": "Stiftelsen steinerskolen i Arendal",
+   "gs": 178,
+   "vgs": 0,
+   "skoler": [
+    "Stiftelsen steinerskolen i Arendal"
+   ]
+  },
+  {
+   "orgnr": "971526459",
+   "navn": "Ryenberget skole",
+   "gs": 178,
+   "vgs": 0,
+   "skoler": [
+    "Ryenberget skole"
+   ]
+  },
+  {
+   "orgnr": "998084288",
+   "navn": "Danielsen ungdomsskole Karmøy AS",
+   "gs": 177,
+   "vgs": 0,
+   "skoler": [
+    "Danielsen ungdomsskole Karmøy AS"
+   ]
+  },
+  {
+   "orgnr": "984396732",
+   "navn": "Nidaros idrettsungdomsskole Sti",
+   "gs": 174,
+   "vgs": 0,
+   "skoler": [
+    "Nidaros idrettsungdomsskole Sti"
+   ]
+  },
+  {
+   "orgnr": "989066374",
+   "navn": "Sandnes friskole AS",
+   "gs": 171,
+   "vgs": 0,
+   "skoler": [
+    "Sandnes friskole AS"
+   ]
+  },
+  {
+   "orgnr": "987017708",
+   "navn": "Stiftelsen Møre barne- og ungdomsskule",
+   "gs": 169,
+   "vgs": 0,
+   "skoler": [
+    "Møre barne- og ungdomsskule"
+   ]
+  },
+  {
+   "orgnr": "915098584",
+   "navn": "Sandnes International School AS",
+   "gs": 164,
+   "vgs": 0,
+   "skoler": [
+    "Sandnes International School AS"
+   ]
+  },
+  {
+   "orgnr": "884034582",
+   "navn": "Lørenskog friskole",
+   "gs": 163,
+   "vgs": 0,
+   "skoler": [
+    "Lørenskog friskole"
+   ]
+  },
+  {
+   "orgnr": "971523212",
+   "navn": "Rudolf steinerskolen Lørenskog Sti",
+   "gs": 163,
+   "vgs": 0,
+   "skoler": [
+    "Rudolf steinerskolen Lørenskog Sti"
+   ]
+  },
+  {
+   "orgnr": "982185831",
+   "navn": "Stiftelsen steinerskolen på Rotvoll",
+   "gs": 125,
+   "vgs": 37,
+   "skoler": [
+    "Stiftelsen steinerskolen Rotvoll"
+   ]
+  },
+  {
+   "orgnr": "958087322",
+   "navn": "Stiftelsen Rudolf steinerskolen i Moss",
+   "gs": 161,
+   "vgs": 0,
+   "skoler": [
+    "Steinerskolen i Moss Grunnskole/Adm"
+   ]
+  },
+  {
+   "orgnr": "962222013",
+   "navn": "Stiftelsen steinerskolen i Indre Østfold",
+   "gs": 161,
+   "vgs": 0,
+   "skoler": [
+    "Stiftelsen steinerskolen i Indre Østfold"
+   ]
+  },
+  {
+   "orgnr": "983409946",
+   "navn": "Stiftelsen Lyngdal Kristne grunnskole",
+   "gs": 160,
+   "vgs": 0,
+   "skoler": [
+    "Stiftelsen Lyngdal Kristne grunnskole"
+   ]
+  },
+  {
+   "orgnr": "911768151",
+   "navn": "Akademiet realfagsskole Oslo AS",
+   "gs": 160,
+   "vgs": 0,
+   "skoler": [
+    "Akademiet realfagsskole Oslo AS"
+   ]
+  },
+  {
+   "orgnr": "915188389",
+   "navn": "Haugesund International School Sti",
+   "gs": 156,
+   "vgs": 0,
+   "skoler": [
+    "Haugesund International School Sti"
+   ]
+  },
+  {
+   "orgnr": "871556032",
+   "navn": "Stiftelsen steinerskolen i Haugesund",
+   "gs": 155,
+   "vgs": 0,
+   "skoler": [
+    "Steinerskolen i Haugesund"
+   ]
+  },
+  {
+   "orgnr": "821230462",
+   "navn": "Skagerak International School, Tønsberg AS",
+   "gs": 155,
+   "vgs": 0,
+   "skoler": [
+    "Skagerak International School, Tønsberg AS"
+   ]
+  },
+  {
+   "orgnr": "993272590",
+   "navn": "Forus friskole AS",
+   "gs": 149,
+   "vgs": 0,
+   "skoler": [
+    "Forus friskole - Bus"
+   ]
+  },
+  {
+   "orgnr": "979554796",
+   "navn": "Stiftelsen montessoriskolen Lyse",
+   "gs": 149,
+   "vgs": 0,
+   "skoler": [
+    "Stiftelsen montessoriskolen Lyse"
+   ]
+  },
+  {
+   "orgnr": "989169556",
+   "navn": "Vårtun Kristne oppvekstsenter SA",
+   "gs": 145,
+   "vgs": 0,
+   "skoler": [
+    "Vårtun Kristne oppvekstsenter SA"
+   ]
+  },
+  {
+   "orgnr": "976320409",
+   "navn": "Stiftelsen Bærum montessoriskole",
+   "gs": 144,
+   "vgs": 0,
+   "skoler": [
+    "Stiftelsen Bærum montessoriskole"
+   ]
+  },
+  {
+   "orgnr": "996787389",
+   "navn": "Hoppensprett Akademiet AS",
+   "gs": 144,
+   "vgs": 0,
+   "skoler": [
+    "Hoppensprett Akademiet AS avd ungdomsskole"
+   ]
+  },
+  {
+   "orgnr": "985621519",
+   "navn": "Alta Kristne grunnskole SA",
+   "gs": 143,
+   "vgs": 0,
+   "skoler": [
+    "Alta Kristne grunnskole SA"
+   ]
+  },
+  {
+   "orgnr": "982671779",
+   "navn": "Stiftelsen montessoriskolen i Bergen",
+   "gs": 142,
+   "vgs": 0,
+   "skoler": [
+    "Stiftelsen montessoriskolen i Bergen"
+   ]
+  },
+  {
+   "orgnr": "993965820",
+   "navn": "Escuela Noruega De Rojales Fundacio De La Comunitat Valenciana",
+   "gs": 108,
+   "vgs": 32,
+   "skoler": [
+    "Den norske skolen i Rojales"
+   ]
+  },
+  {
+   "orgnr": "989695959",
+   "navn": "Moe skole",
+   "gs": 140,
+   "vgs": 0,
+   "skoler": [
+    "Moe skole"
+   ]
+  },
+  {
+   "orgnr": "U90099012",
+   "navn": "Den norske skolen i Malaga",
+   "gs": 107,
+   "vgs": 32,
+   "skoler": [
+    "Den norske skolen i Malaga"
+   ]
+  },
+  {
+   "orgnr": "995614251",
+   "navn": "Aalesund International School Sti",
+   "gs": 136,
+   "vgs": 0,
+   "skoler": [
+    "Aalesund International School Sti"
+   ]
+  },
+  {
+   "orgnr": "996455262",
+   "navn": "Fundacion De La Escuela Noruega De Gran Canaria",
+   "gs": 102,
+   "vgs": 30,
+   "skoler": [
+    "Den norske skole - Gran Canaria"
+   ]
+  },
+  {
+   "orgnr": "915170064",
+   "navn": "Kongshaugen Kristne grunnskole",
+   "gs": 129,
+   "vgs": 0,
+   "skoler": [
+    "Kongshaugen Kristne grunnskole"
+   ]
+  },
+  {
+   "orgnr": "918462201",
+   "navn": "Oasen skole Vennesla AS",
+   "gs": 128,
+   "vgs": 0,
+   "skoler": [
+    "Oasen skole Vennesla AS"
+   ]
+  },
+  {
+   "orgnr": "997912950",
+   "navn": "Oasen skole Strømme AS",
+   "gs": 127,
+   "vgs": 0,
+   "skoler": [
+    "Oasen skole Strømme AS grunnskole"
+   ]
+  },
+  {
+   "orgnr": "997260864",
+   "navn": "Fagerhaug International School AS",
+   "gs": 126,
+   "vgs": 0,
+   "skoler": [
+    "Fagerhaug International School AS"
+   ]
+  },
+  {
+   "orgnr": "911739410",
+   "navn": "Oasen skole Mandal AS",
+   "gs": 123,
+   "vgs": 0,
+   "skoler": [
+    "Oasen skole Mandal AS"
+   ]
+  },
+  {
+   "orgnr": "981381300",
+   "navn": "Steinerskolen i Hurum Sti",
+   "gs": 120,
+   "vgs": 0,
+   "skoler": [
+    "Steinerskolen i Hurum Sti"
+   ]
+  },
+  {
+   "orgnr": "988832480",
+   "navn": "Stiftelsen Stavanger Kristne grunnskole",
+   "gs": 118,
+   "vgs": 0,
+   "skoler": [
+    "Stavanger Kristne grunnskole"
+   ]
+  },
+  {
+   "orgnr": "884715342",
+   "navn": "Stiftelsen nyskolen i Oslo",
+   "gs": 118,
+   "vgs": 0,
+   "skoler": [
+    "Nyskolen i Oslo grunnskole"
+   ]
+  },
+  {
+   "orgnr": "989229575",
+   "navn": "Stiftelsen Trondheim Kristne Grunnskole, tomasskolen",
+   "gs": 117,
+   "vgs": 0,
+   "skoler": [
+    "Stiftelsen Trondheim Kristne Grunnskole, tomasskolen"
+   ]
+  },
+  {
+   "orgnr": "911746298",
+   "navn": "Akademiet realfagsskole Drammen AS",
+   "gs": 115,
+   "vgs": 0,
+   "skoler": [
+    "Akademiet realfagsskole Drammen AS"
+   ]
+  },
+  {
+   "orgnr": "996678644",
+   "navn": "Danielsen ungdomsskole Haugalandet AS",
+   "gs": 114,
+   "vgs": 0,
+   "skoler": [
+    "Danielsen ungdomsskole Haugalandet AS"
+   ]
+  },
+  {
+   "orgnr": "886879822",
+   "navn": "Stiftelsen Steinkjer montessoriskole",
+   "gs": 114,
+   "vgs": 0,
+   "skoler": [
+    "Steinkjer montessoriskole"
+   ]
+  },
+  {
+   "orgnr": "976202961",
+   "navn": "Rosendal skole",
+   "gs": 114,
+   "vgs": 0,
+   "skoler": [
+    "Rosendal skole"
+   ]
+  },
+  {
+   "orgnr": "912360148",
+   "navn": "Hoppensprett Akademiet Brårud AS",
+   "gs": 114,
+   "vgs": 0,
+   "skoler": [
+    "Hoppensprett Akademiet Brårud AS"
+   ]
+  },
+  {
+   "orgnr": "987789948",
+   "navn": "Jærtun Lutherske friskule",
+   "gs": 113,
+   "vgs": 0,
+   "skoler": [
+    "Jærtun Lutherske friskule"
+   ]
+  },
+  {
+   "orgnr": "987098570",
+   "navn": "Holmestrand Internasjonale montessoriskole Sti",
+   "gs": 112,
+   "vgs": 0,
+   "skoler": [
+    "Holmestrand Internasjonale montessoriskole Sti"
+   ]
+  },
+  {
+   "orgnr": "987649348",
+   "navn": "Samfundets skole Sentrum AS",
+   "gs": 110,
+   "vgs": 0,
+   "skoler": [
+    "Samfundets skole Sentrum"
+   ]
+  },
+  {
+   "orgnr": "915188702",
+   "navn": "Neverdal Enspire skole AS",
+   "gs": 110,
+   "vgs": 0,
+   "skoler": [
+    "Neverdal Enspire skole AS"
+   ]
+  },
+  {
+   "orgnr": "911604736",
+   "navn": "Tryggheim Strand AS",
+   "gs": 110,
+   "vgs": 0,
+   "skoler": [
+    "Tryggheim Strand AS"
+   ]
+  },
+  {
+   "orgnr": "896718932",
+   "navn": "Sørhåland barneskole AS",
+   "gs": 108,
+   "vgs": 0,
+   "skoler": [
+    "Sørhåland barneskole AS"
+   ]
+  },
+  {
+   "orgnr": "987770333",
+   "navn": "Nordhordland Kristne grunnskole",
+   "gs": 106,
+   "vgs": 0,
+   "skoler": [
+    "Nordhordland Kristne grunnskole"
+   ]
+  },
+  {
+   "orgnr": "986775560",
+   "navn": "Stiftelsen Davinci montessoriskole",
+   "gs": 105,
+   "vgs": 0,
+   "skoler": [
+    "Stiftelsen Davinci montessoriskole"
+   ]
+  },
+  {
+   "orgnr": "971521430",
+   "navn": "Steinerskolen i Tromsø Sti",
+   "gs": 102,
+   "vgs": 0,
+   "skoler": [
+    "Steinerskolen i Tromsø Sti"
+   ]
+  },
+  {
+   "orgnr": "992765828",
+   "navn": "Bjørgvin montessoriskole",
+   "gs": 101,
+   "vgs": 0,
+   "skoler": [
+    "Bjørgvin montessoriskole"
+   ]
+  },
+  {
+   "orgnr": "913308263",
+   "navn": "Wang Hamar AS",
+   "gs": 50,
+   "vgs": 50,
+   "skoler": [
+    "Wang Hamar AS"
+   ]
+  },
+  {
+   "orgnr": "971316500",
+   "navn": "Tønsberg Montessori skole Sti",
+   "gs": 97,
+   "vgs": 0,
+   "skoler": [
+    "Tønsberg Montessori skole Sti"
+   ]
+  },
+  {
+   "orgnr": "998124115",
+   "navn": "Olavsborg Kristne skole",
+   "gs": 97,
+   "vgs": 0,
+   "skoler": [
+    "Olavsborg Kristne skole"
+   ]
+  },
+  {
+   "orgnr": "915231160",
+   "navn": "Norges Toppidrettsgymnas ungdomsskole Kongsvinger AS",
+   "gs": 96,
+   "vgs": 0,
+   "skoler": [
+    "Norges Toppidrettsgymnas ungdomsskole Kongsvinger AS"
+   ]
+  },
+  {
+   "orgnr": "815211162",
+   "navn": "Norges Toppidrettsgymnas ungdomsskole Tromsø AS",
+   "gs": 96,
+   "vgs": 0,
+   "skoler": [
+    "Norges Toppidrettsgymnas ungdomsskole Tromsø AS"
+   ]
+  },
+  {
+   "orgnr": "915193110",
+   "navn": "Norges Toppidrettsgymnas ungdomsskole Lillehammer AS",
+   "gs": 96,
+   "vgs": 0,
+   "skoler": [
+    "Norges Toppidrettsgymnas ungdomsskole Lillehammer AS"
+   ]
+  },
+  {
+   "orgnr": "927150646",
+   "navn": "Oasen skole Grenland AS",
+   "gs": 96,
+   "vgs": 0,
+   "skoler": [
+    "Oasen skole Grenland AS"
+   ]
+  },
+  {
+   "orgnr": "971520620",
+   "navn": "Stiftelsen steinerskolen Gjøvik-Toten",
+   "gs": 95,
+   "vgs": 0,
+   "skoler": [
+    "Steinerskolen Gjøvik-Toten"
+   ]
+  },
+  {
+   "orgnr": "922079129",
+   "navn": "Telemark Toppidrett ungdomsskole Porsgrunn AS",
+   "gs": 93,
+   "vgs": 0,
+   "skoler": [
+    "Telemark Toppidrett ungdomsskole Porsgrunn AS"
+   ]
+  },
+  {
+   "orgnr": "916658184",
+   "navn": "Norges Toppidrettsgymnas ungdomsskole Bodø AS",
+   "gs": 93,
+   "vgs": 0,
+   "skoler": [
+    "Norges Toppidrettsgymnas ungdomsskole Bodø AS"
+   ]
+  },
+  {
+   "orgnr": "987307609",
+   "navn": "Buen barne- og ungdomsskole",
+   "gs": 93,
+   "vgs": 0,
+   "skoler": [
+    "Buen barne- og ungdomsskole"
+   ]
+  },
+  {
+   "orgnr": "971539615",
+   "navn": "Stiftelsen steinerskolen i Kristiansand",
+   "gs": 93,
+   "vgs": 0,
+   "skoler": [
+    "Stiftelsen steinerskolen i Kristiansand"
+   ]
+  },
+  {
+   "orgnr": "889710632",
+   "navn": "Stiftelsen Vollen montessoriskole",
+   "gs": 91,
+   "vgs": 0,
+   "skoler": [
+    "Stiftelsen Vollen montessoriskole"
+   ]
+  },
+  {
+   "orgnr": "975791386",
+   "navn": "Elihu Kristne grunnskole",
+   "gs": 91,
+   "vgs": 0,
+   "skoler": [
+    "Elihu Kristne grunnskole"
+   ]
+  },
+  {
+   "orgnr": "915761968",
+   "navn": "Telemark Toppidrett ungdomsskole Skien AS",
+   "gs": 91,
+   "vgs": 0,
+   "skoler": [
+    "Telemark Toppidrett ungdomsskole Skien AS"
+   ]
+  },
+  {
+   "orgnr": "911726548",
+   "navn": "Lofoten montessoriskole AS",
+   "gs": 91,
+   "vgs": 0,
+   "skoler": [
+    "Opdøl montessoriskole Barne og ungdomsskole"
+   ]
+  },
+  {
+   "orgnr": "995263866",
+   "navn": "Danielsen ungdomsskule Osterøy AS",
+   "gs": 90,
+   "vgs": 0,
+   "skoler": [
+    "Danielsen ungdomsskule Osterøy AS"
+   ]
+  },
+  {
+   "orgnr": "976202651",
+   "navn": "Torderød skole Adventistkirkens grunnskole",
+   "gs": 90,
+   "vgs": 0,
+   "skoler": [
+    "Torderød skole Adventistkirkens grunnskole"
+   ]
+  },
+  {
+   "orgnr": "913220846",
+   "navn": "Møre barne- og ungdomsskule Skodje AS",
+   "gs": 90,
+   "vgs": 0,
+   "skoler": [
+    "Møre barne- og ungdomsskule Skodje AS"
+   ]
+  },
+  {
+   "orgnr": "995316242",
+   "navn": "Løkken Verk montessoriskole SA",
+   "gs": 87,
+   "vgs": 0,
+   "skoler": [
+    "Løkken Verk montessoriskole SA"
+   ]
+  },
+  {
+   "orgnr": "971578262",
+   "navn": "Ekrehagen skole Adventistsamfunnets Grunnskoler",
+   "gs": 87,
+   "vgs": 0,
+   "skoler": [
+    "Ekrehagen skole Adventistsamfunnets Grunnskoler"
+   ]
+  },
+  {
+   "orgnr": "993926698",
+   "navn": "Steinsfjorden montessoriskole SA",
+   "gs": 86,
+   "vgs": 0,
+   "skoler": [
+    "Steinsfjorden montessoriskole SA"
+   ]
+  },
+  {
+   "orgnr": "984616570",
+   "navn": "Stiftelsen steinerskolen på Øvre Romerike/Eidsvoll",
+   "gs": 86,
+   "vgs": 0,
+   "skoler": [
+    "Steinerskolen på Eidsvoll"
+   ]
+  },
+  {
+   "orgnr": "998164346",
+   "navn": "Halden montessoriskole AS",
+   "gs": 65,
+   "vgs": 20,
+   "skoler": [
+    "Halden montessoriskole AS"
+   ]
+  },
+  {
+   "orgnr": "971541865",
+   "navn": "Ringerike steinerskole Sti",
+   "gs": 85,
+   "vgs": 0,
+   "skoler": [
+    "Ringerike steinerskole Sti"
+   ]
+  },
+  {
+   "orgnr": "913383745",
+   "navn": "Trondheim idrettsungdomsskole AS",
+   "gs": 85,
+   "vgs": 0,
+   "skoler": [
+    "Trondheim idrettsungdomsskole AS"
+   ]
+  },
+  {
+   "orgnr": "916231539",
+   "navn": "Ringerike Montessori AS",
+   "gs": 85,
+   "vgs": 0,
+   "skoler": [
+    "Ringerike Montessori AS"
+   ]
+  },
+  {
+   "orgnr": "976203070",
+   "navn": "Østmarka skole",
+   "gs": 84,
+   "vgs": 0,
+   "skoler": [
+    "Østmarka skole"
+   ]
+  },
+  {
+   "orgnr": "971520787",
+   "navn": "Steinerskolen i Ålesund",
+   "gs": 84,
+   "vgs": 0,
+   "skoler": [
+    "Steinerskolen Ålesund"
+   ]
+  },
+  {
+   "orgnr": "983424961",
+   "navn": "Hamar Montessori skole Sti",
+   "gs": 83,
+   "vgs": 0,
+   "skoler": [
+    "Hamar Montessori skole Sti"
+   ]
+  },
+  {
+   "orgnr": "987480092",
+   "navn": "St. Eystein skole",
+   "gs": 83,
+   "vgs": 0,
+   "skoler": [
+    "St Eysteins skole"
+   ]
+  },
+  {
+   "orgnr": "926155806",
+   "navn": "Heimdal Friskole, Kristen grunnskole Heimdal",
+   "gs": 83,
+   "vgs": 0,
+   "skoler": [
+    "Heimdal Friskole, Kristen grunnskole Heimdal"
+   ]
+  },
+  {
+   "orgnr": "989432699",
+   "navn": "Fagerhaug Kristne skole SA",
+   "gs": 82,
+   "vgs": 0,
+   "skoler": [
+    "Fagerhaug Kristne skole SA"
+   ]
+  },
+  {
+   "orgnr": "971563184",
+   "navn": "Straumfjordnes skole",
+   "gs": 82,
+   "vgs": 0,
+   "skoler": [
+    "Straumfjordnes skole"
+   ]
+  },
+  {
+   "orgnr": "933113582",
+   "navn": "Drøbak Montessori barneskole AS",
+   "gs": 81,
+   "vgs": 0,
+   "skoler": [
+    "Drøbak Montessori barneskole AS"
+   ]
+  },
+  {
+   "orgnr": "976202376",
+   "navn": "Mokollen skole Adventkirkens grunnskole i Sandefjord",
+   "gs": 79,
+   "vgs": 0,
+   "skoler": [
+    "Mokollen skole"
+   ]
+  },
+  {
+   "orgnr": "952217593",
+   "navn": "Haugesund Toppidrettsgymnas AS",
+   "gs": 39,
+   "vgs": 38,
+   "skoler": [
+    "Haugesund Toppidrettsgymnas AS"
+   ]
+  },
+  {
+   "orgnr": "993916005",
+   "navn": "Narvik montessoriskole Sti",
+   "gs": 77,
+   "vgs": 0,
+   "skoler": [
+    "Narvik montessoriskole Sti"
+   ]
+  },
+  {
+   "orgnr": "913439694",
+   "navn": "Akademiet ungdomsskole Drammen AS",
+   "gs": 75,
+   "vgs": 0,
+   "skoler": [
+    "Akademiet ungdomsskole Drammen AS"
+   ]
+  },
+  {
+   "orgnr": "988978159",
+   "navn": "Nordborg Skoler AS",
+   "gs": 75,
+   "vgs": 0,
+   "skoler": [
+    "Nordborg ungdomsskole"
+   ]
+  },
+  {
+   "orgnr": "976203011",
+   "navn": "Tyrifjord Barne og ungdomsskole Adventistsamfunnets Grunnskoler",
+   "gs": 75,
+   "vgs": 0,
+   "skoler": [
+    "Tyrifjord barne- og ungdomsskole"
+   ]
+  },
+  {
+   "orgnr": "993484407",
+   "navn": "Drøbak Montessori ungdomsskole AS",
+   "gs": 74,
+   "vgs": 0,
+   "skoler": [
+    "Drøbak Montessori ungdomsskole AS"
+   ]
+  },
+  {
+   "orgnr": "926391135",
+   "navn": "Akademiet ungdomsskole Asker AS",
+   "gs": 74,
+   "vgs": 0,
+   "skoler": [
+    "Akademiet ungdomsskole Asker AS"
+   ]
+  },
+  {
+   "orgnr": "976201973",
+   "navn": "Møllebakken skole",
+   "gs": 73,
+   "vgs": 0,
+   "skoler": [
+    "Møllebakken skole"
+   ]
+  },
+  {
+   "orgnr": "918465855",
+   "navn": "Kongsvinger montessoriskole SA",
+   "gs": 73,
+   "vgs": 0,
+   "skoler": [
+    "Kongsvinger montessoriskole SA"
+   ]
+  },
+  {
+   "orgnr": "916607539",
+   "navn": "Stiftelsen Trondheim montessoriskole",
+   "gs": 73,
+   "vgs": 0,
+   "skoler": [
+    "Trondheim Montessori"
+   ]
+  },
+  {
+   "orgnr": "911759500",
+   "navn": "Hjuksebø montessoriskole SA",
+   "gs": 73,
+   "vgs": 0,
+   "skoler": [
+    "Hjuksebø montessoriskole SA"
+   ]
+  },
+  {
+   "orgnr": "985160287",
+   "navn": "Molde friskole Sti",
+   "gs": 72,
+   "vgs": 0,
+   "skoler": [
+    "Molde friskole Sti"
+   ]
+  },
+  {
+   "orgnr": "989695975",
+   "navn": "Bjerkely skole",
+   "gs": 70,
+   "vgs": 0,
+   "skoler": [
+    "Bjerkely skole"
+   ]
+  },
+  {
+   "orgnr": "915202926",
+   "navn": "Haldde montessoriskole SA",
+   "gs": 70,
+   "vgs": 0,
+   "skoler": [
+    "Haldde montessoriskole SA"
+   ]
+  },
+  {
+   "orgnr": "U90099013",
+   "navn": "The Norwegian School in London",
+   "gs": 69,
+   "vgs": 0,
+   "skoler": [
+    "The Norwegian School in London"
+   ]
+  },
+  {
+   "orgnr": "989041819",
+   "navn": "Val Skoler AS",
+   "gs": 69,
+   "vgs": 0,
+   "skoler": [
+    "Val Skoler AS avd grunnskole"
+   ]
+  },
+  {
+   "orgnr": "995320266",
+   "navn": "Norlights montessoriskole Drammen AS",
+   "gs": 68,
+   "vgs": 0,
+   "skoler": [
+    "Norlights montessoriskole Drammen AS"
+   ]
+  },
+  {
+   "orgnr": "995357143",
+   "navn": "Velledalen montessoriskule AS",
+   "gs": 67,
+   "vgs": 0,
+   "skoler": [
+    "Velledalen montessoriskule AS"
+   ]
+  },
+  {
+   "orgnr": "995287811",
+   "navn": "Hildre montessoriskule SA",
+   "gs": 67,
+   "vgs": 0,
+   "skoler": [
+    "Hildre montessoriskule SA"
+   ]
+  },
+  {
+   "orgnr": "996129799",
+   "navn": "Skodvin montessoriskule",
+   "gs": 67,
+   "vgs": 0,
+   "skoler": [
+    "Skodvin montessoriskule"
+   ]
+  },
+  {
+   "orgnr": "985811733",
+   "navn": "Vike montessoriskule SA",
+   "gs": 66,
+   "vgs": 0,
+   "skoler": [
+    "Vike montessoriskule SA"
+   ]
+  },
+  {
+   "orgnr": "987649283",
+   "navn": "Samfundets skole Oftenes AS",
+   "gs": 66,
+   "vgs": 0,
+   "skoler": [
+    "Samfundets skole Oftenes"
+   ]
+  },
+  {
+   "orgnr": "989137913",
+   "navn": "Øya videregående skole",
+   "gs": 33,
+   "vgs": 33,
+   "skoler": [
+    "Øya videregående skole"
+   ]
+  },
+  {
+   "orgnr": "998169070",
+   "navn": "Kragerøskjærgården montessoriskole",
+   "gs": 65,
+   "vgs": 0,
+   "skoler": [
+    "Kragerøskjærgården montessoriskole"
+   ]
+  },
+  {
+   "orgnr": "989075926",
+   "navn": "Foreninga Norheimsund friskule",
+   "gs": 65,
+   "vgs": 0,
+   "skoler": [
+    "Foreninga Norheimsund friskule"
+   ]
+  },
+  {
+   "orgnr": "995312875",
+   "navn": "Bergsbygda montessoriskole",
+   "gs": 64,
+   "vgs": 0,
+   "skoler": [
+    "Bergsbygda montessoriskole"
+   ]
+  },
+  {
+   "orgnr": "991514724",
+   "navn": "Finnskogen montessoriskole SA",
+   "gs": 64,
+   "vgs": 0,
+   "skoler": [
+    "Finnskogen montessoriskole Ba"
+   ]
+  },
+  {
+   "orgnr": "995262487",
+   "navn": "Humanistskolen AS",
+   "gs": 64,
+   "vgs": 0,
+   "skoler": [
+    "Humanistskolen"
+   ]
+  },
+  {
+   "orgnr": "985676593",
+   "navn": "Markabygda montessoriskole SA",
+   "gs": 62,
+   "vgs": 0,
+   "skoler": [
+    "Markabygda montessoriskole SA"
+   ]
+  },
+  {
+   "orgnr": "971534818",
+   "navn": "Stiftelsen Lillehammer steinerskole",
+   "gs": 62,
+   "vgs": 0,
+   "skoler": [
+    "Stiftelsen Lillehammer steinerskole"
+   ]
+  },
+  {
+   "orgnr": "916575823",
+   "navn": "Kongstun Kristne friskole",
+   "gs": 62,
+   "vgs": 0,
+   "skoler": [
+    "Kongstun Kristne friskole"
+   ]
+  },
+  {
+   "orgnr": "U90099006",
+   "navn": "Costa Blanca Undervisning - Albir",
+   "gs": 60,
+   "vgs": 0,
+   "skoler": [
+    "Costa Blanca Undervisning - Albir"
+   ]
+  },
+  {
+   "orgnr": "991288716",
+   "navn": "Bindalseidet skole SA",
+   "gs": 60,
+   "vgs": 0,
+   "skoler": [
+    "Bindalseidet skole SA"
+   ]
+  },
+  {
+   "orgnr": "976756118",
+   "navn": "Stiftelsen steinerskolen i Ås",
+   "gs": 60,
+   "vgs": 0,
+   "skoler": [
+    "Steinerskolen i Ås"
+   ]
+  },
+  {
+   "orgnr": "914544238",
+   "navn": "Stette friskule SA",
+   "gs": 60,
+   "vgs": 0,
+   "skoler": [
+    "Stette friskule SA"
+   ]
+  },
+  {
+   "orgnr": "996707393",
+   "navn": "Jennestad montessoriskole",
+   "gs": 60,
+   "vgs": 0,
+   "skoler": [
+    "Jennestad montessoriskole"
+   ]
+  },
+  {
+   "orgnr": "913416333",
+   "navn": "Norlights montessoriskole Stavanger AS",
+   "gs": 60,
+   "vgs": 0,
+   "skoler": [
+    "Norlights montessoriskole Stavanger AS"
+   ]
+  },
+  {
+   "orgnr": "911724561",
+   "navn": "Overhalla montessoriskole SA",
+   "gs": 60,
+   "vgs": 0,
+   "skoler": [
+    "Overhalla montessoriskole SA"
+   ]
+  },
+  {
+   "orgnr": "976202910",
+   "navn": "Vatneli skole Adventistkirkens grunnskole",
+   "gs": 59,
+   "vgs": 0,
+   "skoler": [
+    "Vatneli skole"
+   ]
+  },
+  {
+   "orgnr": "995289636",
+   "navn": "Hjellvik montessoriskule",
+   "gs": 58,
+   "vgs": 0,
+   "skoler": [
+    "Hjellvik montessoriskule"
+   ]
+  },
+  {
+   "orgnr": "996744485",
+   "navn": "Kvalavåg montessoriskole AS",
+   "gs": 57,
+   "vgs": 0,
+   "skoler": [
+    "Kvalavåg montessoriskole AS"
+   ]
+  },
+  {
+   "orgnr": "998181712",
+   "navn": "Kjølsdalen montessoriskule SA",
+   "gs": 56,
+   "vgs": 0,
+   "skoler": [
+    "Kjølsdalen montessoriskule SA"
+   ]
+  },
+  {
+   "orgnr": "989268767",
+   "navn": "Snåsa montessoriskole SA",
+   "gs": 56,
+   "vgs": 0,
+   "skoler": [
+    "Snåsa montessoriskole SA"
+   ]
+  },
+  {
+   "orgnr": "915024165",
+   "navn": "Kolbeinsvik montessoriskule",
+   "gs": 56,
+   "vgs": 0,
+   "skoler": [
+    "Kolbeinsvik montessoriskule"
+   ]
+  },
+  {
+   "orgnr": "990586055",
+   "navn": "Reisa montessoriskole",
+   "gs": 55,
+   "vgs": 0,
+   "skoler": [
+    "Reisa montessoriskole"
+   ]
+  },
+  {
+   "orgnr": "998127688",
+   "navn": "Vigmostad skole",
+   "gs": 55,
+   "vgs": 0,
+   "skoler": [
+    "Vigmostad skole"
+   ]
+  },
+  {
+   "orgnr": "913416058",
+   "navn": "Oasen skole Vågsbygd AS",
+   "gs": 55,
+   "vgs": 0,
+   "skoler": [
+    "Oasen skole Vågsbygd AS"
+   ]
+  },
+  {
+   "orgnr": "985923051",
+   "navn": "Hesnes skole montessoriskolen i Grimstad Sti",
+   "gs": 54,
+   "vgs": 0,
+   "skoler": [
+    "Hesnes skole montessoriskolen i Grimstad Sti"
+   ]
+  },
+  {
+   "orgnr": "881209942",
+   "navn": "Justøy skole - montessoriskolen i Lillesand Sti",
+   "gs": 54,
+   "vgs": 0,
+   "skoler": [
+    "Justøy skole - montessoriskolen i Lillesand Sti"
+   ]
+  },
+  {
+   "orgnr": "998189616",
+   "navn": "Stord Kristne skule AS",
+   "gs": 53,
+   "vgs": 0,
+   "skoler": [
+    "Stord Kristne skule AS"
+   ]
+  },
+  {
+   "orgnr": "811748382",
+   "navn": "Harstad montessoriskole SA",
+   "gs": 51,
+   "vgs": 0,
+   "skoler": [
+    "Harstad montessoriskole SA"
+   ]
+  },
+  {
+   "orgnr": "911742578",
+   "navn": "Eltoft montessoriskole AS",
+   "gs": 51,
+   "vgs": 0,
+   "skoler": [
+    "Eltoft montessoriskole AS"
+   ]
+  },
+  {
+   "orgnr": "922139903",
+   "navn": "Tresfjord friskule SA",
+   "gs": 50,
+   "vgs": 0,
+   "skoler": [
+    "Tresfjord Enspire skule"
+   ]
+  },
+  {
+   "orgnr": "987044063",
+   "navn": "Åmås friskule",
+   "gs": 49,
+   "vgs": 0,
+   "skoler": [
+    "Åmås friskule"
+   ]
+  },
+  {
+   "orgnr": "981065557",
+   "navn": "Ørsnes privatskole",
+   "gs": 48,
+   "vgs": 0,
+   "skoler": [
+    "Ørsnes privatskole"
+   ]
+  },
+  {
+   "orgnr": "920251730",
+   "navn": "Hurdal steinerskole AS",
+   "gs": 48,
+   "vgs": 0,
+   "skoler": [
+    "Hurdal steinerskole"
+   ]
+  },
+  {
+   "orgnr": "992463597",
+   "navn": "Åse og Omegn Privatskolelag",
+   "gs": 47,
+   "vgs": 0,
+   "skoler": [
+    "Åse montessoriskole"
+   ]
+  },
+  {
+   "orgnr": "977090547",
+   "navn": "Sauar friskole",
+   "gs": 47,
+   "vgs": 0,
+   "skoler": [
+    "Sauar friskole"
+   ]
+  },
+  {
+   "orgnr": "986848231",
+   "navn": "Gamleveien skole",
+   "gs": 47,
+   "vgs": 0,
+   "skoler": [
+    "Gamleveien skole"
+   ]
+  },
+  {
+   "orgnr": "895262382",
+   "navn": "Innfjorden friskole SA",
+   "gs": 47,
+   "vgs": 0,
+   "skoler": [
+    "Innfjorden friskole SA"
+   ]
+  },
+  {
+   "orgnr": "911674270",
+   "navn": "Lisleherad montessoriskole SA",
+   "gs": 47,
+   "vgs": 0,
+   "skoler": [
+    "Lisleherad montessoriskole SA"
+   ]
+  },
+  {
+   "orgnr": "995197146",
+   "navn": "Sandøya montessoriskole",
+   "gs": 46,
+   "vgs": 0,
+   "skoler": [
+    "Sandøya montessoriskole"
+   ]
+  },
+  {
+   "orgnr": "991978100",
+   "navn": "Torvikbukt skule SA",
+   "gs": 45,
+   "vgs": 0,
+   "skoler": [
+    "Torvikbukt skule SA"
+   ]
+  },
+  {
+   "orgnr": "920351433",
+   "navn": "Akademiet ungdomsskole Lier AS",
+   "gs": 45,
+   "vgs": 0,
+   "skoler": [
+    "Akademiet ungdomsskole Lier AS"
+   ]
+  },
+  {
+   "orgnr": "974917475",
+   "navn": "Samfundets skole Egersund",
+   "gs": 44,
+   "vgs": 0,
+   "skoler": [
+    "Samfundets skole Egersund"
+   ]
+  },
+  {
+   "orgnr": "917402280",
+   "navn": "Fagerenget montessoriskole SA",
+   "gs": 44,
+   "vgs": 0,
+   "skoler": [
+    "Fagerenget montessoriskole SA"
+   ]
+  },
+  {
+   "orgnr": "U90099004",
+   "navn": "SHAPE International School",
+   "gs": 43,
+   "vgs": 0,
+   "skoler": [
+    "SHAPE International School"
+   ]
+  },
+  {
+   "orgnr": "995277727",
+   "navn": "Tinn montessoriskole SA",
+   "gs": 43,
+   "vgs": 0,
+   "skoler": [
+    "Tinn montessoriskole SA"
+   ]
+  },
+  {
+   "orgnr": "993887013",
+   "navn": "Valdres montessoriskule SA",
+   "gs": 43,
+   "vgs": 0,
+   "skoler": [
+    "Valdres montessoriskule SA"
+   ]
+  },
+  {
+   "orgnr": "988962651",
+   "navn": "Vollan skole",
+   "gs": 43,
+   "vgs": 0,
+   "skoler": [
+    "Vollan skole"
+   ]
+  },
+  {
+   "orgnr": "987649275",
+   "navn": "Samfundets skole Dvergsnes AS",
+   "gs": 43,
+   "vgs": 0,
+   "skoler": [
+    "Samfundets skole Dvergsnes"
+   ]
+  },
+  {
+   "orgnr": "818449852",
+   "navn": "Voll skole AS",
+   "gs": 42,
+   "vgs": 0,
+   "skoler": [
+    "Voll skole AS"
+   ]
+  },
+  {
+   "orgnr": "996516563",
+   "navn": "Den Norske skolen i Kenya",
+   "gs": 40,
+   "vgs": 0,
+   "skoler": [
+    "Norwegian Community School"
+   ]
+  },
+  {
+   "orgnr": "993887595",
+   "navn": "Berg montessoriskole",
+   "gs": 40,
+   "vgs": 0,
+   "skoler": [
+    "Berg montessoriskole"
+   ]
+  },
+  {
+   "orgnr": "986033068",
+   "navn": "Stiftinga Venabygd grendeskule",
+   "gs": 40,
+   "vgs": 0,
+   "skoler": [
+    "Venabygd montessoriskole"
+   ]
+  },
+  {
+   "orgnr": "990600708",
+   "navn": "Øvergård montessoriskole",
+   "gs": 40,
+   "vgs": 0,
+   "skoler": [
+    "Øvergård montessoriskole"
+   ]
+  },
+  {
+   "orgnr": "971549327",
+   "navn": "Vikten skole",
+   "gs": 40,
+   "vgs": 0,
+   "skoler": [
+    "Vikten skole"
+   ]
+  },
+  {
+   "orgnr": "911749378",
+   "navn": "Strandvik Vekst AS",
+   "gs": 40,
+   "vgs": 0,
+   "skoler": [
+    "Strandvik Vekst AS"
+   ]
+  },
+  {
+   "orgnr": "914953375",
+   "navn": "Åmot montessoriskole SA",
+   "gs": 40,
+   "vgs": 0,
+   "skoler": [
+    "Åmot montessoriskole SA"
+   ]
+  },
+  {
+   "orgnr": "994627988",
+   "navn": "Bleik og Omegn Montessori Skolelag",
+   "gs": 39,
+   "vgs": 0,
+   "skoler": [
+    "Bleik og Omegn Montessori Skolelag"
+   ]
+  },
+  {
+   "orgnr": "985864322",
+   "navn": "Hosanger montessoriskule Sti",
+   "gs": 38,
+   "vgs": 0,
+   "skoler": [
+    "Hosanger montessoriskule Sti"
+   ]
+  },
+  {
+   "orgnr": "986236147",
+   "navn": "Holmedal montessoriskule",
+   "gs": 38,
+   "vgs": 0,
+   "skoler": [
+    "Holmedal montessoriskule"
+   ]
+  },
+  {
+   "orgnr": "995312247",
+   "navn": "Hundeidvik privatskule AS",
+   "gs": 37,
+   "vgs": 0,
+   "skoler": [
+    "Hundeidvik privatskule AS"
+   ]
+  },
+  {
+   "orgnr": "991584617",
+   "navn": "Eidskog montessoriskole SA",
+   "gs": 37,
+   "vgs": 0,
+   "skoler": [
+    "Eidskog montessoriskole SA"
+   ]
+  },
+  {
+   "orgnr": "924346884",
+   "navn": "Skarnsundet montessoriskole SA",
+   "gs": 37,
+   "vgs": 0,
+   "skoler": [
+    "Skarnsundet montessoriskole SA"
+   ]
+  },
+  {
+   "orgnr": "920187765",
+   "navn": "Hjartdal montessoriskule Sti",
+   "gs": 37,
+   "vgs": 0,
+   "skoler": [
+    "Hjartdal montessoriskule Sti"
+   ]
+  },
+  {
+   "orgnr": "976202899",
+   "navn": "Nidelven skole Adventistsamfunnets Grunnskoler",
+   "gs": 36,
+   "vgs": 0,
+   "skoler": [
+    "Adventkirken skole Nidelven"
+   ]
+  },
+  {
+   "orgnr": "920314767",
+   "navn": "Bryggja skule AS",
+   "gs": 36,
+   "vgs": 0,
+   "skoler": [
+    "Bryggja skule AS"
+   ]
+  },
+  {
+   "orgnr": "913416988",
+   "navn": "Indre Kåfjord barne- og ungdomsskole",
+   "gs": 36,
+   "vgs": 0,
+   "skoler": [
+    "Indre Kåfjord barne- og ungdomsskole"
+   ]
+  },
+  {
+   "orgnr": "994984608",
+   "navn": "Helgen Montessoriskolelag",
+   "gs": 35,
+   "vgs": 0,
+   "skoler": [
+    "Helgen montessoriskole"
+   ]
+  },
+  {
+   "orgnr": "896633562",
+   "navn": "Grønfjelldal montessoriskole SA",
+   "gs": 35,
+   "vgs": 0,
+   "skoler": [
+    "Grønfjelldal montessoriskole SA"
+   ]
+  },
+  {
+   "orgnr": "922148430",
+   "navn": "Fiksdal friskule SA",
+   "gs": 35,
+   "vgs": 0,
+   "skoler": [
+    "Fiksdal friskule SA"
+   ]
+  },
+  {
+   "orgnr": "998186382",
+   "navn": "Hamarøy montessoriskole",
+   "gs": 34,
+   "vgs": 0,
+   "skoler": [
+    "Hamarøy montessoriskole"
+   ]
+  },
+  {
+   "orgnr": "920291783",
+   "navn": "Frikult grunnskole AS",
+   "gs": 34,
+   "vgs": 0,
+   "skoler": [
+    "Frikult grunnskole AS"
+   ]
+  },
+  {
+   "orgnr": "912363821",
+   "navn": "Montessoriskolen Morgan AS",
+   "gs": 33,
+   "vgs": 0,
+   "skoler": [
+    "Montessoriskolen Morgan AS"
+   ]
+  },
+  {
+   "orgnr": "976202465",
+   "navn": "Engesvea barne- og ungdomsskole",
+   "gs": 31,
+   "vgs": 0,
+   "skoler": [
+    "Engesvea barne- og ungdomsskole"
+   ]
+  },
+  {
+   "orgnr": "911584891",
+   "navn": "Skaugdalen montessoriskole SA",
+   "gs": 31,
+   "vgs": 0,
+   "skoler": [
+    "Skaugdalen montessoriskole SA"
+   ]
+  },
+  {
+   "orgnr": "922167680",
+   "navn": "Hans Nielsen Hauges grunnskole Follo AS",
+   "gs": 31,
+   "vgs": 0,
+   "skoler": [
+    "Hans Nielsen Hauges grunnskole Follo AS"
+   ]
+  },
+  {
+   "orgnr": "994833499",
+   "navn": "Kilebygda montessoriskole SA",
+   "gs": 30,
+   "vgs": 0,
+   "skoler": [
+    "Kilebygda montessoriskole SA"
+   ]
+  },
+  {
+   "orgnr": "979955316",
+   "navn": "Bjørkly skole - stiftelsen Namsos Kristne grunnskole",
+   "gs": 30,
+   "vgs": 0,
+   "skoler": [
+    "Bjørkly skole"
+   ]
+  },
+  {
+   "orgnr": "989954784",
+   "navn": "Vinnes friskule",
+   "gs": 30,
+   "vgs": 0,
+   "skoler": [
+    "Vinnes friskule"
+   ]
+  },
+  {
+   "orgnr": "877137082",
+   "navn": "Stiftelsen ljabruskolen - steinerskole for Elever Med Spesielle Behov",
+   "gs": 0,
+   "vgs": 29,
+   "skoler": [
+    "Stiftelsen ljabruskolen - steinerskole for Elever Med Spesielle Behov"
+   ]
+  },
+  {
+   "orgnr": "918520155",
+   "navn": "Akademiet Realfagsungdomsskole Ålesund AS",
+   "gs": 29,
+   "vgs": 0,
+   "skoler": [
+    "Akademiet Realfagsungdomsskole Ålesund AS"
+   ]
+  },
+  {
+   "orgnr": "995277174",
+   "navn": "Sandstrand Montessoriforening",
+   "gs": 29,
+   "vgs": 0,
+   "skoler": [
+    "Sandstrand Montessoriforening"
+   ]
+  },
+  {
+   "orgnr": "995160439",
+   "navn": "Trysil montessoriskole SA",
+   "gs": 28,
+   "vgs": 0,
+   "skoler": [
+    "Trysil montessoriskole SA"
+   ]
+  },
+  {
+   "orgnr": "993892696",
+   "navn": "Grytastranda montessoriskule SA",
+   "gs": 28,
+   "vgs": 0,
+   "skoler": [
+    "Grytastranda montessoriskule"
+   ]
+  },
+  {
+   "orgnr": "986556427",
+   "navn": "Andørja montessoriskole",
+   "gs": 28,
+   "vgs": 0,
+   "skoler": [
+    "Andørja montessoriskole"
+   ]
+  },
+  {
+   "orgnr": "932753669",
+   "navn": "Montessori Horten AS",
+   "gs": 27,
+   "vgs": 0,
+   "skoler": [
+    "Montessori Horten AS"
+   ]
+  },
+  {
+   "orgnr": "998161576",
+   "navn": "Ulvestad barneskule AS",
+   "gs": 27,
+   "vgs": 0,
+   "skoler": [
+    "Ulvestad barneskule AS"
+   ]
+  },
+  {
+   "orgnr": "920223451",
+   "navn": "Stiftinga Tuddal montessoriskule",
+   "gs": 26,
+   "vgs": 0,
+   "skoler": [
+    "Stiftinga Tuddal montessoriskule"
+   ]
+  },
+  {
+   "orgnr": "994517619",
+   "navn": "Ølve montessoriskule SA",
+   "gs": 22,
+   "vgs": 0,
+   "skoler": [
+    "Ølve montessoriskule SA"
+   ]
+  },
+  {
+   "orgnr": "888421432",
+   "navn": "Brandal Friskulelag",
+   "gs": 22,
+   "vgs": 0,
+   "skoler": [
+    "Brandal friskule"
+   ]
+  },
+  {
+   "orgnr": "922104794",
+   "navn": "Discovery International School AS",
+   "gs": 20,
+   "vgs": 0,
+   "skoler": [
+    "Discovery International School AS"
+   ]
+  },
+  {
+   "orgnr": "993908355",
+   "navn": "Nord-Dønna Montessoriforening",
+   "gs": 19,
+   "vgs": 0,
+   "skoler": [
+    "Nord-Dønna montessoriskole"
+   ]
+  },
+  {
+   "orgnr": "987372583",
+   "navn": "Solør montessoriskole SA",
+   "gs": 19,
+   "vgs": 0,
+   "skoler": [
+    "Solør montessoriskole"
+   ]
+  },
+  {
+   "orgnr": "922167753",
+   "navn": "Hans Nielsen Hauges grunnskole AS",
+   "gs": 19,
+   "vgs": 0,
+   "skoler": [
+    "Hans Nielsen Hauge grunnskole Oslo"
+   ]
+  },
+  {
+   "orgnr": "932873427",
+   "navn": "Grimstad International School AS",
+   "gs": 18,
+   "vgs": 0,
+   "skoler": [
+    "Grimstad International School AS"
+   ]
+  },
+  {
+   "orgnr": "913417208",
+   "navn": "Senja montessoriskole",
+   "gs": 17,
+   "vgs": 0,
+   "skoler": [
+    "Senja montessoriskole"
+   ]
+  },
+  {
+   "orgnr": "888806512",
+   "navn": "Toten montessoriskole",
+   "gs": 17,
+   "vgs": 0,
+   "skoler": [
+    "Toten montessoriskole"
+   ]
+  },
+  {
+   "orgnr": "918475508",
+   "navn": "Elsfjord montessoriskole SA",
+   "gs": 16,
+   "vgs": 0,
+   "skoler": [
+    "Elsfjord montessoriskole SA"
+   ]
+  },
+  {
+   "orgnr": "928612244",
+   "navn": "Fjordglimt Montessori SA",
+   "gs": 15,
+   "vgs": 0,
+   "skoler": [
+    "Fjordglimt Montessori SA"
+   ]
+  },
+  {
+   "orgnr": "922085846",
+   "navn": "Fresvik Enspire skule AS",
+   "gs": 14,
+   "vgs": 0,
+   "skoler": [
+    "Fresvik Enspire skule AS"
+   ]
+  },
+  {
+   "orgnr": "930733555",
+   "navn": "Stiftelsen Bodø International School",
+   "gs": 10,
+   "vgs": 0,
+   "skoler": [
+    "Stiftelsen Bodø International School"
+   ]
+  },
+  {
+   "orgnr": "996724255",
+   "navn": "Momo waldorfskole AS",
+   "gs": 5,
+   "vgs": 4,
+   "skoler": [
+    "Momo waldorfskole AS"
+   ]
+  },
+  {
+   "orgnr": "998560594",
+   "navn": "Signo Grunn- og videregående skole AS",
+   "gs": 6,
+   "vgs": 2,
+   "skoler": [
+    "Signo Grunn- og videregående skole AS"
+   ]
+  }
+ ]
+}

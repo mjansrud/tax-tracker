@@ -398,7 +398,7 @@ const IKON_ID: Record<string, string> = {
 };
 const IKON_ORG: Record<string, string> = {
   kommune: 'map-pin', kommuner: 'map-pin', fylkeskommune: 'map-pin', fylkeskommuner: 'map-pin', helseforetak: 'hospital', 'regionalt helseforetak': 'hospital', foretak: 'hospital',
-  'privat ideelt sykehus': 'hospital', universitet: 'graduation-cap', forskningssektor: 'flask-conical', forskningsmottaker: 'flask-conical', kulturmottaker: 'drama', jordbruk: 'wheat',
+  'privat ideelt sykehus': 'hospital', universitet: 'graduation-cap', 'høyskole': 'graduation-cap', skole: 'graduation-cap', forskningssektor: 'flask-conical', forskningsmottaker: 'flask-conical', kulturmottaker: 'drama', jordbruk: 'wheat',
   jordbruksforetak: 'wheat', organisasjon: 'users', selskap: 'building-2', stiftelse: 'building-2', trossamfunn: 'church', stat: 'flag', virksomhet: 'landmark', offentlig: 'landmark',
 };
 const ikonSvg = (k?: string) => (k && IKON[k] ? `<svg class="pico" viewBox="0 0 24 24" aria-hidden="true">${IKON[k]}</svg>` : '');
