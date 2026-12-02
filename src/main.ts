@@ -824,7 +824,7 @@ function route() {
     panelNode(n);
     videreTilMottakere(n);
   }
-  settNodeTittel(`${n.navn} – Skatteflyt`);
+  { const kv = kxValg(n); settNodeTittel(`${n.navn}${kv.length ? `: ${kxTekst(kv)}` : ''} – Skatteflyt`); }
 }
 
 // ---------- Søk ----------
@@ -1592,6 +1592,6 @@ async function main() {
   await detaljer;
   if (h.startsWith('s-')) document.getElementById(h)?.scrollIntoView();
   // Panelet kan ha detaljer (støtte, innkjøp, kommunetall) som kom etter første visning
-  const n = byId.get(current); if (n && n.type !== 'prosjekt') { panelNode(n); flow.render(view(n.id)); dimChips(n); }
+  const n = byId.get(current); if (n && n.type !== 'prosjekt') { panelNode(n); flow.render(view(n.id)); dimChips(n); const kv = kxValg(n); if (kv.length) settNodeTittel(`${n.navn}: ${kxTekst(kv)} – Skatteflyt`); }
 }
 main().catch((e) => { $('panel').innerHTML = `<p>Noe gikk galt: ${esc(e.message)}. Prøv å laste siden på nytt.</p>`; });
