@@ -46,7 +46,8 @@ function vis() {
   document.body.dataset.side = ny;
   document.querySelectorAll<HTMLElement>('main [data-page]').forEach((s) => s.classList.toggle('skjult', !s.dataset.page!.split(' ').includes(ny)));
   document.querySelectorAll<HTMLAnchorElement>('.toc a').forEach((a) => {
-    const on = sideFor(a.hash.slice(1)) === ny;
+    const as = sideFor(a.hash.slice(1));
+    const on = as === ny || (ny === 'bistand' && as === 'budsjett'); // bistandssporet er en del av «Følg pengene»
     a.toggleAttribute('aria-current', on);
     if (on) a.setAttribute('aria-current', 'page');
     if (on && endret) a.scrollIntoView({ block: 'nearest', inline: 'nearest' });

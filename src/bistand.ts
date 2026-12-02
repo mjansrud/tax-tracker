@@ -475,10 +475,11 @@ export function sok(t: string, norm: (s: string) => string): { navn: string; hva
     for (const [x, k] of a.land) l.set(x, (l.get(x) ?? 0) + k);
   }
   const ut: { navn: string; hva: string; kr: number; hash: string; start: boolean }[] = [];
-  const m = (s: string) => norm(s).includes(t);
+  // Alle ordene må finnes, i hvilken som helst rekkefølge («bistand ukraina»)
+  const ord = t.split(/\s+/).filter(Boolean), m = (s: string) => { const y = norm(s); return ord.every((o) => y.includes(o)); };
   for (const [i, kr] of p) if (m(b.partnere[i].navn)) ut.push({ navn: b.partnere[i].navn, hva: 'bistandspartner', kr, hash: hash({ p: slug(b.partnere[i].navn) }), start: norm(b.partnere[i].navn).startsWith(t) });
   for (const [i, kr] of g) if (!p.has(i) && m(b.partnere[i].navn)) ut.push({ navn: b.partnere[i].navn, hva: 'gjennomfører bistand', kr, hash: hash({ gj: slug(b.partnere[i].navn) }), start: norm(b.partnere[i].navn).startsWith(t) });
-  for (const [x, kr] of l) if (m(x)) ut.push({ navn: `Bistand til ${x}`, hva: 'land', kr, hash: hash({ l: slug(x) }), start: norm(x).startsWith(t) });
+  for (const [x, kr] of l) if (m(x) || (ord.length > 1 && m(`Bistand til ${x}`))) ut.push({ navn: `Bistand til ${x}`, hva: 'land', kr, hash: hash({ l: slug(x) }), start: norm(x).startsWith(t) });
   return ut.sort((a, b) => Number(b.start) - Number(a.start) || b.kr - a.kr).slice(0, 6);
 }
 
