@@ -21,3 +21,10 @@ test('mottakersiden: videre kan vises som mottakere, leverandører eller regnska
   assert.equal(pengeneUt(p, I, 650, 'leverandorer')!.right[0].node.id, 'org-222222222');
   assert.deepEqual(pengeneUt(p, I, 650, 'regnskap')!.right.map((x) => x.vis), [400, 500, 100]);
 });
+
+test('mottakersiden: statlige virksomheter uten årsregnskap viser driften etter art fra statsregnskapet', () => {
+  const s = { orgnr: '987654321', navn: 'Etat', s: [], r: null, dfo: { navn: 'Etat', node: null, aar: { '2024': { drift: 1, lonn: 1, konsulenter: 0 }, '2025': { drift: 100, lonn: 60, konsulenter: 10, vikarer: 5 } } } } as unknown as Profil;
+  const I = { noder: {}, under: {} } as unknown as Indeks;
+  assert.deepEqual(videreDims(s, I).map((d) => d.id), ['regnskap']);
+  assert.deepEqual(pengeneUt(s, I, 100)!.right.map((x) => x.vis), [60, 10, 5, 25]);
+});
