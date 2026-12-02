@@ -14,7 +14,7 @@ from pathlib import Path
 
 HER = Path(__file__).resolve().parent
 UT = HER.parent / 'data/innsikt'
-ANALYSER = ['treffsikkerhet.py', 'merutgifter.py', 'konsulenter.py', 'konkurranse.py', 'lonnsvekst.py', 'riksrevisjonen.py', 'kommuner.py', 'helseforetak.py', 'universiteter.py', 'tidsserier.py', 'profiler.py']  # profiler.py må være sist
+ANALYSER = ['treffsikkerhet.py', 'merutgifter.py', 'konsulenter.py', 'konkurranse.py', 'lonnsvekst.py', 'riksrevisjonen.py', 'kommuner.py', 'helseforetak.py', 'universiteter.py', 'politi.py', 'domstoler.py', 'tidsserier.py', 'profiler.py']  # profiler.py må være sist
 
 sys.path.insert(0, str(HER))
 from felles import GRUNNLAG, datagrunnlag_dato  # noqa: E402
@@ -22,7 +22,7 @@ for a in ANALYSER:
     runpy.run_path(str(HER / a), run_name='__main__')
 
 # Rekkefølgen her er rekkefølgen funnene vises i (viktigst først).
-REKKEFØLGE = ['flere-signaler', 'overslag-samme-retning', 'brukt-mer-enn-bevilget', 'ubrukt-overfort', 'brukt-mindre-enn-vedtatt', 'ett-tilbud', 'uten-konkurranse', 'dominerende-leverandorer', 'eneste-tilbyder', 'staten-vokser', 'konsulenter-staten', 'riksrevisjonen-forbehold', 'kommuner-kostra', 'helseforetak', 'universiteter']
+REKKEFØLGE = ['flere-signaler', 'overslag-samme-retning', 'brukt-mer-enn-bevilget', 'ubrukt-overfort', 'brukt-mindre-enn-vedtatt', 'ett-tilbud', 'uten-konkurranse', 'dominerende-leverandorer', 'eneste-tilbyder', 'staten-vokser', 'konsulenter-staten', 'riksrevisjonen-forbehold', 'kommuner-kostra', 'helseforetak', 'universiteter', 'politidistrikter', 'tingretter']
 funn = {p.stem: json.loads(p.read_text()) for p in UT.glob('*.json') if p.stem not in ('index', 'tidsserier')}
 ukjent = sorted(set(funn) - set(REKKEFØLGE))
 if ukjent:
@@ -49,6 +49,12 @@ def datagrunnlag(f: dict) -> dict:
         ut['kilder'] += [{'kilde': 'SAMDATA spesialisthelsetjenesten fra Helsedirektoratet', 'periode': str(å['kostnad']), 'hentet': f.get('hentet', '')},
                          {'kilde': 'ventetider fra Norsk pasientregister (FHI)', 'periode': str(å['ventetid']), 'hentet': f.get('hentet', '')},
                          {'kilde': 'kvalitetsindikatoren for fristbrudd fra Helsedirektoratet', 'periode': str(å['fristbrudd']), 'hentet': f.get('hentet', '')}]
+    if 'ressursanalyse' in titler:
+        å = f['aar']
+        ut['kilder'] += [{'kilde': 'Politidirektoratets ressursanalyse og straffesaksrapport', 'periode': str(å), 'hentet': f.get('hentet', '')},
+                         {'kilde': 'kriminalstatistikk fra SSB', 'periode': str(å), 'hentet': f.get('hentet', '')}]
+    if 'Tingrettene' in titler:
+        ut['kilder'].append({'kilde': 'saksstatistikk fra Domstoladministrasjonen', 'periode': f'{f["aar"] - 1}–{f["aar"]}', 'hentet': f.get('hentet', '')})
     if 'DBH' in titler:
         ut['kilder'].append({'kilde': 'DBH fra HK-dir', 'periode': f'{f["aar"] - 1}–{f["aar"]}', 'hentet': f.get('hentet', '')})
     return ut

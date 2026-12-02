@@ -33,6 +33,8 @@ Stabile adresser på nettsiden: `data/innsikt/index.json`, `data/innsikt/<id>.js
 - [195 av 357 kommuner skiller seg tydelig ut fra like kommuner på minst ett tjenesteområde](#kommuner-kostra)
 - [Finnmarkssykehuset bruker 55 % mer per gjennomsnittlige sykehusbehandling enn midten av helseforetakene, og pasientene i Helse Møre og Romsdal venter 34 % lenger](#helseforetak)
 - [Universitetet i Tromsø - Norges arktiske universitet og Norges miljø- og biovitenskapelige universitet koster minst 36 % mer enn studiepoengene og forskningen deres tilsier, før det er tatt hensyn til fagene](#universiteter)
+- [Oppklarte saker tok 128 dager i Agder politidistrikt, mot 94 i midten av distriktene. Finnmark bruker mest per anmeldt lovbrudd, men oppklarer også mest](#politidistrikter)
+- [2 tingretter bruker minst 30 % lengre tid enn de andre på samme type saker, to år på rad. I Hordaland tok straffesaker med meddommere 5,3 måneder, mot 2,8 i midten](#tingretter)
 
 <a id="flere-signaler"></a>
 ### Forsvarsmateriell når terskelen i alle fire indikatorene: konsulentvekst, ett tilbud, lønnsvekst og direkte kjøp
@@ -956,3 +958,128 @@ De statlige universitetene og høyskolene brukte 55,7 mrd kr i 2025. De produser
 - [DBH (HK-dir) tabell 373: Publiseringspoeng](https://dbh.hkdir.no/tall-og-statistikk/statistikk-meny/forskning)
 
 Data: [`data/innsikt/universiteter.csv`](../data/innsikt/universiteter.csv) · Skript: [`analyse/universiteter.py`](../analyse/universiteter.py) · Grunnlag hentet 2026-12-01
+
+<a id="politidistrikter"></a>
+### Oppklarte saker tok 128 dager i Agder politidistrikt, mot 94 i midten av distriktene. Finnmark bruker mest per anmeldt lovbrudd, men oppklarer også mest
+
+**20,0 mrd kr i driftskostnader i de 12 politidistriktene i 2025**
+
+De tolv politidistriktene brukte 20,0 mrd kr i 2025. Vi har sammenlignet hvert distrikt med midten av de elleve andre på tre mål: kostnad per anmeldt lovbrudd, hvor stor andel av de etterforskede lovbruddene som ble oppklart, og hvor lang tid oppklarte saker tok. 7 distrikter skiller seg tydelig ut på minst ett av dem. Agder brukte lengst tid: 128 dager i snitt for oppklarte saker, mot 94 dager i midten.
+
+*Hvorfor det betyr noe:* Politiet er organisert i tolv distrikter med samme oppdrag. Store forskjeller i kostnad, oppklaring og tid er et naturlig sted å spørre hvorfor.
+
+**Alle politidistriktene 2025, dyrest per anmeldt lovbrudd først**
+
+| Politidistrikt | Kr per anmeldt lovbrudd | Oppklart | Saksbehandlingstid, oppklarte (dager) |
+|---|---|---|---|
+| Finnmark | 146 000 kr | 60 % | 86 |
+| Nordland | 87 000 kr | 43 % | 108 |
+| Troms | 85 000 kr | 48 % | 108 |
+| Møre og Romsdal | 66 000 kr | 55 % | 76 |
+| Innlandet | 60 000 kr | 46 % | 89 |
+| Vest | 59 000 kr | 40 % | 94 |
+| Sør-Vest | 54 000 kr | 34 % | 101 |
+| Oslo | 54 000 kr | 30 % | 84 |
+| Trøndelag | 54 000 kr | 33 % | 101 |
+| Øst | 54 000 kr | 39 % | 72 |
+| Agder | 51 000 kr | 34 % | 128 |
+| Sør-Øst | 50 000 kr | 37 % | 105 |
+
+**Metode.** Driftskostnader per politidistrikt i faste 2025-kroner fra Politiets ressursanalyse, delt på anmeldte lovbrudd med gjerningssted i distriktet (SSB tabell 08485). Oppklaringsprosent for etterforskede lovbrudd fra SSB tabell 09408. Saksbehandlingstid er gjennomsnittlig tid for oppklarte saker som ble påtaleavgjort i 2025, fra Politiets straffesaksrapport. Hvert distrikt sammenlignes med midten (medianen) av de elleve andre. Avvik: kostnaden minst 25 % over eller under, oppklaringsprosenten minst 20 % høyere eller lavere, eller saksbehandlingstiden minst 20 % lengre eller kortere. Driftskostnader og saksbehandlingstid er skrevet av fra figurer i Politidirektoratets rapporter.
+
+**Forbehold.**
+
+- Få anmeldelser gir høy kostnad per anmeldelse. I distrikter med lange avstander og få innbyggere må politiet likevel ha vakter og patruljer, så kostnaden per anmeldelse blir høy uten at driften er dårligere. Kostnad per innbygger står i CSV-en.
+- Oslo politidistrikt har oppgaver for hele landet (beredskap, ambassader, statsbesøk, grensekontroll på Gardermoen ligger i Øst) som ikke henger sammen med anmeldelser i distriktet.
+- Oppklaringsprosenten avhenger av hva som anmeldes. Trafikk- og narkotikasaker avdekkes ofte av politiet selv og blir nesten alltid oppklart. CSV-en har også oppklaringsprosenten uten trafikk og rus, som gir de samme distriktene på topp og bunn.
+- Saksbehandlingstid og driftskostnader er lest av fra figurer i Politidirektoratets PDF-rapporter, fordi tallene ikke finnes som data. Avlesningen er kontrollert (se etterprøvingen).
+- Saksbehandlingstiden finnes bare for 2025 per distrikt. Kostnad og oppklaring er også vist for året før i CSV-en.
+
+**Mulige legitime forklaringer.**
+
+- Spredt bosetting gir mange små lensmannskontorer og lange utrykninger, og det koster mer per sak.
+- Et distrikt som prioriterer de tunge sakene (vold, overgrep, økonomi) får lengre saksbehandlingstid og lavere oppklaring, men kan gjøre det riktige.
+- Høy oppklaring kan komme av mange saker politiet avdekker selv, som fartskontroller.
+
+**Tips til journalister.**
+
+- Agder: hvorfor tar oppklarte saker lengre tid enn i andre distrikter?
+- Hvilke distrikter har både lav kostnad og høy oppklaring, og hva gjør de annerledes?
+- Henger saksbehandlingstiden sammen med antall etterforskere per sak?
+
+**Slik etterprøver du.** Oppklaringsprosent og anmeldelser kan hentes direkte fra SSB-tabellene. Driftskostnader: Politiets ressursanalyse 2025, figur B.2. Saksbehandlingstid: Politiets straffesaksbehandling 2025, figur 3.3.3.
+
+**Kilder.**
+
+- [Politidirektoratet: Politiets ressursanalyse 2025 (POD-rapport 2/2026), figur B.2 og tabell 3.4](https://www.politiet.no/globalassets/tall-og-fakta/bemanning-ressurser-og-dekningsgrad/ressursanalyser/politiets-ressursanalyse-2025.pdf)
+- [SSB tabell 09408: Lovbrudd etterforsket, etter politidistrikt. Oppklaringsprosent](https://www.ssb.no/statbank/table/09408)
+- [Politidirektoratet: Politiets straffesaksbehandling 2025 (POD-rapport 1/2026), figur 3.3.3](https://politiet.no/globalassets/dokumenter-strategier-og-horinger/pod/arsrapport-2025/vedlegg-1-politiets-straffesaksbehandling.-politiet-og-riksadvokaten.pdf)
+- [SSB tabell 08485: Anmeldte lovbrudd, etter politidistrikt](https://www.ssb.no/statbank/table/08485)
+
+Data: [`data/innsikt/politidistrikter.csv`](../data/innsikt/politidistrikter.csv) · Skript: [`analyse/politi.py`](../analyse/politi.py) · Grunnlag hentet 2026-12-01
+
+<a id="tingretter"></a>
+### 2 tingretter bruker minst 30 % lengre tid enn de andre på samme type saker, to år på rad. I Hordaland tok straffesaker med meddommere 5,3 måneder, mot 2,8 i midten
+
+**5,3 måneder i snitt for en tvistesak i 2024**
+
+Domstoladministrasjonen publiserer hvor lang tid sakene tar i hver av de 23 tingrettene. Vi har sammenlignet hver tingrett med midten av de 22 andre for tvistesaker, straffesaker med meddommere og saker etter barneloven. 3 tingretter ligger minst 30 % over eller under for minst én sakstype både i 2023 og 2024. Kostnad per sak kan ikke regnes ut per tingrett, fordi Domstoladministrasjonen ikke publiserer kostnader per domstol.
+
+*Hvorfor det betyr noe:* Lang saksbehandlingstid betyr at folk venter lenger på å få avgjort en tvist, en straffesak eller hvor barna skal bo. Tingrettene har samme oppgaver, så store forskjeller er verdt å spørre om.
+
+**Saksbehandlingstid i tingrettene 2024, måneder**
+
+| Tingrett | Tvistesaker 2024 (mnd) | Meddomsrett 2024 (mnd) | Barneloven 2024 (mnd) |
+|---|---|---|---|
+| Agder | 5,3 | 2,5 | 8,5 |
+| Buskerud | 4,9 | 2,3 | 8,1 |
+| Follo og Nordre Østfold | 4,9 | 2,7 | 7,1 |
+| Haugaland og Sunnhordland | 5,6 | 2,4 | 7,6 |
+| Helgeland | 4,9 | 2,8 | 7,6 |
+| Hordaland | 8,1 | 5,3 | 13,1 |
+| Indre- og Østre Finnmark | 4,4 | 2,8 | 8,6 |
+| Midtre Hålogaland | 5,1 | 2,6 | 8,0 |
+| Møre og Romsdal | 5,1 | 2,8 | 7,3 |
+| Nord-Troms og Senja | 5,1 | 1,9 | 7,6 |
+| Oslo | 4,5 | 3,0 | 9,0 |
+| Ringerike, Asker og Bærum | 5,9 | 4,2 | 8,8 |
+| Romerike og Glåmdal | 5,9 | 4,3 | 8,3 |
+| Salten og Lofoten | 6,0 | 3,1 | 9,2 |
+| Sogn og Fjordane | 6,6 | 3,3 | 11,3 |
+| Søndre Østfold | 5,2 | 2,5 | 10,0 |
+| Sør-Rogaland | 4,7 | 1,6 | 6,6 |
+| Telemark | 6,6 | 2,5 | 10,1 |
+| Trøndelag | 3,7 | 1,4 | 4,4 |
+| Vestfold | 6,1 | 3,3 | 9,5 |
+| Vestre Finnmark | 5,2 | 2,4 | 6,5 |
+| Vestre Innlandet | 6,0 | 3,1 | 9,4 |
+| Østre Innlandet | 5,5 | 3,3 | 8,6 |
+
+**Metode.** Gjennomsnittlig saksbehandlingstid i måneder per tingrett og sakstype fra Domstoladministrasjonens statistikk for 2023 og 2024. Hver tingrett sammenlignes med midten (medianen) av de 22 andre. Et avvik er når tiden er minst 30 % lengre eller kortere både i 2023 og 2024. Enedommersaker (tilståelsessaker) er ikke med, fordi de tar noen dager og små forskjeller gir store prosenter.
+
+**Forbehold.**
+
+- Tingretter med få saker kan få store utslag av noen få lange saker. Antall saker står i CSV-en.
+- Saksbehandlingstiden sier ikke noe om kostnad eller kvalitet. Domstoladministrasjonen publiserer ikke kostnader eller årsverk per tingrett.
+- Sakene er ikke like tunge overalt. En tingrett med mange store straffesaker (for eksempel narkotika eller økonomi) får lengre tid.
+- Siste publiserte tall per tingrett er for 2024.
+
+**Mulige legitime forklaringer.**
+
+- Ledige dommerstillinger, sykefravær eller en stor enkeltsak kan gi lang saksbehandlingstid i en periode.
+- Domstolsreformen i 2021 slo sammen tingretter, og omstillingen kan ha påvirket tidene.
+- Kort tid kan bety effektiv drift, men også at sakene er enklere.
+
+**Tips til journalister.**
+
+- Hordaland: hva er grunnen til at straffesaker med meddommere tar lengre tid enn i andre tingretter?
+- Hvilke tingretter har kort saksbehandlingstid på alle sakstyper, og hva gjør de?
+- Hvor lenge venter familier på avgjørelse i saker etter barneloven der du bor?
+
+**Slik etterprøver du.** Åpne PDF-en fra Domstoladministrasjonen og finn tabellene for saksbehandlingstid. Tallene i CSV-en er de samme.
+
+**Kilder.**
+
+- [Domstoladministrasjonen: Tingrettene 2020–2024, saksavvikling og saksbehandlingstid per tingrett](https://www.domstol.no/contentassets/b6c751a96c724cfdad1d2b6c671eff7f/tingrettene-2020-2024.pdf)
+
+Data: [`data/innsikt/tingretter.csv`](../data/innsikt/tingretter.csv) · Skript: [`analyse/domstoler.py`](../analyse/domstoler.py) · Grunnlag hentet 2026-12-01

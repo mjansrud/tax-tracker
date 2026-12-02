@@ -360,6 +360,57 @@
      }
     ]
    }
+  },
+  {
+   "id": "politidistrikter",
+   "tema": "Politi",
+   "tittel": "Oppklarte saker tok 128 dager i Agder politidistrikt, mot 94 i midten av distriktene. Finnmark bruker mest per anmeldt lovbrudd, men oppklarer også mest",
+   "tall": {
+    "verdi": 19989000000,
+    "enhet": "kr",
+    "tekst": "20,0 mrd kr i driftskostnader i de 12 politidistriktene i 2025"
+   },
+   "ingress": "De tolv politidistriktene brukte 20,0 mrd kr i 2025. Vi har sammenlignet hvert distrikt med midten av de elleve andre på tre mål: kostnad per anmeldt lovbrudd, hvor stor andel av de etterforskede lovbruddene som ble oppklart, og hvor lang tid oppklarte saker tok. 7 distrikter skiller seg tydelig ut på minst ett av dem. Agder brukte lengst tid: 128 dager i snitt for oppklarte saker, mot 94 dager i midten.",
+   "fil": "data/innsikt/politidistrikter.json",
+   "csv": "data/innsikt/politidistrikter.csv",
+   "skript": "analyse/politi.py",
+   "datagrunnlag": {
+    "kilder": [
+     {
+      "kilde": "Politidirektoratets ressursanalyse og straffesaksrapport",
+      "periode": "2025",
+      "hentet": "2026-12-02"
+     },
+     {
+      "kilde": "kriminalstatistikk fra SSB",
+      "periode": "2025",
+      "hentet": "2026-12-02"
+     }
+    ]
+   }
+  },
+  {
+   "id": "tingretter",
+   "tema": "Domstoler",
+   "tittel": "2 tingretter bruker minst 30 % lengre tid enn de andre på samme type saker, to år på rad. I Hordaland tok straffesaker med meddommere 5,3 måneder, mot 2,8 i midten",
+   "tall": {
+    "verdi": 5.3,
+    "enhet": "måneder",
+    "tekst": "5,3 måneder i snitt for en tvistesak i 2024"
+   },
+   "ingress": "Domstoladministrasjonen publiserer hvor lang tid sakene tar i hver av de 23 tingrettene. Vi har sammenlignet hver tingrett med midten av de 22 andre for tvistesaker, straffesaker med meddommere og saker etter barneloven. 3 tingretter ligger minst 30 % over eller under for minst én sakstype både i 2023 og 2024. Kostnad per sak kan ikke regnes ut per tingrett, fordi Domstoladministrasjonen ikke publiserer kostnader per domstol.",
+   "fil": "data/innsikt/tingretter.json",
+   "csv": "data/innsikt/tingretter.csv",
+   "skript": "analyse/domstoler.py",
+   "datagrunnlag": {
+    "kilder": [
+     {
+      "kilde": "saksstatistikk fra Domstoladministrasjonen",
+      "periode": "2023–2024",
+      "hentet": "2026-12-02"
+     }
+    ]
+   }
   }
  ]
 }

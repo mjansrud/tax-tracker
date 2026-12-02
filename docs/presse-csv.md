@@ -39,6 +39,8 @@ Filen heter `avvik-<type>-<dato>.csv`. Fra «Alle» får du alle listene i én f
 | `bevilget` | Mer enn bevilget | Sum brukt mer enn bevilget etter fullmaktene vi ser, kr |
 | `ubrukt` | Under budsjett | Sum brukt mindre enn vedtatt, kr |
 | `helseforetak` | Sykehus | Hvor langt foretaket ligger fra midten av de andre foretakene på målet i `tall_forklaring`, som andel (0,55 = 55 % over, −0,18 = 18 % under) |
+| `politi` | Politi | Hvor langt distriktet ligger fra midten av de andre distriktene på målet i `tall_forklaring`, som andel |
+| `tingretter` | Tingretter | Hvor mye lengre (+) eller kortere (−) saksbehandlingstiden er enn midten av de andre tingrettene, som andel |
 | `universiteter` | Universiteter | Hvor langt driftskostnaden ligger fra det studiepoeng og publiseringspoeng tilsier, som andel (0,37 = 37 % over) |
 | `mottakere` | Mottakere | Offentlige penger til mottakeren (tilskudd, bevilgninger og kontrakter), kr. 0 betyr at beløpet ikke er oppgitt i kildene, ikke at mottakeren fikk 0 kr |
 | `lederlonn` | Lederlønn | Topplederens godtgjørelse delt på lønnskostnaden per ansatt |
@@ -77,6 +79,11 @@ Siden «Avvik i din kommune» har også en knapp for én kommune, med de samme t
 Én rad per statlig universitet og høyskole, med driftskostnader, studiepoeng (60-studiepoengsenheter) og publiseringspoeng fra DBH,
 kroner per 60 studiepoeng og per publiseringspoeng, midten for samme type institusjon, forventet kostnad og forskjellen fra forventet
 for begge årene. `avvik` er «høyere», «lavere» eller tom. Modellen står i `data/innsikt/universiteter.json` (`modell`).
+
+## Politidistriktene (`data/innsikt/politidistrikter.csv`) og tingrettene (`data/innsikt/tingretter.csv`)
+
+Én rad per politidistrikt (12) og per tingrett (23), med tallene, midten av de andre og `avvik_*` («høyere»/«lavere» eller
+«lengre»/«kortere», eller tom). Politidistriktene har også kostnad per innbygger og oppklaringsprosent uten trafikk og rus.
 
 ## Funnene (`data/innsikt/<id>.csv`)
 
