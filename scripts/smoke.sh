@@ -13,7 +13,7 @@ for r in "" "#n-omrade-folketrygden" "#n-post-320-55" "#n-post-1150-74" "#n-kap-
   echo "ok /$r"
 done
 # Sidene: riktig side vises, og gamle ankerlenker sendes til siden sin
-for r in "#/effektivitet:effektivitet" "#/data:data" "#/funn:effektivitet" "#/lederlonn:data" "#lederlonn:data" "#/prosjekter:data" "#/effektivitet/konsulenter:effektivitet" "#/effektivitet/leverandorer:effektivitet" "#/effektivitet/mottakere/hoy-lonn:effektivitet" "#innsikt/x:effektivitet" "#n-kap-1320:budsjett" ":budsjett"; do
+for r in "#/effektivitet:effektivitet" "#/data:data" "#/funn:effektivitet" "#/lederlonn:data" "#lederlonn:data" "#/prosjekter:data" "#/effektivitet/konsulenter:effektivitet" "#/effektivitet/leverandorer:effektivitet" "#/effektivitet/ubrukt:effektivitet" "#/effektivitet/mottakere/hoy-lonn:effektivitet" "#innsikt/x:effektivitet" "#n-kap-1320:budsjett" ":budsjett"; do
   h=${r%%:*}; want=${r##*:}
   html=$("$CHROME" --headless=new --no-sandbox --disable-gpu --virtual-time-budget=8000 --dump-dom "http://localhost:$PORT/$h" 2>/dev/null)
   if ! grep -q "data-side=\"$want\"" <<<"$html"; then echo "Feil side på /$h, ventet $want"; exit 1; fi

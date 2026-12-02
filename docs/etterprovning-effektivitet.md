@@ -33,3 +33,16 @@ Typen «Eneste tilbyder» (`/effektivitet/leverandorer`) ble kontrollert før pu
 | Lære AS | 242378-2024 | Agder fylkeskommune | 1 | BS Undervisning AS (989639722) |
 
 Alle seks stemmer: ett tilbud, og vinneren har organisasjonsnummeret i listen. To selskaper står med eldre navn i TED (Crayon AS og BS Undervisning AS). Listen bruker dagens navn i Enhetsregisteret, og det står som forbehold under «Slik er det beregnet». Fellesinnkjøp (Tine-kunngjøringen) telles hos den første oppdragsgiveren.
+
+## Ny type: under budsjett (2. desember 2026)
+
+Typen «Under budsjett» (`/effektivitet/ubrukt`) bruker analysen `brukt-mindre-enn-vedtatt`. Tallene for 2025 er kontrollert mot DFØs originalfiler (utgifter og bevilgningshistorikk for desember 2025), og 2021-tallene mot grunnlaget i `data/innsikt/grunnlag/`.
+
+| Kapittel | År | Vedtatt (saldert) | Brukt | Avvik | Kilde | Resultat |
+|---|---|---|---|---|---|---|
+| 454 Redningshelikoptertjenesten | 2025 | 2 180 860 | 1 864 939 | −14,5 % | DFØ: post 01 (saldert 1 216 626, brukt 1 366 024) og post 45 (saldert 964 234, brukt 498 915) | Stemmer |
+| 470 Fri rettshjelp | 2025 | 974 395 | 770 694 | −20,9 % | DFØ: post 01 (893 543 / 689 843) og 72 (80 852 / 80 851) | Stemmer |
+| 454 Redningshelikoptertjenesten | 2021 | 2 659 692 | 2 180 024 | −18,0 % | Grunnlag 2021 | Stemmer med analysen |
+| 1148 Naturskade – erstatninger | 2021 | 159 000 | 33 382 | −79,0 % | Grunnlag 2021 | Stemmer med analysen (største avvik i raden) |
+
+Tall i 1 000 kr. Stortinget endret flere av bevilgningene i løpet av året (for kap. 454 i 2025: +434 594 i revidert og −398 890 i nysalderingen på post 45). Sammenligningen er mot saldert budsjett, og det står som forbehold.
