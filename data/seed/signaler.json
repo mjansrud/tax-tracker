@@ -12,7 +12,7 @@
   },
   {
     "id": "forsvar-materiell-2024",
-    "noder": ["omrade-forsvar"],
+    "noder": ["kap-1760", "omrade-forsvar"],
     "type": "revisjon",
     "styrke": "hoy",
     "tittel": "Bare 6 av 38 forsvarsinvesteringer ble levert til forventet tid",
