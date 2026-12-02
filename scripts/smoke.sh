@@ -19,3 +19,10 @@ for r in "#/effektivitet:effektivitet" "#/data:data" "#/funn:effektivitet" "#/le
   if ! grep -q "data-side=\"$want\"" <<<"$html"; then echo "Feil side på /$h, ventet $want"; exit 1; fi
   echo "ok side /$h -> $want"
 done
+# Innhold som bygger på detaljene (KOSTRA, ytelser): panelet skal ha avsnittet
+for r in "#n-fylke-4600|Kommunene i Vestland" "#n-kap-2670|Hvem får alderspensjon" "#n-kommune-3110|Uføretrygd og AAP i Hvaler"; do
+  h=${r%%|*}; want=${r##*|}
+  html=$("$CHROME" --headless=new --no-sandbox --disable-gpu --virtual-time-budget=10000 --dump-dom "http://localhost:$PORT/$h" 2>/dev/null)
+  if ! grep -q "$want" <<<"$html"; then echo "Mangler «$want» på /$h"; exit 1; fi
+  echo "ok innhold /$h: $want"
+done
