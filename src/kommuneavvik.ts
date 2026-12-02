@@ -26,7 +26,7 @@ const gruppeTekst = (D: KommuneData, k: Kommune) => {
 };
 
 /** Velger og en kort oversikt når ingen kommune er valgt, ellers kommunens side. */
-export function kommuneHtml(D: KommuneData, slug: string | undefined): { html: string; tittel: string } {
+export function kommuneHtml(D: KommuneData, slug: string | undefined, kvalitet?: Map<string, { tjeneste: string; tekst: string; lenke: string }[]>): { html: string; tittel: string } {
   const alle = Object.entries(D.kommuner).sort((a, b) => a[1].navn.localeCompare(b[1].navn, 'nb'));
   const velger = `<label class="avsok kvelg"><span>Velg kommune</span><input id="avkomm" list="avkommliste" placeholder="Skriv navnet på kommunen" autocomplete="off"></label>
     <datalist id="avkommliste">${alle.map(([, k]) => `<option value="${esc(k.navn)}"></option>`).join('')}</datalist>`;
@@ -64,6 +64,9 @@ export function kommuneHtml(D: KommuneData, slug: string | undefined): { html: s
     <p class="avr"><a href="#n-kommune-${esc(nr)}">Se ${esc(k.navn)} i pengestrømmen ›</a></p>
     ${avvik.length ? `<ol class="avl">${avvik.map(avvikRad).join('')}</ol>` : `<p class="sub">${esc(k.navn)} har ingen tjenesteområder som skiller seg så tydelig ut fra like kommuner begge årene.</p>`}
     <p class="small sub">Et avvik er et spørsmål verdt å stille, ikke en konklusjon. Høye utgifter kan skyldes lange avstander, mange eldre eller bevisste prioriteringer. Lave utgifter kan bety effektiv drift eller et dårligere tilbud.</p>
+    ${kvalitet?.get(nr)?.length ? `<h4 class="ksub">Pengene og hva innbyggerne får</h4>
+    <p class="small sub">Det kommunen bruker på tre tjenester, sammen med et mål på hva innbyggerne får, mot like kommuner. Lenken viser kommunene som skiller seg mest ut.</p>
+    <ul class="kkval">${kvalitet.get(nr)!.map((x) => `<li><b>${esc(x.tjeneste)}:</b> ${esc(x.tekst)} <a href="${esc(x.lenke)}">Se listen</a></li>`).join('')}</ul>` : ''}
     <h4 class="ksub">Alle tjenesteområdene</h4>${tabell}
     <p class="small avdl"><button class="lnk" id="avkcsv" data-nr="${esc(nr)}">Last ned tallene for ${esc(k.navn)} (CSV)</button> · <a href="${esc(new URL('data/innsikt/kommuner-kostra.csv', document.baseURI).href)}">Alle kommuner (CSV)</a></p>
     ${kilde}</div>` };

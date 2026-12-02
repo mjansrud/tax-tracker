@@ -115,6 +115,9 @@ const UNDER_CHIP: Record<string, string> = { 'margin-offentlig': 'Høy margin', 
 // Rekkefølgen er den samme i hovedfunnene og i listen: det tyngste først (Riksrevisjonen), det mest tekniske sist
 const REKKEFOLGE = ['revisjon', 'budsjett', 'bevilget', 'ubrukt', 'prosjekter', 'konsulenter', 'lonnsvekst', 'konkurranse', 'direkte', 'leverandorer', 'flere', 'helseforetak', 'universiteter', 'politi', 'tingretter', 'skoler', 'sykehjem', 'barnehage', 'mottakere', 'lederlonn'];
 
+/** Per kommunenummer: hva kommunen bruker på skole, sykehjem og barnehage, og hva innbyggerne får, mot like kommuner */
+const kvalitet = new Map<string, { tjeneste: string; tekst: string; lenke: string }[]>();
+
 async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
   const { G, byId } = c;
   const [idx, overJ, overC, ettJ, ettC, konsJ, konsC, rrJ, rrC, enJ, enC, ubJ, ubC, svJ, svC, ukJ, ukC, mbJ, mbC, I] = await Promise.all([
@@ -590,6 +593,40 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
   }
 
   const [bhJ, bhC] = await Promise.all([hentJson('data/innsikt/barnehage.json').catch(() => null), hentTekst('data/innsikt/barnehage.csv').catch(() => '')]);
+
+  // «Din kommune»: pengene og hva innbyggerne får, for alle kommuner, ikke bare de som står på listene
+  kvalitet.clear();
+  const leggTil = (nr: string, x: { tjeneste: string; tekst: string; lenke: string }) => kvalitet.set(nr, [...(kvalitet.get(nr) ?? []), x]);
+  const mot = (d: number) => (Math.round(d * 100) === 0 ? 'omtrent som midten av like kommuner' : `${fortegn(d)} mot midten av like kommuner`);
+  const minutter = (x: string) => `${nf(Math.round(tall(x) * 60), 0)} minutter`;
+  if (skJ && skC) {
+    const a1 = skJ.aar as number, p1 = (skJ.perioder as string[])[1];
+    for (const r of csv(skC)) {
+      if (!r[`kr_per_innbygger_6_15_${a1}`]) continue;
+      const b = r[`skolebidrag_${p1}`], lo = tall(r[`skolebidrag_${p1}_nedre`]), hi = tall(r[`skolebidrag_${p1}_ovre`]);
+      const bidrag = b === '' ? 'Udir har ikke skolebidrag for kommunen (under 20 elever).'
+        : `Elevene på ungdomstrinnet fikk ${poeng(tall(b))} enn bakgrunnen tilsier i ${p1}${hi < 0 ? ', klart under det forventede' : lo > 0 ? ', klart over det forventede' : ', innenfor usikkerheten, altså omtrent som forventet'}.`;
+      leggTil(r.kommunenr, { tjeneste: 'Grunnskole', lenke: '#/effektivitet/skoler', tekst: `${hele(tall(r[`kr_per_innbygger_6_15_${a1}`]))} per innbygger 6–15 år i ${a1}, ${mot(tall(r[`forskjell_${a1}_pst`]) / 100)}. ${bidrag}` });
+    }
+  }
+  if (shJ && shC) {
+    const a1 = shJ.aar as number;
+    for (const r of csv(shC)) {
+      if (!r[`kr_per_plass_${a1}`]) continue;
+      const tid = r[`legetimer_per_beboer_uke_${a1}`] !== '' && r.legetimer_per_beboer_uke_median_like_kommuner !== ''
+        ? ` Hver beboer fikk ${minutter(r[`legetimer_per_beboer_uke_${a1}`])} med lege${r[`fysioterapitimer_per_beboer_uke_${a1}`] !== '' ? ` og ${minutter(r[`fysioterapitimer_per_beboer_uke_${a1}`])} med fysioterapeut` : ''} i uka, mot ${minutter(r.legetimer_per_beboer_uke_median_like_kommuner)}${r.fysioterapitimer_per_beboer_uke_median_like_kommuner !== '' ? ` og ${minutter(r.fysioterapitimer_per_beboer_uke_median_like_kommuner)}` : ''} i like kommuner.` : '';
+      leggTil(r.kommunenr, { tjeneste: 'Sykehjem', lenke: '#/effektivitet/sykehjem', tekst: `${hele(tall(r[`kr_per_plass_${a1}`]))} per kommunal plass i ${a1}, ${mot(tall(r[`forskjell_${a1}_pst`]) / 100)}.${tid}` });
+    }
+  }
+  if (bhJ && bhC) {
+    const a1 = bhJ.aar as number;
+    for (const r of csv(bhC)) {
+      if (!r[`kr_per_barn_${a1}`]) continue;
+      const voksne = r[`barn_per_arsverk_${a1}`] !== '' && r.barn_per_arsverk_median_like_kommuner !== ''
+        ? ` Det var ${nf(tall(r[`barn_per_arsverk_${a1}`]), 1)} barn per voksen i full stilling, mot ${nf(tall(r.barn_per_arsverk_median_like_kommuner), 1)} i like kommuner.` : '';
+      leggTil(r.kommunenr, { tjeneste: 'Barnehage', lenke: '#/effektivitet/barnehage', tekst: `${hele(tall(r[`kr_per_barn_${a1}`]))} per barn i kommunal barnehage i ${a1}, ${mot(tall(r[`forskjell_${a1}_pst`]) / 100)}.${voksne}` });
+    }
+  }
   if (bhJ && bhC) {
     const a1 = bhJ.aar as number, a0 = a1 - 1, t1 = (x: string) => (x === '' ? 'ikke oppgitt' : nf(tall(x), 1));
     typer.push({
@@ -983,7 +1020,7 @@ export async function setupAvvik(c: AvvikCtx) {
       const denne = forrige;
       lastKommuner(fil).then((D) => {
         if (forrige !== denne) return;
-        const { html, tittel } = kommuneHtml(D, uv);
+        const { html, tittel } = kommuneHtml(D, uv, kvalitet);
         liste.innerHTML = html; document.title = `${tittel} – Skatteflyt`;
       }, (e) => { liste.innerHTML = `<p class="sub">Fikk ikke lastet kommunetallene: ${esc((e as Error).message)}</p>`; });
       return;
