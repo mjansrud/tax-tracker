@@ -554,7 +554,9 @@ export async function setupAvvik(c: AvvikCtx) {
       liste.innerHTML = `<div class="avgrid">${typer.map((x) => `<div class="avgr"><h3><a href="${typeLenke(x)}">${esc(x.tittel)}</a></h3><p class="avk">${esc(x.klart.split(/(?<=\.)\s/)[0])}</p>
         <p class="avtal">Rangert etter ${esc(x.rang.charAt(0).toLowerCase() + x.rang.slice(1))}</p>
         <ol class="avkort">${x.rader.slice(0, PER_TYPE).map(kort).join('')}</ol>
-        <a class="avmer" href="${typeLenke(x)}">Se ${x.rader.length > PER_TYPE ? `alle ${x.rader.length}` : 'listen'} med forklaring ›</a></div>`).join('')}</div>`;
+        <a class="avmer" href="${typeLenke(x)}">Se ${x.rader.length > PER_TYPE ? `alle ${x.rader.length}` : 'listen'} med forklaring ›</a></div>`).join('')}</div>
+        <p class="small avdl"><button class="lnk" id="avcsv">Last ned alle listene (CSV)</button> med type, plass, navn, tall, forklaring og kilde for hver rad.</p>`;
+      aktive = [];
       return;
     }
     const rader = u ? t.rader.filter((r) => r.grupper?.includes(u.id)) : t.rader;
@@ -581,7 +583,10 @@ export async function setupAvvik(c: AvvikCtx) {
   liste.addEventListener('click', (e) => {
     if ((e.target as Element).id !== 'avcsv') return;
     const q = (x: string) => `"${String(x ?? '').replace(/"/g, '""')}"`;
-    const rows = [['plass', 'navn', 'tall', 'forklaring', 'beskrivelse', 'kilde', 'lenke'], ...aktive.map((r, i) => [String(i + 1), r.navn, r.tall, r.under ?? '', r.tekst, r.kilde?.url ?? '', r.lenke ? lenke(r.lenke.slice(1)) : ''])];
+    // I «Alle» lastes alle typene ned, med typen i første kolonne
+    const sett = aktive.length ? [{ t: null as Type | null, rader: aktive }] : typer.filter((t) => t.id !== 'flere').map((t) => ({ t, rader: t.rader }));
+    const rows = [['type', 'plass', 'navn', 'tall', 'forklaring', 'beskrivelse', 'kilde', 'lenke'],
+      ...sett.flatMap(({ t, rader }) => rader.map((r, i) => [t?.chip ?? typer.find((x) => x.id === forrige.split('/')[0])?.chip ?? '', String(i + 1), r.navn, r.tall, r.under ?? '', r.tekst, r.kilde?.url ?? '', r.lenke ? lenke(r.lenke.slice(1)) : '']))];
     const blob = new Blob(['\ufeff' + rows.map((r) => r.map(q).join(';')).join('\r\n')], { type: 'text/csv;charset=utf-8' });
     const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `avvik-${forrige.replace('/', '-')}.csv`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   });
