@@ -249,7 +249,7 @@ function under(n: RNode, ogsaMedBarn = false): Under | null {
   // Stønader: hvem mottakerne er (fordelt etter andel av personene)
   const yd = G.ytelseDimensjoner?.ytelser.find((y) => y.node === n.id);
   const dim = yd?.dimensjoner.find((d) => d.id === 'fylke') ?? yd?.dimensjoner.find((d) => d.rader.length > 2);
-  if (yd && dim) {
+  if (yd && dim && yd.fordel !== false) {
     const tot = dim.rader.reduce((a, r) => a + r.antall, 0);
     return { id: dim.id, navn: dim.navn, links: dim.rader.filter((r) => r.antall > 0).sort((a, b) => b.antall - a.antall).map((r, i) => ({ node: { id: `u-${i}`, label: r.navn, title: `${r.navn}: ${r.antall.toLocaleString('nb-NO')} ${yd.hvem}`, value: (v * r.antall) / tot, clickable: false, calc: true }, value: (v * r.antall) / tot })),
       kilde: dim.kilde, note: `Beløpet er fordelt etter hvor mange ${yd.hvem} det er i hver gruppe (${dim.navn.toLowerCase()}, ${dim.aar}), så det er beregnet. Se panelet for alder, kjønn og andre fordelinger.` };
@@ -342,9 +342,11 @@ function dimsFor(n: RNode): Under[] {
   if (kxu) d.push({ ...kxu, id: u!.id, navn: u!.navn }); else if (u?.links.length) d.push(u);
   // Stønader: alle fordelingene SSB har (alder, kjønn, fylke, diagnose …)
   const yd = G.ytelseDimensjoner?.ytelser.find((y) => y.node === n.id);
-  for (const dim of yd?.dimensjoner ?? []) {
+  // Ytelser der beløpet per person varierer mye mellom gruppene (alderspensjon) fordeles ikke etter antall i strømmen
+  for (const dim of yd?.fordel === false ? [] : yd?.dimensjoner ?? []) {
     if (d.some((x) => x.id === dim.id) || dim.rader.length < 2) continue;
     if (dim.kryss) continue; // krysset vises som klikkbare grupper i fylke og kjønn
+    if (dim.id.endsWith('-aldersjustert')) continue; // samme antall som uten justering, så samme fordeling av beløpet
     const kx = kryssFor(n)?.kryss;
     if (kx && (dim.id === 'fylke' || dim.id === 'kjonn')) { const u = kxDims(n, []).find((x) => x.id === 'kx-' + dim.id); if (u) { d.push({ ...u, id: dim.id, navn: dim.navn }); continue; } }
     const tot = dim.rader.reduce((a, r) => a + r.antall, 0), v = value(n);
@@ -1259,7 +1261,7 @@ function ytelseDimPanel(id: string) {
   const Y = G.ytelseDimensjoner?.ytelser.find((y) => y.node === id); if (!Y) return '';
   const st = (yState[id] ??= { dim: Y.dimensjoner[0].id, sort: 'standard', alle: false, q: '' });
   return `<div class="ydim" data-ynode="${esc(id)}"><h3>Hvem får ${esc(Y.navn.toLowerCase())}?</h3>
-    <p class="sub">Del opp de ${esc(Y.hvem)} etter det du vil se. Alt er offentlig statistikk på gruppenivå fra SSB og Nav, ingen enkeltpersoner.</p>
+    <p class="sub">Del opp ${esc(Y.hvem)} etter det du vil se.${Y.fordel === false && Y.fordelGrunn ? ` ${esc(Y.fordelGrunn)}` : ''} Alt er offentlig statistikk på gruppenivå fra SSB og Nav, ingen enkeltpersoner.</p>
     <div class="chips ydchips" role="group" aria-label="Del opp etter">${Y.dimensjoner.map((d) => `<button aria-pressed="${d.id === st.dim}" data-ydim="${esc(d.id)}">${esc(d.navn)}</button>`).join('')}</div>
     <div class="ydout">${ydimHtml(id)}</div></div>`;
 }
@@ -1284,7 +1286,7 @@ function ydimHtml(id: string) {
   return `${harP || many ? `<div class="ydtools">${harP ? `<span class="sub">Sorter:</span><button class="lnk" aria-pressed="${st.sort !== 'andel'}" data-ysort="standard">${d.rekkefolge === 'antall' ? 'flest personer' : 'gruppene i rekkefølge'}</button><button class="lnk" aria-pressed="${st.sort === 'andel'}" data-ysort="andel">høyest andel</button>` : ''}${d.rader.length > 30 ? `<input type="search" class="ydq" data-yq placeholder="Søk etter ${esc(d.navn.toLowerCase())}" value="${esc(st.q)}" aria-label="Søk">` : ''}</div>` : ''}
     <table class="ktab tight ydtab"><thead><tr><th>${esc(d.navn)}</th><th class="num">Personer</th><th class="num fm">Av alle</th>${harP ? '<th class="num">Andel av gruppen</th>' : ''}</tr></thead>
     <tbody>${show.map((r) => `<tr><td>${esc(r.navn)}</td><td class="num">${n(r.antall)}${harP ? '' : bar(r)}</td><td class="num fm">${tot ? pct(r.antall / tot) : '–'}</td>${harP ? `<td class="num"><b>${r.prosent != null ? p1(r.prosent) : '–'}</b>${bar(r)}</td>` : ''}</tr>`).join('')}
-    ${d.total ? `<tr class="ydtot"><td>${d.id === 'fodeland' ? 'Alle innvandrere' : d.id === 'diagnose' ? 'Alle 18–29 år' : 'Hele landet'}</td><td class="num">${n(d.total.antall)}</td><td class="num fm"></td>${harP ? `<td class="num">${d.total.prosent != null ? p1(d.total.prosent) : ''}</td>` : ''}</tr>` : ''}</tbody></table>
+    ${d.total ? `<tr class="ydtot"><td>${d.id === 'fodeland' ? 'Alle innvandrere' : d.id === 'diagnose' ? 'Alle 18–29 år' : d.id === 'bosetting' ? 'I alt' : /62–74/.test(d.navn) ? 'Alle 62–74 år' : 'Hele landet'}</td><td class="num">${n(d.total.antall)}</td><td class="num fm"></td>${harP ? `<td class="num">${d.total.prosent != null ? p1(d.total.prosent) : ''}</td>` : ''}</tr>` : ''}</tbody></table>
     ${many && !q ? `<button class="more" data-yall>${st.alle ? 'Vis færre' : `Vis alle ${d.rader.length}`}</button>` : ''}
     ${harP ? `<p class="sub">«Andel av gruppen» er hvor mange i gruppen som får ytelsen (${esc(d.maal!.replace('Andel av befolkningen', 'andel av befolkningen').replace(' i gruppen', ''))}). Den er bedre enn antall for å sammenligne grupper av ulik størrelse.${d.total?.prosent ? ' Streken i stolpen er snittet for hele landet.' : ''}</p>` : ''}
     ${d.merknad ? `<p class="sub">${esc(d.merknad)}</p>` : ''}

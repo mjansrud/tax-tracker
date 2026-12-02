@@ -5,7 +5,7 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 ## Pågår
 
 ## Neste
-- [ ] Flere stønader på valgbare dimensjoner (mønsteret fra uføretrygd og AAP): alderspensjon (SSB har bare 62–74 år, Nav har mer), dagpenger (Nav), sosialhjelp (kommunalt, SSB 08900/05082), barnetrygd og kontantstøtte. Diagnose for alle aldre hvis Nav publiserer det.
+- [ ] Flere stønader på valgbare dimensjoner (mønsteret fra uføretrygd, AAP og alderspensjon): alderspensjon per kommune (Nav), dagpenger (Nav), sosialhjelp (kommunalt, SSB 08900/05082), barnetrygd og kontantstøtte. Diagnose for alle aldre hvis Nav publiserer det.
 - [ ] Innsikt: kommuner som skiller seg ut når utgiftsbehovet (kostnadsnøkkelen) er tatt med.
 - [ ] Innsikt: kostnadsvekst i statlige investeringsprosjekter (styringsramme mot prognose i Prop. 1 S).
 - [ ] De største postene som ikke er fulgt til mottaker (vises under «Hvor langt kan pengene følges?»): integreringstilskudd per kommune (kap. 671.60, 17 mrd). IMDi viser utbetalinger per kommune på imdi.no, men har ikke et dokumentert, åpent datasett; spør IMDi om uttrekk.

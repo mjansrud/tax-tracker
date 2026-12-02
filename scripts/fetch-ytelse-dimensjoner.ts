@@ -13,9 +13,11 @@ type Dim = { id: string; navn: string; aar: string; kilde: { tittel: string; url
 
 const hent = async (url: string, init?: RequestInit) => {
   for (let i = 0; ; i++) {
-    try { const r = await fetch(url, init); if (r.ok) return r; if (i >= 2) throw new Error(`HTTP ${r.status} ${url}`); }
+    // SSB tillater om lag 30 spørringer i minuttet og svarer 429 over det; vent lenger da
+    let vent = 1500 * (i + 1);
+    try { const r = await fetch(url, init); if (r.ok) return r; if (i >= (r.status === 429 ? 5 : 2)) throw new Error(`HTTP ${r.status} ${url}`); if (r.status === 429) vent = 15000; }
     catch (e) { if (i >= 2) throw e; }
-    await new Promise((r) => setTimeout(r, 1500 * (i + 1)));
+    await new Promise((r) => setTimeout(r, vent));
   }
 };
 
@@ -164,6 +166,26 @@ const aap: Dim[] = [];
   aap.push(dim('kommune', 'Kommune', await ssb('13061', { Alder: '18-67 år' }, 'Region', { filter: (k) => nyKommune(k) }), 'antall'));
 }
 
+// Alderspensjon (kap. 2670): SSB har kjønn, alder, utdanning, fylke, landbakgrunn, pensjonsgrad og hvor mange som bor i utlandet.
+const alders: Dim[] = [];
+{
+  const AP = '62 år eller eldre';
+  alders.push(dim('kjonn', 'Kjønn', await ssb('11725', { Alder: AP, UtdNivaa: 'Utdanningsnivå i alt' }, 'Kjonn', { utelat: ['Begge kjønn'] }), 'fast'));
+  alders.push(dim('alder', 'Alder', await ssb('11725', { Kjonn: 'Begge kjønn', UtdNivaa: 'Utdanningsnivå i alt' }, 'Alder', { utelat: [AP] }), 'fast',
+    { merknad: 'Fra 62 år kan man ta ut alderspensjon hvis man har tjent opp nok. Fra 67 år får alle med botid i Norge minst garantipensjon. Andelen under 67 år viser hvor mange som tar ut pensjonen tidlig, ofte ved siden av arbeid.' }));
+  alders.push(dim('utdanning', 'Utdanning', await ssb('11725', { Kjonn: 'Begge kjønn', Alder: AP }, 'UtdNivaa', { utelat: ['Utdanningsnivå i alt'] }), 'fast'));
+  alders.push(dim('fylke', 'Fylke', await ssb('11724', { Kjonn: 'Begge kjønn', Alder: AP }, 'Region', { filter: (k) => nyFylke(k) }), 'antall',
+    { merknad: 'Andel av befolkningen 62 år og eldre. Bare pensjonister som er registrert bosatt i Norge er fordelt på fylke.' }));
+  alders.push(dim('bosetting', 'Bor i Norge eller utlandet', await ssb('11722', {}, 'Bosettingsstatus', { utelat: ['Bosettingsstatus i alt'], navn: { 'Registrert bosatt': 'Bosatt i Norge', 'Ikke registrert bosatt': 'Bor i utlandet' } }), 'fast',
+    { merknad: 'Alderspensjon kan tas med til utlandet. «Bor i utlandet» er pensjonister som ikke er registrert bosatt i Norge. De andre inndelingene gjelder bare dem som bor i Norge.' }));
+  alders.push(dim('landbakgrunn', 'Landbakgrunn (62–74 år)', await ssb('11744', { Kjonn: 'Begge kjønn', Alder: '62-74 år', PensjonsGrad: 'Alle pensjonsgrader' }, 'LandBakgr', { utelat: ['Innvandrere i alt'], navn: LAND }), 'fast',
+    { merknad: 'SSB fordeler bare pensjonister fra 62 til 74 år etter landbakgrunn. Tallene er antall personer.' }));
+  alders.push(dim('pensjonsgrad', 'Pensjonsgrad (62–74 år)', await ssb('11730', { Kjonn: 'Begge kjønn', Alder: '62-74 år' }, 'PensjonsGrad', { utelat: ['Alle pensjonsgrader'] }), 'fast',
+    { merknad: 'Hvor stor del av pensjonen som tas ut. Med gradert uttak kan resten tas ut senere, og pensjonen blir da høyere per år.' }));
+  // Disse dekker en annen gruppe enn de andre (bare 62–74 år, eller også de som bor i utlandet), så totalen er summen av radene
+  for (const d of alders) if (['bosetting', 'landbakgrunn', 'pensjonsgrad'].includes(d.id)) d.total = { antall: d.rader.reduce((a, r) => a + r.antall, 0), prosent: null };
+}
+
 // ---------- Kryss: fylke × alder × kjønn ----------
 // Henter flere dimensjoner samtidig. Returnerer én rad per kombinasjon med etikettene.
 async function ssbKryss(t: string, velg: Record<string, (kode: string, navn: string) => boolean>, aarOnske?: string) {
@@ -275,11 +297,13 @@ let uforeKommuneBef: { aar: string; kilde: Dim['kilde']; grupper: string[]; komm
 // Totalen for hele landet, som referanse for «andel av befolkningen»
 const total = async (t: string, fast: Record<string, string>, v: string, lab: string) => (await ssb(t, fast, v, { filter: (_k, n) => n === lab })).rader[0];
 const uT = await total('11714', { Kjonn: 'Begge kjønn', UtdNivaa: 'Utdanningsnivå i alt' }, 'Alder', '18-67 år');
+const apT = await total('11725', { Kjonn: 'Begge kjønn', UtdNivaa: 'Utdanningsnivå i alt' }, 'Alder', '62 år eller eldre');
 const aT = await total('13064', { Kjonn: 'Begge kjønn', UtdNivaa: 'Utdanningsnivå i alt' }, 'Alder', '18-67 år');
 for (const d of ufore) d.total ??= { antall: uT.antall, prosent: d.maal ? uT.prosent : null };
 for (const d of aap) d.total ??= { antall: aT.antall, prosent: d.maal ? aT.prosent : null };
+for (const d of alders) d.total ??= { antall: apT.antall, prosent: d.maal ? apT.prosent : null };
 
-for (const [navn, L] of [['uføretrygd', ufore], ['AAP', aap]] as const) for (const d of L) if (d.rader.length < 2) throw new Error(`${navn}/${d.id}: for få rader`);
+for (const [navn, L] of [['uføretrygd', ufore], ['AAP', aap], ['alderspensjon', alders]] as const) for (const d of L) if (d.rader.length < 2) throw new Error(`${navn}/${d.id}: for få rader`);
 if (!(uT.antall > 300000)) throw new Error('Uventet få uføretrygdede');
 
 writeFileSync(join(ROOT, 'data/seed/ytelse-dimensjoner.json'), JSON.stringify({
@@ -287,6 +311,8 @@ writeFileSync(join(ROOT, 'data/seed/ytelse-dimensjoner.json'), JSON.stringify({
   ytelser: [
     { node: 'post-2655-70', navn: 'Uføretrygd', hvem: 'uføretrygdede', dimensjoner: ufore, kommuneBef: uforeKommuneBef },
     { node: 'post-2651-70', navn: 'Arbeidsavklaringspenger', hvem: 'mottakere av AAP', dimensjoner: aap, kommuneAlder: aapKommuneAlder },
+    { node: 'kap-2670', navn: 'Alderspensjon', hvem: 'alderspensjonister', dimensjoner: alders, fordel: false,
+      fordelGrunn: 'Pengestrømmen deles ikke opp etter disse gruppene, fordi pensjonen per person varierer mye med tidligere inntekt og botid. Antall personer sier derfor lite om hvor mye av pengene hver gruppe får.' },
   ],
 }, null, 1) + '\n');
-console.log(`ytelse-dimensjoner.json: uføretrygd ${ufore.length} dimensjoner (${uT.antall} personer), AAP ${aap.length} (${aT.antall})`);
+console.log(`ytelse-dimensjoner.json: uføretrygd ${ufore.length} dimensjoner (${uT.antall} personer), AAP ${aap.length} (${aT.antall}), alderspensjon ${alders.length} (${apT.antall})`);

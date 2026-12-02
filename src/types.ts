@@ -124,7 +124,7 @@ export interface Ytelse { kode: string; navn: string; node: string | null; perso
 export interface YtelseDim { id: string; navn: string; aar: string; kilde: { tittel: string; url: string; data?: string }; uttrekk: string;
   rader: { navn: string; antall: number; prosent?: number | null }[]; rekkefolge: 'fast' | 'antall'; maal: string | null; total?: { antall: number; prosent?: number | null } | null; merknad?: string;
   kryss?: { dims: string[]; rader: { fylke: string; alder: string; kjonn: string; antall: number; prosent: number | null }[] }; kildeBef?: { tittel: string; url: string; data?: string } }
-export interface YtelseDimensjoner { hentet: string; ytelser: { node: string; navn: string; hvem: string; dimensjoner: YtelseDim[] }[] }
+export interface YtelseDimensjoner { hentet: string; ytelser: { node: string; navn: string; hvem: string; dimensjoner: YtelseDim[]; fordel?: boolean; fordelGrunn?: string }[] }
 export interface Ytelser { aar: number; kilde: string; befolkning: number | null; rader: Ytelse[] }
 export interface Kjoper { id: string; navn: string; node: string | null; nivaa?: string; kilde: string; fra: string; sum: number; kunngjoringer: number; leverandorer: number; merknad: string | null;
   signaler: { type: string; tekst: string }[];
