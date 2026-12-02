@@ -313,7 +313,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
 
 // ---------- Hovedfunn ----------
 
-interface Funn { id: string; type: string; tekst: string; kilde?: string }
+interface Funn { id: string; type: string; tekst: string; kilde?: string; lenke?: string }
 /** Fem korte funn, hvert én setning med ett tall. Tallet er uthevet. Hvert funn lenker til listen og til analysen bak. */
 function hovedfunn(typer: Type[], idx: any, G: Graph): Funn[] {
   const ins = (id: string) => (idx.funn ?? []).find((f: any) => f.id === id);
@@ -321,7 +321,12 @@ function hovedfunn(typer: Type[], idx: any, G: Graph): Funn[] {
   const out: Funn[] = [];
   const has = (id: string) => typer.some((t) => t.id === id);
   const o = ins('overslag-samme-retning');
-  if (o && has('budsjett')) out.push({ id: 'overslag', type: 'budsjett', tekst: forste(o.tittel), kilde: o.id });
+  if (o && has('budsjett')) {
+    // Listen tar også med de som lå over i fire av fem år; si det, så tallet i funnet og tallet på listen henger sammen
+    const t = forste(o.tittel), alle = Number(/^(\d+)/.exec(t)?.[1]), n = typer.find((x) => x.id === 'budsjett')!.rader.length;
+    const lenke = alle && n > alle ? `Se listen (${n}, med ${n - alle} som lå over i fire av fem år)` : undefined;
+    out.push({ id: 'overslag', type: 'budsjett', tekst: t, kilde: o.id, lenke });
+  }
   const gr = projectGrowth(G).filter(okning);
   if (gr.length && has('prosjekter')) {
     const g = gr.slice().sort((a, b) => (b.last.belop_mrd - b.first.belop_mrd) - (a.last.belop_mrd - a.first.belop_mrd))[0];
@@ -386,8 +391,12 @@ export async function setupAvvik(c: AvvikCtx) {
   hf.innerHTML = funn.map((f) => {
     const t = typer.find((x) => x.id === f.type)!;
     return `<li class="hf" id="s-${esc(f.id)}"><p class="stag">${esc(t.chip)}</p><p class="hft">${uthev(f.tekst)}.</p>
-      <p class="hfl2"><a href="${typeLenke(t)}">Se listen (${t.rader.length})</a>${f.kilde ? ` · <a href="#innsikt/${esc(f.kilde)}">Slik er det beregnet</a>` : ` · <a href="#metode-${t.id}">Slik er det beregnet</a>`}</p></li>`;
+      <p class="hfl2"><a href="${typeLenke(t)}">${esc(f.lenke ?? `Se listen (${t.rader.length})`)}</a>${f.kilde ? ` · <a href="#innsikt/${esc(f.kilde)}">Slik er det beregnet</a>` : ` · <a href="#metode-${t.id}">Slik er det beregnet</a>`}</p></li>`;
   }).join('');
+
+  // Journalister spør først «hvor ferske er tallene?»: si det rett under funnene
+  const dato = c.G.meta?.generert ? new Date(c.G.meta.generert).toLocaleDateString('nb-NO', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
+  hf.insertAdjacentHTML('afterend', `<p class="small sub hfdato">${dato ? `Datagrunnlaget ble sist oppdatert ${esc(dato)}. ` : ''}Hvert tall lenker til den offentlige kilden det kommer fra.</p>`);
 
   document.getElementById('avmetode')!.innerHTML = typer.map(metodeHtml).join('');
   setupKontekst(typer);

@@ -441,3 +441,4 @@ svg g.ico{color:var(--mut);fill:none;stroke:currentColor;stroke-width:2;stroke-l
 .avsok{display:block;margin:10px 0 8px}.avsok input{width:min(420px,100%);min-height:44px;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:16px}
 
 .avdl{margin-top:10px}.avdl .lnk{background:none;border:0;padding:0;color:var(--ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer;font-size:14px}
+.hfdato{margin:14px 0 0}
