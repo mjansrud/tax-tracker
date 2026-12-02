@@ -275,6 +275,16 @@ html{scroll-padding-top:64px}
 .endr summary{cursor:pointer;font-weight:600}
 .endrl{display:flex;flex-direction:column;gap:6px;margin:12px 0 6px}
 .endrl input{width:100%;accent-color:#ff7a1a;min-height:32px}
+/* Hvem får stønaden: dimensjonsvelger */
+.ydchips{margin:10px 0 6px}.ydchips button{min-height:36px;padding:4px 12px;font-size:14px}
+.ydtools{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:10px 0 4px;font-size:14px}
+.ydtools .lnk{font-weight:400;padding:6px 0}.ydtools .lnk[aria-pressed=true]{font-weight:700;text-decoration:none}
+.ydq{font:inherit;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);flex:1 1 180px;max-width:280px}
+.ydtab td:first-child{white-space:normal}
+.ydbar{position:relative;display:block;height:6px;margin-top:4px;min-width:60px;background:var(--line);border-radius:5px}
+.ydbar i{position:absolute;inset:0 auto 0 0;background:var(--ink);opacity:.75;border-radius:5px}
+.ydbar b{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--acc)}
+.ydtot td{font-weight:600;border-top:2px solid var(--line)}
 
 /* Sider: bare siden i adressen vises */
 .skjult{display:none!important}

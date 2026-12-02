@@ -82,6 +82,27 @@ Oljefondet og statsbankenes utlån holdes utenfor. Klassifiseringen summerer til
 - Sykepenger hos SSB tar med det arbeidsgiveren betaler de første 16 dagene, mens budsjettet bare har folketrygdens del.
 - Foreldrepenger finnes ikke i tabellen og mangler foreløpig.
 
+### Hvem får stønaden (valgbare dimensjoner)
+`scripts/fetch-ytelse-dimensjoner.ts` henter aggregert statistikk til `data/seed/ytelse-dimensjoner.json`. Ingenting er på personnivå. Hver dimensjon lagrer tabell, uttrekk (hvilke verdier som er holdt fast) og lenke til rådata.
+
+| Ytelse (post) | Dimensjon | Kilde | Mål |
+|---|---|---|---|
+| Uføretrygd (2655.70) | kjønn, alder, utdanning | SSB 11714 | antall og prosent av befolkningen 18–67 år i gruppen |
+| | landbakgrunn | SSB 11733 | samme |
+| | innvandringsgrunn | SSB 11827 | samme |
+| | fylke, kommune | Nav PST220 (Tabell 20, xlsx), per september | antall og andel av befolkningen 18–67 år |
+| | uføregrad | SSB 11696 | antall |
+| | fødeland (innvandrere) | Nav, tabell over landene flest kommer fra | antall (ikke andel, se forbehold) |
+| | diagnose | Nav, hoveddiagnose for 18–29 år (Tabell 1) | antall. Nav publiserer ikke diagnose for alle aldre. |
+| Arbeidsavklaringspenger (2651.70) | kjønn, alder, utdanning | SSB 13064 | antall og prosent av befolkningen |
+| | landbakgrunn, innvandringsgrunn | SSB 13066, 13068 | samme |
+| | fylke, kommune | SSB 13061 | samme |
+
+- Kontroll: kjønn, alder, utdanning, landbakgrunn og uføregrad summerer til totalen (SSB avrunder små tall, så det tillates et lite avvik).
+- «(prosent)» i SSB 11696 og 11720 er fordelingen av mottakerne, ikke andel av befolkningen. Derfor brukes Navs tabell for fylke og kommune.
+- Fødeland viser antall personer. Land med mange innvandrere i Norge får høye tall også når andelen er vanlig. Andel av befolkningen finnes bare for SSB sine to landgrupper og for innvandringsgrunn.
+- Ingen av dimensjonene er justert for alder. Grupper med eldre befolkning har flere uføre.
+
 ## Statlige innkjøpere
 - `data/kjopere/` har tildelte kontrakter fra TED for 15 store statlige innkjøpere siden november 2023, summert per leverandør med org.nr. fra Enhetsregisteret.
 - Hver innkjøper kobles til budsjettkapitlet som finansierer den (`budsjett.kapittel`), eller til helseforetaket når det finnes som egen node. Panelet viser de største leverandørene og signalene om konkurranse.

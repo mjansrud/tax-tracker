@@ -80,6 +80,7 @@ export interface Graph {
   virksomheter: Virksomhet[];
   stotte: Stotte | null;
   ytelser?: Ytelser | null;
+  ytelseDimensjoner?: YtelseDimensjoner | null;
   kjopere?: Kjoper[];
   landbruk?: Landbruk | null;
   fylker?: { aar: number; kilde: string; omrader: { kode: string; navn: string }[]; fylker: Record<string, { navn: string; belop: Record<string, number | null>; perInnbygger: Record<string, number | null> }> } | null;
@@ -113,6 +114,9 @@ export interface StotteGiver { orgnr: string; navn: string; sum: number; antall:
   node: string | null; merknad: string | null; skatt: boolean; kilde?: string; aar?: number }
 export interface Stotte { aar: number; kilde: string; tildelinger: number; givere: StotteGiver[] }
 export interface Ytelse { kode: string; navn: string; node: string | null; personer: number; sum: number; forrige: { personer: number; sum: number } | null; merknad: string | null }
+export interface YtelseDim { id: string; navn: string; aar: string; kilde: { tittel: string; url: string; data?: string }; uttrekk: string;
+  rader: { navn: string; antall: number; prosent?: number | null }[]; rekkefolge: 'fast' | 'antall'; maal: string | null; total?: { antall: number; prosent?: number | null } | null; merknad?: string }
+export interface YtelseDimensjoner { hentet: string; ytelser: { node: string; navn: string; hvem: string; dimensjoner: YtelseDim[] }[] }
 export interface Ytelser { aar: number; kilde: string; befolkning: number | null; rader: Ytelse[] }
 export interface Kjoper { id: string; navn: string; node: string | null; nivaa?: string; kilde: string; fra: string; sum: number; kunngjoringer: number; leverandorer: number; merknad: string | null;
   signaler: { type: string; tekst: string }[];

@@ -5,6 +5,8 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 ## Pågår
 
 ## Neste
+- [ ] Flere stønader på valgbare dimensjoner (mønsteret fra uføretrygd og AAP): alderspensjon (SSB har bare 62–74 år, Nav har mer), dagpenger (Nav), sosialhjelp (kommunalt, SSB 08900/05082), barnetrygd og kontantstøtte. Diagnose for alle aldre hvis Nav publiserer det.
+- [ ] Aldersjusterte andeler per fylke og kommune (Nav har en aldersstandardisert fylketabell).
 - [ ] Innsikt: kommuner som skiller seg ut når utgiftsbehovet (kostnadsnøkkelen) er tatt med.
 - [ ] Innsikt: kostnadsvekst i statlige investeringsprosjekter (styringsramme mot prognose i Prop. 1 S).
 - [ ] De største postene som ikke er fulgt til mottaker (vises under «Hvor langt kan pengene følges?»): integreringstilskudd per kommune.
@@ -23,6 +25,7 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 - [ ] Kontroll: varsle når regnskapet avviker kraftig fra bevilgningen (alle kapitler har regnskapskobling i dag).
 
 ## Ferdig
+- [x] Uføretrygd og arbeidsavklaringspenger kan deles opp på kjønn, alder, utdanning, landbakgrunn, innvandringsgrunn, fødeland, fylke, kommune, uføregrad og diagnose (18–29 år), med antall og andel av gruppen, fra SSB og Nav
 - [x] Gjennomgang av hele siden på desktop og mobil (1. desember): støttevelger med de største giverne som knapper og resten i en liste, tilskudd.no-givere navngitt etter posten, lederlønn med én rad per virksomhet og rolle (siste år), responsivt lederlønnsplott, mobiltabeller uten sidescroll, hundrelappen uten avkuttet tekst, ryddigere kildetekster
 - [x] Kontrakter med oppgitt timepris eller enhetspris (under 100 000 kr) vises som det, ikke som totalverdi
 - [x] Kommunenes og fylkeskommunenes leverandører (12 største kommuner, alle fylkeskommuner): i kommune- og fylkespanelet, som eget valg i «Hvem får mest av de offentlige innkjøpene?», og på selskapssidene sammen med statlige kontrakter

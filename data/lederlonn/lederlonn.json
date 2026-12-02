@@ -1,6 +1,6 @@
 {
  "skjema": "skatteflyt/lederlonn v0.1 (se docs/lederlonn.md)",
- "generert": "2026-12-01",
+ "generert": "2026-12-02",
  "valuta": "NOK (hele kroner; kilder i 1000 kr er multiplisert opp)",
  "antall": {
   "registreringer": 125,
@@ -379,7 +379,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kilde i 1000 kr. Variabel = kontantgodtgjørelse (9 % av fastlønn). 2024: fastlønn 5 282 / variabel 390 / total 6 080 (1000 kr)."
   },
@@ -416,7 +416,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kilde i 1000 kr. Ingen incentivordninger."
   },
@@ -453,7 +453,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kilde i 1000 kr. 100 % fast godtgjørelse. Konsernsjef fra 1.6.2024."
   },
@@ -490,7 +490,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kilde i 1000 kr. Fast_lonn er utbetalt grunnlønn inkl. feriepenger; avtalt grunnlønn er 6 865. Ingen bonusordning."
   },
@@ -527,7 +527,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kilde i 1000 kr (sammenligningstall i årsrapport 2025). Samme fastlønn og bonus som Prop. 1 S via Dagsavisen. Kildens totale godtgjørelser uten pensjon: 6 690."
   },
@@ -564,7 +564,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -601,7 +601,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -638,7 +638,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -675,7 +675,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -712,7 +712,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -749,7 +749,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Avvik: Investinors egen rapport (2025) viser for adm.dir. Sten-Roger Karlsen (fra 29.4.2024) fastlønn 1 872 og variabel 57 (1000 kr) i 2024; fastlønn her kan omfatte konstituert leder før april. Ikke avklart."
   },
@@ -786,7 +786,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -823,7 +823,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -860,7 +860,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -897,7 +897,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Nedgang fra 2023 kan skyldes lederbytte; ikke kontrollert."
   },
@@ -934,7 +934,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -971,7 +971,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -1008,7 +1008,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -1045,7 +1045,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -1082,7 +1082,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -1119,7 +1119,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -1156,7 +1156,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -1193,7 +1193,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -1230,7 +1230,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -1267,7 +1267,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Fastlønn stemmer med Dagsavisen/Prop. 1 S. Sivas rapport har ingen kolonne for variabel lønn; 0 er hentet fra Prop. 1 S via Dagsavisen."
   },
@@ -1304,7 +1304,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -1341,7 +1341,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -1378,7 +1378,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -1415,7 +1415,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -1452,7 +1452,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -1489,7 +1489,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -1526,7 +1526,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -1563,7 +1563,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -1600,7 +1600,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Fast_lonn er utbetalt bruttolønn og inkluderer kompensasjon for pensjonsendring 133 292; årslønn ved årsslutt er 3 090 575. Pensjon = innbetaling inkl. AFP. Ingen bonusordninger."
   },
@@ -1637,7 +1637,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -1674,7 +1674,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -1711,7 +1711,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -1748,7 +1748,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -1785,7 +1785,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -1822,7 +1822,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -1859,7 +1859,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Variabel lønn kan omfatte klinisk merarbeid; ikke spesifisert i uttrekket."
   },
@@ -1896,7 +1896,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -1933,7 +1933,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -1970,7 +1970,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -2007,7 +2007,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -2044,7 +2044,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -2081,7 +2081,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -2118,7 +2118,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -2155,7 +2155,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -2192,7 +2192,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -2229,7 +2229,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -2266,7 +2266,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -2303,7 +2303,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -2340,7 +2340,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -2377,7 +2377,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -2414,7 +2414,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -2451,7 +2451,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -2488,7 +2488,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -2525,7 +2525,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kilde i 1000 kr."
   },
@@ -2562,7 +2562,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kilde i 1000 kr."
   },
@@ -2599,7 +2599,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kilde i 1000 kr."
   },
@@ -2636,7 +2636,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kilde i 1000 kr."
   },
@@ -2673,7 +2673,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kilde i 1000 kr."
   },
@@ -2710,7 +2710,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kilde i 1000 kr."
   },
@@ -2747,7 +2747,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kilde i 1000 kr."
   },
@@ -2784,7 +2784,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -2821,7 +2821,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kilde i 1000 kr. Avtalt årslønn 2024: 2 450 000 (styresak 130-2024); fast lønn i tabellen er utbetalt."
   },
@@ -2858,7 +2858,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kilde i 1000 kr."
   },
@@ -2895,7 +2895,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kilde i 1000 kr."
   },
@@ -2932,7 +2932,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": null
   },
@@ -2969,7 +2969,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Variabel godtgjørelse inkluderer leie av leilighet i Trondheim (20 000 kr/mnd) dekket av virksomheten; ikke bonus."
   },
@@ -3006,7 +3006,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kilde i 1000 kr. 2024: lønn 3 070 / pensjon 419 / andre 249 / total 3 738."
   },
@@ -3043,7 +3043,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kilde i 1000 kr. Variabel = bonus. Grunnlønn per 31.12.2025: 4 391."
   },
@@ -3080,7 +3080,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kilde i 1000 kr. Interimleder som faktureres med månedsrate; selskapet dekker også husleie. Fast årslønn ved årsslutt 2 552."
   },
@@ -3117,7 +3117,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kilde i 1000 kr. Tiltrådte 1.11.2023."
   },
@@ -3154,7 +3154,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Rapporten har ingen kolonne for variabel lønn."
   },
@@ -3191,7 +3191,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kilde i 1000 kr. Variabel = ettårig variabel godtgjørelse. Avtalt årslønn per 31.12.2025: 3 347."
   },
@@ -3228,7 +3228,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_men_spredt",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Note 38. Pensjon er kostnadsført pensjon (egen tabell). Kildens sum uten pensjon: 8 921 863."
   },
@@ -3265,7 +3265,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Andre ytelser = forsikring og naturalytelser. 2024: lønn 3 299 051 / total 3 561 425."
   },
@@ -3302,7 +3302,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Andre ytelser = naturalytelser. Pensjon ikke oppgitt i tabellen."
   },
@@ -3339,7 +3339,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Note Ytelser til ledende ansatte og styret 2025. Andre ytelser = annen godtgjørelse. Ingen bonusordning."
   },
@@ -3376,7 +3376,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kilde i 1000 kr. Andre ytelser = naturalytelser."
   },
@@ -3413,7 +3413,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kilde i 1000 kr. Sammenligningstall i årsrapport 2025."
   },
@@ -3450,7 +3450,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Lønnsrapport tabell 1. Andre ytelser = naturalytelser. Ingen variabel godtgjørelse i Bane NOR."
   },
@@ -3487,7 +3487,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Lønnsrapport tabell 1. Tiltrådte 1.9.2025."
   },
@@ -3524,7 +3524,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Lønnsrapport tabell 2 (2024) i årsrapport 2025."
   },
@@ -3561,7 +3561,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Lønnsrapport tabell 1."
   },
@@ -3598,7 +3598,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Lønnsrapport tabell 1."
   },
@@ -3635,7 +3635,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Lønnsrapport tabell 1."
   },
@@ -3672,7 +3672,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Lønnsrapport tabell 1."
   },
@@ -3709,7 +3709,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Lønnsrapport tabell 1."
   },
@@ -3746,7 +3746,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Lønnsrapport tabell 1."
   },
@@ -3783,7 +3783,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kilde i 1000 kr. Andre ytelser = andre godtgjørelser. Ingen bonusordninger."
   },
@@ -3820,7 +3820,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kilde i 1000 kr. Helårsbeløp for begge roller samlet."
   },
@@ -3857,7 +3857,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kilde i 1000 kr."
   },
@@ -3894,7 +3894,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Andre ytelser = annen godtgjørelse."
   },
@@ -3931,7 +3931,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kilde i 1000 kr (note 31). Fast lønn = utbetalt lønn (fastlønn 4 141). Kildens sum betalte ytelser uten pensjon: 4 834."
   },
@@ -3968,7 +3968,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Note 6 oppgir kun stilling; navnet er fra styrets signatur i samme rapport. Pensjon = innbetalt pensjonsordning."
   },
@@ -4005,7 +4005,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kilde i 1000 kr (konserntall). Kildens totale godtgjørelser uten pensjon: 6 902. Halvparten dekkes av datterselskapet Argentum Asset Management."
   },
@@ -4042,7 +4042,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Pensjon inkl. risikodekning. Andre ytelser = naturalytelser inkl. forsikring."
   },
@@ -4079,7 +4079,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Note 7.1. Andre ytelser = naturalytelser. Ingen bonus. Kommunerevisjonen (rapport 6/2025 tabell 13) oppgir brutto årslønn 5 445 006 og sum 6 643 528 for samme år."
   },
@@ -4116,7 +4116,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kommunerevisjonen tabell 13. Navn og samme tall i Hafslunds årsrapport 2024 note 7.1."
   },
@@ -4153,7 +4153,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kommunerevisjonen tabell 17. Andre godtgjørelser = bonus opptjent i tidligere stilling i selskapet og EK-tjenester. Navn ikke oppgitt i rapporten."
   },
@@ -4190,7 +4190,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kommunerevisjonen tabell 17. Andre godtgjørelser = bonus opptjent i tidligere stilling og EK-tjenester. Navn ikke oppgitt i rapporten."
   },
@@ -4227,7 +4227,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kommunerevisjonen tabell 10: bare fastlønn til daglig leder. Navn ikke oppgitt i rapporten."
   },
@@ -4264,7 +4264,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kommunerevisjonen tabell 10: bare fastlønn til daglig leder. Navn ikke oppgitt i rapporten."
   },
@@ -4296,7 +4296,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kommunerevisjonen tabell 10: bare fastlønn til daglig leder. Navn ikke oppgitt i rapporten."
   },
@@ -4333,7 +4333,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kommunerevisjonen tabell 10: bare fastlønn til daglig leder. Navn ikke oppgitt i rapporten."
   },
@@ -4370,7 +4370,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kommunerevisjonen tabell 10: bare fastlønn til daglig leder. Navn ikke oppgitt i rapporten."
   },
@@ -4407,7 +4407,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kommunerevisjonen tabell 10: bare fastlønn til daglig leder. Navn ikke oppgitt i rapporten."
   },
@@ -4444,7 +4444,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kommunerevisjonen tabell 10: bare fastlønn til daglig leder. Navn ikke oppgitt i rapporten."
   },
@@ -4481,7 +4481,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kommunerevisjonen tabell 10: bare fastlønn til daglig leder. Navn ikke oppgitt i rapporten."
   },
@@ -4518,7 +4518,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kommunerevisjonen tabell 10: bare fastlønn til daglig leder. Navn ikke oppgitt i rapporten. Rettet tall i oppdatert rapport 27.6.2025."
   },
@@ -4555,7 +4555,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kilde i 1000 kr. Andre ytelser inkluderer kostnadsført sluttpakke/etterlønn/førtidspensjon som utbetales etter 31.12.2025."
   },
@@ -4592,7 +4592,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kilde i 1000 kr. Var konserndirektør økonomi og finans fram til 5.8 (egen rad i kilden: 2 115)."
   },
@@ -4629,7 +4629,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_men_spredt",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kilde i 1000 kr. Andre ytelser = skattegrunnlag bil 246 + annet 15. Ingen resultatlønn."
   },
@@ -4666,7 +4666,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_men_spredt",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kilde i 1000 kr (sammenligningstabell 2024). Andre ytelser = bil 246 + annet 13. Ikke full feriepengeutbetaling i 2024 (ansatt sept. 2023)."
   },
@@ -4703,7 +4703,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Tabell 2. Fast lønn er opptjent lønn; kilden opplyser at mindre ferieuttak enn normert gir høyere tall enn reell årslønn."
   },
@@ -4740,7 +4740,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Tabell 2. Fastsatt årslønn 2022: 2 562 000; høyere utbetalt pga. mindre ferieuttak (fotnote 1)."
   },
@@ -4777,7 +4777,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kilde i 1000 kr. Pensjon = pensjonsopptening."
   },
@@ -4814,7 +4814,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kilde i 1000 kr."
   },
@@ -4851,7 +4851,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kilde i 1000 kr. Nyeste rapport som var tilgjengelig herfra."
   },
@@ -4888,7 +4888,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Note 7.1."
   },
@@ -4925,7 +4925,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Note 7.1."
   },
@@ -4962,7 +4962,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_uten_navn",
-    "kjort": "2026-12-01"
+    "kjort": "2026-12-02"
    },
    "merknad": "Kilde i 1000 kr (note 5). Navnet er fra styrets beretning 2025 (signatur). Pensjon inkl. arbeidsgiveravgift på pensjonskostnaden. Ingen bonus."
   }
