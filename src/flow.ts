@@ -20,6 +20,16 @@ const bez = (p0: number, p1: number, p2: number, p3: number, t: number) => {
   const u = 1 - t;
   return u * u * u * p0 + 3 * u * u * t * p1 + 3 * u * t * t * p2 + t * t * t * p3;
 };
+/** Et langt navn på to linjer, delt mellom ord, når det er plass i høyden. Ellers én linje, kuttet. */
+const linjer = (s: string, px: number, plass: number): string[] => {
+  const n = Math.max(5, Math.floor(px / 6.9));
+  // Anslaget på 6,9 px per tegn er romslig, så et navn som bare er litt for langt («Statskassen ›») får stå på én linje
+  if (s.length <= n + 2 || plass < 46) return [s.length <= n + 2 ? s : cut(s, px)];
+  let i = s.lastIndexOf(' ', n), bindestrek = false;
+  if (i < n / 3) { i = n - 1; bindestrek = true; } // ingen fornuftig ordgrense: del midt i ordet
+  const a = s.slice(0, i).trim(), r = s.slice(i).trim();
+  return [bindestrek ? a + '-' : a, cut(r, px)];
+};
 const cut = (s: string, px: number) => {
   const n = Math.max(5, Math.floor(px / 6.9));
   return s.length > n ? s.slice(0, n - 1) + '…' : s;
@@ -122,6 +132,7 @@ export class Flow {
 
     // Sidenoder
     const textW = (d: Lay) => (d.side === 'L' ? labL - 14 : labR - 14) - (d.n.flag ? 14 : 0);
+    const rader = (d: Lay) => linjer(d.n.label + (d.n.clickable ? ' ›' : ''), textW(d), Math.max(d.h, d.slot)).length;
     const nodes = svg.selectAll<SVGGElement, Lay>('g.side').data(lays, (d) => d.key);
     nodes.exit().transition(t as any).style('opacity', 0).remove();
     const ne = nodes.enter().append('g').attr('class', 'side').style('opacity', 0)
@@ -148,12 +159,16 @@ export class Flow {
       .attr('cx', (d) => (d.side === 'R' ? nw + 12 : -12)).attr('cy', (d) => Math.max(d.h, d.slot) / 2 - 6);
     nm.select('text.nm')
       .attr('x', (d) => (d.side === 'R' ? nw + 8 + (d.n.flag ? 14 : 0) : -8 - (d.n.flag ? 14 : 0)))
-      .attr('y', (d) => Math.max(d.h, d.slot) / 2 - 2)
+      .attr('y', (d) => Math.max(d.h, d.slot) / 2 - 2 - (rader(d) - 1) * 8)
       .attr('text-anchor', (d) => (d.side === 'R' ? 'start' : 'end'))
-      .text((d) => cut(d.n.label + (d.n.clickable ? ' ›' : ''), textW(d)));
+      .each(function (d) {
+        const ls = linjer(d.n.label + (d.n.clickable ? ' ›' : ''), textW(d), Math.max(d.h, d.slot));
+        const el = select(this).text(null), x = el.attr('x');
+        ls.forEach((l, i) => el.append('tspan').attr('x', x).attr('dy', i ? 15 : 0).text(l));
+      });
     nm.select('text.v')
       .attr('x', (d) => (d.side === 'R' ? nw + 8 + (d.n.flag ? 14 : 0) : -8 - (d.n.flag ? 14 : 0)))
-      .attr('y', (d) => Math.max(d.h, d.slot) / 2 + 14)
+      .attr('y', (d) => Math.max(d.h, d.slot) / 2 + 14 + (rader(d) - 1) * 8)
       .attr('text-anchor', (d) => (d.side === 'R' ? 'start' : 'end'))
       .text((d) => fmtKr(d.v) + (d.n.calc && d.side === 'R' && !d.n.din ? ' · beregnet' : ''))
       .append('tspan').attr('class', 'din').text((d) => (d.n.din ? ` · ${d.n.din}` : ''));
