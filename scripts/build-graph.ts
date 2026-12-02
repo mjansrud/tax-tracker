@@ -871,6 +871,34 @@ const kjerne: any = { ...graph };
 for (const k of DETALJER) { detaljer[k] = (graph as any)[k]; kjerne[k] = null; }
 kjerne.meta = { ...graph.meta, detaljer: 'detaljer.json' };
 writeFileSync(join(ROOT, 'public/data/graph.json'), JSON.stringify(kjerne));
+// Første bilde (statskassen med inntektene til venstre og utgiftene til høyre), ferdig regnet ut, så strømmen kan
+// tegnes før hele graph.json er lastet på et tregt mobilnett. Samme regler som view() i src/main.ts: sortert etter
+// beløp, de 12 største og «Øvrige». Appen bytter til de fulle dataene når de kommer, med de samme id-ene.
+{
+  const inn = new Map<string, Flyt[]>(), utF = new Map<string, Flyt[]>();
+  for (const f of flyt) { (utF.get(f.fra) ?? utF.set(f.fra, []).get(f.fra)!).push(f); (inn.get(f.til) ?? inn.set(f.til, []).get(f.til)!).push(f); }
+  for (const m of [inn, utF]) for (const l of m.values()) l.sort((x, y) => y.belop - x.belop);
+  const sumF = (l?: Flyt[]) => (l ?? []).reduce((t, f) => t + f.belop, 0);
+  const verdi = (id: string) => noder[id].belop ?? Math.max(sumF(inn.get(id)), sumF(utF.get(id)));
+  const sigBy = new Map<string, any[]>();
+  for (const sg of signaler) for (const id of sg.noder) (sigBy.get(id) ?? sigBy.set(id, []).get(id)!).push(sg);
+  const dyp = (id: string, sett = new Set<string>()): boolean => {
+    if (sett.has(id)) return false; sett.add(id);
+    if ((sigBy.get(id) ?? []).some((x) => x.styrke !== 'ukjent')) return true;
+    for (const r of relasjoner) if (r.fra === id && (sigBy.get(r.til) ?? []).some((x) => x.styrke !== 'ukjent')) return true;
+    return (utF.get(id) ?? []).some((f) => f.til !== 'statskassen' && dyp(f.til, sett));
+  };
+  const vn = (id: string) => { const n = noder[id]; return { id, label: n.kort ?? n.navn, value: verdi(id), clickable: true, flag: dyp(id), calc: n.beregnet, forbruk: n.side === 'ut' && !n.ikkeForbruk && n.type !== 'prosjekt' && n.type !== 'statskasse',
+    title: n.navn + (n.type === 'post' ? ` (kap. ${n.kap}, post ${n.post})` : n.kap ? ` (kap. ${n.kap})` : '') }; };
+  const side = (l: Flyt[], dir: 'inn' | 'ut') => {
+    const lenke = (f: Flyt) => ({ node: vn(dir === 'ut' ? f.til : f.fra), value: f.belop });
+    if (l.length <= 13) return l.map(lenke);
+    const rest = l.slice(12);
+    return [...l.slice(0, 12).map(lenke), { node: { id: `statskassen--ovrige-${dir}`, label: `Øvrige (${rest.length})`, value: sumF(rest), clickable: true, flag: dir === 'ut' && rest.some((f) => dyp(f.til)), forbruk: false }, value: sumF(rest) }];
+  };
+  const topp = { aar: AAR, forbruk, center: { ...vn('statskassen'), clickable: false }, left: side(inn.get('statskassen') ?? [], 'inn'), right: side(utF.get('statskassen') ?? [], 'ut') };
+  writeFileSync(join(ROOT, 'public/data/topp.json'), JSON.stringify(topp));
+}
 writeFileSync(join(ROOT, 'public/data/detaljer.json'), JSON.stringify(detaljer));
 console.log(`graph.json: ${Object.keys(noder).length} noder, ${flyt.length} flyter, ${signaler.length} signaler, ${Object.keys(prosjekter).length} prosjekter. Alle kontroller OK.`);
 if (existsSync(join(ROOT, 'data/raw'))) console.log('Merk: data/raw finnes, men brukes bare etter at hentede data er kontrollert (se scripts/fetch-all.ts).');

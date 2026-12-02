@@ -1606,12 +1606,24 @@ async function main() {
   $('panel').innerHTML = '<p class="sub">Laster budsjettdata …</p>';
   // Kjernen (strømmen) hentes først, og detaljene (støtte, innkjøp, KOSTRA m.m.) etterpå, så de ikke deler båndbredden
   // på et tregt mobilnett. Strømmen vises så snart kjernen er klar.
-  const r = await fetch(new URL('data/graph.json', document.baseURI));
+  // Forsiden tegnes først fra topp.json (noen få kB, ferdig regnet ut av scripts/build-graph.ts), så strømmen vises
+  // før hele graph.json er lastet på et tregt mobilnett. Klikk venter til alt er klart.
+  const h0 = rute(), forside = (!h0 || h0 === '/' || h0 === '/budsjett') && !new URLSearchParams(location.search).get('ar');
+  const toppP = forside ? fetch(new URL('data/topp.json', document.baseURI)).then((x) => (x.ok ? x.json() : null)).catch(() => null) : null;
+  const graf = fetch(new URL('data/graph.json', document.baseURI));
+  let klar!: () => void; const erKlar = new Promise<void>((ok) => { klar = ok; });
+  flow = new Flow($('flow') as unknown as SVGSVGElement, $('particles') as HTMLCanvasElement, $('stage'), (id) => { void erKlar.then(() => go(id)); });
+  const topp = toppP && await toppP;
+  if (topp && !byId.size) {
+    let skatt = 0; try { skatt = Number((localStorage.getItem('skatteflyt:skatt') ?? '').replace(/[^\d]/g, '')) || 0; } catch { /* privat modus */ }
+    const vn = (v: any): VNode => ({ ...v, icon: IKON_ID[v.id], din: skatt && v.forbruk ? kr((v.value / topp.forbruk) * skatt) : undefined });
+    flow.render({ center: vn(topp.center), left: topp.left.map((l: any) => ({ ...l, node: vn(l.node) })), right: topp.right.map((l: any) => ({ ...l, node: vn(l.node) })) }, false);
+  }
+  const r = await graf;
   if (!r.ok) throw new Error('Fikk ikke lastet data');
   index(await r.json());
   const det = fetch(new URL('data/detaljer.json', document.baseURI)).then((r) => { if (!r.ok) throw new Error('Fikk ikke lastet detaljene'); return r.json(); });
   setupAar();
-  flow = new Flow($('flow') as unknown as SVGSVGElement, $('particles') as HTMLCanvasElement, $('stage'), go);
   $('panel').addEventListener('input', (e) => {
     const t = e.target as HTMLInputElement; if (t.id !== 'endsl') return;
     const n = byId.get((t.closest('.endr') as HTMLElement).dataset.node!); if (!n) return;
@@ -1680,6 +1692,7 @@ async function main() {
   addEventListener('hashchange', () => { if (rute().startsWith('o-')) detaljer.then(route); else route(); });
   if (rute().startsWith('o-')) await detaljer;
   route();
+  klar();
   await detaljer;
   // Panelet kan ha detaljer (støtte, innkjøp, kommunetall) som kom etter første visning
   const n = byId.get(current); if (n && n.type !== 'prosjekt') { panelNode(n); flow.render(view(n.id)); dimChips(n); const kv = kxValg(n); if (kv.length) settNodeTittel(`${visNavn(n)}: ${kxTekst(kv)} – Skatteflyt`); }
