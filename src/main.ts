@@ -1882,7 +1882,9 @@ async function main() {
     if (oppdater) { ti.value = Math.round(sk.staten).toLocaleString('nb-NO'); ti.dispatchEvent(new Event('input')); }
   };
   try { const l = localStorage.getItem('skatteflyt:lonn'); if (l) { lonnInp.value = l; visLonn(false); } } catch { /* privat modus */ }
-  lonnInp.addEventListener('input', () => { visLonn(true); try { localStorage.setItem('skatteflyt:lonn', lonnInp.value); } catch { /* ignorer */ } });
+  // Tusenskille mens man skriver («550 000»), så tallet er lett å lese på mobil. Bare når markøren står til slutt, så retting midt i tallet ikke hopper.
+  const fmtLonn = () => { const d = lonnInp.value.replace(/[^\d]/g, ''); if (lonnInp.selectionStart !== lonnInp.value.length) return; const f = d ? Number(d).toLocaleString('nb-NO') : ''; if (f !== lonnInp.value) lonnInp.value = f; };
+  lonnInp.addEventListener('input', () => { fmtLonn(); visLonn(true); try { localStorage.setItem('skatteflyt:lonn', lonnInp.value); } catch { /* ignorer */ } });
   let oversikt = false;
   // Mottakertabellen henter hele mottakerregisteret, så den lastes først når siden den ligger på vises
   const visOversikt = (side: string) => { if (side !== 'data' || oversikt) return; oversikt = true;
