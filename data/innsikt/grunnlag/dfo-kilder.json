@@ -7,7 +7,9 @@
   "hentet": "2026-12-01",
   "poster": 1228,
   "historikkposter": 1182,
-  "artskontorader": 12908
+  "artskontorader": 12908,
+  "inntekter": "https://www.dfo.no/sites/default/files/2022-03/Inntekter%20desember%202021%20uredigert.xlsx",
+  "inntektsposter": 467
  },
  "2022": {
   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2022",
@@ -17,7 +19,9 @@
   "hentet": "2026-12-01",
   "poster": 1229,
   "historikkposter": 1181,
-  "artskontorader": 13090
+  "artskontorader": 13090,
+  "inntekter": "https://www.dfo.no/sites/default/files/2023-02/Inntekter%20desember%202022%20uredigert.xlsx",
+  "inntektsposter": 460
  },
  "2023": {
   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2023",
@@ -27,7 +31,9 @@
   "hentet": "2026-12-01",
   "poster": 1225,
   "historikkposter": 1180,
-  "artskontorader": 13139
+  "artskontorader": 13139,
+  "inntekter": "https://www.dfo.no/sites/default/files/2024-05/Inntekter_til_staten_desember_2023_%28uformatert%29.xlsx",
+  "inntektsposter": 479
  },
  "2024": {
   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2024",
@@ -37,7 +43,9 @@
   "hentet": "2026-12-01",
   "poster": 1215,
   "historikkposter": 1173,
-  "artskontorader": 12879
+  "artskontorader": 12879,
+  "inntekter": "https://www.dfo.no/sites/default/files/2025-03/inntekter_til_staten_2024-uformatert.xlsx",
+  "inntektsposter": 471
  },
  "2025": {
   "side": "https://www.dfo.no/nyhetsarkiv/manedlig-regnskap-desember-2025",
@@ -47,6 +55,8 @@
   "hentet": "2026-12-01",
   "poster": 1250,
   "historikkposter": 1206,
-  "artskontorader": 13393
+  "artskontorader": 13393,
+  "inntekter": "https://www.dfo.no/sites/default/files/2026-02/inntekter_til_staten_desember_2025-uformatert.xlsx",
+  "inntektsposter": 466
  }
 }

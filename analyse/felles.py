@@ -30,7 +30,7 @@ def les(navn: str) -> list[dict]:
 
 def dfo_kilder(typer: tuple[str, ...]) -> list[dict]:
     meta = json.loads((GRUNNLAG / 'dfo-kilder.json').read_text())
-    navn = {'utgifter': 'Utgifter (uformatert)', 'historikk': 'Bevilgningshistorikk', 'raadata': 'Rådata etter artskonto'}
+    navn = {'utgifter': 'Utgifter (uformatert)', 'historikk': 'Bevilgningshistorikk', 'raadata': 'Rådata etter artskonto', 'inntekter': 'Inntekter (uformatert)'}
     ut = []
     for år in sorted(meta):
         m = meta[år]

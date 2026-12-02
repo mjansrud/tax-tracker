@@ -76,11 +76,11 @@ const UNDER_ID: Record<string, string> = { 'margin-offentlig': 'hoy-margin', 'un
 const UNDER_CHIP: Record<string, string> = { 'margin-offentlig': 'Høy margin', 'underskudd-offentlig': 'Underskudd flere år', 'lonn-hoy': 'Høy lønn per ansatt', status: 'Konkurs eller avvikling', konkurranse: 'Lite konkurranse' };
 
 // Rekkefølgen er den samme i hovedfunnene og i listen: det tyngste først (Riksrevisjonen), det mest tekniske sist
-const REKKEFOLGE = ['revisjon', 'prosjekter', 'konsulenter', 'lonnsvekst', 'konkurranse', 'direkte', 'leverandorer', 'budsjett', 'ubrukt', 'mottakere', 'lederlonn', 'flere'];
+const REKKEFOLGE = ['revisjon', 'prosjekter', 'konsulenter', 'lonnsvekst', 'konkurranse', 'direkte', 'leverandorer', 'budsjett', 'bevilget', 'ubrukt', 'mottakere', 'lederlonn', 'flere'];
 
 async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
   const { G, byId } = c;
-  const [idx, overJ, overC, ettJ, ettC, konsJ, konsC, rrJ, rrC, enJ, enC, ubJ, ubC, svJ, svC, ukJ, ukC, I] = await Promise.all([
+  const [idx, overJ, overC, ettJ, ettC, konsJ, konsC, rrJ, rrC, enJ, enC, ubJ, ubC, svJ, svC, ukJ, ukC, mbJ, mbC, I] = await Promise.all([
     hentJson('data/innsikt/index.json'),
     hentJson('data/innsikt/overslag-samme-retning.json'), hentTekst('data/innsikt/overslag-samme-retning.csv'),
     hentJson('data/innsikt/ett-tilbud.json'), hentTekst('data/innsikt/ett-tilbud.csv'),
@@ -90,6 +90,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
     hentJson('data/innsikt/brukt-mindre-enn-vedtatt.json'), hentTekst('data/innsikt/brukt-mindre-enn-vedtatt.csv'),
     hentJson('data/innsikt/staten-vokser.json'), hentTekst('data/innsikt/staten-vokser.csv'),
     hentJson('data/innsikt/uten-konkurranse.json'), hentTekst('data/innsikt/uten-konkurranse.csv'),
+    hentJson('data/innsikt/brukt-mer-enn-bevilget.json'), hentTekst('data/innsikt/brukt-mer-enn-bevilget.csv'),
     mott.lastIndeks().catch(() => null),
   ]);
 
@@ -160,6 +161,35 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
         };
       }).sort((a, b) => b.sort - a.sort),
       metode: ubJ.metode, forbehold: ubJ.forbehold, forklaringer: ubJ.legitime_forklaringer, kilder: ubJ.kilder ?? [], data: csvLenke(ubJ),
+    });
+  }
+
+  // 1c. Poster som brukte mer enn Stortinget bevilget, etter fullmaktene som står i regnskapet
+  {
+    const per = new Map<string, Record<string, string>[]>();
+    for (const r of csv(mbC).filter((r) => r.med_i_listen === 'ja')) {
+      const k = `${r.kapittel}-${r.post}`;
+      per.set(k, [...(per.get(k) ?? []), r]);
+    }
+    const kortPost = (t: string) => t.replace(/, kan (overføres|nyttes under).*$/i, '');
+    const aarListe = (a: string[]) => a.length > 1 ? `${a.slice(0, -1).join(', ')} og ${a.at(-1)}` : a[0];
+    typer.push({
+      id: 'bevilget', chip: 'Mer enn bevilget', tittel: 'Poster som brukte mer enn Stortinget bevilget',
+      klart: 'Staten kan bare bruke det Stortinget har bevilget, med mindre Stortinget har gitt en fullmakt. Her er utgiftspostene som gikk over bevilgningen flere år, også etter at fullmaktene vi kan se i regnskapet er trukket fra. Mange er ytelser folk har rett på, som hjelpemidler og helsetjenester i utlandet.',
+      regel: 'Utgiftsposter som brukte minst 10 mill kr mer enn samlet bevilgning i minst to av årene 2021–2025, etter at merinntekter, «kan nyttes under»-poster og 5 % på investeringsposter er trukket fra. Overslagsbevilgninger er ikke med.',
+      rang: 'Sum brukt mer enn bevilget i årene posten var over',
+      rader: [...per.values()].map((rs) => {
+        const r = rs.at(-1)!, sum = rs.reduce((s, x) => s + tall(x.mer_enn_bevilget_kr), 0);
+        const post = `post-${r.kapittel}-${r.post}`, kap = `kap-${r.kapittel}`;
+        const pn = kortPost(r.postnavn);
+        return {
+          navn: `${pn.toLowerCase() === r.kapittelnavn.toLowerCase() ? pn : `${r.kapittelnavn}: ${pn.charAt(0).toLowerCase()}${pn.slice(1)}`} (kap. ${r.kapittel} post ${r.post.padStart(2, '0')})`,
+          lenke: byId.has(post) ? `#n-${post}` : byId.has(kap) ? `#n-${kap}` : '',
+          tekst: `Brukte mer enn bevilget i ${aarListe(rs.map((x) => x.aar))}: ${rs.map((x) => `${kroner(tall(x.mer_enn_bevilget_kr))} i ${x.aar}`).join(', ')}.`,
+          tall: `+${kroner(sum)}`, under: 'mer enn bevilget', sort: sum, kilde: siste(mbJ.kilder, new RegExp(`desember ${r.aar}: Utgifter`)),
+        };
+      }).sort((a, b) => b.sort - a.sort),
+      metode: mbJ.metode, forbehold: mbJ.forbehold, forklaringer: mbJ.legitime_forklaringer, kilder: mbJ.kilder ?? [], data: csvLenke(mbJ),
     });
   }
 

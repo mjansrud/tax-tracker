@@ -31,6 +31,18 @@ test('under budsjett: tallet i tittelen er kapitlene i listen', () => {
   assert.equal(forsteTall(json('brukt-mindre-enn-vedtatt').tittel), n);
 });
 
+test('mer enn bevilget: tallet i tittelen er postene i listen, og hver rad går opp', () => {
+  const rader = csv('brukt-mer-enn-bevilget');
+  const poster = new Set(rader.filter((r) => r.med_i_listen === 'ja').map((r) => `${r.kapittel}-${r.post}`));
+  assert.equal(forsteTall(json('brukt-mer-enn-bevilget').tittel), poster.size);
+  for (const r of rader) {
+    const n = (k: string) => Number(r[k]);
+    assert.equal(n('over_kr'), n('regnskap_kr') - n('samlet_bevilgning_kr'));
+    assert.equal(n('mer_enn_bevilget_kr'), n('over_kr') - n('dekket_av_andre_poster_kr') - n('dekket_av_merinntekt_kr') - n('dekket_av_5_prosent_kr'));
+    assert.ok(n('mer_enn_bevilget_kr') >= 0);
+  }
+});
+
 test('uten konkurranse: tallet i tittelen er alle intensjonskunngjøringene', () => {
   const n = csv('uten-konkurranse').filter((r) => r.type === 'veat').length;
   assert.match(json('uten-konkurranse').tittel, new RegExp(`\\b${n}\\b`));

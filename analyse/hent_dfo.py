@@ -4,6 +4,7 @@ Kilde: DFØ, månedlige rapporter fra statsregnskapet (NLOD). For hvert år hent
   - utgifter per kapittel og post (overført, bevilgning, samlet bevilgning, regnskap)
   - bevilgningshistorikk per post (saldert budsjett og hver endring gjennom året)
   - rådata per virksomhet og artskonto (lønn, konsulenter osv.)
+  - inntekter per kapittel og post (bevilgning og regnskap), for å se merinntekter
 Rå Excel-filer lagres i data/raw/dfo/ (ikke i git). CSV-ene i data/innsikt/grunnlag/ er det
 analysene leser, så tallene kan etterprøves uten å kjøre dette skriptet.
 
@@ -48,6 +49,7 @@ def lenker(aar: int) -> dict:
         'utgifter': finn(r'utgifter[^/]*(uformatert|uredigert)'),
         'historikk': finn(r'bevilgningshistorikk'),
         'raadata': finn(r'r(aa|å|a)data'),
+        'inntekter': finn(r'inntekter[^/]*(uformatert|uredigert)'),
     }
 
 
@@ -82,6 +84,23 @@ def utgifter(fil: str, aar: int):
             total = r[cR]
     if total is not None and abs(total - sum_r) > 5:
         raise SystemExit(f'utgifter {aar}: postene summerer til {sum_r}, totalen er {total}')
+    return ut
+
+
+def inntekter(fil: str, aar: int):
+    """Inntekter per kapittel og post: bevilgning og regnskap (tall i 1 000 kr)."""
+    rader = les_xlsx(fil)
+    h = next(i for i, r in enumerate(rader) if r and r[0] == 'Departement')
+    kol = [str(x or '').strip() for x in rader[h]]
+    cK, cP = kol.index('Kapittel'), kol.index('Post')
+    cB, cR = kol.index('Bevilgning'), kol.index('Regnskap HIÅ')
+    ut = []
+    for r in rader[h + 1:]:
+        r = r + [None] * (len(kol) - len(r))
+        k, p = str(r[cK] or '').strip(), str(r[cP] or '').strip()
+        if re.fullmatch(r'\d{4}', k) and re.fullmatch(r'\d{2}', p):
+            ut.append([aar, int(k), int(p), str(r[cK + 1] or '').rstrip(':').strip(), str(r[cP + 1] or '').strip(),
+                       round(tall(r[cB] or 0)), round(tall(r[cR] or 0))])
     return ut
 
 
@@ -188,12 +207,14 @@ def main():
               [[c['aar'], c['kapittel'], c['post'], c['kapittelnavn'], c['postnavn'], round(c['overfort']), round(c['saldert']),
                 round(c['lonnsoppgjor']), round(c['endringer']), c['antall_endringer'], round(c['sene_endringer']), round(c['overfores']),
                 round(c['sum'] or 0)] for c in hi])
+        inn = inntekter(last_ned(l['inntekter'], f'inntekter-{aar}.xlsx'), aar)
+        skriv(f'dfo-inntekter-{aar}.csv', ['aar', 'kapittel', 'post', 'kapittelnavn', 'postnavn', 'bevilgning_1000', 'regnskap_1000'], inn)
         ra = raadata(last_ned(l['raadata'], f'raadata-{aar}.xlsx'), aar)
         navn = {r[1]: r[2] for r in ra}
         skriv(f'dfo-virksomheter-{aar}.csv', ['aar', 'orgnr', 'virksomhet', 'hovedkapittel', 'fagdepartement'],
               [[aar, o, navn.get(o, ''), k, d.replace(';', ',')] for o, (k, d) in sorted(VIRK[aar].items())])
         skriv(f'dfo-artskonto-{aar}.csv', ['aar', 'orgnr', 'virksomhet', 'artskonto', 'artskontotekst', 'postgruppe', 'kroner'], ra)
-        meta[str(aar)] = {**l, 'hentet': date.today().isoformat(), 'poster': len(u), 'historikkposter': len(hi), 'artskontorader': len(ra)}
+        meta[str(aar)] = {**l, 'hentet': date.today().isoformat(), 'poster': len(u), 'inntektsposter': len(inn), 'historikkposter': len(hi), 'artskontorader': len(ra)}
         print(f'{aar}: {len(u)} poster, {len(hi)} historikkposter, {len(ra)} artskontorader')
     meta_fil.write_text(json.dumps(meta, ensure_ascii=False, indent=1) + '\n')
 

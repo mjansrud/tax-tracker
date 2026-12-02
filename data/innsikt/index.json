@@ -31,6 +31,20 @@
    "skript": "analyse/treffsikkerhet.py"
   },
   {
+   "id": "brukt-mer-enn-bevilget",
+   "tema": "Budsjett mot regnskap",
+   "tittel": "12 utgiftsposter brukte mer enn Stortinget bevilget i minst to av årene 2021–2025",
+   "tall": {
+    "verdi": 12,
+    "enhet": "poster",
+    "tekst": "12 poster over bevilgningen i minst to år, til sammen 2,1 mrd. kr"
+   },
+   "ingress": "Etter bevilgningsreglementet kan staten ikke bruke mer enn Stortinget har bevilget, med mindre Stortinget har gitt en fullmakt. Vi har sammenlignet regnskapet med samlet bevilgning for hver utgiftspost i 2021–2025, og trukket fra overskridelser som kan forklares med fullmakter som står i dataene. 12 poster brukte likevel minst 10 mill. kr mer enn bevilget i minst to av årene, til sammen 2,1 mrd. kr. 9 av dem er ytelser i folketrygden som mangler stikkordet «overslagsbevilgning». Størst er legemidler (kap. 2751 post 70), med 374 mill. kr over bevilgningen.",
+   "fil": "data/innsikt/brukt-mer-enn-bevilget.json",
+   "csv": "data/innsikt/brukt-mer-enn-bevilget.csv",
+   "skript": "analyse/merutgifter.py"
+  },
+  {
    "id": "ubrukt-overfort",
    "tema": "Budsjett mot regnskap",
    "tittel": "34,4 mrd. kr av bevilgningene for 2025 ble ikke brukt og er overført til 2026, det høyeste på minst seks år",
