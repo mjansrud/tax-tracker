@@ -1536,12 +1536,12 @@ function setupProjects() {
 // ---------- Oppstart ----------
 async function main() {
   $('panel').innerHTML = '<p class="sub">Laster budsjettdata …</p>';
-  // Kjernen (strømmen) og detaljene (støtte, innkjøp, KOSTRA m.m.) hentes samtidig; strømmen vises så snart kjernen er klar
-  const res = fetch(new URL('data/graph.json', document.baseURI));
-  const det = fetch(new URL('data/detaljer.json', document.baseURI)).then((r) => { if (!r.ok) throw new Error('Fikk ikke lastet detaljene'); return r.json(); });
-  const r = await res;
+  // Kjernen (strømmen) hentes først, og detaljene (støtte, innkjøp, KOSTRA m.m.) etterpå, så de ikke deler båndbredden
+  // på et tregt mobilnett. Strømmen vises så snart kjernen er klar.
+  const r = await fetch(new URL('data/graph.json', document.baseURI));
   if (!r.ok) throw new Error('Fikk ikke lastet data');
   index(await r.json());
+  const det = fetch(new URL('data/detaljer.json', document.baseURI)).then((r) => { if (!r.ok) throw new Error('Fikk ikke lastet detaljene'); return r.json(); });
   setupAar();
   flow = new Flow($('flow') as unknown as SVGSVGElement, $('particles') as HTMLCanvasElement, $('stage'), go);
   $('panel').addEventListener('input', (e) => {
