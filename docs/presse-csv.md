@@ -38,6 +38,8 @@ Filen heter `avvik-<type>-<dato>.csv`. Fra «Alle» får du alle listene i én f
 | `budsjett` | Over budsjett | Sum brukt over vedtatt budsjett i årene posten var over, kr |
 | `bevilget` | Mer enn bevilget | Sum brukt mer enn bevilget etter fullmaktene vi ser, kr |
 | `ubrukt` | Under budsjett | Sum brukt mindre enn vedtatt, kr |
+| `helseforetak` | Sykehus | Hvor langt foretaket ligger fra midten av de andre foretakene på målet i `tall_forklaring`, som andel (0,55 = 55 % over, −0,18 = 18 % under) |
+| `universiteter` | Universiteter | Hvor langt driftskostnaden ligger fra det studiepoeng og publiseringspoeng tilsier, som andel (0,37 = 37 % over) |
 | `mottakere` | Mottakere | Offentlige penger til mottakeren (tilskudd, bevilgninger og kontrakter), kr. 0 betyr at beløpet ikke er oppgitt i kildene, ikke at mottakeren fikk 0 kr |
 | `lederlonn` | Lederlønn | Topplederens godtgjørelse delt på lønnskostnaden per ansatt |
 | `flere` | På flere lister | (tom) Antall lister står i `tall` |
@@ -63,6 +65,18 @@ Siden «Avvik i din kommune» har også en knapp for én kommune, med de samme t
 | `hoyere_enn_andel_av_like` | Andelen av de andre kommunene som bruker mindre |
 | `kommunen_kr_<år før>`, `median_like_kommuner_kr_<år før>` | De samme tallene året før |
 | `avvik` | «høyere», «lavere» eller tom. Regelen står i `data/innsikt/kommuner-kostra.json` og under «Slik er det beregnet» |
+
+## Helseforetakene (`data/innsikt/helseforetak.csv`)
+
+Én rad per helseforetak (20), med kostnad per DRG-poeng (SAMDATA), ventetid i somatikk (Norsk pasientregister) og andel fristbrudd
+(Helsedirektoratets kvalitetsindikator), hver med midten (medianen) av de andre foretakene ved siden av. Årstallet står i kolonnenavnet.
+`avvik_kostnad`, `avvik_ventetid` og `avvik_fristbrudd` er «høyere», «lavere» eller tom. Sunnaas har `med_i_sammenligningen` = False.
+
+## Universitetene og høyskolene (`data/innsikt/universiteter.csv`)
+
+Én rad per statlig universitet og høyskole, med driftskostnader, studiepoeng (60-studiepoengsenheter) og publiseringspoeng fra DBH,
+kroner per 60 studiepoeng og per publiseringspoeng, midten for samme type institusjon, forventet kostnad og forskjellen fra forventet
+for begge årene. `avvik` er «høyere», «lavere» eller tom. Modellen står i `data/innsikt/universiteter.json` (`modell`).
 
 ## Funnene (`data/innsikt/<id>.csv`)
 

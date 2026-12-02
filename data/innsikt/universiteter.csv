@@ -1,0 +1,21 @@
+institusjonskode;institusjon;type;med_i_sammenligningen;utenfor_fordi;driftskostnader_2025_kr;studiepoeng_60_2025;publiseringspoeng_2025;kr_per_60_studiepoeng_2025;median_samme_type_kr_per_60_studiepoeng;kr_per_publiseringspoeng_2025;median_samme_type_kr_per_publiseringspoeng;forventet_kostnad_2025_kr;forskjell_fra_forventet_2025_pst;forskjell_fra_forventet_2024_pst;avvik
+1130;Universitetet i Tromsø - Norges arktiske universitet;universitet;True;;5235684942;11359.4;4137.7;460912;287743;1265361;1099628;3825287987;36.9;32.3;høyere
+1173;Norges miljø- og biovitenskapelige universitet;universitet;True;;2627188670;5738.8;2081.9;457794;287743;1261919;1099628;1928083685;36.3;43.0;høyere
+1174;Nord universitet;universitet;True;;2024680873;6802.7;1415.0;297629;299748;1430870;1099628;1731326914;16.9;13.1;
+1120;Universitetet i Bergen;universitet;True;;6016552064;14378.2;6206.9;418450;287743;969333;1226892;5352241270;12.4;;
+0238;Høgskulen på Vestlandet;høyskole;True;;2773523733;11802.2;1547.8;235001;224888;1791914;1314851;2526240624;9.8;11.7;
+1240;Norges handelshøyskole;høyskole;True;;880950209;3309.6;670.0;266180;224888;1314851;1607831;832619081;5.8;8.8;
+0256;Høgskolen i Østfold;høyskole;True;;980937492;4361.9;610.1;224888;235001;1607831;1314851;953690244;2.9;-0.4;
+1176;Universitetet i Sørøst-Norge;universitet;True;;2702778169;11649.3;1852.6;232012;309634;1458911;1099628;2664506922;1.4;3.7;
+0236;Høgskulen i Volda;høyskole;True;;508163523;2487.1;290.3;204320;235001;1750477;1314851;513477942;-1.0;0.8;
+1110;Universitetet i Oslo;universitet;True;;9599238258;20001.0;13303.6;479938;287743;721552;1226892;9903172523;-3.1;-0.2;
+1150;Norges teknisk-naturvitenskapelige universitet;universitet;True;;10674273225;33187.1;11989.8;321639;287743;890280;1226892;11123824689;-4.0;-3.1;
+1175;OsloMet – storbyuniversitetet;universitet;True;;3672937719;16620.2;2847.2;220992;309634;1290017;1099628;3908903844;-6.0;-1.9;
+1160;Universitetet i Stavanger;universitet;True;;2489318600;8959.0;2721.5;277857;309634;914686;1226892;2731736448;-8.9;-11.0;
+1177;Universitetet i Innlandet;universitet;True;;1778620048;9246.3;1492.3;192360;309634;1191865;1134655;2126378577;-16.4;-18.4;lavere
+1171;Universitetet i Agder;universitet;True;;2139800736;10144.2;2124.1;210938;309634;1007392;1226892;2589153322;-17.4;-18.7;lavere
+1260;Norges idrettshøgskole;høyskole;True;;382486826;1230.6;554.9;310813;224888;689290;1607831;470543500;-18.7;-17.0;lavere
+0232;Høgskolen i Molde, vitenskapelig høgskole i logistikk;høyskole;True;;383877095;2061.5;379.1;186213;235001;1012601;1607831;498501007;-23.0;-17.2;lavere
+0217;Samisk høgskole;høyskole;False;eget samfunnsoppdrag med svært få studenter;155734356;116.1;59.1;1341381;;2635099;;;;;
+1210;Norges musikkhøgskole;høyskole;False;kunstfag, publiserer ikke vitenskapelig;353356379;674.5;0.0;523879;;;;;;;
+1220;Arkitektur- og designhøgskolen i Oslo;høyskole;False;kunstfag, publiserer ikke vitenskapelig;297713297;693.4;0.0;429353;;;;;;;

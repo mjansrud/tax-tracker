@@ -304,6 +304,62 @@
      }
     ]
    }
+  },
+  {
+   "id": "helseforetak",
+   "tema": "Sykehus",
+   "tittel": "Finnmarkssykehuset bruker 55 % mer per gjennomsnittlige sykehusbehandling enn midten av helseforetakene, og pasientene i Helse Møre og Romsdal venter 34 % lenger",
+   "tall": {
+    "verdi": 62691,
+    "enhet": "kr",
+    "tekst": "62 691 kr per DRG-poeng i landet i 2025"
+   },
+   "ingress": "En gjennomsnittlig sykehusbehandling (ett DRG-poeng) kostet 62 691 kr i 2025. Mellom de 19 helseforetakene vi sammenligner  går kostnaden fra 52 132 kr i Sykehuset i Vestfold til 95 685 kr i Finnmarkssykehuset. 9 foretak skiller seg tydelig ut på kostnad, ventetid eller fristbrudd. Helse Nord-Trøndelag er både dyrere og har lengre ventetid eller flere fristbrudd enn de andre.",
+   "fil": "data/innsikt/helseforetak.json",
+   "csv": "data/innsikt/helseforetak.csv",
+   "skript": "analyse/helseforetak.py",
+   "datagrunnlag": {
+    "kilder": [
+     {
+      "kilde": "SAMDATA spesialisthelsetjenesten fra Helsedirektoratet",
+      "periode": "2025",
+      "hentet": "2026-12-02"
+     },
+     {
+      "kilde": "ventetider fra Norsk pasientregister (FHI)",
+      "periode": "2025",
+      "hentet": "2026-12-02"
+     },
+     {
+      "kilde": "kvalitetsindikatoren for fristbrudd fra Helsedirektoratet",
+      "periode": "2024",
+      "hentet": "2026-12-02"
+     }
+    ]
+   }
+  },
+  {
+   "id": "universiteter",
+   "tema": "Universiteter og høyskoler",
+   "tittel": "Universitetet i Tromsø - Norges arktiske universitet og Norges miljø- og biovitenskapelige universitet koster minst 36 % mer enn studiepoengene og forskningen deres tilsier, før det er tatt hensyn til fagene",
+   "tall": {
+    "verdi": 55677816214,
+    "enhet": "kr",
+    "tekst": "55,7 mrd kr i driftskostnader i 2025"
+   },
+   "ingress": "De statlige universitetene og høyskolene brukte 55,7 mrd kr i 2025. De produserer to ting: studiepoeng og forskning. Ser vi på dem samlet, koster 60 studiepoeng (ett års studier) i gjennomsnitt 145 000 kr og ett publiseringspoeng 526 000 kr. Med de prisene regner vi ut hva hver institusjon «burde» koste. 6 institusjoner ligger minst 15 % over eller under både i 2024 og 2025.",
+   "fil": "data/innsikt/universiteter.json",
+   "csv": "data/innsikt/universiteter.csv",
+   "skript": "analyse/universiteter.py",
+   "datagrunnlag": {
+    "kilder": [
+     {
+      "kilde": "DBH fra HK-dir",
+      "periode": "2024–2025",
+      "hentet": "2026-12-02"
+     }
+    ]
+   }
   }
  ]
 }

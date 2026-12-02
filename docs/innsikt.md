@@ -31,6 +31,8 @@ Stabile adresser på nettsiden: `data/innsikt/index.json`, `data/innsikt/<id>.js
 - [Statens konsulentkjøp har falt 5 % i faste kroner siden 2021, mens Forsvarsmateriell har mer enn tredoblet sine](#konsulenter-staten)
 - [Riksrevisjonen godkjente ikke 9 statlige årsregnskap uten forbehold for 2025, mot 1 for 2019. 4 av dem er under Forsvarsdepartementet](#riksrevisjonen-forbehold)
 - [195 av 357 kommuner skiller seg tydelig ut fra like kommuner på minst ett tjenesteområde](#kommuner-kostra)
+- [Finnmarkssykehuset bruker 55 % mer per gjennomsnittlige sykehusbehandling enn midten av helseforetakene, og pasientene i Helse Møre og Romsdal venter 34 % lenger](#helseforetak)
+- [Universitetet i Tromsø - Norges arktiske universitet og Norges miljø- og biovitenskapelige universitet koster minst 36 % mer enn studiepoengene og forskningen deres tilsier, før det er tatt hensyn til fagene](#universiteter)
 
 <a id="flere-signaler"></a>
 ### Forsvarsmateriell når terskelen i alle fire indikatorene: konsulentvekst, ett tilbud, lønnsvekst og direkte kjøp
@@ -824,3 +826,133 @@ KOSTRA 2025: Hver kommune er sammenlignet med de andre kommunene i samme KOSTRA-
 - [SSB tabell 07459: Folkemengde etter region og alder](https://www.ssb.no/statbank/table/07459)
 
 Data: [`data/innsikt/kommuner-kostra.csv`](../data/innsikt/kommuner-kostra.csv) · Skript: [`analyse/kommuner.py`](../analyse/kommuner.py) · Grunnlag hentet 2026-12-01
+
+<a id="helseforetak"></a>
+### Finnmarkssykehuset bruker 55 % mer per gjennomsnittlige sykehusbehandling enn midten av helseforetakene, og pasientene i Helse Møre og Romsdal venter 34 % lenger
+
+**62 691 kr per DRG-poeng i landet i 2025**
+
+En gjennomsnittlig sykehusbehandling (ett DRG-poeng) kostet 62 691 kr i 2025. Mellom de 19 helseforetakene vi sammenligner  går kostnaden fra 52 132 kr i Sykehuset i Vestfold til 95 685 kr i Finnmarkssykehuset. 9 foretak skiller seg tydelig ut på kostnad, ventetid eller fristbrudd. Helse Nord-Trøndelag er både dyrere og har lengre ventetid eller flere fristbrudd enn de andre.
+
+*Hvorfor det betyr noe:* Sykehusene er den største enkeltposten i statsbudsjettet. Om et foretak bruker mer per behandling uten at pasientene får raskere hjelp, er det et spørsmål om hvordan pengene brukes.
+
+**Alle helseforetakene, dyreste først**
+
+| Helseforetak | Kr per DRG-poeng 2025 | Ventetid 2025 (dager) | Fristbrudd 2024 |
+|---|---|---|---|
+| Finnmarkssykehuset | 95 685 | 58,2 | 7,7 % |
+| Universitetssykehuset i Nord-Norge | 74 113 | 74,0 | 11,1 % |
+| Helgelandssykehuset | 74 015 | 72,3 | 12,4 % |
+| Helse Nord-Trøndelag | 72 606 | 77,8 | 7,7 % |
+| Nordlandssykehuset | 69 891 | 64,8 | 10,5 % |
+| Helse Møre og Romsdal | 68 463 | 86,7 | 20,4 % |
+| Helse Førde | 67 299 | 67,5 | 9,6 % |
+| St. Olavs hospital | 66 531 | 56,8 | 9,1 % |
+| Oslo universitetssykehus | 65 100 | 61,6 | 3,6 % |
+| Akershus universitetssykehus | 62 429 | 62,5 | 15,6 % |
+| Sørlandet sykehus | 60 731 | 74,8 | 10,4 % |
+| Helse Stavanger | 60 264 | 64,4 | 9,8 % |
+| Helse Bergen | 59 165 | 65,0 | 7,2 % |
+| Helse Fonna | 58 960 | 62,9 | 11,6 % |
+| Vestre Viken | 58 568 | 66,0 | 9,4 % |
+| Sykehuset Innlandet | 57 440 | 69,1 | 9,0 % |
+| Sykehuset Østfold | 56 838 | 63,3 | 21,3 % |
+| Sykehuset Telemark | 54 952 | 64,5 | 7,6 % |
+| Sykehuset i Vestfold | 52 132 | 60,9 | 11,0 % |
+
+**Metode.** Kostnad per DRG-poeng er SAMDATAs kostnader til pasientbehandling uten pensjon, delt på DRG-poengene for døgn, dag og poliklinikk i 2025, slik Helsedirektoratet regner produktivitet. Ventetid er gjennomsnittlig ventetid til påbegynt helsehjelp i somatikk i 2025 fra Norsk pasientregister, for pasienter behandlet av foretaket. Fristbrudd er andelen pasienter i somatikk som startet behandling etter fristen, fra Helsedirektoratets kvalitetsindikator for 2024 (siste år publisert). Hvert foretak sammenlignes med midten (medianen) av de 18 andre. Avvik: kostnaden minst 15 % over eller under, ventetiden minst 20 % lengre eller kortere, eller andelen fristbrudd minst 50 % høyere eller lavere. Private ideelle sykehus med avtale er ikke med, fordi de ikke har samme oppgaver.
+
+**Forbehold.**
+
+- DRG-poeng fanger opp hvor tung behandlingen er, men ikke alt. Foretak med lange avstander, mange små sykehus eller mange akutte pasienter har høyere kostnad uten at de driver dårligere. Helsedirektoratet justerer ikke for dette i tallet vi bruker.
+- Universitetssykehusene har de tyngste pasientene og mer forskning og utdanning. Forskning er trukket fra kostnadene, men ikke alt ekstraarbeid med utdanning og beredskap.
+- Tallene er ikke fra samme år: kostnad og ventetid er fra 2025 og 2025, fristbrudd fra 2024, som er det siste året Helsedirektoratet har publisert for hvert foretak.
+- Ventetiden gjelder pasienter som fikk behandling hos foretaket, ikke pasienter som bor der. Pasienter som venter lenge kan velge et annet sykehus.
+- SAMDATA og fristbruddene er lest av fra Helsedirektoratets offentlige rapporter, som ikke har nedlastbare filer. Tallene vi brukte ligger i CSV-en.
+- Sunnaas sykehus er et spesialsykehus for rehabilitering. Det er med i tabellen, men ikke i sammenligningen.
+
+**Mulige legitime forklaringer.**
+
+- Spredt bosetting gir mange små sykehus og vaktlag, og det koster mer per pasient (særlig i Nord-Norge).
+- Helse Midt-Norge tok i bruk ny pasientjournal (Helseplattformen) i 2022–2023, og det påvirket ventetider og fristbrudd i Helse Møre og Romsdal og St. Olavs hospital.
+- Foretak som bygger nytt sykehus eller har høye kapitalkostnader får høyere kostnad per behandling i noen år.
+- Høy kostnad kan gi kortere ventetid. Vi viser alle tre tallene sammen, så man ser om pengene gir raskere hjelp.
+
+**Tips til journalister.**
+
+- Finnmarkssykehuset: hva forklarer kostnadsnivået, og hva er planen?
+- Helse Møre og Romsdal: hvorfor venter pasientene lenger enn i andre foretak?
+- Hvilke foretak har både lav kostnad og kort ventetid, og hva gjør de annerledes?
+
+**Slik etterprøver du.** CSV-en har alle tre tallene for hvert foretak. Kostnad per DRG-poeng: åpne SAMDATA-rapporten om produktivitet, fanen Grunnlagstall, og del «Kostnader til pasientbehandling ekskl. pensjon» på «DRG-poeng, totalt». Ventetid: årsfilen fra NPR, arket «Ventetider_År HF», fagområde Somatikk. Fristbrudd: kvalitetsindikatoren, fanen Tabell.
+
+**Kilder.**
+
+- [SAMDATA spesialisthelsetjenesten: Produktivitet i somatisk spesialisthelsetjeneste (Helsedirektoratet), grunnlagstall 2025](https://www.helsedirektoratet.no/statistikk/samdata-spesialisthelsetjenesten/produktivitet-i-somatisk-spesialisthelsetjeneste)
+- [Norsk pasientregister (FHI): Ventetider, henvisninger og fristbrudd, årsfil 2025](https://www.fhi.no/he/npr/statistikk-npr/nedlasting-av-data/)
+- [Nasjonal kvalitetsindikator: Fristbrudd for pasienter som har påbegynt helsehjelp i somatisk helsetjeneste (Helsedirektoratet), 2024](https://www.helsedirektoratet.no/statistikk/kvalitetsindikatorer/sykehusopphold/fristbrudd-for-pasienter-som-har-startet-helsehjelp-i-somatisk-helsetjeneste)
+
+Data: [`data/innsikt/helseforetak.csv`](../data/innsikt/helseforetak.csv) · Skript: [`analyse/helseforetak.py`](../analyse/helseforetak.py) · Grunnlag hentet 2026-12-01
+
+<a id="universiteter"></a>
+### Universitetet i Tromsø - Norges arktiske universitet og Norges miljø- og biovitenskapelige universitet koster minst 36 % mer enn studiepoengene og forskningen deres tilsier, før det er tatt hensyn til fagene
+
+**55,7 mrd kr i driftskostnader i 2025**
+
+De statlige universitetene og høyskolene brukte 55,7 mrd kr i 2025. De produserer to ting: studiepoeng og forskning. Ser vi på dem samlet, koster 60 studiepoeng (ett års studier) i gjennomsnitt 145 000 kr og ett publiseringspoeng 526 000 kr. Med de prisene regner vi ut hva hver institusjon «burde» koste. 6 institusjoner ligger minst 15 % over eller under både i 2024 og 2025.
+
+*Hvorfor det betyr noe:* Universitetene og høyskolene får nesten alle pengene sine fra staten. Kostnad per studiepoeng alene straffer dem som forsker mye, og kostnad per publikasjon straffer dem som underviser mye. Derfor ser vi på begge samtidig.
+
+**Statlige universiteter og høyskoler 2025, mest over forventet først**
+
+| Institusjon | Kr per 60 studiepoeng | Kr per publiseringspoeng | Mot forventet |
+|---|---|---|---|
+| Universitetet i Tromsø - Norges arktiske universitet | 461 000 kr | 1 265 000 kr | 37 % |
+| Norges miljø- og biovitenskapelige universitet | 458 000 kr | 1 262 000 kr | 36 % |
+| Nord universitet | 298 000 kr | 1 431 000 kr | 17 % |
+| Universitetet i Bergen | 418 000 kr | 969 000 kr | 12 % |
+| Høgskulen på Vestlandet | 235 000 kr | 1 792 000 kr | 10 % |
+| Norges handelshøyskole | 266 000 kr | 1 315 000 kr | 6 % |
+| Høgskolen i Østfold | 225 000 kr | 1 608 000 kr | 3 % |
+| Universitetet i Sørøst-Norge | 232 000 kr | 1 459 000 kr | 1 % |
+| Høgskulen i Volda | 204 000 kr | 1 750 000 kr | −1 % |
+| Universitetet i Oslo | 480 000 kr | 722 000 kr | −3 % |
+| Norges teknisk-naturvitenskapelige universitet | 322 000 kr | 890 000 kr | −4 % |
+| OsloMet – storbyuniversitetet | 221 000 kr | 1 290 000 kr | −6 % |
+| Universitetet i Stavanger | 278 000 kr | 915 000 kr | −9 % |
+| Universitetet i Innlandet | 192 000 kr | 1 192 000 kr | −16 % |
+| Universitetet i Agder | 211 000 kr | 1 007 000 kr | −17 % |
+| Norges idrettshøgskole | 311 000 kr | 689 000 kr | −19 % |
+| Høgskolen i Molde, vitenskapelig høgskole i logistikk | 186 000 kr | 1 013 000 kr | −23 % |
+
+**Metode.** Driftskostnader (DBH tabell 902), studiepoeng i 60-studiepoengsenheter (tabell 900, all ny produksjon) og publiseringspoeng (tabell 373) per institusjon. Kostnad per studiepoeng og per publiseringspoeng sammenlignes med midten av institusjoner av samme type (universiteter for seg, høyskoler for seg). For regelen bruker vi en enkel modell: driftskostnad = a × studiepoeng + b × publiseringspoeng, tilpasset med minste kvadraters metode på alle de 17 statlige institusjonene hvert år. Forskjellen mellom faktisk og forventet kostnad er avviket. En institusjon er med på listen når avviket er minst 15 % i samme retning både i 2024 og 2025. Private høyskoler er ikke med.
+
+**Forbehold.**
+
+- Fagene koster ulikt. Medisin, veterinærfag, odontologi, lab- og kunstfag koster mye mer per student enn samfunnsfag. Institusjoner med mange slike fag (for eksempel NMBU med veterinærutdanningen og UiT med medisin) vil ligge over i en modell som ikke skiller mellom fag.
+- Publiseringspoeng måler bare vitenskapelige artikler og bøker, ikke formidling, innovasjon, oppdrag eller kunstnerisk arbeid.
+- Driftskostnadene omfatter også oppdrag og eksternt finansiert forskning, museer, bygg og drift av campus. Institusjoner med mange campuser eller store museer får høyere kostnad.
+- Modellen er en enkel tilpasning til tallene, ikke en norm for hva institusjonene skal koste. Den viser hvem som skiller seg ut, ikke hvorfor.
+- Norges musikkhøgskole, Arkitektur- og designhøgskolen og Samisk høgskole er ikke med i sammenligningen (kunstfag, publiserer ikke vitenskapelig; eget samfunnsoppdrag med svært få studenter).
+
+**Mulige legitime forklaringer.**
+
+- Dyre fag som medisin, veterinærfag og laboratoriefag krever mer utstyr og tettere oppfølging.
+- Desentraliserte studiesteder og campuser i distriktene er et politisk mål som koster mer per student.
+- Lav kostnad kan bety effektiv drift, men også store kull og lite oppfølging av hver student.
+
+**Tips til journalister.**
+
+- Universitetet i Tromsø - Norges arktiske universitet: hvor mye av forskjellen skyldes fagene, og hvor mye er drift?
+- Hvilke institusjoner får mye ut av pengene, og hva gjør de annerledes?
+- Sammenlign med regjeringens krav om effektivisering (ABE-reformen) i sektoren.
+
+**Slik etterprøver du.** CSV-en har kostnad, studiepoeng og publiseringspoeng for hver institusjon. Hent de samme tallene fra DBH (tabell 902, 900 og 373) for institusjonskoden, og del kostnaden på studiepoengene og publiseringspoengene.
+
+**Kilder.**
+
+- [DBH (HK-dir) tabell 902: Økonomi per institusjon](https://dbh.hkdir.no/tall-og-statistikk/statistikk-meny/okonomi)
+- [DBH (HK-dir) tabell 900: Studiepoengproduksjon](https://dbh.hkdir.no/tall-og-statistikk/statistikk-meny/studenter)
+- [DBH (HK-dir) tabell 373: Publiseringspoeng](https://dbh.hkdir.no/tall-og-statistikk/statistikk-meny/forskning)
+
+Data: [`data/innsikt/universiteter.csv`](../data/innsikt/universiteter.csv) · Skript: [`analyse/universiteter.py`](../analyse/universiteter.py) · Grunnlag hentet 2026-12-01

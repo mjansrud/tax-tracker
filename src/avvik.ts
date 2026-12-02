@@ -22,6 +22,8 @@ interface Rad {
   /** Tallet raden rangeres etter, vist til høyre */
   tall: string;
   under?: string;
+  /** Tallet i CSV-en når det ikke er det samme som rangeringen (sort) */
+  verdi?: number;
   sort: number;
   kilde?: Kilde;
   /** Underfiltrene raden hører til (for eksempel reglene en mottaker bryter) */
@@ -111,7 +113,7 @@ const UNDER_ID: Record<string, string> = { 'margin-offentlig': 'hoy-margin', 'un
 const UNDER_CHIP: Record<string, string> = { 'margin-offentlig': 'Høy margin', 'underskudd-offentlig': 'Underskudd flere år', 'lonn-hoy': 'Høy lønn per ansatt', status: 'Konkurs eller avvikling', konkurranse: 'Lite konkurranse' };
 
 // Rekkefølgen er den samme i hovedfunnene og i listen: det tyngste først (Riksrevisjonen), det mest tekniske sist
-const REKKEFOLGE = ['revisjon', 'prosjekter', 'konsulenter', 'lonnsvekst', 'konkurranse', 'direkte', 'leverandorer', 'budsjett', 'bevilget', 'ubrukt', 'mottakere', 'lederlonn', 'flere'];
+const REKKEFOLGE = ['revisjon', 'prosjekter', 'konsulenter', 'lonnsvekst', 'konkurranse', 'direkte', 'leverandorer', 'budsjett', 'bevilget', 'ubrukt', 'helseforetak', 'universiteter', 'mottakere', 'lederlonn', 'flere'];
 
 async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
   const { G, byId } = c;
@@ -380,6 +382,70 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
     });
   }
 
+  // Helseforetak og universiteter: hvert foretak eller institusjon mot de andre (analyse/helseforetak.py og analyse/universiteter.py)
+  const [hfJ, hfC, uhJ, uhC] = await Promise.all([
+    hentJson('data/innsikt/helseforetak.json').catch(() => null), hentTekst('data/innsikt/helseforetak.csv').catch(() => ''),
+    hentJson('data/innsikt/universiteter.json').catch(() => null), hentTekst('data/innsikt/universiteter.csv').catch(() => ''),
+  ]);
+  // Noden i pengestrømmen: helseforetakene er hf-<orgnr>, universitetene og høyskolene uh-<orgnr>
+  // Navnene skrives litt ulikt i kildene («Høgskolen i Molde, vitenskapelig høgskole i logistikk», «… (NMBU)»), så første del av navnet holder
+  const norm = (t: string) => t.toLowerCase().replace(/\(.*\)|,.*$/g, '').replace(/\bhf\b|\bi\b|[^a-zæøå]/g, '');
+  const nodeMed = (pref: string, navn: string) => [...byId.values()].find((g) => g.id.startsWith(pref) && norm(g.navn) === norm(navn))?.id ?? nodeForNavn(navn);
+  const fortegn = (x: number) => `${x >= 0 ? '+' : '−'}${nf(Math.abs(x) * 100, 0)} %`;
+  const hele = (x: number) => `${nf(Math.round(x / 1000) * 1000, 0)} kr`;
+  if (hfJ && hfC) {
+    const { kostnad: ak, ventetid: av, fristbrudd: af } = hfJ.aar as { kostnad: number; ventetid: number; fristbrudd: number };
+    const G_ = hfJ.regel as Record<string, number>;
+    const rows = csv(hfC).filter((r) => r.avvik_kostnad || r.avvik_ventetid || r.avvik_fristbrudd);
+    const MAAL = { kostnad: ['dyrere per DRG-poeng', 'billigere per DRG-poeng'], ventetid: ['lengre ventetid', 'kortere ventetid'], fristbrudd: ['flere fristbrudd', 'færre fristbrudd'] } as const;
+    typer.push({
+      id: 'helseforetak', chip: 'Sykehus', tittel: 'Helseforetak som skiller seg ut fra de andre',
+      klart: 'De 19 helseforetakene som driver vanlige sykehus, sammenlignet på tre ting: hva en gjennomsnittlig behandling koster, hvor lenge pasientene venter, og hvor mange som får behandling etter fristen. Høy kostnad er lettere å forsvare om pasientene får raskere hjelp.',
+      regel: `Foretaket ligger langt fra midten av de andre foretakene på minst ett av målene: kostnad per DRG-poeng minst ${nf(G_.kostnad * 100, 0)} % over eller under (${ak}), ventetid i somatikk minst ${nf(G_.ventetid * 100, 0)} % lengre eller kortere (${av}), eller andelen fristbrudd minst ${nf(G_.fristbrudd * 100, 0)} % høyere eller lavere (${af}).`,
+      rang: 'Avvik i ugunstig retning først (dyrere, lengre ventetid, flere fristbrudd), deretter hvor stort avviket er',
+      rader: rows.map((r) => {
+        const k = tall(r[`kostnad_per_drg_poeng_${ak}_kr`]), km = tall(r.median_andre_kostnad_kr);
+        const v = tall(r[`ventetid_somatikk_${av}_dager`]), vm = tall(r.median_andre_ventetid_dager);
+        const f = tall(r[`andel_fristbrudd_${af}_pst`]), fm = tall(r.median_andre_fristbrudd_pst);
+        const rel = { kostnad: k / km - 1, ventetid: v / vm - 1, fristbrudd: f / fm - 1 };
+        const flagg = (['kostnad', 'ventetid', 'fristbrudd'] as const).filter((m) => r[`avvik_${m}`]);
+        const ugunstig = flagg.filter((m) => r[`avvik_${m}`] === 'høyere');
+        const vis = (ugunstig.length ? ugunstig : flagg).sort((a, b) => Math.abs(rel[b]) - Math.abs(rel[a]))[0];
+        const navn = r.helseforetak.replace(/ HF$/, '');
+        const id = nodeMed('hf-', r.helseforetak);
+        return {
+          navn, lenke: id ? `#n-${id}` : '',
+          tekst: `${navn} brukte ${nf(k, 0)} kr per DRG-poeng i ${ak}, mot ${nf(km, 0)} kr i midten av de andre foretakene (${fortegn(rel.kostnad)}). Pasienter i somatikken ventet i snitt ${nf(v, 0)} dager i ${av}, mot ${nf(vm, 0)} dager. ${nf(f, 1)} % startet behandlingen etter fristen i ${af}, mot ${nf(fm, 1)} %.`,
+          tall: fortegn(rel[vis]), under: `${MAAL[vis][rel[vis] > 0 ? 0 : 1]} enn de andre`, sort: ugunstig.length * 10 + Math.abs(rel[vis]),
+          kilde: (hfJ.kilder as Kilde[])[vis === 'kostnad' ? 0 : vis === 'ventetid' ? 1 : 2], verdi: Math.round(rel[vis] * 1000) / 1000,
+        };
+      }).sort((a, b) => b.sort - a.sort),
+      metode: hfJ.metode, forbehold: hfJ.forbehold, forklaringer: hfJ.legitime_forklaringer, kilder: hfJ.kilder ?? [], data: csvLenke(hfJ),
+    });
+  }
+  if (uhJ && uhC) {
+    const a1 = uhJ.aar as number, a0 = a1 - 1;
+    const M = uhJ.modell as { kr_per_60_studiepoeng: number; kr_per_publiseringspoeng: number };
+    const rows = csv(uhC).filter((r) => r.avvik);
+    typer.push({
+      id: 'universiteter', chip: 'Universiteter', tittel: 'Universiteter og høyskoler som koster mer eller mindre enn de produserer',
+      klart: 'Universitetene og høyskolene lager to ting: studiepoeng og forskning. Vi regner ut hva hver institusjon ville kostet om den betalte gjennomsnittsprisen for begge, og ser hvem som ligger langt over eller under. Dyre fag som medisin og veterinærfag trekker opp.',
+      regel: `Driftskostnaden er minst ${nf(uhJ.regel.grense * 100, 0)} % over eller under det studiepoengene og publiseringspoengene tilsier, både i ${a0} og ${a1}. Gjennomsnittsprisen i ${a1} var ${hele(M.kr_per_60_studiepoeng)} per 60 studiepoeng og ${hele(M.kr_per_publiseringspoeng)} per publiseringspoeng.`,
+      rang: `Forskjellen fra forventet kostnad i ${a1}, over først`,
+      rader: rows.map((r) => {
+        const d = tall(r[`forskjell_fra_forventet_${a1}_pst`]) / 100, d0 = tall(r[`forskjell_fra_forventet_${a0}_pst`]) / 100;
+        const id = nodeMed('uh-', r.institusjon);
+        const uni = r.type === 'universitet' ? 'universitetene' : 'høyskolene';
+        return {
+          navn: r.institusjon, lenke: id ? `#n-${id}` : '',
+          tekst: `Brukte ${kroner(tall(r[`driftskostnader_${a1}_kr`]))} i ${a1}, mot ${kroner(tall(r[`forventet_kostnad_${a1}_kr`]))} med gjennomsnittsprisene. Det er ${hele(tall(r[`kr_per_60_studiepoeng_${a1}`]))} per 60 studiepoeng (midten av ${uni}: ${hele(tall(r.median_samme_type_kr_per_60_studiepoeng))}) og ${hele(tall(r[`kr_per_publiseringspoeng_${a1}`]))} per publiseringspoeng (midten: ${hele(tall(r.median_samme_type_kr_per_publiseringspoeng))}). I ${a0} var forskjellen ${fortegn(d0)}.`,
+          tall: fortegn(d), under: d > 0 ? 'mer enn forventet' : 'mindre enn forventet', sort: d, kilde: (uhJ.kilder as Kilde[])[0], verdi: Math.round(d * 1000) / 1000,
+        };
+      }).sort((a, b) => b.sort - a.sort),
+      metode: uhJ.metode, forbehold: uhJ.forbehold, forklaringer: uhJ.legitime_forklaringer, kilder: uhJ.kilder ?? [], data: csvLenke(uhJ),
+    });
+  }
+
   // 5. Riksrevisjonen: årsregnskap med forbehold, og alvorlige funn i undersøkelser
   {
     const alle = csv(rrC);
@@ -514,7 +580,8 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
   // Datagrunnlaget for hver liste: periode, kilde og når det ble hentet (fra data/innsikt/index.json)
   const dag = (d?: string) => (d ? new Date(d).toLocaleDateString('nb-NO', { day: 'numeric', month: 'long', year: 'numeric' }) : '');
   const FUNN: Record<string, string> = { budsjett: 'overslag-samme-retning', ubrukt: 'brukt-mindre-enn-vedtatt', bevilget: 'brukt-mer-enn-bevilget', lonnsvekst: 'staten-vokser',
-    konkurranse: 'ett-tilbud', direkte: 'uten-konkurranse', leverandorer: 'eneste-tilbyder', konsulenter: 'konsulenter-staten', revisjon: 'riksrevisjonen-forbehold' };
+    konkurranse: 'ett-tilbud', direkte: 'uten-konkurranse', leverandorer: 'eneste-tilbyder', konsulenter: 'konsulenter-staten', revisjon: 'riksrevisjonen-forbehold',
+    helseforetak: 'helseforetak', universiteter: 'universiteter' };
   for (const t of typer) {
     const dg = (idx.funn ?? []).find((f: any) => f.id === FUNN[t.id])?.datagrunnlag?.kilder as { kilde: string; periode?: string; fra?: string; til?: string; hentet?: string; publisert?: string }[] | undefined;
     if (dg?.length) t.grunnlag = dg.map((k) => `${k.kilde.charAt(0).toUpperCase()}${k.kilde.slice(1)}${k.periode ? (/^\d/.test(k.periode) ? ` ${k.periode}` : `, ${k.periode}`) : ''}${k.fra ? `, publisert ${dag(k.fra)}–${dag(k.til)}` : ''}${k.hentet ? `, hentet ${dag(k.hentet)}` : ''}`).join('. ') + '.';
@@ -602,6 +669,7 @@ const VERDI: Record<string, [string, (x: number) => number]> = {
   budsjett: ['kr', Math.round], ubrukt: ['kr', Math.round], bevilget: ['kr', Math.round], lonnsvekst: ['kr', Math.round], konsulenter: ['kr', Math.round],
   mottakere: ['kr (0 = ikke oppgitt)', Math.round], prosjekter: ['andel (0,25 = 25 %)', (x) => Math.round(x * 1e4) / 1e4], konkurranse: ['prosent', (x) => Math.round(x * 10) / 10],
   direkte: ['antall', Math.round], leverandorer: ['antall', Math.floor], lederlonn: ['ganger', (x) => Math.round(x * 100) / 100],
+  helseforetak: ['andel over (+) eller under (−) midten (0,55 = 55 %)', (x) => x], universiteter: ['andel over (+) eller under (−) forventet (0,37 = 37 %)', (x) => x],
 };
 const typeLenke = (t: Type) => `#/effektivitet/${t.id}`;
 
@@ -762,7 +830,7 @@ export async function setupAvvik(c: AvvikCtx) {
     const valgtType = typer.find((x) => x.id === forrige.split('/')[0]);
     const rows = [['type', 'type_id', 'plass', 'navn', 'tall', 'tall_forklaring', 'verdi', 'enhet', 'beskrivelse', 'regel', 'datagrunnlag', 'kilde', 'lenke'],
       ...sett.flatMap(({ t, rader }) => { const tt = t ?? valgtType, v = VERDI[tt?.id ?? '']; return rader.map((r, i) => [tt?.chip ?? '', tt?.id ?? '', String(i + 1), r.navn, r.tall, r.under ?? '',
-        v ? String(v[1](r.sort)).replace('.', ',') : '', v?.[0] ?? '', r.tekst, tt?.regel ?? '', tt?.grunnlag ?? '', r.kilde?.url ?? '', r.lenke ? lenke(r.lenke.slice(1)) : '']); })];
+        v ? String(v[1](r.verdi ?? r.sort)).replace('.', ',') : '', v?.[0] ?? '', r.tekst, tt?.regel ?? '', tt?.grunnlag ?? '', r.kilde?.url ?? '', r.lenke ? lenke(r.lenke.slice(1)) : '']); })];
     const blob = new Blob(['\ufeff' + rows.map((r) => r.map(q).join(';')).join('\r\n')], { type: 'text/csv;charset=utf-8' });
     const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `avvik-${forrige.replace('/', '-')}-${new Date().toISOString().slice(0, 10)}.csv`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   });
