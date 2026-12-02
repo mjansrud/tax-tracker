@@ -884,7 +884,8 @@ function setupSearch() {
     const orgHits = [...orgs.values()].filter((o) => !medNode.has(o.orgnr) && (har(o.navn) || o.orgnr === t))
       .map((o) => { const v = o.stotte.reduce((s, x) => s + x.sum, 0) + o.kontrakter.reduce((s, x) => s + (x.belop ?? 0), 0) + (o.kjop ?? []).reduce((s, x) => s + x.sum, 0); return { id: 'org-' + o.orgnr, navn: o.navn, s: score(t, o.navn), v, sub: `Selskap${v > 0 ? ' · ' + fmtKr(v) : ''}` }; })
       .sort((a, b) => rang(b) - rang(a)).slice(0, 3);
-    const bHits = bistand.sok(t, norm).map((h) => ({ id: '#' + h.hash, navn: h.navn, s: score(t, h.navn), v: h.kr, sub: `${h.hva} · ${fmtKr(h.kr)}` })).slice(0, 3);
+    // Bistand til et land: landet selv («afghanistan») er et helt treff
+    const bHits = bistand.sok(t, norm).map((h) => ({ id: '#' + h.hash, navn: h.navn, s: score(t, h.navn, h.land), v: h.kr, sub: `${h.hva} · ${fmtKr(h.kr)}` })).slice(0, 3);
     // Navn først, slik at et søk på et navn lander på noden i strømmen. Funn og signaler kommer etter.
     const nSett = new Set<string>(), nodeUnike = nodeHits.filter((x) => { const k = nokkel(x.navn); if (nSett.has(k)) return false; nSett.add(k); return true; });
     const navnTreff = [...nodeUnike.slice(0, 8), ...orgHits, ...regHits.slice(0, Math.max(0, 3 - orgHits.length)), ...bHits].sort((a, b) => rang(b) - rang(a));
