@@ -113,7 +113,7 @@ const UNDER_ID: Record<string, string> = { 'margin-offentlig': 'hoy-margin', 'un
 const UNDER_CHIP: Record<string, string> = { 'margin-offentlig': 'Høy margin', 'underskudd-offentlig': 'Underskudd flere år', 'lonn-hoy': 'Høy lønn per ansatt', status: 'Konkurs eller avvikling', konkurranse: 'Lite konkurranse' };
 
 // Rekkefølgen er den samme i hovedfunnene og i listen: det tyngste først (Riksrevisjonen), det mest tekniske sist
-const REKKEFOLGE = ['revisjon', 'prosjekter', 'konsulenter', 'lonnsvekst', 'konkurranse', 'direkte', 'leverandorer', 'budsjett', 'bevilget', 'ubrukt', 'helseforetak', 'universiteter', 'politi', 'tingretter', 'skoler', 'sykehjem', 'mottakere', 'lederlonn', 'flere'];
+const REKKEFOLGE = ['revisjon', 'budsjett', 'bevilget', 'ubrukt', 'prosjekter', 'konsulenter', 'lonnsvekst', 'konkurranse', 'direkte', 'leverandorer', 'flere', 'helseforetak', 'universiteter', 'politi', 'tingretter', 'skoler', 'sykehjem', 'barnehage', 'mottakere', 'lederlonn'];
 
 async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
   const { G, byId } = c;
@@ -397,12 +397,12 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
     const { kostnad: ak, ventetid: av, fristbrudd: af } = hfJ.aar as { kostnad: number; ventetid: number; fristbrudd: number };
     const G_ = hfJ.regel as Record<string, number>;
     const rows = csv(hfC).filter((r) => r.avvik_kostnad || r.avvik_ventetid || r.avvik_fristbrudd);
-    const MAAL = { kostnad: ['dyrere per DRG-poeng', 'billigere per DRG-poeng'], ventetid: ['lengre ventetid', 'kortere ventetid'], fristbrudd: ['flere fristbrudd', 'færre fristbrudd'] } as const;
+    const MAAL = { kostnad: ['dyrere per behandling', 'billigere per behandling'], ventetid: ['lengre ventetid', 'kortere ventetid'], fristbrudd: ['flere som venter for lenge', 'færre som venter for lenge'] } as const;
     typer.push({
       id: 'helseforetak', chip: 'Sykehus', tittel: 'Helseforetak som skiller seg ut fra de andre',
       klart: 'De 19 helseforetakene som driver vanlige sykehus, sammenlignet på tre ting: hva en gjennomsnittlig behandling koster, hvor lenge pasientene venter, og hvor mange som får behandling etter fristen. Høy kostnad er lettere å forsvare om pasientene får raskere hjelp.',
       regel: `Foretaket ligger langt fra midten av de andre foretakene på minst ett av målene: kostnad per DRG-poeng minst ${nf(G_.kostnad * 100, 0)} % over eller under (${ak}), ventetid i somatikk minst ${nf(G_.ventetid * 100, 0)} % lengre eller kortere (${av}), eller andelen fristbrudd minst ${nf(G_.fristbrudd * 100, 0)} % høyere eller lavere (${af}).`,
-      rang: 'Avvik i ugunstig retning først (dyrere, lengre ventetid, flere fristbrudd), deretter hvor stort avviket er',
+      rang: 'Det som er dårligst for innbyggerne først (dyrere, lengre ventetid, flere fristbrudd), deretter hvor stort avviket er',
       rader: rows.map((r) => {
         const k = tall(r[`kostnad_per_drg_poeng_${ak}_kr`]), km = tall(r.median_andre_kostnad_kr);
         const v = tall(r[`ventetid_somatikk_${av}_dager`]), vm = tall(r.median_andre_ventetid_dager);
@@ -415,7 +415,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
         const id = nodeMed('hf-', r.helseforetak);
         return {
           navn, lenke: id ? `#n-${id}` : '',
-          tekst: `${navn} brukte ${nf(k, 0)} kr per DRG-poeng i ${ak}, mot ${nf(km, 0)} kr i midten av de andre foretakene (${fortegn(rel.kostnad)}). Pasienter i somatikken ventet i snitt ${nf(v, 0)} dager i ${av}, mot ${nf(vm, 0)} dager. ${nf(f, 1)} % startet behandlingen etter fristen i ${af}, mot ${nf(fm, 1)} %.`,
+          tekst: `${navn} brukte ${nf(k, 0)} kr per gjennomsnittlige behandling (DRG-poeng) i ${ak}, mot ${nf(km, 0)} kr i midten av de andre foretakene (${fortegn(rel.kostnad)}). Pasienter med fysisk sykdom (somatikk) ventet i snitt ${nf(v, 0)} dager i ${av}, mot ${nf(vm, 0)} dager. ${nf(f, 1)} % fikk behandling senere enn fristen de hadde krav på i ${af}, mot ${nf(fm, 1)} %.`,
           tall: fortegn(rel[vis]), under: `${MAAL[vis][rel[vis] > 0 ? 0 : 1]} enn de andre`, sort: ugunstig.length * 10 + Math.abs(rel[vis]),
           kilde: (hfJ.kilder as Kilde[])[vis === 'kostnad' ? 0 : vis === 'ventetid' ? 1 : 2], verdi: Math.round(rel[vis] * 1000) / 1000,
         };
@@ -439,7 +439,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
         return {
           navn: r.institusjon, lenke: id ? `#n-${id}` : '',
           tekst: `Brukte ${kroner(tall(r[`driftskostnader_${a1}_kr`]))} i ${a1}, mot ${kroner(tall(r[`forventet_kostnad_${a1}_kr`]))} med gjennomsnittsprisene. Det er ${hele(tall(r[`kr_per_60_studiepoeng_${a1}`]))} per 60 studiepoeng (midten av ${uni}: ${hele(tall(r.median_samme_type_kr_per_60_studiepoeng))}) og ${hele(tall(r[`kr_per_publiseringspoeng_${a1}`]))} per publiseringspoeng (midten: ${hele(tall(r.median_samme_type_kr_per_publiseringspoeng))}). I ${a0} var forskjellen ${fortegn(d0)}.`,
-          tall: fortegn(d), under: d > 0 ? 'mer enn forventet' : 'mindre enn forventet', sort: d, kilde: (uhJ.kilder as Kilde[])[0], verdi: Math.round(d * 1000) / 1000,
+          tall: fortegn(d), under: d > 0 ? 'dyrere enn det den leverer tilsier' : 'billigere enn det den leverer tilsier', sort: d, kilde: (uhJ.kilder as Kilde[])[0], verdi: Math.round(d * 1000) / 1000,
         };
       }).sort((a, b) => b.sort - a.sort),
       metode: uhJ.metode, forbehold: uhJ.forbehold, forklaringer: uhJ.legitime_forklaringer, kilder: uhJ.kilder ?? [], data: csvLenke(uhJ),
@@ -460,7 +460,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
       id: 'politi', chip: 'Politi', tittel: 'Politidistrikter som skiller seg ut fra de andre',
       klart: 'De tolv politidistriktene har samme oppdrag. Her er de som skiller seg tydelig ut på hva en anmeldelse koster, hvor mange saker som blir oppklart, eller hvor lang tid oppklarte saker tar.',
       regel: `Distriktet ligger langt fra midten av de elleve andre på minst ett mål i ${a}: kostnad per anmeldt lovbrudd minst ${nf(G_.kostnad * 100, 0)} % over eller under, oppklaringsprosent minst ${nf(G_.oppklaring * 100, 0)} % høyere eller lavere, eller saksbehandlingstid for oppklarte saker minst ${nf(G_.saksbehandlingstid * 100, 0)} % lengre eller kortere.`,
-      rang: 'Avvik i ugunstig retning først (dyrere, lavere oppklaring, lengre tid), deretter hvor stort avviket er',
+      rang: 'Det som er dårligst for innbyggerne først (dyrere, lavere oppklaring, lengre tid), deretter hvor stort avviket er',
       rader: csv(poC).filter((r) => r.avvik_kostnad || r.avvik_oppklaring || r.avvik_saksbehandlingstid).map((r) => {
         const k = tall(r[`kr_per_anmeldt_lovbrudd_${a}`]), km = tall(r.median_andre_kr_per_anmeldt);
         const o = tall(r[`oppklaringsprosent_${a}`]), om = tall(r.median_andre_oppklaringsprosent);
@@ -524,7 +524,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
         return {
           navn: r.kommune, lenke: kommuneNode(r.kommunenr),
           tekst: `${r.kommune} brukte ${hele(tall(r[`kr_per_innbygger_6_15_${a1}`]))} per innbygger 6–15 år på grunnskolen i ${a1}, mot ${hele(tall(r[`median_like_kommuner_${a1}`]))} i midten av like kommuner (${fortegn(d)}). Elevene på ungdomstrinnet fikk ${poeng(b1)} enn bakgrunnen tilsier i ${p1}, og ${poeng(b0)} i ${p0}.`,
-          tall: fortegn(d), under: dyr ? 'mer enn like kommuner, lavere skolebidrag' : 'mindre enn like kommuner, høyere skolebidrag',
+          tall: fortegn(d), under: dyr ? 'bruker mer, elevene lærer mindre enn forventet' : 'bruker mindre, elevene lærer mer enn forventet',
           sort: (dyr ? 10 : 0) + Math.abs(d), kilde: (skJ.kilder as Kilde[])[1], verdi: Math.round(d * 1000) / 1000,
         };
       }).sort((x, y) => y.sort - x.sort),
@@ -551,6 +551,27 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
     });
   }
 
+  const [bhJ, bhC] = await Promise.all([hentJson('data/innsikt/barnehage.json').catch(() => null), hentTekst('data/innsikt/barnehage.csv').catch(() => '')]);
+  if (bhJ && bhC) {
+    const a1 = bhJ.aar as number, a0 = a1 - 1, t1 = (x: string) => (x === '' ? 'ikke oppgitt' : nf(tall(x), 1));
+    typer.push({
+      id: 'barnehage', chip: 'Barnehage', tittel: 'Kommuner der barnehageplassen koster mye mer, uten flere voksne per barn',
+      klart: 'Lønn er det meste av det en barnehage koster. Derfor betyr en dyr barnehage som regel flere voksne per barn. Her er kommunene der en plass i kommunal barnehage er mye dyrere enn i like kommuner uten at barna har flere voksne rundt seg, og de der plassen er mye billigere og barna har færre voksne.',
+      regel: `En plass i kommunal barnehage koster minst ${nf(bhJ.regel.grense * 100, 0)} % mer enn midten av like kommuner (samme KOSTRA-gruppe) både i ${a0} og ${a1}, og det er like mange eller flere barn per voksen som i like kommuner. Eller: minst ${nf(bhJ.regel.grense * 100, 0)} % billigere begge årene, og minst ${nf(bhJ.regel.faerre_voksne * 100, 0)} % flere barn per voksen.`,
+      rang: 'Dyrere uten flere voksne først, deretter hvor stor forskjellen i kostnad er',
+      rader: csv(bhC).filter((r) => r.avvik).map((r) => {
+        const d = tall(r[`forskjell_${a1}_pst`]) / 100, dyr = r.avvik === 'dyrere uten flere voksne';
+        return {
+          navn: r.kommune, lenke: kommuneNode(r.kommunenr),
+          tekst: `En plass i kommunal barnehage kostet ${hele(tall(r[`kr_per_barn_${a1}`]))} i ${a1}, mot ${hele(tall(r[`median_like_kommuner_${a1}`]))} i midten av like kommuner (${fortegn(d)}; ${a0}: ${fortegn(tall(r[`forskjell_${a0}_pst`]) / 100)}). Det var ${t1(r[`barn_per_arsverk_${a1}`])} barn per voksen i full stilling, mot ${t1(r.barn_per_arsverk_median_like_kommuner)} i like kommuner. ${t1(r[`andel_barnehagelaerer_${a1}_pst`])} % av stillingene var barnehagelærere, mot ${t1(r.andel_barnehagelaerer_median_like_kommuner)} %.`,
+          tall: fortegn(d), under: dyr ? 'dyrere per barn, ikke flere voksne' : 'billigere per barn, færre voksne',
+          sort: (dyr ? 10 : 0) + Math.abs(d), kilde: (bhJ.kilder as Kilde[])[0], verdi: Math.round(d * 1000) / 1000,
+        };
+      }).sort((x, y) => y.sort - x.sort),
+      metode: bhJ.metode, forbehold: bhJ.forbehold, forklaringer: bhJ.legitime_forklaringer, kilder: bhJ.kilder ?? [], data: csvLenke(bhJ),
+    });
+  }
+
   // 5. Riksrevisjonen: årsregnskap med forbehold, og alvorlige funn i undersøkelser
   {
     const alle = csv(rrC);
@@ -562,7 +583,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
       return {
         navn: r.virksomhet, lenke: id ? `#n-${id}` : '',
         tekst: `${ikke ? `Riksrevisjonen kunne ikke uttale seg om årsregnskapet for ${siste}` : `Revisjonsberetning med forbehold for ${siste}`}.${t.length ? ` Også i ${t.join(', ').replace(/, (\d{4})$/, ' og $1')}.` : ''}`,
-        tall: ikke ? 'Ingen uttalelse' : 'Forbehold', under: `årsregnskapet ${siste}`, sort: (ikke ? 3 : 1) + t.length / 10, kilde: rrKilde, grupper: ['arsregnskap'],
+        tall: ikke ? 'Ingen uttalelse' : 'Forbehold', under: ikke ? `kunne ikke si om regnskapet ${siste} er riktig` : `godkjente ikke hele regnskapet ${siste}`, sort: (ikke ? 3 : 1) + t.length / 10, kilde: rrKilde, grupper: ['arsregnskap'],
       };
     });
     // Alvorlige funn fra Riksrevisjonens undersøkelser (signaler med tall og kilde)
@@ -686,7 +707,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
   const dag = (d?: string) => (d ? new Date(d).toLocaleDateString('nb-NO', { day: 'numeric', month: 'long', year: 'numeric' }) : '');
   const FUNN: Record<string, string> = { budsjett: 'overslag-samme-retning', ubrukt: 'brukt-mindre-enn-vedtatt', bevilget: 'brukt-mer-enn-bevilget', lonnsvekst: 'staten-vokser',
     konkurranse: 'ett-tilbud', direkte: 'uten-konkurranse', leverandorer: 'eneste-tilbyder', konsulenter: 'konsulenter-staten', revisjon: 'riksrevisjonen-forbehold',
-    helseforetak: 'helseforetak', universiteter: 'universiteter', politi: 'politidistrikter', tingretter: 'tingretter', skoler: 'grunnskole', sykehjem: 'sykehjem' };
+    helseforetak: 'helseforetak', universiteter: 'universiteter', politi: 'politidistrikter', tingretter: 'tingretter', skoler: 'grunnskole', sykehjem: 'sykehjem', barnehage: 'barnehage' };
   for (const t of typer) {
     const dg = (idx.funn ?? []).find((f: any) => f.id === FUNN[t.id])?.datagrunnlag?.kilder as { kilde: string; periode?: string; fra?: string; til?: string; hentet?: string; publisert?: string }[] | undefined;
     if (dg?.length) t.grunnlag = dg.map((k) => `${k.kilde.charAt(0).toUpperCase()}${k.kilde.slice(1)}${k.periode ? (/^\d/.test(k.periode) ? ` ${k.periode}` : `, ${k.periode}`) : ''}${k.fra ? `, publisert ${dag(k.fra)}–${dag(k.til)}` : ''}${k.hentet ? `, hentet ${dag(k.hentet)}` : ''}`).join('. ') + '.';
@@ -707,13 +728,14 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
     for (const se of ts.serier as Serie[]) { const t = typer.find((x) => x.id === se.type); if (t) t.serie = se; }
   } catch { /* uten tidsserier vises listene som før */ }
 
+  typer.sort((a, b) => REKKEFOLGE.indexOf(a.id) - REKKEFOLGE.indexOf(b.id)); // «På flere lister» ble lagt til etter første sortering
   return { typer: typer.filter((t) => t.rader.length), innsikt: idx };
 }
 
 // ---------- Hovedfunn ----------
 
 interface Funn { id: string; type: string; tekst: string; kilde?: string; lenke?: string }
-/** Fem korte funn, hvert én setning med ett tall. Tallet er uthevet. Hvert funn lenker til listen og til analysen bak. */
+/** Seks korte funn, hvert én setning med ett tall. Tallet er uthevet. Hvert funn lenker til listen og til analysen bak. */
 function hovedfunn(typer: Type[], idx: any, G: Graph): Funn[] {
   const ins = (id: string) => (idx.funn ?? []).find((f: any) => f.id === id);
   const forste = (t: string) => t.split(/(?<=[a-zæøå0-9)])\.\s/)[0].replace(/\.$/, '');
@@ -722,7 +744,7 @@ function hovedfunn(typer: Type[], idx: any, G: Graph): Funn[] {
   const o = ins('overslag-samme-retning');
   if (o && has('budsjett')) {
     // Listen tar også med de som lå over i fire av fem år; si det, så tallet i funnet og tallet på listen henger sammen
-    const t = forste(o.tittel), alle = Number(/^(\d+)/.exec(t)?.[1]), n = typer.find((x) => x.id === 'budsjett')!.rader.length;
+    const t = forste(o.tittel).replace('regelstyrte ordninger', 'trygde- og stønadsordninger'), alle = Number(/^(\d+)/.exec(t)?.[1]), n = typer.find((x) => x.id === 'budsjett')!.rader.length;
     const lenke = alle && n > alle ? `Se listen (${n}, med ${n - alle} som lå over i fire av fem år)` : undefined;
     out.push({ id: 'overslag', type: 'budsjett', tekst: t, kilde: o.id, lenke });
   }
@@ -735,14 +757,15 @@ function hovedfunn(typer: Type[], idx: any, G: Graph): Funn[] {
   const e = ins('ett-tilbud');
   if (e && has('konkurranse')) {
     const per = String(e.tall?.tekst ?? '').match(/\d{4}–\d{4}/)?.[0];
-    out.push({ id: 'ett-tilbud', type: 'konkurranse', tekst: `${nf(e.tall.verdi, 0)} % av offentlige kontrakter over EØS-terskelen fikk bare ett tilbud${per ? ` i ${per}` : ''}`, kilde: e.id });
+    // «Over EØS-terskelen» sier lite til en som ikke kjenner regelverket: si «store kontrakter»
+    out.push({ id: 'ett-tilbud', type: 'konkurranse', tekst: `${nf(e.tall.verdi, 0)} % av de store offentlige kontraktene fikk bare ett tilbud${per ? ` i ${per}` : ''}`, kilde: e.id });
   }
   const k = ins('konsulenter-staten'), kt = typer.find((t) => t.id === 'konsulenter');
   if (k && kt) {
     // Den største økningen først (tallet), og utviklingen for hele staten som sammenligning
     const topp = kt.rader[0], hele = /konsulentkjøp har (falt|økt) (\d+ %)/.exec(k.tittel);
     out.push({ id: 'konsulenter', type: 'konsulenter', kilde: k.id,
-      tekst: `${topp.navn} kjøper konsulenter for ${topp.tall.replace(/^\+/, '')} mer enn i ${topp.under?.match(/\d{4}/)?.[0] ?? ''} i faste kroner${hele ? `, mens staten samlet har ${hele[1] === 'falt' ? 'kuttet' : 'økt'} ${hele[2]}` : ''}` });
+      tekst: `${topp.navn} kjøper konsulenter for ${topp.tall.replace(/^\+/, '')} mer enn i ${topp.under?.match(/\d{4}/)?.[0] ?? ''}, justert for prisstigning${hele ? `, mens staten samlet har ${hele[1] === 'falt' ? 'kuttet' : 'økt'} ${hele[2]}` : ''}` });
   }
   const r = ins('riksrevisjonen-forbehold');
   if (r && has('revisjon')) {
@@ -752,6 +775,9 @@ function hovedfunn(typer: Type[], idx: any, G: Graph): Funn[] {
     const tekst = m ? `Riksrevisjonen kunne ikke godkjenne ${m[1]}${av ? ` av rundt ${av}` : ''} statlige årsregnskap for ${m[2]} fullt ut, mot ${m[3]} for ${m[4]}` : forste(r.tittel);
     out.push({ id: 'revisjon', type: 'revisjon', tekst, kilde: r.id });
   }
+  // Ett funn fra sammenligningene med like: det er der kommunepolitikere kjenner seg igjen
+  const sk = ins('grunnskole');
+  if (sk && has('skoler')) out.push({ id: 'skoler', type: 'skoler', kilde: sk.id, tekst: sk.tittel.replace(/\.\s+I (\d+) kommuner/, ': i $1 kommuner') });
   return out.sort((a, b) => REKKEFOLGE.indexOf(a.type) - REKKEFOLGE.indexOf(b.type));
 }
 /** Uthev det første tallet i setningen (med enhet), så øyet finner det. */
@@ -777,6 +803,41 @@ const VERDI: Record<string, [string, (x: number) => number]> = {
   helseforetak: ['andel over (+) eller under (−) midten (0,55 = 55 %)', (x) => x], universiteter: ['andel over (+) eller under (−) forventet (0,37 = 37 %)', (x) => x],
   politi: ['andel over (+) eller under (−) midten (0,27 = 27 %)', (x) => x], tingretter: ['andel over (+) eller under (−) midten (0,93 = 93 %)', (x) => x],
   skoler: ['andel over (+) eller under (−) midten av like kommuner (0,20 = 20 %)', (x) => x], sykehjem: ['andel over (+) eller under (−) midten av like kommuner (0,36 = 36 %)', (x) => x],
+  barnehage: ['andel over (+) eller under (−) midten av like kommuner (0,32 = 32 %)', (x) => x],
+};
+/** Oversikten er delt i fire grupper, så en leser uten forkunnskap ser hva slags avvik det er før de ser listene. */
+const GRUPPER = [
+  { id: 'budsjett', navn: 'Budsjett og regnskap', intro: 'Der staten brukte mer eller mindre enn Stortinget vedtok, der store prosjekter ble dyrere, og der regnskapet ikke var i orden.',
+    typer: ['revisjon', 'budsjett', 'bevilget', 'ubrukt', 'prosjekter'] },
+  { id: 'innkjop', navn: 'Innkjøp og drift i staten', intro: 'Hvordan statlige virksomheter kjøper inn og bemanner seg: konsulenter, lønn og kontrakter med lite konkurranse.',
+    typer: ['konsulenter', 'lonnsvekst', 'konkurranse', 'direkte', 'leverandorer', 'flere'] },
+  { id: 'like', navn: 'Sammenlignet med like', intro: 'Sykehus, universiteter, politidistrikter, tingretter og kommuner har samme oppgaver som andre av samme slag. Her er de som skiller seg tydelig ut fra de andre.',
+    typer: ['helseforetak', 'universiteter', 'politi', 'tingretter', 'skoler', 'sykehjem', 'barnehage'] },
+  { id: 'mottakere', navn: 'Mottakere av offentlige penger', intro: 'Selskaper og organisasjoner som får mye offentlige penger, og som skiller seg ut fra andre i samme bransje.',
+    typer: ['mottakere', 'lederlonn'] },
+];
+/** Én setning per liste i oversikten, i klart språk: hva du ser, uten fagord. */
+const KORT: Record<string, string> = {
+  revisjon: 'Statlige virksomheter der Riksrevisjonen ikke kunne godkjenne regnskapet fullt ut, eller fant alvorlige feil.',
+  budsjett: 'Trygder og stønader som kostet mer enn Stortinget vedtok, nesten hvert år.',
+  bevilget: 'Budsjettposter der staten brukte mer enn Stortinget ga lov til.',
+  ubrukt: 'Penger Stortinget bevilget som ikke ble brukt, år etter år.',
+  prosjekter: 'Store bygg- og samferdselsprosjekter der den øvre grensen for hva de kan koste, er hevet.',
+  konsulenter: 'Statlige virksomheter som kjøper mye mer konsulenthjelp enn i 2021, også når prisstigningen er trukket fra.',
+  lonnsvekst: 'Statlige virksomheter der lønnsutgiftene har vokst mye mer enn lønningene ellers i landet.',
+  konkurranse: 'Offentlige innkjøpere der mange store kontrakter fikk bare ett tilbud, så det fantes ingen annen pris å sammenligne med.',
+  direkte: 'Offentlige innkjøpere som ofte velger leverandør direkte, uten konkurranse.',
+  leverandorer: 'Leverandører som gang på gang vinner kontrakter der ingen andre ga tilbud.',
+  flere: 'Virksomhetene som står på minst to av listene over.',
+  helseforetak: 'Sykehus som er mye dyrere per behandling, har lengre ventetid eller lar flere pasienter vente for lenge enn de andre.',
+  universiteter: 'Vi regner ut hva hver institusjon burde koste ut fra studiepoengene og forskningen den leverer, og viser de som ligger langt over eller under.',
+  politi: 'Politidistrikter som er mye dyrere per anmeldelse, oppklarer færre saker eller bruker lengre tid enn de andre.',
+  tingretter: 'Tingretter der en type sak tar mye lengre eller kortere tid enn i de andre, to år på rad.',
+  skoler: 'Kommuner som bruker mye mer på skolen enn like kommuner, mens elevene får dårligere karakterer enn bakgrunnen deres tilsier.',
+  sykehjem: 'Kommuner der en sykehjemsplass koster mye mer enn i like kommuner, uten at beboerne får mer tid med lege og fysioterapeut.',
+  barnehage: 'Kommuner der en plass i kommunal barnehage koster mye mer enn i like kommuner, uten at barna har flere voksne rundt seg.',
+  mottakere: 'Selskaper og organisasjoner som lever mye av offentlige penger og skiller seg ut fra andre i samme bransje.',
+  lederlonn: 'Toppledere i virksomheter som får offentlige penger, og som tjener mange ganger det en ansatt koster.',
 };
 const typeLenke = (t: Type) => `#/effektivitet/${t.id}`;
 
@@ -898,14 +959,21 @@ export async function setupAvvik(c: AvvikCtx) {
     const valgt = chips.querySelector<HTMLElement>('[aria-current]');
     if (valgt && chips.scrollWidth > chips.clientWidth) chips.scrollLeft = valgt.offsetLeft - chips.offsetLeft - 40;
     if (!t) {
-      // Oversikten er kort: ett kort per type med første setning av forklaringen og de tre største, bare navn og tall.
+      // Oversikten er kort: fire grupper, ett kort per type med én setning i klart språk og de tre største.
       // Hele teksten per rad står i listen for typen, ett klikk unna.
-      const kort = (r: Rad) => `<li>${r.lenke ? `<a href="${esc(r.lenke)}">${esc(r.navn)}</a>` : `<span>${esc(r.navn)}</span>`}<b>${esc(r.tall)}</b></li>`;
-      liste.innerHTML = `<div class="avgrid">${typer.map((x) => `<div class="avgr"><h3><a href="${typeLenke(x)}">${esc(x.tittel)}</a></h3><p class="avk">${esc(x.klart.split(/(?<=\.)\s/)[0])}</p>
-        <p class="avtal">Rangert etter ${esc(x.rang.charAt(0).toLowerCase() + x.rang.slice(1))}</p>
+      // Hver rad viser hva tallet betyr («flere fristbrudd enn de andre»), så tallet kan leses uten å åpne listen.
+      const kort = (r: Rad) => `<li><span class="avkn2">${r.lenke ? `<a href="${esc(r.lenke)}">${esc(r.navn)}</a>` : `<span>${esc(r.navn)}</span>`}${r.under ? `<small>${esc(r.under)}</small>` : ''}</span><b>${esc(r.tall)}</b></li>`;
+      const kortHtml = (x: Type) => `<div class="avgr"><h3><a href="${typeLenke(x)}">${esc(x.tittel)}</a></h3><p class="avk">${esc(KORT[x.id] ?? x.klart.split(/(?<=\.)\s/)[0])}</p>
         <ol class="avkort">${x.rader.slice(0, PER_TYPE).map(kort).join('')}</ol>
-        <a class="avmer" href="${typeLenke(x)}">Se ${x.rader.length > PER_TYPE ? `alle ${x.rader.length}` : 'listen'} med forklaring ›</a></div>`).join('')}</div>
-        <p class="small avdl"><button class="lnk" id="avcsv">Last ned alle listene (CSV)</button> med type, plass, navn, tall, regel, datagrunnlag og kilde for hver rad. <a href="${DOK}">Hva kolonnene betyr</a></p>`;
+        <a class="avmer" href="${typeLenke(x)}">Se ${x.rader.length > PER_TYPE ? `alle ${x.rader.length}` : 'listen'} med forklaring ›</a></div>`;
+      const kommuneKort = `<div class="avgr"><h3><a href="#/effektivitet/kommune">Din kommune mot like kommuner</a></h3><p class="avk">Velg kommunen din og se hva den bruker på skole, barnehage, eldreomsorg og ti andre tjenester, sammenlignet med kommuner av samme størrelse og økonomi.</p>
+        <a class="avmer" href="#/effektivitet/kommune">Velg kommune ›</a></div>`;
+      liste.innerHTML = GRUPPER.map((g) => {
+        const xs = typer.filter((x) => g.typer.includes(x.id));
+        if (!xs.length) return '';
+        return `<section class="avseksjon" aria-labelledby="avg-${g.id}"><h3 class="avgh" id="avg-${g.id}">${esc(g.navn)}</h3><p class="avgi">${esc(g.intro)}</p>
+          <div class="avgrid">${xs.map(kortHtml).join('')}${g.id === 'like' ? kommuneKort : ''}</div></section>`;
+      }).join('') + `<p class="small avdl"><button class="lnk" id="avcsv">Last ned alle listene (CSV)</button> med type, plass, navn, tall, regel, datagrunnlag og kilde for hver rad. <a href="${DOK}">Hva kolonnene betyr</a></p>`;
       aktive = [];
       return;
     }

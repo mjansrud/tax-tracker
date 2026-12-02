@@ -462,6 +462,34 @@
      }
     ]
    }
+  },
+  {
+   "id": "barnehage",
+   "tema": "Kommuner",
+   "tittel": "I 15 av 19 kommuner der en plass i kommunal barnehage koster minst 20 % mer enn i like kommuner, har barna flere voksne rundt seg. I 4 har de ikke det",
+   "tall": {
+    "verdi": 6,
+    "enhet": "kommuner",
+    "tekst": "6 kommuner skiller seg ut på kostnad og bemanning i barnehagen"
+   },
+   "ingress": "En plass i kommunal barnehage kostet 308 000 kr i midten av kommunene i 2025. Vi har sammenlignet hver kommune med like kommuner i samme KOSTRA-gruppe, og sett kostnaden opp mot hvor mange barn det er per voksen. 19 kommuner betalte minst 20 % mer per barn både i 2024 og 2025. I 15 av dem hadde barna flere voksne rundt seg enn i like kommuner, så pengene ser ut til å gå til bemanning. Haugesund betalte 32 % mer enn like kommuner uten flere voksne per barn.",
+   "fil": "data/innsikt/barnehage.json",
+   "csv": "data/innsikt/barnehage.csv",
+   "skript": "analyse/barnehage.py",
+   "datagrunnlag": {
+    "kilder": [
+     {
+      "kilde": "KOSTRA fra SSB",
+      "periode": "2024–2025",
+      "publisert": "2026-06-15"
+     },
+     {
+      "kilde": "barnehagestatistikk fra Udir",
+      "periode": "2025",
+      "hentet": "2026-12-02"
+     }
+    ]
+   }
   }
  ]
 }

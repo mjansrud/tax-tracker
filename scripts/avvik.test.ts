@@ -177,3 +177,20 @@ test('sykehjem: kostnaden per plass er den samme som i grunnlaget, og hvert avvi
     assert.equal(r.avvik, skal, r.kommune);
   }
 });
+
+test('barnehage: kostnaden og bemanningen er de samme som i grunnlaget, og hvert avvik følger regelen', () => {
+  const f = json('barnehage'), rader = csv('barnehage'), a1 = f.aar, a0 = a1 - 1, gr = f.regel.grense * 100, fv = f.regel.faerre_voksne;
+  const k = grunnlag('ssb-kostra-barnehage.csv'), u = grunnlag('udir-barnehage.csv');
+  assert.ok(rader.length > 300);
+  for (const r of rader) {
+    const x = k.find((y) => y.aar === String(a1) && y.kommunenr === r.kommunenr)!;
+    assert.ok(Math.abs(Number(x.kr_per_barn) - Number(r[`kr_per_barn_${a1}`])) <= 1, r.kommune);
+    const b = u.find((y) => y.aar === String(a1) && y.kommunenr === r.kommunenr);
+    assert.equal(r[`barn_per_arsverk_${a1}`], b?.barn_per_arsverk ?? '', r.kommune);
+    const d1 = Number(r[`forskjell_${a1}_pst`]), d0 = Number(r[`forskjell_${a0}_pst`]), v = r[`barn_per_arsverk_${a1}`], m = r.barn_per_arsverk_median_like_kommuner;
+    if (Math.abs(Math.abs(d1) - gr) < 0.1 || Math.abs(Math.abs(d0) - gr) < 0.1) continue; // avrundet i CSV-en
+    const har = v !== '' && m !== '';
+    const skal = har && d1 >= gr && d0 >= gr && +v >= +m ? 'dyrere uten flere voksne' : har && d1 <= -gr && d0 <= -gr && +v >= +m * (1 + fv) ? 'billigere med færre voksne' : '';
+    assert.equal(r.avvik, skal, r.kommune);
+  }
+});

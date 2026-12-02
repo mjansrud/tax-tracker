@@ -14,7 +14,7 @@ from pathlib import Path
 
 HER = Path(__file__).resolve().parent
 UT = HER.parent / 'data/innsikt'
-ANALYSER = ['treffsikkerhet.py', 'merutgifter.py', 'konsulenter.py', 'konkurranse.py', 'lonnsvekst.py', 'riksrevisjonen.py', 'kommuner.py', 'helseforetak.py', 'universiteter.py', 'politi.py', 'domstoler.py', 'skoler.py', 'sykehjem.py', 'tidsserier.py', 'profiler.py']  # profiler.py må være sist
+ANALYSER = ['treffsikkerhet.py', 'merutgifter.py', 'konsulenter.py', 'konkurranse.py', 'lonnsvekst.py', 'riksrevisjonen.py', 'kommuner.py', 'helseforetak.py', 'universiteter.py', 'politi.py', 'domstoler.py', 'skoler.py', 'sykehjem.py', 'barnehage.py', 'tidsserier.py', 'profiler.py']  # profiler.py må være sist
 
 sys.path.insert(0, str(HER))
 from felles import GRUNNLAG, datagrunnlag_dato  # noqa: E402
@@ -22,7 +22,7 @@ for a in ANALYSER:
     runpy.run_path(str(HER / a), run_name='__main__')
 
 # Rekkefølgen her er rekkefølgen funnene vises i (viktigst først).
-REKKEFØLGE = ['flere-signaler', 'overslag-samme-retning', 'brukt-mer-enn-bevilget', 'ubrukt-overfort', 'brukt-mindre-enn-vedtatt', 'ett-tilbud', 'uten-konkurranse', 'dominerende-leverandorer', 'eneste-tilbyder', 'staten-vokser', 'konsulenter-staten', 'riksrevisjonen-forbehold', 'kommuner-kostra', 'helseforetak', 'universiteter', 'politidistrikter', 'tingretter', 'grunnskole', 'sykehjem']
+REKKEFØLGE = ['flere-signaler', 'overslag-samme-retning', 'brukt-mer-enn-bevilget', 'ubrukt-overfort', 'brukt-mindre-enn-vedtatt', 'ett-tilbud', 'uten-konkurranse', 'dominerende-leverandorer', 'eneste-tilbyder', 'staten-vokser', 'konsulenter-staten', 'riksrevisjonen-forbehold', 'kommuner-kostra', 'helseforetak', 'universiteter', 'politidistrikter', 'tingretter', 'grunnskole', 'sykehjem', 'barnehage']
 funn = {p.stem: json.loads(p.read_text()) for p in UT.glob('*.json') if p.stem not in ('index', 'tidsserier')}
 ukjent = sorted(set(funn) - set(REKKEFØLGE))
 if ukjent:
@@ -45,7 +45,8 @@ def datagrunnlag(f: dict) -> dict:
     if 'KOSTRA' in titler:
         ut['kilder'].append({'kilde': 'KOSTRA fra SSB', 'periode': f'{f["aar"] - 1}–{f["aar"]}', 'publisert': f.get('kostra_oppdatert', '')})
     if 'Udir' in titler:
-        ut['kilder'].append({'kilde': 'skolebidrag fra Udir', 'periode': ' og '.join(f['perioder']), 'hentet': f.get('hentet', '')})
+        ut['kilder'].append({'kilde': 'skolebidrag fra Udir', 'periode': ' og '.join(f['perioder']), 'hentet': f.get('hentet', '')} if 'perioder' in f
+                            else {'kilde': 'barnehagestatistikk fra Udir', 'periode': str(f['aar']), 'hentet': f.get('hentet', '')})
     if 'SAMDATA' in titler:
         å = f['aar']
         ut['kilder'] += [{'kilde': 'SAMDATA spesialisthelsetjenesten fra Helsedirektoratet', 'periode': str(å['kostnad']), 'hentet': f.get('hentet', '')},
