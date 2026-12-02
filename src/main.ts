@@ -235,16 +235,62 @@ function under(n: RNode, ogsaMedBarn = false): Under | null {
 // ---------- Dimensjoner: velg hva nivået under skal deles opp etter ----------
 // Hver node kan ha flere måter å dele opp pengene på. Valget står i adressen som ?fordelt=<id>.
 const lnk = (l: string, x: number, i: number, title?: string, calc?: boolean): VLink => ({ node: { id: `d-${i}`, label: l, title: title ?? l, value: x, clickable: false, calc }, value: x });
+// ---------- Kryss: drill videre i en fordeling (fylke › alder › kjønn) ----------
+// Valgene står i adressen som ?fylke=Nordland&alder=18-34+år. Bare stønader med krysstabell fra SSB har dette.
+const KX_NAVN: Record<string, string> = { fylke: 'Fylke', alder: 'Alder', kjonn: 'Kjønn' };
+const kryssFor = (n: RNode) => G.ytelseDimensjoner?.ytelser.find((y) => y.node === n.id)?.dimensjoner.find((d) => d.kryss?.rader.length);
+/** Valgte verdier i krysset, i rekkefølgen dimensjonene har. */
+function kxValg(n: RNode): [string, string][] {
+  const K = kryssFor(n)?.kryss; if (!K || tidligereAar()) return [];
+  const q = new URLSearchParams(location.search);
+  return K.dims.filter((d) => q.has(d)).map((d) => [d, q.get(d)!] as [string, string]).filter(([d, x]) => K.rader.some((r) => (r as any)[d] === x));
+}
+const kxKey = () => { const q = new URLSearchParams(location.search); return ['fylke', 'alder', 'kjonn'].map((k) => q.get(k) ?? '').join('|'); };
+/** Radene i krysset som passer valgene. Kjønn er «Begge kjønn» til det er valgt eller er dimensjonen vi deler på. */
+function kxRader(n: RNode, valg: [string, string][], dim?: string) {
+  const K = kryssFor(n)!.kryss!;
+  return K.rader.filter((r) => valg.every(([d, x]) => (r as any)[d] === x) && (dim === 'kjonn' || valg.some(([d]) => d === 'kjonn') ? r.kjonn !== 'Begge kjønn' : r.kjonn === 'Begge kjønn'));
+}
+/** Beløpet som hører til valgene, fordelt etter antall personer. */
+function kxVerdi(n: RNode, valg: [string, string][]) {
+  const tot = kxRader(n, []).reduce((a, r) => a + r.antall, 0);
+  return tot ? (value(n) * kxRader(n, valg).reduce((a, r) => a + r.antall, 0)) / tot : 0;
+}
+const kxTekst = (valg: [string, string][]) => valg.map(([, x]) => x).join(', ');
+function kxDims(n: RNode, valg: [string, string][]): Under[] {
+  const D = kryssFor(n)!, K = D.kryss!, yd = G.ytelseDimensjoner!.ytelser.find((y) => y.node === n.id)!;
+  const tot = kxRader(n, []).reduce((a, r) => a + r.antall, 0), v = value(n);
+  const rest = K.dims.filter((d) => !valg.some(([x]) => x === d));
+  return rest.map((dim) => {
+    const m = new Map<string, { antall: number; prosent: number | null }>();
+    for (const r of kxRader(n, valg, dim)) { const k = (r as any)[dim] as string, e = m.get(k); if (e) { e.antall += r.antall; e.prosent = null; } else m.set(k, { antall: r.antall, prosent: r.prosent }); }
+    const videre = rest.length > 1;
+    const rows = [...m].filter(([, x]) => x.antall > 0);
+    if (dim === 'fylke') rows.sort((a, b) => b[1].antall - a[1].antall);
+    const hvor = valg.length ? ` (${kxTekst(valg)})` : '';
+    return { id: 'kx-' + dim, navn: KX_NAVN[dim] ?? dim, kilde: D.kilde, links: rows.map(([k, x], i) => {
+      const t = `${k}${hvor}: ${x.antall.toLocaleString('nb-NO')} ${yd.hvem}${x.prosent != null ? `, ${String(x.prosent).replace('.', ',')} % av ${dim === 'kjonn' ? 'alle i gruppen' : 'befolkningen i gruppen'}` : ''}`;
+      return { node: { id: videre ? `kx:${dim}=${k}` : `d-${i}`, label: k, title: t, value: (v * x.antall) / tot, clickable: videre, calc: true }, value: (v * x.antall) / tot }; }),
+      note: `${valg.length ? `${kxTekst(valg)}: ` : ''}beløpet er fordelt etter hvor mange ${yd.hvem} det er i hver gruppe (${D.uttrekk}). Det er beregnet, fordi SSB oppgir antall personer, ikke utbetalt beløp per gruppe.${videre ? ' Klikk på en gruppe for å dele den videre opp.' : ''}` };
+  });
+}
+
 function dimsFor(n: RNode): Under[] {
   const d: Under[] = [];
   if (tidligereAar() || n.synth) return d;
+  const kv = kxValg(n);
+  if (kv.length) return kxDims(n, kv);
   if ((outF.get(n.id) ?? []).length) d.push({ id: 'budsjett', navn: n.type === 'statskasse' ? 'Område' : n.type === 'omrade' ? 'Kapittel' : n.type === 'kapittel' ? 'Post' : 'Mottaker', links: [], note: '' });
   const u = under(n, true);
-  if (u?.links.length) d.push(u);
+  const kxu = u && (u.id === 'fylke' || u.id === 'kjonn') && kryssFor(n) ? kxDims(n, []).find((x) => x.id === 'kx-' + u.id) : undefined;
+  if (kxu) d.push({ ...kxu, id: u!.id, navn: u!.navn }); else if (u?.links.length) d.push(u);
   // Stønader: alle fordelingene SSB har (alder, kjønn, fylke, diagnose …)
   const yd = G.ytelseDimensjoner?.ytelser.find((y) => y.node === n.id);
   for (const dim of yd?.dimensjoner ?? []) {
     if (d.some((x) => x.id === dim.id) || dim.rader.length < 2) continue;
+    if (dim.kryss) continue; // krysset vises som klikkbare grupper i fylke og kjønn
+    const kx = kryssFor(n)?.kryss;
+    if (kx && (dim.id === 'fylke' || dim.id === 'kjonn')) { const u = kxDims(n, []).find((x) => x.id === 'kx-' + dim.id); if (u) { d.push({ ...u, id: dim.id, navn: dim.navn }); continue; } }
     const tot = dim.rader.reduce((a, r) => a + r.antall, 0), v = value(n);
     const rader = dim.rekkefolge === 'fast' ? dim.rader : [...dim.rader].sort((a, b) => b.antall - a.antall);
     d.push({ id: dim.id, navn: dim.navn, kilde: dim.kilde, links: rader.filter((r) => r.antall > 0).map((r, i) => lnk(r.navn, (v * r.antall) / tot, i, `${r.navn}: ${r.antall.toLocaleString('nb-NO')} ${yd!.hvem}${r.prosent != null ? ` (${String(r.prosent).replace('.', ',')} %)` : ''}`, true)),
@@ -277,12 +323,20 @@ const fordelt = () => new URLSearchParams(location.search).get('fordelt') ?? '';
 function valgtDim(n: RNode) { const ds = dimsFor(n); return ds.find((x) => x.id === fordelt()) ?? ds[0]; }
 function dimChips(n: RNode) {
   const ds = dimsFor(n), v = valgtDim(n);
-  $('dims').innerHTML = ds.length > 1 ? `<span>Del opp etter</span>${ds.map((x) => `<button data-dim="${esc(x.id)}"${x.id === v?.id ? ' aria-pressed="true"' : ''}>${esc(x.navn)}</button>`).join('')}` : '';
+  const kv = kxValg(n);
+  const valgt = kv.length ? `<span>Valgt</span>${kv.map(([d, x]) => `<button data-kxf="${esc(d)}" aria-label="Fjern ${esc(x)}">${esc(x)} ✕</button>`).join('')}` : '';
+  $('dims').innerHTML = valgt + (ds.length > 1 || kv.length ? `<span>Del opp etter</span>${ds.map((x) => `<button data-dim="${esc(x.id)}"${x.id === v?.id ? ' aria-pressed="true"' : ''}>${esc(x.navn)}</button>`).join('')}` : '');
 }
 function underPanel(n: RNode) {
   const vd = valgtDim(n);
   const u = vd && vd.id !== 'budsjett' ? vd : vd?.id === 'budsjett' ? null : under(n);
   if (!u) return '';
+  const kv = kxValg(n);
+  if (kv.length) {
+    const r = kxRader(n, kv), ant = r.reduce((a, x) => a + x.antall, 0), p = r.length === 1 ? r[0].prosent : null, yd = G.ytelseDimensjoner!.ytelser.find((y) => y.node === n.id)!;
+    return `<div class="under kx"><h3>${esc(kxTekst(kv))}</h3><p><b>${fmtKr(kxVerdi(n, kv))}</b> <span class="tag calc">Beregnet</span> · ${ant.toLocaleString('nb-NO')} ${esc(yd.hvem)}${p != null ? `, ${String(p).replace('.', ',')} % av befolkningen i gruppen` : ''}.</p>
+      <p>${u.links.length > 1 ? `Under: fordelt etter ${esc(u.navn.toLowerCase())}. ` : ''}${esc(u.note)}</p>${u.kilde ? `<p class="src">Kilde: <a href="${esc(u.kilde.url)}" rel="noopener">${esc(u.kilde.tittel)}</a></p>` : ''}</div>`;
+  }
   return `<div class="under${u.links.length ? '' : ' stopp'}"><h3>${!u.links.length ? 'Her stopper sporet' : vd && vd.id !== 'budsjett' && dimsFor(n).length > 1 ? `Fordelt etter ${esc(u.navn.toLowerCase())}` : 'Nivået under'}</h3><p>${esc(u.note)}</p>${u.kilde ? `<p class="src">Kilde: <a href="${esc(u.kilde.url)}" rel="noopener">${esc(u.kilde.tittel)}</a></p>` : ''}</div>`;
 }
 
@@ -295,6 +349,13 @@ function view(id: string): View {
   const n = byId.get(id)!;
   const ins = grouped(id, aarFlyt(inF.get(id) ?? [], 'inn'), 'inn');
   const outs = grouped(id, aarFlyt(outF.get(id) ?? [], 'ut'), 'ut');
+  const kv = kxValg(n);
+  if (kv.length) {
+    const x = kxVerdi(n, kv), opp = kv.slice(0, -1);
+    return { center: { id: n.id + '--kx', label: kv[kv.length - 1][1], title: `${n.navn}: ${kxTekst(kv)}`, value: x, clickable: false, calc: true },
+      left: [{ node: { id: 'kx-opp', label: opp.length ? kxTekst(opp) : label(n), title: 'Tilbake ett nivå', value: x, clickable: true }, value: x }],
+      right: valgtDim(n)?.links ?? [] };
+  }
   return {
     center: { ...vnode(n), clickable: false },
     left: ins.map<VLink>((f) => ({ node: vnode(byId.get(f.fra)!), value: f.belop })),
@@ -552,8 +613,21 @@ function panelProject(id: string) {
 // ---------- Ruting ----------
 let current = '';
 function go(id: string) {
+  if (id === 'kx-opp' || id.startsWith('kx:')) { kxGaa(id); return; }
   if (id.startsWith('#')) { nav(id.slice(1)); return; }
   nav(id.startsWith('org-') ? 'o-' + id.slice(4) : (id.startsWith('prosjekt-') ? 'p-' : 'n-') + id);
+}
+
+/** Klikk i krysset: legg til en gruppe (kx:fylke=Nordland) eller gå ett nivå opp (kx-opp). Tilbakeknappen virker. */
+function kxGaa(id: string, fjern?: string) {
+  const n = byId.get(current); if (!n) return;
+  const u = new URL(location.href); u.searchParams.delete('fordelt');
+  if (fjern) u.searchParams.delete(fjern);
+  else if (id === 'kx-opp') { const kv = kxValg(n); if (kv.length) u.searchParams.delete(kv[kv.length - 1][0]); }
+  else { const [d, x] = id.slice(3).split(/=(.*)/s); u.searchParams.set(d, x); }
+  window.history.pushState(null, '', u);
+  current = ''; route();
+  const c = document.querySelector('.crumbrow'); if (c && c.getBoundingClientRect().top < 0) c.scrollIntoView({ block: 'start' });
 }
 
 // ---------- Selskaper og organisasjoner: alt vi vet om ett org.nr. ----------
@@ -662,6 +736,7 @@ function setupAar() {
     window.history.replaceState(null, '', u);
     flow.render(view(n.id)); panelNode(n); dimChips(n);
   });
+  document.addEventListener('click', (e) => { const b = (e.target as Element).closest('[data-kxf]') as HTMLElement | null; if (b) kxGaa('', b.dataset.kxf); });
   document.addEventListener('click', (e) => { const b = (e.target as Element).closest('[data-aar]') as HTMLElement | null; if (b) sett(Number(b.dataset.aar)); });
   addEventListener('popstate', () => sett(les(), false));
 }
@@ -712,6 +787,7 @@ const resolver = {
   sideFor: (a: string) => document.getElementById(a)?.closest<HTMLElement>('[data-page]')?.dataset.page?.split(' ')[0] ?? null,
 };
 
+let sistKx = '';
 function route() {
   const h = rute();
   if (!h || /^([npo]-|b$|b\/)/.test(h)) $('dims').innerHTML = '';
@@ -731,8 +807,8 @@ function route() {
   if (h.startsWith('o-')) { if (current !== 'org-' + h.slice(2)) orgRoute(h.slice(2)); return; }
   let id = h.startsWith('n-') || h.startsWith('p-') ? h.slice(2) : 'statskassen';
   if (!byId.has(id)) id = 'statskassen';
-  if (id === current) return;
-  current = id;
+  if (id === current && kxKey() === sistKx) return;
+  current = id; sistKx = kxKey();
   const n = byId.get(id)!;
   const tr = trail(id);
   $('crumbs').innerHTML = tr.map((p, i) => `<button data-go="${esc(p.id)}" ${i === tr.length - 1 ? 'aria-current="page"' : ''}>${esc(label(p))}</button>`).join('<i>›</i>');

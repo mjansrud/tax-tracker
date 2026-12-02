@@ -62,7 +62,7 @@ const meld = () => dispatchEvent(new HashChangeEvent('hashchange'));
 /** Adressen for en rute, med spørringen (for eksempel ?ar=2024) beholdt. */
 const full = (r: string) => {
   const p = pen(r), i = p.indexOf('#'), q = new URLSearchParams(location.search);
-  if (r !== rute()) q.delete('fordelt'); // dimensjonen gjelder bare noden den ble valgt på
+  if (r !== rute()) for (const k of ['fordelt', 'fylke', 'alder', 'kjonn']) q.delete(k); // fordelingen og gruppene gjelder bare noden de ble valgt på
   const sq = q.toString();
   return rot() + (i < 0 ? p : p.slice(0, i)) + (sq ? '?' + sq : '') + (i < 0 ? '' : p.slice(i));
 };
