@@ -1,0 +1,88 @@
+{
+ "id": "eneste-tilbyder",
+ "tema": "Konkurranse",
+ "tittel": "9 leverandører vant minst 5 offentlige kontrakter som eneste tilbyder i 2024–2025, hos minst 3 ulike oppdragsgivere",
+ "tall": {
+  "verdi": 9,
+  "enhet": "leverandører",
+  "tekst": "VISMA ENTERPRISE AS vant 13 av 14 som eneste tilbyder"
+ },
+ "ingress": "Av 2714 kunngjorte kontrakter over EØS-terskelen i 2024–2025 med én vinner, fikk 789 (29 %) bare ett tilbud. De fleste leverandørene som vinner slik, gjør det én eller to ganger. 9 leverandører gjorde det minst 5 ganger, hos minst 3 ulike oppdragsgivere. Flest har VISMA ENTERPRISE AS: 13 av 14 kontrakter, hos 13 oppdragsgivere.",
+ "hvorfor_viktig": "Når samme leverandør gang på gang er eneste tilbyder hos forskjellige oppdragsgivere, er det et tegn på at markedet har få aktører, eller at kravene i konkurransene passer best for én leverandør. Det er verdt å spørre om det finnes alternativer.",
+ "metode": "Tildelingskunngjøringer i TED 2024–2025 med norsk oppdragsgiver. Vi tar bare med kunngjøringer med én vinner (organisasjonsnummer), der antall tilbud kan kobles til hver delkontrakt. En kontrakt telles som vunnet som eneste tilbyder når alle delkontraktene leverandøren vant, fikk bare ett tilbud. Listen viser leverandører med minst 5 slike kontrakter hos minst 3 ulike oppdragsgivere, rangert etter antall. Rammeavtaler med flere vinnere er utelatt, fordi TED ikke sier hvilken vinner som fikk hvilken delkontrakt.",
+ "tabell": [
+  {
+   "Leverandør": "VISMA ENTERPRISE AS",
+   "Som eneste tilbyder": "13 av 14",
+   "Ulike oppdragsgivere": 13
+  },
+  {
+   "Leverandør": "ELKJØP NORGE AS",
+   "Som eneste tilbyder": "10 av 12",
+   "Ulike oppdragsgivere": 8
+  },
+  {
+   "Leverandør": "ATEA AS",
+   "Som eneste tilbyder": "9 av 24",
+   "Ulike oppdragsgivere": 9
+  },
+  {
+   "Leverandør": "GARTNER NORGE AS",
+   "Som eneste tilbyder": "9 av 9",
+   "Ulike oppdragsgivere": 9
+  },
+  {
+   "Leverandør": "LÆRE AS",
+   "Som eneste tilbyder": "8 av 8",
+   "Ulike oppdragsgivere": 8
+  },
+  {
+   "Leverandør": "EGENES BRANNTEKNIKK AS",
+   "Som eneste tilbyder": "8 av 10",
+   "Ulike oppdragsgivere": 7
+  },
+  {
+   "Leverandør": "SOFTWAREONE AS",
+   "Som eneste tilbyder": "7 av 21",
+   "Ulike oppdragsgivere": 7
+  },
+  {
+   "Leverandør": "NORSK SCANIA AS",
+   "Som eneste tilbyder": "6 av 8",
+   "Ulike oppdragsgivere": 6
+  },
+  {
+   "Leverandør": "TINE SA",
+   "Som eneste tilbyder": "6 av 6",
+   "Ulike oppdragsgivere": 6
+  }
+ ],
+ "tabell_tittel": "Leverandører med minst 5 kontrakter som eneste tilbyder",
+ "kilder": [
+  {
+   "tittel": "TED (Tenders Electronic Daily), Search API v3: norske tildelingskunngjøringer",
+   "url": "https://docs.ted.europa.eu/api/latest/search.html",
+   "lisens": "Gjenbruk tillatt (EU-kommisjonens beslutning 2011/833/EU)"
+  }
+ ],
+ "forbehold": [
+  "Bare kontrakter over EØS-terskelverdiene kunngjøres i TED. Mindre anskaffelser er ikke med.",
+  "Antall tilbud fylles ut av oppdragsgiveren. Kunngjøringer der feltet mangler, er utelatt.",
+  "Kontrakter med flere vinnere (de fleste rammeavtaler) er ikke med, så tallene er et nedre anslag.",
+  "Navnet er dagens navn i Enhetsregisteret. I kunngjøringen kan selskapet stå med et eldre navn (for eksempel Crayon AS, som nå heter SoftwareOne AS, og BS Undervisning AS, som nå heter Lære AS).",
+  "Når flere oppdragsgivere kjøper sammen, teller vi den første norske oppdragsgiveren med organisasjonsnummer."
+ ],
+ "legitime_forklaringer": [
+  "Lisenser og videreutvikling av egne systemer kan i praksis bare kjøpes fra den som eier produktet.",
+  "Noen varer og tjenester har få leverandører i Norge.",
+  "Oppdragsgiveren kan ha kunngjort åpent og gjort alt riktig, uten at flere leverte tilbud."
+ ],
+ "vinkler_for_presse": [
+  "Les kunngjøringene (publikasjonsnumrene står i CSV-en): er det samme type kjøp hver gang?",
+  "Har oppdragsgiverne spurt markedet hvorfor ingen andre leverte tilbud?"
+ ],
+ "etterprov": "CSV-en har publikasjonsnumrene for kontraktene der leverandøren var eneste tilbyder. Søk opp et nummer på ted.europa.eu og se «Number of tenders received» og vinneren under resultatet.",
+ "skript": "analyse/konkurranse.py",
+ "csv": "data/innsikt/eneste-tilbyder.csv",
+ "grunnlag_hentet": "2026-12-01"
+}

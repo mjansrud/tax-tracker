@@ -101,6 +101,20 @@
    "skript": "analyse/konkurranse.py"
   },
   {
+   "id": "eneste-tilbyder",
+   "tema": "Konkurranse",
+   "tittel": "9 leverandører vant minst 5 offentlige kontrakter som eneste tilbyder i 2024–2025, hos minst 3 ulike oppdragsgivere",
+   "tall": {
+    "verdi": 9,
+    "enhet": "leverandører",
+    "tekst": "VISMA ENTERPRISE AS vant 13 av 14 som eneste tilbyder"
+   },
+   "ingress": "Av 2714 kunngjorte kontrakter over EØS-terskelen i 2024–2025 med én vinner, fikk 789 (29 %) bare ett tilbud. De fleste leverandørene som vinner slik, gjør det én eller to ganger. 9 leverandører gjorde det minst 5 ganger, hos minst 3 ulike oppdragsgivere. Flest har VISMA ENTERPRISE AS: 13 av 14 kontrakter, hos 13 oppdragsgivere.",
+   "fil": "data/innsikt/eneste-tilbyder.json",
+   "csv": "data/innsikt/eneste-tilbyder.csv",
+   "skript": "analyse/konkurranse.py"
+  },
+  {
    "id": "staten-vokser",
    "tema": "Statens drift",
    "tittel": "Lønnskostnadene i staten har vokst 9 % mer enn lønnsveksten siden 2021, og 58 % av økningen er i forsvarssektoren",

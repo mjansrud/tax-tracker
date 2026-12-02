@@ -74,16 +74,17 @@ const UNDER_ID: Record<string, string> = { 'margin-offentlig': 'hoy-margin', 'un
 const UNDER_CHIP: Record<string, string> = { 'margin-offentlig': 'Høy margin', 'underskudd-offentlig': 'Underskudd flere år', 'lonn-hoy': 'Høy lønn per ansatt', status: 'Konkurs eller avvikling', konkurranse: 'Lite konkurranse' };
 
 // Rekkefølgen er den samme i hovedfunnene og i listen: det tyngste først (Riksrevisjonen), det mest tekniske sist
-const REKKEFOLGE = ['revisjon', 'prosjekter', 'konsulenter', 'konkurranse', 'budsjett', 'mottakere', 'lederlonn'];
+const REKKEFOLGE = ['revisjon', 'prosjekter', 'konsulenter', 'konkurranse', 'leverandorer', 'budsjett', 'mottakere', 'lederlonn'];
 
 async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
   const { G, byId } = c;
-  const [idx, overJ, overC, ettJ, ettC, konsJ, konsC, rrJ, rrC, I] = await Promise.all([
+  const [idx, overJ, overC, ettJ, ettC, konsJ, konsC, rrJ, rrC, enJ, enC, I] = await Promise.all([
     hentJson('data/innsikt/index.json'),
     hentJson('data/innsikt/overslag-samme-retning.json'), hentTekst('data/innsikt/overslag-samme-retning.csv'),
     hentJson('data/innsikt/ett-tilbud.json'), hentTekst('data/innsikt/ett-tilbud.csv'),
     hentJson('data/innsikt/konsulenter-staten.json'), hentTekst('data/innsikt/konsulenter-staten.csv'),
     hentJson('data/innsikt/riksrevisjonen-forbehold.json'), hentTekst('data/innsikt/riksrevisjonen-forbehold.csv'),
+    hentJson('data/innsikt/eneste-tilbyder.json'), hentTekst('data/innsikt/eneste-tilbyder.csv'),
     mott.lastIndeks().catch(() => null),
   ]);
 
@@ -184,6 +185,26 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
         kilde: { tittel: 'TED, EUs database for offentlige anskaffelser', url: `https://ted.europa.eu/en/search/result?search-scope=ALL&FT=${encodeURIComponent(r.orgnr)}` },
       })).sort((a, b) => b.sort - a.sort),
       metode: ettJ.metode, forbehold: ettJ.forbehold, forklaringer: ettJ.legitime_forklaringer, kilder: ettJ.kilder ?? [], data: csvLenke(ettJ),
+    });
+  }
+
+  // 3b. Leverandører som gang på gang er eneste tilbyder, hos flere oppdragsgivere
+  {
+    const rows = csv(enC).filter((r) => r.med_i_listen === 'ja');
+    const m = /minst (\d+) offentlige kontrakter .* hos minst (\d+)/.exec(enJ.tittel ?? '');
+    const [minK, minO] = [m?.[1] ?? '5', m?.[2] ?? '3'];
+    typer.push({
+      id: 'leverandorer', chip: 'Eneste tilbyder', tittel: 'Leverandører som ofte er eneste tilbyder',
+      klart: 'Leverandører som gang på gang vinner offentlige kontrakter der ingen andre ga tilbud, hos flere ulike oppdragsgivere. Ofte gjelder det lisenser eller egne systemer som bare én kan levere, men det er verdt å spørre om det finnes alternativer.',
+      regel: `Leverandører som vant minst ${minK} kontrakter over EØS-terskelen i 2024–2025 som eneste tilbyder, hos minst ${minO} ulike oppdragsgivere.`,
+      rang: 'Antall kontrakter vunnet som eneste tilbyder',
+      rader: rows.map((r) => ({
+        navn: navnFra(r.leverandor), lenke: orgLenke(r.orgnr),
+        tekst: `Var eneste tilbyder i ${r.som_eneste_tilbyder} av de ${r.kunngjoringer_vunnet} kontraktene selskapet vant alene i 2024–2025, hos ${r.ulike_oppdragsgivere} ulike oppdragsgivere.`,
+        tall: r.som_eneste_tilbyder, under: 'kontrakter som eneste tilbyder', sort: tall(r.som_eneste_tilbyder) + tall(r.ulike_oppdragsgivere) / 100,
+        kilde: { tittel: 'TED, EUs database for offentlige anskaffelser', url: `https://ted.europa.eu/en/search/result?search-scope=ALL&FT=${encodeURIComponent(r.orgnr)}` },
+      })).sort((a, b) => b.sort - a.sort),
+      metode: enJ.metode, forbehold: enJ.forbehold, forklaringer: enJ.legitime_forklaringer, kilder: enJ.kilder ?? [], data: csvLenke(enJ),
     });
   }
 

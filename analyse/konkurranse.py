@@ -5,6 +5,7 @@ Grunnlag: data/innsikt/grunnlag/ted-tildelinger-<år>.csv (hent_ted.py) og brreg
 Funn:
   ett-tilbud          Andel delkontrakter der bare én leverandør leverte tilbud, per sektor, oppdragsgiver og marked
   uten-konkurranse    Kontrakter tildelt uten forutgående kunngjøring (direkte anskaffelse)
+  eneste-tilbyder     Leverandører som ofte vinner som eneste tilbyder, hos flere oppdragsgivere
 
 Enheten er delkontrakt (lot): en kunngjøring kan dekke flere delkontrakter med hvert sitt antall tilbud.
 Vi teller bare delkontrakter der en vinner ble valgt (status «selec-w»), og bare kunngjøringer der antall
@@ -320,8 +321,89 @@ def leverandører(kunngj):
     }, rader)
 
 
+MIN_ENESTE, MIN_KJØPERE = 5, 3
+
+
+def eneste_tilbyder(kunngj):
+    """Leverandører som ofte vinner som eneste tilbyder, hos flere ulike oppdragsgivere."""
+    brreg = {r['orgnr']: r['navn'] for r in les('brreg-leverandorer.csv') if r['navn']}
+    navn, vunnet, eneste, kjøpere, kunngj_eneste = {}, Counter(), Counter(), defaultdict(set), defaultdict(list)
+    for r in kunngj:
+        if r['type'] == 'veat' or not r['vinnere_id']:
+            continue
+        ids = [x for x in dict.fromkeys(r['vinnere_id'].split('|')) if x]
+        # Bare kunngjøringer med én vinner: da vet vi sikkert hvem som vant alle delkontraktene
+        if len(ids) != 1:
+            continue
+        t = [x for x in r['tilbud_per_delkontrakt'].split('|') if x]
+        s = [x for x in r['status_per_delkontrakt'].split('|') if x]
+        if not t or len(t) != len(s):
+            continue
+        tilbud = [int(a) for a, st in zip(t, s) if st == 'selec-w' and int(a) > 0]
+        if not tilbud:
+            continue
+        i = ids[0]
+        navn[i] = brreg.get(i) or (r['vinnere'] if len(r['vinnere'].split('|')) == 1 else i)
+        vunnet[i] += 1
+        if all(a == 1 for a in tilbud):
+            eneste[i] += 1
+            kjøpere[i].add(r['nøkkel'])
+            kunngj_eneste[i].append(r['publikasjon'])
+    alle = sorted(eneste, key=lambda i: (-eneste[i], -len(kjøpere[i]), navn[i]))
+    rader = [{'leverandor': navn[i], 'orgnr': i, 'kunngjoringer_vunnet': vunnet[i], 'som_eneste_tilbyder': eneste[i],
+              'andel_pst': round(eneste[i] / vunnet[i] * 100, 1), 'ulike_oppdragsgivere': len(kjøpere[i]),
+              'med_i_listen': 'ja' if eneste[i] >= MIN_ENESTE and len(kjøpere[i]) >= MIN_KJØPERE else 'nei',
+              'kunngjoringer': ' '.join(kunngj_eneste[i])} for i in alle]
+    liste = [r for r in rader if r['med_i_listen'] == 'ja']
+    tot_v, tot_e = sum(vunnet.values()), sum(eneste.values())
+    topp = liste[0]
+    skriv_funn({
+        'id': 'eneste-tilbyder',
+        'tema': 'Konkurranse',
+        'tittel': f"{len(liste)} leverandører vant minst {MIN_ENESTE} offentlige kontrakter som eneste tilbyder i 2024–2025, hos minst {MIN_KJØPERE} ulike oppdragsgivere",
+        'tall': {'verdi': len(liste), 'enhet': 'leverandører', 'tekst': f"{topp['leverandor']} vant {topp['som_eneste_tilbyder']} av {topp['kunngjoringer_vunnet']} som eneste tilbyder"},
+        'ingress': (f"Av {tot_v} kunngjorte kontrakter over EØS-terskelen i 2024–2025 med én vinner, fikk {tot_e} ({prosent(tot_e / tot_v)}) bare ett tilbud. "
+                    f"De fleste leverandørene som vinner slik, gjør det én eller to ganger. {len(liste)} leverandører gjorde det minst {MIN_ENESTE} ganger, "
+                    f"hos minst {MIN_KJØPERE} ulike oppdragsgivere. Flest har {topp['leverandor']}: {topp['som_eneste_tilbyder']} av {topp['kunngjoringer_vunnet']} "
+                    f"kontrakter, hos {topp['ulike_oppdragsgivere']} oppdragsgivere."),
+        'hvorfor_viktig': ("Når samme leverandør gang på gang er eneste tilbyder hos forskjellige oppdragsgivere, er det et tegn på at "
+                           "markedet har få aktører, eller at kravene i konkurransene passer best for én leverandør. Det er verdt å spørre "
+                           "om det finnes alternativer."),
+        'metode': ("Tildelingskunngjøringer i TED 2024–2025 med norsk oppdragsgiver. Vi tar bare med kunngjøringer med én vinner "
+                   "(organisasjonsnummer), der antall tilbud kan kobles til hver delkontrakt. En kontrakt telles som vunnet som eneste "
+                   f"tilbyder når alle delkontraktene leverandøren vant, fikk bare ett tilbud. Listen viser leverandører med minst {MIN_ENESTE} "
+                   f"slike kontrakter hos minst {MIN_KJØPERE} ulike oppdragsgivere, rangert etter antall. Rammeavtaler med flere vinnere er utelatt, "
+                   "fordi TED ikke sier hvilken vinner som fikk hvilken delkontrakt."),
+        'tabell': [{'Leverandør': r['leverandor'], 'Som eneste tilbyder': f"{r['som_eneste_tilbyder']} av {r['kunngjoringer_vunnet']}",
+                    'Ulike oppdragsgivere': r['ulike_oppdragsgivere']} for r in liste],
+        'tabell_tittel': f'Leverandører med minst {MIN_ENESTE} kontrakter som eneste tilbyder',
+        'kilder': [TED],
+        'forbehold': [
+            "Bare kontrakter over EØS-terskelverdiene kunngjøres i TED. Mindre anskaffelser er ikke med.",
+            "Antall tilbud fylles ut av oppdragsgiveren. Kunngjøringer der feltet mangler, er utelatt.",
+            "Kontrakter med flere vinnere (de fleste rammeavtaler) er ikke med, så tallene er et nedre anslag.",
+            "Navnet er dagens navn i Enhetsregisteret. I kunngjøringen kan selskapet stå med et eldre navn "
+            "(for eksempel Crayon AS, som nå heter SoftwareOne AS, og BS Undervisning AS, som nå heter Lære AS).",
+            "Når flere oppdragsgivere kjøper sammen, teller vi den første norske oppdragsgiveren med organisasjonsnummer.",
+        ],
+        'legitime_forklaringer': [
+            "Lisenser og videreutvikling av egne systemer kan i praksis bare kjøpes fra den som eier produktet.",
+            "Noen varer og tjenester har få leverandører i Norge.",
+            "Oppdragsgiveren kan ha kunngjort åpent og gjort alt riktig, uten at flere leverte tilbud.",
+        ],
+        'vinkler_for_presse': [
+            "Les kunngjøringene (publikasjonsnumrene står i CSV-en): er det samme type kjøp hver gang?",
+            "Har oppdragsgiverne spurt markedet hvorfor ingen andre leverte tilbud?",
+        ],
+        'etterprov': ("CSV-en har publikasjonsnumrene for kontraktene der leverandøren var eneste tilbyder. Søk opp et nummer på "
+                      "ted.europa.eu og se «Number of tenders received» og vinneren under resultatet."),
+        'skript': SKRIPT,
+    }, rader)
+
+
 if __name__ == '__main__':
     lots, kunngj = last()
     ett_tilbud(lots, kunngj)
     uten_konkurranse(kunngj)
     leverandører(kunngj)
+    eneste_tilbyder(kunngj)
