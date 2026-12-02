@@ -265,7 +265,9 @@ if (kostra && existsSync(join(ROOT, 'data/seed/kostra-historikk.json'))) {
     if (sum !== null && sist >= 0 && v[sist] !== sum) feil.push(`KOSTRA-historikk ${kode}: ${v[sist]} i ${kostra.aar}, men ${sum} i kostra.json`);
     kommuner[kode] = v.slice(0, sist + 1);
   }
-  kostra.historikk = { aar: h.aar.slice(0, sist + 1), landet: h.landet.slice(0, sist + 1), kommuner, grenseendring: h.grenseendring ?? {}, kilde: h.kilde };
+  const frie = h.frie ? { kilde: h.frie.kilde, landet: h.frie.landet.slice(0, sist + 1),
+    kommuner: Object.fromEntries(Object.keys(kommuner).filter((k) => h.frie.kommuner[k]).map((k) => [k, h.frie.kommuner[k].slice(0, sist + 1)])) } : undefined;
+  kostra.historikk = { aar: h.aar.slice(0, sist + 1), landet: h.landet.slice(0, sist + 1), kommuner, grenseendring: h.grenseendring ?? {}, kilde: h.kilde, frie };
 }
 if (kostra) kilder.kostra = { tittel: kostra.kilde.tittel, url: kostra.kilde.url, type: 'offentlig_primær', hentet: String(kostra.oppdatert ?? '').slice(0, 10),
   tabell: `SSB 12362 (netto driftsutgifter, art AGD2), 13553 (rammetilskudd A800 og skatt AG12), 13549 (fylkeskommuner) og 07459 (folketall), år ${kostra.aar}`, beregning: 'Typisk kommune er medianen av alle kommunene. VAR, næring og fellesutgifter er utelatt.' };
