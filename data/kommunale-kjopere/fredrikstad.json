@@ -8,24 +8,11 @@
   "kommunenummer": "3107"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-01",
+ "sist_innhentet": "2026-12-02",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
  "sum_kjent_kontraktsverdi_nok": 858866332.0,
  "antall_kunngjoringer": 30,
  "leverandorer": [
-  {
-   "orgnr": "912015238",
-   "navn": "ASKO ØST AS",
-   "land": "NOR",
-   "sum_alene_nok": 218000000.0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.3606
-  },
   {
    "orgnr": "945288507",
    "navn": "TAXISENTRALEN AS",
@@ -37,7 +24,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.139
+   "andel_av_sum_alene": 0.2853
   },
   {
    "orgnr": "832516902",
@@ -50,7 +37,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1212
+   "andel_av_sum_alene": 0.2487
   },
   {
    "orgnr": "923861335",
@@ -63,20 +50,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0629
-  },
-  {
-   "orgnr": "983044778",
-   "navn": "APOTEK 1 GRUPPEN AS",
-   "land": "NOR",
-   "sum_alene_nok": 33800000.0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0559
+   "andel_av_sum_alene": 0.129
   },
   {
    "orgnr": "983352979",
@@ -89,20 +63,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0397
-  },
-  {
-   "orgnr": "885719392",
-   "navn": "ADVOKATFIRMAET FØYEN AS",
-   "land": "NOR",
-   "sum_alene_nok": 18000000.0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0298
+   "andel_av_sum_alene": 0.0815
   },
   {
    "orgnr": "953424894",
@@ -115,7 +76,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0268
+   "andel_av_sum_alene": 0.055
   },
   {
    "orgnr": "980656616",
@@ -128,33 +89,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0265
-  },
-  {
-   "orgnr": "927901196",
-   "navn": "ØSTFOLD ENØK OG VENTILASJON AS",
-   "land": "NOR",
-   "sum_alene_nok": 14000000.0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0232
-  },
-  {
-   "orgnr": "965308032",
-   "navn": "BODAHL-JOHANSEN AS",
-   "land": "NOR",
-   "sum_alene_nok": 12000000.0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 1,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0199
+   "andel_av_sum_alene": 0.0543
   },
   {
    "orgnr": "979605757",
@@ -167,7 +102,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0199
+   "andel_av_sum_alene": 0.0408
   },
   {
    "orgnr": "928380173",
@@ -180,20 +115,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0132
-  },
-  {
-   "orgnr": "950411120",
-   "navn": "HH ENGROS AS",
-   "land": "NOR",
-   "sum_alene_nok": 6600000.0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0109
+   "andel_av_sum_alene": 0.0272
   },
   {
    "orgnr": "879263662",
@@ -206,7 +128,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0096
+   "andel_av_sum_alene": 0.0197
   },
   {
    "orgnr": "965165991",
@@ -219,7 +141,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0083
+   "andel_av_sum_alene": 0.017
   },
   {
    "orgnr": "966553685",
@@ -232,7 +154,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0066
+   "andel_av_sum_alene": 0.0136
   },
   {
    "orgnr": "924518537",
@@ -245,33 +167,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.006
-  },
-  {
-   "orgnr": "976962699",
-   "navn": "SAFEROAD SERVICES AS",
-   "land": "NOR",
-   "sum_alene_nok": 2800000.0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0046
-  },
-  {
-   "orgnr": "972055387",
-   "navn": "SAFEROAD TRAFFIC AS AVD OSLO",
-   "land": "NOR",
-   "sum_alene_nok": 2800000.0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "BEDR",
-   "andel_av_sum_alene": 0.0046
+   "andel_av_sum_alene": 0.0123
   },
   {
    "orgnr": "991124810",
@@ -284,7 +180,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0041
+   "andel_av_sum_alene": 0.0085
   },
   {
    "orgnr": "994479865",
@@ -297,20 +193,33 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0035
+   "andel_av_sum_alene": 0.0071
   },
   {
-   "orgnr": "913547063",
-   "navn": "KRAFTEX AS",
+   "orgnr": "976962699",
+   "navn": "SAFEROAD SERVICES AS",
    "land": "NOR",
-   "sum_alene_nok": 2000000.0,
+   "sum_alene_nok": 0,
    "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
+   "antall_delte": 1,
+   "sum_delt_nok": 2800000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0033
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "972055387",
+   "navn": "SAFEROAD TRAFFIC AS AVD OSLO",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 2800000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "BEDR",
+   "andel_av_sum_alene": 0.0
   },
   {
    "orgnr": "888989552",
@@ -334,6 +243,32 @@
    "antall_delte": 1,
    "sum_delt_nok": 3800000.0,
    "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "885719392",
+   "navn": "ADVOKATFIRMAET FØYEN AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 18000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "950411120",
+   "navn": "HH ENGROS AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 6600000.0,
+   "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
    "andel_av_sum_alene": 0.0
@@ -365,6 +300,19 @@
    "andel_av_sum_alene": 0.0
   },
   {
+   "orgnr": "965308032",
+   "navn": "BODAHL-JOHANSEN AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 12000000.0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
    "orgnr": "986226443",
    "navn": "VISIT FREDRIKSTAD OG HVALER AS",
    "land": "NOR",
@@ -387,6 +335,19 @@
    "sum_delt_nok": 12400000.0,
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "983044778",
+   "navn": "APOTEK 1 GRUPPEN AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 33800000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
    "andel_av_sum_alene": 0.0
   },
   {
@@ -424,6 +385,19 @@
    "antall_delte": 1,
    "sum_delt_nok": 120000000.0,
    "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "927901196",
+   "navn": "ØSTFOLD ENØK OG VENTILASJON AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 14000000.0,
+   "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
    "andel_av_sum_alene": 0.0
@@ -494,6 +468,32 @@
    "andel_av_sum_alene": 0.0
   },
   {
+   "orgnr": "912015238",
+   "navn": "ASKO ØST AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 218000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "913547063",
+   "navn": "KRAFTEX AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 2000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
    "orgnr": "922633959",
    "navn": "STORM ELEKTRO AS",
    "land": "NOR",
@@ -529,6 +529,7 @@
    "belop_nok": 2500000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -538,9 +539,10 @@
    "navn": "Framework agreement for the delivery of road markings for Fredrikstad and Hvaler municipalities.",
    "dato": "2024-02-28",
    "leverandor": "976962699",
-   "belop_nok": 2800000.0,
-   "delt_verdi_nok": null,
+   "belop_nok": null,
+   "delt_verdi_nok": 2800000.0,
    "antall_vinnere": 1,
+   "antall_kjopere": 2,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -550,9 +552,10 @@
    "navn": "Framework agreement for the delivery of traffic signs and other traffic regulating products to the municipalities of Fredrikstad and Hvaler.",
    "dato": "2024-02-28",
    "leverandor": "972055387",
-   "belop_nok": 2800000.0,
-   "delt_verdi_nok": null,
+   "belop_nok": null,
+   "delt_verdi_nok": 2800000.0,
    "antall_vinnere": 1,
+   "antall_kjopere": 2,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -565,6 +568,7 @@
    "belop_nok": 24000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -577,6 +581,7 @@
    "belop_nok": 73245018.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 5,
    "prosedyre": "open",
    "type": "can-standard"
@@ -589,6 +594,7 @@
    "belop_nok": 5000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -601,6 +607,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 3800000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 2,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -613,6 +620,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 3800000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 2,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -622,9 +630,10 @@
    "navn": "Legal Services",
    "dato": "2024-10-08",
    "leverandor": "885719392",
-   "belop_nok": 18000000.0,
-   "delt_verdi_nok": null,
+   "belop_nok": null,
+   "delt_verdi_nok": 18000000.0,
    "antall_vinnere": 1,
+   "antall_kjopere": 3,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -637,6 +646,7 @@
    "belop_nok": 2100000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -649,6 +659,7 @@
    "belop_nok": 8000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -661,6 +672,7 @@
    "belop_nok": 16000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -673,6 +685,7 @@
    "belop_nok": 84000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -682,9 +695,10 @@
    "navn": "Kitchen equipment, crockery, glass and cutlery",
    "dato": "2025-01-10",
    "leverandor": "950411120",
-   "belop_nok": 6600000.0,
-   "delt_verdi_nok": null,
+   "belop_nok": null,
+   "delt_verdi_nok": 6600000.0,
    "antall_vinnere": 1,
+   "antall_kjopere": 2,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -697,6 +711,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 48000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -709,6 +724,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 48000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -718,9 +734,10 @@
    "navn": "Framework agreement for tyres, tyre related products and services.",
    "dato": "2025-02-18",
    "leverandor": "965308032",
-   "belop_nok": 12000000.0,
-   "delt_verdi_nok": null,
+   "belop_nok": null,
+   "delt_verdi_nok": 12000000.0,
    "antall_vinnere": 1,
+   "antall_kjopere": 2,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -733,6 +750,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 12400000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -745,6 +763,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 12400000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -754,9 +773,10 @@
    "navn": "Medicines and specific pharmacy products, multi-dose and pharmaceutical services",
    "dato": "2025-04-01",
    "leverandor": "983044778",
-   "belop_nok": 33800000.0,
-   "delt_verdi_nok": null,
+   "belop_nok": null,
+   "delt_verdi_nok": 33800000.0,
    "antall_vinnere": 1,
+   "antall_kjopere": 2,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -769,6 +789,7 @@
    "belop_nok": 16200000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -781,6 +802,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 120000000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -793,6 +815,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 120000000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -805,6 +828,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 120000000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -814,9 +838,10 @@
    "navn": "Service, maintenance and delivery of ventilasjonsfilter_2 publication",
    "dato": "2025-06-17",
    "leverandor": "927901196",
-   "belop_nok": 14000000.0,
-   "delt_verdi_nok": null,
+   "belop_nok": null,
+   "delt_verdi_nok": 14000000.0,
    "antall_vinnere": 1,
+   "antall_kjopere": 2,
    "antall_tilbud": 7,
    "prosedyre": "open",
    "type": "can-standard"
@@ -829,6 +854,7 @@
    "belop_nok": 4000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -841,6 +867,7 @@
    "belop_nok": 12000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -853,6 +880,7 @@
    "belop_nok": 5812130.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -865,6 +893,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 1200000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 11,
    "prosedyre": "open",
    "type": "can-standard"
@@ -877,6 +906,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 1200000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 11,
    "prosedyre": "open",
    "type": "can-standard"
@@ -889,6 +919,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 1200000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 11,
    "prosedyre": "open",
    "type": "can-standard"
@@ -901,6 +932,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 54000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 2,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -913,6 +945,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 54000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 2,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -922,9 +955,10 @@
    "navn": "Groceries",
    "dato": "2026-04-13",
    "leverandor": "912015238",
-   "belop_nok": 218000000.0,
-   "delt_verdi_nok": null,
+   "belop_nok": null,
+   "delt_verdi_nok": 218000000.0,
    "antall_vinnere": 1,
+   "antall_kjopere": 2,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -934,9 +968,10 @@
    "navn": "Signage and foliation new 2025",
    "dato": "2026-05-22",
    "leverandor": "913547063",
-   "belop_nok": 2000000.0,
-   "delt_verdi_nok": null,
+   "belop_nok": null,
+   "delt_verdi_nok": 2000000.0,
    "antall_vinnere": 1,
+   "antall_kjopere": 2,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -949,6 +984,7 @@
    "belop_nok": 3609184.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -961,6 +997,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 15000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -973,6 +1010,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 15000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -985,6 +1023,7 @@
    "belop_nok": 38000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1003,7 +1042,7 @@
   },
   {
    "type": "konsentrasjon",
-   "tekst": "ASKO ØST AS har 36% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "tekst": "TAXISENTRALEN AS har 29% av kontraktsverdien som ikke er delt mellom flere leverandører.",
    "kilder": [
     "ted-sok"
    ],
@@ -1436,13 +1475,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Fredrikstad kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-02"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-02"
   }
  }
 }

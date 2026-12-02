@@ -8,7 +8,7 @@
   "fylkesnummer": "5600"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-01",
+ "sist_innhentet": "2026-12-02",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
  "sum_kjent_kontraktsverdi_nok": 1129400000.0,
  "antall_kunngjoringer": 3,
@@ -24,20 +24,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.9955
-  },
-  {
-   "orgnr": "985041954",
-   "navn": "HALOGEN AS",
-   "land": "NOR",
-   "sum_alene_nok": 4400000.0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0045
+   "andel_av_sum_alene": 1.0
   },
   {
    "orgnr": "967032271",
@@ -90,6 +77,19 @@
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
    "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "985041954",
+   "navn": "HALOGEN AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 4400000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
   }
  ],
  "kontrakter": [
@@ -101,6 +101,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 150000000.0,
    "antall_vinnere": 4,
+   "antall_kjopere": 1,
    "antall_tilbud": 12,
    "prosedyre": "open",
    "type": "can-standard"
@@ -113,6 +114,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 150000000.0,
    "antall_vinnere": 4,
+   "antall_kjopere": 1,
    "antall_tilbud": 12,
    "prosedyre": "open",
    "type": "can-standard"
@@ -125,6 +127,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 150000000.0,
    "antall_vinnere": 4,
+   "antall_kjopere": 1,
    "antall_tilbud": 12,
    "prosedyre": "open",
    "type": "can-standard"
@@ -137,6 +140,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 150000000.0,
    "antall_vinnere": 4,
+   "antall_kjopere": 1,
    "antall_tilbud": 12,
    "prosedyre": "open",
    "type": "can-standard"
@@ -146,9 +150,10 @@
    "navn": "P 04-24 Contract award - Digi2030 Finnmark",
    "dato": "2025-01-06",
    "leverandor": "985041954",
-   "belop_nok": 4400000.0,
-   "delt_verdi_nok": null,
+   "belop_nok": null,
+   "delt_verdi_nok": 4400000.0,
    "antall_vinnere": 1,
+   "antall_kjopere": 2,
    "antall_tilbud": 4,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -161,6 +166,7 @@
    "belop_nok": 975000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -260,13 +266,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Finnmark fylkeskommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-02"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-02"
   }
  }
 }

@@ -1,0 +1,536 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "vinje",
+ "navn": "Vinje kommune",
+ "orgnr": "964964610",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "4036"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 3444436760.0,
+ "antall_kunngjoringer": 9,
+ "leverandorer": [
+  {
+   "orgnr": "995141450",
+   "navn": "ALLSTAD EIENDOMSUTVIKLING AS",
+   "land": "NOR",
+   "sum_alene_nok": 140000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 1,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.9898
+  },
+  {
+   "orgnr": "924599138",
+   "navn": "DYNAMON AS",
+   "land": "NOR",
+   "sum_alene_nok": 372760.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0026
+  },
+  {
+   "orgnr": "981038223",
+   "navn": "AUTOPLAN AS",
+   "land": "NOR",
+   "sum_alene_nok": 370000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0026
+  },
+  {
+   "orgnr": "910209205",
+   "navn": "ASPLAN VIAK AS",
+   "land": "NOR",
+   "sum_alene_nok": 260000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0018
+  },
+  {
+   "orgnr": "926015672",
+   "navn": "PROSJEKTIL SØR AS",
+   "land": "NOR",
+   "sum_alene_nok": 237000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0017
+  },
+  {
+   "orgnr": "968469029",
+   "navn": "RÅDGIVENDE INGENIØRER LØYNING AS",
+   "land": "NOR",
+   "sum_alene_nok": 197000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0014
+  },
+  {
+   "orgnr": "953424894",
+   "navn": "ONEMED AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 2,
+   "antall_delte": 2,
+   "sum_delt_nok": 2290000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "876597152",
+   "navn": "ETAC AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 40000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "970993487",
+   "navn": "DHCARE NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 40000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "919571039",
+   "navn": "VARODD VELFERDSTEKNOLOGI AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 40000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": null,
+   "navn": "Etac AS",
+   "land": "DNK",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 3,
+   "antall_delte": 3,
+   "sum_delt_nok": 120000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "983044778",
+   "navn": "APOTEK 1 GRUPPEN AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 1013000000.0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "319951-2024",
+   "navn": "Medical consumables as well as a stand-by warehouse.",
+   "dato": "2024-05-26",
+   "leverandor": "953424894",
+   "belop_nok": null,
+   "delt_verdi_nok": 2250000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 24,
+   "antall_tilbud": 3,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "435909-2024",
+   "navn": "Medical equipment - institution beds, mattresses, tables, person lifts, moving aids and hygiene aids.",
+   "dato": "2024-07-19",
+   "leverandor": "876597152",
+   "belop_nok": null,
+   "delt_verdi_nok": 40000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 21,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "435909-2024",
+   "navn": "Medical equipment - institution beds, mattresses, tables, person lifts, moving aids and hygiene aids.",
+   "dato": "2024-07-19",
+   "leverandor": "970993487",
+   "belop_nok": null,
+   "delt_verdi_nok": 40000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 21,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "435909-2024",
+   "navn": "Medical equipment - institution beds, mattresses, tables, person lifts, moving aids and hygiene aids.",
+   "dato": "2024-07-19",
+   "leverandor": "919571039",
+   "belop_nok": null,
+   "delt_verdi_nok": 40000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 21,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "435909-2024",
+   "navn": "Medical equipment - institution beds, mattresses, tables, person lifts, moving aids and hygiene aids.",
+   "dato": "2024-07-19",
+   "leverandor": "ETAC AS",
+   "belop_nok": null,
+   "delt_verdi_nok": 40000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 21,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "435909-2024",
+   "navn": "Medical equipment - institution beds, mattresses, tables, person lifts, moving aids and hygiene aids.",
+   "dato": "2024-07-19",
+   "leverandor": "953424894",
+   "belop_nok": null,
+   "delt_verdi_nok": 40000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 21,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "435909-2024",
+   "navn": "Medical equipment - institution beds, mattresses, tables, person lifts, moving aids and hygiene aids.",
+   "dato": "2024-07-19",
+   "leverandor": "ETAC AS",
+   "belop_nok": null,
+   "delt_verdi_nok": 40000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 21,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "435909-2024",
+   "navn": "Medical equipment - institution beds, mattresses, tables, person lifts, moving aids and hygiene aids.",
+   "dato": "2024-07-19",
+   "leverandor": "ETAC AS",
+   "belop_nok": null,
+   "delt_verdi_nok": 40000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 21,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "124447-2025",
+   "navn": "24/1863 - Framework agreement for pharmaceuticals, multi-dose and pharmaceutical services",
+   "dato": "2025-02-25",
+   "leverandor": "983044778",
+   "belop_nok": null,
+   "delt_verdi_nok": 1013000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 32,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "386413-2026",
+   "navn": "Procurement and implementation of rota generator",
+   "dato": "2026-05-22",
+   "leverandor": "924599138",
+   "belop_nok": 372760.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "539226-2026",
+   "navn": "Sketch project - Foot and cycle path from Harkjellstaul to Raulandsgrend",
+   "dato": "2026-04-30",
+   "leverandor": "926015672",
+   "belop_nok": 237000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "restricted",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "623166-2026",
+   "navn": "Vinje kommune - Leasing vehicles for surveying",
+   "dato": "2026-02-20",
+   "leverandor": "981038223",
+   "belop_nok": 370000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "restricted",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "697909-2026",
+   "navn": "Preliminary project - New waterworks in Arabygdi",
+   "dato": "2026-10-08",
+   "leverandor": "910209205",
+   "belop_nok": 260000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "restricted",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "785523-2026",
+   "navn": "Intention notice for a contract with Allstad on the development and hire of sheltered accommodations.",
+   "dato": "2026-11-05",
+   "leverandor": "995141450",
+   "belop_nok": 140000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": null,
+   "prosedyre": "neg-wo-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "793415-2026",
+   "navn": "Preliminary project - Facilitation for naudstraum",
+   "dato": "2026-11-12",
+   "leverandor": "968469029",
+   "belop_nok": 197000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "restricted",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "1 av 14 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.071,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "direkte_anskaffelse",
+   "tekst": "1 tildelinger uten forutgående konkurranse, til sammen 140 mill. kr der verdien er oppgitt.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "konsentrasjon",
+   "tekst": "ALLSTAD EIENDOMSUTVIKLING AS har 99% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "953424894": {
+   "navn": "ONEMED AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1989-09-21",
+   "kommune": "LILLESTRØM",
+   "naering": "Engroshandel med apotekvarer og medisinske varer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "876597152": {
+   "navn": "ETAC AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1996-07-10",
+   "kommune": "MOSS",
+   "naering": "Engroshandel med apotekvarer og medisinske varer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "970993487": {
+   "navn": "DHCARE NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1994-06-09",
+   "kommune": "OSLO",
+   "naering": "Agenturhandel med spesialisert vareutvalg ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "919571039": {
+   "navn": "VARODD VELFERDSTEKNOLOGI AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2017-08-25",
+   "kommune": "KRISTIANSAND",
+   "naering": "Engroshandel med apotekvarer og medisinske varer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "983044778": {
+   "navn": "APOTEK 1 GRUPPEN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2001-02-01",
+   "kommune": "LØRENSKOG",
+   "naering": "Detaljhandel med apotekvarer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "924599138": {
+   "navn": "DYNAMON AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2020-02-05",
+   "kommune": "BERGEN",
+   "naering": "Dataprogrammeringstjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "926015672": {
+   "navn": "PROSJEKTIL SØR AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2020-10-26",
+   "kommune": "SKIEN",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "981038223": {
+   "navn": "AUTOPLAN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1999-08-30",
+   "kommune": "LØTEN",
+   "naering": "Utleie og leasing av biler og andre lette motorvogner",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "910209205": {
+   "navn": "ASPLAN VIAK AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1964-01-02",
+   "kommune": "BÆRUM",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "995141450": {
+   "navn": "ALLSTAD EIENDOMSUTVIKLING AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2009-11-06",
+   "kommune": "OSLO",
+   "naering": "Utvikling og salg av byggeprosjekter",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "968469029": {
+   "navn": "RÅDGIVENDE INGENIØRER LØYNING AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1993-12-16",
+   "kommune": "KRISTIANSAND",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Vinje kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

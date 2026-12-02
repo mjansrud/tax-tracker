@@ -1,0 +1,340 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "gjerstad",
+ "navn": "Gjerstad kommune",
+ "orgnr": "964964998",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "4211"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 43600000.0,
+ "antall_kunngjoringer": 7,
+ "leverandorer": [
+  {
+   "orgnr": "992299649",
+   "navn": "MULTIFLIS AS",
+   "land": "NOR",
+   "sum_alene_nok": 16000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.6809
+  },
+  {
+   "orgnr": null,
+   "navn": "ELEKTRO SKAGERRAK AS",
+   "land": "NOR",
+   "sum_alene_nok": 7500000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.3191
+  },
+  {
+   "orgnr": "985279721",
+   "navn": "PROTECTOR FORSIKRING ASA",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "ASA",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "995568217",
+   "navn": "GJENSIDIGE FORSIKRING ASA",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "ASA",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "947579754",
+   "navn": "HEIDENREICH AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 4500000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "910209205",
+   "navn": "ASPLAN VIAK AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 3600000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "930053457",
+   "navn": "JOAKIM TVEIT",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 12000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "ENK",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "917073783",
+   "navn": "ROLF OLA KALS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 12000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "ENK",
+   "andel_av_sum_alene": 0.0
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "763870-2025",
+   "navn": "Contract award. Group life, framework agreement case no. 25/9398",
+   "dato": "2025-11-14",
+   "leverandor": "985279721",
+   "belop_nok": null,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 30,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "777232-2025",
+   "navn": "Contract notice. Occupational injury and accident insurance, framework agreement case 2025/11831",
+   "dato": "2025-11-17",
+   "leverandor": "995568217",
+   "belop_nok": null,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 30,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "798284-2025",
+   "navn": "Framework agreement for the purchase of water and sewage materials.",
+   "dato": "2025-11-18",
+   "leverandor": "947579754",
+   "belop_nok": null,
+   "delt_verdi_nok": 4500000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 2,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "807975-2025",
+   "navn": "Procurement of framework agreement for joinery, concrete and masonry work",
+   "dato": "2025-11-11",
+   "leverandor": "992299649",
+   "belop_nok": 16000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "812423-2025",
+   "navn": "Framework agreement electrician services",
+   "dato": "2025-11-24",
+   "leverandor": "ELEKTRO SKAGERRAK AS",
+   "belop_nok": 7500000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "392016-2026",
+   "navn": "Framework agreement for engineering design services HVAC",
+   "dato": "2026-06-04",
+   "leverandor": "910209205",
+   "belop_nok": null,
+   "delt_verdi_nok": 3600000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 2,
+   "antall_tilbud": 12,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "432614-2026",
+   "navn": "Framework agreement for winter maintenance",
+   "dato": "2026-06-02",
+   "leverandor": "930053457",
+   "belop_nok": null,
+   "delt_verdi_nok": 12000000.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "432614-2026",
+   "navn": "Framework agreement for winter maintenance",
+   "dato": "2026-06-02",
+   "leverandor": "917073783",
+   "belop_nok": null,
+   "delt_verdi_nok": 12000000.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "0 av 8 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.0,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "konsentrasjon",
+   "tekst": "MULTIFLIS AS har 68% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "985279721": {
+   "navn": "PROTECTOR FORSIKRING ASA",
+   "type": "ASA",
+   "overordnet": null,
+   "stiftet": "2003-01-09",
+   "kommune": "OSLO",
+   "naering": "Skadeforsikring",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "995568217": {
+   "navn": "GJENSIDIGE FORSIKRING ASA",
+   "type": "ASA",
+   "overordnet": null,
+   "stiftet": "2010-04-23",
+   "kommune": "OSLO",
+   "naering": "Skadeforsikring",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "947579754": {
+   "navn": "HEIDENREICH AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1988-06-10",
+   "kommune": "LILLESTRØM",
+   "naering": "Engroshandel med jernvarer, rørleggerartikler og oppvarmingsutstyr",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "992299649": {
+   "navn": "MULTIFLIS AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2008-02-06",
+   "kommune": "ARENDAL",
+   "naering": "Gulvlegging og tapetsering",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "910209205": {
+   "navn": "ASPLAN VIAK AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1964-01-02",
+   "kommune": "BÆRUM",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "930053457": {
+   "navn": "JOAKIM TVEIT",
+   "type": "ENK",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": "GJERSTAD",
+   "naering": "Kombinerte tjenester tilknyttet eiendomsdrift",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "917073783": {
+   "navn": "ROLF OLA KALS",
+   "type": "ENK",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": "GJERSTAD",
+   "naering": "Tjenester tilknyttet planteproduksjon",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Gjerstad kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

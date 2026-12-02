@@ -1,0 +1,204 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "nord-fron",
+ "navn": "Nord-Fron kommune",
+ "orgnr": "839893132",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "3436"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 27432000.0,
+ "antall_kunngjoringer": 4,
+ "leverandorer": [
+  {
+   "orgnr": "991737308",
+   "navn": "ECURA BO OG HABILITERING AS",
+   "land": "NOR",
+   "sum_alene_nok": 15330000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.9055
+  },
+  {
+   "orgnr": "910209205",
+   "navn": "ASPLAN VIAK AS",
+   "land": "NOR",
+   "sum_alene_nok": 1600000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0945
+  },
+  {
+   "orgnr": "983625185",
+   "navn": "ELEKTROMEDISINSK SERVICE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 5702000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "BEDR",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "916950381",
+   "navn": "LYRECO NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 4800000.0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "518425-2024",
+   "navn": "Contract award - Inspection and service of medical equipment",
+   "dato": "2024-08-29",
+   "leverandor": "983625185",
+   "belop_nok": null,
+   "delt_verdi_nok": 5702000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 6,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "133982-2025",
+   "navn": "Contract award - Consumables and supplies for offices, archiving and school RK, SFK & NFK",
+   "dato": "2025-02-28",
+   "leverandor": "916950381",
+   "belop_nok": null,
+   "delt_verdi_nok": 4800000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 3,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "186348-2026",
+   "navn": "25/6102 - New Sundheim - Draft Project",
+   "dato": "2026-03-06",
+   "leverandor": "910209205",
+   "belop_nok": 1600000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 14,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "662827-2026",
+   "navn": "Contract award - Procurement of health services for individual users",
+   "dato": "2026-09-21",
+   "leverandor": "991737308",
+   "belop_nok": 15330000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 6,
+   "prosedyre": "open",
+   "type": "can-social"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "1 av 4 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.25,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "konsentrasjon",
+   "tekst": "ECURA BO OG HABILITERING AS har 91% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "983625185": {
+   "navn": "ELEKTROMEDISINSK SERVICE AS",
+   "type": "BEDR",
+   "overordnet": "983542840",
+   "stiftet": null,
+   "kommune": null,
+   "naering": "Produksjon av medisinske og tanntekniske instrumenter og utstyr",
+   "konkurs": null,
+   "under_avvikling": null,
+   "kilde": "brreg"
+  },
+  "916950381": {
+   "navn": "LYRECO NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1971-08-20",
+   "kommune": "LØRENSKOG",
+   "naering": "Engroshandel med andre husholdningsvarer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "910209205": {
+   "navn": "ASPLAN VIAK AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1964-01-02",
+   "kommune": "BÆRUM",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "991737308": {
+   "navn": "ECURA BO OG HABILITERING AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2007-09-16",
+   "kommune": "GJØVIK",
+   "naering": "Omsorgstjenester i botilbud for personer med utviklingshemming eller med tilsvarende funksjonsnedsettelse",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Nord-Fron kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

@@ -8,7 +8,7 @@
   "kapittel": 605
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-01",
+ "sist_innhentet": "2026-12-02",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
  "sum_kjent_kontraktsverdi_nok": 15372962500.0,
  "antall_kunngjoringer": 85,
@@ -2339,6 +2339,7 @@
    "belop_nok": 6400000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2351,6 +2352,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 346140000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2363,6 +2365,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 346140000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2375,6 +2378,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 346140000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2387,6 +2391,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 346140000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2399,6 +2404,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 346140000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2411,6 +2417,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 346140000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2423,6 +2430,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 346140000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2435,6 +2443,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 346140000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2447,6 +2456,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 346140000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2459,6 +2469,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 346140000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2471,6 +2482,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 346140000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2483,6 +2495,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 346140000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2495,6 +2508,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 346140000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2507,6 +2521,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 346140000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2519,6 +2534,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 346140000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2531,6 +2547,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 346140000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2543,6 +2560,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 346140000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2555,6 +2573,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 346140000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2567,6 +2586,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 27248000.0,
    "antall_vinnere": 20,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2579,6 +2599,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 27248000.0,
    "antall_vinnere": 20,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2591,6 +2612,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 27248000.0,
    "antall_vinnere": 20,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2603,6 +2625,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 27248000.0,
    "antall_vinnere": 20,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2615,6 +2638,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 27248000.0,
    "antall_vinnere": 20,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2627,6 +2651,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 27248000.0,
    "antall_vinnere": 20,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2639,6 +2664,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 27248000.0,
    "antall_vinnere": 20,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2651,6 +2677,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 27248000.0,
    "antall_vinnere": 20,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2663,6 +2690,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 27248000.0,
    "antall_vinnere": 20,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2675,6 +2703,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 27248000.0,
    "antall_vinnere": 20,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2687,6 +2716,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 27248000.0,
    "antall_vinnere": 20,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2699,6 +2729,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 27248000.0,
    "antall_vinnere": 20,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2711,6 +2742,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 27248000.0,
    "antall_vinnere": 20,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2723,6 +2755,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 27248000.0,
    "antall_vinnere": 20,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2735,6 +2768,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 27248000.0,
    "antall_vinnere": 20,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2747,6 +2781,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 27248000.0,
    "antall_vinnere": 20,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2759,6 +2794,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 27248000.0,
    "antall_vinnere": 20,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2771,6 +2807,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 27248000.0,
    "antall_vinnere": 20,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2783,6 +2820,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 27248000.0,
    "antall_vinnere": 20,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2795,6 +2833,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 27248000.0,
    "antall_vinnere": 20,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2807,6 +2846,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 513480000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2819,6 +2859,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 513480000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2831,6 +2872,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 513480000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2843,6 +2885,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 513480000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2855,6 +2898,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 513480000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2867,6 +2911,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 513480000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2879,6 +2924,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 513480000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2891,6 +2937,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 513480000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2903,6 +2950,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 513480000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2915,6 +2963,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 513480000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2927,6 +2976,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 513480000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2939,6 +2989,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 513480000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2951,6 +3002,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 513480000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2963,6 +3015,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 513480000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2975,6 +3028,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 513480000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2987,6 +3041,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 513480000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2999,6 +3054,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 513480000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3011,6 +3067,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 513480000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3023,6 +3080,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 513480000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3035,6 +3093,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 513480000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3047,6 +3106,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 513480000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3059,6 +3119,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 513480000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3071,6 +3132,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 513480000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3083,6 +3145,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 513480000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3095,6 +3158,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 513480000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3107,6 +3171,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 513480000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3119,6 +3184,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 513480000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3131,6 +3197,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 513480000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3143,6 +3210,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 513480000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3155,6 +3223,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 513480000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3167,6 +3236,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 513480000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3179,6 +3249,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 513480000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3191,6 +3262,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 334000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 8,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -3203,6 +3275,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 334000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 8,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -3215,6 +3288,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 334000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 8,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -3227,6 +3301,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 334000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 8,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -3239,6 +3314,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 334000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 8,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -3251,6 +3327,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 332000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 8,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -3263,6 +3340,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 332000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 8,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -3275,6 +3353,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 332000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 8,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -3287,6 +3366,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 332000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 8,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -3299,6 +3379,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 332000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 8,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -3311,6 +3392,7 @@
    "belop_nok": 25000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -3323,6 +3405,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 13500000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -3335,6 +3418,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 13500000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -3347,6 +3431,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 18000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -3359,6 +3444,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 18000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -3371,6 +3457,7 @@
    "belop_nok": 144784000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3383,6 +3470,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 262760000.0,
    "antall_vinnere": 21,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3395,6 +3483,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 262760000.0,
    "antall_vinnere": 21,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3407,6 +3496,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 262760000.0,
    "antall_vinnere": 21,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3419,6 +3509,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 262760000.0,
    "antall_vinnere": 21,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3431,6 +3522,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 262760000.0,
    "antall_vinnere": 21,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3443,6 +3535,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 262760000.0,
    "antall_vinnere": 21,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3455,6 +3548,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 262760000.0,
    "antall_vinnere": 21,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3467,6 +3561,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 262760000.0,
    "antall_vinnere": 21,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3479,6 +3574,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 262760000.0,
    "antall_vinnere": 21,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3491,6 +3587,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 262760000.0,
    "antall_vinnere": 21,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3503,6 +3600,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 262760000.0,
    "antall_vinnere": 21,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3515,6 +3613,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 262760000.0,
    "antall_vinnere": 21,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3527,6 +3626,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 262760000.0,
    "antall_vinnere": 21,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3539,6 +3639,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 262760000.0,
    "antall_vinnere": 21,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3551,6 +3652,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 262760000.0,
    "antall_vinnere": 21,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3563,6 +3665,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 262760000.0,
    "antall_vinnere": 21,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3575,6 +3678,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 262760000.0,
    "antall_vinnere": 21,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3587,6 +3691,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 262760000.0,
    "antall_vinnere": 21,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3599,6 +3704,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 262760000.0,
    "antall_vinnere": 21,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3611,6 +3717,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 262760000.0,
    "antall_vinnere": 21,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3623,6 +3730,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 262760000.0,
    "antall_vinnere": 21,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3635,6 +3743,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 488724000.0,
    "antall_vinnere": 25,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3647,6 +3756,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 488724000.0,
    "antall_vinnere": 25,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3659,6 +3769,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 488724000.0,
    "antall_vinnere": 25,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3671,6 +3782,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 488724000.0,
    "antall_vinnere": 25,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3683,6 +3795,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 488724000.0,
    "antall_vinnere": 25,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3695,6 +3808,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 488724000.0,
    "antall_vinnere": 25,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3707,6 +3821,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 488724000.0,
    "antall_vinnere": 25,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3719,6 +3834,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 488724000.0,
    "antall_vinnere": 25,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3731,6 +3847,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 488724000.0,
    "antall_vinnere": 25,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3743,6 +3860,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 488724000.0,
    "antall_vinnere": 25,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3755,6 +3873,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 488724000.0,
    "antall_vinnere": 25,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3767,6 +3886,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 488724000.0,
    "antall_vinnere": 25,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3779,6 +3899,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 488724000.0,
    "antall_vinnere": 25,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3791,6 +3912,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 488724000.0,
    "antall_vinnere": 25,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3803,6 +3925,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 488724000.0,
    "antall_vinnere": 25,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3815,6 +3938,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 488724000.0,
    "antall_vinnere": 25,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3827,6 +3951,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 488724000.0,
    "antall_vinnere": 25,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3839,6 +3964,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 488724000.0,
    "antall_vinnere": 25,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3851,6 +3977,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 488724000.0,
    "antall_vinnere": 25,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3863,6 +3990,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 488724000.0,
    "antall_vinnere": 25,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3875,6 +4003,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 488724000.0,
    "antall_vinnere": 25,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3887,6 +4016,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 488724000.0,
    "antall_vinnere": 25,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3899,6 +4029,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 488724000.0,
    "antall_vinnere": 25,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3911,6 +4042,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 488724000.0,
    "antall_vinnere": 25,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3923,6 +4055,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 488724000.0,
    "antall_vinnere": 25,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3935,6 +4068,7 @@
    "belop_nok": 5000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3947,6 +4081,7 @@
    "belop_nok": 41000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -3959,6 +4094,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 24800000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3971,6 +4107,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 24800000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3983,6 +4120,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 24800000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -3995,6 +4133,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 24800000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -4007,6 +4146,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 24800000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -4019,6 +4159,7 @@
    "belop_nok": 15000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": null,
    "type": "can-social"
@@ -4031,6 +4172,7 @@
    "belop_nok": 11000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -4043,6 +4185,7 @@
    "belop_nok": 130000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 11,
    "prosedyre": null,
    "type": "can-social"
@@ -4055,6 +4198,7 @@
    "belop_nok": 44000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "open",
    "type": "can-standard"
@@ -4067,6 +4211,7 @@
    "belop_nok": 45000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -4079,6 +4224,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 25938000.0,
    "antall_vinnere": 17,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -4091,6 +4237,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 25938000.0,
    "antall_vinnere": 17,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -4103,6 +4250,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 25938000.0,
    "antall_vinnere": 17,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -4115,6 +4263,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 25938000.0,
    "antall_vinnere": 17,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -4127,6 +4276,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 25938000.0,
    "antall_vinnere": 17,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -4139,6 +4289,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 25938000.0,
    "antall_vinnere": 17,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -4151,6 +4302,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 25938000.0,
    "antall_vinnere": 17,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -4163,6 +4315,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 25938000.0,
    "antall_vinnere": 17,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -4175,6 +4328,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 25938000.0,
    "antall_vinnere": 17,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -4187,6 +4341,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 25938000.0,
    "antall_vinnere": 17,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -4199,6 +4354,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 25938000.0,
    "antall_vinnere": 17,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -4211,6 +4367,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 25938000.0,
    "antall_vinnere": 17,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -4223,6 +4380,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 25938000.0,
    "antall_vinnere": 17,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -4235,6 +4393,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 25938000.0,
    "antall_vinnere": 17,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -4247,6 +4406,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 25938000.0,
    "antall_vinnere": 17,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -4259,6 +4419,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 25938000.0,
    "antall_vinnere": 17,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -4271,6 +4432,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 25938000.0,
    "antall_vinnere": 17,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -4283,6 +4445,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 6,
    "antall_tilbud": 1,
    "prosedyre": "neg-wo-call",
    "type": "can-standard"
@@ -4295,6 +4458,7 @@
    "belop_nok": 26000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -4307,6 +4471,7 @@
    "belop_nok": 8000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -4319,6 +4484,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 30000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": null,
    "type": "can-social"
@@ -4331,6 +4497,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 30000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": null,
    "type": "can-social"
@@ -4343,6 +4510,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 182700000.0,
    "antall_vinnere": 11,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -4355,6 +4523,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 182700000.0,
    "antall_vinnere": 11,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -4367,6 +4536,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 182700000.0,
    "antall_vinnere": 11,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -4379,6 +4549,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 182700000.0,
    "antall_vinnere": 11,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -4391,6 +4562,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 182700000.0,
    "antall_vinnere": 11,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -4403,6 +4575,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 182700000.0,
    "antall_vinnere": 11,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -4415,6 +4588,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 182700000.0,
    "antall_vinnere": 11,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -4427,6 +4601,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 182700000.0,
    "antall_vinnere": 11,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -4439,6 +4614,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 182700000.0,
    "antall_vinnere": 11,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -4451,6 +4627,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 182700000.0,
    "antall_vinnere": 11,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -4463,6 +4640,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 182700000.0,
    "antall_vinnere": 11,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -4475,6 +4653,7 @@
    "belop_nok": 16000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -4487,6 +4666,7 @@
    "belop_nok": 30000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 5,
    "prosedyre": "open",
    "type": "can-standard"
@@ -4499,6 +4679,7 @@
    "belop_nok": 80000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -4511,6 +4692,7 @@
    "belop_nok": 24000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -4523,6 +4705,7 @@
    "belop_nok": 18000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -4535,6 +4718,7 @@
    "belop_nok": 70000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -4547,6 +4731,7 @@
    "belop_nok": 25000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -4559,6 +4744,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 124500000.0,
    "antall_vinnere": 4,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -4571,6 +4757,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 124500000.0,
    "antall_vinnere": 4,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -4583,6 +4770,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 124500000.0,
    "antall_vinnere": 4,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -4595,6 +4783,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 124500000.0,
    "antall_vinnere": 4,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -4607,6 +4796,7 @@
    "belop_nok": 30000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": null,
    "type": "can-social"
@@ -4619,6 +4809,7 @@
    "belop_nok": 40000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": null,
    "type": "can-social"
@@ -4631,6 +4822,7 @@
    "belop_nok": 30000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": null,
    "type": "can-social"
@@ -4643,6 +4835,7 @@
    "belop_nok": 140000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 5,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -4655,6 +4848,7 @@
    "belop_nok": 24900000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -4667,6 +4861,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 5825600000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 18,
    "prosedyre": null,
    "type": "can-social"
@@ -4679,6 +4874,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 5825600000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 18,
    "prosedyre": null,
    "type": "can-social"
@@ -4691,6 +4887,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 5825600000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 18,
    "prosedyre": null,
    "type": "can-social"
@@ -4703,6 +4900,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 5825600000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 18,
    "prosedyre": null,
    "type": "can-social"
@@ -4715,6 +4913,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 5825600000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 18,
    "prosedyre": null,
    "type": "can-social"
@@ -4727,6 +4926,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 5825600000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 18,
    "prosedyre": null,
    "type": "can-social"
@@ -4739,6 +4939,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 5825600000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 18,
    "prosedyre": null,
    "type": "can-social"
@@ -4751,6 +4952,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 5825600000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 18,
    "prosedyre": null,
    "type": "can-social"
@@ -4763,6 +4965,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 5825600000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 18,
    "prosedyre": null,
    "type": "can-social"
@@ -4775,6 +4978,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 5825600000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 18,
    "prosedyre": null,
    "type": "can-social"
@@ -4787,6 +4991,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 5825600000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 18,
    "prosedyre": null,
    "type": "can-social"
@@ -4799,6 +5004,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 5825600000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 18,
    "prosedyre": null,
    "type": "can-social"
@@ -4811,6 +5017,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 5825600000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 18,
    "prosedyre": null,
    "type": "can-social"
@@ -4823,6 +5030,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 5825600000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 18,
    "prosedyre": null,
    "type": "can-social"
@@ -4835,6 +5043,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 5825600000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 18,
    "prosedyre": null,
    "type": "can-social"
@@ -4847,6 +5056,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 5825600000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 18,
    "prosedyre": null,
    "type": "can-social"
@@ -4859,6 +5069,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 5825600000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 18,
    "prosedyre": null,
    "type": "can-social"
@@ -4871,6 +5082,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 5825600000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 18,
    "prosedyre": null,
    "type": "can-social"
@@ -4883,6 +5095,7 @@
    "belop_nok": 47000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -4895,6 +5108,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 881800000.0,
    "antall_vinnere": 11,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -4907,6 +5121,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 881800000.0,
    "antall_vinnere": 11,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -4919,6 +5134,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 881800000.0,
    "antall_vinnere": 11,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -4931,6 +5147,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 881800000.0,
    "antall_vinnere": 11,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -4943,6 +5160,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 881800000.0,
    "antall_vinnere": 11,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -4955,6 +5173,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 881800000.0,
    "antall_vinnere": 11,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -4967,6 +5186,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 881800000.0,
    "antall_vinnere": 11,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -4979,6 +5199,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 881800000.0,
    "antall_vinnere": 11,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -4991,6 +5212,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 881800000.0,
    "antall_vinnere": 11,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5003,6 +5225,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 881800000.0,
    "antall_vinnere": 11,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5015,6 +5238,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 881800000.0,
    "antall_vinnere": 11,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5027,6 +5251,7 @@
    "belop_nok": 56000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 7,
    "prosedyre": null,
    "type": "can-social"
@@ -5039,6 +5264,7 @@
    "belop_nok": 8420000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5051,6 +5277,7 @@
    "belop_nok": 12000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -5063,6 +5290,7 @@
    "belop_nok": 21000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -5075,6 +5303,7 @@
    "belop_nok": 25000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -5087,6 +5316,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 148000000.0,
    "antall_vinnere": 11,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5099,6 +5329,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 148000000.0,
    "antall_vinnere": 11,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5111,6 +5342,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 148000000.0,
    "antall_vinnere": 11,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5123,6 +5355,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 148000000.0,
    "antall_vinnere": 11,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5135,6 +5368,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 148000000.0,
    "antall_vinnere": 11,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5147,6 +5381,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 148000000.0,
    "antall_vinnere": 11,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5159,6 +5394,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 148000000.0,
    "antall_vinnere": 11,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5171,6 +5407,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 148000000.0,
    "antall_vinnere": 11,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5183,6 +5420,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 148000000.0,
    "antall_vinnere": 11,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5195,6 +5433,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 148000000.0,
    "antall_vinnere": 11,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5207,6 +5446,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 148000000.0,
    "antall_vinnere": 11,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5219,6 +5459,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 6,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5231,6 +5472,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5243,6 +5485,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5255,6 +5498,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5267,6 +5511,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5279,6 +5524,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5291,6 +5537,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5303,6 +5550,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5315,6 +5563,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5327,6 +5576,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5339,6 +5589,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5351,6 +5602,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5363,6 +5615,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5375,6 +5628,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5387,6 +5641,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5399,6 +5654,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5411,6 +5667,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5423,6 +5680,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5435,6 +5693,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5447,6 +5706,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5459,6 +5719,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5471,6 +5732,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5483,6 +5745,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5495,6 +5758,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5507,6 +5771,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5519,6 +5784,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5531,6 +5797,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5543,6 +5810,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5555,6 +5823,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5567,6 +5836,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5579,6 +5849,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5591,6 +5862,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5603,6 +5875,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5615,6 +5888,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5627,6 +5901,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5639,6 +5914,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5651,6 +5927,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5663,6 +5940,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5675,6 +5953,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5687,6 +5966,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5699,6 +5979,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5711,6 +5992,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5723,6 +6005,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5735,6 +6018,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5747,6 +6031,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5759,6 +6044,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5771,6 +6057,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5783,6 +6070,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5795,6 +6083,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5807,6 +6096,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5819,6 +6109,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5831,6 +6122,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5843,6 +6135,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5855,6 +6148,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5867,6 +6161,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5879,6 +6174,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5891,6 +6187,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5903,6 +6200,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5915,6 +6213,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5927,6 +6226,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5939,6 +6239,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5951,6 +6252,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5963,6 +6265,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5975,6 +6278,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5987,6 +6291,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -5999,6 +6304,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 64,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6011,6 +6317,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 186100000.0,
    "antall_vinnere": 14,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6023,6 +6330,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 186100000.0,
    "antall_vinnere": 14,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6035,6 +6343,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 186100000.0,
    "antall_vinnere": 14,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6047,6 +6356,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 186100000.0,
    "antall_vinnere": 14,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6059,6 +6369,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 186100000.0,
    "antall_vinnere": 14,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6071,6 +6382,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 186100000.0,
    "antall_vinnere": 14,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6083,6 +6395,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 186100000.0,
    "antall_vinnere": 14,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6095,6 +6408,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 186100000.0,
    "antall_vinnere": 14,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6107,6 +6421,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 186100000.0,
    "antall_vinnere": 14,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6119,6 +6434,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 186100000.0,
    "antall_vinnere": 14,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6131,6 +6447,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 186100000.0,
    "antall_vinnere": 14,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6143,6 +6460,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 186100000.0,
    "antall_vinnere": 14,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6155,6 +6473,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 186100000.0,
    "antall_vinnere": 14,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6167,6 +6486,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 186100000.0,
    "antall_vinnere": 14,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6179,6 +6499,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 32098000.0,
    "antall_vinnere": 4,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6191,6 +6512,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 32098000.0,
    "antall_vinnere": 4,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6203,6 +6525,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 32098000.0,
    "antall_vinnere": 4,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6215,6 +6538,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 32098000.0,
    "antall_vinnere": 4,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6227,6 +6551,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 92500000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 8,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -6239,6 +6564,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 92500000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 8,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -6251,6 +6577,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 92500000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 8,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -6263,6 +6590,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 417780000.0,
    "antall_vinnere": 9,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6275,6 +6603,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 417780000.0,
    "antall_vinnere": 9,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6287,6 +6616,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 417780000.0,
    "antall_vinnere": 9,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6299,6 +6629,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 417780000.0,
    "antall_vinnere": 9,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6311,6 +6642,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 417780000.0,
    "antall_vinnere": 9,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6323,6 +6655,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 417780000.0,
    "antall_vinnere": 9,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6335,6 +6668,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 417780000.0,
    "antall_vinnere": 9,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6347,6 +6681,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 417780000.0,
    "antall_vinnere": 9,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6359,6 +6694,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 417780000.0,
    "antall_vinnere": 9,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6371,6 +6707,7 @@
    "belop_nok": 25000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": null,
    "type": "can-social"
@@ -6383,6 +6720,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6395,6 +6733,7 @@
    "belop_nok": 185000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 8,
    "prosedyre": null,
    "type": "can-social"
@@ -6407,6 +6746,7 @@
    "belop_nok": 28000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 7,
    "prosedyre": null,
    "type": "can-social"
@@ -6419,6 +6759,7 @@
    "belop_nok": 1000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -6431,6 +6772,7 @@
    "belop_nok": 15000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -6443,6 +6785,7 @@
    "belop_nok": 35000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": null,
    "type": "can-social"
@@ -6455,6 +6798,7 @@
    "belop_nok": 125000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": null,
    "type": "can-social"
@@ -6467,6 +6811,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6479,6 +6824,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6491,6 +6837,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6503,6 +6850,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6515,6 +6863,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6527,6 +6876,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6539,6 +6889,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6551,6 +6902,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6563,6 +6915,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6575,6 +6928,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6587,6 +6941,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6599,6 +6954,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6611,6 +6967,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6623,6 +6980,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6635,6 +6993,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6647,6 +7006,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6659,6 +7019,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6671,6 +7032,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6683,6 +7045,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6695,6 +7058,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6707,6 +7071,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6719,6 +7084,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6731,6 +7097,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6743,6 +7110,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6755,6 +7123,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6767,6 +7136,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6779,6 +7149,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6791,6 +7162,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6803,6 +7175,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6815,6 +7188,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6827,6 +7201,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6839,6 +7214,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6851,6 +7227,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6863,6 +7240,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6875,6 +7253,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6887,6 +7266,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 110844000.0,
    "antall_vinnere": 36,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6899,6 +7279,7 @@
    "belop_nok": 37500000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 7,
    "prosedyre": null,
    "type": "can-social"
@@ -6911,6 +7292,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "neg-wo-call",
    "type": "can-standard"
@@ -6923,6 +7305,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6935,6 +7318,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6947,6 +7331,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6959,6 +7344,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6971,6 +7357,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6983,6 +7370,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -6995,6 +7383,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7007,6 +7396,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7019,6 +7409,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7031,6 +7422,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7043,6 +7435,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7055,6 +7448,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7067,6 +7461,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7079,6 +7474,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7091,6 +7487,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7103,6 +7500,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7115,6 +7513,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7127,6 +7526,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7139,6 +7539,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7151,6 +7552,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7163,6 +7565,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7175,6 +7578,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7187,6 +7591,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7199,6 +7604,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7211,6 +7617,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7223,6 +7630,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7235,6 +7643,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7247,6 +7656,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7259,6 +7669,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7271,6 +7682,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7283,6 +7695,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7295,6 +7708,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7307,6 +7721,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7319,6 +7734,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7331,6 +7747,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7343,6 +7760,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7355,6 +7773,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7367,6 +7786,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7379,6 +7799,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7391,6 +7812,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7403,6 +7825,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7415,6 +7838,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7427,6 +7851,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7439,6 +7864,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7451,6 +7877,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7463,6 +7890,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 792363000.0,
    "antall_vinnere": 46,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7475,6 +7903,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 121207500.0,
    "antall_vinnere": 30,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7487,6 +7916,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 121207500.0,
    "antall_vinnere": 30,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7499,6 +7929,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 121207500.0,
    "antall_vinnere": 30,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7511,6 +7942,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 121207500.0,
    "antall_vinnere": 30,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7523,6 +7955,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 121207500.0,
    "antall_vinnere": 30,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7535,6 +7968,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 121207500.0,
    "antall_vinnere": 30,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7547,6 +7981,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 121207500.0,
    "antall_vinnere": 30,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7559,6 +7994,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 121207500.0,
    "antall_vinnere": 30,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7571,6 +8007,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 121207500.0,
    "antall_vinnere": 30,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7583,6 +8020,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 121207500.0,
    "antall_vinnere": 30,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7595,6 +8033,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 121207500.0,
    "antall_vinnere": 30,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7607,6 +8046,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 121207500.0,
    "antall_vinnere": 30,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7619,6 +8059,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 121207500.0,
    "antall_vinnere": 30,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7631,6 +8072,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 121207500.0,
    "antall_vinnere": 30,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7643,6 +8085,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 121207500.0,
    "antall_vinnere": 30,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7655,6 +8098,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 121207500.0,
    "antall_vinnere": 30,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7667,6 +8111,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 121207500.0,
    "antall_vinnere": 30,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7679,6 +8124,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 121207500.0,
    "antall_vinnere": 30,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7691,6 +8137,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 121207500.0,
    "antall_vinnere": 30,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7703,6 +8150,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 121207500.0,
    "antall_vinnere": 30,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7715,6 +8163,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 121207500.0,
    "antall_vinnere": 30,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7727,6 +8176,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 121207500.0,
    "antall_vinnere": 30,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7739,6 +8189,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 121207500.0,
    "antall_vinnere": 30,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7751,6 +8202,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 121207500.0,
    "antall_vinnere": 30,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7763,6 +8215,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 121207500.0,
    "antall_vinnere": 30,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7775,6 +8228,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 121207500.0,
    "antall_vinnere": 30,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7787,6 +8241,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 121207500.0,
    "antall_vinnere": 30,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7799,6 +8254,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 121207500.0,
    "antall_vinnere": 30,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7811,6 +8267,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 121207500.0,
    "antall_vinnere": 30,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7823,6 +8280,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 121207500.0,
    "antall_vinnere": 30,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7835,6 +8293,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 38080000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-social"
@@ -7847,6 +8306,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 38080000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-social"
@@ -7859,6 +8319,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 38080000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-social"
@@ -7871,6 +8332,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 38080000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-social"
@@ -7883,6 +8345,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 38080000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-social"
@@ -7895,6 +8358,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "neg-wo-call",
    "type": "can-standard"
@@ -7907,6 +8371,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 453544000.0,
    "antall_vinnere": 16,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7919,6 +8384,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 453544000.0,
    "antall_vinnere": 16,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7931,6 +8397,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 453544000.0,
    "antall_vinnere": 16,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7943,6 +8410,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 453544000.0,
    "antall_vinnere": 16,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7955,6 +8423,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 453544000.0,
    "antall_vinnere": 16,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7967,6 +8436,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 453544000.0,
    "antall_vinnere": 16,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7979,6 +8449,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 453544000.0,
    "antall_vinnere": 16,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -7991,6 +8462,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 453544000.0,
    "antall_vinnere": 16,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8003,6 +8475,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 453544000.0,
    "antall_vinnere": 16,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8015,6 +8488,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 453544000.0,
    "antall_vinnere": 16,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8027,6 +8501,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 453544000.0,
    "antall_vinnere": 16,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8039,6 +8514,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 453544000.0,
    "antall_vinnere": 16,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8051,6 +8527,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 453544000.0,
    "antall_vinnere": 16,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8063,6 +8540,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 453544000.0,
    "antall_vinnere": 16,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8075,6 +8553,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 453544000.0,
    "antall_vinnere": 16,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8087,6 +8566,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 453544000.0,
    "antall_vinnere": 16,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8099,6 +8579,7 @@
    "belop_nok": 130000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 10,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -8111,6 +8592,7 @@
    "belop_nok": 10000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-social"
@@ -8123,6 +8605,7 @@
    "belop_nok": 35000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "open",
    "type": "can-social"
@@ -8135,6 +8618,7 @@
    "belop_nok": 18000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": null,
    "type": "can-social"
@@ -8147,6 +8631,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 12300000.0,
    "antall_vinnere": 6,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -8159,6 +8644,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 12300000.0,
    "antall_vinnere": 6,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -8171,6 +8657,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 12300000.0,
    "antall_vinnere": 6,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -8183,6 +8670,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 12300000.0,
    "antall_vinnere": 6,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -8195,6 +8683,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 12300000.0,
    "antall_vinnere": 6,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -8207,6 +8696,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 12300000.0,
    "antall_vinnere": 6,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "neg-w-call",
    "type": "can-social"
@@ -8219,6 +8709,7 @@
    "belop_nok": 350000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8231,6 +8722,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 122500000.0,
    "antall_vinnere": 7,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8243,6 +8735,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 122500000.0,
    "antall_vinnere": 7,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8255,6 +8748,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 122500000.0,
    "antall_vinnere": 7,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8267,6 +8761,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 122500000.0,
    "antall_vinnere": 7,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8279,6 +8774,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 122500000.0,
    "antall_vinnere": 7,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8291,6 +8787,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 122500000.0,
    "antall_vinnere": 7,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8303,6 +8800,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 122500000.0,
    "antall_vinnere": 7,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8315,6 +8813,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 377670000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8327,6 +8826,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 377670000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8339,6 +8839,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 377670000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8351,6 +8852,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 377670000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8363,6 +8865,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 377670000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8375,6 +8878,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 377670000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8387,6 +8891,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 377670000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8399,6 +8904,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 377670000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8411,6 +8917,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 377670000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8423,6 +8930,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 377670000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8435,6 +8943,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 377670000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8447,6 +8956,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 377670000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8459,6 +8969,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 377670000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8471,6 +8982,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 377670000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8483,6 +8995,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 377670000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8495,6 +9008,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 377670000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8507,6 +9021,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 377670000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8519,6 +9034,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 377670000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8531,6 +9047,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 377670000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8543,6 +9060,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 377670000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8555,6 +9073,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 377670000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8567,6 +9086,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 377670000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8579,6 +9099,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 377670000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8591,6 +9112,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 377670000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8603,6 +9125,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 377670000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8615,6 +9138,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 377670000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8627,6 +9151,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 377670000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8639,6 +9164,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 377670000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8651,6 +9177,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 377670000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8663,6 +9190,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 377670000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8675,6 +9203,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 377670000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8687,6 +9216,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 377670000.0,
    "antall_vinnere": 32,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8699,6 +9229,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 71750000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8711,6 +9242,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 71750000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8723,6 +9255,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 71750000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8735,6 +9268,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 71750000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8747,6 +9281,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 71750000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8759,6 +9294,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 71750000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8771,6 +9307,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 71750000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8783,6 +9320,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 71750000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8795,6 +9333,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 71750000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8807,6 +9346,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 71750000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8819,6 +9359,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 71750000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8831,6 +9372,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 71750000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8843,6 +9385,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 71750000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8855,6 +9398,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 71750000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8867,6 +9411,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 71750000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8879,6 +9424,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 71750000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8891,6 +9437,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 71750000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8903,6 +9450,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 71750000.0,
    "antall_vinnere": 18,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8915,6 +9463,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 116860000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 7,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8927,6 +9476,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 116860000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 7,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8939,6 +9489,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 116860000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 7,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8951,6 +9502,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 305472000.0,
    "antall_vinnere": 7,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8963,6 +9515,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 305472000.0,
    "antall_vinnere": 7,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8975,6 +9528,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 305472000.0,
    "antall_vinnere": 7,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8987,6 +9541,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 305472000.0,
    "antall_vinnere": 7,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -8999,6 +9554,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 305472000.0,
    "antall_vinnere": 7,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -9011,6 +9567,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 305472000.0,
    "antall_vinnere": 7,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -9023,6 +9580,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 305472000.0,
    "antall_vinnere": 7,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -9035,6 +9593,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -9047,6 +9606,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -9059,6 +9619,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -9071,6 +9632,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 349700000.0,
    "antall_vinnere": 28,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -9083,6 +9645,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 349700000.0,
    "antall_vinnere": 28,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -9095,6 +9658,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 349700000.0,
    "antall_vinnere": 28,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -9107,6 +9671,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 349700000.0,
    "antall_vinnere": 28,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -9119,6 +9684,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 349700000.0,
    "antall_vinnere": 28,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -9131,6 +9697,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 349700000.0,
    "antall_vinnere": 28,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -9143,6 +9710,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 349700000.0,
    "antall_vinnere": 28,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -9155,6 +9723,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 349700000.0,
    "antall_vinnere": 28,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -9167,6 +9736,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 349700000.0,
    "antall_vinnere": 28,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -9179,6 +9749,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 349700000.0,
    "antall_vinnere": 28,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -9191,6 +9762,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 349700000.0,
    "antall_vinnere": 28,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -9203,6 +9775,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 349700000.0,
    "antall_vinnere": 28,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -9215,6 +9788,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 349700000.0,
    "antall_vinnere": 28,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -9227,6 +9801,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 349700000.0,
    "antall_vinnere": 28,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -9239,6 +9814,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 349700000.0,
    "antall_vinnere": 28,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -9251,6 +9827,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 349700000.0,
    "antall_vinnere": 28,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -9263,6 +9840,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 349700000.0,
    "antall_vinnere": 28,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -9275,6 +9853,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 349700000.0,
    "antall_vinnere": 28,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -9287,6 +9866,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 349700000.0,
    "antall_vinnere": 28,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -9299,6 +9879,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 349700000.0,
    "antall_vinnere": 28,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -9311,6 +9892,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 349700000.0,
    "antall_vinnere": 28,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -9323,6 +9905,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 349700000.0,
    "antall_vinnere": 28,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -9335,6 +9918,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 349700000.0,
    "antall_vinnere": 28,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -9347,6 +9931,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 349700000.0,
    "antall_vinnere": 28,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -9359,6 +9944,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 349700000.0,
    "antall_vinnere": 28,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -9371,6 +9957,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 349700000.0,
    "antall_vinnere": 28,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -9383,6 +9970,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 349700000.0,
    "antall_vinnere": 28,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -9395,6 +9983,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 349700000.0,
    "antall_vinnere": 28,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -9407,6 +9996,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -10760,13 +11350,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Arbeids- og velferdsetaten\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101 | buyer-name ~ (\"NAV\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-02"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-02"
   }
  }
 }

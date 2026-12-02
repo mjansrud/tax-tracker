@@ -8,7 +8,7 @@
   "kapittel": 260
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-01",
+ "sist_innhentet": "2026-12-02",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
  "sum_kjent_kontraktsverdi_nok": 117600000.0,
  "antall_kunngjoringer": 9,
@@ -504,6 +504,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 4000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 5,
    "prosedyre": "open",
    "type": "can-standard"
@@ -516,6 +517,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 4000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 5,
    "prosedyre": "open",
    "type": "can-standard"
@@ -528,6 +530,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 4000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 5,
    "prosedyre": "open",
    "type": "can-standard"
@@ -540,6 +543,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 4000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 5,
    "prosedyre": "open",
    "type": "can-standard"
@@ -552,6 +556,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 4000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 5,
    "prosedyre": "open",
    "type": "can-standard"
@@ -564,6 +569,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 2000000.0,
    "antall_vinnere": 4,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -576,6 +582,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 2000000.0,
    "antall_vinnere": 4,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -588,6 +595,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 2000000.0,
    "antall_vinnere": 4,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -600,6 +608,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 2000000.0,
    "antall_vinnere": 4,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -612,6 +621,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 35000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -624,6 +634,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 35000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -636,6 +647,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 35000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -648,6 +660,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 35000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -660,6 +673,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 35000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -672,6 +686,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 5000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 5,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -684,6 +699,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 5000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 5,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -696,6 +712,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 5000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 5,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -708,6 +725,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 5000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 5,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -720,6 +738,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 5000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 5,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -732,6 +751,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 6600000.0,
    "antall_vinnere": 6,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "open",
    "type": "can-standard"
@@ -744,6 +764,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 6600000.0,
    "antall_vinnere": 6,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "open",
    "type": "can-standard"
@@ -756,6 +777,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 6600000.0,
    "antall_vinnere": 6,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "open",
    "type": "can-standard"
@@ -768,6 +790,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 6600000.0,
    "antall_vinnere": 6,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "open",
    "type": "can-standard"
@@ -780,6 +803,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 6600000.0,
    "antall_vinnere": 6,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "open",
    "type": "can-standard"
@@ -792,6 +816,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 6600000.0,
    "antall_vinnere": 6,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "open",
    "type": "can-standard"
@@ -804,6 +829,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 4000000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -816,6 +842,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 4000000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -828,6 +855,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 4000000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -840,6 +868,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 9000000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -852,6 +881,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 9000000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -864,6 +894,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 9000000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -876,6 +907,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 22000000.0,
    "antall_vinnere": 4,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-social"
@@ -888,6 +920,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 22000000.0,
    "antall_vinnere": 4,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-social"
@@ -900,6 +933,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 22000000.0,
    "antall_vinnere": 4,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-social"
@@ -912,6 +946,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 22000000.0,
    "antall_vinnere": 4,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-social"
@@ -924,6 +959,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 30000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-social"
@@ -936,6 +972,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 30000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-social"
@@ -1367,13 +1404,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Norges Handelshøyskole\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-02"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-02"
   }
  }
 }

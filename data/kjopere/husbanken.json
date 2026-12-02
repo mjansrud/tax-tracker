@@ -1,0 +1,570 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "husbanken",
+ "navn": "Husbanken",
+ "orgnr": null,
+ "budsjett": {
+  "kapittel": 2412
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 344031844.0,
+ "antall_kunngjoringer": 5,
+ "leverandorer": [
+  {
+   "orgnr": "976239997",
+   "navn": "ATEA AS",
+   "land": "NOR",
+   "sum_alene_nok": 24000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.5451
+  },
+  {
+   "orgnr": "921064802",
+   "navn": "ECIT SOLUTIONS AS",
+   "land": "NOR",
+   "sum_alene_nok": 7490544.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.1701
+  },
+  {
+   "orgnr": "929648676",
+   "navn": "NATURAL PARTNER AS",
+   "land": "NOR",
+   "sum_alene_nok": 7072500.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 1,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.1606
+  },
+  {
+   "orgnr": "951456306",
+   "navn": "GARTNER NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 5468800.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.1242
+  },
+  {
+   "orgnr": "990432368",
+   "navn": "TWODAY AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 300000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "910909088",
+   "navn": "SOPRA STERIA AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 300000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "996756246",
+   "navn": "BOUVET NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 300000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "933012867",
+   "navn": "TIETO NORWAY AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 300000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "981566378",
+   "navn": "BEKK CONSULTING AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 300000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "943574537",
+   "navn": "CAPGEMINI NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 300000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "941612474",
+   "navn": "WEBSTEP AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 300000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "999536999",
+   "navn": "EMAGINE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 300000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "997725646",
+   "navn": "KNOWIT AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 300000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": null,
+   "navn": "Webstep AS",
+   "land": "SWE",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 300000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "228306-2024",
+   "navn": "Procurement of a framework agreement for IT consultancy services 2024",
+   "dato": "2024-03-19",
+   "leverandor": "990432368",
+   "belop_nok": null,
+   "delt_verdi_nok": 300000000.0,
+   "antall_vinnere": 10,
+   "antall_kjopere": 1,
+   "antall_tilbud": 26,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "228306-2024",
+   "navn": "Procurement of a framework agreement for IT consultancy services 2024",
+   "dato": "2024-03-19",
+   "leverandor": "910909088",
+   "belop_nok": null,
+   "delt_verdi_nok": 300000000.0,
+   "antall_vinnere": 10,
+   "antall_kjopere": 1,
+   "antall_tilbud": 26,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "228306-2024",
+   "navn": "Procurement of a framework agreement for IT consultancy services 2024",
+   "dato": "2024-03-19",
+   "leverandor": "996756246",
+   "belop_nok": null,
+   "delt_verdi_nok": 300000000.0,
+   "antall_vinnere": 10,
+   "antall_kjopere": 1,
+   "antall_tilbud": 26,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "228306-2024",
+   "navn": "Procurement of a framework agreement for IT consultancy services 2024",
+   "dato": "2024-03-19",
+   "leverandor": "933012867",
+   "belop_nok": null,
+   "delt_verdi_nok": 300000000.0,
+   "antall_vinnere": 10,
+   "antall_kjopere": 1,
+   "antall_tilbud": 26,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "228306-2024",
+   "navn": "Procurement of a framework agreement for IT consultancy services 2024",
+   "dato": "2024-03-19",
+   "leverandor": "981566378",
+   "belop_nok": null,
+   "delt_verdi_nok": 300000000.0,
+   "antall_vinnere": 10,
+   "antall_kjopere": 1,
+   "antall_tilbud": 26,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "228306-2024",
+   "navn": "Procurement of a framework agreement for IT consultancy services 2024",
+   "dato": "2024-03-19",
+   "leverandor": "943574537",
+   "belop_nok": null,
+   "delt_verdi_nok": 300000000.0,
+   "antall_vinnere": 10,
+   "antall_kjopere": 1,
+   "antall_tilbud": 26,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "228306-2024",
+   "navn": "Procurement of a framework agreement for IT consultancy services 2024",
+   "dato": "2024-03-19",
+   "leverandor": "941612474",
+   "belop_nok": null,
+   "delt_verdi_nok": 300000000.0,
+   "antall_vinnere": 10,
+   "antall_kjopere": 1,
+   "antall_tilbud": 26,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "228306-2024",
+   "navn": "Procurement of a framework agreement for IT consultancy services 2024",
+   "dato": "2024-03-19",
+   "leverandor": "999536999",
+   "belop_nok": null,
+   "delt_verdi_nok": 300000000.0,
+   "antall_vinnere": 10,
+   "antall_kjopere": 1,
+   "antall_tilbud": 26,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "228306-2024",
+   "navn": "Procurement of a framework agreement for IT consultancy services 2024",
+   "dato": "2024-03-19",
+   "leverandor": "997725646",
+   "belop_nok": null,
+   "delt_verdi_nok": 300000000.0,
+   "antall_vinnere": 10,
+   "antall_kjopere": 1,
+   "antall_tilbud": 26,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "228306-2024",
+   "navn": "Procurement of a framework agreement for IT consultancy services 2024",
+   "dato": "2024-03-19",
+   "leverandor": "WEBSTEP AS",
+   "belop_nok": null,
+   "delt_verdi_nok": 300000000.0,
+   "antall_vinnere": 10,
+   "antall_kjopere": 1,
+   "antall_tilbud": 26,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "356976-2024",
+   "navn": "Procurement of a Security Partner",
+   "dato": "2024-05-14",
+   "leverandor": "976239997",
+   "belop_nok": 24000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "389106-2024",
+   "navn": "Expert competence Natural/Adabas - domain comprehension",
+   "dato": "2024-06-25",
+   "leverandor": "929648676",
+   "belop_nok": 7072500.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "neg-wo-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "233655-2025",
+   "navn": "Prequalification - Procurement of independent consultancy services.",
+   "dato": "2025-03-14",
+   "leverandor": "951456306",
+   "belop_nok": 5468800.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "restricted",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "209873-2026",
+   "navn": "Procurement of service infrastructure in the form of servers",
+   "dato": "2026-02-27",
+   "leverandor": "921064802",
+   "belop_nok": 7490544.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "2 av 14 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.143,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "direkte_anskaffelse",
+   "tekst": "1 tildelinger uten forutgående konkurranse, til sammen 7 mill. kr der verdien er oppgitt.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "konsentrasjon",
+   "tekst": "ATEA AS har 55% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "990432368": {
+   "navn": "TWODAY AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2006-10-20",
+   "kommune": "OSLO",
+   "naering": "Dataprogrammeringstjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "910909088": {
+   "navn": "SOPRA STERIA AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1958-02-20",
+   "kommune": "OSLO",
+   "naering": "Konsulentvirksomhet tilknyttet informasjonsteknologi og forvaltning og drift av it-systemer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "996756246": {
+   "navn": "BOUVET NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2011-02-10",
+   "kommune": "OSLO",
+   "naering": "Dataprogrammeringstjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "933012867": {
+   "navn": "TIETO NORWAY AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1982-09-10",
+   "kommune": "BÆRUM",
+   "naering": "Konsulentvirksomhet tilknyttet informasjonsteknologi og forvaltning og drift av it-systemer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "981566378": {
+   "navn": "BEKK CONSULTING AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2000-01-19",
+   "kommune": "OSLO",
+   "naering": "Konsulentvirksomhet tilknyttet informasjonsteknologi og forvaltning og drift av it-systemer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "943574537": {
+   "navn": "CAPGEMINI NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1986-12-11",
+   "kommune": "OSLO",
+   "naering": "Konsulentvirksomhet tilknyttet informasjonsteknologi og forvaltning og drift av it-systemer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "941612474": {
+   "navn": "WEBSTEP AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1986-12-19",
+   "kommune": "OSLO",
+   "naering": "Dataprogrammeringstjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "999536999": {
+   "navn": "EMAGINE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2013-01-05",
+   "kommune": "OSLO",
+   "naering": "Konsulentvirksomhet tilknyttet informasjonsteknologi og forvaltning og drift av it-systemer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "997725646": {
+   "navn": "KNOWIT AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2011-12-07",
+   "kommune": "OSLO",
+   "naering": "Konsulentvirksomhet tilknyttet informasjonsteknologi og forvaltning og drift av it-systemer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "976239997": {
+   "navn": "ATEA AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1996-02-16",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med informasjons- og kommunikasjonsteknologiutstyr",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "929648676": {
+   "navn": "NATURAL PARTNER AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2022-08-10",
+   "kommune": "OSEN",
+   "naering": "Konsulentvirksomhet tilknyttet informasjonsteknologi og forvaltning og drift av it-systemer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "951456306": {
+   "navn": "GARTNER NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1989-03-02",
+   "kommune": "OSLO",
+   "naering": "Konsulentvirksomhet tilknyttet informasjonsteknologi og forvaltning og drift av it-systemer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "921064802": {
+   "navn": "ECIT SOLUTIONS AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2018-05-30",
+   "kommune": "DRAMMEN",
+   "naering": "Konsulentvirksomhet tilknyttet informasjonsteknologi og forvaltning og drift av it-systemer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Husbanken\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

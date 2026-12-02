@@ -1,0 +1,352 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "eidfjord",
+ "navn": "Eidfjord kommune",
+ "orgnr": "944227121",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "4619"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 53719638.0,
+ "antall_kunngjoringer": 2,
+ "leverandorer": [
+  {
+   "orgnr": "980353508",
+   "navn": "STOLTZ ENTREPRENØR AS",
+   "land": "NOR",
+   "sum_alene_nok": 48118453.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 1.0
+  },
+  {
+   "orgnr": "989829351",
+   "navn": "ENERGI & MILJØ AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 5601185.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "989540750",
+   "navn": "FILTRA AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 5601185.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "927994771",
+   "navn": "FLOW KLIMA TRØNDELAG AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 5601185.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "915892981",
+   "navn": "GK NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 5601185.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "950086122",
+   "navn": "KLIMA OG ENERGITEKNIKK AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 5601185.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "996306623",
+   "navn": "SFP KLIMA AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 5601185.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "929018761",
+   "navn": "WENT AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 5601185.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "374932-2024",
+   "navn": "Framework agreement for the procurement of ventilation filters and parts",
+   "dato": "2024-06-25",
+   "leverandor": "989829351",
+   "belop_nok": null,
+   "delt_verdi_nok": 5601185.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 13,
+   "antall_tilbud": 7,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "374932-2024",
+   "navn": "Framework agreement for the procurement of ventilation filters and parts",
+   "dato": "2024-06-25",
+   "leverandor": "989540750",
+   "belop_nok": null,
+   "delt_verdi_nok": 5601185.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 13,
+   "antall_tilbud": 7,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "374932-2024",
+   "navn": "Framework agreement for the procurement of ventilation filters and parts",
+   "dato": "2024-06-25",
+   "leverandor": "927994771",
+   "belop_nok": null,
+   "delt_verdi_nok": 5601185.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 13,
+   "antall_tilbud": 7,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "374932-2024",
+   "navn": "Framework agreement for the procurement of ventilation filters and parts",
+   "dato": "2024-06-25",
+   "leverandor": "915892981",
+   "belop_nok": null,
+   "delt_verdi_nok": 5601185.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 13,
+   "antall_tilbud": 7,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "374932-2024",
+   "navn": "Framework agreement for the procurement of ventilation filters and parts",
+   "dato": "2024-06-25",
+   "leverandor": "950086122",
+   "belop_nok": null,
+   "delt_verdi_nok": 5601185.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 13,
+   "antall_tilbud": 7,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "374932-2024",
+   "navn": "Framework agreement for the procurement of ventilation filters and parts",
+   "dato": "2024-06-25",
+   "leverandor": "996306623",
+   "belop_nok": null,
+   "delt_verdi_nok": 5601185.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 13,
+   "antall_tilbud": 7,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "374932-2024",
+   "navn": "Framework agreement for the procurement of ventilation filters and parts",
+   "dato": "2024-06-25",
+   "leverandor": "929018761",
+   "belop_nok": null,
+   "delt_verdi_nok": 5601185.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 13,
+   "antall_tilbud": 7,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "684079-2025",
+   "navn": "Eidfjord kommune - Sysendalen treatment facility - Turnkey contract building",
+   "dato": "2025-10-06",
+   "leverandor": "980353508",
+   "belop_nok": 48118453.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "0 av 8 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.0,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "konsentrasjon",
+   "tekst": "STOLTZ ENTREPRENØR AS har 100% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "989829351": {
+   "navn": "ENERGI & MILJØ AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2006-04-24",
+   "kommune": "SANDNES",
+   "naering": "Ventilasjonsarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "989540750": {
+   "navn": "FILTRA AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2006-02-17",
+   "kommune": "ÅLESUND",
+   "naering": "Engroshandel med jernvarer, rørleggerartikler og oppvarmingsutstyr",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "927994771": {
+   "navn": "FLOW KLIMA TRØNDELAG AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": null,
+   "naering": null,
+   "konkurs": null,
+   "under_avvikling": null,
+   "kilde": "brreg"
+  },
+  "915892981": {
+   "navn": "GK NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2015-08-14",
+   "kommune": "OSLO",
+   "naering": "Ventilasjonsarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "950086122": {
+   "navn": "KLIMA OG ENERGITEKNIKK AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1988-11-01",
+   "kommune": "SAUDA",
+   "naering": "Ventilasjonsarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "996306623": {
+   "navn": "SFP KLIMA AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2010-10-28",
+   "kommune": "HÅ",
+   "naering": "Ventilasjonsarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "929018761": {
+   "navn": "WENT AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2022-03-17",
+   "kommune": "STORD",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "980353508": {
+   "navn": "STOLTZ ENTREPRENØR AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1998-11-06",
+   "kommune": "BERGEN",
+   "naering": "Oppføring av bygninger",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Eidfjord kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

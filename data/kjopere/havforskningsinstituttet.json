@@ -8,7 +8,7 @@
   "kapittel": 923
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-01",
+ "sist_innhentet": "2026-12-02",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
  "sum_kjent_kontraktsverdi_nok": 581345234.0,
  "antall_kunngjoringer": 39,
@@ -838,6 +838,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 2800000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -850,6 +851,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 2800000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -862,6 +864,7 @@
    "belop_nok": 13000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 7,
    "prosedyre": "open",
    "type": "can-standard"
@@ -874,6 +877,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 8400000.0,
    "antall_vinnere": 6,
+   "antall_kjopere": 1,
    "antall_tilbud": 10,
    "prosedyre": "open",
    "type": "can-standard"
@@ -886,6 +890,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 8400000.0,
    "antall_vinnere": 6,
+   "antall_kjopere": 1,
    "antall_tilbud": 10,
    "prosedyre": "open",
    "type": "can-standard"
@@ -898,6 +903,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 8400000.0,
    "antall_vinnere": 6,
+   "antall_kjopere": 1,
    "antall_tilbud": 10,
    "prosedyre": "open",
    "type": "can-standard"
@@ -910,6 +916,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 8400000.0,
    "antall_vinnere": 6,
+   "antall_kjopere": 1,
    "antall_tilbud": 10,
    "prosedyre": "open",
    "type": "can-standard"
@@ -922,6 +929,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 8400000.0,
    "antall_vinnere": 6,
+   "antall_kjopere": 1,
    "antall_tilbud": 10,
    "prosedyre": "open",
    "type": "can-standard"
@@ -934,6 +942,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 8400000.0,
    "antall_vinnere": 6,
+   "antall_kjopere": 1,
    "antall_tilbud": 10,
    "prosedyre": "open",
    "type": "can-standard"
@@ -946,6 +955,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 3240000.0,
    "antall_vinnere": 9,
+   "antall_kjopere": 1,
    "antall_tilbud": 11,
    "prosedyre": "open",
    "type": "can-standard"
@@ -958,6 +968,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 3240000.0,
    "antall_vinnere": 9,
+   "antall_kjopere": 1,
    "antall_tilbud": 11,
    "prosedyre": "open",
    "type": "can-standard"
@@ -970,6 +981,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 3240000.0,
    "antall_vinnere": 9,
+   "antall_kjopere": 1,
    "antall_tilbud": 11,
    "prosedyre": "open",
    "type": "can-standard"
@@ -982,6 +994,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 3240000.0,
    "antall_vinnere": 9,
+   "antall_kjopere": 1,
    "antall_tilbud": 11,
    "prosedyre": "open",
    "type": "can-standard"
@@ -994,6 +1007,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 3240000.0,
    "antall_vinnere": 9,
+   "antall_kjopere": 1,
    "antall_tilbud": 11,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1006,6 +1020,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 3240000.0,
    "antall_vinnere": 9,
+   "antall_kjopere": 1,
    "antall_tilbud": 11,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1018,6 +1033,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 3240000.0,
    "antall_vinnere": 9,
+   "antall_kjopere": 1,
    "antall_tilbud": 11,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1030,6 +1046,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 3240000.0,
    "antall_vinnere": 9,
+   "antall_kjopere": 1,
    "antall_tilbud": 11,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1042,6 +1059,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 3240000.0,
    "antall_vinnere": 9,
+   "antall_kjopere": 1,
    "antall_tilbud": 11,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1054,6 +1072,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 1875000.0,
    "antall_vinnere": 6,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1066,6 +1085,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 1875000.0,
    "antall_vinnere": 6,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1078,6 +1098,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 1875000.0,
    "antall_vinnere": 6,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1090,6 +1111,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 1875000.0,
    "antall_vinnere": 6,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1102,6 +1124,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 1875000.0,
    "antall_vinnere": 6,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1114,6 +1137,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 1875000.0,
    "antall_vinnere": 6,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1126,6 +1150,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 34000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1138,6 +1163,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 34000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1150,6 +1176,7 @@
    "belop_nok": 10320000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1162,6 +1189,7 @@
    "belop_nok": 9200000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1174,6 +1202,7 @@
    "belop_nok": 3090000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1186,6 +1215,7 @@
    "belop_nok": 10500000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1198,6 +1228,7 @@
    "belop_nok": 1180000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1210,6 +1241,7 @@
    "belop_nok": 4000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1222,6 +1254,7 @@
    "belop_nok": 6720000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1234,6 +1267,7 @@
    "belop_nok": 4200000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1246,6 +1280,7 @@
    "belop_nok": 1450000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1258,6 +1293,7 @@
    "belop_nok": 1500000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1270,6 +1306,7 @@
    "belop_nok": 1500000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1282,6 +1319,7 @@
    "belop_nok": 926095.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1294,6 +1332,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 2860217.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1306,6 +1345,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 2860217.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1318,6 +1358,7 @@
    "belop_nok": 6282092.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1330,6 +1371,7 @@
    "belop_nok": 8000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1342,6 +1384,7 @@
    "belop_nok": 24317100.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 12,
    "antall_tilbud": null,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -1354,6 +1397,7 @@
    "belop_nok": 1614500.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1366,6 +1410,7 @@
    "belop_nok": 2360000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "neg-wo-call",
    "type": "can-standard"
@@ -1378,6 +1423,7 @@
    "belop_nok": 1437959.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -1390,6 +1436,7 @@
    "belop_nok": 1309970.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1402,6 +1449,7 @@
    "belop_nok": 6308708.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 5,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1414,6 +1462,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 200000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1426,6 +1475,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 200000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1438,6 +1488,7 @@
    "belop_nok": 1800000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1450,6 +1501,7 @@
    "belop_nok": 1576484.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1462,6 +1514,7 @@
    "belop_nok": 1013600.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1474,6 +1527,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 14400000.0,
    "antall_vinnere": 8,
+   "antall_kjopere": 1,
    "antall_tilbud": 11,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1486,6 +1540,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 14400000.0,
    "antall_vinnere": 8,
+   "antall_kjopere": 1,
    "antall_tilbud": 11,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1498,6 +1553,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 14400000.0,
    "antall_vinnere": 8,
+   "antall_kjopere": 1,
    "antall_tilbud": 11,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1510,6 +1566,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 14400000.0,
    "antall_vinnere": 8,
+   "antall_kjopere": 1,
    "antall_tilbud": 11,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1522,6 +1579,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 14400000.0,
    "antall_vinnere": 8,
+   "antall_kjopere": 1,
    "antall_tilbud": 11,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1534,6 +1592,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 14400000.0,
    "antall_vinnere": 8,
+   "antall_kjopere": 1,
    "antall_tilbud": 11,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1546,6 +1605,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 14400000.0,
    "antall_vinnere": 8,
+   "antall_kjopere": 1,
    "antall_tilbud": 11,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1558,6 +1618,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 14400000.0,
    "antall_vinnere": 8,
+   "antall_kjopere": 1,
    "antall_tilbud": 11,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1570,6 +1631,7 @@
    "belop_nok": 1611479.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -1582,6 +1644,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 140000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 12,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1594,6 +1657,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 140000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 12,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1606,6 +1670,7 @@
    "belop_nok": 2100000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1618,6 +1683,7 @@
    "belop_nok": 2912030.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "neg-wo-call",
    "type": "can-standard"
@@ -1630,6 +1696,7 @@
    "belop_nok": 13500000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1642,6 +1709,7 @@
    "belop_nok": 10040000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1654,6 +1722,7 @@
    "belop_nok": 20000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -2336,13 +2405,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Havforskningsinstituttet\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-02"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-02"
   }
  }
 }

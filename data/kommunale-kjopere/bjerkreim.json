@@ -1,0 +1,278 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "bjerkreim",
+ "navn": "Bjerkreim kommune",
+ "orgnr": "970490361",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "1114"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 31071600.0,
+ "antall_kunngjoringer": 4,
+ "leverandorer": [
+  {
+   "orgnr": "884205662",
+   "navn": "KJOSAVIK AS",
+   "land": "NOR",
+   "sum_alene_nok": 5500000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.5789
+  },
+  {
+   "orgnr": "914761026",
+   "navn": "NORRØNA STORKJØKKEN AS",
+   "land": "NOR",
+   "sum_alene_nok": 4000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.4211
+  },
+  {
+   "orgnr": "923622845",
+   "navn": "ASKO ROGALAND AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 2800000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "995518333",
+   "navn": "BAMA STORKJØKKEN AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 2800000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "997420470",
+   "navn": "DOMSTEIN SJØMAT AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 2800000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "996362337",
+   "navn": "DIGNIO AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 18771600.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "308200-2024",
+   "navn": "Framework agreement institutional household.",
+   "dato": "2024-05-24",
+   "leverandor": "923622845",
+   "belop_nok": null,
+   "delt_verdi_nok": 2800000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 4,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "308200-2024",
+   "navn": "Framework agreement institutional household.",
+   "dato": "2024-05-24",
+   "leverandor": "995518333",
+   "belop_nok": null,
+   "delt_verdi_nok": 2800000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 4,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "308200-2024",
+   "navn": "Framework agreement institutional household.",
+   "dato": "2024-05-24",
+   "leverandor": "997420470",
+   "belop_nok": null,
+   "delt_verdi_nok": 2800000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 4,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "788961-2024",
+   "navn": "Competition for a solution for digital home follow-up - signing of contract notice",
+   "dato": "2024-11-19",
+   "leverandor": "996362337",
+   "belop_nok": null,
+   "delt_verdi_nok": 18771600.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 9,
+   "antall_tilbud": 2,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "66034-2025",
+   "navn": "Procurement of kitchen equipment for health centres.",
+   "dato": "2025-01-30",
+   "leverandor": "914761026",
+   "belop_nok": 4000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "143681-2025",
+   "navn": "Procurement of furniture and fittings for Helsehus - Bjerkreim municipality",
+   "dato": "2025-03-05",
+   "leverandor": "884205662",
+   "belop_nok": 5500000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "0 av 6 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.0,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "konsentrasjon",
+   "tekst": "KJOSAVIK AS har 58% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "923622845": {
+   "navn": "ASKO ROGALAND AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1972-09-01",
+   "kommune": "GJESDAL",
+   "naering": "Engroshandel med bredt utvalg av nærings- og nytelsesmidler",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "995518333": {
+   "navn": "BAMA STORKJØKKEN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2010-05-11",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med frukt og grønnsaker",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "997420470": {
+   "navn": "DOMSTEIN SJØMAT AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2011-09-26",
+   "kommune": "KINN",
+   "naering": "Frysing og videre bearbeiding av fisk, skalldyr og bløtdyr",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "996362337": {
+   "navn": "DIGNIO AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2010-12-12",
+   "kommune": "OSLO",
+   "naering": "Dataprogrammeringstjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "914761026": {
+   "navn": "NORRØNA STORKJØKKEN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1976-04-28",
+   "kommune": "STAVANGER",
+   "naering": "Engroshandel med maskiner og utstyr ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "884205662": {
+   "navn": "KJOSAVIK AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2002-01-02",
+   "kommune": "SOLA",
+   "naering": "Engroshandel med innsatsvarer ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Bjerkreim kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

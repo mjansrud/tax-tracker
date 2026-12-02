@@ -1,0 +1,414 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "ringebu",
+ "navn": "Ringebu kommune",
+ "orgnr": "939864970",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "3439"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 57918300.0,
+ "antall_kunngjoringer": 7,
+ "leverandorer": [
+  {
+   "orgnr": "925638153",
+   "navn": "WATTN AS",
+   "land": "NOR",
+   "sum_alene_nok": 32000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.8889
+  },
+  {
+   "orgnr": "985601976",
+   "navn": "LIFTCO AS",
+   "land": "NOR",
+   "sum_alene_nok": 4000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.1111
+  },
+  {
+   "orgnr": "916488386",
+   "navn": "NORDIC TEXTILE GROUP AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 3300000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "980656616",
+   "navn": "BYGGMAKKER HANDEL AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 3300000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": null,
+   "navn": "Byggmakker Handel",
+   "land": null,
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 3300000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "993606650",
+   "navn": "BDO AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 5116300.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "980211282",
+   "navn": "DELOITTE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 5116300.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "983625185",
+   "navn": "ELEKTROMEDISINSK SERVICE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 5702000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "BEDR",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "916950381",
+   "navn": "LYRECO NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 4800000.0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "917219990",
+   "navn": "NORWEGIAN AGRO MACHINERY AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 3000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "32565-2024",
+   "navn": "Tender documentation: Workwear, shoes, protective equipment and flat textiles.",
+   "dato": "2024-01-05",
+   "leverandor": "916488386",
+   "belop_nok": null,
+   "delt_verdi_nok": 3300000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": null,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "32565-2024",
+   "navn": "Tender documentation: Workwear, shoes, protective equipment and flat textiles.",
+   "dato": "2024-01-05",
+   "leverandor": "980656616",
+   "belop_nok": null,
+   "delt_verdi_nok": 3300000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": null,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "32565-2024",
+   "navn": "Tender documentation: Workwear, shoes, protective equipment and flat textiles.",
+   "dato": "2024-01-05",
+   "leverandor": "BYGGMAKKER HANDEL",
+   "belop_nok": null,
+   "delt_verdi_nok": 3300000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": null,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "343035-2024",
+   "navn": "Procurement of electricity - Ringebu municipality",
+   "dato": "2023-11-09",
+   "leverandor": "925638153",
+   "belop_nok": 32000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "388583-2024",
+   "navn": "Framework agreement for the purchase of audit services.",
+   "dato": "2024-06-25",
+   "leverandor": "993606650",
+   "belop_nok": null,
+   "delt_verdi_nok": 5116300.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 2,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "388583-2024",
+   "navn": "Framework agreement for the purchase of audit services.",
+   "dato": "2024-06-25",
+   "leverandor": "980211282",
+   "belop_nok": null,
+   "delt_verdi_nok": 5116300.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 2,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "518425-2024",
+   "navn": "Contract award - Inspection and service of medical equipment",
+   "dato": "2024-08-29",
+   "leverandor": "983625185",
+   "belop_nok": null,
+   "delt_verdi_nok": 5702000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 6,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "133982-2025",
+   "navn": "Contract award - Consumables and supplies for offices, archiving and school RK, SFK & NFK",
+   "dato": "2025-02-28",
+   "leverandor": "916950381",
+   "belop_nok": null,
+   "delt_verdi_nok": 4800000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 3,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "191315-2026",
+   "navn": "Competition - Fire engine for Midt-Gudbrandsdal Fire Brigade (new notice)",
+   "dato": "2026-02-13",
+   "leverandor": "985601976",
+   "belop_nok": 4000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "821873-2026",
+   "navn": "RING-26-01 Leasing tractors (new notice)",
+   "dato": "2026-11-25",
+   "leverandor": "917219990",
+   "belop_nok": null,
+   "delt_verdi_nok": 3000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 2,
+   "antall_tilbud": 5,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "2 av 7 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.286,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "konsentrasjon",
+   "tekst": "WATTN AS har 89% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "916488386": {
+   "navn": "NORDIC TEXTILE GROUP AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2015-11-10",
+   "kommune": "BERGEN",
+   "naering": "Engroshandel med tekstiler og utstyrsvarer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "980656616": {
+   "navn": "BYGGMAKKER HANDEL AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1999-02-09",
+   "kommune": "LILLESTRØM",
+   "naering": "Engroshandel med tømmer, trelast, byggevarer og sanitærutstyr",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "925638153": {
+   "navn": "WATTN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2020-08-19",
+   "kommune": "ÅLESUND",
+   "naering": "Handel med elektrisitet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "993606650": {
+   "navn": "BDO AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2009-01-05",
+   "kommune": "OSLO",
+   "naering": "Revisjon",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "980211282": {
+   "navn": "DELOITTE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1998-10-01",
+   "kommune": "OSLO",
+   "naering": "Revisjon",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "983625185": {
+   "navn": "ELEKTROMEDISINSK SERVICE AS",
+   "type": "BEDR",
+   "overordnet": "983542840",
+   "stiftet": null,
+   "kommune": null,
+   "naering": "Produksjon av medisinske og tanntekniske instrumenter og utstyr",
+   "konkurs": null,
+   "under_avvikling": null,
+   "kilde": "brreg"
+  },
+  "916950381": {
+   "navn": "LYRECO NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1971-08-20",
+   "kommune": "LØRENSKOG",
+   "naering": "Engroshandel med andre husholdningsvarer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "985601976": {
+   "navn": "LIFTCO AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2003-03-10",
+   "kommune": "SARPSBORG",
+   "naering": "Reparasjon og vedlikehold av maskiner",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "917219990": {
+   "navn": "NORWEGIAN AGRO MACHINERY AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2016-04-18",
+   "kommune": "LILLESTRØM",
+   "naering": "Engroshandel med maskiner og utstyr til jordbruk og skogbruk",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Ringebu kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

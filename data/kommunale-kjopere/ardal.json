@@ -1,0 +1,269 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "ardal",
+ "navn": "Årdal kommune",
+ "orgnr": "954679721",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "4643"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 72500000.0,
+ "antall_kunngjoringer": 2,
+ "leverandorer": [
+  {
+   "orgnr": "982410339",
+   "navn": "VISMA ENTERPRISE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 2500000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "881886472",
+   "navn": "NETCOMPANY NORWAY AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 2500000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "979793049",
+   "navn": "ITEAM 10 AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 70000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "983089771",
+   "navn": "AGNITIO AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 70000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "992002565",
+   "navn": "EBRU TECHNOLOGIES AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 70000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "964784477",
+   "navn": "VOSS KOMMUNIKASJON AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 70000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "215339-2024",
+   "navn": "Child protection system",
+   "dato": "2024-04-11",
+   "leverandor": "982410339",
+   "belop_nok": null,
+   "delt_verdi_nok": 2500000.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "215339-2024",
+   "navn": "Child protection system",
+   "dato": "2024-04-11",
+   "leverandor": "881886472",
+   "belop_nok": null,
+   "delt_verdi_nok": 2500000.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "359131-2025",
+   "navn": "ICT products and services for Årdal and Lærdal municipalities, framework agreement.",
+   "dato": "2025-05-28",
+   "leverandor": "979793049",
+   "belop_nok": null,
+   "delt_verdi_nok": 70000000.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "359131-2025",
+   "navn": "ICT products and services for Årdal and Lærdal municipalities, framework agreement.",
+   "dato": "2025-05-28",
+   "leverandor": "983089771",
+   "belop_nok": null,
+   "delt_verdi_nok": 70000000.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "359131-2025",
+   "navn": "ICT products and services for Årdal and Lærdal municipalities, framework agreement.",
+   "dato": "2025-05-28",
+   "leverandor": "992002565",
+   "belop_nok": null,
+   "delt_verdi_nok": 70000000.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "359131-2025",
+   "navn": "ICT products and services for Årdal and Lærdal municipalities, framework agreement.",
+   "dato": "2025-05-28",
+   "leverandor": "964784477",
+   "belop_nok": null,
+   "delt_verdi_nok": 70000000.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "0 av 6 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.0,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "982410339": {
+   "navn": "VISMA ENTERPRISE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2000-09-20",
+   "kommune": "OSLO",
+   "naering": "Utgivelse av annen programvare",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "881886472": {
+   "navn": "NETCOMPANY NORWAY AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2000-03-23",
+   "kommune": "OSLO",
+   "naering": "Konsulentvirksomhet tilknyttet informasjonsteknologi og forvaltning og drift av it-systemer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "979793049": {
+   "navn": "ITEAM 10 AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": null,
+   "naering": null,
+   "konkurs": null,
+   "under_avvikling": null,
+   "kilde": "brreg"
+  },
+  "983089771": {
+   "navn": "AGNITIO AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": null,
+   "naering": null,
+   "konkurs": null,
+   "under_avvikling": null,
+   "kilde": "brreg"
+  },
+  "992002565": {
+   "navn": "EBRU TECHNOLOGIES AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2007-11-21",
+   "kommune": "AUSTEVOLL",
+   "naering": "Konsulentvirksomhet tilknyttet informasjonsteknologi og forvaltning og drift av it-systemer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "964784477": {
+   "navn": "VOSS KOMMUNIKASJON AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1992-09-02",
+   "kommune": "VOSS",
+   "naering": "Engroshandel med informasjons- og kommunikasjonsteknologiutstyr",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Årdal kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "sorreisa",
+ "navn": "Sørreisa kommune",
+ "orgnr": "940755603",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "5526"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 1200000.0,
+ "antall_kunngjoringer": 1,
+ "leverandorer": [
+  {
+   "orgnr": "980077640",
+   "navn": "BERGEN CAPITAL MANAGEMENT AS",
+   "land": "NOR",
+   "sum_alene_nok": 1200000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 1,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 1.0
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "154078-2026",
+   "navn": "A contract shall be signed for the management of the municipality ́s debt portfolio with Bergen Capital Management AS",
+   "dato": "2026-03-05",
+   "leverandor": "980077640",
+   "belop_nok": 1200000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "neg-wo-call",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "1 av 1 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 1.0,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "direkte_anskaffelse",
+   "tekst": "1 tildelinger uten forutgående konkurranse, til sammen 1 mill. kr der verdien er oppgitt.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "konsentrasjon",
+   "tekst": "BERGEN CAPITAL MANAGEMENT AS har 100% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "980077640": {
+   "navn": "BERGEN CAPITAL MANAGEMENT AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1998-08-24",
+   "kommune": "BERGEN",
+   "naering": "Verdipapirmegling",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Sørreisa kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

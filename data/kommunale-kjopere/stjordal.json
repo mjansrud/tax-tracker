@@ -1,0 +1,269 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "stjordal",
+ "navn": "Stjørdal kommune",
+ "orgnr": "939958851",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "5035"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 1178802500.0,
+ "antall_kunngjoringer": 3,
+ "leverandorer": [
+  {
+   "orgnr": "910478656",
+   "navn": "AHLSELL NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 6500000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "980386996",
+   "navn": "TESS NORD AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 6500000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "933287335",
+   "navn": "VISMA FLYT AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 152302500.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "927384302",
+   "navn": "AIDN AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 152302500.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "933012867",
+   "navn": "TIETO NORWAY AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 152302500.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "965336796",
+   "navn": "NORSK MEDISINALDEPOT AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 1020000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "592152-2024",
+   "navn": "Work and visibility clothing",
+   "dato": "2024-10-02",
+   "leverandor": "910478656",
+   "belop_nok": null,
+   "delt_verdi_nok": 6500000.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 8,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "592152-2024",
+   "navn": "Work and visibility clothing",
+   "dato": "2024-10-02",
+   "leverandor": "980386996",
+   "belop_nok": null,
+   "delt_verdi_nok": 6500000.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 8,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "132096-2026",
+   "navn": "Procurement of \"Future EPJ\"",
+   "dato": "2026-02-16",
+   "leverandor": "933287335",
+   "belop_nok": null,
+   "delt_verdi_nok": 152302500.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 23,
+   "antall_tilbud": 3,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "132096-2026",
+   "navn": "Procurement of \"Future EPJ\"",
+   "dato": "2026-02-16",
+   "leverandor": "927384302",
+   "belop_nok": null,
+   "delt_verdi_nok": 152302500.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 23,
+   "antall_tilbud": 3,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "132096-2026",
+   "navn": "Procurement of \"Future EPJ\"",
+   "dato": "2026-02-16",
+   "leverandor": "933012867",
+   "belop_nok": null,
+   "delt_verdi_nok": 152302500.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 23,
+   "antall_tilbud": 3,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "259865-2026",
+   "navn": "Medicine and multi-dose (Storby 2)",
+   "dato": "2026-04-13",
+   "leverandor": "965336796",
+   "belop_nok": null,
+   "delt_verdi_nok": 1020000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 89,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "0 av 6 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.0,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "910478656": {
+   "navn": "AHLSELL NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1986-05-22",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med jernvarer, rørleggerartikler og oppvarmingsutstyr",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "980386996": {
+   "navn": "TESS NORD AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1998-12-04",
+   "kommune": "ÅLESUND",
+   "naering": "Engroshandel med maskiner og utstyr ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "933287335": {
+   "navn": "VISMA FLYT AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2024-01-02",
+   "kommune": "OSLO",
+   "naering": "Dataprogrammeringstjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "927384302": {
+   "navn": "AIDN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2021-05-26",
+   "kommune": "BODØ",
+   "naering": "Dataprogrammeringstjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "933012867": {
+   "navn": "TIETO NORWAY AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1982-09-10",
+   "kommune": "BÆRUM",
+   "naering": "Konsulentvirksomhet tilknyttet informasjonsteknologi og forvaltning og drift av it-systemer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "965336796": {
+   "navn": "NORSK MEDISINALDEPOT AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1992-11-15",
+   "kommune": "OSLO",
+   "naering": "Detaljhandel med apotekvarer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Stjørdal kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

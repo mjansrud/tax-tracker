@@ -1,0 +1,110 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "trysil",
+ "navn": "Trysil kommune",
+ "orgnr": "864948502",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "3421"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 3000000.0,
+ "antall_kunngjoringer": 1,
+ "leverandorer": [
+  {
+   "orgnr": "870897332",
+   "navn": "DEKKTEAM AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 3000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "927376954",
+   "navn": "BRØDRENE BAKKES BILVERKSTED AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 3000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "106233-2024",
+   "navn": "TR-23-09 Service and workshop services and tyres for municipal vehicles.",
+   "dato": "2024-02-01",
+   "leverandor": "870897332",
+   "belop_nok": null,
+   "delt_verdi_nok": 3000000.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 1,
+   "antall_tilbud": null,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "106233-2024",
+   "navn": "TR-23-09 Service and workshop services and tyres for municipal vehicles.",
+   "dato": "2024-02-01",
+   "leverandor": "927376954",
+   "belop_nok": null,
+   "delt_verdi_nok": 3000000.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 1,
+   "antall_tilbud": null,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [],
+ "aktorer": {
+  "870897332": {
+   "navn": "DEKKTEAM AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1994-04-14",
+   "kommune": "ULLENSAKER",
+   "naering": "Detaljhandel med deler og utstyr til motorvogner",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "927376954": {
+   "navn": "BRØDRENE BAKKES BILVERKSTED AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2021-06-07",
+   "kommune": "TRYSIL",
+   "naering": "Reparasjon og vedlikehold av motorvogner",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Trysil kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

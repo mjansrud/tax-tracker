@@ -1,0 +1,84 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "dielddanuori-suohkan-tjeldsund",
+ "navn": "Dielddanuori suohkan - Tjeldsund kommune",
+ "orgnr": "959469326",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "5512"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 25000000.0,
+ "antall_kunngjoringer": 1,
+ "leverandorer": [
+  {
+   "orgnr": "983060072",
+   "navn": "KINNARPS AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 25000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "786378-2026",
+   "navn": "Purchase of office and meeting room furniture for Harstad municipality.",
+   "dato": "2026-11-06",
+   "leverandor": "983060072",
+   "belop_nok": null,
+   "delt_verdi_nok": 25000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 6,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "0 av 1 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.0,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "983060072": {
+   "navn": "KINNARPS AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2001-02-05",
+   "kommune": "BÆRUM",
+   "naering": "Engroshandel med husholdnings-, kontor- og butikkmøbler, gulvtepper og belysningsutstyr",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Dielddanuori suohkan - Tjeldsund kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

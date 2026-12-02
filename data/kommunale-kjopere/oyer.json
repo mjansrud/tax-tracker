@@ -1,0 +1,84 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "oyer",
+ "navn": "Øyer kommune",
+ "orgnr": "961381185",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "3440"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 5702000.0,
+ "antall_kunngjoringer": 1,
+ "leverandorer": [
+  {
+   "orgnr": "983625185",
+   "navn": "ELEKTROMEDISINSK SERVICE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 5702000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "BEDR",
+   "andel_av_sum_alene": null
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "518425-2024",
+   "navn": "Contract award - Inspection and service of medical equipment",
+   "dato": "2024-08-29",
+   "leverandor": "983625185",
+   "belop_nok": null,
+   "delt_verdi_nok": 5702000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 6,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "0 av 1 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.0,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "983625185": {
+   "navn": "ELEKTROMEDISINSK SERVICE AS",
+   "type": "BEDR",
+   "overordnet": "983542840",
+   "stiftet": null,
+   "kommune": null,
+   "naering": "Produksjon av medisinske og tanntekniske instrumenter og utstyr",
+   "konkurs": null,
+   "under_avvikling": null,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Øyer kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

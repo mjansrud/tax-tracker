@@ -48,6 +48,10 @@ def logg(*a):
 
 
 # ---------------------------------------------------------------- HTTP
+import http.client as _hc
+http_client_feil = _hc.HTTPException
+
+
 def http(url, data=None, headers=None, cache=True, forsok=4):
     nokkel = hashlib.sha1((url + (data.decode() if data else "")).encode()).hexdigest()
     sti = os.path.join(CACHE, nokkel)
@@ -78,7 +82,7 @@ def http(url, data=None, headers=None, cache=True, forsok=4):
                 time.sleep(2 ** (i + 1))
                 continue
             return e.code, e.read()
-        except (urllib.error.URLError, TimeoutError) as e:
+        except (urllib.error.URLError, TimeoutError, ConnectionError, http_client_feil) as e:
             if i < forsok - 1:
                 time.sleep(2 ** (i + 1))
                 continue

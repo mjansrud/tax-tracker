@@ -1,0 +1,453 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "fhi",
+ "navn": "Folkehelseinstituttet",
+ "orgnr": null,
+ "budsjett": {
+  "kapittel": 745
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 124800000.0,
+ "antall_kunngjoringer": 9,
+ "leverandorer": [
+  {
+   "orgnr": "927344769",
+   "navn": "ORBIFY.AI AS",
+   "land": "NOR",
+   "sum_alene_nok": 55000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.4516
+  },
+  {
+   "orgnr": "989590014",
+   "navn": "F24 NORDICS AS",
+   "land": "NOR",
+   "sum_alene_nok": 25000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.2053
+  },
+  {
+   "orgnr": "917719993",
+   "navn": "4SERVICE EIR RENHOLD AS",
+   "land": "NOR",
+   "sum_alene_nok": 22800000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.1872
+  },
+  {
+   "orgnr": "981059794",
+   "navn": "MATRIKS AS",
+   "land": "NOR",
+   "sum_alene_nok": 15000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.1232
+  },
+  {
+   "orgnr": "919981210",
+   "navn": "BIO-RAD NORWAY AS",
+   "land": "NOR",
+   "sum_alene_nok": 4000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0328
+  },
+  {
+   "orgnr": "986303065",
+   "navn": "A-2 NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "984145047",
+   "navn": "BEARINGPOINT NORWAY AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": null,
+   "navn": "Seqirus UK Lmited",
+   "land": "GBR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "981062310",
+   "navn": "BIOMERIEUX NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 3000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "976814355",
+   "navn": "BIONOR LABORATORIES AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 3000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "986400990",
+   "navn": "THERMO FISHER DIAGNOSTICS AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 3000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "103645-2024",
+   "navn": "Contract award - 23/02583 - System architect for project - FHI",
+   "dato": "2024-01-31",
+   "leverandor": "986303065",
+   "belop_nok": null,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": null,
+   "prosedyre": "restricted",
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 1.0
+  },
+  {
+   "kunngjoring": "106314-2024",
+   "navn": "23/02583 - Developer for project - FHI",
+   "dato": "2024-02-15",
+   "leverandor": "984145047",
+   "belop_nok": null,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 2,
+   "antall_tilbud": null,
+   "prosedyre": "restricted",
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 1.0
+  },
+  {
+   "kunngjoring": "379669-2024",
+   "navn": "Cleaning services for the Norwegian Institute of Public Health (FHI) in Oslo.",
+   "dato": "2024-06-26",
+   "leverandor": "917719993",
+   "belop_nok": 22800000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "502443-2024",
+   "navn": "Enhanced quadrivalent vaccine against seasonal flu for the 2024-2025 season.",
+   "dato": "2024-08-21",
+   "leverandor": "SEQIRUS UK LMITED",
+   "belop_nok": null,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 2,
+   "antall_tilbud": 1,
+   "prosedyre": "oth-single",
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 1.0
+  },
+  {
+   "kunngjoring": "755892-2025",
+   "navn": "Crisis Support Tool",
+   "dato": "2025-11-06",
+   "leverandor": "989590014",
+   "belop_nok": 25000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 7,
+   "antall_tilbud": 1,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "769086-2025",
+   "navn": "Case handling system",
+   "dato": "2025-11-03",
+   "leverandor": "927344769",
+   "belop_nok": 55000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 4,
+   "antall_tilbud": 4,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "803557-2025",
+   "navn": "25/01335 Framework agreement for antibiotic products for resistance provision - The Norwegian Institute of Public Health",
+   "dato": "2025-10-27",
+   "leverandor": "981062310",
+   "belop_nok": null,
+   "delt_verdi_nok": 3000000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "803557-2025",
+   "navn": "25/01335 Framework agreement for antibiotic products for resistance provision - The Norwegian Institute of Public Health",
+   "dato": "2025-10-27",
+   "leverandor": "976814355",
+   "belop_nok": null,
+   "delt_verdi_nok": 3000000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "803557-2025",
+   "navn": "25/01335 Framework agreement for antibiotic products for resistance provision - The Norwegian Institute of Public Health",
+   "dato": "2025-10-27",
+   "leverandor": "986400990",
+   "belop_nok": null,
+   "delt_verdi_nok": 3000000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "167089-2026",
+   "navn": "Contract award - 25/02644 Procurement of Ultra-High-Performance Liquid Chromatograpgy Tandem Mass Spectrometry - FHI",
+   "dato": "2026-03-05",
+   "leverandor": "981059794",
+   "belop_nok": 15000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "664174-2026",
+   "navn": "26/02086 Plate based qPCR machines for FHI - New notice",
+   "dato": "2026-09-25",
+   "leverandor": "919981210",
+   "belop_nok": 4000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "2 av 9 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.222,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "konsentrasjon",
+   "tekst": "ORBIFY.AI AS har 45% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "986303065": {
+   "navn": "A-2 NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2003-11-03",
+   "kommune": "OSLO",
+   "naering": "Bedriftsrådgivning og annen administrativ rådgivning",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "984145047": {
+   "navn": "BEARINGPOINT NORWAY AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2002-01-08",
+   "kommune": "OSLO",
+   "naering": "Bedriftsrådgivning og annen administrativ rådgivning",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "917719993": {
+   "navn": "4SERVICE EIR RENHOLD AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2016-06-24",
+   "kommune": "OSLO",
+   "naering": "Rengjøring av bygninger",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "989590014": {
+   "navn": "F24 NORDICS AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2006-03-06",
+   "kommune": "TRONDHEIM",
+   "naering": "Dataprogrammeringstjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "927344769": {
+   "navn": "ORBIFY.AI AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2021-06-08",
+   "kommune": "SANDEFJORD",
+   "naering": "Dataprogrammeringstjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "981062310": {
+   "navn": "BIOMERIEUX NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1999-08-31",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med apotekvarer og medisinske varer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "976814355": {
+   "navn": "BIONOR LABORATORIES AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1996-07-01",
+   "kommune": "SKIEN",
+   "naering": "Teknisk prøving og analyse",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "986400990": {
+   "navn": "THERMO FISHER DIAGNOSTICS AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2003-12-09",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med apotekvarer og medisinske varer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "981059794": {
+   "navn": "MATRIKS AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1999-09-06",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med maskiner og utstyr ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "919981210": {
+   "navn": "BIO-RAD NORWAY AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2017-11-20",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med apotekvarer og medisinske varer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Folkehelseinstituttet\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

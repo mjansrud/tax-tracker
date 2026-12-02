@@ -1,0 +1,121 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "balsfjord",
+ "navn": "Balsfjord kommune",
+ "orgnr": "940208580",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "5532"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 700000000.0,
+ "antall_kunngjoringer": 2,
+ "leverandorer": [
+  {
+   "orgnr": "927384302",
+   "navn": "AIDN AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 250000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "970896856",
+   "navn": "KLP SKADEFORSIKRING AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 450000000.0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "835191-2025",
+   "navn": "2025/224 - Procurement of electronic patient journal (EPJ).",
+   "dato": "2025-12-12",
+   "leverandor": "927384302",
+   "belop_nok": null,
+   "delt_verdi_nok": 250000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 22,
+   "antall_tilbud": null,
+   "prosedyre": "comp-dial",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "710000-2026",
+   "navn": "Framework agreement for personal injury and property damage insurance.",
+   "dato": "2026-10-13",
+   "leverandor": "970896856",
+   "belop_nok": null,
+   "delt_verdi_nok": 450000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 23,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "1 av 1 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 1.0,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "927384302": {
+   "navn": "AIDN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2021-05-26",
+   "kommune": "BODØ",
+   "naering": "Dataprogrammeringstjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "970896856": {
+   "navn": "KLP SKADEFORSIKRING AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1994-02-15",
+   "kommune": "OSLO",
+   "naering": "Skadeforsikring",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Balsfjord kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

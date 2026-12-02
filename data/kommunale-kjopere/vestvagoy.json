@@ -1,0 +1,307 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "vestvagoy",
+ "navn": "Vestvågøy kommune",
+ "orgnr": "942570619",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "1860"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 744300000.0,
+ "antall_kunngjoringer": 6,
+ "leverandorer": [
+  {
+   "orgnr": "983044778",
+   "navn": "APOTEK 1 GRUPPEN AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 5500000.0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "945757280",
+   "navn": "Brødrene Dahl A/S",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 4800000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "977070260",
+   "navn": "TRIGONOR AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 10000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "986546332",
+   "navn": "LEKOLAR AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 10000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "975872378",
+   "navn": "MASKE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 2,
+   "antall_delte": 2,
+   "sum_delt_nok": 260000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "939003983",
+   "navn": "SERVICENORD ENGROS AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 464000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": null,
+   "navn": "Servicenord Engros AS",
+   "land": null,
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 464000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": null
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "313712-2024",
+   "navn": "2023/9253 - Procurement of medicines, associated products and packing single dose and multi-dose.",
+   "dato": "2024-05-28",
+   "leverandor": "983044778",
+   "belop_nok": null,
+   "delt_verdi_nok": 5500000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 14,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "721183-2024",
+   "navn": "2024/4547 Framework agreement traffic signs and assembly equipment.",
+   "dato": "2024-11-26",
+   "leverandor": "945757280",
+   "belop_nok": null,
+   "delt_verdi_nok": 4800000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 7,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "355935-2025",
+   "navn": "2025/306 - Procurement of art materials and toys for schools and nurseries.",
+   "dato": "2025-05-05",
+   "leverandor": "977070260",
+   "belop_nok": null,
+   "delt_verdi_nok": 10000000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 9,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "355935-2025",
+   "navn": "2025/306 - Procurement of art materials and toys for schools and nurseries.",
+   "dato": "2025-05-05",
+   "leverandor": "986546332",
+   "belop_nok": null,
+   "delt_verdi_nok": 10000000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 9,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "427364-2025",
+   "navn": "2024/7257 - Framework agreement for cleaning and maintenance products.",
+   "dato": "2025-05-23",
+   "leverandor": "975872378",
+   "belop_nok": null,
+   "delt_verdi_nok": 80000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 11,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "548834-2025",
+   "navn": "2025/969 - Procurement of institutional households/groceries",
+   "dato": "2025-07-10",
+   "leverandor": "939003983",
+   "belop_nok": null,
+   "delt_verdi_nok": 464000000.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 12,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "548834-2025",
+   "navn": "2025/969 - Procurement of institutional households/groceries",
+   "dato": "2025-07-10",
+   "leverandor": "SERVICENORD ENGROS AS",
+   "belop_nok": null,
+   "delt_verdi_nok": 464000000.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 12,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "555941-2026",
+   "navn": "2025/5359 - Procurement of medical consumables",
+   "dato": "2026-07-09",
+   "leverandor": "975872378",
+   "belop_nok": null,
+   "delt_verdi_nok": 180000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 13,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "1 av 8 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.125,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "983044778": {
+   "navn": "APOTEK 1 GRUPPEN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2001-02-01",
+   "kommune": "LØRENSKOG",
+   "naering": "Detaljhandel med apotekvarer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "945757280": {
+   "navn": "Brødrene Dahl A/S",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1987-11-30",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med jernvarer, rørleggerartikler og oppvarmingsutstyr",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "977070260": {
+   "navn": "TRIGONOR AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1997-01-02",
+   "kommune": "MOSS",
+   "naering": "Engroshandel med andre husholdningsvarer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "986546332": {
+   "navn": "LEKOLAR AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2004-02-02",
+   "kommune": "TØNSBERG",
+   "naering": "Engroshandel med andre husholdningsvarer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "975872378": {
+   "navn": "MASKE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1995-06-28",
+   "kommune": "TRONDHEIM",
+   "naering": "Engroshandel med andre husholdningsvarer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "939003983": {
+   "navn": "SERVICENORD ENGROS AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1986-05-02",
+   "kommune": "HARSTAD",
+   "naering": "Engroshandel med bredt utvalg av nærings- og nytelsesmidler",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Vestvågøy kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

@@ -564,6 +564,223 @@
     "departement": "Kunnskapsdepartementet",
     "kapittel": 260
    }
+  },
+  {
+   "id": "nve",
+   "navn": "Norges vassdrags- og energidirektorat",
+   "ted_sok": [
+    "Norges vassdrags- og energidirektorat"
+   ],
+   "budsjett": {
+    "kapittel": 1820
+   }
+  },
+  {
+   "id": "bufdir",
+   "navn": "Barne-, ungdoms- og familiedirektoratet",
+   "ted_sok": [
+    "Barne-, ungdoms- og familiedirektoratet",
+    "Barne-, ungdoms- og familieetaten"
+   ],
+   "budsjett": {
+    "kapittel": 858
+   }
+  },
+  {
+   "id": "imdi",
+   "navn": "Integrerings- og mangfoldsdirektoratet",
+   "ted_sok": [
+    "Integrerings- og mangfoldsdirektoratet"
+   ],
+   "budsjett": {
+    "kapittel": 670
+   }
+  },
+  {
+   "id": "udir",
+   "navn": "Utdanningsdirektoratet",
+   "ted_sok": [
+    "Utdanningsdirektoratet"
+   ],
+   "budsjett": {
+    "kapittel": 220
+   }
+  },
+  {
+   "id": "dsb",
+   "navn": "Direktoratet for samfunnssikkerhet og beredskap",
+   "ted_sok": [
+    "Direktoratet for samfunnssikkerhet og beredskap"
+   ],
+   "budsjett": {
+    "kapittel": 451
+   }
+  },
+  {
+   "id": "fhi",
+   "navn": "Folkehelseinstituttet",
+   "ted_sok": [
+    "Folkehelseinstituttet"
+   ],
+   "budsjett": {
+    "kapittel": 745
+   }
+  },
+  {
+   "id": "riksantikvaren",
+   "navn": "Riksantikvaren",
+   "ted_sok": [
+    "Riksantikvaren"
+   ],
+   "budsjett": {
+    "kapittel": 1429
+   }
+  },
+  {
+   "id": "sjofartsdirektoratet",
+   "navn": "Sjøfartsdirektoratet",
+   "ted_sok": [
+    "Sjøfartsdirektoratet"
+   ],
+   "budsjett": {
+    "kapittel": 910
+   }
+  },
+  {
+   "id": "luftfartstilsynet",
+   "navn": "Luftfartstilsynet",
+   "ted_sok": [
+    "Luftfartstilsynet"
+   ],
+   "budsjett": {
+    "kapittel": 1313
+   }
+  },
+  {
+   "id": "norad",
+   "navn": "Norad",
+   "ted_sok": [
+    "Direktoratet for utviklingssamarbeid",
+    "Norad"
+   ],
+   "budsjett": {
+    "kapittel": 141
+   }
+  },
+  {
+   "id": "hkdir",
+   "navn": "Direktoratet for høyere utdanning og kompetanse",
+   "ted_sok": [
+    "Direktoratet for høyere utdanning og kompetanse"
+   ],
+   "budsjett": {
+    "kapittel": 256
+   }
+  },
+  {
+   "id": "statsforvalterne",
+   "navn": "Statsforvalterne",
+   "ted_sok": [
+    "Statsforvalteren"
+   ],
+   "budsjett": {
+    "kapittel": 1520
+   }
+  },
+  {
+   "id": "kulturdirektoratet",
+   "navn": "Kulturdirektoratet",
+   "ted_sok": [
+    "Kulturdirektoratet"
+   ],
+   "budsjett": {
+    "kapittel": 320
+   }
+  },
+  {
+   "id": "husbanken",
+   "navn": "Husbanken",
+   "ted_sok": [
+    "Husbanken"
+   ],
+   "budsjett": {
+    "kapittel": 2412
+   }
+  },
+  {
+   "id": "landbruksdirektoratet",
+   "navn": "Landbruksdirektoratet",
+   "ted_sok": [
+    "Landbruksdirektoratet"
+   ],
+   "budsjett": {
+    "kapittel": 1142
+   }
+  },
+  {
+   "id": "nsm",
+   "navn": "Nasjonal sikkerhetsmyndighet",
+   "ted_sok": [
+    "Nasjonal sikkerhetsmyndighet"
+   ],
+   "budsjett": {
+    "kapittel": 457
+   }
+  },
+  {
+   "id": "brreg",
+   "navn": "Brønnøysundregistrene",
+   "ted_sok": [
+    "Brønnøysundregistrene"
+   ],
+   "budsjett": {
+    "kapittel": 904
+   }
+  },
+  {
+   "id": "avinor",
+   "navn": "Avinor",
+   "ted_sok": [
+    "Avinor"
+   ],
+   "budsjett": {
+    "node": "mottaker-avinor",
+    "merknad": "Statlig selskap som får tilskudd eller kjøp over budsjettet og kjøper inn selv"
+   }
+  },
+  {
+   "id": "nrk",
+   "navn": "NRK",
+   "ted_sok": [
+    "Norsk rikskringkasting"
+   ],
+   "budsjett": {
+    "node": "mottaker-nrk",
+    "merknad": "Statlig selskap som får tilskudd eller kjøp over budsjettet og kjøper inn selv"
+   }
+  },
+  {
+   "id": "enova",
+   "navn": "Enova",
+   "ted_sok": [
+    "Enova"
+   ],
+   "budsjett": {
+    "node": "mottaker-enova",
+    "merknad": "Statlig selskap som får tilskudd eller kjøp over budsjettet og kjøper inn selv"
+   }
+  },
+  {
+   "id": "vy",
+   "navn": "Vygruppen",
+   "ted_sok": [
+    "Vygruppen",
+    "Vy Tog"
+   ],
+   "budsjett": {
+    "node": "tog-984661177",
+    "merknad": "Statlig selskap som får tilskudd eller kjøp over budsjettet og kjøper inn selv"
+   }
   }
  ]
 }

@@ -1,0 +1,380 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "hitra",
+ "navn": "Hitra kommune",
+ "orgnr": "938772924",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "5056"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 30000000.0,
+ "antall_kunngjoringer": 1,
+ "leverandorer": [
+  {
+   "orgnr": "920728308",
+   "navn": "LIAN ANLEGGSERVICE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 30000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "990944377",
+   "navn": "KN ENTREPRENØR AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 30000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "923038612",
+   "navn": "SAH UTLEIE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 30000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "994606840",
+   "navn": "DAG ALFRED HERFJORD",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 30000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "ENK",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "989847279",
+   "navn": "SØRLIE TRAKTORDRIFT",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 30000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "ENK",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "929621727",
+   "navn": "KJØLSØ ANLEGG AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 30000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "985217092",
+   "navn": "HENRIK SNILDAL NORDSÆTHER",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 30000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "ENK",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "918698965",
+   "navn": "HAUGLAND MASKIN AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 30000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "930307424",
+   "navn": "SMÅGE DRIFT AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 30000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "779074-2026",
+   "navn": "Winter maintenance",
+   "dato": "2026-11-03",
+   "leverandor": "920728308",
+   "belop_nok": null,
+   "delt_verdi_nok": 30000000.0,
+   "antall_vinnere": 9,
+   "antall_kjopere": 1,
+   "antall_tilbud": 9,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "779074-2026",
+   "navn": "Winter maintenance",
+   "dato": "2026-11-03",
+   "leverandor": "990944377",
+   "belop_nok": null,
+   "delt_verdi_nok": 30000000.0,
+   "antall_vinnere": 9,
+   "antall_kjopere": 1,
+   "antall_tilbud": 9,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "779074-2026",
+   "navn": "Winter maintenance",
+   "dato": "2026-11-03",
+   "leverandor": "923038612",
+   "belop_nok": null,
+   "delt_verdi_nok": 30000000.0,
+   "antall_vinnere": 9,
+   "antall_kjopere": 1,
+   "antall_tilbud": 9,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "779074-2026",
+   "navn": "Winter maintenance",
+   "dato": "2026-11-03",
+   "leverandor": "994606840",
+   "belop_nok": null,
+   "delt_verdi_nok": 30000000.0,
+   "antall_vinnere": 9,
+   "antall_kjopere": 1,
+   "antall_tilbud": 9,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "779074-2026",
+   "navn": "Winter maintenance",
+   "dato": "2026-11-03",
+   "leverandor": "989847279",
+   "belop_nok": null,
+   "delt_verdi_nok": 30000000.0,
+   "antall_vinnere": 9,
+   "antall_kjopere": 1,
+   "antall_tilbud": 9,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "779074-2026",
+   "navn": "Winter maintenance",
+   "dato": "2026-11-03",
+   "leverandor": "929621727",
+   "belop_nok": null,
+   "delt_verdi_nok": 30000000.0,
+   "antall_vinnere": 9,
+   "antall_kjopere": 1,
+   "antall_tilbud": 9,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "779074-2026",
+   "navn": "Winter maintenance",
+   "dato": "2026-11-03",
+   "leverandor": "985217092",
+   "belop_nok": null,
+   "delt_verdi_nok": 30000000.0,
+   "antall_vinnere": 9,
+   "antall_kjopere": 1,
+   "antall_tilbud": 9,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "779074-2026",
+   "navn": "Winter maintenance",
+   "dato": "2026-11-03",
+   "leverandor": "918698965",
+   "belop_nok": null,
+   "delt_verdi_nok": 30000000.0,
+   "antall_vinnere": 9,
+   "antall_kjopere": 1,
+   "antall_tilbud": 9,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "779074-2026",
+   "navn": "Winter maintenance",
+   "dato": "2026-11-03",
+   "leverandor": "930307424",
+   "belop_nok": null,
+   "delt_verdi_nok": 30000000.0,
+   "antall_vinnere": 9,
+   "antall_kjopere": 1,
+   "antall_tilbud": 9,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "0 av 9 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.0,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "920728308": {
+   "navn": "LIAN ANLEGGSERVICE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2018-03-27",
+   "kommune": "HITRA",
+   "naering": "Grunnarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "990944377": {
+   "navn": "KN ENTREPRENØR AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2007-01-18",
+   "kommune": "HITRA",
+   "naering": "Grunnarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "923038612": {
+   "navn": "SAH UTLEIE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2019-06-18",
+   "kommune": "HITRA",
+   "naering": "Grunnarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "994606840": {
+   "navn": "DAG ALFRED HERFJORD",
+   "type": "ENK",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": "HITRA",
+   "naering": "Grunnarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "989847279": {
+   "navn": "SØRLIE TRAKTORDRIFT",
+   "type": "ENK",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": "HITRA",
+   "naering": "Dyrking av ettårige vekster ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "929621727": {
+   "navn": "KJØLSØ ANLEGG AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2022-07-14",
+   "kommune": "HITRA",
+   "naering": "Grunnarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "985217092": {
+   "navn": "HENRIK SNILDAL NORDSÆTHER",
+   "type": "ENK",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": "HITRA",
+   "naering": "Grunnarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "918698965": {
+   "navn": "HAUGLAND MASKIN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2017-02-20",
+   "kommune": "HITRA",
+   "naering": "Grunnarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "930307424": {
+   "navn": "SMÅGE DRIFT AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2022-09-29",
+   "kommune": "HITRA",
+   "naering": "Grunnarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Hitra kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

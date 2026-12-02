@@ -8,10 +8,10 @@
   "kapittel": 1720
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-01",
+ "sist_innhentet": "2026-12-02",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 4029467838.0,
- "antall_kunngjoringer": 47,
+ "sum_kjent_kontraktsverdi_nok": 3726967838.0,
+ "antall_kunngjoringer": 39,
  "leverandorer": [
   {
    "orgnr": "982313821",
@@ -24,7 +24,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.2434
+   "andel_av_sum_alene": 0.2469
   },
   {
    "orgnr": "951001880",
@@ -37,7 +37,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 1,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.2348
+   "andel_av_sum_alene": 0.2382
   },
   {
    "orgnr": "866867542",
@@ -50,7 +50,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0916
+   "andel_av_sum_alene": 0.093
   },
   {
    "orgnr": "981609638",
@@ -63,7 +63,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0607
+   "andel_av_sum_alene": 0.0616
   },
   {
    "orgnr": "916643233",
@@ -76,7 +76,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0567
+   "andel_av_sum_alene": 0.0575
   },
   {
    "orgnr": "933973891",
@@ -89,7 +89,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0544
+   "andel_av_sum_alene": 0.0552
   },
   {
    "orgnr": "975995453",
@@ -102,7 +102,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0495
+   "andel_av_sum_alene": 0.0503
   },
   {
    "orgnr": "981925858",
@@ -115,7 +115,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0286
+   "andel_av_sum_alene": 0.0291
   },
   {
    "orgnr": "993339563",
@@ -128,7 +128,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0281
+   "andel_av_sum_alene": 0.0285
   },
   {
    "orgnr": "981929055",
@@ -141,7 +141,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0249
+   "andel_av_sum_alene": 0.0253
   },
   {
    "orgnr": "953682397",
@@ -154,7 +154,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0229
+   "andel_av_sum_alene": 0.0232
   },
   {
    "orgnr": "930720313",
@@ -167,7 +167,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0212
+   "andel_av_sum_alene": 0.0215
   },
   {
    "orgnr": "975265412",
@@ -180,7 +180,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.02
+   "andel_av_sum_alene": 0.0203
   },
   {
    "orgnr": "936079679",
@@ -193,7 +193,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0172
+   "andel_av_sum_alene": 0.0174
   },
   {
    "orgnr": "985699135",
@@ -206,20 +206,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0137
-  },
-  {
-   "orgnr": "998474728",
-   "navn": "RMB- AS",
-   "land": "NOR",
-   "sum_alene_nok": 20000000.0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0115
+   "andel_av_sum_alene": 0.0139
   },
   {
    "orgnr": "918129200",
@@ -232,7 +219,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0074
+   "andel_av_sum_alene": 0.0076
   },
   {
    "orgnr": "914768217",
@@ -245,20 +232,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0057
-  },
-  {
-   "orgnr": "952187627",
-   "navn": "RAGN SELLS AS",
-   "land": "NOR",
-   "sum_alene_nok": 5000000.0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0029
+   "andel_av_sum_alene": 0.0058
   },
   {
    "orgnr": "928836851",
@@ -271,7 +245,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.002
+   "andel_av_sum_alene": 0.0021
   },
   {
    "orgnr": "968819372",
@@ -455,45 +429,6 @@
    "andel_av_sum_alene": 0.0
   },
   {
-   "orgnr": "852671432",
-   "navn": "TRONRUD ENGINEERING AS",
-   "land": "NOR",
-   "sum_alene_nok": 0,
-   "antall_kontrakter": 1,
-   "antall_delte": 1,
-   "sum_delt_nok": 60000000.0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0
-  },
-  {
-   "orgnr": "965878823",
-   "navn": "TEPAS INDUSTRIER AS",
-   "land": "NOR",
-   "sum_alene_nok": 0,
-   "antall_kontrakter": 1,
-   "antall_delte": 1,
-   "sum_delt_nok": 60000000.0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0
-  },
-  {
-   "orgnr": "946548898",
-   "navn": "KJELLER MODELLVERKSTED AS",
-   "land": "NOR",
-   "sum_alene_nok": 0,
-   "antall_kontrakter": 1,
-   "antall_delte": 1,
-   "sum_delt_nok": 60000000.0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0
-  },
-  {
    "orgnr": "950637323",
    "navn": "OLYMPUS NORGE AS",
    "land": "NOR",
@@ -556,44 +491,6 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0
-  },
-  {
-   "orgnr": "984684037",
-   "navn": "TOMA FACILITY NORGE AS",
-   "land": "NOR",
-   "sum_alene_nok": 0,
-   "antall_kontrakter": 1,
-   "antall_delte": 1,
-   "sum_delt_nok": 217500000.0,
-   "ett_tilbud": 1,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0
-  },
-  {
-   "orgnr": "917719993",
-   "navn": "4SERVICE EIR RENHOLD AS",
-   "land": "NOR",
-   "sum_alene_nok": 0,
-   "antall_kontrakter": 1,
-   "antall_delte": 1,
-   "sum_delt_nok": 217500000.0,
-   "ett_tilbud": 1,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0
-  },
-  {
-   "orgnr": null,
-   "navn": "Toma Facility Norge AS",
-   "land": null,
-   "sum_alene_nok": 0,
-   "antall_kontrakter": 4,
-   "antall_delte": 4,
-   "sum_delt_nok": 870000000.0,
-   "ett_tilbud": 4,
-   "uten_konkurranse": 0,
    "andel_av_sum_alene": 0.0
   },
   {
@@ -785,54 +682,6 @@
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
    "andel_av_sum_alene": 0.0
-  },
-  {
-   "orgnr": null,
-   "navn": "Køge Boholte Apotek",
-   "land": "DNK",
-   "sum_alene_nok": 0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "andel_av_sum_alene": 0.0
-  },
-  {
-   "orgnr": null,
-   "navn": "Erdyn Consultants",
-   "land": "FRA",
-   "sum_alene_nok": 0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "andel_av_sum_alene": 0.0
-  },
-  {
-   "orgnr": null,
-   "navn": "Forenede Service A/S",
-   "land": "DNK",
-   "sum_alene_nok": 0,
-   "antall_kontrakter": 5,
-   "antall_delte": 5,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "andel_av_sum_alene": 0.0
-  },
-  {
-   "orgnr": null,
-   "navn": "Norisol A/S",
-   "land": "DNK",
-   "sum_alene_nok": 0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 1,
-   "uten_konkurranse": 0,
-   "andel_av_sum_alene": 0.0
   }
  ],
  "kontrakter": [
@@ -844,6 +693,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 194000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -856,6 +706,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 194000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -868,6 +719,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 194000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -880,6 +732,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 194000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -892,6 +745,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 194000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -904,6 +758,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 10000000.0,
    "antall_vinnere": 4,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "neg-wo-call",
    "type": "can-standard"
@@ -916,6 +771,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 10000000.0,
    "antall_vinnere": 4,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "neg-wo-call",
    "type": "can-standard"
@@ -928,6 +784,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 10000000.0,
    "antall_vinnere": 4,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "neg-wo-call",
    "type": "can-standard"
@@ -940,6 +797,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 10000000.0,
    "antall_vinnere": 4,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "neg-wo-call",
    "type": "can-standard"
@@ -952,6 +810,7 @@
    "belop_nok": 2400000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-social"
@@ -964,6 +823,7 @@
    "belop_nok": 50000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -976,6 +836,7 @@
    "belop_nok": 4000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 2,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -988,6 +849,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 20000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 9,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1000,6 +862,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 20000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 9,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1012,56 +875,9 @@
    "belop_nok": 6000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 2,
    "antall_tilbud": null,
    "prosedyre": "open",
-   "type": "can-standard"
-  },
-  {
-   "kunngjoring": "129248-2024",
-   "navn": "23/02090 Procurement of carpentry and joinery services",
-   "dato": "2024-03-01",
-   "leverandor": "998474728",
-   "belop_nok": 20000000.0,
-   "delt_verdi_nok": null,
-   "antall_vinnere": 1,
-   "antall_tilbud": null,
-   "prosedyre": "open",
-   "type": "can-standard"
-  },
-  {
-   "kunngjoring": "129632-2024",
-   "navn": "23/01584 Framework agreements for mechanical production",
-   "dato": "2024-03-01",
-   "leverandor": "852671432",
-   "belop_nok": null,
-   "delt_verdi_nok": 60000000.0,
-   "antall_vinnere": 3,
-   "antall_tilbud": null,
-   "prosedyre": "restricted",
-   "type": "can-standard"
-  },
-  {
-   "kunngjoring": "129632-2024",
-   "navn": "23/01584 Framework agreements for mechanical production",
-   "dato": "2024-03-01",
-   "leverandor": "965878823",
-   "belop_nok": null,
-   "delt_verdi_nok": 60000000.0,
-   "antall_vinnere": 3,
-   "antall_tilbud": null,
-   "prosedyre": "restricted",
-   "type": "can-standard"
-  },
-  {
-   "kunngjoring": "129632-2024",
-   "navn": "23/01584 Framework agreements for mechanical production",
-   "dato": "2024-03-01",
-   "leverandor": "946548898",
-   "belop_nok": null,
-   "delt_verdi_nok": 60000000.0,
-   "antall_vinnere": 3,
-   "antall_tilbud": null,
-   "prosedyre": "restricted",
    "type": "can-standard"
   },
   {
@@ -1072,6 +888,7 @@
    "belop_nok": 25000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 6,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1084,6 +901,7 @@
    "belop_nok": 3000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 2,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1096,6 +914,7 @@
    "belop_nok": 500000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1108,6 +927,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard",
@@ -1121,6 +941,7 @@
    "belop_nok": 425000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1133,6 +954,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 350000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1145,6 +967,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 350000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1157,6 +980,7 @@
    "belop_nok": 37000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -1169,6 +993,7 @@
    "belop_nok": 160000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 2,
    "antall_tilbud": 2,
    "prosedyre": "restricted",
    "type": "can-standard"
@@ -1181,6 +1006,7 @@
    "belop_nok": 23998600.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 9,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1193,6 +1019,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 5000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -1205,80 +1032,9 @@
    "belop_nok": null,
    "delt_verdi_nok": 5000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "neg-w-call",
-   "type": "can-standard"
-  },
-  {
-   "kunngjoring": "375984-2024",
-   "navn": "Framework agreement for cleaning services",
-   "dato": "2024-06-25",
-   "leverandor": "984684037",
-   "belop_nok": null,
-   "delt_verdi_nok": 217500000.0,
-   "antall_vinnere": 6,
-   "antall_tilbud": 1,
-   "prosedyre": "open",
-   "type": "can-standard"
-  },
-  {
-   "kunngjoring": "375984-2024",
-   "navn": "Framework agreement for cleaning services",
-   "dato": "2024-06-25",
-   "leverandor": "917719993",
-   "belop_nok": null,
-   "delt_verdi_nok": 217500000.0,
-   "antall_vinnere": 6,
-   "antall_tilbud": 1,
-   "prosedyre": "open",
-   "type": "can-standard"
-  },
-  {
-   "kunngjoring": "375984-2024",
-   "navn": "Framework agreement for cleaning services",
-   "dato": "2024-06-25",
-   "leverandor": "TOMA FACILITY NORGE AS",
-   "belop_nok": null,
-   "delt_verdi_nok": 217500000.0,
-   "antall_vinnere": 6,
-   "antall_tilbud": 1,
-   "prosedyre": "open",
-   "type": "can-standard"
-  },
-  {
-   "kunngjoring": "375984-2024",
-   "navn": "Framework agreement for cleaning services",
-   "dato": "2024-06-25",
-   "leverandor": "TOMA FACILITY NORGE AS",
-   "belop_nok": null,
-   "delt_verdi_nok": 217500000.0,
-   "antall_vinnere": 6,
-   "antall_tilbud": 1,
-   "prosedyre": "open",
-   "type": "can-standard"
-  },
-  {
-   "kunngjoring": "375984-2024",
-   "navn": "Framework agreement for cleaning services",
-   "dato": "2024-06-25",
-   "leverandor": "TOMA FACILITY NORGE AS",
-   "belop_nok": null,
-   "delt_verdi_nok": 217500000.0,
-   "antall_vinnere": 6,
-   "antall_tilbud": 1,
-   "prosedyre": "open",
-   "type": "can-standard"
-  },
-  {
-   "kunngjoring": "375984-2024",
-   "navn": "Framework agreement for cleaning services",
-   "dato": "2024-06-25",
-   "leverandor": "TOMA FACILITY NORGE AS",
-   "belop_nok": null,
-   "delt_verdi_nok": 217500000.0,
-   "antall_vinnere": 6,
-   "antall_tilbud": 1,
-   "prosedyre": "open",
    "type": "can-standard"
   },
   {
@@ -1289,6 +1045,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 60000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1301,6 +1058,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 60000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1313,6 +1071,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 48500000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 9,
    "antall_tilbud": 5,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1325,6 +1084,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 48500000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 9,
    "antall_tilbud": 5,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1337,6 +1097,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 48500000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 9,
    "antall_tilbud": 5,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1349,6 +1110,7 @@
    "belop_nok": 43000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 6,
    "antall_tilbud": 7,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1361,6 +1123,7 @@
    "belop_nok": 40000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 5,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1373,6 +1136,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 400000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1385,6 +1149,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 400000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1397,6 +1162,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 400000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1409,6 +1175,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 400000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1421,6 +1188,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 400000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1433,6 +1201,7 @@
    "belop_nok": 43500000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1445,6 +1214,7 @@
    "belop_nok": 2278800.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 7,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1457,6 +1227,7 @@
    "belop_nok": 3548000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1469,6 +1240,7 @@
    "belop_nok": 9592438.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 2,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1481,6 +1253,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 842000000.0,
    "antall_vinnere": 7,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1493,6 +1266,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 842000000.0,
    "antall_vinnere": 7,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1505,6 +1279,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 842000000.0,
    "antall_vinnere": 7,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1517,6 +1292,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 842000000.0,
    "antall_vinnere": 7,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1529,6 +1305,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 842000000.0,
    "antall_vinnere": 7,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1541,6 +1318,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 842000000.0,
    "antall_vinnere": 7,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1553,6 +1331,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 842000000.0,
    "antall_vinnere": 7,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1565,6 +1344,7 @@
    "belop_nok": 10000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1577,6 +1357,7 @@
    "belop_nok": 106000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 11,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1589,6 +1370,7 @@
    "belop_nok": 43500000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 6,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1601,6 +1383,7 @@
    "belop_nok": 35000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1613,6 +1396,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 1450000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1625,6 +1409,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 1450000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1637,6 +1422,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 1450000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1649,6 +1435,7 @@
    "belop_nok": 95000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1661,6 +1448,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 75000000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1673,6 +1461,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 75000000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1685,6 +1474,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 75000000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1697,6 +1487,7 @@
    "belop_nok": 30000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 6,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1709,6 +1500,7 @@
    "belop_nok": 12000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 6,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1721,6 +1513,7 @@
    "belop_nok": 99000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1733,6 +1526,7 @@
    "belop_nok": 410000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "neg-wo-call",
    "type": "can-standard"
@@ -1745,115 +1539,8 @@
    "belop_nok": 1700000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 2,
    "antall_tilbud": 10,
-   "prosedyre": "open",
-   "type": "can-standard"
-  },
-  {
-   "kunngjoring": "832334-2025",
-   "navn": "Lægemidler",
-   "dato": "2025-11-19",
-   "leverandor": "KØGE BOHOLTE APOTEK",
-   "belop_nok": null,
-   "delt_verdi_nok": null,
-   "antall_vinnere": 1,
-   "antall_tilbud": 6,
-   "prosedyre": "open",
-   "type": "can-standard"
-  },
-  {
-   "kunngjoring": "188174-2026",
-   "navn": "Support to EDF Eurosweep",
-   "dato": "2025-09-03",
-   "leverandor": "ERDYN CONSULTANTS",
-   "belop_nok": null,
-   "delt_verdi_nok": null,
-   "antall_vinnere": 1,
-   "antall_tilbud": 3,
-   "prosedyre": "open",
-   "type": "can-standard"
-  },
-  {
-   "kunngjoring": "355011-2026",
-   "navn": "Udbud af rammeaftale vedrørende indkøb af vinduespolering",
-   "dato": "2025-12-02",
-   "leverandor": "FORENEDE SERVICE A/S",
-   "belop_nok": null,
-   "delt_verdi_nok": null,
-   "antall_vinnere": 5,
-   "antall_tilbud": 3,
-   "prosedyre": "open",
-   "type": "can-standard"
-  },
-  {
-   "kunngjoring": "355011-2026",
-   "navn": "Udbud af rammeaftale vedrørende indkøb af vinduespolering",
-   "dato": "2025-12-02",
-   "leverandor": "FORENEDE SERVICE A/S",
-   "belop_nok": null,
-   "delt_verdi_nok": null,
-   "antall_vinnere": 5,
-   "antall_tilbud": 3,
-   "prosedyre": "open",
-   "type": "can-standard"
-  },
-  {
-   "kunngjoring": "355011-2026",
-   "navn": "Udbud af rammeaftale vedrørende indkøb af vinduespolering",
-   "dato": "2025-12-02",
-   "leverandor": "FORENEDE SERVICE A/S",
-   "belop_nok": null,
-   "delt_verdi_nok": null,
-   "antall_vinnere": 5,
-   "antall_tilbud": 3,
-   "prosedyre": "open",
-   "type": "can-standard"
-  },
-  {
-   "kunngjoring": "355011-2026",
-   "navn": "Udbud af rammeaftale vedrørende indkøb af vinduespolering",
-   "dato": "2025-12-02",
-   "leverandor": "FORENEDE SERVICE A/S",
-   "belop_nok": null,
-   "delt_verdi_nok": null,
-   "antall_vinnere": 5,
-   "antall_tilbud": 3,
-   "prosedyre": "open",
-   "type": "can-standard"
-  },
-  {
-   "kunngjoring": "355011-2026",
-   "navn": "Udbud af rammeaftale vedrørende indkøb af vinduespolering",
-   "dato": "2025-12-02",
-   "leverandor": "FORENEDE SERVICE A/S",
-   "belop_nok": null,
-   "delt_verdi_nok": null,
-   "antall_vinnere": 5,
-   "antall_tilbud": 3,
-   "prosedyre": "open",
-   "type": "can-standard"
-  },
-  {
-   "kunngjoring": "592399-2026",
-   "navn": "25/02342 Framework agreement for the delivery of sanitation services.",
-   "dato": "2026-06-04",
-   "leverandor": "952187627",
-   "belop_nok": 5000000.0,
-   "delt_verdi_nok": null,
-   "antall_vinnere": 1,
-   "antall_tilbud": 3,
-   "prosedyre": "open",
-   "type": "can-standard"
-  },
-  {
-   "kunngjoring": "676144-2026",
-   "navn": "Udbud af vedligeholdelse af Kongeskibet Dannebrog",
-   "dato": "2026-09-15",
-   "leverandor": "NORISOL A/S",
-   "belop_nok": null,
-   "delt_verdi_nok": null,
-   "antall_vinnere": 1,
-   "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
   }
@@ -1861,8 +1548,8 @@
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "16 av 58 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.276,
+   "tekst": "9 av 43 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.209,
    "kilder": [
     "ted-sok"
    ],
@@ -2023,50 +1710,6 @@
    "under_avvikling": false,
    "kilde": "brreg"
   },
-  "998474728": {
-   "navn": "RMB- AS",
-   "type": "AS",
-   "overordnet": null,
-   "stiftet": "2012-05-25",
-   "kommune": "LILLESTRØM",
-   "naering": "Oppføring av bygninger",
-   "konkurs": false,
-   "under_avvikling": false,
-   "kilde": "brreg"
-  },
-  "852671432": {
-   "navn": "TRONRUD ENGINEERING AS",
-   "type": "AS",
-   "overordnet": null,
-   "stiftet": "1989-04-28",
-   "kommune": "RINGERIKE",
-   "naering": "Produksjon av maskiner og utstyr til generell bruk ikke nevnt annet sted",
-   "konkurs": false,
-   "under_avvikling": false,
-   "kilde": "brreg"
-  },
-  "965878823": {
-   "navn": "TEPAS INDUSTRIER AS",
-   "type": "AS",
-   "overordnet": null,
-   "stiftet": "1992-09-25",
-   "kommune": "TRYSIL",
-   "naering": "Arbeidstrening og varig tilrettelagt arbeid",
-   "konkurs": false,
-   "under_avvikling": false,
-   "kilde": "brreg"
-  },
-  "946548898": {
-   "navn": "KJELLER MODELLVERKSTED AS",
-   "type": "AS",
-   "overordnet": null,
-   "stiftet": "1988-03-15",
-   "kommune": "LILLESTRØM",
-   "naering": "Bearbeiding av metaller",
-   "konkurs": false,
-   "under_avvikling": false,
-   "kilde": "brreg"
-  },
   "993339563": {
    "navn": "RØDE KORS FØRSTEHJELP AS",
    "type": "AS",
@@ -2173,28 +1816,6 @@
    "stiftet": "2001-10-31",
    "kommune": "ØSTRE TOTEN",
    "naering": "Godstransport på vei",
-   "konkurs": false,
-   "under_avvikling": false,
-   "kilde": "brreg"
-  },
-  "984684037": {
-   "navn": "TOMA FACILITY NORGE AS",
-   "type": "AS",
-   "overordnet": null,
-   "stiftet": null,
-   "kommune": null,
-   "naering": null,
-   "konkurs": null,
-   "under_avvikling": null,
-   "kilde": "brreg"
-  },
-  "917719993": {
-   "navn": "4SERVICE EIR RENHOLD AS",
-   "type": "AS",
-   "overordnet": null,
-   "stiftet": "2016-06-24",
-   "kommune": "OSLO",
-   "naering": "Rengjøring av bygninger",
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
@@ -2451,17 +2072,6 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
-  },
-  "952187627": {
-   "navn": "RAGN SELLS AS",
-   "type": "AS",
-   "overordnet": null,
-   "stiftet": "1989-06-02",
-   "kommune": "LØRENSKOG",
-   "naering": "Innsamling av ikke-farlig avfall",
-   "konkurs": false,
-   "under_avvikling": false,
-   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -2469,13 +2079,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Forsvarets logistikkorganisasjon\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101 | buyer-name ~ (\"Forsvaret\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-02"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-02"
   }
  }
 }

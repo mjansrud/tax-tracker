@@ -1,0 +1,296 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "nissedal",
+ "navn": "Nissedal kommune",
+ "orgnr": "964964343",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "4030"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 3303000000.0,
+ "antall_kunngjoringer": 3,
+ "leverandorer": [
+  {
+   "orgnr": "953424894",
+   "navn": "ONEMED AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 2,
+   "antall_delte": 2,
+   "sum_delt_nok": 2290000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "876597152",
+   "navn": "ETAC AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 40000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "970993487",
+   "navn": "DHCARE NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 40000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "919571039",
+   "navn": "VARODD VELFERDSTEKNOLOGI AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 40000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": null,
+   "navn": "Etac AS",
+   "land": "DNK",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 3,
+   "antall_delte": 3,
+   "sum_delt_nok": 120000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "983044778",
+   "navn": "APOTEK 1 GRUPPEN AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 1013000000.0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "319951-2024",
+   "navn": "Medical consumables as well as a stand-by warehouse.",
+   "dato": "2024-05-26",
+   "leverandor": "953424894",
+   "belop_nok": null,
+   "delt_verdi_nok": 2250000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 24,
+   "antall_tilbud": 3,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "435909-2024",
+   "navn": "Medical equipment - institution beds, mattresses, tables, person lifts, moving aids and hygiene aids.",
+   "dato": "2024-07-19",
+   "leverandor": "876597152",
+   "belop_nok": null,
+   "delt_verdi_nok": 40000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 21,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "435909-2024",
+   "navn": "Medical equipment - institution beds, mattresses, tables, person lifts, moving aids and hygiene aids.",
+   "dato": "2024-07-19",
+   "leverandor": "970993487",
+   "belop_nok": null,
+   "delt_verdi_nok": 40000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 21,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "435909-2024",
+   "navn": "Medical equipment - institution beds, mattresses, tables, person lifts, moving aids and hygiene aids.",
+   "dato": "2024-07-19",
+   "leverandor": "919571039",
+   "belop_nok": null,
+   "delt_verdi_nok": 40000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 21,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "435909-2024",
+   "navn": "Medical equipment - institution beds, mattresses, tables, person lifts, moving aids and hygiene aids.",
+   "dato": "2024-07-19",
+   "leverandor": "ETAC AS",
+   "belop_nok": null,
+   "delt_verdi_nok": 40000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 21,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "435909-2024",
+   "navn": "Medical equipment - institution beds, mattresses, tables, person lifts, moving aids and hygiene aids.",
+   "dato": "2024-07-19",
+   "leverandor": "953424894",
+   "belop_nok": null,
+   "delt_verdi_nok": 40000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 21,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "435909-2024",
+   "navn": "Medical equipment - institution beds, mattresses, tables, person lifts, moving aids and hygiene aids.",
+   "dato": "2024-07-19",
+   "leverandor": "ETAC AS",
+   "belop_nok": null,
+   "delt_verdi_nok": 40000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 21,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "435909-2024",
+   "navn": "Medical equipment - institution beds, mattresses, tables, person lifts, moving aids and hygiene aids.",
+   "dato": "2024-07-19",
+   "leverandor": "ETAC AS",
+   "belop_nok": null,
+   "delt_verdi_nok": 40000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 21,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "124447-2025",
+   "navn": "24/1863 - Framework agreement for pharmaceuticals, multi-dose and pharmaceutical services",
+   "dato": "2025-02-25",
+   "leverandor": "983044778",
+   "belop_nok": null,
+   "delt_verdi_nok": 1013000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 32,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "1 av 9 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.111,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "953424894": {
+   "navn": "ONEMED AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1989-09-21",
+   "kommune": "LILLESTRØM",
+   "naering": "Engroshandel med apotekvarer og medisinske varer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "876597152": {
+   "navn": "ETAC AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1996-07-10",
+   "kommune": "MOSS",
+   "naering": "Engroshandel med apotekvarer og medisinske varer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "970993487": {
+   "navn": "DHCARE NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1994-06-09",
+   "kommune": "OSLO",
+   "naering": "Agenturhandel med spesialisert vareutvalg ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "919571039": {
+   "navn": "VARODD VELFERDSTEKNOLOGI AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2017-08-25",
+   "kommune": "KRISTIANSAND",
+   "naering": "Engroshandel med apotekvarer og medisinske varer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "983044778": {
+   "navn": "APOTEK 1 GRUPPEN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2001-02-01",
+   "kommune": "LØRENSKOG",
+   "naering": "Detaljhandel med apotekvarer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Nissedal kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

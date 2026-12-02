@@ -1,0 +1,232 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "lund",
+ "navn": "Lund kommune",
+ "orgnr": "964966486",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "1112"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 38800000.0,
+ "antall_kunngjoringer": 3,
+ "leverandorer": [
+  {
+   "orgnr": "884205662",
+   "navn": "KJOSAVIK AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 26000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "923622845",
+   "navn": "ASKO ROGALAND AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 2800000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "995518333",
+   "navn": "BAMA STORKJØKKEN AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 2800000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "997420470",
+   "navn": "DOMSTEIN SJØMAT AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 2800000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "981038223",
+   "navn": "AUTOPLAN AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 10000000.0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "107385-2024",
+   "navn": "Framework agreement medical consumables",
+   "dato": "2024-02-12",
+   "leverandor": "884205662",
+   "belop_nok": null,
+   "delt_verdi_nok": 26000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 3,
+   "antall_tilbud": null,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "308200-2024",
+   "navn": "Framework agreement institutional household.",
+   "dato": "2024-05-24",
+   "leverandor": "923622845",
+   "belop_nok": null,
+   "delt_verdi_nok": 2800000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 4,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "308200-2024",
+   "navn": "Framework agreement institutional household.",
+   "dato": "2024-05-24",
+   "leverandor": "995518333",
+   "belop_nok": null,
+   "delt_verdi_nok": 2800000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 4,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "308200-2024",
+   "navn": "Framework agreement institutional household.",
+   "dato": "2024-05-24",
+   "leverandor": "997420470",
+   "belop_nok": null,
+   "delt_verdi_nok": 2800000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 4,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "574370-2026",
+   "navn": "Framework agreement for vehicle administration and leasing 2026",
+   "dato": "2026-05-07",
+   "leverandor": "981038223",
+   "belop_nok": null,
+   "delt_verdi_nok": 10000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 2,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "1 av 4 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.25,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "884205662": {
+   "navn": "KJOSAVIK AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2002-01-02",
+   "kommune": "SOLA",
+   "naering": "Engroshandel med innsatsvarer ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "923622845": {
+   "navn": "ASKO ROGALAND AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1972-09-01",
+   "kommune": "GJESDAL",
+   "naering": "Engroshandel med bredt utvalg av nærings- og nytelsesmidler",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "995518333": {
+   "navn": "BAMA STORKJØKKEN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2010-05-11",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med frukt og grønnsaker",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "997420470": {
+   "navn": "DOMSTEIN SJØMAT AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2011-09-26",
+   "kommune": "KINN",
+   "naering": "Frysing og videre bearbeiding av fisk, skalldyr og bløtdyr",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "981038223": {
+   "navn": "AUTOPLAN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1999-08-30",
+   "kommune": "LØTEN",
+   "naering": "Utleie og leasing av biler og andre lette motorvogner",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Lund kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

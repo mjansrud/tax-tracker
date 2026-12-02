@@ -8,10 +8,10 @@
   "fylkesnummer": "1500"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-01",
+ "sist_innhentet": "2026-12-02",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 6598385104.0,
- "antall_kunngjoringer": 27,
+ "sum_kjent_kontraktsverdi_nok": 6598505310.0,
+ "antall_kunngjoringer": 28,
  "leverandorer": [
   {
    "orgnr": "976948394",
@@ -24,7 +24,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.6878
+   "andel_av_sum_alene": 0.6917
   },
   {
    "orgnr": "915768237",
@@ -37,7 +37,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.2873
+   "andel_av_sum_alene": 0.2889
   },
   {
    "orgnr": "976239997",
@@ -53,19 +53,6 @@
    "andel_av_sum_alene": 0.0078
   },
   {
-   "orgnr": "976485750",
-   "navn": "ØDEGAARD ENGROS AS",
-   "land": "NOR",
-   "sum_alene_nok": 26000000.0,
-   "antall_kontrakter": 2,
-   "antall_delte": 1,
-   "sum_delt_nok": 11000000.0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0041
-  },
-  {
    "orgnr": "984704828",
    "navn": "NORSK BIBLIOTEKTRANSPORT AS",
    "land": "NOR",
@@ -76,7 +63,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0023
+   "andel_av_sum_alene": 0.0024
   },
   {
    "orgnr": "917719993",
@@ -131,19 +118,6 @@
    "andel_av_sum_alene": 0.0009
   },
   {
-   "orgnr": "932808013",
-   "navn": "HYYR AS",
-   "land": "NOR",
-   "sum_alene_nok": 5976000.0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0009
-  },
-  {
    "orgnr": "914791723",
    "navn": "ISS FACILITY SERVICES AS",
    "land": "NOR",
@@ -155,19 +129,6 @@
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
    "andel_av_sum_alene": 0.0008
-  },
-  {
-   "orgnr": "960605128",
-   "navn": "RAC NORWAY AS",
-   "land": "NOR",
-   "sum_alene_nok": 4000000.0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0006
   },
   {
    "orgnr": "913716647",
@@ -261,6 +222,32 @@
    "andel_av_sum_alene": 0.0002
   },
   {
+   "orgnr": "945098775",
+   "navn": "AYVENS NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 120206.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "960605128",
+   "navn": "RAC NORWAY AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 4000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
    "orgnr": "914768217",
    "navn": "PLANDENT AS",
    "land": "NOR",
@@ -283,6 +270,32 @@
    "sum_delt_nok": 29000000.0,
    "ett_tilbud": 2,
    "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "976485750",
+   "navn": "ØDEGAARD ENGROS AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 2,
+   "antall_delte": 2,
+   "sum_delt_nok": 37000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "932808013",
+   "navn": "HYYR AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 5976000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
    "andel_av_sum_alene": 0.0
   },
   {
@@ -373,6 +386,7 @@
    "belop_nok": 3387032.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -382,9 +396,10 @@
    "navn": "2024-034 Car hire services for Møre og Romsdal county.",
    "dato": "2024-06-02",
    "leverandor": "960605128",
-   "belop_nok": 4000000.0,
-   "delt_verdi_nok": null,
+   "belop_nok": null,
+   "delt_verdi_nok": 4000000.0,
    "antall_vinnere": 1,
+   "antall_kjopere": 11,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -397,6 +412,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 14500000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -409,6 +425,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 14500000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -421,6 +438,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 14500000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -433,6 +451,7 @@
    "belop_nok": 3000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 8,
    "prosedyre": "open",
    "type": "can-standard"
@@ -445,6 +464,7 @@
    "belop_nok": 6416923.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -457,6 +477,7 @@
    "belop_nok": 6128928.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -469,6 +490,7 @@
    "belop_nok": 1261250093.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -481,6 +503,7 @@
    "belop_nok": 1976563315.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -493,6 +516,7 @@
    "belop_nok": 6000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -505,6 +529,7 @@
    "belop_nok": 4000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -517,6 +542,7 @@
    "belop_nok": 6500000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "open",
    "type": "can-standard"
@@ -529,6 +555,7 @@
    "belop_nok": 1154633363.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -541,6 +568,7 @@
    "belop_nok": 1000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -550,9 +578,10 @@
    "navn": "2025-012 Consumables for cleaning, operation and kitchen",
    "dato": "2025-04-14",
    "leverandor": "976485750",
-   "belop_nok": 26000000.0,
-   "delt_verdi_nok": null,
+   "belop_nok": null,
+   "delt_verdi_nok": 26000000.0,
    "antall_vinnere": 1,
+   "antall_kjopere": 2,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -565,6 +594,7 @@
    "belop_nok": 1834816677.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -577,6 +607,7 @@
    "belop_nok": 5000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 5,
    "prosedyre": "open",
    "type": "can-standard"
@@ -589,6 +620,7 @@
    "belop_nok": 15000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -601,6 +633,7 @@
    "belop_nok": 6282153.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 5,
    "prosedyre": "open",
    "type": "can-standard"
@@ -613,6 +646,7 @@
    "belop_nok": 27730620.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -622,9 +656,10 @@
    "navn": "2025-092 New competition implementation (KGV) and contract follow-up tool (KAV) for Møre og Romsdal and Troms counties - Prequalification",
    "dato": "2026-03-17",
    "leverandor": "932808013",
-   "belop_nok": 5976000.0,
-   "delt_verdi_nok": null,
+   "belop_nok": null,
+   "delt_verdi_nok": 5976000.0,
    "antall_vinnere": 1,
+   "antall_kjopere": 2,
    "antall_tilbud": null,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -637,6 +672,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 11000000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 2,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -649,6 +685,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 11000000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 2,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -661,6 +698,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 11000000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 2,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -673,6 +711,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 155000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 9,
    "antall_tilbud": 2,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -685,6 +724,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 155000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 9,
    "antall_tilbud": 2,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -697,6 +737,7 @@
    "belop_nok": 3200000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -709,6 +750,7 @@
    "belop_nok": 4000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -721,6 +763,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 32000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -733,6 +776,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 32000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -745,6 +789,7 @@
    "belop_nok": 3000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -757,6 +802,20 @@
    "belop_nok": 22000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "835266-2026",
+   "navn": "Contract for the purchase, leasing and operation of vehicles.",
+   "dato": "2026-11-25",
+   "leverandor": "945098775",
+   "belop_nok": 120206.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -765,8 +824,8 @@
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "9 av 31 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.29,
+   "tekst": "9 av 32 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.281,
    "kilder": [
     "ted-sok"
    ],
@@ -1069,6 +1128,17 @@
    "konkurs": null,
    "under_avvikling": null,
    "kilde": "brreg"
+  },
+  "945098775": {
+   "navn": "AYVENS NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1987-11-11",
+   "kommune": "OSLO",
+   "naering": "Utleie og leasing av biler og andre lette motorvogner",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -1076,13 +1146,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Møre og Romsdal fylkeskommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-02"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-02"
   }
  }
 }

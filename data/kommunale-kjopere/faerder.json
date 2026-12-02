@@ -1,0 +1,501 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "faerder",
+ "navn": "Færder kommune",
+ "orgnr": "817263992",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "3911"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 1251509689.0,
+ "antall_kunngjoringer": 5,
+ "leverandorer": [
+  {
+   "orgnr": "911793520",
+   "navn": "BETONMAST BUSKERUD-VESTFOLD AS",
+   "land": "NOR",
+   "sum_alene_nok": 164107758.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.8943
+  },
+  {
+   "orgnr": "999177786",
+   "navn": "RENTX AS",
+   "land": "NOR",
+   "sum_alene_nok": 14801931.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0807
+  },
+  {
+   "orgnr": "982410339",
+   "navn": "VISMA ENTERPRISE AS",
+   "land": "NOR",
+   "sum_alene_nok": 4600000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0251
+  },
+  {
+   "orgnr": "982310482",
+   "navn": "DAGFIN SKAAR AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 55000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "962392687",
+   "navn": "NORCONSULT NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 55000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "910209205",
+   "navn": "ASPLAN VIAK AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 55000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "917880697",
+   "navn": "OPV CONSULTING AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 55000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "988889245",
+   "navn": "HRP AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 55000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "991356959",
+   "navn": "NOVAFORM AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 55000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": null,
+   "navn": "Asplan Viak AS",
+   "land": null,
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 55000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": null,
+   "navn": "OPV Consulting AS",
+   "land": null,
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 55000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": null,
+   "navn": "Dagfin Skaar AS",
+   "land": null,
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 55000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "983044778",
+   "navn": "APOTEK 1 GRUPPEN AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 1013000000.0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "50713-2024",
+   "navn": "23-24529 Framework agreement Laundry services",
+   "dato": "2024-01-25",
+   "leverandor": "999177786",
+   "belop_nok": 14801931.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": null,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "222202-2024",
+   "navn": "Framework agreement for consultancy and consultancy services in construction and construction.",
+   "dato": "2024-04-16",
+   "leverandor": "982310482",
+   "belop_nok": null,
+   "delt_verdi_nok": 55000000.0,
+   "antall_vinnere": 9,
+   "antall_kjopere": 1,
+   "antall_tilbud": 10,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "222202-2024",
+   "navn": "Framework agreement for consultancy and consultancy services in construction and construction.",
+   "dato": "2024-04-16",
+   "leverandor": "962392687",
+   "belop_nok": null,
+   "delt_verdi_nok": 55000000.0,
+   "antall_vinnere": 9,
+   "antall_kjopere": 1,
+   "antall_tilbud": 10,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "222202-2024",
+   "navn": "Framework agreement for consultancy and consultancy services in construction and construction.",
+   "dato": "2024-04-16",
+   "leverandor": "910209205",
+   "belop_nok": null,
+   "delt_verdi_nok": 55000000.0,
+   "antall_vinnere": 9,
+   "antall_kjopere": 1,
+   "antall_tilbud": 10,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "222202-2024",
+   "navn": "Framework agreement for consultancy and consultancy services in construction and construction.",
+   "dato": "2024-04-16",
+   "leverandor": "917880697",
+   "belop_nok": null,
+   "delt_verdi_nok": 55000000.0,
+   "antall_vinnere": 9,
+   "antall_kjopere": 1,
+   "antall_tilbud": 10,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "222202-2024",
+   "navn": "Framework agreement for consultancy and consultancy services in construction and construction.",
+   "dato": "2024-04-16",
+   "leverandor": "988889245",
+   "belop_nok": null,
+   "delt_verdi_nok": 55000000.0,
+   "antall_vinnere": 9,
+   "antall_kjopere": 1,
+   "antall_tilbud": 10,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "222202-2024",
+   "navn": "Framework agreement for consultancy and consultancy services in construction and construction.",
+   "dato": "2024-04-16",
+   "leverandor": "991356959",
+   "belop_nok": null,
+   "delt_verdi_nok": 55000000.0,
+   "antall_vinnere": 9,
+   "antall_kjopere": 1,
+   "antall_tilbud": 10,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "222202-2024",
+   "navn": "Framework agreement for consultancy and consultancy services in construction and construction.",
+   "dato": "2024-04-16",
+   "leverandor": "ASPLAN VIAK AS",
+   "belop_nok": null,
+   "delt_verdi_nok": 55000000.0,
+   "antall_vinnere": 9,
+   "antall_kjopere": 1,
+   "antall_tilbud": 10,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "222202-2024",
+   "navn": "Framework agreement for consultancy and consultancy services in construction and construction.",
+   "dato": "2024-04-16",
+   "leverandor": "OPV CONSULTING AS",
+   "belop_nok": null,
+   "delt_verdi_nok": 55000000.0,
+   "antall_vinnere": 9,
+   "antall_kjopere": 1,
+   "antall_tilbud": 10,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "222202-2024",
+   "navn": "Framework agreement for consultancy and consultancy services in construction and construction.",
+   "dato": "2024-04-16",
+   "leverandor": "DAGFIN SKAAR AS",
+   "belop_nok": null,
+   "delt_verdi_nok": 55000000.0,
+   "antall_vinnere": 9,
+   "antall_kjopere": 1,
+   "antall_tilbud": 10,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "735574-2024",
+   "navn": "School and nursery administration system",
+   "dato": "2024-12-03",
+   "leverandor": "982410339",
+   "belop_nok": 4600000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "124447-2025",
+   "navn": "24/1863 - Framework agreement for pharmaceuticals, multi-dose and pharmaceutical services",
+   "dato": "2025-02-25",
+   "leverandor": "983044778",
+   "belop_nok": null,
+   "delt_verdi_nok": 1013000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 32,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "855316-2025",
+   "navn": "Contract signing - Turnkey contract - New nursery school and respite care home for children and youths.",
+   "dato": "2025-12-15",
+   "leverandor": "911793520",
+   "belop_nok": 164107758.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 8,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "1 av 12 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.083,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "konsentrasjon",
+   "tekst": "BETONMAST BUSKERUD-VESTFOLD AS har 89% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "999177786": {
+   "navn": "RENTX AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2012-11-12",
+   "kommune": "KONGSBERG",
+   "naering": "Vaskeri- og renserivirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "982310482": {
+   "navn": "DAGFIN SKAAR AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2000-08-21",
+   "kommune": "KRISTIANSAND",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "962392687": {
+   "navn": "NORCONSULT NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1991-11-13",
+   "kommune": "BÆRUM",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "910209205": {
+   "navn": "ASPLAN VIAK AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1964-01-02",
+   "kommune": "BÆRUM",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "917880697": {
+   "navn": "OPV CONSULTING AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2016-08-25",
+   "kommune": "OSLO",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "988889245": {
+   "navn": "HRP AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2005-11-02",
+   "kommune": "OSLO",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "991356959": {
+   "navn": "NOVAFORM AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2007-05-22",
+   "kommune": "SANDNES",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "982410339": {
+   "navn": "VISMA ENTERPRISE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2000-09-20",
+   "kommune": "OSLO",
+   "naering": "Utgivelse av annen programvare",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "983044778": {
+   "navn": "APOTEK 1 GRUPPEN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2001-02-01",
+   "kommune": "LØRENSKOG",
+   "naering": "Detaljhandel med apotekvarer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "911793520": {
+   "navn": "BETONMAST BUSKERUD-VESTFOLD AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2013-03-20",
+   "kommune": "DRAMMEN",
+   "naering": "Oppføring av bygninger",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Færder kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

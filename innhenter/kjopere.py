@@ -17,6 +17,7 @@ Bruk:
 import argparse
 import json
 import os
+import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -48,14 +49,39 @@ def sok(navn, fra=FRA):
 
 
 def kjoper_matcher(n, krav):
-    """Søket på kjøpernavn er et ordsøk; vi krever at hele navnet står i kjøpernavnet."""
+    """Søket på kjøpernavn er et ordsøk; vi krever at hele navnet står i kjøpernavnet, som hele ord
+    (så «Os kommune» ikke treffer «Kvinesdal ... Moss kommune» og lignende)."""
     if not krav:
         return True
     navn = json.dumps(n.get("buyer-name") or {}, ensure_ascii=False).lower()
-    return any(k.lower() in navn for k in krav)
+    return any(re.search(r"(?<![\wæøå])" + re.escape(k.lower()) + r"(?![\wæøå])", navn) for k in krav)
 
 
-def kjor(reg):
+def antall_kjopere(n):
+    """Antall innkjøpere på kunngjøringen (felles anskaffelser lister alle deltakerne)."""
+    b = n.get("buyer-name") or {}
+    lister = [v for v in b.values() if isinstance(v, list)]
+    return max((len(v) for v in lister), default=1)
+
+
+BRREG_MINNE = {}
+
+
+def brreg_batch(numre):
+    """Slår opp mange org.nr. i Enhetsregisteret, 100 om gangen (mye raskere enn ett og ett)."""
+    mangler = [n for n in numre if n not in BRREG_MINNE and re.fullmatch(r"\d{9}", n or "")]
+    for i in range(0, len(mangler), 100):
+        bit = mangler[i:i + 100]
+        kode, j = I.hent_json(f"{I.BRREG}/enheter?organisasjonsnummer={','.join(bit)}&size=100")
+        for e in ((j or {}).get("_embedded") or {}).get("enheter", []):
+            BRREG_MINNE[e["organisasjonsnummer"]] = {
+                "navn": e.get("navn"), "type": (e.get("organisasjonsform") or {}).get("kode"), "overordnet": e.get("overordnetEnhet"),
+                "stiftet": e.get("stiftelsesdato"), "kommune": (e.get("forretningsadresse") or {}).get("kommune"),
+                "naering": (e.get("naeringskode1") or {}).get("beskrivelse"), "konkurs": e.get("konkurs"),
+                "under_avvikling": e.get("underAvvikling"), "kilde": "brreg"}
+
+
+def kjor(reg, felles_som_delt=False):
     I.logg(f"\n== {reg['navn']} ({reg['id']})")
     treff = {}
     sporringer = []
@@ -78,7 +104,9 @@ def kjor(reg):
         if sig in sett:
             continue
         sett.add(sig)
-        flere = len(d["vinnere"]) > 1
+        # Felles anskaffelse med flere innkjøpere: verdien gjelder alle deltakerne og kan ikke tilskrives én av dem
+        felles = felles_som_delt and antall_kjopere(n) > 1
+        flere = len(d["vinnere"]) > 1 or felles
         for v in d["vinnere"]:
             nokkel = v.get("orgnr") or (v.get("navn") or "").upper()
             if not nokkel:
@@ -87,7 +115,7 @@ def kjor(reg):
                    "dato": (d.get("kontraktsdato") or n.get("publication-date") or "")[:10],
                    "leverandor": nokkel, "belop_nok": None if flere else d.get("verdi"),
                    "delt_verdi_nok": d.get("verdi") if flere else None,
-                   "antall_vinnere": len(d["vinnere"]), "antall_tilbud": d.get("antall_tilbud"),
+                   "antall_vinnere": len(d["vinnere"]), "antall_kjopere": antall_kjopere(n), "antall_tilbud": d.get("antall_tilbud"),
                    "prosedyre": d.get("prosedyre"), "type": n.get("notice-type")}
             if d.get("verdi_ikke_total"):
                 rad["oppgitt_verdi_ikke_total_nok"] = d["verdi_ikke_total"]
@@ -106,8 +134,10 @@ def kjor(reg):
             if d.get("prosedyre") in I.DIREKTE or n.get("notice-type") == "veat":
                 L["uten_konkurranse"] += 1
 
-    for o in [k for k in leverandorer if leverandorer[k]["orgnr"]]:
-        e = I.brreg_enhet(o)
+    numre = [k for k in leverandorer if leverandorer[k]["orgnr"]]
+    brreg_batch(numre)
+    for o in numre:
+        e = BRREG_MINNE[o] if o in BRREG_MINNE else I.brreg_enhet(o)
         if e:
             aktorer[o] = e
             leverandorer[o]["navn"] = e["navn"] or leverandorer[o]["navn"]
@@ -169,11 +199,12 @@ def main():
     a = ap.parse_args()
     mappe = os.path.join(ROT, a.mappe) if not os.path.isabs(a.mappe) else a.mappe
     with open(os.path.join(mappe, "register.json"), encoding="utf-8") as f:
-        register = json.load(f)["kjopere"]
+        R = json.load(f)
+    register, felles = R["kjopere"], bool(R.get("felles_som_delt"))
     for reg in register:
         if a.kjoper and reg["id"] != a.kjoper:
             continue
-        doc = kjor(reg)
+        doc = kjor(reg, felles)
         with open(os.path.join(mappe, f"{reg['id']}.json"), "w", encoding="utf-8") as f:
             json.dump(doc, f, ensure_ascii=False, indent=1)
     idx = []

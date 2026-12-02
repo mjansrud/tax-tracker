@@ -1,0 +1,343 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "gjesdal",
+ "navn": "Gjesdal kommune",
+ "orgnr": "964978573",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "1122"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 1227771600.0,
+ "antall_kunngjoringer": 8,
+ "leverandorer": [
+  {
+   "orgnr": "945757280",
+   "navn": "Brødrene Dahl A/S",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "965141618",
+   "navn": "EUROFINS ENVIRONMENT TESTING NORWAY AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 12000000.0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "996362337",
+   "navn": "DIGNIO AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 18771600.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "884205662",
+   "navn": "KJOSAVIK AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 12000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "961284252",
+   "navn": "NAMDAL RESSURS AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 100000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "976239997",
+   "navn": "ATEA AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 25000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "965336796",
+   "navn": "NORSK MEDISINALDEPOT AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 1020000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "988676772",
+   "navn": "VSP AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 40000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "753043-2023",
+   "navn": "Water and sewage materials for Gjesdal, Klepp and Time municipalities.",
+   "dato": "2023-12-12",
+   "leverandor": "945757280",
+   "belop_nok": null,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 3,
+   "antall_tilbud": null,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "414772-2024",
+   "navn": "Framework agreement analysis services",
+   "dato": "2024-07-11",
+   "leverandor": "965141618",
+   "belop_nok": null,
+   "delt_verdi_nok": 12000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 5,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "788961-2024",
+   "navn": "Competition for a solution for digital home follow-up - signing of contract notice",
+   "dato": "2024-11-19",
+   "leverandor": "996362337",
+   "belop_nok": null,
+   "delt_verdi_nok": 18771600.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 9,
+   "antall_tilbud": 2,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "629683-2025",
+   "navn": "Framework agreement cleaning machines, second publication",
+   "dato": "2025-07-01",
+   "leverandor": "884205662",
+   "belop_nok": null,
+   "delt_verdi_nok": 12000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 5,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "152079-2026",
+   "navn": "Bottom emptying waste containers",
+   "dato": "2026-01-15",
+   "leverandor": "961284252",
+   "belop_nok": null,
+   "delt_verdi_nok": 100000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 12,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "206353-2026",
+   "navn": "Contract notice - Framework agreement audio visual equipment and accompanying services.",
+   "dato": "2026-01-01",
+   "leverandor": "976239997",
+   "belop_nok": null,
+   "delt_verdi_nok": 25000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 4,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "259865-2026",
+   "navn": "Medicine and multi-dose (Storby 2)",
+   "dato": "2026-04-13",
+   "leverandor": "965336796",
+   "belop_nok": null,
+   "delt_verdi_nok": 1020000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 89,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "637375-2026",
+   "navn": "Municipal fee system",
+   "dato": "2026-04-23",
+   "leverandor": "988676772",
+   "belop_nok": null,
+   "delt_verdi_nok": 40000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 14,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "1 av 7 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.143,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "945757280": {
+   "navn": "Brødrene Dahl A/S",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1987-11-30",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med jernvarer, rørleggerartikler og oppvarmingsutstyr",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "965141618": {
+   "navn": "EUROFINS ENVIRONMENT TESTING NORWAY AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1992-05-13",
+   "kommune": "MOSS",
+   "naering": "Teknisk prøving og analyse",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "996362337": {
+   "navn": "DIGNIO AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2010-12-12",
+   "kommune": "OSLO",
+   "naering": "Dataprogrammeringstjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "884205662": {
+   "navn": "KJOSAVIK AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2002-01-02",
+   "kommune": "SOLA",
+   "naering": "Engroshandel med innsatsvarer ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "961284252": {
+   "navn": "NAMDAL RESSURS AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1991-05-13",
+   "kommune": "NAMSOS",
+   "naering": "Engroshandel med maskiner og utstyr ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "976239997": {
+   "navn": "ATEA AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1996-02-16",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med informasjons- og kommunikasjonsteknologiutstyr",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "965336796": {
+   "navn": "NORSK MEDISINALDEPOT AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1992-11-15",
+   "kommune": "OSLO",
+   "naering": "Detaljhandel med apotekvarer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "988676772": {
+   "navn": "VSP AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2005-09-07",
+   "kommune": "ÅLESUND",
+   "naering": "Utgivelse av annen programvare",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Gjesdal kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}
