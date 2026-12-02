@@ -30,6 +30,7 @@ Stabile adresser på nettsiden: `data/innsikt/index.json`, `data/innsikt/<id>.js
 - [Lønnskostnadene i staten har vokst 9 % mer enn lønnsveksten siden 2021, og 58 % av økningen er i forsvarssektoren](#staten-vokser)
 - [Statens konsulentkjøp har falt 5 % i faste kroner siden 2021, mens Forsvarsmateriell har mer enn tredoblet sine](#konsulenter-staten)
 - [Riksrevisjonen godkjente ikke 9 statlige årsregnskap uten forbehold for 2025, mot 1 for 2019. 4 av dem er under Forsvarsdepartementet](#riksrevisjonen-forbehold)
+- [195 av 357 kommuner skiller seg tydelig ut fra like kommuner på minst ett tjenesteområde](#kommuner-kostra)
 
 <a id="flere-signaler"></a>
 ### Forsvarsmateriell når terskelen i alle fire indikatorene: konsulentvekst, ett tilbud, lønnsvekst og direkte kjøp
@@ -122,6 +123,7 @@ For regelstyrte ordninger som trygd og stønader vedtar Stortinget et anslag (ov
 - Sammenligningen er mot saldert budsjett fra desember. Stortinget justerer de fleste av disse postene i revidert budsjett og nysalderingen, og en overslagsbevilgning kan lovlig overskrides. Det er altså ikke snakk om brudd på vedtak.
 - Beløpene er løpende kroner. Prisvekst og regulering av grunnbeløpet (G) som ble høyere enn antatt, spesielt i 2022 og 2023, forklarer en del av avviket for ytelser som følger G.
 - Poster som har skiftet nummer eller navn i perioden er ikke med.
+- «Forventet ved tilfeldighet» forutsetter at årene er uavhengige. Det er de ikke: et anslag som bygger på feil forutsetning, bommer gjerne i samme retning flere år. Tallet er derfor et grovt sammenligningsgrunnlag, ikke en statistisk test.
 
 **Mulige legitime forklaringer.**
 
@@ -672,6 +674,7 @@ Statlige virksomheter i bevilgningsregnskapet kjøpte konsulenttjenester for 12,
 
 **Forbehold.**
 
+- Faste kroner er regnet med konsumprisindeksen. Konsulentpriser følger ofte lønnsveksten, som var høyere. Med SSBs årslønnsindeks i stedet blir endringen for de 162 virksomhetene −7 % i stedet for −5 %, altså samme retning.
 - Bare virksomheter som fører regnskap direkte mot bevilgningen (bruttobudsjetterte) er med. Universiteter, høyskoler og andre nettobudsjetterte virksomheter, helseforetak og statlige selskaper er ikke med.
 - Hvordan kjøp føres (konsulent eller annen fremmed tjeneste, art 675–679) varierer mellom virksomheter. I de samme virksomhetene økte kjøp av andre fremmede tjenester fra 16,4 mrd. kr i 2021 til 26,0 mrd. kr i 2025 (34 % i faste kroner). Mest økte Forsvarets regnskapsadministrasjon, Barne-, ungdoms- og familiedirektoratet og Utlendingsdirektoratet. Dette er i hovedsak tjenester kjøpt inn til selve driften, ikke rådgivning, men det viser at fallet i konsulentkjøp ikke betyr at staten kjøper mindre tjenester utenfra.
 - Omorganiseringer flytter tall mellom virksomheter, for eksempel da Direktoratet for e-helse ble lagt inn i Helsedirektoratet i 2024.
@@ -763,3 +766,61 @@ Riksrevisjonen reviderer hvert år rundt 230–236 årsregnskap i staten. Nesten
 - … og 5 filer til fra samme kilde (se JSON)
 
 Data: [`data/innsikt/riksrevisjonen-forbehold.csv`](../data/innsikt/riksrevisjonen-forbehold.csv) · Skript: [`analyse/riksrevisjonen.py`](../analyse/riksrevisjonen.py) · Grunnlag hentet 2026-12-01
+
+<a id="kommuner-kostra"></a>
+### 195 av 357 kommuner skiller seg tydelig ut fra like kommuner på minst ett tjenesteområde
+
+**223 områder der en kommune bruker tydelig mer enn like kommuner, og 95 der den bruker tydelig mindre**
+
+KOSTRA 2025: Hver kommune er sammenlignet med de andre kommunene i samme KOSTRA-gruppe, altså kommuner av omtrent samme størrelse og med omtrent like store frie inntekter. På 223 tjenesteområder bruker en kommune minst 30 % mer enn midten av gruppen, og på 95 minst 30 % mindre, både i 2024 og 2025.
+
+*Hvorfor det betyr noe:* Skatt og rammetilskudd fra staten er kommunenes frie inntekter, og kommunestyret bestemmer selv hvordan de brukes. Når en kommune bruker mye mer eller mindre enn kommuner som ligner, er det et naturlig spørsmål hvorfor.
+
+**Største forskjeller over like kommuner i 2025, i kroner per innbygger**
+
+| Kommune | Tjenesteområde | Kommunen | Like kommuner (median) | Enhet | Forskjell |
+|---|---|---|---|---|---|
+| Kvæfjord | Helse- og omsorg | 83 043 kr | 50 778 kr | kr per innbygger | 64 % |
+| Loppa | Helse- og omsorg | 88 564 kr | 57 619 kr | kr per innbygger | 54 % |
+| Utsira | Administrasjon | 54 626 kr | 26 983 kr | kr per innbygger | 102 % |
+| Modalen | Helse- og omsorg | 91 179 kr | 64 660 kr | kr per innbygger | 41 % |
+| Ullensvang | Helse- og omsorg | 60 454 kr | 39 736 kr | kr per innbygger | 52 % |
+| Bykle | Eiendomsforvaltning | 40 436 kr | 21 753 kr | kr per innbygger | 86 % |
+| Bykle | Kultursektoren | 29 077 kr | 11 592 kr | kr per innbygger | 151 % |
+| Bremanger | Helse- og omsorg | 63 553 kr | 47 142 kr | kr per innbygger | 35 % |
+| Åseral | Eiendomsforvaltning | 29 504 kr | 13 234 kr | kr per innbygger | 123 % |
+| Hol | Helse- og omsorg | 57 311 kr | 41 052 kr | kr per innbygger | 40 % |
+
+**Metode.** Netto driftsutgifter per tjenesteområde i 2024 og 2025 (SSB tabell 12362, kommunekonsern, art AGD2), for de 14 områdene som i hovedsak betales med frie inntekter. Grunnskole er delt på innbyggere 6–15 år, barnehage på 1–5 år, barnevern på 0–22 år og sosialtjenesten på 20–66 år, slik SSB gjør i nøkkeltallene. De andre er per innbygger. Folkemengden er per 1. januar året etter regnskapsåret (SSB tabell 07459). Hver kommune sammenlignes med de andre kommunene i sin KOSTRA-gruppe (SSB, kommunegruppering 2020). Oslo er alene i gruppe 13 og sammenlignes med gruppe 12, de største kommunene. Et område er et avvik når kommunen ligger minst 30 % over eller under medianen i gruppen, er høyere (lavere) enn minst ni av ti av de andre, og forskjellen er minst 1 000 kr per innbygger, og alt dette gjelder både i 2024 og 2025. Negative netto utgifter (for eksempel når salg eller refusjoner er større enn utgiftene) regnes ikke som lave utgifter.
+
+**Forbehold.**
+
+- KOSTRA-gruppene tar hensyn til størrelse og økonomi, ikke til alle forskjeller i behov. Lange avstander, mange eldre eller mange med store hjelpebehov gir høyere utgifter uten at tjenesten er dyrere å drive.
+- Netto driftsutgifter er utgifter minus egne inntekter som gebyrer og refusjoner. En kommune som får mye refusjon fra staten, for eksempel for ressurskrevende tjenester, får lavere netto utgifter.
+- Kommuner fører utgifter litt ulikt, særlig mellom helse og omsorg, sosialtjenesten og administrasjon. Se på flere år før du trekker en konklusjon.
+- Lavere utgifter kan bety effektiv drift, men også et dårligere tilbud. Tallet sier ikke noe om kvaliteten.
+- Helse og omsorg er per innbygger. Andelen eldre forklarer mye av forskjellene, så sjekk aldersprofilen før du sammenligner.
+
+**Mulige legitime forklaringer.**
+
+- Bosettingsmønster og avstander
+- Mange eldre eller barn
+- Store enkeltbrukere med ressurskrevende tjenester
+- Bevisste politiske prioriteringer
+- Ulik regnskapsføring mellom tjenesteområder
+
+**Tips til journalister.**
+
+- Hvorfor bruker kommunen mer enn naboer av samme størrelse på dette området?
+- Hva får innbyggerne igjen: dekningsgrad, kvalitet og ventetid i samme område (KOSTRA har også disse tallene)?
+- Er avviket nytt i år, eller har det vært slik lenge?
+
+**Slik etterprøver du.** Finn kommunen i SSB tabell 12362 (eller Kommunefakta på ssb.no). Tallet per innbygger skal være det samme. Barnehage per innbygger 1–5 år er likt SSBs nøkkeltall i tabell 13502 (sjekket for sju kommuner, avvik under 10 kr). Grunnskole per innbygger 6–15 år ligger opptil 4 % over nøkkeltallet i tabell 12255, fordi tjenesteområdet i 12362 tar med mer enn de fire funksjonene (202, 215, 222 og 223) nøkkeltallet bygger på. Rekkefølgen i gruppen endres lite av dette.
+
+**Kilder.**
+
+- [SSB: KOSTRA tabell 12362, utgifter til tjenesteområdene, kommunekonsern](https://www.ssb.no/statbank/table/12362)
+- [SSB KLASS 112: KOSTRA-kommunegruppering 2020, kommuneinndeling 2024](https://www.ssb.no/klass/klassifikasjoner/112)
+- [SSB tabell 07459: Folkemengde etter region og alder](https://www.ssb.no/statbank/table/07459)
+
+Data: [`data/innsikt/kommuner-kostra.csv`](../data/innsikt/kommuner-kostra.csv) · Skript: [`analyse/kommuner.py`](../analyse/kommuner.py) · Grunnlag hentet 2026-12-01

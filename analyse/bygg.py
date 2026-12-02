@@ -5,31 +5,53 @@ For å oppdatere grunnlaget:  python3 -I analyse/hent_dfo.py && python3 -I analy
                              python3 -I analyse/hent_ted.py && python3 -I analyse/hent_brreg.py
 Kjør:  python3 -I analyse/bygg.py
 """
+import csv
 import json
+import re
 import runpy
 import sys
 from pathlib import Path
 
 HER = Path(__file__).resolve().parent
 UT = HER.parent / 'data/innsikt'
-ANALYSER = ['treffsikkerhet.py', 'merutgifter.py', 'konsulenter.py', 'konkurranse.py', 'lonnsvekst.py', 'riksrevisjonen.py', 'tidsserier.py', 'profiler.py']  # profiler.py må være sist
+ANALYSER = ['treffsikkerhet.py', 'merutgifter.py', 'konsulenter.py', 'konkurranse.py', 'lonnsvekst.py', 'riksrevisjonen.py', 'kommuner.py', 'tidsserier.py', 'profiler.py']  # profiler.py må være sist
 
 sys.path.insert(0, str(HER))
-from felles import datagrunnlag_dato  # noqa: E402
+from felles import GRUNNLAG, datagrunnlag_dato  # noqa: E402
 for a in ANALYSER:
     runpy.run_path(str(HER / a), run_name='__main__')
 
 # Rekkefølgen her er rekkefølgen funnene vises i (viktigst først).
-REKKEFØLGE = ['flere-signaler', 'overslag-samme-retning', 'brukt-mer-enn-bevilget', 'ubrukt-overfort', 'brukt-mindre-enn-vedtatt', 'ett-tilbud', 'uten-konkurranse', 'dominerende-leverandorer', 'eneste-tilbyder', 'staten-vokser', 'konsulenter-staten', 'riksrevisjonen-forbehold']
+REKKEFØLGE = ['flere-signaler', 'overslag-samme-retning', 'brukt-mer-enn-bevilget', 'ubrukt-overfort', 'brukt-mindre-enn-vedtatt', 'ett-tilbud', 'uten-konkurranse', 'dominerende-leverandorer', 'eneste-tilbyder', 'staten-vokser', 'konsulenter-staten', 'riksrevisjonen-forbehold', 'kommuner-kostra']
 funn = {p.stem: json.loads(p.read_text()) for p in UT.glob('*.json') if p.stem not in ('index', 'tidsserier')}
 ukjent = sorted(set(funn) - set(REKKEFØLGE))
 if ukjent:
     raise SystemExit(f'Funn uten plass i REKKEFØLGE: {ukjent}')
+def datagrunnlag(f: dict) -> dict:
+    """Hvilken periode og hvilke kilder et funn bygger på, og når grunnlaget sist ble hentet. Vises ved hver liste."""
+    titler = ' '.join(k['tittel'] for k in f['kilder'])
+    ut: dict = {'kilder': []}
+    if 'DFØ' in titler:
+        år = {int(x) for x in re.findall(r'desember (\d{4})', titler)} | {int(x) for x in re.findall(r'statsregnskapet (\d{4}) \(månedsrapport', titler)}
+        hentet = max((k.get('hentet') or '' for k in f['kilder']), default='')
+        ut['kilder'].append({'kilde': 'statsregnskapet fra DFØ', 'periode': f'{min(år)}–{max(år)}', 'hentet': hentet})
+    if 'TED' in titler:
+        datoer = sorted(r['dato'][:10] for p in sorted(GRUNNLAG.glob('ted-tildelinger-*.csv'))
+                        for r in csv.DictReader(open(p, encoding='utf8'), delimiter=';') if r.get('dato'))
+        ut['kilder'].append({'kilde': 'kunngjøringer i TED', 'fra': datoer[0], 'til': datoer[-1]})
+    if 'Riksrevisjonen' in titler and 'DFØ' not in titler:
+        år = sorted({int(x) for x in re.findall(r'revisjonen av (\d{4})', titler)} | {int(x) for x in re.findall(r'regnskapsrevisjon (\d{4})', titler)})
+        ut['kilder'].append({'kilde': 'Riksrevisjonens revisjon av statsregnskapet', 'periode': f'regnskapsårene {år[0]}–{år[-1]}'})
+    if 'KOSTRA' in titler:
+        ut['kilder'].append({'kilde': 'KOSTRA fra SSB', 'periode': f'{f["aar"] - 1}–{f["aar"]}', 'publisert': f.get('kostra_oppdatert', '')})
+    return ut
+
+
 index = {
     'skjema': 'skatteflyt/innsikt v0.1 (se docs/innsikt.md)',
     'grunnlag_hentet': datagrunnlag_dato(),
     'funn': [{'id': f['id'], 'tema': f.get('tema'), 'tittel': f['tittel'], 'tall': f['tall'], 'ingress': f['ingress'],
-              'fil': f'data/innsikt/{f["id"]}.json', 'csv': f.get('csv'), 'skript': f['skript']}
+              'fil': f'data/innsikt/{f["id"]}.json', 'csv': f.get('csv'), 'skript': f['skript'], 'datagrunnlag': datagrunnlag(f)}
              for f in (funn[i] for i in REKKEFØLGE if i in funn)],
 }
 (UT / 'index.json').write_text(json.dumps(index, ensure_ascii=False, indent=1) + '\n')

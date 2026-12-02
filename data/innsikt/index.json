@@ -14,7 +14,21 @@
    "ingress": "Hver analyse for seg viser en liste. Når vi legger dem oppå hverandre, skiller Forsvarsmateriell seg ut: konsulentkjøpene gikk fra 388 mill. kr til 1,3 mrd. kr, 23 av 43 delkontrakter fikk bare ett tilbud, lønnskostnadene økte 20 % ut over lønnsveksten, og virksomheten varslet 12 direkte tildelinger. I alt 5 virksomheter når terskelen i minst to av de fire analysene. Uavhengig av dette fikk Forsvarsmateriell revisjonsberetning med forbehold fra Riksrevisjonen for 2025, fordi Riksrevisjonen ikke kunne konkludere på at leverandørgjeld (1,4 mrd. kr) og annen kortsiktig gjeld (1,3 mrd. kr) var uten feil.",
    "fil": "data/innsikt/flere-signaler.json",
    "csv": "data/innsikt/flere-signaler.csv",
-   "skript": "analyse/profiler.py"
+   "skript": "analyse/profiler.py",
+   "datagrunnlag": {
+    "kilder": [
+     {
+      "kilde": "statsregnskapet fra DFØ",
+      "periode": "2021–2025",
+      "hentet": "2026-12-01"
+     },
+     {
+      "kilde": "kunngjøringer i TED",
+      "fra": "2024-01-02",
+      "til": "2025-12-31"
+     }
+    ]
+   }
   },
   {
    "id": "overslag-samme-retning",
@@ -28,7 +42,16 @@
    "ingress": "For regelstyrte ordninger som trygd og stønader vedtar Stortinget et anslag (overslagsbevilgning). Av 87 slike poster som fantes alle fem årene, endte 12 over anslaget hvert år og 10 under hvert år. Hvis bommene var tilfeldige, ville vi ventet rundt 3 i hver gruppe. Størst er arbeidsavklaringspenger: 12,7 mrd. kr mer enn vedtatt over fem år. Til sammen ble de 12 ordningene 25,5 mrd. kr dyrere enn vedtatt, mens de 10 som alltid lå under brukte 1,2 mrd. kr mindre. For alle de 12 ordningene la Stortinget til minst halvparten av merbehovet underveis i året, i revidert budsjett eller nysalderingen.",
    "fil": "data/innsikt/overslag-samme-retning.json",
    "csv": "data/innsikt/overslag-samme-retning.csv",
-   "skript": "analyse/treffsikkerhet.py"
+   "skript": "analyse/treffsikkerhet.py",
+   "datagrunnlag": {
+    "kilder": [
+     {
+      "kilde": "statsregnskapet fra DFØ",
+      "periode": "2021–2025",
+      "hentet": "2026-12-01"
+     }
+    ]
+   }
   },
   {
    "id": "brukt-mer-enn-bevilget",
@@ -42,7 +65,16 @@
    "ingress": "Etter bevilgningsreglementet kan staten ikke bruke mer enn Stortinget har bevilget, med mindre Stortinget har gitt en fullmakt. Vi har sammenlignet regnskapet med samlet bevilgning for hver utgiftspost i 2021–2025, og trukket fra overskridelser som kan forklares med fullmakter som står i dataene. 14 poster brukte likevel minst 10 mill. kr mer enn bevilget i minst to av årene, til sammen 2,4 mrd. kr. 9 av dem er ytelser i folketrygden som mangler stikkordet «overslagsbevilgning». Størst er legemidler (kap. 2751 post 70), med 374 mill. kr over bevilgningen.",
    "fil": "data/innsikt/brukt-mer-enn-bevilget.json",
    "csv": "data/innsikt/brukt-mer-enn-bevilget.csv",
-   "skript": "analyse/merutgifter.py"
+   "skript": "analyse/merutgifter.py",
+   "datagrunnlag": {
+    "kilder": [
+     {
+      "kilde": "statsregnskapet fra DFØ",
+      "periode": "2021–2025",
+      "hentet": "2026-12-01"
+     }
+    ]
+   }
   },
   {
    "id": "ubrukt-overfort",
@@ -56,7 +88,16 @@
    "ingress": "Når en bevilgning ikke blir brukt opp, kan resten på mange poster tas med til neste år. Fra 2025 til 2026 ble 34,4 mrd. kr overført på denne måten, 51 % mer enn året før. De fem foregående årene lå beløpet mellom 20,8 mrd. kr og 26,9 mrd. kr. 12,1 mrd. kr av det som ble overført til 2026, 35 %, er på Forsvarsdepartementets kapitler, mest til materiellinvesteringer. Riksrevisjonen har pekt på at tilleggsbevilgningene har økt etter 2019, og at store beløp vedtatt sent i året blir overført.",
    "fil": "data/innsikt/ubrukt-overfort.json",
    "csv": "data/innsikt/ubrukt-overfort.csv",
-   "skript": "analyse/treffsikkerhet.py"
+   "skript": "analyse/treffsikkerhet.py",
+   "datagrunnlag": {
+    "kilder": [
+     {
+      "kilde": "statsregnskapet fra DFØ",
+      "periode": "2021–2026",
+      "hentet": "2026-12-01"
+     }
+    ]
+   }
   },
   {
    "id": "brukt-mindre-enn-vedtatt",
@@ -70,7 +111,16 @@
    "ingress": "Av 240 kapitler med over 100 mill. kr i budsjettet for 2025 og tall for alle fem årene, traff 38 innenfor ±5 % av vedtaket hvert år. 5 kapitler brukte derimot minst 10 % mindre enn vedtatt hvert eneste år 2021–2025, til sammen 6,3 mrd. kr. Størst er redningshelikoptertjenesten (3,9 mrd. kr).",
    "fil": "data/innsikt/brukt-mindre-enn-vedtatt.json",
    "csv": "data/innsikt/brukt-mindre-enn-vedtatt.csv",
-   "skript": "analyse/treffsikkerhet.py"
+   "skript": "analyse/treffsikkerhet.py",
+   "datagrunnlag": {
+    "kilder": [
+     {
+      "kilde": "statsregnskapet fra DFØ",
+      "periode": "2021–2025",
+      "hentet": "2026-12-01"
+     }
+    ]
+   }
   },
   {
    "id": "ett-tilbud",
@@ -84,7 +134,16 @@
    "ingress": "I 2024 og 2025 ble 5795 delkontrakter over EØS-terskelverdiene tildelt etter konkurranse og kunngjort i TED. I 1067 av dem (18 %) kom det bare ett tilbud. Da har oppdragsgiveren ingen å sammenligne prisen med. Andelen varierer fra 14 % til 29 % mellom sektorene, og er høyest i markeder som laboratorie- og måleutstyr og programvare.",
    "fil": "data/innsikt/ett-tilbud.json",
    "csv": "data/innsikt/ett-tilbud.csv",
-   "skript": "analyse/konkurranse.py"
+   "skript": "analyse/konkurranse.py",
+   "datagrunnlag": {
+    "kilder": [
+     {
+      "kilde": "kunngjøringer i TED",
+      "fra": "2024-01-02",
+      "til": "2025-12-31"
+     }
+    ]
+   }
   },
   {
    "id": "uten-konkurranse",
@@ -98,7 +157,16 @@
    "ingress": "Når en offentlig oppdragsgiver vil kjøpe noe over EØS-terskelen uten konkurranse, kan den varsle det i en intensjonskunngjøring. I 2024 og 2025 kom det 860 slike fra norske oppdragsgivere. SYKEHUSINNKJØP HF står alene for 229, de fleste innen medisinsk utstyr og legemidler. Resten av helseforetakene har 83. De største oppgitte verdiene er Nye Veier (6,3 mrd. kr, bygg og anlegg), Nye Veier (4,0 mrd. kr, bygg og anlegg), VOIS - Vestfold Offentlige Innkjøpssamarbeid (550 mill. kr, helse- og sosialtjenester).",
    "fil": "data/innsikt/uten-konkurranse.json",
    "csv": "data/innsikt/uten-konkurranse.csv",
-   "skript": "analyse/konkurranse.py"
+   "skript": "analyse/konkurranse.py",
+   "datagrunnlag": {
+    "kilder": [
+     {
+      "kilde": "kunngjøringer i TED",
+      "fra": "2024-01-02",
+      "til": "2025-12-31"
+     }
+    ]
+   }
   },
   {
    "id": "dominerende-leverandorer",
@@ -112,7 +180,16 @@
    "ingress": "Av 5572 tildelingskunngjøringer over EØS-terskelen i 2024–2025 har vi sett på hvem som vinner innen hvert marked. I markeder med minst 30 tildelinger er det størst konsentrasjon innen vakttjenester, der AVARN SECURITY AS vant 18 av 35 (51 %). På tvers av markeder er det de store rådgivings- og IT-selskapene som vinner hos flest ulike oppdragsgivere: NORCONSULT NORGE AS hos 65 og HRP AS hos 64.",
    "fil": "data/innsikt/dominerende-leverandorer.json",
    "csv": "data/innsikt/dominerende-leverandorer.csv",
-   "skript": "analyse/konkurranse.py"
+   "skript": "analyse/konkurranse.py",
+   "datagrunnlag": {
+    "kilder": [
+     {
+      "kilde": "kunngjøringer i TED",
+      "fra": "2024-01-02",
+      "til": "2025-12-31"
+     }
+    ]
+   }
   },
   {
    "id": "eneste-tilbyder",
@@ -126,7 +203,16 @@
    "ingress": "Av 2714 kunngjorte kontrakter over EØS-terskelen i 2024–2025 med én vinner, fikk 789 (29 %) bare ett tilbud. De fleste leverandørene som vinner slik, gjør det én eller to ganger. 9 leverandører gjorde det minst 5 ganger, hos minst 3 ulike oppdragsgivere. Flest har VISMA ENTERPRISE AS: 13 av 14 kontrakter, hos 13 oppdragsgivere.",
    "fil": "data/innsikt/eneste-tilbyder.json",
    "csv": "data/innsikt/eneste-tilbyder.csv",
-   "skript": "analyse/konkurranse.py"
+   "skript": "analyse/konkurranse.py",
+   "datagrunnlag": {
+    "kilder": [
+     {
+      "kilde": "kunngjøringer i TED",
+      "fra": "2024-01-02",
+      "til": "2025-12-31"
+     }
+    ]
+   }
   },
   {
    "id": "staten-vokser",
@@ -140,7 +226,16 @@
    "ingress": "De 149 statlige virksomhetene som fører regnskap direkte mot statsbudsjettet, betalte 102,6 mrd. kr i lønn i 2025, mot 77,1 mrd. kr i 2021. Den gjennomsnittlige årslønnen i Norge steg 22 % i samme periode. Resten, 8,8 mrd. kr eller 9 %, er vekst i antall årsverk, stillingsnivå eller overtid. Forsvarsdepartementets område står for 5,1 mrd. kr av dette, 58 %. Forsvaret alene økte lønnskostnadene fra 12,2 mrd. kr til 19,1 mrd. kr.",
    "fil": "data/innsikt/staten-vokser.json",
    "csv": "data/innsikt/staten-vokser.csv",
-   "skript": "analyse/lonnsvekst.py"
+   "skript": "analyse/lonnsvekst.py",
+   "datagrunnlag": {
+    "kilder": [
+     {
+      "kilde": "statsregnskapet fra DFØ",
+      "periode": "2021–2025",
+      "hentet": "2026-12-01"
+     }
+    ]
+   }
   },
   {
    "id": "konsulenter-staten",
@@ -154,7 +249,16 @@
    "ingress": "Statlige virksomheter i bevilgningsregnskapet kjøpte konsulenttjenester for 12,9 mrd. kr i 2025. For de 162 virksomhetene som er med alle fem årene, økte kjøpene med 13 % fra 2021, men prisene steg 19 %, så i faste kroner er det en endring på −5 %. Lønnskostnadene i de samme virksomhetene økte 33 % i samme periode. Bak gjennomsnittet skjuler det seg store forskjeller: Forsvarsmateriell kjøpte for 1,3 mrd. kr i 2025 mot 388 mill. kr i 2021. 43 % av alle konsulentkjøp i 2025 var IKT-utvikling. I de samme virksomhetene økte kjøp av andre tjenester, som ikke regnes som konsulenter, 34 % i faste kroner, til 26,0 mrd. kr.",
    "fil": "data/innsikt/konsulenter-staten.json",
    "csv": "data/innsikt/konsulenter-staten.csv",
-   "skript": "analyse/konsulenter.py"
+   "skript": "analyse/konsulenter.py",
+   "datagrunnlag": {
+    "kilder": [
+     {
+      "kilde": "statsregnskapet fra DFØ",
+      "periode": "2021–2025",
+      "hentet": "2026-12-01"
+     }
+    ]
+   }
   },
   {
    "id": "riksrevisjonen-forbehold",
@@ -168,7 +272,38 @@
    "ingress": "Riksrevisjonen reviderer hvert år rundt 230–236 årsregnskap i staten. Nesten alle er uten vesentlige feil. Men antallet som får revisjonsberetning med forbehold, eller der Riksrevisjonen ikke kan uttale seg i det hele tatt, har økt: fra 1 for både 2019 og 2020 til 10 for 2024 og 9 for 2025. I snitt var det 2,3 i året for 2019–2021 og 8,7 for 2023–2025. Forsvaret har fått forbehold for 6 av de 7 regnskapsårene. For 2025 gjelder 4 av 9 saker Forsvarsdepartementets område: Forsvaret, Forsvarsbygg, Forsvarsmateriell og Forsvarets forskningsinstitutt. 3 virksomheter har fått merknad tre år på rad: Forsvaret, Forsvarsbygg og Havforskningsinstituttet.",
    "fil": "data/innsikt/riksrevisjonen-forbehold.json",
    "csv": "data/innsikt/riksrevisjonen-forbehold.csv",
-   "skript": "analyse/riksrevisjonen.py"
+   "skript": "analyse/riksrevisjonen.py",
+   "datagrunnlag": {
+    "kilder": [
+     {
+      "kilde": "Riksrevisjonens revisjon av statsregnskapet",
+      "periode": "regnskapsårene 2019–2025"
+     }
+    ]
+   }
+  },
+  {
+   "id": "kommuner-kostra",
+   "tema": "kommuner",
+   "tittel": "195 av 357 kommuner skiller seg tydelig ut fra like kommuner på minst ett tjenesteområde",
+   "tall": {
+    "verdi": 195,
+    "enhet": "kommuner",
+    "tekst": "223 områder der en kommune bruker tydelig mer enn like kommuner, og 95 der den bruker tydelig mindre"
+   },
+   "ingress": "KOSTRA 2025: Hver kommune er sammenlignet med de andre kommunene i samme KOSTRA-gruppe, altså kommuner av omtrent samme størrelse og med omtrent like store frie inntekter. På 223 tjenesteområder bruker en kommune minst 30 % mer enn midten av gruppen, og på 95 minst 30 % mindre, både i 2024 og 2025.",
+   "fil": "data/innsikt/kommuner-kostra.json",
+   "csv": "data/innsikt/kommuner-kostra.csv",
+   "skript": "analyse/kommuner.py",
+   "datagrunnlag": {
+    "kilder": [
+     {
+      "kilde": "KOSTRA fra SSB",
+      "periode": "2024–2025",
+      "publisert": "2026-06-15"
+     }
+    ]
+   }
   }
  ]
 }

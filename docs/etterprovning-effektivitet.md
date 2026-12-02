@@ -131,3 +131,39 @@ Ti nye rader trukket tilfeldig fra alle listene på `/effektivitet` (frø 202612
 | 10 | Central Jamaat-E Ahl-E Sunnat Norge (mottakere, høy margin) | Driftsmargin 42 %, 9,5 mill kr (2025) | Regnskapsregisteret, tilskudd til tros- og livssynssamfunn (kap. 881 post 70) | Margin stemmer: 5,76 / 13,57 mill. Tilskuddet er ikke kontrollert mot statsforvalterens utbetalingsliste |
 
 Alle ti tallene kan føres tilbake til kilden. To rader i mottakerlisten viser et beløp som er riktig, men som kan misforstås: et beregnet beløp (SJ Norge) og et annet år enn det regelen bygger på (Bacon Pictures).
+
+## Faglig gjennomgang: leser som analytiker i Riksrevisjonen (2. desember 2026)
+
+Spørsmålet var om metodene holder faglig, slik en analytiker i Riksrevisjonen ville lest dem: er tallene riktige, er
+sammenligningen rimelig, og er forbeholdene de rette? Gjennomgangen gikk gjennom regel, kilde og forbehold for hver liste.
+
+| Liste | Vurdering | Endret |
+|---|---|---|
+| Mer enn bevilget | Holder. Metoden gir 1 050 mill. kr for 2024 mot Riksrevisjonens «over 960 millioner», og KLD stemmer på kronen. Svakheten er fullmakter i romertallsvedtak vi ikke leser, og den står som forbehold. Ordet «uhjemlet» brukes ikke på siden, fordi vi ikke kan se alle fullmakter. | Nei |
+| Over budsjett | Holder, men «forventet ved tilfeldighet» (1/32) forutsetter uavhengige år. Feil i anslag henger sammen fra år til år, så tallet er ikke en statistisk test. | Forbehold lagt til |
+| Under budsjett | Holder. Summert per kapittel fordi poster kan nyttes under hverandre. | Nei |
+| Konsulenter | Holder. Faste kroner med KPI kan diskuteres, fordi konsulentpriser følger lønnsveksten. Med årslønnsindeksen blir endringen −7 % i stedet for −5 %, samme retning. | Forbehold med begge tall |
+| Lønnskostnader | Holder. Deflatert med SSBs årslønnsindeks for alle lønnstakere, ikke staten. Står som forbehold. | Nei |
+| Ett tilbud, uten konkurranse, eneste tilbyder | Holder for det TED dekker. Den største svakheten er frafallet: 2 900 av 7 524 kunngjøringer mangler antall tilbud eller kan ikke kobles. Det står i forbeholdet med tall. | Nei |
+| Revisjon | Holder. Talt for hånd mot Dokument 1 og de årlige rapportene, med kilde per rad. | Nei |
+| Mottakere | Holder. Bransjesammenligning per næringskode. Beløp som er beregnet andel av en større post, er nå merket «anslagsvis». | Ja, i PR #108 |
+| Lederlønn | Holder som spørsmål. Teller og nevner er ikke helt like: lønnskostnaden har med arbeidsgiveravgift, godtgjørelsen ikke, og ansatte er personer, ikke årsverk. Effektene trekker hver sin vei. | Forbehold lagt til |
+| Kommuner (ny) | Holder. Sammenligning innen SSBs KOSTRA-gruppe, målgruppe for grunnskole, barnehage, barnevern og sosial, og avvik må gjelde to år på rad. Helse og omsorg er per innbygger, så andelen 80 år og over vises ved siden av. | Ny |
+
+Alle listene viser nå også datagrunnlaget rett under regelen: periode, kilde og når grunnlaget ble hentet (for TED
+datoene for første og siste kunngjøring). Det samme står i CSV-en.
+
+### Ny type: avvik i kommunen (KOSTRA)
+
+Kontroll mot SSBs egne nøkkeltall, sju kommuner trukket med frø 20261202 (Hadsel, Hitra, Stor-Elvdal, Sokndal, Rana, Alver, Oslo):
+
+- **Barnehage per innbygger 1–5 år** (tabell 13502): likt for alle sju, avvik under 10 kr.
+- **Grunnskole per innbygger 6–15 år** (tabell 12255): opptil 4 % høyere hos oss. Tjenesteområdet i 12362 tar med flere
+  funksjoner enn de fire (202, 215, 222, 223) nøkkeltallet bygger på. Det står i «Slik etterprøver du».
+- Kontrollen avslørte en feil underveis: målgruppene var koblet til feil områdekode (kultur ble delt på 6–15 år). Feilen ble
+  rettet før publisering, og analysen sjekker nå at områdekoden har det navnet vi venter.
+- **Per innbygger** er de samme tallene som i data/seed/kostra.json (tabell 12362), kontrollert for alle 357 kommuner.
+
+Regelen ble strammet inn etter første kjøring. Med 25 % og 200 kr i ett år hadde 324 av 357 kommuner et avvik, så ordet
+mistet mening. Med 30 %, 1 000 kr per innbygger, blant de ti prosent mest ytterliggående i gruppen og samme retning to år
+på rad har 195 kommuner minst ett avvik, og de fleste har ett eller to.

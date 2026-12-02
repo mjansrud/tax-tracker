@@ -32,6 +32,7 @@ Adressefeltet viser lesbare stier (`src/url.ts`). Internt brukes fortsatt de kor
 | `/prosjekt/fornebubanen` | Et prosjekt |
 | `/effektivitet`, `/effektivitet/<type>`, `/effektivitet/<type>/<regel>`, `/effektivitet/funn/<id>` | Effektivitet og avvik, én type avvik (`revisjon`, `prosjekter`, `konsulenter`, `lonnsvekst`, `konkurranse`, `direkte`, `leverandorer`, `budsjett`, `bevilget`, `ubrukt`, `mottakere`, `lederlonn`, `flere`), et underfilter (for eksempel `mottakere/hoy-lonn` eller `revisjon/undersokelser`), og et analysefunn |
 | `/effektivitet/etat/<navn>` | Alle avvik for én virksomhet, ett kapittel eller én mottaker, samlet. Lenket fra raden («Alle avvik samlet») når den står på flere lister, og fra boksen «Står på avvikslisten» i pengestrømmen |
+| `/effektivitet/kommune` og `/effektivitet/kommune/<navn>` | Avvik i din kommune: kommunen mot de andre kommunene i samme KOSTRA-gruppe, per tjenesteområde, med metode og CSV. Data fra `analyse/kommuner.py` (`data/innsikt/kommuner-kostra.json`) |
 | `/tabeller#lederlonn` | Tabeller, data og metode, rullet til en seksjon |
 | `/tabeller#forslag` | Regjeringens forslag til neste års budsjett og partienes alternativer per rammeområde (`src/forslag.ts`) |
 | `/bistand/…` | Bistandssporet |

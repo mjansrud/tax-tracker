@@ -1,0 +1,366 @@
+kommunenr;kommune;gruppe;gruppenavn;beskrivelse
+0301;Oslo;EKG13;KOSTRA-gruppe 13;Oslo kommune
+1101;Eigersund;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+1103;Stavanger;EKG12;KOSTRA-gruppe 12;Kommuner med 75 000 til 300 000 innbyggere
+1106;Haugesund;EKG10;KOSTRA-gruppe 10;Kommuner med 30 000 til 44 999 innbyggere
+1108;Sandnes;EKG12;KOSTRA-gruppe 12;Kommuner med 75 000 til 300 000 innbyggere
+1111;Sokndal;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+1112;Lund;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+1114;Bjerkreim;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+1119;Hå;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+1120;Klepp;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+1121;Time;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+1122;Gjesdal;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+1124;Sola;EKG09;KOSTRA-gruppe 9;Kommuner med 20 000 til 29 999 innbyggere
+1127;Randaberg;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+1130;Strand;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+1133;Hjelmeland;EKG06;KOSTRA-gruppe 6;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og høye frie disponible inntekter per innbygger
+1134;Suldal;EKG17;KOSTRA-gruppe 17;De kommunene med høyest skatteinntekter per innbygger.
+Skatteinntektene inkluderer kommunal inntekts- og formuesskatt, eiendomsskatt, konsesjonskraftinntekter og naturressursskatt.
+1135;Sauda;EKG06;KOSTRA-gruppe 6;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og høye frie disponible inntekter per innbygger
+1144;Kvitsøy;EKG16;KOSTRA-gruppe 16;Kommuner med mindre enn 600 innbyggere
+1145;Bokn;EKG14;KOSTRA-gruppe 14;Kommuner med 600 til 1 999 innbyggere og lave eller middels frie disponible inntekter per innbygger
+1146;Tysvær;EKG08;KOSTRA-gruppe 8;Kommuner med 10 000 til 19 999 innbyggere og middels eller høye frie disponible inntekter per innbygger
+1149;Karmøy;EKG10;KOSTRA-gruppe 10;Kommuner med 30 000 til 44 999 innbyggere
+1151;Utsira;EKG16;KOSTRA-gruppe 16;Kommuner med mindre enn 600 innbyggere
+1160;Vindafjord;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+1505;Kristiansund;EKG09;KOSTRA-gruppe 9;Kommuner med 20 000 til 29 999 innbyggere
+1506;Molde;EKG10;KOSTRA-gruppe 10;Kommuner med 30 000 til 44 999 innbyggere
+1508;Ålesund;EKG11;KOSTRA-gruppe 11;Kommuner med 45 000 til 74 999 innbyggere
+1511;Vanylven;EKG05;KOSTRA-gruppe 5;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og middels frie disponible inntekter per innbygger
+1514;Sande;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+1515;Herøy (Møre og Romsdal);EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+1516;Ulstein;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+1517;Hareid;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+1520;Ørsta;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+1525;Stranda;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+1528;Sykkylven;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+1531;Sula;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+1532;Giske;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+1535;Vestnes;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+1539;Rauma;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+1547;Aukra;EKG17;KOSTRA-gruppe 17;De kommunene med høyest skatteinntekter per innbygger.
+Skatteinntektene inkluderer kommunal inntekts- og formuesskatt, eiendomsskatt, konsesjonskraftinntekter og naturressursskatt.
+1554;Averøy;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+1557;Gjemnes;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+1560;Tingvoll;EKG05;KOSTRA-gruppe 5;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og middels frie disponible inntekter per innbygger
+1563;Sunndal;EKG05;KOSTRA-gruppe 5;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og middels frie disponible inntekter per innbygger
+1566;Surnadal;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+1573;Smøla;EKG06;KOSTRA-gruppe 6;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og høye frie disponible inntekter per innbygger
+1576;Aure;EKG06;KOSTRA-gruppe 6;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og høye frie disponible inntekter per innbygger
+1577;Volda;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+1578;Fjord;EKG06;KOSTRA-gruppe 6;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og høye frie disponible inntekter per innbygger
+1579;Hustadvika;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+1580;Haram;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+1804;Bodø;EKG11;KOSTRA-gruppe 11;Kommuner med 45 000 til 74 999 innbyggere
+1806;Narvik;EKG09;KOSTRA-gruppe 9;Kommuner med 20 000 til 29 999 innbyggere
+1811;Bindal;EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
+1812;Sømna;EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
+1813;Brønnøy;EKG02;KOSTRA-gruppe 2;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og middels frie disponible inntekter per innbygger
+1815;Vega;EKG14;KOSTRA-gruppe 14;Kommuner med 600 til 1 999 innbyggere og lave eller middels frie disponible inntekter per innbygger
+1816;Vevelstad;EKG16;KOSTRA-gruppe 16;Kommuner med mindre enn 600 innbyggere
+1818;Herøy (Nordland);EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
+1820;Alstahaug;EKG02;KOSTRA-gruppe 2;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og middels frie disponible inntekter per innbygger
+1822;Leirfjord;EKG05;KOSTRA-gruppe 5;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og middels frie disponible inntekter per innbygger
+1824;Vefsn;EKG08;KOSTRA-gruppe 8;Kommuner med 10 000 til 19 999 innbyggere og middels eller høye frie disponible inntekter per innbygger
+1825;Grane;EKG14;KOSTRA-gruppe 14;Kommuner med 600 til 1 999 innbyggere og lave eller middels frie disponible inntekter per innbygger
+1826;Aarborte - Hattfjelldal;EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
+1827;Dønna;EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
+1828;Nesna;EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
+1832;Hemnes;EKG06;KOSTRA-gruppe 6;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og høye frie disponible inntekter per innbygger
+1833;Rana - Raane;EKG09;KOSTRA-gruppe 9;Kommuner med 20 000 til 29 999 innbyggere
+1834;Lurøy;EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
+1835;Træna;EKG16;KOSTRA-gruppe 16;Kommuner med mindre enn 600 innbyggere
+1836;Rødøy;EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
+1837;Meløy;EKG06;KOSTRA-gruppe 6;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og høye frie disponible inntekter per innbygger
+1838;Gildeskål;EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
+1839;Beiarn;EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
+1840;Saltdal;EKG05;KOSTRA-gruppe 5;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og middels frie disponible inntekter per innbygger
+1841;Fauske - Fuossko;EKG02;KOSTRA-gruppe 2;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og middels frie disponible inntekter per innbygger
+1845;Sørfold - Fuolldá;EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
+1848;Steigen;EKG06;KOSTRA-gruppe 6;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og høye frie disponible inntekter per innbygger
+1851;Lødingen;EKG05;KOSTRA-gruppe 5;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og middels frie disponible inntekter per innbygger
+1853;Evenes - Evenášši;EKG14;KOSTRA-gruppe 14;Kommuner med 600 til 1 999 innbyggere og lave eller middels frie disponible inntekter per innbygger
+1856;Røst;EKG16;KOSTRA-gruppe 16;Kommuner med mindre enn 600 innbyggere
+1857;Værøy;EKG14;KOSTRA-gruppe 14;Kommuner med 600 til 1 999 innbyggere og lave eller middels frie disponible inntekter per innbygger
+1859;Flakstad;EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
+1860;Vestvågøy;EKG08;KOSTRA-gruppe 8;Kommuner med 10 000 til 19 999 innbyggere og middels eller høye frie disponible inntekter per innbygger
+1865;Vågan;EKG02;KOSTRA-gruppe 2;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og middels frie disponible inntekter per innbygger
+1866;Hadsel;EKG03;KOSTRA-gruppe 3;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og høye frie disponible inntekter per innbygger
+1867;Bø;EKG05;KOSTRA-gruppe 5;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og middels frie disponible inntekter per innbygger
+1868;Øksnes;EKG02;KOSTRA-gruppe 2;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og middels frie disponible inntekter per innbygger
+1870;Sortland - Suortá;EKG08;KOSTRA-gruppe 8;Kommuner med 10 000 til 19 999 innbyggere og middels eller høye frie disponible inntekter per innbygger
+1871;Andøy;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+1874;Moskenes;EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
+1875;Hábmer - Hamarøy;EKG06;KOSTRA-gruppe 6;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og høye frie disponible inntekter per innbygger
+3101;Halden;EKG10;KOSTRA-gruppe 10;Kommuner med 30 000 til 44 999 innbyggere
+3103;Moss;EKG11;KOSTRA-gruppe 11;Kommuner med 45 000 til 74 999 innbyggere
+3105;Sarpsborg;EKG11;KOSTRA-gruppe 11;Kommuner med 45 000 til 74 999 innbyggere
+3107;Fredrikstad;EKG12;KOSTRA-gruppe 12;Kommuner med 75 000 til 300 000 innbyggere
+3110;Hvaler;EKG02;KOSTRA-gruppe 2;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og middels frie disponible inntekter per innbygger
+3112;Råde;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+3114;Våler (Østfold);EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+3116;Skiptvet;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+3118;Indre Østfold;EKG10;KOSTRA-gruppe 10;Kommuner med 30 000 til 44 999 innbyggere
+3120;Rakkestad;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+3122;Marker;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+3124;Aremark;EKG14;KOSTRA-gruppe 14;Kommuner med 600 til 1 999 innbyggere og lave eller middels frie disponible inntekter per innbygger
+3201;Bærum;EKG12;KOSTRA-gruppe 12;Kommuner med 75 000 til 300 000 innbyggere
+3203;Asker;EKG12;KOSTRA-gruppe 12;Kommuner med 75 000 til 300 000 innbyggere
+3205;Lillestrøm;EKG12;KOSTRA-gruppe 12;Kommuner med 75 000 til 300 000 innbyggere
+3207;Nordre Follo;EKG11;KOSTRA-gruppe 11;Kommuner med 45 000 til 74 999 innbyggere
+3209;Ullensaker;EKG10;KOSTRA-gruppe 10;Kommuner med 30 000 til 44 999 innbyggere
+3212;Nesodden;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+3214;Frogn;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+3216;Vestby;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+3218;Ås;EKG09;KOSTRA-gruppe 9;Kommuner med 20 000 til 29 999 innbyggere
+3220;Enebakk;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+3222;Lørenskog;EKG10;KOSTRA-gruppe 10;Kommuner med 30 000 til 44 999 innbyggere
+3224;Rælingen;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+3226;Aurskog-Høland;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+3228;Nes;EKG09;KOSTRA-gruppe 9;Kommuner med 20 000 til 29 999 innbyggere
+3230;Gjerdrum;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+3232;Nittedal;EKG09;KOSTRA-gruppe 9;Kommuner med 20 000 til 29 999 innbyggere
+3234;Lunner;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+3236;Jevnaker;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+3238;Nannestad;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+3240;Eidsvoll;EKG09;KOSTRA-gruppe 9;Kommuner med 20 000 til 29 999 innbyggere
+3242;Hurdal;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+3301;Drammen;EKG12;KOSTRA-gruppe 12;Kommuner med 75 000 til 300 000 innbyggere
+3303;Kongsberg;EKG09;KOSTRA-gruppe 9;Kommuner med 20 000 til 29 999 innbyggere
+3305;Ringerike;EKG10;KOSTRA-gruppe 10;Kommuner med 30 000 til 44 999 innbyggere
+3310;Hole;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+3312;Lier;EKG09;KOSTRA-gruppe 9;Kommuner med 20 000 til 29 999 innbyggere
+3314;Øvre Eiker;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+3316;Modum;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+3318;Krødsherad;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+3320;Flå;EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
+3322;Nesbyen;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+3324;Gol;EKG05;KOSTRA-gruppe 5;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og middels frie disponible inntekter per innbygger
+3326;Hemsedal;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+3328;Ål;EKG05;KOSTRA-gruppe 5;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og middels frie disponible inntekter per innbygger
+3330;Hol;EKG03;KOSTRA-gruppe 3;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og høye frie disponible inntekter per innbygger
+3332;Sigdal;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+3334;Flesberg;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+3336;Rollag;EKG14;KOSTRA-gruppe 14;Kommuner med 600 til 1 999 innbyggere og lave eller middels frie disponible inntekter per innbygger
+3338;Nore og Uvdal;EKG06;KOSTRA-gruppe 6;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og høye frie disponible inntekter per innbygger
+3401;Kongsvinger;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+3403;Hamar;EKG10;KOSTRA-gruppe 10;Kommuner med 30 000 til 44 999 innbyggere
+3405;Lillehammer;EKG09;KOSTRA-gruppe 9;Kommuner med 20 000 til 29 999 innbyggere
+3407;Gjøvik;EKG10;KOSTRA-gruppe 10;Kommuner med 30 000 til 44 999 innbyggere
+3411;Ringsaker;EKG10;KOSTRA-gruppe 10;Kommuner med 30 000 til 44 999 innbyggere
+3412;Løten;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+3413;Stange;EKG09;KOSTRA-gruppe 9;Kommuner med 20 000 til 29 999 innbyggere
+3414;Nord-Odal;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+3415;Sør-Odal;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+3416;Eidskog;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+3417;Grue;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+3418;Åsnes;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+3419;Våler (Innlandet);EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+3420;Elverum;EKG09;KOSTRA-gruppe 9;Kommuner med 20 000 til 29 999 innbyggere
+3421;Trysil;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+3422;Åmot;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+3423;Stor-Elvdal;EKG05;KOSTRA-gruppe 5;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og middels frie disponible inntekter per innbygger
+3424;Rendalen;EKG14;KOSTRA-gruppe 14;Kommuner med 600 til 1 999 innbyggere og lave eller middels frie disponible inntekter per innbygger
+3425;Engerdal;EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
+3426;Tolga;EKG14;KOSTRA-gruppe 14;Kommuner med 600 til 1 999 innbyggere og lave eller middels frie disponible inntekter per innbygger
+3427;Tynset;EKG02;KOSTRA-gruppe 2;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og middels frie disponible inntekter per innbygger
+3428;Alvdal;EKG05;KOSTRA-gruppe 5;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og middels frie disponible inntekter per innbygger
+3429;Folldal;EKG14;KOSTRA-gruppe 14;Kommuner med 600 til 1 999 innbyggere og lave eller middels frie disponible inntekter per innbygger
+3430;Os;EKG14;KOSTRA-gruppe 14;Kommuner med 600 til 1 999 innbyggere og lave eller middels frie disponible inntekter per innbygger
+3431;Dovre;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+3432;Lesja;EKG14;KOSTRA-gruppe 14;Kommuner med 600 til 1 999 innbyggere og lave eller middels frie disponible inntekter per innbygger
+3433;Skjåk;EKG05;KOSTRA-gruppe 5;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og middels frie disponible inntekter per innbygger
+3434;Lom;EKG05;KOSTRA-gruppe 5;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og middels frie disponible inntekter per innbygger
+3435;Vågå;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+3436;Nord-Fron;EKG02;KOSTRA-gruppe 2;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og middels frie disponible inntekter per innbygger
+3437;Sel;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+3438;Sør-Fron;EKG05;KOSTRA-gruppe 5;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og middels frie disponible inntekter per innbygger
+3439;Ringebu;EKG02;KOSTRA-gruppe 2;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og middels frie disponible inntekter per innbygger
+3440;Øyer;EKG02;KOSTRA-gruppe 2;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og middels frie disponible inntekter per innbygger
+3441;Gausdal;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+3442;Østre Toten;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+3443;Vestre Toten;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+3446;Gran;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+3447;Søndre Land;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+3448;Nordre Land;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+3449;Sør-Aurdal;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+3450;Etnedal;EKG14;KOSTRA-gruppe 14;Kommuner med 600 til 1 999 innbyggere og lave eller middels frie disponible inntekter per innbygger
+3451;Nord-Aurdal;EKG02;KOSTRA-gruppe 2;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og middels frie disponible inntekter per innbygger
+3452;Vestre Slidre;EKG05;KOSTRA-gruppe 5;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og middels frie disponible inntekter per innbygger
+3453;Øystre Slidre;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+3454;Vang;EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
+3901;Horten;EKG09;KOSTRA-gruppe 9;Kommuner med 20 000 til 29 999 innbyggere
+3903;Holmestrand;EKG09;KOSTRA-gruppe 9;Kommuner med 20 000 til 29 999 innbyggere
+3905;Tønsberg;EKG11;KOSTRA-gruppe 11;Kommuner med 45 000 til 74 999 innbyggere
+3907;Sandefjord;EKG11;KOSTRA-gruppe 11;Kommuner med 45 000 til 74 999 innbyggere
+3909;Larvik;EKG11;KOSTRA-gruppe 11;Kommuner med 45 000 til 74 999 innbyggere
+3911;Færder;EKG09;KOSTRA-gruppe 9;Kommuner med 20 000 til 29 999 innbyggere
+4001;Porsgrunn;EKG10;KOSTRA-gruppe 10;Kommuner med 30 000 til 44 999 innbyggere
+4003;Skien;EKG11;KOSTRA-gruppe 11;Kommuner med 45 000 til 74 999 innbyggere
+4005;Notodden;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+4010;Siljan;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+4012;Bamble;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+4014;Kragerø;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+4016;Drangedal;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+4018;Nome;EKG05;KOSTRA-gruppe 5;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og middels frie disponible inntekter per innbygger
+4020;Midt-Telemark;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+4022;Seljord;EKG05;KOSTRA-gruppe 5;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og middels frie disponible inntekter per innbygger
+4024;Hjartdal;EKG14;KOSTRA-gruppe 14;Kommuner med 600 til 1 999 innbyggere og lave eller middels frie disponible inntekter per innbygger
+4026;Tinn;EKG06;KOSTRA-gruppe 6;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og høye frie disponible inntekter per innbygger
+4028;Kviteseid;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+4030;Nissedal;EKG14;KOSTRA-gruppe 14;Kommuner med 600 til 1 999 innbyggere og lave eller middels frie disponible inntekter per innbygger
+4032;Fyresdal;EKG14;KOSTRA-gruppe 14;Kommuner med 600 til 1 999 innbyggere og lave eller middels frie disponible inntekter per innbygger
+4034;Tokke;EKG06;KOSTRA-gruppe 6;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og høye frie disponible inntekter per innbygger
+4036;Vinje;EKG06;KOSTRA-gruppe 6;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og høye frie disponible inntekter per innbygger
+4201;Risør;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+4202;Grimstad;EKG09;KOSTRA-gruppe 9;Kommuner med 20 000 til 29 999 innbyggere
+4203;Arendal;EKG11;KOSTRA-gruppe 11;Kommuner med 45 000 til 74 999 innbyggere
+4204;Kristiansand;EKG12;KOSTRA-gruppe 12;Kommuner med 75 000 til 300 000 innbyggere
+4205;Lindesnes;EKG09;KOSTRA-gruppe 9;Kommuner med 20 000 til 29 999 innbyggere
+4206;Farsund;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+4207;Flekkefjord;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+4211;Gjerstad;EKG05;KOSTRA-gruppe 5;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og middels frie disponible inntekter per innbygger
+4212;Vegårshei;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+4213;Tvedestrand;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+4214;Froland;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+4215;Lillesand;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+4216;Birkenes;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+4217;Åmli;EKG14;KOSTRA-gruppe 14;Kommuner med 600 til 1 999 innbyggere og lave eller middels frie disponible inntekter per innbygger
+4218;Iveland;EKG14;KOSTRA-gruppe 14;Kommuner med 600 til 1 999 innbyggere og lave eller middels frie disponible inntekter per innbygger
+4219;Evje og Hornnes;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+4220;Bygland;EKG14;KOSTRA-gruppe 14;Kommuner med 600 til 1 999 innbyggere og lave eller middels frie disponible inntekter per innbygger
+4221;Valle;EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
+4222;Bykle;EKG17;KOSTRA-gruppe 17;De kommunene med høyest skatteinntekter per innbygger.
+Skatteinntektene inkluderer kommunal inntekts- og formuesskatt, eiendomsskatt, konsesjonskraftinntekter og naturressursskatt.
+4223;Vennesla;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+4224;Åseral;EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
+4225;Lyngdal;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+4226;Hægebostad;EKG14;KOSTRA-gruppe 14;Kommuner med 600 til 1 999 innbyggere og lave eller middels frie disponible inntekter per innbygger
+4227;Kvinesdal;EKG05;KOSTRA-gruppe 5;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og middels frie disponible inntekter per innbygger
+4228;Sirdal;EKG17;KOSTRA-gruppe 17;De kommunene med høyest skatteinntekter per innbygger.
+Skatteinntektene inkluderer kommunal inntekts- og formuesskatt, eiendomsskatt, konsesjonskraftinntekter og naturressursskatt.
+4601;Bergen;EKG12;KOSTRA-gruppe 12;Kommuner med 75 000 til 300 000 innbyggere
+4602;Kinn;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+4611;Etne;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+4612;Sveio;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+4613;Bømlo;EKG08;KOSTRA-gruppe 8;Kommuner med 10 000 til 19 999 innbyggere og middels eller høye frie disponible inntekter per innbygger
+4614;Stord;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+4615;Fitjar;EKG05;KOSTRA-gruppe 5;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og middels frie disponible inntekter per innbygger
+4616;Tysnes;EKG05;KOSTRA-gruppe 5;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og middels frie disponible inntekter per innbygger
+4617;Kvinnherad;EKG08;KOSTRA-gruppe 8;Kommuner med 10 000 til 19 999 innbyggere og middels eller høye frie disponible inntekter per innbygger
+4618;Ullensvang;EKG08;KOSTRA-gruppe 8;Kommuner med 10 000 til 19 999 innbyggere og middels eller høye frie disponible inntekter per innbygger
+4619;Eidfjord;EKG17;KOSTRA-gruppe 17;De kommunene med høyest skatteinntekter per innbygger.
+Skatteinntektene inkluderer kommunal inntekts- og formuesskatt, eiendomsskatt, konsesjonskraftinntekter og naturressursskatt.
+4620;Ulvik;EKG14;KOSTRA-gruppe 14;Kommuner med 600 til 1 999 innbyggere og lave eller middels frie disponible inntekter per innbygger
+4621;Voss;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+4622;Kvam;EKG05;KOSTRA-gruppe 5;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og middels frie disponible inntekter per innbygger
+4623;Samnanger;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+4624;Bjørnafjorden;EKG09;KOSTRA-gruppe 9;Kommuner med 20 000 til 29 999 innbyggere
+4625;Austevoll;EKG02;KOSTRA-gruppe 2;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og middels frie disponible inntekter per innbygger
+4626;Øygarden;EKG10;KOSTRA-gruppe 10;Kommuner med 30 000 til 44 999 innbyggere
+4627;Askøy;EKG09;KOSTRA-gruppe 9;Kommuner med 20 000 til 29 999 innbyggere
+4628;Vaksdal;EKG05;KOSTRA-gruppe 5;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og middels frie disponible inntekter per innbygger
+4629;Modalen;EKG17;KOSTRA-gruppe 17;De kommunene med høyest skatteinntekter per innbygger.
+Skatteinntektene inkluderer kommunal inntekts- og formuesskatt, eiendomsskatt, konsesjonskraftinntekter og naturressursskatt.
+4630;Osterøy;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+4631;Alver;EKG09;KOSTRA-gruppe 9;Kommuner med 20 000 til 29 999 innbyggere
+4632;Austrheim;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+4633;Fedje;EKG16;KOSTRA-gruppe 16;Kommuner med mindre enn 600 innbyggere
+4634;Masfjorden;EKG14;KOSTRA-gruppe 14;Kommuner med 600 til 1 999 innbyggere og lave eller middels frie disponible inntekter per innbygger
+4635;Gulen;EKG06;KOSTRA-gruppe 6;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og høye frie disponible inntekter per innbygger
+4636;Solund;EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
+4637;Hyllestad;EKG14;KOSTRA-gruppe 14;Kommuner med 600 til 1 999 innbyggere og lave eller middels frie disponible inntekter per innbygger
+4638;Høyanger;EKG06;KOSTRA-gruppe 6;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og høye frie disponible inntekter per innbygger
+4639;Vik;EKG06;KOSTRA-gruppe 6;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og høye frie disponible inntekter per innbygger
+4640;Sogndal;EKG08;KOSTRA-gruppe 8;Kommuner med 10 000 til 19 999 innbyggere og middels eller høye frie disponible inntekter per innbygger
+4641;Aurland;EKG17;KOSTRA-gruppe 17;De kommunene med høyest skatteinntekter per innbygger.
+Skatteinntektene inkluderer kommunal inntekts- og formuesskatt, eiendomsskatt, konsesjonskraftinntekter og naturressursskatt.
+4642;Lærdal;EKG05;KOSTRA-gruppe 5;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og middels frie disponible inntekter per innbygger
+4643;Årdal;EKG02;KOSTRA-gruppe 2;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og middels frie disponible inntekter per innbygger
+4644;Luster;EKG05;KOSTRA-gruppe 5;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og middels frie disponible inntekter per innbygger
+4645;Askvoll;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+4646;Fjaler;EKG05;KOSTRA-gruppe 5;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og middels frie disponible inntekter per innbygger
+4647;Sunnfjord;EKG09;KOSTRA-gruppe 9;Kommuner med 20 000 til 29 999 innbyggere
+4648;Bremanger;EKG05;KOSTRA-gruppe 5;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og middels frie disponible inntekter per innbygger
+4649;Stad;EKG02;KOSTRA-gruppe 2;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og middels frie disponible inntekter per innbygger
+4650;Gloppen;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+4651;Stryn;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+5001;Trondheim - Tråante;EKG12;KOSTRA-gruppe 12;Kommuner med 75 000 til 300 000 innbyggere
+5006;Steinkjer;EKG09;KOSTRA-gruppe 9;Kommuner med 20 000 til 29 999 innbyggere
+5007;Namsos - Nåavmesjenjaelmie;EKG08;KOSTRA-gruppe 8;Kommuner med 10 000 til 19 999 innbyggere og middels eller høye frie disponible inntekter per innbygger
+5014;Frøya;EKG03;KOSTRA-gruppe 3;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og høye frie disponible inntekter per innbygger
+5020;Osen;EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
+5021;Oppdal;EKG02;KOSTRA-gruppe 2;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og middels frie disponible inntekter per innbygger
+5022;Rennebu;EKG05;KOSTRA-gruppe 5;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og middels frie disponible inntekter per innbygger
+5025;Røros - Rosse;EKG02;KOSTRA-gruppe 2;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og middels frie disponible inntekter per innbygger
+5026;Holtålen;EKG14;KOSTRA-gruppe 14;Kommuner med 600 til 1 999 innbyggere og lave eller middels frie disponible inntekter per innbygger
+5027;Midtre Gauldal;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+5028;Melhus;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+5029;Skaun;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+5031;Malvik;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+5032;Selbu;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+5033;Tydal;EKG17;KOSTRA-gruppe 17;De kommunene med høyest skatteinntekter per innbygger.
+Skatteinntektene inkluderer kommunal inntekts- og formuesskatt, eiendomsskatt, konsesjonskraftinntekter og naturressursskatt.
+5034;Meråker;EKG05;KOSTRA-gruppe 5;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og middels frie disponible inntekter per innbygger
+5035;Stjørdal;EKG09;KOSTRA-gruppe 9;Kommuner med 20 000 til 29 999 innbyggere
+5036;Frosta;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+5037;Levanger - Levangke;EKG09;KOSTRA-gruppe 9;Kommuner med 20 000 til 29 999 innbyggere
+5038;Verdal;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+5041;Snåase - Snåsa;EKG05;KOSTRA-gruppe 5;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og middels frie disponible inntekter per innbygger
+5042;Lierne;EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
+5043;Raarvihke - Røyrvik;EKG16;KOSTRA-gruppe 16;Kommuner med mindre enn 600 innbyggere
+5044;Namsskogan;EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
+5045;Grong;EKG06;KOSTRA-gruppe 6;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og høye frie disponible inntekter per innbygger
+5046;Høylandet;EKG14;KOSTRA-gruppe 14;Kommuner med 600 til 1 999 innbyggere og lave eller middels frie disponible inntekter per innbygger
+5047;Overhalla;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+5049;Flatanger;EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
+5052;Leka;EKG16;KOSTRA-gruppe 16;Kommuner med mindre enn 600 innbyggere
+5053;Inderøy;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+5054;Indre Fosen;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+5055;Heim;EKG02;KOSTRA-gruppe 2;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og middels frie disponible inntekter per innbygger
+5056;Hitra;EKG03;KOSTRA-gruppe 3;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og høye frie disponible inntekter per innbygger
+5057;Ørland;EKG08;KOSTRA-gruppe 8;Kommuner med 10 000 til 19 999 innbyggere og middels eller høye frie disponible inntekter per innbygger
+5058;Åfjord;EKG06;KOSTRA-gruppe 6;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og høye frie disponible inntekter per innbygger
+5059;Orkland;EKG07;KOSTRA-gruppe 7;Kommuner med 10 000 til 19 999 innbyggere og lave frie disponible inntekter per innbygger
+5060;Nærøysund;EKG03;KOSTRA-gruppe 3;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og høye frie disponible inntekter per innbygger
+5061;Rindal;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+5501;Tromsø;EKG12;KOSTRA-gruppe 12;Kommuner med 75 000 til 300 000 innbyggere
+5503;Harstad - Hárstták;EKG09;KOSTRA-gruppe 9;Kommuner med 20 000 til 29 999 innbyggere
+5510;Kvæfjord;EKG06;KOSTRA-gruppe 6;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og høye frie disponible inntekter per innbygger
+5512;Dielddanuorri - Tjeldsund;EKG06;KOSTRA-gruppe 6;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og høye frie disponible inntekter per innbygger
+5514;Ibestad;EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
+5516;Gratangen - Rivtták;EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
+5518;Loabák - Lavangen;EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
+5520;Bardu;EKG06;KOSTRA-gruppe 6;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og høye frie disponible inntekter per innbygger
+5522;Salangen;EKG06;KOSTRA-gruppe 6;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og høye frie disponible inntekter per innbygger
+5524;Målselv;EKG02;KOSTRA-gruppe 2;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og middels frie disponible inntekter per innbygger
+5526;Sørreisa;EKG01;KOSTRA-gruppe 1;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og lave frie disponible inntekter per innbygger
+5528;Dyrøy;EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
+5530;Senja;EKG08;KOSTRA-gruppe 8;Kommuner med 10 000 til 19 999 innbyggere og middels eller høye frie disponible inntekter per innbygger
+5532;Balsfjord;EKG04;KOSTRA-gruppe 4;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og lave frie disponible inntekter per innbygger
+5534;Karlsøy;EKG06;KOSTRA-gruppe 6;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og høye frie disponible inntekter per innbygger
+5536;Lyngen;EKG05;KOSTRA-gruppe 5;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og middels frie disponible inntekter per innbygger
+5538;Storfjord - Omasvuotna - Omasvuono;EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
+5540;Gáivuotna - Kåfjord - Kaivuono;EKG06;KOSTRA-gruppe 6;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og høye frie disponible inntekter per innbygger
+5542;Skjervøy;EKG06;KOSTRA-gruppe 6;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og høye frie disponible inntekter per innbygger
+5544;Nordreisa - Ráisa - Raisi;EKG05;KOSTRA-gruppe 5;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og middels frie disponible inntekter per innbygger
+5546;Kvænangen;EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
+5601;Alta;EKG09;KOSTRA-gruppe 9;Kommuner med 20 000 til 29 999 innbyggere
+5603;Hammerfest - Hámmerfeasta;EKG08;KOSTRA-gruppe 8;Kommuner med 10 000 til 19 999 innbyggere og middels eller høye frie disponible inntekter per innbygger
+5605;Sør-Varanger;EKG08;KOSTRA-gruppe 8;Kommuner med 10 000 til 19 999 innbyggere og middels eller høye frie disponible inntekter per innbygger
+5607;Vadsø;EKG03;KOSTRA-gruppe 3;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og høye frie disponible inntekter per innbygger
+5610;Kárášjohka - Karasjok;EKG05;KOSTRA-gruppe 5;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og middels frie disponible inntekter per innbygger
+5612;Guovdageaidnu - Kautokeino;EKG06;KOSTRA-gruppe 6;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og høye frie disponible inntekter per innbygger
+5614;Loppa;EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
+5616;Hasvik;EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
+5618;Måsøy;EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
+5620;Nordkapp;EKG03;KOSTRA-gruppe 3;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og høye frie disponible inntekter per innbygger
+5622;Porsanger - Porsángu - Porsanki;EKG03;KOSTRA-gruppe 3;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og høye frie disponible inntekter per innbygger
+5624;Lebesby;EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
+5626;Gamvik;EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
+5628;Deatnu - Tana;EKG06;KOSTRA-gruppe 6;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og høye frie disponible inntekter per innbygger
+5630;Berlevåg;EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
+5632;Båtsfjord;EKG06;KOSTRA-gruppe 6;Kommuner med 2 000 til 9 999 innbyggere, middels bundne kostnader og høye frie disponible inntekter per innbygger
+5634;Vardø;EKG03;KOSTRA-gruppe 3;Kommuner med 2 000 til 9 999 innbyggere, lave bundne kostnader og høye frie disponible inntekter per innbygger
+5636;Unjárga - Nesseby;EKG15;KOSTRA-gruppe 15;Kommuner med 600 til 1 999 innbyggere og høye frie disponible inntekter per innbygger
