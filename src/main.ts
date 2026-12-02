@@ -1499,13 +1499,25 @@ function setupKommune() {
 
 // ---------- Lederlønn ----------
 function setupLeaders() {
-  const siste = new Map<string, Leder>(), eldre = new Map<string, number[]>();
-  for (const l of (G.lederlonn ?? []).filter((x) => x.total)) {
-    const key = `${l.org}|${l.rolle}`, f = siste.get(key);
-    if (!f || l.aar > f.aar) { if (f) (eldre.get(key) ?? eldre.set(key, []).get(key)!).push(f.aar); siste.set(key, l); }
-    else (eldre.get(key) ?? eldre.set(key, []).get(key)!).push(l.aar);
+  // Én gruppe per virksomhet og rolle. Siste år vises som rader (flere hvis flere hadde rollen det året),
+  // og eldre år står som historikk under, med navn og hva tallet består av, så de kan sammenlignes ærlig.
+  const grupper = new Map<string, Leder[]>();
+  for (const l of (G.lederlonn ?? []).filter((x) => x.total)) { const key = `${l.org}|${l.rolle}`; (grupper.get(key) ?? grupper.set(key, []).get(key)!).push(l); }
+  const siste: Leder[] = [], eldre = new Map<Leder, Leder[]>();
+  for (const g of grupper.values()) {
+    const maks = Math.max(...g.map((l) => l.aar));
+    const naa = g.filter((l) => l.aar === maks).sort((a, b) => b.total! - a.total!);
+    siste.push(...naa);
+    const tidl = g.filter((l) => l.aar < maks).sort((a, b) => b.aar - a.aar || b.total! - a.total!);
+    if (tidl.length) eldre.set(naa[0], tidl);
   }
-  const rows = [...siste.values()].sort((a, b) => b.total! - a.total!);
+  // Endring vises bare når det er samme navngitte leder, hele år og samme slags tall begge år
+  const endring = (l: Leder, e: Leder) => (l.navn && l.navn === e.navn && l.helaar !== false && e.helaar !== false && (l.totalType ?? 'oppgitt') === (e.totalType ?? 'oppgitt') ? ` (${l.total! >= e.total! ? '+' : '−'}${pct(Math.abs(l.total! / e.total! - 1))} til ${l.aar})` : '');
+  const historikk = (l: Leder) => { const e = eldre.get(l); if (!e) return '';
+    const ulik = (x: Leder) => (x.totalType ?? 'oppgitt') !== (l.totalType ?? 'oppgitt');
+    const om = (x: Leder) => { const d = [x.navn && x.navn !== l.navn ? esc(x.navn) : '', x.helaar === false ? 'ikke helt år' : '', ulik(x) ? esc(x.totalType ?? 'oppgitt') : ''].filter(Boolean); return d.length ? ` (${d.join(', ')})` : ''; };
+    return `<div class="sure llhist">Tidligere år for ${esc(l.rolle.toLowerCase())}: ${e.map((x) => `${x.aar}: <a href="${esc(x.kilde)}" rel="noopener">${fmtKr(x.total!)}</a>${om(x)}${endring(l, x)}`).join(' · ')}.${e.some(ulik) ? ' Tallet er ikke satt sammen på samme måte alle år, så sammenlign med forsiktighet.' : ''}</div>`; };
+  const rows = siste.sort((a, b) => b.total! - a.total!);
   if (!rows.length) { $('lederlonn').hidden = true; return; }
   let all = false;
   const nodeFor = new Map<number, string>();
@@ -1514,7 +1526,7 @@ function setupLeaders() {
     const show = all ? rows : rows.slice(0, 12);
     $('lltab').innerHTML = `<thead><tr><th>Virksomhet</th><th>Leder</th><th class="num fm">Ansatte</th><th class="num">Samlet godtgjørelse</th></tr></thead><tbody>${show.map((l) => {
       const i = G.lederlonn.indexOf(l), nid = nodeFor.get(i);
-      return `<tr><td>${nid ? `<a href="#n-${esc(nid)}">${esc(l.org)}</a>` : esc(l.org)}</td><td>${esc(l.rolle)}<div class="sure">${[l.navn, String(l.aar)].filter(Boolean).map(esc).join(', ')}${l.helaar === false ? ', ikke helt år' : ''}${(() => { const e = [...new Set(eldre.get(`${l.org}|${l.rolle}`) ?? [])].filter((a) => a !== l.aar).sort(); return e.length ? `. Også ${e.join(', ')} i kilden` : ''; })()}</div></td><td class="num fm">${l.ansatte ? l.ansatte.toLocaleString('nb-NO') : '–'}</td><td class="num"><a href="${esc(l.kilde)}" rel="noopener">${kr(l.total!)}</a>${l.totalType && l.totalType !== 'oppgitt' ? `<div class="sure">${esc(l.totalType)}</div>` : ''}</td></tr>`;
+      return `<tr><td>${nid ? `<a href="#n-${esc(nid)}">${esc(l.org)}</a>` : esc(l.org)}</td><td>${esc(l.rolle)}<div class="sure">${[l.navn, String(l.aar)].filter(Boolean).map(esc).join(', ')}${l.helaar === false ? ', ikke helt år' : ''}</div></td><td class="num fm">${l.ansatte ? l.ansatte.toLocaleString('nb-NO') : '–'}</td><td class="num"><a href="${esc(l.kilde)}" rel="noopener">${kr(l.total!)}</a>${l.totalType && l.totalType !== 'oppgitt' ? `<div class="sure">${esc(l.totalType)}</div>` : ''}</td></tr>${eldre.has(l) ? `<tr class="llh"><td colspan="4">${historikk(l)}</td></tr>` : ''}`;
     }).join('')}</tbody>`;
     const b = $('llmore'); b.hidden = rows.length <= 12; b.textContent = all ? 'Vis færre' : `Vis alle ${rows.length}`;
   };
