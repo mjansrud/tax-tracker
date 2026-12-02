@@ -922,9 +922,8 @@ function setupSearch() {
   const score = (t: string, ...navn: (string | null | undefined)[]) => Math.max(0, ...navn.filter(Boolean).map((x) => {
     const n = norm(x!), w = ord(x!); return n === t || n.includes(`(${t})`) ? 4 : n.startsWith(t) ? 3.5 : w.includes(t) ? 3 : w.some((y) => y.startsWith(t)) ? 1 : 0; }));
   const nokkel = (x: string) => norm(x).replace(/\s*\(.*?\)\s*/g, ' ').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
-  // Historiene og signalene er også søkbare, så «konsulent» eller «Nav» gir funnene først.
-  const extraOf = () => [...document.querySelectorAll<HTMLElement>('#stories .story')].map((a) => ({ id: '#' + a.id, navn: `${a.querySelector('.sbig')?.textContent ?? ''} ${a.querySelector('h3')?.textContent ?? ''}`.trim(), sub: 'Visste du at', txt: a.textContent ?? '' }))
-    .concat(groupedSignals(G.signaler.filter((s) => s.styrke !== 'ukjent')).map((s) => ({ id: s.noder[0], navn: s.tittel, sub: 'Signal', txt: `${s.tittel} ${s.sammendrag}` })))
+  // Signalene er også søkbare, så «konsulent» eller «Nav» gir funnene først.
+  const extraOf = () => groupedSignals(G.signaler.filter((s) => s.styrke !== 'ukjent')).map((s) => ({ id: s.noder[0], navn: s.tittel, sub: 'Signal', txt: `${s.tittel} ${s.sammendrag}` }))
     .concat([{ id: '#forslag', navn: `Budsjettet for ${forslagAar}: regjeringens forslag og partienes alternativer`, sub: 'Tabell', txt: `${forslagAar} forslag alternativt alternative budsjett budsjetter partiene rammeområder rammevedtak finansinnstillingen regjeringens forslag` }]);
   const SYNONYM: Record<string, string> = { 'sykelønn': 'sykepenger', statsbudsjettet: 'statskassen', statsbudsjett: 'statskassen', budsjettet: 'statskassen',
     trygd: 'folketrygden', arbeidsledighet: 'dagpenger', ledighetstrygd: 'dagpenger',
