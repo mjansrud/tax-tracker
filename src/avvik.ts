@@ -95,16 +95,16 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
     const per = `${aar[0]}–${aar.at(-1)}`;
     typer.push({
       id: 'budsjett', chip: 'Over budsjett', tittel: 'Ordninger som kostet mer enn Stortinget vedtok',
-      regel: `Regelstyrte ordninger (overslagsbevilgninger) der regnskapet var høyere enn det Stortinget vedtok i desember, minst ${n - 1} av ${n} år ${per}.`,
+      regel: `Regelstyrte ordninger (overslagsbevilgninger) der regnskapet var høyere enn det Stortinget vedtok i desember, minst ${n - 1} av ${n} år ${per}. Slike ordninger kan lovlig koste mer enn vedtatt, og Stortinget justerer dem i løpet av året, men et avvik i samme retning år etter år tyder på at anslagene er for lave.`,
       rang: `Sum over vedtatt budsjett ${per}`,
       rader: rows.map((r) => {
         const post = `post-${r.kapittel}-${r.post}`, kap = `kap-${r.kapittel}`;
         const id = byId.has(post) ? post : byId.has(kap) ? kap : '';
         const navn = r.postnavn.replace(/,?\s*overslagsbevilgning$/i, '');
-        const sum = tall(r.sum_avvik_kr), over = tall(r.ar_over_vedtatt), lo = tall(r.minste_avvik_pst), hi = tall(r.storste_avvik_pst);
+        const sum = tall(r.sum_avvik_kr), endret = tall(r.sum_endret_i_lopet_av_aret_kr), over = tall(r.ar_over_vedtatt), lo = tall(r.minste_avvik_pst), hi = tall(r.storste_avvik_pst);
         return {
           navn: navn === r.kapittelnavn ? navn : `${navn} (${r.kapittelnavn})`, lenke: id ? `#n-${id}` : '',
-          tekst: over === n ? `Kostet mer enn vedtatt alle ${n} årene, mellom ${nf(lo)} og ${nf(hi)} % over per år.` : `Kostet mer enn vedtatt ${over} av ${n} år.`,
+          tekst: `${over === n ? `Kostet mer enn vedtatt alle ${n} årene, mellom ${nf(lo)} og ${nf(hi)} % over per år.` : `Kostet mer enn vedtatt ${over} av ${n} år.`}${endret > 0 ? ` Stortinget økte bevilgningen underveis med til sammen ${kroner(endret)}.` : ''}`,
           tall: `+${kroner(sum)}`, under: `over vedtatt, ${per}`, sort: sum, kilde: overJ.kilder?.[overJ.kilder.length - 1],
         };
       }).sort((a, b) => b.sort - a.sort),
