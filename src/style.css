@@ -222,8 +222,6 @@ footer{border-top:1px solid var(--line)}
 @media(max-width:600px){.hleg{display:block}.stories{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:86%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;margin-inline:-16px;padding-inline:16px}.story{scroll-snap-align:center}}
 .hero .lead{margin-bottom:20px}
 .hleg b{white-space:nowrap;min-width:3.2em;display:inline-block}
-.wl{display:flex;align-items:center;gap:10px;margin-top:10px}.wl input{flex:1;accent-color:var(--acc)}.wl b{min-width:4em;text-align:right;font-family:Outfit,sans-serif}
-.whatif .wo{color:var(--ink)}
 code{font-size:.92em;background:var(--soft);padding:1px 5px;border-radius:4px}
 #ptab td.num{white-space:normal;min-width:92px}#ptab td.num>b{white-space:nowrap}
 @media(max-width:600px){#ptab{min-width:640px}}
