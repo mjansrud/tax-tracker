@@ -266,7 +266,7 @@ function under(n: RNode, ogsaMedBarn = false): Under | null {
   const vk = n.type === 'post' && n.postgruppe === 'drift' ? G.virksomheter?.find((x) => x.node === kapId(n)) : undefined;
   if (vk && (!kj || largestIn(n, ['drift']) || !(kj.topp.length))) {
     const y = Object.keys(vk.aar).sort().pop()!, a = vk.aar[y];
-    const rows: [string, number][] = [['Lønn', a.lonn], ['Konsulenter', a.konsulenter], ['IKT-tjenester', a.ikt], ['Innleid arbeidskraft', a.vikarer]];
+    const rows: [string, number][] = [['Lønn', a.lonn], ['Konsulenter', a.konsulenter - a.ikt], ['IKT-konsulenter', a.ikt], ['Innleid arbeidskraft', a.vikarer]]; // konsulenter inkluderer IKT-konsulenter (artskonto 670–673)
     const annet = a.drift - rows.reduce((s, r) => s + r[1], 0);
     if (annet > 0) rows.push(['Husleie, utstyr og annen drift', annet]);
     return { id: 'art', navn: 'Utgiftsart', links: rows.filter((r) => r[1] > 0).map(([l, x], i) => ({ node: { id: `u-${i}`, label: l, value: x, clickable: false }, value: x })), kilde: G.kilder['regnskap'] ?? undefined,

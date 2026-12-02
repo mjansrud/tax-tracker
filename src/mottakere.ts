@@ -27,7 +27,7 @@ export interface Profil { slug?: string; orgnr: string; navn: string; form: stri
   prosjekter: { id: string; navn: string; belop: number | null; kontrakt: string }[];
   r: { aar: number; type: string; valuta: string; inntekter: number | null; kostnader: number | null; lonn: number | null; driftsresultat: number | null; aarsresultat: number | null;
     egenkapital: number | null; eiendeler: number | null; smaa: boolean; ikkeRevidert: boolean; journalnr: string }[] | null;
-  dfo: { navn: string; node: string | null; aar: Record<string, { drift: number; lonn: number; konsulenter: number }> } | null;
+  dfo: { navn: string; node: string | null; aar: Record<string, { drift: number; lonn: number; konsulenter: number; ikt?: number; vikarer?: number }> } | null;
   ledere: { rolle: string; navn: string; aar: number; helaar: boolean; total: number; fast: number | null; topp: boolean; url: string; kildeTekst?: string; merknad?: string }[];
   ind: Record<string, Ind>; merk: string[]; avvik: string[];
   /** Aktivitetsregnskap for ideelle organisasjoner, lest fra årsregnskapet */
@@ -154,12 +154,14 @@ function underFor(p: Profil, I: Indeks): Under | null {
   return us.find((x) => x.a?.length && x.k?.length) ?? us.find((x) => x.a?.length || x.k?.length) ?? null;
 }
 const regnskapFor = (p: Profil) => (p.r ?? []).find((x) => x.type === 'selskap' && x.valuta === 'NOK' && x.inntekter && x.kostnader != null) ?? null;
+/** Siste år i statsregnskapet (DFØ) for en statlig virksomhet, når driftsutgiftene er positive */
+const dfoFor = (p: Profil) => { const y = Object.keys(p.dfo?.aar ?? {}).sort().reverse()[0]; const a = y ? p.dfo!.aar[y] : null; return a && a.drift > 0 ? { aar: y, ...a } : null; };
 /** Oppdelingene som finnes for høyresiden, i den rekkefølgen de vises. Den første er standard. */
 export function videreDims(p: Profil, I: Indeks): { id: UtDim; navn: string }[] {
   const u = underFor(p, I), d: { id: UtDim; navn: string }[] = [];
   if (u?.a?.length) d.push({ id: 'mottakere', navn: 'Mottakere videre' });
   if (u?.k?.length) d.push({ id: 'leverandorer', navn: 'Leverandører' });
-  if (p.ideell?.felt?.sumForbrukt || regnskapFor(p)) d.push({ id: 'regnskap', navn: 'Regnskapsposter' });
+  if (p.ideell?.felt?.sumForbrukt || regnskapFor(p) || dfoFor(p)) d.push({ id: 'regnskap', navn: 'Regnskapsposter' });
   return d;
 }
 export function pengeneUt(p: Profil, I: Indeks, inn: number, dim?: string): Ut | null {
@@ -191,7 +193,13 @@ export function pengeneUt(p: Profil, I: Indeks, inn: number, dim?: string): Ut |
       ['ut-annet', 'Andre kostnader', f.annet ?? 0, false], ['ut-resultat', 'Overskudd (til formålskapitalen)', Math.max(0, f.aarsresultat ?? 0), false]],
       `Til høyre: hva ${p.navn} brukte alle sine midler på i ${p.ideell!.aar}, fra aktivitetsregnskapet. Bredden er fordelingen, lagt på det offentlige beløpet til venstre.`);
   }
-  const r = regnskapFor(p)!;
+  const r = regnskapFor(p);
+  if (!r) {
+    const a = dfoFor(p)!, vik = a.vikarer ?? 0;
+    return ut([['ut-lonn', 'Lønn', a.lonn, false], ['ut-kons', 'Konsulenter', a.konsulenter - (a.ikt ?? 0), false], ['ut-ikt', 'IKT-konsulenter', a.ikt ?? 0, false], ['ut-vikarer', 'Innleid arbeidskraft', vik, false],
+      ['ut-andre', 'Andre driftsutgifter (husleie, kjøp, reiser og annet)', Math.max(0, a.drift - a.lonn - a.konsulenter - vik), false]],
+      `Til høyre: hva ${p.navn} brukte driftsbudsjettet på i ${a.aar}, etter art i statsregnskapet (DFØ). Investeringer og tilskudd videre er ikke med. Bredden viser bare fordelingen.`);
+  }
   const lonn = r.lonn ?? 0, andre = Math.max(0, r.kostnader! - lonn);
   return ut([['ut-lonn', 'Lønn og sosiale kostnader', lonn, false], ['ut-andre', 'Varer, tjenester og andre kostnader', andre, false], ['ut-resultat', 'Driftsresultat', Math.max(0, r.driftsresultat ?? 0), false]],
     `Til høyre: hva ${p.navn} brukte inntektene sine på i ${r.aar}, fra selskapsregnskapet. Offentlige penger blandes med andre inntekter, så bredden viser bare fordelingen.`);
