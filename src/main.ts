@@ -722,7 +722,7 @@ function panelProject(id: string) {
 let current = '';
 function go(id: string) {
   if (id === 'kx-opp' || id.startsWith('kx:')) { kxGaa(id); return; }
-  if (id.startsWith('#')) { nav(id.slice(1)); return; }
+  if (id.startsWith('#')) { nav(id.slice(1)); if (id === '#dinskatt') setTimeout(() => $<HTMLInputElement>('lonn').focus({ preventScroll: true }), 300); return; }
   nav(id.startsWith('org-') ? 'o-' + id.slice(4) : (id.startsWith('prosjekt-') ? 'p-' : 'n-') + id);
 }
 
