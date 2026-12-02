@@ -401,10 +401,10 @@ body.dyplenke .hero .lead,body.dyplenke .hero .prov,body.dyplenke .hero .hundred
 .hft{font:500 18px/1.35 Outfit,Inter,sans-serif;margin:6px 0 10px;text-wrap:pretty}
 .hft b{font-weight:700;color:var(--accink);white-space:nowrap}
 .hfl2{margin:auto 0 0;font-size:14px}.hfl2 a{color:var(--ink)}
-.avchips a{min-height:40px;padding:6px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;gap:6px}
-.avchips a span{font-size:13px;color:var(--mut)}
-.avchips a:hover{border-color:var(--ink)}
-.avchips a[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}.avchips a[aria-pressed=true] span{color:inherit;opacity:.75}
+.avchips a,.avsub a{min-height:40px;padding:6px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.avchips a span,.avsub a span{font-size:13px;color:var(--mut)}
+.avchips a:hover,.avsub a:hover{border-color:var(--ink)}
+.avchips a[aria-pressed=true],.avsub a[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}.avchips a[aria-pressed=true] span,.avsub a[aria-pressed=true] span{color:inherit;opacity:.75}
 #avliste{margin-top:18px}
 .avgr{margin:0 0 30px}
 .avgr h3{font-size:20px;margin:0 0 4px}
@@ -426,3 +426,4 @@ body.dyplenke .hero .lead,body.dyplenke .hero .prov,body.dyplenke .hero .hundred
 /* Ikoner på nodene (src/ikoner.ts): strek i dempet tekstfarge, så de følger lys og mørk modus */
 svg g.ico{color:var(--mut);fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}svg g.k:hover g.ico,svg g.k:focus g.ico{color:var(--acc)}
 .pico{width:16px;height:16px;vertical-align:-3px;margin-right:6px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.avsub{margin:6px 0 10px}.avsub a{min-height:36px;padding:4px 12px;font-size:14px}
