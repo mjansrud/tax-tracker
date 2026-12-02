@@ -1,6 +1,7 @@
 // «Visste du at»: de viktigste funnene som korte historier, beregnet fra graph.json.
 // Hver historie har tallet, en forklaring som gir skala, en mulig god grunn, kilde, utregning og en lenke videre.
 import type { Graph, GNode, Kilde, Signal } from './types.ts';
+import { lenke } from './url.ts';
 import { fmtKr, pct, kr, esc } from './format.ts';
 import KPI from '../data/seed/kpi.json';
 
@@ -247,7 +248,7 @@ export function setupShare() {
   document.addEventListener('click', async (e) => {
     const b = (e.target as Element).closest('[data-share]') as HTMLButtonElement | null;
     if (!b) return;
-    const url = `${location.origin}${location.pathname}#${b.dataset.share}`;
+    const url = lenke(b.dataset.share!);
     const title = document.querySelector(`#${CSS.escape(b.dataset.share!)} h3`)?.textContent ?? document.title;
     try {
       if (navigator.share && matchMedia('(pointer:coarse)').matches) { await navigator.share({ title, url }); return; }

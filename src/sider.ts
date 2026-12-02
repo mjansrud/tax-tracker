@@ -1,3 +1,4 @@
+import { rute } from './url.ts';
 // Sidene på nettstedet. Alt ligger i én index.html, men hver <section data-page="…"> hører til én side,
 // og bare siden i adressen vises. Sideadresser er #/<side>, og pengestrømmen er #/. Eldre lenker (#n-…, #lederlonn, #innsikt/…)
 // sendes til siden der målet ligger, slik at delte lenker fortsatt virker.
@@ -38,7 +39,7 @@ export const naarSideVises = (f: (side: string) => void) => { lyttere.push(f); }
 export const settNodeTittel = (t: string) => { nodeTittel = t; if (side === 'budsjett') document.title = t; };
 
 function vis() {
-  const h = decodeURIComponent(location.hash.slice(1));
+  const h = rute();
   const ny = sideFor(h) ?? (side || 'budsjett');
   const endret = ny !== side;
   side = ny;

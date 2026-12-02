@@ -2,6 +2,7 @@
 // Data: public/data/bistand.json (scripts/build-bistand.ts), lastes først når noen åpner en #b-side.
 // Ruter: #b, #b/k=150, #b/k=150.70, #b/k=150.70/p=flyktninghjelpen, #b/a=QZA-22%2F0204 osv. g=<dimensjon> velger oppdeling.
 import type { Flow, VLink, VNode } from './flow.ts';
+import { nav, rute } from './url.ts';
 import { fmtKr, pct, esc } from './format.ts';
 
 interface Avtale { nr: string; tittel: string; p: number; g: number; kap: number; post: number; kr: number; land: [string, number][];
@@ -182,7 +183,7 @@ function bind(el: Element) {
   if (BIND.has(el)) return; BIND.add(el);
   el.addEventListener('click', (e) => {
     const x = (e.target as Element).closest('[data-bh]') as HTMLElement | null;
-    if (x) { e.preventDefault(); location.hash = x.dataset.bh!; }
+    if (x) { e.preventDefault(); nav(x.dataset.bh!); }
   });
 }
 
@@ -246,8 +247,8 @@ const harUtvikling = (s: State) => !(s.a || s.gj || s.ty || s.sp || s.ledd || s.
 /** Historikken lastes for seg og fylles inn når den er klar. */
 function fyllUtvikling(b: Bistand, s: State, total: number, ctx: Ctx) {
   if (!harUtvikling(s)) return;
-  const nå = location.hash;
-  historikk().then((h) => { const el = ctx.panel.querySelector('#butv'); if (h && el && location.hash === nå) el.innerHTML = utvikling(b, h, s, total); });
+  const nå = rute();
+  historikk().then((h) => { const el = ctx.panel.querySelector('#butv'); if (h && el && rute() === nå) el.innerHTML = utvikling(b, h, s, total); });
 }
 function utvikling(b: Bistand, h: Historikk, s: State, total: number) {
   const st = h.strenger;

@@ -3,6 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+  // Lesbare adresser (/folg-pengene/…, /mottaker/…): alle relative lenker og filer skal hentes fra roten av nettstedet.
+  (function () { var p = location.pathname, m = p.match(/^(.*?\/)(folg-pengene|mottaker|prosjekt|effektivitet|tabeller|bistand)(\/|$)/);
+    document.write('<base href="' + (m ? m[1] : p.replace(/[^/]*$/, '')) + '">'); })();
+</script>
 <title>Skatteflyt – hvor går skatten?</title>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Skatteflyt">
