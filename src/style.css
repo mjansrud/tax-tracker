@@ -389,3 +389,6 @@ svg tspan.din{fill:var(--ink);font-weight:600}
 body[data-side=bistand] .aarvalg{display:none} /* bistandsdataene har sitt eget år */
 .tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
 @media (max-width:600px){.mtab .sure{white-space:normal;min-width:7em}}
+
+/* Delt lenke rett til en node: kort topp (src/sider.ts) */
+body.dyplenke .hero .lead,body.dyplenke .hero .prov,body.dyplenke .hero .hundred{display:none}body.dyplenke .hero h1{font-size:clamp(22px,3vw,30px);margin-bottom:0}body.dyplenke .hero{padding-bottom:16px}
