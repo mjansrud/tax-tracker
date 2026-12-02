@@ -359,6 +359,32 @@ if (existsSync(join(ROOT, 'data/seed/moms.json')) && noder['post-1632-61'] && !f
   }
 }
 
+// 5k4. Havbruksfondet (kap. 919 post 60): fordelt på kommunene og fylkeskommunene etter siste utbetaling (Fiskeridirektoratet)
+{
+  const f = listJson('data/seed').filter((x) => /havbruksfondet-\d{4}\.json$/.test(x)).sort().pop();
+  const post = 'post-919-60';
+  if (f && noder[post] && !flyt.some((x) => x.fra === post)) {
+    const d = readJson<any>(f);
+    kilder.havbruksfondet = { tittel: d.kilde.tittel, url: d.kilde.url, data: d.kilde.data, type: 'offentlig_primær', hentet: d.hentet,
+      tabell: `Utbetalingsoversikt ${d.aar}, kolonnen TOTALT, og arket Fylkeskommuner`, beregning: d.merknad };
+    kilder['havbruksfondet-fordeling'] = { tittel: `Beregnet: post 919.60 i ${AAR} fordelt etter utbetalingene fra Havbruksfondet i ${d.aar}`, url: d.kilde.url, type: 'beregning',
+      beregning: `Beløp = posten i saldert budsjett ${AAR} × kommunens eller fylkeskommunens andel av utbetalingen i ${d.aar} (${Math.round(d.total / 1e6).toLocaleString('nb-NO')} mill. kr). Havbruksfondet fordeles etter hvor mye oppdrettskapasitet som ligger i kommunen.` };
+    const l: [string, number][] = [
+      ...Object.entries<any>(d.kommuner).map(([k, v]) => [`kommune-${k}`, v.belop] as [string, number]),
+      ...Object.entries<any>(d.fylker).map(([k, v]) => [`fylke-${k}00`, v.belop] as [string, number]),
+    ].filter(([id, v]) => v > 0 && noder[id]);
+    const mangler = Object.keys(d.kommuner).length + Object.keys(d.fylker).length - l.length;
+    if (mangler) feil.push(`Havbruksfondet: ${mangler} mottakere uten node`);
+    const tot = flyt.filter((x) => x.til === post).reduce((a, x) => a + x.belop, 0);
+    l.sort((a, b) => b[1] - a[1]); const sum = l.reduce((a, [, v]) => a + v, 0);
+    if (tot && sum) {
+      const b = l.map(([, v]) => Math.floor(tot * v / sum)); b[0] += tot - b.reduce((a, x) => a + x, 0);
+      l.forEach(([id], i) => { if (b[i] > 0) flow(post, id, b[i], 'havbruksfondet-fordeling'); });
+      check(`Fordeling fra ${post}`, flyt.filter((x) => x.fra === post).reduce((a, x) => a + x.belop, 0), tot);
+    }
+  }
+}
+
 // 5l. Fylkeskommunene: netto driftsutgifter per tjenesteområde (SSB KOSTRA 12163)
 let fylkeTall: any = null;
 if (existsSync(join(ROOT, 'data/seed/fylker.json'))) {
