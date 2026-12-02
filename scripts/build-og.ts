@@ -5,10 +5,16 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { lagSti, type StiNode } from '../src/sti.ts';
 import { fmtKr, esc } from '../src/format.ts';
+import { leadHtml } from '../src/lead.ts';
 
 const DIST = join(import.meta.dirname, '..', 'dist');
-const html = readFileSync(join(DIST, 'index.html'), 'utf8');
 const G = JSON.parse(readFileSync(join(DIST, 'data', 'graph.json'), 'utf8'));
+// Innledningen med tallet per innbygger og årsvelgeren skrives inn i HTML-en, så de ikke endrer seg når dataene er lastet
+const html = readFileSync(join(DIST, 'index.html'), 'utf8').replace(/(<p id="lead" class="lead">)[^<]*(<\/p>)/, (_, a, b) => a + leadHtml(G) + b)
+  // Årsvelgeren får året før skriptet fyller den, så raden ikke endrer bredde
+  .replace('<select id="aar" aria-label="Budsjettår"></select>', `<select id="aar" aria-label="Budsjettår"><option>${G.meta.aar} (vedtatt budsjett)</option></select>`);
+if (!html.includes(leadHtml(G))) throw new Error('Fant ikke innledningen (#lead) i index.html');
+writeFileSync(join(DIST, 'index.html'), html);
 const SITE = html.match(/property="og:image" content="([^"]*\/)og\.png"/)?.[1];
 if (!SITE) throw new Error('Fant ikke nettstedets adresse i og:image');
 
