@@ -487,3 +487,8 @@ svg text.forste{fill:var(--accink);font-size:12px;font-weight:500;animation:fors
 /* «Visste du at» på områdene */
 .visste{border-left:3px solid var(--acc);background:var(--soft);padding:10px 14px;border-radius:0 8px 8px 0;margin:12px 0}
 .visste p{margin:0}.visste .sub{margin-top:4px}
+.veikm summary{cursor:pointer}
+.veikm summary h3{display:inline}
+.veikm td.sure{white-space:normal;padding-top:0}
+.veikm tr.vkrad td{border-bottom:0}
+@media (max-width:600px){.veikm table{font-size:13px}.veikm td{overflow-wrap:break-word}}

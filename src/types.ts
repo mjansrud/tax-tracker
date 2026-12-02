@@ -83,6 +83,7 @@ export interface Graph {
   stotte: Stotte | null;
   ytelser?: Ytelser | null;
   ytelseDimensjoner?: YtelseDimensjoner | null;
+  veikostnad?: { etat: string; navn: string; url: string; km: number; mill: number; tekst: string; type: string; prisnivaa: string | null; finansiering: string | null; hentet: string }[] | null;
   kjopere?: Kjoper[];
   landbruk?: Landbruk | null;
   fylker?: { aar: number; kilde: string; omrader: { kode: string; navn: string }[]; fylker: Record<string, { navn: string; belop: Record<string, number | null>; perInnbygger: Record<string, number | null> }> } | null;
