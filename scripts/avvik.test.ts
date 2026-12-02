@@ -1,0 +1,42 @@
+// Kontrollerer at tallene i overskriftene på effektivitetssiden henger sammen med listene under,
+// og at tonen i avvikslisten er nøktern. Listene i src/avvik.ts filtrerer de samme CSV-ene som her.
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { ROOT } from './lib.ts';
+
+const DIR = join(ROOT, 'data/innsikt');
+const json = (id: string) => JSON.parse(readFileSync(join(DIR, `${id}.json`), 'utf8'));
+const csv = (id: string) => {
+  const [hode, ...linjer] = readFileSync(join(DIR, `${id}.csv`), 'utf8').trim().split('\n');
+  const felt = hode.split(';');
+  return linjer.map((l) => Object.fromEntries(l.split(';').map((v, i) => [felt[i], v])));
+};
+const forsteTall = (t: string) => Number(/^(\d+)/.exec(t)?.[1]);
+
+test('overslag: tallet i tittelen er ordningene som lå over alle fem årene', () => {
+  const n = csv('overslag-samme-retning').filter((r) => Number(r.ar_over_vedtatt) === 5).length;
+  assert.equal(forsteTall(json('overslag-samme-retning').tittel), n);
+});
+
+test('eneste tilbyder: tallet i tittelen er leverandørene i listen', () => {
+  const n = csv('eneste-tilbyder').filter((r) => r.med_i_listen === 'ja').length;
+  assert.equal(forsteTall(json('eneste-tilbyder').tittel), n);
+  assert.ok(n > 0);
+});
+
+test('under budsjett: tallet i tittelen er kapitlene i listen', () => {
+  const n = csv('brukt-mindre-enn-vedtatt').filter((r) => r.under_10pst_alle_ar === 'True' && r.reserve !== 'True' && Number(r.saldert_2025_kr) >= 1e8).length;
+  assert.equal(forsteTall(json('brukt-mindre-enn-vedtatt').tittel), n);
+});
+
+test('uten konkurranse: tallet i tittelen er alle intensjonskunngjøringene', () => {
+  const n = csv('uten-konkurranse').filter((r) => r.type === 'veat').length;
+  assert.match(json('uten-konkurranse').tittel, new RegExp(`\\b${n}\\b`));
+});
+
+test('avvikslisten bruker ikke ladede ord', () => {
+  const kilde = readFileSync(join(ROOT, 'src/avvik.ts'), 'utf8');
+  assert.doesNotMatch(kilde, /sløs|skandal|bortkast|misbruk/i);
+});
