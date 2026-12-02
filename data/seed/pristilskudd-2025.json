@@ -1,0 +1,731 @@
+{
+ "aar": 2025,
+ "hentet": "2026-12-02",
+ "total": 2178607255,
+ "antall": 86,
+ "ordninger": {
+  "FRAKTTILSKUDD_EGG": 12988183,
+  "FRAKTTILSKUDD_KORN": 125815744,
+  "FRAKTTILSKUDD_SLAKT": 217077879,
+  "MATKORNTILSKUDD": 67036530,
+  "PRISNEDSKRIVING_KORN": 1755688919
+ },
+ "kilde": {
+  "tittel": "Landbruksdirektoratet: Pristilskudd til industriforetak for 2025",
+  "url": "https://github.com/LandbruksdirektoratetGIT/opendata/tree/main/datasets/pristilskudd/industriforetak2025",
+  "data": "https://raw.githubusercontent.com/LandbruksdirektoratetGIT/opendata/refs/heads/main/datasets/pristilskudd/industriforetak2025/dataset.csv"
+ },
+ "merknad": "Bare ordningene som utbetales til industriforetakene selv (frakttilskudd, matkorntilskudd og prisnedskriving av korn). Distrikts-, grunn- og kvalitetstilskudd som går gjennom meieriene og slakteriene til produsentene, er ikke med.",
+ "foretak": [
+  {
+   "orgnr": "911608103",
+   "navn": "FELLESKJØPET AGRI SA",
+   "sum": 987989610,
+   "ordninger": {
+    "FRAKTTILSKUDD_KORN": 84931898,
+    "PRISNEDSKRIVING_KORN": 903057712
+   }
+  },
+  {
+   "orgnr": "916329717",
+   "navn": "Strand Unikorn AS, Moelv",
+   "sum": 171293333,
+   "ordninger": {
+    "FRAKTTILSKUDD_KORN": 12255805,
+    "PRISNEDSKRIVING_KORN": 159037528
+   }
+  },
+  {
+   "orgnr": "938752648",
+   "navn": "NORTURA SA",
+   "sum": 169215979,
+   "ordninger": {
+    "FRAKTTILSKUDD_EGG": 12652224,
+    "FRAKTTILSKUDD_SLAKT": 156563755
+   }
+  },
+  {
+   "orgnr": "975856844",
+   "navn": "Fiskå Mølle AS",
+   "sum": 127529697,
+   "ordninger": {
+    "FRAKTTILSKUDD_KORN": 16231781,
+    "PRISNEDSKRIVING_KORN": 111297916
+   }
+  },
+  {
+   "orgnr": "846170642",
+   "navn": "ØSTFOLDKORN SA",
+   "sum": 113576455,
+   "ordninger": {
+    "PRISNEDSKRIVING_KORN": 113576455
+   }
+  },
+  {
+   "orgnr": "910735802",
+   "navn": "Vestfoldmøllene As",
+   "sum": 60029812,
+   "ordninger": {
+    "FRAKTTILSKUDD_KORN": 146644,
+    "PRISNEDSKRIVING_KORN": 59883168
+   }
+  },
+  {
+   "orgnr": "987634723",
+   "navn": "ØSTMØLLENE AS",
+   "sum": 50766386,
+   "ordninger": {
+    "PRISNEDSKRIVING_KORN": 50766386
+   }
+  },
+  {
+   "orgnr": "964878080",
+   "navn": "FISKÅ MØLLE SKJELFOSS AS",
+   "sum": 46041235,
+   "ordninger": {
+    "PRISNEDSKRIVING_KORN": 46041235
+   }
+  },
+  {
+   "orgnr": "851970452",
+   "navn": "MYSEN KORNSILO OG MØLLE SA",
+   "sum": 40434640,
+   "ordninger": {
+    "PRISNEDSKRIVING_KORN": 40434640
+   }
+  },
+  {
+   "orgnr": "910776703",
+   "navn": "BRASKEREIDFOSS KORNSILO SA",
+   "sum": 36642806,
+   "ordninger": {
+    "PRISNEDSKRIVING_KORN": 36642806
+   }
+  },
+  {
+   "orgnr": "959079420",
+   "navn": "RINGERIKES KORNSILO SA",
+   "sum": 33351913,
+   "ordninger": {
+    "PRISNEDSKRIVING_KORN": 33351913
+   }
+  },
+  {
+   "orgnr": "984669127",
+   "navn": "FISKÅ MØLLE MOSS AS",
+   "sum": 32526951,
+   "ordninger": {
+    "FRAKTTILSKUDD_KORN": 11570145,
+    "PRISNEDSKRIVING_KORN": 20956806
+   }
+  },
+  {
+   "orgnr": "991500839",
+   "navn": "FISKÅ MØLLE FLISA AS",
+   "sum": 31856980,
+   "ordninger": {
+    "PRISNEDSKRIVING_KORN": 31856980
+   }
+  },
+  {
+   "orgnr": "910629085",
+   "navn": "LANTMANNEN CEREALIA AS",
+   "sum": 31581463,
+   "ordninger": {
+    "MATKORNTILSKUDD": 31581463
+   }
+  },
+  {
+   "orgnr": "938639604",
+   "navn": "Løten Mølle AS",
+   "sum": 29367981,
+   "ordninger": {
+    "PRISNEDSKRIVING_KORN": 29367981
+   }
+  },
+  {
+   "orgnr": "950121718",
+   "navn": "VESTBY MØLLE & KORNSILO SA",
+   "sum": 23232398,
+   "ordninger": {
+    "PRISNEDSKRIVING_KORN": 23232398
+   }
+  },
+  {
+   "orgnr": "915613713",
+   "navn": "AS Råde Mølle og Kornsilo",
+   "sum": 20757100,
+   "ordninger": {
+    "PRISNEDSKRIVING_KORN": 20757100
+   }
+  },
+  {
+   "orgnr": "915442552",
+   "navn": "Felleskjøpet Rogaland Agder SA",
+   "sum": 17260865,
+   "ordninger": {
+    "PRISNEDSKRIVING_KORN": 17260865
+   }
+  },
+  {
+   "orgnr": "953852675",
+   "navn": "Orkla Kornsilo og Mølne SA",
+   "sum": 13360200,
+   "ordninger": {
+    "PRISNEDSKRIVING_KORN": 13360200
+   }
+  },
+  {
+   "orgnr": "973167294",
+   "navn": "NORGESMØLLENE AS  AVD VAKSDAL",
+   "sum": 11299708,
+   "ordninger": {
+    "MATKORNTILSKUDD": 11299708
+   }
+  },
+  {
+   "orgnr": "930054968",
+   "navn": "FATLAND ØLEN AS",
+   "sum": 10287381,
+   "ordninger": {
+    "FRAKTTILSKUDD_SLAKT": 10287381
+   }
+  },
+  {
+   "orgnr": "934469801",
+   "navn": "FATLAND OSLO AS",
+   "sum": 9812886,
+   "ordninger": {
+    "FRAKTTILSKUDD_SLAKT": 9812886
+   }
+  },
+  {
+   "orgnr": "973143581",
+   "navn": "NORGESMØLLENE AS  AVD SKIEN",
+   "sum": 9593627,
+   "ordninger": {
+    "MATKORNTILSKUDD": 9593627
+   }
+  },
+  {
+   "orgnr": "973167332",
+   "navn": "NORGESMØLLENE AS  AVD BUVIKA",
+   "sum": 8632486,
+   "ordninger": {
+    "MATKORNTILSKUDD": 8632486
+   }
+  },
+  {
+   "orgnr": "934097238",
+   "navn": "FURUSETH AS",
+   "sum": 8504421,
+   "ordninger": {
+    "FRAKTTILSKUDD_SLAKT": 8504421
+   }
+  },
+  {
+   "orgnr": "968932683",
+   "navn": "MIDT-NORGE SLAKTERI AS",
+   "sum": 6229421,
+   "ordninger": {
+    "FRAKTTILSKUDD_SLAKT": 6229421
+   }
+  },
+  {
+   "orgnr": "988300020",
+   "navn": "SLAKTHUSET EIDSMO DULLUM AS",
+   "sum": 5893419,
+   "ordninger": {
+    "FRAKTTILSKUDD_SLAKT": 5893419
+   }
+  },
+  {
+   "orgnr": "967060291",
+   "navn": "Hundseth Mølle AS",
+   "sum": 5889090,
+   "ordninger": {
+    "PRISNEDSKRIVING_KORN": 5889090
+   }
+  },
+  {
+   "orgnr": "950381442",
+   "navn": "HORNS SLAKTERI AS",
+   "sum": 5626347,
+   "ordninger": {
+    "FRAKTTILSKUDD_SLAKT": 5626347
+   }
+  },
+  {
+   "orgnr": "977175062",
+   "navn": "MØRK ENGEBRETSEN INVEST AS",
+   "sum": 5587687,
+   "ordninger": {
+    "PRISNEDSKRIVING_KORN": 5587687
+   }
+  },
+  {
+   "orgnr": "913980484",
+   "navn": "OTTADALEN MØLLE SA",
+   "sum": 4395661,
+   "ordninger": {
+    "MATKORNTILSKUDD": 163869,
+    "PRISNEDSKRIVING_KORN": 4231792
+   }
+  },
+  {
+   "orgnr": "984109008",
+   "navn": "Fiskå Mølle Trøndelag AS, Rissa",
+   "sum": 4350839,
+   "ordninger": {
+    "PRISNEDSKRIVING_KORN": 4350839
+   }
+  },
+  {
+   "orgnr": "987098724",
+   "navn": "GJØLSTAD GÅRD AS",
+   "sum": 4003173,
+   "ordninger": {
+    "PRISNEDSKRIVING_KORN": 4003173
+   }
+  },
+  {
+   "orgnr": "913077903",
+   "navn": "HURUM MØLLE AS",
+   "sum": 3924526,
+   "ordninger": {
+    "MATKORNTILSKUDD": 35165,
+    "PRISNEDSKRIVING_KORN": 3889361
+   }
+  },
+  {
+   "orgnr": "995641445",
+   "navn": "HOLLI MØLLE AS",
+   "sum": 3751910,
+   "ordninger": {
+    "FRAKTTILSKUDD_KORN": 298897,
+    "MATKORNTILSKUDD": 738092,
+    "PRISNEDSKRIVING_KORN": 2714921
+   }
+  },
+  {
+   "orgnr": "952971441",
+   "navn": "STANGELAND MØLLE AS",
+   "sum": 3435042,
+   "ordninger": {
+    "FRAKTTILSKUDD_KORN": 39678,
+    "MATKORNTILSKUDD": 3395364
+   }
+  },
+  {
+   "orgnr": "918340998",
+   "navn": "GJULEM AGRO AS",
+   "sum": 3037732,
+   "ordninger": {
+    "PRISNEDSKRIVING_KORN": 3037732
+   }
+  },
+  {
+   "orgnr": "915398251",
+   "navn": "OLE RINGDAL AS",
+   "sum": 2526524,
+   "ordninger": {
+    "FRAKTTILSKUDD_SLAKT": 2526524
+   }
+  },
+  {
+   "orgnr": "913251342",
+   "navn": "FATLAND JÆREN AS",
+   "sum": 2301306,
+   "ordninger": {
+    "FRAKTTILSKUDD_SLAKT": 2301306
+   }
+  },
+  {
+   "orgnr": "947979248",
+   "navn": "RØROS SLAKTERI AS",
+   "sum": 2252651,
+   "ordninger": {
+    "FRAKTTILSKUDD_SLAKT": 2252651
+   }
+  },
+  {
+   "orgnr": "980663515",
+   "navn": "Vinstra Bruk AS",
+   "sum": 2192980,
+   "ordninger": {
+    "PRISNEDSKRIVING_KORN": 2192980
+   }
+  },
+  {
+   "orgnr": "886383932",
+   "navn": "JENS EIDE AS",
+   "sum": 2040457,
+   "ordninger": {
+    "FRAKTTILSKUDD_SLAKT": 2040457
+   }
+  },
+  {
+   "orgnr": "927042746",
+   "navn": "Dalir Kjøtt AS",
+   "sum": 2030053,
+   "ordninger": {
+    "FRAKTTILSKUDD_SLAKT": 2030053
+   }
+  },
+  {
+   "orgnr": "930385964",
+   "navn": "PÅ KORNET AS",
+   "sum": 1801941,
+   "ordninger": {
+    "PRISNEDSKRIVING_KORN": 1801941
+   }
+  },
+  {
+   "orgnr": "811747912",
+   "navn": "FOLLEBU BRUK AS",
+   "sum": 1780522,
+   "ordninger": {
+    "PRISNEDSKRIVING_KORN": 1780522
+   }
+  },
+  {
+   "orgnr": "924350776",
+   "navn": "TVETER GÅRD FOREDLING AS",
+   "sum": 1770855,
+   "ordninger": {
+    "FRAKTTILSKUDD_KORN": 113770,
+    "MATKORNTILSKUDD": 281350,
+    "PRISNEDSKRIVING_KORN": 1375735
+   }
+  },
+  {
+   "orgnr": "935482291",
+   "navn": "HK AGRI AS",
+   "sum": 1674796,
+   "ordninger": {
+    "PRISNEDSKRIVING_KORN": 1674796
+   }
+  },
+  {
+   "orgnr": "885209432",
+   "navn": "PRIMA SLAKT AS",
+   "sum": 1319404,
+   "ordninger": {
+    "FRAKTTILSKUDD_SLAKT": 1319404
+   }
+  },
+  {
+   "orgnr": "872406492",
+   "navn": "YTRE NORDMØRE SLAKTERI AS",
+   "sum": 668614,
+   "ordninger": {
+    "FRAKTTILSKUDD_SLAKT": 668614
+   }
+  },
+  {
+   "orgnr": "916931182",
+   "navn": "JÆRMALT KLEPP",
+   "sum": 562418,
+   "ordninger": {
+    "FRAKTTILSKUDD_KORN": 10358,
+    "MATKORNTILSKUDD": 91241,
+    "PRISNEDSKRIVING_KORN": 460819
+   }
+  },
+  {
+   "orgnr": "886721382",
+   "navn": "KVELDE MØLLE AS",
+   "sum": 553780,
+   "ordninger": {
+    "MATKORNTILSKUDD": 553780
+   }
+  },
+  {
+   "orgnr": "918962247",
+   "navn": "NORSK ØKORAPS AS",
+   "sum": 478580,
+   "ordninger": {
+    "PRISNEDSKRIVING_KORN": 478580
+   }
+  },
+  {
+   "orgnr": "918707867",
+   "navn": "BONSAK AS",
+   "sum": 337455,
+   "ordninger": {
+    "MATKORNTILSKUDD": 157884,
+    "PRISNEDSKRIVING_KORN": 179571
+   }
+  },
+  {
+   "orgnr": "993055042",
+   "navn": "SIGDAL MØLLE AS",
+   "sum": 322022,
+   "ordninger": {
+    "MATKORNTILSKUDD": 28919,
+    "PRISNEDSKRIVING_KORN": 293103
+   }
+  },
+  {
+   "orgnr": "971772263",
+   "navn": "STANGELAND MØLLE AS",
+   "sum": 283593,
+   "ordninger": {
+    "MATKORNTILSKUDD": 283593
+   }
+  },
+  {
+   "orgnr": "833273612",
+   "navn": "64 GRADER NORD AS",
+   "sum": 260812,
+   "ordninger": {
+    "PRISNEDSKRIVING_KORN": 260812
+   }
+  },
+  {
+   "orgnr": "969184710",
+   "navn": "KOLSTAD HERBJØRN",
+   "sum": 252492,
+   "ordninger": {
+    "PRISNEDSKRIVING_KORN": 252492
+   }
+  },
+  {
+   "orgnr": "992414782",
+   "navn": "LARSASTOVA GARDSSLAKTERI",
+   "sum": 221911,
+   "ordninger": {
+    "FRAKTTILSKUDD_SLAKT": 221911
+   }
+  },
+  {
+   "orgnr": "928139522",
+   "navn": "GARDSSLAKTERIET AS",
+   "sum": 181103,
+   "ordninger": {
+    "FRAKTTILSKUDD_SLAKT": 181103
+   }
+  },
+  {
+   "orgnr": "975871096",
+   "navn": "NORGESFÔR AS",
+   "sum": 168288,
+   "ordninger": {
+    "FRAKTTILSKUDD_KORN": 168288
+   }
+  },
+  {
+   "orgnr": "996037223",
+   "navn": "RIAS-PAKKERI AS",
+   "sum": 160866,
+   "ordninger": {
+    "FRAKTTILSKUDD_EGG": 160866
+   }
+  },
+  {
+   "orgnr": "980403815",
+   "navn": "Den Stolte Hane AS",
+   "sum": 143375,
+   "ordninger": {
+    "FRAKTTILSKUDD_EGG": 143375
+   }
+  },
+  {
+   "orgnr": "921139233",
+   "navn": "Bø Gårdsslakteri AS",
+   "sum": 135787,
+   "ordninger": {
+    "FRAKTTILSKUDD_SLAKT": 135787
+   }
+  },
+  {
+   "orgnr": "924730846",
+   "navn": "Hafjell Slakteri",
+   "sum": 133661,
+   "ordninger": {
+    "FRAKTTILSKUDD_SLAKT": 133661
+   }
+  },
+  {
+   "orgnr": "914532264",
+   "navn": "MALTERIET AS",
+   "sum": 111492,
+   "ordninger": {
+    "MATKORNTILSKUDD": 4392,
+    "PRISNEDSKRIVING_KORN": 107100
+   }
+  },
+  {
+   "orgnr": "985152861",
+   "navn": "ØRE VILT SA",
+   "sum": 110534,
+   "ordninger": {
+    "FRAKTTILSKUDD_SLAKT": 110534
+   }
+  },
+  {
+   "orgnr": "989569767",
+   "navn": "DAG KYRRE LYGRE",
+   "sum": 94690,
+   "ordninger": {
+    "FRAKTTILSKUDD_KORN": 10676,
+    "PRISNEDSKRIVING_KORN": 84014
+   }
+  },
+  {
+   "orgnr": "921146620",
+   "navn": "TO GODE NABOER AS",
+   "sum": 90547,
+   "ordninger": {
+    "PRISNEDSKRIVING_KORN": 90547
+   }
+  },
+  {
+   "orgnr": "812358812",
+   "navn": "NORSK URKORN AS",
+   "sum": 86365,
+   "ordninger": {
+    "MATKORNTILSKUDD": 86365
+   }
+  },
+  {
+   "orgnr": "915590314",
+   "navn": "GULLIMUNN AS",
+   "sum": 78713,
+   "ordninger": {
+    "MATKORNTILSKUDD": 9490,
+    "PRISNEDSKRIVING_KORN": 69223
+   }
+  },
+  {
+   "orgnr": "968410199",
+   "navn": "MØLLEHUSET AS",
+   "sum": 62753,
+   "ordninger": {
+    "FRAKTTILSKUDD_KORN": 32673,
+    "MATKORNTILSKUDD": 30080
+   }
+  },
+  {
+   "orgnr": "947097733",
+   "navn": "DALPRO AS",
+   "sum": 58095,
+   "ordninger": {
+    "FRAKTTILSKUDD_SLAKT": 58095
+   }
+  },
+  {
+   "orgnr": "991436472",
+   "navn": "VIKJA AS",
+   "sum": 43614,
+   "ordninger": {
+    "FRAKTTILSKUDD_SLAKT": 43614
+   }
+  },
+  {
+   "orgnr": "993289620",
+   "navn": "VOSS GARDSSLAKTERI SA",
+   "sum": 43472,
+   "ordninger": {
+    "FRAKTTILSKUDD_SLAKT": 43472
+   }
+  },
+  {
+   "orgnr": "984155913",
+   "navn": "NORGANIC AS",
+   "sum": 39260,
+   "ordninger": {
+    "MATKORNTILSKUDD": 39260
+   }
+  },
+  {
+   "orgnr": "926328409",
+   "navn": "Dyster Slakteri AS",
+   "sum": 36599,
+   "ordninger": {
+    "FRAKTTILSKUDD_SLAKT": 36599
+   }
+  },
+  {
+   "orgnr": "914250757",
+   "navn": "JONAS H MELING AS",
+   "sum": 31718,
+   "ordninger": {
+    "FRAKTTILSKUDD_EGG": 31718
+   }
+  },
+  {
+   "orgnr": "986773231",
+   "navn": "SILJANHJORT AS",
+   "sum": 23603,
+   "ordninger": {
+    "FRAKTTILSKUDD_SLAKT": 23603
+   }
+  },
+  {
+   "orgnr": "917225168",
+   "navn": "VOLDA ELEKTRISKE MYLNE AS",
+   "sum": 18877,
+   "ordninger": {
+    "FRAKTTILSKUDD_KORN": 4134,
+    "MATKORNTILSKUDD": 14743
+   }
+  },
+  {
+   "orgnr": "922049637",
+   "navn": "BULL GÅRD DA",
+   "sum": 18520,
+   "ordninger": {
+    "FRAKTTILSKUDD_SLAKT": 18520
+   }
+  },
+  {
+   "orgnr": "992316691",
+   "navn": "NORSK SPELT AS",
+   "sum": 15659,
+   "ordninger": {
+    "MATKORNTILSKUDD": 15659
+   }
+  },
+  {
+   "orgnr": "969265184",
+   "navn": "NJK mobilslakt",
+   "sum": 7386,
+   "ordninger": {
+    "FRAKTTILSKUDD_SLAKT": 7386
+   }
+  },
+  {
+   "orgnr": "915039537",
+   "navn": "Dølsveen Søndre - Marianne Hamre",
+   "sum": 3305,
+   "ordninger": {
+    "FRAKTTILSKUDD_SLAKT": 3305
+   }
+  },
+  {
+   "orgnr": "920000185",
+   "navn": "BERG - GÅRD AS",
+   "sum": 1869,
+   "ordninger": {
+    "FRAKTTILSKUDD_SLAKT": 1869
+   }
+  },
+  {
+   "orgnr": "921139888",
+   "navn": "Opdal Nordre Gårdsslakteri AS",
+   "sum": 1781,
+   "ordninger": {
+    "FRAKTTILSKUDD_SLAKT": 1781
+   }
+  },
+  {
+   "orgnr": "981876865",
+   "navn": "KJELL EINAR ANDERSEN",
+   "sum": 997,
+   "ordninger": {
+    "FRAKTTILSKUDD_KORN": 997
+   }
+  }
+ ]
+}

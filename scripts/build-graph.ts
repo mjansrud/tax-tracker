@@ -302,6 +302,40 @@ if (existsSync(join(ROOT, 'data/seed/moms.json')) && noder['post-1632-61'] && !f
   check('Fordeling fra post-1632-61', flyt.filter((f) => f.fra === 'post-1632-61').reduce((a, f) => a + f.belop, 0), tot);
 }
 
+// 5k2. IMDis tilskudd til kommunene (integreringstilskudd, enslige mindreårige, norskopplæring), fordelt etter
+// hva hver kommune fikk utbetalt i siste hele år (IMDis statistikk per kommune, data/seed/imdi-tilskudd-YYYY.json)
+{
+  const f = listJson('data/seed').filter((x) => /imdi-tilskudd-\d{4}\.json$/.test(x)).sort().pop();
+  if (f) {
+    const d = readJson<any>(f);
+    kilder.imdi = { tittel: d.kilde.tittel, url: d.kilde.url, type: 'offentlig_primær', hentet: d.hentet, tabell: 'Tilskudd fra IMDi – per tilskuddsordning, tabellvisning per kommune',
+      beregning: 'Utbetalt per kommune og tilskuddsordning. Tall IMDi ikke viser for en kommune (skjermet eller uten verdi) er satt til 0, og en negativ korreksjon også.' };
+    const ordninger: [string, string[], string][] = [
+      ['post-671-60', ['Integreringstilskudd for år 1', 'Integreringstilskudd for år 2-5', 'Tilskudd til bosetting av personer med alvorlige funksjonshemminger og adferdsvansker'], 'integreringstilskudd (år 1, år 2–5 og tilskudd ved bosetting av personer med alvorlige funksjonshemminger)'],
+      ['post-671-61', ['Tilskudd til bosetting av enslige mindreårige flyktninger'], 'tilskudd ved bosetting av enslige mindreårige flyktninger'],
+      ['post-672-60', ['Tilskudd til opplæring i norsk og samfunnskunnskap for voksne innvandrere'], 'tilskudd til opplæring i norsk og samfunnskunnskap'],
+    ];
+    for (const [post, navn, tekst] of ordninger) {
+      if (!noder[post] || flyt.some((x) => x.fra === post)) continue;
+      const kid = `imdi-fordeling-${post.slice(5)}`;
+      kilder[kid] = { tittel: `Beregnet: post ${post.slice(5).replace('-', '.')} i ${AAR} fordelt etter ${tekst} utbetalt per kommune i ${d.aar}`, url: d.kilde.url, type: 'beregning',
+        beregning: `Beløp = posten i saldert budsjett ${AAR} × kommunens andel av ${tekst} som IMDi utbetalte i ${d.aar}.` };
+      const l: [string, number][] = [];
+      for (const [kode, k] of Object.entries<any>(d.kommuner)) {
+        const id = noder[`kommune-${kode}`] ? `kommune-${kode}` : null;
+        const v = navn.reduce((a, n) => a + (k.tilskudd[n] ?? 0), 0);
+        if (id && v > 0) l.push([id, v]);
+      }
+      const tot = flyt.filter((x) => x.til === post).reduce((a, x) => a + x.belop, 0);
+      l.sort((a, b) => b[1] - a[1]); const sum = l.reduce((a, [, v]) => a + v, 0);
+      if (!tot || !sum) continue;
+      const b = l.map(([, v]) => Math.floor(tot * v / sum)); b[0] += tot - b.reduce((a, x) => a + x, 0);
+      l.forEach(([id], i) => { if (b[i] > 0) flow(post, id, b[i], kid); });
+      check(`Fordeling fra ${post}`, flyt.filter((x) => x.fra === post).reduce((a, x) => a + x.belop, 0), tot);
+    }
+  }
+}
+
 // 5l. Fylkeskommunene: netto driftsutgifter per tjenesteområde (SSB KOSTRA 12163)
 let fylkeTall: any = null;
 if (existsSync(join(ROOT, 'data/seed/fylker.json'))) {
@@ -516,6 +550,29 @@ let landbruk: any = null;
     }
     landbruk = { aar: d.aar, kilde: 'landbruk', total: d.total, antall: d.antall, median: d.median, p90: d.p90, topp10andel: d.topp10andel, ordninger: d.ordninger,
       fylker: Object.fromEntries(fylker.map(([k, v]) => [`landbruk-${k}`, { navn: fy(k), sum: v.sum, antall: v.antall, topp: v.topp }])), topp: d.topp.slice(0, 25), kommuner: d.kommuner };
+  }
+}
+
+// 5i2. Pristilskudd (kap. 1150 post 73): delen som utbetales til industriforetakene selv (Landbruksdirektoratet),
+// resten er tilskudd som går gjennom meieriene og slakteriene til produsentene og har ingen åpen fordeling per mottaker
+{
+  const f = listJson('data/seed').filter((x) => /pristilskudd-\d{4}\.json$/.test(x)).sort().pop();
+  const post = noder['post-1150-73'];
+  if (f && post) {
+    const d = readJson<any>(f);
+    const regn = post.regnskap?.[d.aar];
+    const brukt = regn && regn.mnd === 12 ? regn.regnskap : 0;
+    kilder.pristilskudd = { tittel: d.kilde.tittel, url: d.kilde.url, data: d.kilde.data, type: 'offentlig_primær', hentet: d.hentet,
+      tabell: `Ett beløp per ordning per foretak (${d.antall} foretak): ${Object.keys(d.ordninger).join(', ').toLowerCase()}`, beregning: 'Ordningene summeres per foretak.' };
+    kilder['pristilskudd-fordeling'] = { tittel: `Beregnet: Pristilskudd i ${AAR} fordelt etter utbetalingene i ${d.aar}`, url: d.kilde.url, type: 'beregning',
+      beregning: `Beløp = post 1150.73 i saldert budsjett ${AAR} × foretakets andel av posten i statsregnskapet ${d.aar}${brukt ? ` (${Math.round(brukt / 1e6).toLocaleString('nb-NO')} mill. kr)` : ''}. ` +
+        `Industriforetakene fikk ${Math.round(d.total / 1e6).toLocaleString('nb-NO')} mill. kr. Resten er distrikts-, grunn- og kvalitetstilskudd som betales ut gjennom meieriene og slakteriene til produsentene, og som ikke er publisert per mottaker.` };
+    const topp = d.foretak.slice(0, 40);
+    const liste: [string, string, number, any][] = topp.map((t: any) => [`pris-${t.orgnr}`, titleCaseNo(t.navn.toUpperCase()), t.sum, { orgType: 'næringsmiddelindustri', orgnr: t.orgnr }]);
+    const andre = d.total - topp.reduce((s: number, t: any) => s + t.sum, 0);
+    if (andre > 0) liste.push(['pris-andre', `Andre industriforetak (${d.antall - topp.length})`, andre, { orgType: 'næringsmiddelindustri' }]);
+    if (brukt > d.total) liste.push(['pris-produsenter', 'Pristilskudd til produsentene via meierier og slakterier', brukt - d.total, { orgType: 'jordbruk' }]);
+    fordel('post-1150-73', liste, 'næringsmiddelindustri', 'pristilskudd-fordeling', 'pristilskudd');
   }
 }
 
