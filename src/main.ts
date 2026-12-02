@@ -670,6 +670,7 @@ async function orgRoute(orgnr: string) {
   $('hint').textContent = 'Til venstre: hvor pengene kom fra. Årlige tilskudd og bevilgninger og tildelt kontraktsverdi over flere år vises sammen her, men holdes adskilt i tallene i panelet.';
   if (($('flow') as any).querySelector('rect:not(.n):not(.hit)')) ($('flow') as any).replaceChildren();
   flow.render({ center: { id: 'org-' + orgnr, label: p.navn, value: Math.max(tot, 1), clickable: false }, left: left as any, right: [] });
+  const sl = $('slutt'); sl.hidden = false; sl.innerHTML = '<b>Her ender pengestrømmen</b>Dette er mottakeren. I panelet ser du hva den har fått fra hvem, regnskapet og hvordan den står seg mot like aktører.';
   $('panel').innerHTML = mott.profilHtml(p, I.meta, (k) => G.kilder[k]?.url ?? I.meta.kilder[k]?.url ?? '') + `<p class="src"><button class="share" data-share="o-${orgnr}">Del lenke hit</button></p>`;
   settNodeTittel(`${p.navn} – Skatteflyt`);
 }
@@ -699,6 +700,7 @@ function orgRouteGammel(orgnr: string) {
   $('hint').textContent = 'Strømmene viser støtte og kontrakter selskapet har fått fra det offentlige, slik de står i Støtteregisteret, Kulturdirektoratets vedtaksliste og kontraktskunngjøringer i TED. Beløpene gjelder ulike år og er tildelt eller avtalt, ikke nødvendigvis utbetalt.';
   if (($('flow') as any).querySelector('rect:not(.n):not(.hit)')) ($('flow') as any).replaceChildren();
   flow.render({ center: { id: 'org-' + orgnr, label: o.navn, value: Math.max(tot, 1), clickable: false }, left: ls.map((l) => ({ node: { ...l.node, value: l.value }, value: l.value })), right: [] });
+  const sl = $('slutt'); sl.hidden = false; sl.innerHTML = '<b>Her ender pengestrømmen</b>Dette er mottakeren. I panelet ser du støtten og kontraktene den har fått.';
   const S = G.stotte;
   $('panel').innerHTML = `<p class="type">Selskap eller organisasjon · org.nr. ${orgnr}</p><h2>${esc(o.navn)}</h2>
     <p class="amount">${fmtKr(tot)}</p><p class="sub">Registrert støtte og kontrakter fra det offentlige i dataene våre.</p>
