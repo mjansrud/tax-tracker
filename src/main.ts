@@ -4,6 +4,7 @@ import { Flow, type View, type VLink, type VNode } from './flow.ts';
 import { fmtKr, pct, kr, esc } from './format.ts';
 import * as bistand from './bistand.ts';
 import { setupInnsikt } from './innsikt.ts';
+import * as mott from './mottakere.ts';
 import { setupSider, settNodeTittel, naarSideVises } from './sider.ts';
 import { buildStories, storyCard, setupShare, perCapTxt, projectGrowth, population, KPI_KILDE, KPI_AAR } from './stories.ts';
 
@@ -265,7 +266,6 @@ function panelNode(n: RNode) {
     ${fylkePanel(n.id)}
     ${stottePanel(n.id)}
     ${kjoperPanel(n.id)}
-    ${n.orgnr && orgs.has(n.orgnr) ? `<p class="sub"><a href="#o-${n.orgnr}">Se alt ${esc(titleCase(n.navn))} har fått</a> · <a href="${brreg(n.orgnr)}" rel="noopener">Brønnøysundregistrene</a></p>` : ""}
     ${virkPanel(n.id)}
     ${dirPanel(n.id)}
     ${list('Pengene går til', outF.get(n.id) ?? [], 'til')}
@@ -273,6 +273,18 @@ function panelNode(n: RNode) {
     ${list('Pengene kommer fra', inF.get(n.id) ?? [], 'fra', 5)}
     ${kilde ? `<p class="src">Kilde: <a href="${esc(kilde.url)}" rel="noopener">${esc(kilde.tittel)}</a></p>` : ''}
     <p class="src"><button class="share" data-share="n-${esc(n.id)}">Del lenke hit</button></p>`;
+  profilLenke(n);
+}
+/** Mottakere med profil: lenke ned til regnskap, nøkkeltall og alt de har fått, øverst i panelet */
+function profilLenke(n: RNode) {
+  if (n.type !== 'mottaker' && n.type !== 'kapittel') return;
+  mott.orgnrForNode(n.id).then((orgnr) => {
+    if (!orgnr || current !== n.id || $('panel').querySelector('.mprof')) return;
+    const a = document.createElement('p'); a.className = 'mprof';
+    a.innerHTML = `<a href="#o-${orgnr}">Regnskap, nøkkeltall og alt ${esc(n.kort ?? n.navn)} får fra det offentlige ›</a>`;
+    const ref = $('panel').querySelector('.amount')?.nextElementSibling ?? $('panel').querySelector('h2');
+    ref?.after(a);
+  }).catch(() => { /* mottakerregisteret mangler: ingen lenke */ });
 }
 
 // ---------- Prosjekt ----------
@@ -374,7 +386,27 @@ function buildOrgs() {
   }
   for (const v of G.virksomheter ?? []) { const o = orgs.get(v.orgnr); if (o && v.node) o.node = v.node; }
 }
-function orgRoute(orgnr: string) {
+async function orgRoute(orgnr: string) {
+  current = 'org-' + orgnr;
+  const [p, I] = await Promise.all([mott.lastProfil(orgnr).catch(() => null), mott.lastIndeks().catch(() => null)]);
+  if (current !== 'org-' + orgnr) return;
+  if (!p || !I) { orgRouteGammel(orgnr); return; }
+  const fra = mott.kilderTilMottaker(p);
+  const hoved = fra.find((f) => f.node && byId.has(f.node));
+  const tr = hoved ? trail(hoved.node!) : [byId.get('statskassen')!];
+  $('crumbs').innerHTML = tr.map((t) => `<button data-go="${esc(t.id)}">${esc(label(t))}</button>`).join('<i>›</i>') + `<i>›</i><button aria-current="page">${esc(p.navn)}</button>`;
+  const vis = fra.slice(0, 12), rest = fra.slice(12).reduce((t, f) => t + f.value, 0);
+  const left = vis.map((f) => { const n = f.node ? byId.get(f.node) : undefined;
+    return { node: n ? { ...vnode(n), label: f.label, value: f.value } : { id: f.id, label: f.label, value: f.value, clickable: false }, value: f.value }; });
+  if (rest > 0) left.push({ node: { id: 'fra-ovrige', label: `Øvrige (${fra.length - 12})`, value: rest, clickable: false }, value: rest });
+  const tot = fra.reduce((t, f) => t + f.value, 0);
+  $('hint').textContent = 'Til venstre: hvor pengene kom fra. Årlige tilskudd og bevilgninger og tildelt kontraktsverdi over flere år vises sammen her, men holdes adskilt i tallene i panelet.';
+  if (($('flow') as any).querySelector('rect:not(.n)')) ($('flow') as any).replaceChildren();
+  flow.render({ center: { id: 'org-' + orgnr, label: p.navn, value: Math.max(tot, 1), clickable: false }, left: left as any, right: [] });
+  $('panel').innerHTML = mott.profilHtml(p, I.meta, (k) => G.kilder[k]?.url ?? I.meta.kilder[k]?.url ?? '') + `<p class="src"><button class="share" data-share="o-${orgnr}">Del lenke hit</button></p>`;
+  settNodeTittel(`${p.navn} – Skatteflyt`);
+}
+function orgRouteGammel(orgnr: string) {
   const o = orgs.get(orgnr);
   if (!o) { location.hash = ''; return; }
   current = 'org-' + orgnr;
@@ -1150,7 +1182,12 @@ async function main() {
     try { localStorage.setItem('skatteflyt:skatt', ti.value); } catch { /* ignorer */ }
     const n = byId.get(current); if (n && n.type !== 'prosjekt') panelNode(n);
   });
+  let oversikt = false;
+  const visOversikt = (side: string) => { if (side !== 'effektivitet' || oversikt) return; oversikt = true;
+    mott.setupOversikt($('mottoversikt')).catch((e) => { $('mottoversikt').innerHTML = `<p class="sub">Fikk ikke lastet mottakerne: ${esc(e.message)}</p>`; }); };
+  naarSideVises(visOversikt);
   setupSider();
+  if (document.body.dataset.side === 'effektivitet') visOversikt('effektivitet');
   setupStories();
   setupInnsikt();
   setupSearch();
