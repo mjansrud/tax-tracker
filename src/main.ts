@@ -1446,7 +1446,7 @@ function kommuneHtml(kode: string, panel = false) {
     <p class="kleg"><span><i></i>Kommunen</span><span><i class="hi"></i>Minst 50 % over typisk kommune</span><span><i class="m"></i>Typisk kommune (median). Stolpen er full ved dobbelt så mye.</span></p>
     ${kommuneUtvikling(kode, k.navn)}
     ${kommuneYtelser(k.navn)}
-    ${dinKommuneskatt(k)}
+    ${dinKommuneskatt(k, kode)}
     <p class="sub"><b>Kan ha en god grunn:</b> Små kommuner har høyere faste kostnader per innbygger, og spredt bosetting, mange eldre eller mange barn gir høyere utgifter på enkelte tjenester. Kommunene får derfor ulikt rammetilskudd per innbygger. Høye tall er et spørsmål å stille, ikke bevis på ineffektiv drift.</p>`;
 }
 
@@ -1494,7 +1494,7 @@ function kommuneUtvikling(kode: string, navn: string) {
 }
 
 /** «Hva betyr dette for deg?» for kommunen: kommuneskatten av lønna (src/dinskatt.ts) fordelt som kommunens netto driftsutgifter. */
-function dinKommuneskatt(k: { navn: string; v: (number | null)[] }) {
+function dinKommuneskatt(k: { navn: string; v: (number | null)[] }, kode = '') {
   let raa = ''; try { raa = localStorage.getItem('skatteflyt:lonn') ?? ''; } catch { /* privat modus */ }
   const lonn = Number(raa.replace(/[^\d]/g, '')) || 0;
   const K = G.kostra!;
@@ -1507,8 +1507,18 @@ function dinKommuneskatt(k: { navn: string; v: (number | null)[] }) {
   const rader = deler.sort((a, b) => b.v - a.v).map((d) => `<tr><td>${esc(d.navn)}</td><td class="num"><b>${kr((d.v / tot) * sk.kommune)}</b></td><td class="num">${pct(d.v / tot)}</td></tr>`).join('');
   return `<div class="kdinbox"><h3>Hva betyr dette for deg?</h3>${inp}
     <p>Med ${kr(lonn)} i lønn betaler du om lag <b>${kr(sk.kommune)}</b> i skatt til kommunen (${(SATSER.alminnelig.kommune * 100).toLocaleString('nb-NO')} % av alminnelig inntekt). Fordelt slik ${esc(k.navn)} bruker pengene sine, går det til:</p>
-    <div class="scroll"><table class="ktab tight"><thead><tr><th>Tjeneste</th><th class="num">Din del</th><th class="num">Andel</th></tr></thead><tbody>${rader}</tbody></table></div>
+    <div class="scroll"><table class="ktab tight"><thead><tr><th>Tjeneste</th><th class="num">Din del</th><th class="num">Andel</th></tr></thead><tbody>${rader}</tbody></table></div>${fylkeDel(kode, sk.fylke)}
     <p class="sub">Slik er det regnet: din kommuneskatt × tjenestens andel av kommunens netto driftsutgifter i ${K.aar}. Kommunen har også rammetilskudd fra staten og andre inntekter, så dette viser hvordan pengene brukes, ikke hvilke kroner som går hvor. ${kr(sk.fylke)} går i tillegg til fylket, og ${kr(sk.staten)} til staten (se <a href="#/">pengestrømmen</a>). Utregningen av skatten står under «Hva betyr dette for deg?» på forsiden.</p></div>`;
+}
+
+/** Fylkesskatten fordelt slik fylkeskommunen bruker pengene (de tre største tjenestene). */
+function fylkeDel(kode: string, skatt: number) {
+  const F = G.fylker, f = F?.fylker[`fylke-${kode.slice(0, 2)}00`]; if (!F || !f || !skatt) return '';
+  const D = F.omrader.filter((o) => !/^\d+$/.test(o.kode)).map((o) => ({ navn: o.navn, v: Math.max(0, f.belop[o.kode] ?? 0) })).filter((d) => d.v > 0);
+  const tot = D.reduce((t, d) => t + d.v, 0); if (!tot) return '';
+  const kort = (n: string) => n.replace(/ samlet.*$/, '').replace(/^./, (c) => c.toLowerCase());
+  const topp = D.sort((a, b) => b.v - a.v).slice(0, 3).map((d) => `${kr((d.v / tot) * skatt)} til ${kort(d.navn)}`);
+  return `<p>Til fylket betaler du om lag <b>${kr(skatt)}</b>. Fordelt slik ${esc(f.navn)} bruker pengene, går om lag ${esc(topp.slice(0, -1).join(', '))} og ${esc(topp[topp.length - 1])}. <a href="#n-${esc(`fylke-${kode.slice(0, 2)}00`)}">Se fylkeskommunen</a></p>`;
 }
 
 function kommunePanel(n: RNode) {
