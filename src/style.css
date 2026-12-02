@@ -281,6 +281,7 @@ html{scroll-padding-top:64px}
 .ydtools .lnk{font-weight:400;padding:6px 0}.ydtools .lnk[aria-pressed=true]{font-weight:700;text-decoration:none}
 .ydq{font:inherit;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);flex:1 1 180px;max-width:280px}
 .ydtab td:first-child{white-space:normal}
+@media (max-width:600px){.ydtab th.num{white-space:normal}.ydtab span.fm{display:none}}
 .ydbar{position:relative;display:block;height:6px;margin-top:4px;min-width:60px;background:var(--line);border-radius:5px}
 .ydbar i{position:absolute;inset:0 auto 0 0;background:var(--ink);opacity:.75;border-radius:5px}
 .ydbar b{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--acc)}

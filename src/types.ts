@@ -122,7 +122,7 @@ export interface StotteGiver { orgnr: string; navn: string; sum: number; antall:
 export interface Stotte { aar: number; kilde: string; tildelinger: number; givere: StotteGiver[] }
 export interface Ytelse { kode: string; navn: string; node: string | null; personer: number; sum: number; forrige: { personer: number; sum: number } | null; merknad: string | null }
 export interface YtelseDim { id: string; navn: string; aar: string; kilde: { tittel: string; url: string; data?: string }; uttrekk: string;
-  rader: { navn: string; antall: number; prosent?: number | null }[]; rekkefolge: 'fast' | 'antall'; maal: string | null; total?: { antall: number; prosent?: number | null } | null; merknad?: string;
+  rader: { navn: string; antall: number; prosent?: number | null; snitt?: number | null }[]; snittKilde?: { tittel: string; url: string; data?: string }; snittAar?: string; snittLand?: number; rekkefolge: 'fast' | 'antall'; maal: string | null; total?: { antall: number; prosent?: number | null } | null; merknad?: string;
   kryss?: { dims: string[]; rader: { fylke: string; alder: string; kjonn: string; antall: number; prosent: number | null }[] }; kildeBef?: { tittel: string; url: string; data?: string } }
 export interface YtelseDimensjoner { hentet: string; ytelser: { node: string; navn: string; hvem: string; dimensjoner: YtelseDim[]; fordel?: boolean; fordelGrunn?: string }[] }
 export interface Ytelser { aar: number; kilde: string; befolkning: number | null; rader: Ytelse[] }
