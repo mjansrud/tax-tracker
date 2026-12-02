@@ -268,8 +268,11 @@ function utvikling(b: Bistand, h: Historikk, s: State, total: number) {
   const endring = forrige > 0 ? total / forrige - 1 : null;
   const første = v.findIndex((x) => x > 0);
   const lang = første >= 0 && første < v.length - 2 ? total / v[første] - 1 : null;
+  // Valgt år i årsvelgeren (?ar=2024): bistanden har avtaledata bare for siste år, så tallet for det valgte året står først
+  const valgt = Number(new URLSearchParams(location.search).get('ar')), vi = aar.indexOf(valgt);
+  const valgtTxt = vi >= 0 && valgt !== b.meta.aar ? `<p class="aarinfo">I ${valgt} ble det utbetalt <b>${fmtKr(v[vi])}</b>. Avtalene og fordelingen på denne siden gjelder ${b.meta.aar}, siste år med fullstendige data fra Norad.</p>` : '';
   // Beløpene står i teksten under og i tooltip, så søylene får plass også på mobil.
-  return `<h3>Utvikling</h3><div class="hist">${aar.map((y, i) => `<div title="${y}: ${fmtKr(v[i])}"><i style="height:${Math.max(2, (Math.max(0, v[i]) / max) * 54)}px"></i><b>${i === 0 || i === aar.length - 1 || y % 5 === 0 ? y : `’${String(y).slice(2)}`}</b></div>`).join('')}</div>
+  return `${valgtTxt}<h3>Utvikling</h3><div class="hist">${aar.map((y, i) => `<div title="${y}: ${fmtKr(v[i])}"><i style="height:${Math.max(2, (Math.max(0, v[i]) / max) * 54)}px"></i><b>${i === 0 || i === aar.length - 1 || y % 5 === 0 ? y : `’${String(y).slice(2)}`}</b></div>`).join('')}</div>
     <p class="sub">${fmtKr(total)} i ${b.meta.aar}, utbetalt i løpende kroner.${endring !== null ? ` ${endring >= 0 ? 'Økt' : 'Redusert'} med ${pct(Math.abs(endring))} fra ${b.meta.aar - 1} (${fmtKr(forrige)})` : ''}${lang !== null && isFinite(lang) ? `${endring !== null ? ',' : ''} ${lang >= 1 ? `${endring !== null ? 'og ' : ''}${(1 + lang).toLocaleString('nb-NO', { maximumFractionDigits: lang >= 9 ? 0 : 1 })} ganger så mye som i ${aar[første]} (${fmtKr(v[første])})` : `${endring !== null ? 'og ' : ''}${lang >= 0 ? 'økt' : 'redusert'} med ${pct(Math.abs(lang))} fra ${aar[første]} (${fmtKr(v[første])})`}.` : endring !== null ? '.' : ''}${s.k ? ' Kapitler og poster blir noen ganger omorganisert, så et hopp kan skyldes at pengene er flyttet.' : ''}</p>`;
 }
 
@@ -465,6 +468,8 @@ function avtalePanel(b: Bistand, a: Avtale[], s: State, ctx: Ctx) {
 
 // ---------- Søk ----------
 /** Treff blant avtalepartnere, gjennomførere og land. Tom liste før dataene er lastet. */
+/** Siste år med avtaledata (null før bistanden er lastet) */
+export const dataAar = () => B?.meta.aar ?? null;
 export function sok(t: string, norm: (s: string) => string): { navn: string; hva: string; kr: number; hash: string; land?: string }[] {
   if (!B) return [];
   const b = B;
