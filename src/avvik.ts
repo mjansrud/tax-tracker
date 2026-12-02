@@ -950,14 +950,17 @@ function lagEtater(typer: Type[]) {
       const k = r.lenke.replace(/^#/, '');
       if (!k) return;
       let e = per.get(k);
-      if (!e) {
-        let s = slugAv(r.navn.replace(/\s*\(.*\)$/, '')) || k, n = 2;
-        while (slug.has(s)) s = `${slugAv(r.navn.replace(/\s*\(.*\)$/, ''))}-${n++}`;
-        e = { slug: s, lenke: r.lenke, navn: r.navn, treff: [] };
-        per.set(k, e); slug.set(s, e);
-      }
+      if (!e) { e = { slug: '', lenke: r.lenke, navn: r.navn, treff: [] }; per.set(k, e); }
+      // Revisjonsradene kan være et signal («Bare 6 av 38 …»), så navnet hentes helst fra en liste der raden er virksomheten
+      if (t.id !== 'revisjon' && e.treff.every((x) => x.t.id === 'revisjon')) e.navn = r.navn;
       e.treff.push({ t, r, plass: i + 1 });
     });
+  }
+  for (const [k, e] of per) {
+    const base = slugAv(e.navn.replace(/\s*\(.*\)$/, '')) || k;
+    let s = base, n = 2;
+    while (slug.has(s)) s = `${base}-${n++}`;
+    e.slug = s; slug.set(s, e);
   }
   return { per, slug };
 }
@@ -1151,8 +1154,8 @@ function setupKontekst(typer: Type[], etater: Map<string, Etat>) {
     el.innerHTML = `<p class="avkh">Står på avvikslisten</p>
       ${samme.length > 1 ? `<p><b>${esc(t.tittel)} (${samme.length}):</b></p>
       <ul class="avkl">${samme.map((x) => `<li>${esc(x.r.navn)}: <span class="avkt">${esc(x.r.tall)}${x.r.under ? ` ${esc(x.r.under)}` : ''}</span></li>`).join('')}</ul>`
-      : `<p><b>${esc(t.chip)}, nr. ${plass} av ${t.rader.length}:</b> ${esc(r.tekst)} <span class="avkt">${esc(r.tall)}${r.under ? ` ${esc(r.under)}` : ''}</span></p>`}
-      ${andre.length ? `<p>Også på listen: ${andre.map((x) => `<a href="${typeLenke(x.t)}">${esc(x.t.chip.toLowerCase())}</a> (nr. ${x.plass})`).join(', ')}.</p>` : ''}
+      : `<p><b>${esc(t.chip)}, nr. ${plass} av ${t.rader.length}:</b> ${r.tekst.startsWith(r.navn) ? '' : `${esc(r.navn)}. `}${esc(r.tekst)} <span class="avkt">${esc(r.tall)}${r.under ? ` ${esc(r.under)}` : ''}</span></p>`}
+      ${andre.length ? `<p>Også på listen: ${[...new Set(andre.map((x) => x.t))].map((ty) => { const p = andre.filter((x) => x.t === ty).map((x) => x.plass).sort((a, b) => a - b); return `<a href="${typeLenke(ty)}">${esc(ty.chip.toLowerCase())}</a> (nr. ${p.length > 1 ? `${p.slice(0, -1).join(', ')} og ${p.at(-1)}` : p[0]})`; }).join(', ')}.</p>` : ''}
       <p class="avkn"><a href="${typeLenke(t)}">Tilbake til listen</a>${etater.get(rute()) ? ` · <a href="${etatLenke(etater.get(rute())!)}">Alle avvik samlet</a>` : ''} · ${kildeLenke(r.kilde)} · Et avvik er et spørsmål verdt å stille, ikke en konklusjon.</p>`;
     // En kommune på skole- eller sykehjemslisten: lenke også til alle tjenesteområdene for kommunen mot like kommuner
     const km = /^n-kommune-(\d{4})$/.exec(rute());
