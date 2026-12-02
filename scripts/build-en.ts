@@ -1,7 +1,7 @@
 // English summary for foreign press and readers: one static page (/en) with the key figures, a glossary of the
 // Norwegian labels in the flow and the sources. Built from graph.json, so the numbers match the Norwegian site.
 // The rest of the site is in Norwegian; browser translation works on it.
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 
 const DIST = join(import.meta.dirname, '..', 'dist');
@@ -45,6 +45,34 @@ const ORD: [string, string][] = [
   ['Signal (orange dot)', 'Something an auditor or public document has flagged as worth a closer look. It is a question, not a verdict'],
   ['Hva betyr dette for deg?', 'What does this mean for you: enter your salary or tax to see your share of each item in bold'], ['mrd / mill', 'billion / million (NOK)'],
 ];
+// Next year's budget: the government's proposal and the parties' alternatives in the Finance Committee's recommendation
+// (data/seed/rammevedtak.json, the same data as the Norwegian page). Net figures: spending minus income per framework area.
+const RV_FIL = join(import.meta.dirname, '..', 'data', 'seed', 'rammevedtak.json');
+const RV = existsSync(RV_FIL) ? JSON.parse(readFileSync(RV_FIL, 'utf8')) : null;
+const PARTI: Record<string, string> = { 'A, SV (subsidiært), Sp og R': 'Labour, Centre Party and Red (Socialist Left as fallback)', FrP: 'Progress Party', H: 'Conservative Party', SV: 'Socialist Left Party', MDG: 'Green Party', KrF: 'Christian Democratic Party', V: 'Liberal Party' };
+const OMR: Record<number, string> = { 1: 'Public administration', 2: 'Family, consumer affairs, church and religious communities', 3: 'Culture and equality', 4: 'Foreign affairs', 5: 'Justice', 6: 'Immigration, regional development and housing', 7: 'Labour and social affairs', 8: 'Defence', 9: 'Trade and industry', 10: 'Fisheries', 11: 'Agriculture', 12: 'Oil and energy', 13: 'Environment', 14: 'Scrutiny and constitution', 15: 'Health', 16: 'Education and research', 17: 'Transport', 18: 'Block grants to local government', 19: 'Unforeseen expenditure and income', 20: 'Storting, financial administration etc.', 21: 'Taxes and duties', 22: 'Dividends etc.' };
+const datoEn = (d: string) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const sgn = (x: number) => (x > 0 ? '+' : x < 0 ? '−' : '') + bn(Math.abs(x));
+let neste = '';
+if (RV && RV.aar === AAR + 1 && RV.sum && RV.omrader?.length === 22) {
+  for (const p of RV.partier) if (!PARTI[p]) throw new Error(`Missing English name for party ${p}`);
+  for (const o of RV.omrader) if (!OMR[o.nr]) throw new Error(`Missing English name for area ${o.nr}`);
+  const b = RV.behandling, idag = new Date().toISOString().slice(0, 10);
+  const status = b?.plenum ? (b.plenum > idag ? ` The Storting is scheduled to vote on the framework on ${datoEn(b.plenum)}.` : ` The Storting voted on the framework on ${datoEn(b.plenum)}.`) : '';
+  const storst = (p: string, tegn: 1 | -1) => { const o = [...RV.omrader].map((o: any) => ({ o, d: o.partier[p] - o.regjeringen })).filter((x) => x.d * tegn > 0).sort((a, c) => (c.d - a.d) * tegn)[0]; if (!o) return '–';
+    // Income areas: a higher net figure means less income, so say it in words
+    if (o.o.nr === 21) return `${o.d > 0 ? 'Lower' : 'Higher'} taxes and duties, ${bn(Math.abs(o.d))}`;
+    if (o.o.nr === 22) return `${o.d > 0 ? 'Lower' : 'Higher'} dividends, ${bn(Math.abs(o.d))}`;
+    return `${esc(OMR[o.o.nr])} ${sgn(o.d)}`; };
+  neste = `<h2>The ${RV.aar} budget: the government's proposal and the alternatives</h2>
+<p>The Finance Committee${b?.avgitt ? ` delivered its recommendation on ${datoEn(b.avgitt)}` : ' has delivered its recommendation'}.${status} First the Storting fixes a net amount for each of 22 framework areas, then the standing committees divide the money within each area. The rest of this summary is the adopted budget for ${AAR}.</p>
+<div class="sc"><table><thead><tr><th>Proposal</th><th class="num">Net, before oil fund</th><th class="num">vs government</th><th>Largest change that adds to net spending</th><th>Largest change that reduces it</th></tr></thead><tbody>
+<tr><td>Government</td><td class="num">${sgn(RV.sum.regjeringen)}</td><td></td><td></td><td></td></tr>
+${RV.partier.map((p: string) => `<tr><td>${esc(PARTI[p])}<div class="no">${esc(p)}</div></td><td class="num">${sgn(RV.sum.partier[p])}</td><td class="num">${sgn(RV.sum.partier[p] - RV.sum.regjeringen)}</td><td>${storst(p, 1)}</td><td>${storst(p, -1)}</td></tr>`).join('')}
+</tbody></table></div>
+<p class="small">Net figures: spending minus income, before lending and transfers to and from the oil fund. A positive difference means the party proposes more net spending (or less income) than the government; a negative difference means less. Source: <a href="${esc(RV.kilde.url)}" rel="noopener">${esc(RV.kilde.tittel)}</a>, retrieved ${esc(RV.kilde.hentet)}. Full table by area on the <a href="${BASE}#/data" hreflang="nb">Norwegian page</a>.</p>
+`;
+}
 const body = `<!doctype html><html lang="en"><head><meta charset="utf-8"><base href="${BASE}"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Where do Norway's taxes go? – Skatteflyt</title>
 <meta name="description" content="Norway's central government budget for ${AAR}, from income to agencies and projects, with sources for every number.">
@@ -56,6 +84,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-ap
 main{max-width:760px;margin:0 auto;padding:24px 16px 48px}a{color:var(--a)}h1{font-size:28px;line-height:1.2;margin:8px 0 12px}h2{font-size:20px;margin:32px 0 8px}
 .lead{font-size:18px}.no{font-size:13px;color:var(--mut)}table{width:100%;border-collapse:collapse;font-size:15px}td,th{padding:7px 4px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
 .num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}.small{font-size:14px;color:var(--mut)}dt{font-weight:600;margin-top:10px}dd{margin:2px 0 0}
+.sc{overflow-x:auto}.sc td:nth-child(n+4){min-width:150px}
 .btn{display:inline-block;margin:6px 0;padding:10px 14px;border:1px solid var(--line);border-radius:8px;text-decoration:none;font-weight:600}
 </style></head><body><main>
 <p class="small"><a href="${BASE}" hreflang="nb">Skatteflyt</a> · English summary · <a href="${BASE}" hreflang="nb">Norsk</a></p>
@@ -69,7 +98,7 @@ main{max-width:760px;margin:0 auto;padding:24px 16px 48px}a{color:var(--a)}h1{fo
 <li>The largest item is the National Insurance Scheme, NOK ${bn(ut[0].belop)}: ${Math.round((ut[0].belop / forbruk) * 100)} % of spending.</li>
 <li>NOK ${bn(inn.find((f) => f.fra === 'inn-spu')!.belop)} is withdrawn from the oil fund to cover the non-oil deficit.</li>
 </ul>
-<h2>Where the money comes from</h2>
+${neste}<h2>Where the money comes from</h2>
 <table><thead><tr><th>Income</th><th class="num">NOK</th><th></th></tr></thead><tbody>${inn.map((f) => rad(f.fra, f.belop)).join('')}</tbody></table>
 <h2>Where the money goes</h2>
 <table><thead><tr><th>Area</th><th class="num">NOK</th><th class="num">Share of spending</th></tr></thead><tbody>${ut.map((f) => rad(f.til, f.belop, G.noder[f.til].ikkeForbruk ? 'saving / lending' : Math.round((f.belop / forbruk) * 1000) / 10 + ' %')).join('')}</tbody></table>
