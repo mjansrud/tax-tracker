@@ -1,19 +1,20 @@
 // Sidene på nettstedet. Alt ligger i én index.html, men hver <section data-page="…"> hører til én side,
-// og bare siden i adressen vises. Sideadresser er #/<side>. Eldre lenker (#n-…, #lederlonn, #innsikt/…)
+// og bare siden i adressen vises. Sideadresser er #/<side>, og pengestrømmen er #/. Eldre lenker (#n-…, #lederlonn, #innsikt/…)
 // sendes til siden der målet ligger, slik at delte lenker fortsatt virker.
 
 export const SIDER: Record<string, string> = {
-  forside: 'Hvor går skatten?',
-  budsjett: 'Budsjettet',
-  prosjekter: 'Store prosjekter',
-  innkjop: 'Innkjøp og konsulenter',
-  stotte: 'Støtte til selskaper',
+  budsjett: 'Hvor går skatten?',
+  effektivitet: 'Effektivitet og avvik',
+  data: 'Tabeller, data og metode',
   bistand: 'Bistand',
-  kommune: 'Din kommune',
-  lederlonn: 'Lederlønn',
-  funn: 'Funn og signaler',
-  metode: 'Data og metode',
 };
+/** Sider fra før forenklingen, slik at lenker som er delt fortsatt virker. */
+const GAMLE: Record<string, string> = {
+  forside: 'budsjett', prosjekter: 'effektivitet', innkjop: 'effektivitet', funn: 'effektivitet',
+  stotte: 'data', kommune: 'data', lederlonn: 'data', metode: 'data',
+};
+/** Gamle sider som nå er en del av en større side: rull til seksjonen. */
+const SEKSJON: Record<string, string> = { prosjekter: 'prosjekter', innkjop: 'innkjop', funn: 'funn', stotte: 'stotte', kommune: 'kommune', lederlonn: 'lederlonn', metode: 'metode' };
 
 let side = '';
 let nodeTittel = '';
@@ -21,11 +22,10 @@ const lyttere: ((side: string) => void)[] = [];
 
 /** Hvilken side en adresse (uten #) hører til. null betyr at målet ikke finnes, og at vi blir der vi er. */
 export function sideFor(h: string): string | null {
-  if (h === '' || h === '/') return 'forside';
-  if (h.startsWith('/')) { const p = h.slice(1).split(/[/?]/)[0]; return p in SIDER ? p : 'forside'; }
+  if (h === '' || h === '/') return 'budsjett';
+  if (h.startsWith('/')) { const p = h.slice(1).split(/[/?]/)[0]; return p in SIDER ? p : GAMLE[p] ?? 'budsjett'; }
   if (/^[npo]-/.test(h)) return 'budsjett';
-  if (h.startsWith('innsikt/')) return 'funn';
-  if (h.startsWith('s-')) return 'forside';
+  if (h.startsWith('innsikt/') || h.startsWith('s-')) return 'effektivitet';
   if (h === 'b' || h.startsWith('b/')) return 'bistand';
   const el = document.getElementById(h);
   return el?.closest<HTMLElement>('[data-page]')?.dataset.page?.split(' ')[0] ?? null;
@@ -39,7 +39,7 @@ export const settNodeTittel = (t: string) => { nodeTittel = t; if (side === 'bud
 
 function vis() {
   const h = decodeURIComponent(location.hash.slice(1));
-  const ny = sideFor(h) ?? (side || 'forside');
+  const ny = sideFor(h) ?? (side || 'budsjett');
   const endret = ny !== side;
   side = ny;
   document.body.dataset.side = ny;
@@ -50,10 +50,11 @@ function vis() {
     if (on) a.setAttribute('aria-current', 'page');
     if (on && endret) a.scrollIntoView({ block: 'nearest', inline: 'nearest' });
   });
-  document.title = ny === 'budsjett' && nodeTittel ? nodeTittel : ny === 'forside' ? 'Skatteflyt – hvor går skatten?' : `${SIDER[ny]} – Skatteflyt`;
+  document.title = ny === 'budsjett' ? nodeTittel || 'Skatteflyt – hvor går skatten?' : `${SIDER[ny]} – Skatteflyt`;
   if (endret) lyttere.forEach((f) => f(ny));
   // Rull: til målet når adressen peker på noe på siden, ellers til toppen ved sidebytte
-  const el = h && !h.startsWith('/') && !/^[npo]-/.test(h) && !h.startsWith('innsikt/') ? document.getElementById(h) : null;
+  const gammel = h.startsWith('/') ? SEKSJON[h.slice(1)] : undefined;
+  const el = gammel ? document.getElementById(gammel) : h && !h.startsWith('/') && !/^[npo]-/.test(h) && !h.startsWith('innsikt/') ? document.getElementById(h) : null;
   if (el) { if (el.hidden && el.tagName === 'SECTION') el.hidden = false; requestAnimationFrame(() => el.scrollIntoView({ block: 'start' })); }
   else if (endret) scrollTo(0, 0);
 }

@@ -890,7 +890,7 @@ function kommuneHtml(kode: string, panel = false) {
     <p>Netto driftsutgifter per innbygger i ${K.aar}: <b>${nok(sumK)}</b>. Snittet for hele landet er ${nok(sumL)}, og den typiske kommunen bruker ${nok(sumM)}.</p>
     <div class="scroll"><table class="ktab"><thead><tr><th>Tjeneste, kr per innbygger</th><th class="num">${esc(k.navn)}</th><th class="num">Snitt i landet</th><th class="num">Typisk kommune</th><th class="kbar"></th></tr></thead><tbody>${rows}</tbody></table></div>
     <p class="kleg"><span><i></i>Kommunen</span><span><i class="hi"></i>Minst 50 % over typisk kommune</span><span><i class="m"></i>Typisk kommune (median). Stolpen er full ved dobbelt så mye.</span></p>
-    <p class="sub"><b>Kan ha en god grunn:</b> Små kommuner har høyere faste kostnader per innbygger, og spredt bosetting, mange eldre eller mange barn gir høyere utgifter på enkelte tjenester. Kommunene får derfor ulikt rammetilskudd per innbygger. Høye tall er et spørsmål å stille, ikke bevis på sløsing.</p>`;
+    <p class="sub"><b>Kan ha en god grunn:</b> Små kommuner har høyere faste kostnader per innbygger, og spredt bosetting, mange eldre eller mange barn gir høyere utgifter på enkelte tjenester. Kommunene får derfor ulikt rammetilskudd per innbygger. Høye tall er et spørsmål å stille, ikke bevis på ineffektiv drift.</p>`;
 }
 
 function kommunePanel(n: RNode) {
@@ -1089,7 +1089,7 @@ document.addEventListener('toggle', (e) => { const d = e.target as HTMLElement; 
 // ---------- Visste du at ----------
 function setupStories() {
   const ORDER = ['per-innbygger', 'nav-forbehold', 'kostnadsvekst', 'ubrukt', 'konsulenter', 'bedriftsstotte', 'ett-tilbud', 'helseplattformen', 'lederlonn'];
-  const st = buildStories({ G, byId, value, label }).sort((a, b) => (ORDER.indexOf(a.id) + 99) % 99 - (ORDER.indexOf(b.id) + 99) % 99);
+  const st = buildStories({ G, byId, value, label }).filter((s) => s.id !== 'per-innbygger').sort((a, b) => (ORDER.indexOf(a.id) + 99) % 99 - (ORDER.indexOf(b.id) + 99) % 99);
   // Seks kort først, så siden ikke blir en vegg for den som har to minutter. Et delt kort vises alltid.
   const want = location.hash.slice(1);
   const many = st.length > 6 && !st.slice(6).some((s) => 's-' + s.id === want);
