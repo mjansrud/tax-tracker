@@ -763,6 +763,31 @@
    }
   },
   {
+   "orgnr": "913669479",
+   "navn": "Brunstad Ungdomsklubb",
+   "aar": 2023,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/913669479/2023",
+   "side": 2,
+   "felt": {
+    "medlemsinntekter": 315326,
+    "offentligeTilskudd": 4089043,
+    "andreTilskudd": 7000000,
+    "sumTilskudd": 11089043,
+    "innsamlet": 23606681,
+    "formaalsinntekter": 41703,
+    "opptjent": 41703,
+    "finansinntekter": 19503,
+    "sumAnskaffet": 35074501,
+    "kostFormaalAktiviteter": 6850824,
+    "kostFormaal": 35908027,
+    "administrasjon": 2942867,
+    "sumForbrukt": 38850894,
+    "aarsresultat": -3776393,
+    "formaal": 35908027,
+    "annet": 0
+   }
+  },
+  {
    "orgnr": "971432454",
    "navn": "Kfuk-Kfum Global",
    "aar": 2025,
@@ -874,6 +899,32 @@
    }
   },
   {
+   "orgnr": "870430922",
+   "navn": "Foreningen for Hjertesyke Barn",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/870430922/2025",
+   "side": 2,
+   "felt": {
+    "medlemsinntekter": 340875,
+    "andreTilskudd": 3113698,
+    "sumTilskudd": 5086883,
+    "innsamlet": 13145652,
+    "formaalsinntekter": 394470,
+    "inntektsaktiviteter": 730111,
+    "opptjent": 1124581,
+    "finansinntekter": 464074,
+    "sumAnskaffet": 20252345,
+    "kostAnskaffelse": 3145249,
+    "kostFormaalAktiviteter": 13360418,
+    "kostFormaal": 15360602,
+    "administrasjon": 1105042,
+    "sumForbrukt": 19610893,
+    "aarsresultat": 641452,
+    "formaal": 15360602,
+    "annet": 0
+   }
+  },
+  {
    "orgnr": "960570391",
    "navn": "Cerebral Parese-Foreningen",
    "aar": 2025,
@@ -929,6 +980,24 @@
    }
   },
   {
+   "orgnr": "971321059",
+   "navn": "Stokke Idrettslag",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971321059/2025",
+   "side": 2,
+   "felt": {
+    "medlemsinntekter": 1030375,
+    "sumAnskaffet": 12320695,
+    "kostAnskaffelse": 2612288,
+    "kostFormaal": 6830754,
+    "administrasjon": 2381565,
+    "sumForbrukt": 11824607,
+    "aarsresultat": 496088,
+    "formaal": 6830754,
+    "annet": 0
+   }
+  },
+  {
    "orgnr": "981666437",
    "navn": "Leve-Landsforeningen for Etterlatte Ved Selvmord",
    "aar": 2018,
@@ -964,9 +1033,65 @@
     "formaal": 4237000,
     "annet": 0
    }
+  },
+  {
+   "orgnr": "983901867",
+   "navn": "Den Etiopisk-Ortodokse Tewahedo Kirke i Norge",
+   "aar": 2020,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/983901867/2020",
+   "side": 2,
+   "felt": {
+    "medlemsinntekter": 602995,
+    "innsamlet": 2083415,
+    "sumAnskaffet": 4173361,
+    "kostAnskaffelse": 1115778,
+    "kostFormaal": 505314,
+    "administrasjon": 336734,
+    "sumForbrukt": 1957826,
+    "aarsresultat": 2215535,
+    "formaal": 505314,
+    "annet": 0
+   }
+  },
+  {
+   "orgnr": "971526343",
+   "navn": "Oslo Kunstforening",
+   "aar": 2013,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971526343/2013",
+   "side": 2,
+   "felt": {
+    "medlemsinntekter": 50250,
+    "innsamlet": 327745,
+    "kostFormaal": 13827,
+    "administrasjon": 1866388,
+    "sumForbrukt": 1880215,
+    "formaal": 13827,
+    "annet": 0
+   }
+  },
+  {
+   "orgnr": "818272642",
+   "navn": "Senter-Ivi",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/818272642/2025",
+   "side": 2,
+   "felt": {
+    "sumAnskaffet": 1680000,
+    "kostFormaal": 1460750,
+    "administrasjon": 137532,
+    "sumForbrukt": 1598282,
+    "aarsresultat": 81718,
+    "formaal": 1460750,
+    "annet": 0
+   }
   }
  ],
  "ikke_funnet": [
+  {
+   "orgnr": "824430152",
+   "navn": "Ffhr Foreningen for Helhetlig Ruspolitikk",
+   "grunn": "ingen årsregnskap å hente"
+  },
   {
    "orgnr": "867668292",
    "navn": "Direktoratet for Strålevern og Atomsikkerhet",
@@ -988,6 +1113,16 @@
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "874652202",
+   "navn": "Nav Innlandet",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "874761222",
+   "navn": "Statens Arbeidsmiljøinstitutt",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "874789542",
    "navn": "Universitetet i Bergen",
    "grunn": "ingen årsregnskap å hente"
@@ -1003,6 +1138,11 @@
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "879479452",
+   "navn": "Østre Toten Skilag",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "880349392",
    "navn": "Østnorsk Jazzsenter",
    "grunn": "ingen årsregnskap å hente"
@@ -1013,13 +1153,48 @@
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "881391872",
+   "navn": "Ryggmargsbrokk- og Hydrocephalusforeningen (Rh-Foreningen)",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "881525992",
    "navn": "Sanatan Mandir Sabha",
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "883501632",
+   "navn": "Hønefoss Sportsklubb",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "883855612",
+   "navn": "Buvik Idrettslag",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "885286372",
+   "navn": "Trondheim Mevlana Kultur Forening",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "889640782",
    "navn": "Arbeids- og Velferdsetaten",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "892323682",
+   "navn": "Vårres Regionalt Brukerstyrt Senter Midt Norge",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "892996792",
+   "navn": "Skjærgårds Live",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "897334232",
+   "navn": "Valdres Historiske Motorbaadselskab",
    "grunn": "ingen årsregnskap å hente"
   },
   {
@@ -1033,6 +1208,16 @@
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "912159167",
+   "navn": "Spire",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "912467996",
+   "navn": "Foreningen Litteraturhuset i Trondheim",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "913017544",
    "navn": "Organisasjonen for Barnevernsforeldre",
    "grunn": "ingen årsregnskap å hente"
@@ -1040,6 +1225,11 @@
   {
    "orgnr": "914337658",
    "navn": "Store Norske Leksikon",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "915354297",
+   "navn": "Masahat for Arab Culture In Exile",
    "grunn": "ingen årsregnskap å hente"
   },
   {
@@ -1053,8 +1243,18 @@
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "915807275",
+   "navn": "Sola Skateklubb",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "916481810",
    "navn": "Dramas",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "916634021",
+   "navn": "Scenekunst Sør",
    "grunn": "ingen årsregnskap å hente"
   },
   {
@@ -1070,8 +1270,18 @@
    "grunn": "fant ikke aktivitetsregnskap (trolig ikke ideell oppstilling)"
   },
   {
+   "orgnr": "917512116",
+   "navn": "Salam Islamsk Senter",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "917641404",
    "navn": "Høgskulen På Vestlandet",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "917854033",
+   "navn": "Trøndelag Høyre",
    "grunn": "ingen årsregnskap å hente"
   },
   {
@@ -1085,13 +1295,90 @@
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "919907959",
+   "navn": "Landsforeningen 1001 Dager - Mental Helse Under Graviditet og Etter Fødsel",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "919984465",
+   "navn": "Landsorganisasjonen for Tverrkirkelige Ungdomsarbeid",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "920159214",
+   "navn": "Salam",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "920352421",
+   "navn": "Musikkontoret Møst",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "920940099",
    "navn": "Pasientorganisasjonen for Kjønnsinkongruens",
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "921310943",
+   "navn": "Beatus Cras",
+   "aar": 2018,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/921310943/2018",
+   "grunn": "fant ikke aktivitetsregnskap (trolig ikke ideell oppstilling)"
+  },
+  {
    "orgnr": "921627009",
    "navn": "Statsforvalterens Fellestjenester",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "921903642",
+   "navn": "Scheen Jazzorkester",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "922064628",
+   "navn": "Bøler Forening",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "922717575",
+   "navn": "Haugaland Fartøyvernsenter",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "923080635",
+   "navn": "Vårscenefest",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "924329491",
+   "navn": "Skeivt Kristent Nettverk",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "924870427",
+   "navn": "Foreningen Longva Kunstnerresidens",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "925971294",
+   "navn": "Preventio",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "926773399",
+   "navn": "Fontenehuset i Sunnhordland",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "927226529",
+   "navn": "Fellowman Norge",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "927576635",
+   "navn": "D/S Wiel-Geddes Venner",
    "grunn": "ingen årsregnskap å hente"
   },
   {
@@ -1100,8 +1387,33 @@
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "930141941",
+   "navn": "Geilo Rulleklubb",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "931112198",
+   "navn": "Foreningen Ingun Bjørnsgaard Prosjekt",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "931160516",
    "navn": "Støttegruppa 25. Juni",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "931564838",
+   "navn": "Angstforeningen",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "931606379",
+   "navn": "Maijazz",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "932272946",
+   "navn": "Landsforeningen for Skeive Funkiser",
    "grunn": "ingen årsregnskap å hente"
   },
   {
@@ -1110,8 +1422,18 @@
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "932909855",
+   "navn": "Moshtaghi Productions",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "935602300",
    "navn": "Byåsen Idrettslag",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "937046189",
+   "navn": "Ingrid Berger Myhre / Foot Forward",
    "grunn": "ingen årsregnskap å hente"
   },
   {
@@ -1153,6 +1475,11 @@
   {
    "orgnr": "942255667",
    "navn": "Ung i Kor",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "944438599",
+   "navn": "Dnt-Edru Livsstil",
    "grunn": "ingen årsregnskap å hente"
   },
   {
@@ -1211,6 +1538,11 @@
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "968996053",
+   "navn": "Madlaspeiderne",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "969159570",
    "navn": "Norges Miljø- og Biovitenskapelige Universitet (Nmbu)",
    "grunn": "ingen årsregnskap å hente"
@@ -1221,8 +1553,33 @@
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "970010165",
+   "navn": "Idrettslaget Polarstjernen",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "970014179",
+   "navn": "Norsk Narkotikaforebyggende Forening",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "970088644",
+   "navn": "Trondheim Kommune Kultur og Idrett",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "970132457",
+   "navn": "Landsforeningen for Nyrepasienter og Transplanterte",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "970141669",
    "navn": "Norges Forskningsråd",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "970168400",
+   "navn": "Norsk Radio Relæ Liga",
    "grunn": "ingen årsregnskap å hente"
   },
   {
@@ -1292,6 +1649,11 @@
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "970963340",
+   "navn": "Forsvarets Forskningsinstitutt",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "971022264",
    "navn": "Norsk Polarinstitutt",
    "grunn": "ingen årsregnskap å hente"
@@ -1312,8 +1674,28 @@
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "971058552",
+   "navn": "Innlandet Arbeiderparti",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "971087544",
+   "navn": "Vestland Arbeiderparti",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "971101210",
+   "navn": "Trøndelag Arbeiderparti",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "971183721",
    "navn": "Oslo Arbeiderparti",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "971203420",
+   "navn": "Fiskeridirektoratet",
    "grunn": "ingen årsregnskap å hente"
   },
   {
@@ -1354,6 +1736,22 @@
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "971274840",
+   "navn": "Norsk Lymfødem og Lipødemforbund",
+   "aar": 2021,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971274840/2021",
+   "side": 2,
+   "grunn": "delsummene stemmer ikke med sum forbrukte midler",
+   "lest": {
+    "medlemsinntekter": 701369,
+    "innsamlet": 58227,
+    "sumAnskaffet": 3197943,
+    "kostFormaal": 2524907,
+    "sumForbrukt": 2524907,
+    "aarsresultat": 673036
+   }
+  },
+  {
    "orgnr": "971275898",
    "navn": "Maritastiftelsen",
    "aar": 2025,
@@ -1385,6 +1783,11 @@
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "971276061",
+   "navn": "Norsk Amatørteaterforbund",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "971276533",
    "navn": "Miljøagentene",
    "grunn": "ingen årsregnskap å hente"
@@ -1395,13 +1798,53 @@
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "971278145",
+   "navn": "Landsforeningen Norske Malere",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "971278153",
    "navn": "Norske Kunsthåndverkere",
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "971278862",
+   "navn": "Norske Tekstilkunstnere",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "971279656",
+   "navn": "Mira Ressurssenter for Innvandrer og Flyktningkvinner",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "971280255",
    "navn": "Norske Kunstforeninger",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "971280352",
+   "navn": "Arthaus Stiftelsen for Filmkunst",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971280352/2025",
+   "side": 2,
+   "grunn": "delsummene stemmer ikke med sum forbrukte midler",
+   "lest": {
+    "offentligeTilskudd": 2854272,
+    "sumTilskudd": 2854272,
+    "inntektsaktiviteter": 6477308,
+    "opptjent": 6477308,
+    "finansinntekter": 336715,
+    "sumAnskaffet": 9668295,
+    "kostFormaalAktiviteter": 11086520,
+    "kostFormaal": 11086520,
+    "sumForbrukt": 11098279,
+    "aarsresultat": -1429984
+   }
+  },
+  {
+   "orgnr": "971284331",
+   "navn": "Psoriasis- og Eksemforbundet",
    "grunn": "ingen årsregnskap å hente"
   },
   {
@@ -1440,13 +1883,28 @@
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "971357274",
+   "navn": "Vossa Jazz",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "971376678",
    "navn": "Det Muslimske Samfunnet i Trondheim The Muslim Society In Trondheim",
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "971404345",
+   "navn": "Norske Kveners Forbund - Ruijan Kvääniliitto",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "971435216",
    "navn": "Ny Musikk",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "971435828",
+   "navn": "Norske Grafikere",
    "grunn": "ingen årsregnskap å hente"
   },
   {
@@ -1508,6 +1966,16 @@
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "971523476",
+   "navn": "Vestland Fremskrittsparti",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "971525673",
+   "navn": "Oslo Sosialistisk Venstreparti",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "971525886",
    "navn": "Institutt for Psykoterapi",
    "grunn": "ingen årsregnskap å hente"
@@ -1528,6 +1996,33 @@
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "971534494",
+   "navn": "Vestland Høgre",
+   "aar": 2023,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/971534494/2023",
+   "side": 2,
+   "grunn": "delsummene stemmer ikke med sum forbrukte midler",
+   "lest": {
+    "offentligeTilskudd": 3796893,
+    "sumTilskudd": 3796893,
+    "innsamlet": 150000,
+    "inntektsaktiviteter": 255208,
+    "opptjent": 255208,
+    "sumAnskaffet": 4851607,
+    "kostAnskaffelse": 1490044,
+    "kostFormaalAktiviteter": 30000,
+    "kostFormaal": 30000,
+    "administrasjon": 4211654,
+    "sumForbrukt": 6236496,
+    "aarsresultat": -1384889
+   }
+  },
+  {
+   "orgnr": "971539356",
+   "navn": "Oslo Venstre",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "971555483",
    "navn": "Høgskolen i Molde",
    "grunn": "ingen årsregnskap å hente"
@@ -1535,6 +2030,11 @@
   {
    "orgnr": "971564679",
    "navn": "Universitetet i Stavanger",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "971565705",
+   "navn": "Fellesrådet for Kunstfagene i Skolen",
    "grunn": "ingen årsregnskap å hente"
   },
   {
@@ -1548,6 +2048,49 @@
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "974239930",
+   "navn": "Hovdebygda Idrettslag",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "974241420",
+   "navn": "Frilynt Norge",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "974241978",
+   "navn": "Båtbyggarmuseet Fartøysamlingane i Vestnes",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "974262428",
+   "navn": "Fremskrittspartiets Ungdom (Fpu)",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "974444216",
+   "navn": "Center Rahma",
+   "aar": 2024,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/974444216/2024",
+   "side": 2,
+   "grunn": "delsummene stemmer ikke med sum forbrukte midler",
+   "lest": {
+    "medlemsinntekter": 176000,
+    "offentligeTilskudd": 2780943,
+    "sumTilskudd": 2780943,
+    "innsamlet": 608002,
+    "formaalsinntekter": 0,
+    "inntektsaktiviteter": 196664,
+    "opptjent": 196664,
+    "finansinntekter": 7657,
+    "sumAnskaffet": 3769266,
+    "kostFormaalAktiviteter": 2582766,
+    "kostFormaal": 2582766,
+    "sumForbrukt": 2582766,
+    "aarsresultat": 1186500
+   }
+  },
+  {
    "orgnr": "974761106",
    "navn": "Norges Musikkhøgskole",
    "grunn": "ingen årsregnskap å hente"
@@ -1555,6 +2098,11 @@
   {
    "orgnr": "974767880",
    "navn": "Norges Teknisk-Naturvitenskapelige Universitet Ntnu",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "974773880",
+   "navn": "Bergen Kommune Byrådsavdeling for Eldre, Helse og Omsorg",
    "grunn": "ingen årsregnskap å hente"
   },
   {
@@ -1568,6 +2116,11 @@
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "974795140",
+   "navn": "Troms Fylkeskommune Tannhelse",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "974809672",
    "navn": "Høgskulen i Volda",
    "grunn": "ingen årsregnskap å hente"
@@ -1578,8 +2131,23 @@
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "975504263",
+   "navn": "Oslo Unge Høyre",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "975512460",
+   "navn": "Sparbu Idrettslag",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "975516989",
    "navn": "Idrettslaget Ravn",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "975533743",
+   "navn": "Drammens Ballklubb",
    "grunn": "ingen årsregnskap å hente"
   },
   {
@@ -1603,8 +2171,23 @@
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "975910067",
+   "navn": "Taternes Landsforening",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "975977420",
+   "navn": "Norges Kulturvernforbund",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "976029100",
    "navn": "Nasjonalbiblioteket",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "976244834",
+   "navn": "Vestland Fylkeskommune Næring, Plan og Innovasjon",
    "grunn": "ingen årsregnskap å hente"
   },
   {
@@ -1618,11 +2201,31 @@
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "977052742",
+   "navn": "Nordic Voices",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "977072204",
+   "navn": "Ryggforeningen i Norge",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "977122775",
    "navn": "Baroniet Rosendal / Den Weis-Rosenkroneske Stiftelse",
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/977122775/2025",
    "grunn": "fant ikke aktivitetsregnskap (trolig ikke ideell oppstilling)"
+  },
+  {
+   "orgnr": "977198852",
+   "navn": "Norges Tekniske Vitenskapsakademi Ntva",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "977237866",
+   "navn": "Norges Museumsforbund",
+   "grunn": "ingen årsregnskap å hente"
   },
   {
    "orgnr": "977275490",
@@ -1657,9 +2260,53 @@
    "grunn": "fant ikke aktivitetsregnskap (trolig ikke ideell oppstilling)"
   },
   {
+   "orgnr": "980043363",
+   "navn": "Samspill International Music Network",
+   "aar": 2016,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/980043363/2016",
+   "grunn": "fant ikke aktivitetsregnskap (trolig ikke ideell oppstilling)"
+  },
+  {
+   "orgnr": "980739163",
+   "navn": "Norsk Karakteranalytisk Institutt",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "980908062",
+   "navn": "Rogaland Arbeiderparti",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "981018176",
+   "navn": "Jæren Golfklubb",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "981054121",
+   "navn": "Stoffskifteforbundet",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "981302567",
+   "navn": "Assitej Norge",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "982001900",
+   "navn": "Gamlebyen Sport og Fritid",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "982044804",
    "navn": "Harry Benjamin Ressurssenter Hbrs",
    "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "982371112",
+   "navn": "Klassisk",
+   "aar": 2024,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/982371112/2024",
+   "grunn": "fant ikke aktivitetsregnskap (trolig ikke ideell oppstilling)"
   },
   {
    "orgnr": "982820898",
@@ -1669,6 +2316,11 @@
    "grunn": "fant ikke aktivitetsregnskap (trolig ikke ideell oppstilling)"
   },
   {
+   "orgnr": "982913160",
+   "navn": "Norges Myalgisk Encefalopati Forening",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "982923875",
    "navn": "Akademisk Studieforbund",
    "grunn": "ingen årsregnskap å hente"
@@ -1676,6 +2328,16 @@
   {
    "orgnr": "983424570",
    "navn": "Salahaddin Senter",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "983504965",
+   "navn": "Attac Norge",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "983544622",
+   "navn": "Helsedirektoratet",
    "grunn": "ingen årsregnskap å hente"
   },
   {
@@ -1689,8 +2351,33 @@
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "983659977",
+   "navn": "Gullvikmoen Idrettslag",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "983687008",
+   "navn": "Tønsberg Roklub",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "983744516",
    "navn": "Folkehelseinstituttet",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "983774318",
+   "navn": "Utleira Idrettslag",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "983958346",
+   "navn": "Vestbyen Idrettslag Fotballavdeling",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "983978606",
+   "navn": "Akershus Unge Høyre",
    "grunn": "ingen årsregnskap å hente"
   },
   {
@@ -1704,6 +2391,18 @@
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "984076959",
+   "navn": "Downs Syndrom Norge",
+   "aar": 2022,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/984076959/2022",
+   "grunn": "fant ikke aktivitetsregnskap (trolig ikke ideell oppstilling)"
+  },
+  {
+   "orgnr": "984188420",
+   "navn": "Nord-Karmøy Rideklubb",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "984221568",
    "navn": "Den Greske Orthodokse Menighet Evangelismos Tis Theotokou",
    "grunn": "ingen årsregnskap å hente"
@@ -1714,8 +2413,32 @@
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "984535775",
+   "navn": "Norsk Psykoanalytisk Forening",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "984584644",
    "navn": "Norsk Forening for Kognitiv Atferdsterapi",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "984656521",
+   "navn": "Frivillige Organisasjoners Redningsfaglige Forum",
+   "aar": 2014,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/984656521/2014",
+   "side": 2,
+   "grunn": "delsummene stemmer ikke med sum forbrukte midler",
+   "lest": {
+    "medlemsinntekter": 0,
+    "kostAnskaffelse": 11206,
+    "administrasjon": 671431,
+    "sumForbrukt": 2230433
+   }
+  },
+  {
+   "orgnr": "984801343",
+   "navn": "Venstres Studieforbund",
    "grunn": "ingen årsregnskap å hente"
   },
   {
@@ -1724,8 +2447,30 @@
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "984979746",
+   "navn": "Sandefjord Golfklubb",
+   "aar": 2011,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/984979746/2011",
+   "grunn": "fant ikke aktivitetsregnskap (trolig ikke ideell oppstilling)"
+  },
+  {
    "orgnr": "985199000",
    "navn": "Il Norodd",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "985399077",
+   "navn": "Mattilsynet",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "985663882",
+   "navn": "Buskerud og Vestfold Muslimske Trossamfunn",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "985695318",
+   "navn": "Muslim Forum Sandnes",
    "grunn": "ingen årsregnskap å hente"
   },
   {
@@ -1734,13 +2479,38 @@
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "985823413",
+   "navn": "Momentum - Foreningen for Amputerte Dysmelister og Ortosebrukere",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "986128433",
    "navn": "Barne-, Ungdoms- og Familiedirektoratet",
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "986595805",
+   "navn": "Spillavhengighet-Norge",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "986965610",
+   "navn": "Helfo",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "987347104",
+   "navn": "Landsforeningen Mot Seksuelle Overgrep",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "987436441",
    "navn": "Det Albanske Kultur og Trossamfunn i Norge",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "987509791",
+   "navn": "Prostatakreftforeningen (Profo)",
    "grunn": "ingen årsregnskap å hente"
   },
   {
@@ -1751,6 +2521,11 @@
   {
    "orgnr": "987702923",
    "navn": "Brystkreftforeningen",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "987751142",
+   "navn": "Det Tyrkiske Trossamfunnet i Drammen og Omegn",
    "grunn": "ingen årsregnskap å hente"
   },
   {
@@ -1769,8 +2544,18 @@
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "988675806",
+   "navn": "Aktivitetsklubben",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "988983837",
    "navn": "Nibio - Norsk Institutt for Bioøkonomi",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "989037560",
+   "navn": "Blodkreftforeningen",
    "grunn": "ingen årsregnskap å hente"
   },
   {
@@ -1779,6 +2564,31 @@
    "aar": 2021,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/989104314/2021",
    "grunn": "fant ikke aktivitetsregnskap (trolig ikke ideell oppstilling)"
+  },
+  {
+   "orgnr": "989974645",
+   "navn": "Jusshjelpa i Nord-Norge",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "989994204",
+   "navn": "Sitron",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "990006199",
+   "navn": "Foreningen Vocalart Bodø",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "990078351",
+   "navn": "Hellige Demetrios Av Thessaloniki",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "990352488",
+   "navn": "Bandorg",
+   "grunn": "ingen årsregnskap å hente"
   },
   {
    "orgnr": "990416656",
@@ -1791,13 +2601,62 @@
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "990768447",
+   "navn": "Senterungdommen",
+   "aar": 2014,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/990768447/2014",
+   "side": 2,
+   "grunn": "delsummene stemmer ikke med sum forbrukte midler",
+   "lest": {
+    "medlemsinntekter": 182332,
+    "sumAnskaffet": 3626516,
+    "administrasjon": 1440074,
+    "sumForbrukt": 3265943
+   }
+  },
+  {
+   "orgnr": "990947287",
+   "navn": "Roterud Il",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "991021698",
+   "navn": "Tønsberg Fallskjermklubb",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "991158820",
+   "navn": "Senterpartiets Studieforbund",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "991264426",
+   "navn": "Lpp Oslo (Landsforeningen for Pårørende Innen Psykisk Helse)",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "991267360",
    "navn": "Mental Helse Ungdom",
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "992730129",
+   "navn": "Iskcon Norge",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "993076147",
+   "navn": "Syvendedags Adventistkirkens Barne- og Ungdomsforening",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "993159794",
    "navn": "Norsk Billedhoggerforening",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "993349291",
+   "navn": "Vennesla Frivilligsentral",
    "grunn": "ingen årsregnskap å hente"
   },
   {
@@ -1811,8 +2670,18 @@
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "993518158",
+   "navn": "Sola Flystasjon Flyklubb",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "993598380",
    "navn": "Ekholt Ballklubb",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "994002163",
+   "navn": "Hjernesvulstforeningen",
    "grunn": "ingen årsregnskap å hente"
   },
   {
@@ -1821,13 +2690,50 @@
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "994155210",
+   "navn": "Kristiansand Ishockeyklubb",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "994303171",
    "navn": "Fontenehus Norge",
    "grunn": "ingen årsregnskap å hente"
   },
   {
+   "orgnr": "994484923",
+   "navn": "Fredrikstad Kommune Kommuneområde Helse",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "994592742",
    "navn": "Albansk Trossamfunn og Kultursenter i Norge",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "994594672",
+   "navn": "Junior- og Barneorganisasjonen Juba",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "995083973",
+   "navn": "Wild X",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "995300265",
+   "navn": "Orkester Nord",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "995721228",
+   "navn": "Dar El Eman Islamic Center",
+   "aar": 2016,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/995721228/2016",
+   "grunn": "fant ikke aktivitetsregnskap (trolig ikke ideell oppstilling)"
+  },
+  {
+   "orgnr": "996054241",
+   "navn": "Oslo Miljøpartiet De Grønne",
    "grunn": "ingen årsregnskap å hente"
   },
   {
@@ -1838,8 +2744,18 @@
    "grunn": "fant ikke aktivitetsregnskap (trolig ikke ideell oppstilling)"
   },
   {
+   "orgnr": "996569934",
+   "navn": "Jøsenfjord Rutelag Al",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
    "orgnr": "996664589",
    "navn": "Bikuben Recovery - Regionalt Brukerstyrt Senter",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "996922766",
+   "navn": "Oslo Kommune Bymiljøetaten",
    "grunn": "ingen årsregnskap å hente"
   },
   {
@@ -1850,6 +2766,16 @@
   {
    "orgnr": "997172299",
    "navn": "Jødisk Museum Trondheim",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "997552970",
+   "navn": "Mennesker i Fokus",
+   "grunn": "ingen årsregnskap å hente"
+  },
+  {
+   "orgnr": "997670418",
+   "navn": "Bekhterev Norge",
    "grunn": "ingen årsregnskap å hente"
   },
   {
@@ -1865,6 +2791,11 @@
    "aar": 2025,
    "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/998336759/2025",
    "grunn": "fant ikke aktivitetsregnskap (trolig ikke ideell oppstilling)"
+  },
+  {
+   "orgnr": "998636779",
+   "navn": "Besteforeldrenes Klimaaksjon",
+   "grunn": "ingen årsregnskap å hente"
   },
   {
    "orgnr": "998993709",
