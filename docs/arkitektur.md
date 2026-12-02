@@ -4,7 +4,7 @@
 Alle skal kunne følge en skattekrone fra statskassen og helt ut til prosjekt, selskap og mottaker, og se nøytrale, kildebelagte signaler om mulig sløsing. Korrekthet går foran dekning: et tall uten kilde vises ikke, og beregnede tall merkes.
 
 ## Én sammenkoblet graf
-Alt ligger i `public/data/graph.json` (kjernen: strømmen, kilder, signaler, prosjekter) og `public/data/detaljer.json` (støtte, innkjøp, jordbruk, KOSTRA, virksomheter), med typer i `src/types.ts`. Appen henter begge samtidig og viser strømmen så snart kjernen er lastet:
+Alt ligger i `public/data/graph.json` (kjernen: strømmen, kilder, signaler, prosjekter) og `public/data/detaljer.json` (støtte, innkjøp, jordbruk, KOSTRA, virksomheter), med typer i `src/types.ts`. Appen henter begge samtidig og viser strømmen så snart kjernen er lastet. Forsiden tegnes enda tidligere fra `public/data/topp.json` (om lag 4 kB): det første bildet av strømmen, regnet ut av `scripts/build-graph.ts` med de samme reglene som `view()` i `src/main.ts`. Når kjernen kommer, tegnes det samme bildet på nytt med de samme id-ene, og klikk som kom i mellomtiden blir utført. På et tregt mobilnett med 6 ganger tregere prosessor (Moto G4-profil) vises treet etter om lag 1,7 sekunder i stedet for 4,9. Endrer du `view()`, `grouped()` eller `vnode()`, må du endre utregningen i `build-graph.ts` også.
 
 - **noder**: statskassen, inntektsgrupper og -kilder, områder (departementer), kapitler, programkategorier, mottakere og prosjekter.
 - **flyt**: årlige pengestrømmer med beløp og kilde. Disse kan summeres, og pipelinen kontrollerer at de gjør det.
@@ -31,3 +31,11 @@ En node kan få penger fra flere steder (f.eks. Forskningsrådet fra både Kunns
 ## Bidrag fra andre datasett
 - **Prosjekter** (`data/prosjekter/`): innhenteren skriver `<id>.json` og `index.json`. `budsjett.kapittel` i `index.json` kobler prosjektet til kapitlet i flyten.
 - **Lederlønn** (`data/lederlonn/lederlonn.json`): kobles til mottakere og virksomheter via orgnr når datasettet er på plass.
+
+## Versjon å sitere
+
+`meta.commit` i `graph.json` er git-commit-en dataene ble bygget fra (`GITHUB_SHA` i GitHub Actions, ellers `git rev-parse HEAD`). Den vises under «Etterprøv selv» og i bunnen av siden, med lenke til nøyaktig den versjonen av koden og dataene.
+
+## Signaler uten egen forklaring
+
+Et signal uten `mulige_forklaringer` viser en generell forklaring for typen (`GENERELL` i `src/main.ts`), merket som generell, så leseren ser at akkurat denne saken ikke er undersøkt.

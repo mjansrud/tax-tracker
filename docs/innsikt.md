@@ -21,7 +21,7 @@ Stabile adresser på nettsiden: `data/innsikt/index.json`, `data/innsikt/<id>.js
 - [Forsvarsmateriell når terskelen i alle fire indikatorene: konsulentvekst, ett tilbud, lønnsvekst og direkte kjøp](#flere-signaler)
 - [12 regelstyrte ordninger kostet mer enn Stortinget vedtok i desember, hvert eneste år 2021–2025](#overslag-samme-retning)
 - [14 utgiftsposter brukte mer enn Stortinget bevilget i minst to av årene 2021–2025](#brukt-mer-enn-bevilget)
-- [34,4 mrd. kr av bevilgningene for 2025 ble ikke brukt og er overført til 2026, det høyeste på minst seks år](#ubrukt-overfort)
+- [34,4 mrd kr av bevilgningene for 2025 ble ikke brukt og er overført til 2026, det høyeste på minst seks år](#ubrukt-overfort)
 - [5 budsjettkapitler brukte minst 10 % mindre enn Stortinget vedtok, fem år på rad](#brukt-mindre-enn-vedtatt)
 - [Nesten hver femte offentlige kontrakt over EØS-terskelen fikk bare ett tilbud](#ett-tilbud)
 - [Offentlige oppdragsgivere varslet 860 kjøp uten konkurranse over EØS-terskelen i 2024–2025](#uten-konkurranse)
@@ -37,7 +37,7 @@ Stabile adresser på nettsiden: `data/innsikt/index.json`, `data/innsikt/<id>.js
 
 **5 virksomheter med minst to signaler**
 
-Hver analyse for seg viser en liste. Når vi legger dem oppå hverandre, skiller Forsvarsmateriell seg ut: konsulentkjøpene gikk fra 388 mill. kr til 1,3 mrd. kr, 23 av 43 delkontrakter fikk bare ett tilbud, lønnskostnadene økte 20 % ut over lønnsveksten, og virksomheten varslet 12 direkte tildelinger. I alt 5 virksomheter når terskelen i minst to av de fire analysene. Uavhengig av dette fikk Forsvarsmateriell revisjonsberetning med forbehold fra Riksrevisjonen for 2025, fordi Riksrevisjonen ikke kunne konkludere på at leverandørgjeld (1,4 mrd. kr) og annen kortsiktig gjeld (1,3 mrd. kr) var uten feil.
+Hver analyse for seg viser en liste. Når vi legger dem oppå hverandre, skiller Forsvarsmateriell seg ut: konsulentkjøpene gikk fra 388 mill kr til 1,3 mrd kr, 23 av 43 delkontrakter fikk bare ett tilbud, lønnskostnadene økte 20 % ut over lønnsveksten, og virksomheten varslet 12 direkte tildelinger. I alt 5 virksomheter når terskelen i minst to av de fire analysene. Uavhengig av dette fikk Forsvarsmateriell revisjonsberetning med forbehold fra Riksrevisjonen for 2025, fordi Riksrevisjonen ikke kunne konkludere på at leverandørgjeld (1,4 mrd. kr) og annen kortsiktig gjeld (1,3 mrd. kr) var uten feil.
 
 *Hvorfor det betyr noe:* Ett signal kan ha mange forklaringer. Når flere peker på samme virksomhet, er det et naturlig sted for Stortinget, Riksrevisjonen og pressen å stille spørsmål om styring og kapasitet.
 
@@ -45,10 +45,10 @@ Hver analyse for seg viser en liste. Når vi legger dem oppå hverandre, skiller
 
 | Virksomhet | Signaler | Konsulentkjøp 2021 til 2025 | Ett tilbud | Lønn ut over lønnsvekst | Direkte tildelinger |
 |---|---|---|---|---|---|
-| Forsvarsmateriell | Konsulentkjøp, Ett tilbud, Lønnsvekst, Direkte tildeling | 388 mill. kr til 1,3 mrd. kr | 23 av 43 | 20 % | 12 |
+| Forsvarsmateriell | Konsulentkjøp, Ett tilbud, Lønnsvekst, Direkte tildeling | 388 mill kr til 1,3 mrd kr | 23 av 43 | 20 % | 12 |
 | Miljødirektoratet | Ett tilbud, Direkte tildeling | – | 13 av 34 | – | 16 |
 | NTNU | Ett tilbud, Direkte tildeling | – | 24 av 78 | – | 10 |
-| Norges vassdrags- og energidirektorat (NVE) | Konsulentkjøp, Lønnsvekst | 164 mill. kr til 316 mill. kr | – | 27 % | – |
+| Norges vassdrags- og energidirektorat (NVE) | Konsulentkjøp, Lønnsvekst | 164 mill kr til 316 mill kr | – | 27 % | – |
 | Oslo Universitetssykehus HF (hovedenhet) | Ett tilbud, Direkte tildeling | – | 16 av 31 | – | 38 |
 
 **Metode.** Virksomheter markeres når de når en fast terskel i minst to av fire indikatorer: konsulentkjøp økt minst 50 % i faste kroner 2021–2025 (fra minst 50 mill. kr), minst 30 % av delkontraktene med ett tilbud (minst 25 delkontrakter), lønnskostnader økt minst 20 % ut over lønnsveksten (fra minst 200 mill. kr) og minst 10 intensjonskunngjøringer om direkte tildeling. Koblingen er på organisasjonsnummer. Tersklene er satt før vi så resultatet og er like for alle.
@@ -86,7 +86,7 @@ Data: [`data/innsikt/flere-signaler.csv`](../data/innsikt/flere-signaler.csv) ·
 
 **12 av 87 ordninger over vedtatt alle fem år, 10 under alle fem år**
 
-For regelstyrte ordninger som trygd og stønader vedtar Stortinget et anslag (overslagsbevilgning). Av 87 slike poster som fantes alle fem årene, endte 12 over anslaget hvert år og 10 under hvert år. Hvis bommene var tilfeldige, ville vi ventet rundt 3 i hver gruppe. Størst er arbeidsavklaringspenger: 12,7 mrd. kr mer enn vedtatt over fem år. Til sammen ble de 12 ordningene 25,5 mrd. kr dyrere enn vedtatt, mens de 10 som alltid lå under brukte 1,2 mrd. kr mindre. For alle de 12 ordningene la Stortinget til minst halvparten av merbehovet underveis i året, i revidert budsjett eller nysalderingen.
+For regelstyrte ordninger som trygd og stønader vedtar Stortinget et anslag (overslagsbevilgning). Av 87 slike poster som fantes alle fem årene, endte 12 over anslaget hvert år og 10 under hvert år. Hvis bommene var tilfeldige, ville vi ventet rundt 3 i hver gruppe. Størst er arbeidsavklaringspenger: 12,7 mrd kr mer enn vedtatt over fem år. Til sammen ble de 12 ordningene 25,5 mrd kr dyrere enn vedtatt, mens de 10 som alltid lå under brukte 1,2 mrd kr mindre. For alle de 12 ordningene la Stortinget til minst halvparten av merbehovet underveis i året, i revidert budsjett eller nysalderingen.
 
 *Hvorfor det betyr noe:* Når et anslag bommer i samme retning år etter år, er det et tegn på at forutsetningene bak det kan ha en skjevhet. Det påvirker hvor mye handlingsrom Stortinget tror det har når budsjettet vedtas.
 
@@ -94,27 +94,27 @@ For regelstyrte ordninger som trygd og stønader vedtar Stortinget et anslag (ov
 
 | Ordning | Kap./post | Mer enn vedtatt, 2021–2025 | Avvik per år |
 |---|---|---|---|
-| Arbeidsavklaringspenger | 2651.70 | 12,7 mrd. kr | 2,8 % til 13 % |
-| Regionale helseforetak: Laboratorie- og radiologiske undersøkelser | 732.77 | 3,2 mrd. kr | 9,9 % til 36 % |
-| Bolig- og bomiljøtiltak: Bostøtte | 581.70 | 2,9 mrd. kr | 0,9 % til 45 % |
-| Sykepenger: Pleie-, opplærings- og omsorgspenger mv. | 2650.72 | 2,4 mrd. kr | 10 % til 48 % |
-| Regionale helseforetak: Kompensasjon for merverdiavgift | 732.80 | 2,2 mrd. kr | 1,8 % til 10 % |
-| Tilskudd til private skoler mv.: Private grunnskoler | 228.70 | 785 mill. kr | 1,3 % til 7,2 % |
-| Grunn- og hjelpestønad, hjelpemidler mv.: Hjelpestønad | 2661.71 | 350 mill. kr | 0,3 % til 7,9 % |
-| Tilskudd til private skoler mv.: Private videregående skoler | 228.71 | 304 mill. kr | 1,3 % til 7,0 % |
+| Arbeidsavklaringspenger | 2651.70 | 12,7 mrd kr | 2,8 % til 13 % |
+| Regionale helseforetak: Laboratorie- og radiologiske undersøkelser | 732.77 | 3,2 mrd kr | 9,9 % til 36 % |
+| Bolig- og bomiljøtiltak: Bostøtte | 581.70 | 2,9 mrd kr | 0,9 % til 45 % |
+| Sykepenger: Pleie-, opplærings- og omsorgspenger mv. | 2650.72 | 2,4 mrd kr | 10 % til 48 % |
+| Regionale helseforetak: Kompensasjon for merverdiavgift | 732.80 | 2,2 mrd kr | 1,8 % til 10 % |
+| Tilskudd til private skoler mv.: Private grunnskoler | 228.70 | 785 mill kr | 1,3 % til 7,2 % |
+| Grunn- og hjelpestønad, hjelpemidler mv.: Hjelpestønad | 2661.71 | 350 mill kr | 0,3 % til 7,9 % |
+| Tilskudd til private skoler mv.: Private videregående skoler | 228.71 | 304 mill kr | 1,3 % til 7,0 % |
 
 **Under vedtatt alle fem år (største)**
 
 | Ordning | Kap./post | Mindre enn vedtatt, 2021–2025 | Avvik per år |
 |---|---|---|---|
-| Miljødirektoratet: Utbetaling for vrakpant til kjøretøy og tilskudd til kassering av fritidsbåter | 1420.75 | 330 mill. kr | −22 % til −2,7 % |
-| Naturskade - erstatninger | 1148.71 | 319 mill. kr | −79 % til −10 % |
-| Historiske pensjonskostnader: Tilskudd | 737.70 | 259 mill. kr | −82 % til −7,7 % |
-| Tilskudd til trossamfunn m.m.: Tilskudd til tros- og livssynssamfunn | 881.70 | 160 mill. kr | −9,3 % til −0,6 % |
-| Stønad under arbeidsledighet til fiskere og fangstmenn: Tilskudd | 2540.70 | 69 mill. kr | −30 % til 0,0 % |
-| Adopsjonsstøtte: Tilskudd til foreldre som adopterer barn fra utlandet | 843.70 | 21 mill. kr | −74 % til −18 % |
-| Kulturdirektoratet og Kulturrådet m.m.: Garantiinntekter og langvarige stipend | 320.73 | 21 mill. kr | −3,2 % til −0,5 % |
-| Samliv og konfliktløsning: Refusjon av utgifter til DNA-analyser | 841.23 | 6 mill. kr | −42 % til −11 % |
+| Miljødirektoratet: Utbetaling for vrakpant til kjøretøy og tilskudd til kassering av fritidsbåter | 1420.75 | 330 mill kr | −22 % til −2,7 % |
+| Naturskade - erstatninger | 1148.71 | 319 mill kr | −79 % til −10 % |
+| Historiske pensjonskostnader: Tilskudd | 737.70 | 259 mill kr | −82 % til −7,7 % |
+| Tilskudd til trossamfunn m.m.: Tilskudd til tros- og livssynssamfunn | 881.70 | 160 mill kr | −9,3 % til −0,6 % |
+| Stønad under arbeidsledighet til fiskere og fangstmenn: Tilskudd | 2540.70 | 69 mill kr | −30 % til 0,0 % |
+| Adopsjonsstøtte: Tilskudd til foreldre som adopterer barn fra utlandet | 843.70 | 21 mill kr | −74 % til −18 % |
+| Kulturdirektoratet og Kulturrådet m.m.: Garantiinntekter og langvarige stipend | 320.73 | 21 mill kr | −3,2 % til −0,5 % |
+| Samliv og konfliktløsning: Refusjon av utgifter til DNA-analyser | 841.23 | 6 mill kr | −42 % til −11 % |
 
 **Metode.** Saldert budsjett per post er hentet fra DFØ sin bevilgningshistorikk (linjen «Saldert budsjett»). Regnskapet er kolonnen «Regnskap HIÅ» i DFØ sin desemberrapport for samme år. Vi tar med alle utgiftsposter med «overslagsbevilgning» i navnet som fantes med positivt saldert beløp i alle årene 2021–2025, og teller hvor mange år regnskapet var over og under. Beløp er løpende kroner. «Forventet ved tilfeldighet» er antall poster × 1/32 i hver gruppe, altså sannsynligheten for fem over (eller fem under) på rad hvis over og under var like sannsynlig.
 
@@ -150,30 +150,30 @@ Data: [`data/innsikt/overslag-samme-retning.csv`](../data/innsikt/overslag-samme
 <a id="brukt-mer-enn-bevilget"></a>
 ### 14 utgiftsposter brukte mer enn Stortinget bevilget i minst to av årene 2021–2025
 
-**14 poster over bevilgningen i minst to år, til sammen 2,4 mrd. kr**
+**14 poster over bevilgningen i minst to år, til sammen 2,4 mrd kr**
 
-Etter bevilgningsreglementet kan staten ikke bruke mer enn Stortinget har bevilget, med mindre Stortinget har gitt en fullmakt. Vi har sammenlignet regnskapet med samlet bevilgning for hver utgiftspost i 2021–2025, og trukket fra overskridelser som kan forklares med fullmakter som står i dataene. 14 poster brukte likevel minst 10 mill. kr mer enn bevilget i minst to av årene, til sammen 2,4 mrd. kr. 9 av dem er ytelser i folketrygden som mangler stikkordet «overslagsbevilgning». Størst er legemidler (kap. 2751 post 70), med 374 mill. kr over bevilgningen.
+Etter bevilgningsreglementet kan staten ikke bruke mer enn Stortinget har bevilget, med mindre Stortinget har gitt en fullmakt. Vi har sammenlignet regnskapet med samlet bevilgning for hver utgiftspost i 2021–2025, og trukket fra overskridelser som kan forklares med fullmakter som står i dataene. 14 poster brukte likevel minst 10 mill. kr mer enn bevilget i minst to av årene, til sammen 2,4 mrd kr. 9 av dem er ytelser i folketrygden som mangler stikkordet «overslagsbevilgning». Størst er legemidler (kap. 2751 post 70), med 374 mill kr over bevilgningen.
 
 *Hvorfor det betyr noe:* Stortinget bestemmer hvor mye hver post kan bruke. Når en post går over år etter år, uten at bevilgningen justeres eller posten får stikkordet «overslagsbevilgning», har Stortinget i praksis mindre kontroll med pengene. Riksrevisjonen fant uhjemlede merutgifter for over 960 mill. kr i 2024.
 
 | Post | År over bevilgningen | Til sammen |
 |---|---|---|
-| 2751.70 Legemidler mv.: Legemidler | 2021, 2023 | 374 mill. kr |
-| 2756.71 Andre helsetjenester: Helsetjenester i utlandet mv. | 2021, 2023, 2025 | 366 mill. kr |
-| 2752.72 Refusjon av egenbetaling: Egenandelstak | 2021, 2023 | 289 mill. kr |
-| 2661.75 Grunn- og hjelpestønad, hjelpemidler mv.: Bedring av funksjonsevnen, hjelpemidler | 2022, 2023, 2024 | 277 mill. kr |
-| 2661.77 Grunn- og hjelpestønad, hjelpemidler mv.: Ortopediske hjelpemidler | 2021, 2022, 2023 | 197 mill. kr |
-| 2661.74 Grunn- og hjelpestønad, hjelpemidler mv.: Tilskudd til biler | 2022, 2024 | 172 mill. kr |
-| 466.01 Særskilte straffesaksutgifter m.m.: Driftsutgifter | 2023, 2024 | 134 mill. kr |
-| 2711.76 Spesialisthelsetjeneste mv.: Private laboratorier og røntgeninstitutt | 2021, 2023, 2024 | 118 mill. kr |
-| 451.01 Direktoratet for samfunnssikkerhet og beredskap: Driftsutgifter | 2021, 2022 | 106 mill. kr |
-| 1791.01 Redningshelikoptertjenesten: Driftsutgifter | 2021, 2022, 2023, 2024 | 90 mill. kr |
-| 855.22 Statlig forvaltning av barnevernet: Kjøp av private barnevernstjenester, kan nyttes under post 1 | 2023, 2024 | 89 mill. kr |
-| 2756.72 Andre helsetjenester: Helsetjenester til utenlandsboende mv. | 2023, 2025 | 81 mill. kr |
-| 1428.50 Enova SF: Overføring til Klima- og energifondet | 2021, 2024 | 65 mill. kr |
-| 2661.76 Grunn- og hjelpestønad, hjelpemidler mv.: Bedring av funksjonsevnen, hjelpemidler som tjenester | 2021, 2023 | 30 mill. kr |
+| 2751.70 Legemidler mv.: Legemidler | 2021, 2023 | 374 mill kr |
+| 2756.71 Andre helsetjenester: Helsetjenester i utlandet mv. | 2021, 2023, 2025 | 366 mill kr |
+| 2752.72 Refusjon av egenbetaling: Egenandelstak | 2021, 2023 | 289 mill kr |
+| 2661.75 Grunn- og hjelpestønad, hjelpemidler mv.: Bedring av funksjonsevnen, hjelpemidler | 2022, 2023, 2024 | 277 mill kr |
+| 2661.77 Grunn- og hjelpestønad, hjelpemidler mv.: Ortopediske hjelpemidler | 2021, 2022, 2023 | 197 mill kr |
+| 2661.74 Grunn- og hjelpestønad, hjelpemidler mv.: Tilskudd til biler | 2022, 2024 | 172 mill kr |
+| 466.01 Særskilte straffesaksutgifter m.m.: Driftsutgifter | 2023, 2024 | 134 mill kr |
+| 2711.76 Spesialisthelsetjeneste mv.: Private laboratorier og røntgeninstitutt | 2021, 2023, 2024 | 118 mill kr |
+| 451.01 Direktoratet for samfunnssikkerhet og beredskap: Driftsutgifter | 2021, 2022 | 106 mill kr |
+| 1791.01 Redningshelikoptertjenesten: Driftsutgifter | 2021, 2022, 2023, 2024 | 90 mill kr |
+| 855.22 Statlig forvaltning av barnevernet: Kjøp av private barnevernstjenester, kan nyttes under post 1 | 2023, 2024 | 89 mill kr |
+| 2756.72 Andre helsetjenester: Helsetjenester til utenlandsboende mv. | 2023, 2025 | 81 mill kr |
+| 1428.50 Enova SF: Overføring til Klima- og energifondet | 2021, 2024 | 65 mill kr |
+| 2661.76 Grunn- og hjelpestønad, hjelpemidler mv.: Bedring av funksjonsevnen, hjelpemidler som tjenester | 2021, 2023 | 30 mill kr |
 
-**Metode.** Regnskap og samlet bevilgning (vedtak gjennom året pluss overført fra året før) per utgiftspost fra DFØ sine desemberrapporter. Fra overskridelsen trekker vi det som kan dekkes av fullmakter vi ser i dataene: ubrukte midler på poster som etter stikkordet kan nyttes under posten, merinntekter på inntektspostene Stortinget har gitt merinntektsfullmakt mot i budsjettvedtaket (fra budsjettinnstillingene på stortinget.no), og inntil 5 % av bevilgningen på investeringspostene 30–49. Overslagsbevilgninger, kap. 2400–2499 (statsbanker og forvaltningsbedrifter), Statens pensjonsfond utland, SDØE og postene 89–99 er ikke med. En post kommer på listen når den brukte minst 10 mill. kr mer enn bevilget i minst 2 av de fem årene. Kontroll: for 2024 gir metoden 1 050 mill. kr til sammen, mot Riksrevisjonens «over 960 millioner kroner» uhjemlede merutgifter.
+**Metode.** Regnskap og samlet bevilgning (vedtak gjennom året pluss overført fra året før) per utgiftspost fra DFØ sine desemberrapporter. Fra overskridelsen trekker vi det som kan dekkes av fullmakter vi ser i dataene: ubrukte midler på poster som etter stikkordet kan nyttes under posten, merinntekter på inntektspostene Stortinget har gitt merinntektsfullmakt mot i budsjettvedtaket (fra budsjettinnstillingene på stortinget.no), og inntil 5 % av bevilgningen på investeringspostene 30–49. Overslagsbevilgninger, kap. 2400–2499 (statsbanker og forvaltningsbedrifter), Statens pensjonsfond utland, SDØE og postene 89–99 er ikke med. En post kommer på listen når den brukte minst 10 mill kr mer enn bevilget i minst 2 av de fem årene. Kontroll: for 2024 gir metoden 1 050 mill. kr til sammen, mot Riksrevisjonens «over 960 millioner kroner» uhjemlede merutgifter.
 
 **Forbehold.**
 
@@ -204,11 +204,11 @@ Etter bevilgningsreglementet kan staten ikke bruke mer enn Stortinget har bevilg
 Data: [`data/innsikt/brukt-mer-enn-bevilget.csv`](../data/innsikt/brukt-mer-enn-bevilget.csv) · Skript: [`analyse/merutgifter.py`](../analyse/merutgifter.py) · Grunnlag hentet 2026-12-01
 
 <a id="ubrukt-overfort"></a>
-### 34,4 mrd. kr av bevilgningene for 2025 ble ikke brukt og er overført til 2026, det høyeste på minst seks år
+### 34,4 mrd kr av bevilgningene for 2025 ble ikke brukt og er overført til 2026, det høyeste på minst seks år
 
-**34,4 mrd. kr overført fra 2025 til 2026**
+**34,4 mrd kr overført fra 2025 til 2026**
 
-Når en bevilgning ikke blir brukt opp, kan resten på mange poster tas med til neste år. Fra 2025 til 2026 ble 34,4 mrd. kr overført på denne måten, 51 % mer enn året før. De fem foregående årene lå beløpet mellom 20,8 mrd. kr og 26,9 mrd. kr. 12,1 mrd. kr av det som ble overført til 2026, 35 %, er på Forsvarsdepartementets kapitler, mest til materiellinvesteringer. Riksrevisjonen har pekt på at tilleggsbevilgningene har økt etter 2019, og at store beløp vedtatt sent i året blir overført.
+Når en bevilgning ikke blir brukt opp, kan resten på mange poster tas med til neste år. Fra 2025 til 2026 ble 34,4 mrd kr overført på denne måten, 51 % mer enn året før. De fem foregående årene lå beløpet mellom 20,8 mrd kr og 26,9 mrd kr. 12,1 mrd kr av det som ble overført til 2026, 35 %, er på Forsvarsdepartementets kapitler, mest til materiellinvesteringer. Riksrevisjonen har pekt på at tilleggsbevilgningene har økt etter 2019, og at store beløp vedtatt sent i året blir overført.
 
 *Hvorfor det betyr noe:* Overførte midler er penger Stortinget har bevilget, men som ennå ikke er omsatt i det de var ment til. En kraftig økning tyder på at det er vanskelig å gjennomføre opptrappingen i det tempoet budsjettet forutsetter.
 
@@ -216,25 +216,25 @@ Når en bevilgning ikke blir brukt opp, kan resten på mange poster tas med til 
 
 | Overført til | Totalt | Forsvarsdepartementets kapitler |
 |---|---|---|
-| 2021 | 25,9 mrd. kr | 2,6 mrd. kr |
-| 2022 | 26,9 mrd. kr | 1,4 mrd. kr |
-| 2023 | 21,6 mrd. kr | 3,1 mrd. kr |
-| 2024 | 20,8 mrd. kr | 2,9 mrd. kr |
-| 2025 | 22,8 mrd. kr | 4,2 mrd. kr |
-| 2026 | 34,4 mrd. kr | 12,1 mrd. kr |
+| 2021 | 25,9 mrd kr | 2,6 mrd kr |
+| 2022 | 26,9 mrd kr | 1,4 mrd kr |
+| 2023 | 21,6 mrd kr | 3,1 mrd kr |
+| 2024 | 20,8 mrd kr | 2,9 mrd kr |
+| 2025 | 22,8 mrd kr | 4,2 mrd kr |
+| 2026 | 34,4 mrd kr | 12,1 mrd kr |
 
 **Største overføringer til 2026**
 
 | Post | Overført |
 |---|---|
-| 1760.45 Forsvarsmateriell og større anskaffelser og vedlikehold: Større utstyrsanskaffelser og vedlikehold | 3,6 mrd. kr |
-| 1750.21 Militær støtte til Ukraina: Spesielle driftsutgifter | 3,4 mrd. kr |
-| 1720.01 Forsvaret: Driftsutgifter | 1,6 mrd. kr |
-| 916.30 Kystverket: Nyanlegg og større vedlikehold | 1,3 mrd. kr |
-| 1750.79 Militær støtte til Ukraina: Tilskudd til militær støtte for Ukraina | 1,0 mrd. kr |
-| 1710.01 Forsvarsbygg og nybygg og nyanlegg: Driftsutgifter | 928 mill. kr |
-| 1420.32 Miljødirektoratet: Statlige erverv | 903 mill. kr |
-| 1760.48 Forsvarsmateriell og større anskaffelser og vedlikehold: Fellesfinansierte investeringer | 796 mill. kr |
+| 1760.45 Forsvarsmateriell og større anskaffelser og vedlikehold: Større utstyrsanskaffelser og vedlikehold | 3,6 mrd kr |
+| 1750.21 Militær støtte til Ukraina: Spesielle driftsutgifter | 3,4 mrd kr |
+| 1720.01 Forsvaret: Driftsutgifter | 1,6 mrd kr |
+| 916.30 Kystverket: Nyanlegg og større vedlikehold | 1,3 mrd kr |
+| 1750.79 Militær støtte til Ukraina: Tilskudd til militær støtte for Ukraina | 1,0 mrd kr |
+| 1710.01 Forsvarsbygg og nybygg og nyanlegg: Driftsutgifter | 928 mill kr |
+| 1420.32 Miljødirektoratet: Statlige erverv | 903 mill kr |
+| 1760.48 Forsvarsmateriell og større anskaffelser og vedlikehold: Fellesfinansierte investeringer | 796 mill kr |
 
 **Metode.** Summen av kolonnen «Overført fra i fjor» over alle utgiftsposter i DFØ sin rapport fra statsregnskapet for hvert år. For 2026 er tallet hentet fra rapporten for 10. måned (beløpet settes ved årets start og endres ikke). Forsvar er kapitlene 1700–1799.
 
@@ -269,19 +269,19 @@ Data: [`data/innsikt/ubrukt-overfort.csv`](../data/innsikt/ubrukt-overfort.csv) 
 <a id="brukt-mindre-enn-vedtatt"></a>
 ### 5 budsjettkapitler brukte minst 10 % mindre enn Stortinget vedtok, fem år på rad
 
-**6,3 mrd. kr mindre enn vedtatt i 5 kapitler, 2021–2025**
+**6,3 mrd kr mindre enn vedtatt i 5 kapitler, 2021–2025**
 
-Av 240 kapitler med over 100 mill. kr i budsjettet for 2025 og tall for alle fem årene, traff 38 innenfor ±5 % av vedtaket hvert år. 5 kapitler brukte derimot minst 10 % mindre enn vedtatt hvert eneste år 2021–2025, til sammen 6,3 mrd. kr. Størst er redningshelikoptertjenesten (3,9 mrd. kr).
+Av 240 kapitler med over 100 mill. kr i budsjettet for 2025 og tall for alle fem årene, traff 38 innenfor ±5 % av vedtaket hvert år. 5 kapitler brukte derimot minst 10 % mindre enn vedtatt hvert eneste år 2021–2025, til sammen 6,3 mrd kr. Størst er redningshelikoptertjenesten (3,9 mrd kr).
 
 *Hvorfor det betyr noe:* Penger som vedtas, men ikke brukes, er bundet opp og kunne vært prioritert til noe annet det året. Når det skjer fem år på rad, er det et spørsmål om bevilgningen er riktig dimensjonert.
 
 | Kapittel | Vedtatt 2025 | Brukt 2025 | Mindre enn vedtatt, 2021–2025 | Avvik per år |
 |---|---|---|---|---|
-| 454 Redningshelikoptertjenesten | 2,2 mrd. kr | 1,9 mrd. kr | 3,9 mrd. kr | −42 % til −14 % |
-| 470 Fri rettshjelp | 974 mill. kr | 771 mill. kr | 810 mill. kr | −25 % til −14 % |
-| 907 Norsk nukleær dekommisjonering | 730 mill. kr | 657 mill. kr | 710 mill. kr | −37 % til −10 % |
-| 604 Utviklingstiltak i arbeids- og velferdsforvaltningen | 445 mill. kr | 300 mill. kr | 567 mill. kr | −37 % til −13 % |
-| 1148 Naturskade - erstatninger | 136 mill. kr | 123 mill. kr | 318 mill. kr | −79 % til −10 % |
+| 454 Redningshelikoptertjenesten | 2,2 mrd kr | 1,9 mrd kr | 3,9 mrd kr | −42 % til −14 % |
+| 470 Fri rettshjelp | 974 mill kr | 771 mill kr | 810 mill kr | −25 % til −14 % |
+| 907 Norsk nukleær dekommisjonering | 730 mill kr | 657 mill kr | 710 mill kr | −37 % til −10 % |
+| 604 Utviklingstiltak i arbeids- og velferdsforvaltningen | 445 mill kr | 300 mill kr | 567 mill kr | −37 % til −13 % |
+| 1148 Naturskade - erstatninger | 136 mill kr | 123 mill kr | 318 mill kr | −79 % til −10 % |
 
 **Metode.** Saldert budsjett og regnskap summeres per kapittel for postene 01–89 (utlån og kapitalposter 90–99 er utelatt). Bare kapitler som hadde saldert budsjett alle fem årene, og minst 100 mill. kr i 2025, er med. Kapittel 2309 Tilfeldige utgifter er tatt ut fordi det er en reserve som etter formålet sjelden brukes. Vi summerer per kapittel og ikke per post, fordi mange poster kan brukes under hverandre («kan nyttes under post …»).
 
@@ -396,7 +396,7 @@ Data: [`data/innsikt/ett-tilbud.csv`](../data/innsikt/ett-tilbud.csv) · Skript:
 
 **860 intensjonskunngjøringer om direkte tildeling, 2024–2025**
 
-Når en offentlig oppdragsgiver vil kjøpe noe over EØS-terskelen uten konkurranse, kan den varsle det i en intensjonskunngjøring. I 2024 og 2025 kom det 860 slike fra norske oppdragsgivere. SYKEHUSINNKJØP HF står alene for 229, de fleste innen medisinsk utstyr og legemidler. Resten av helseforetakene har 83. De største oppgitte verdiene er Nye Veier (6,3 mrd. kr, bygg og anlegg), Nye Veier (4,0 mrd. kr, bygg og anlegg), VOIS - Vestfold Offentlige Innkjøpssamarbeid (550 mill. kr, helse- og sosialtjenester).
+Når en offentlig oppdragsgiver vil kjøpe noe over EØS-terskelen uten konkurranse, kan den varsle det i en intensjonskunngjøring. I 2024 og 2025 kom det 860 slike fra norske oppdragsgivere. SYKEHUSINNKJØP HF står alene for 229, de fleste innen medisinsk utstyr og legemidler. Resten av helseforetakene har 83. De største oppgitte verdiene er Nye Veier (6,3 mrd kr, bygg og anlegg), Nye Veier (4,0 mrd kr, bygg og anlegg), VOIS - Vestfold Offentlige Innkjøpssamarbeid (550 mill kr, helse- og sosialtjenester).
 
 *Hvorfor det betyr noe:* Direkte anskaffelser er lovlige i bestemte tilfeller (enerett, patent, hastesituasjoner), men de gir ingen priskonkurranse. Det er derfor nyttig å vite hvem som bruker unntaket, og til hva.
 
@@ -577,9 +577,9 @@ Data: [`data/innsikt/eneste-tilbyder.csv`](../data/innsikt/eneste-tilbyder.csv) 
 <a id="staten-vokser"></a>
 ### Lønnskostnadene i staten har vokst 9 % mer enn lønnsveksten siden 2021, og 58 % av økningen er i forsvarssektoren
 
-**9 % vekst i lønnsvolum 2021–2025, 8,8 mrd. kr i 2025-kroner**
+**9 % vekst i lønnsvolum 2021–2025, 8,8 mrd kr i 2025-kroner**
 
-De 149 statlige virksomhetene som fører regnskap direkte mot statsbudsjettet, betalte 102,6 mrd. kr i lønn i 2025, mot 77,1 mrd. kr i 2021. Den gjennomsnittlige årslønnen i Norge steg 22 % i samme periode. Resten, 8,8 mrd. kr eller 9 %, er vekst i antall årsverk, stillingsnivå eller overtid. Forsvarsdepartementets område står for 5,1 mrd. kr av dette, 58 %. Forsvaret alene økte lønnskostnadene fra 12,2 mrd. kr til 19,1 mrd. kr.
+De 149 statlige virksomhetene som fører regnskap direkte mot statsbudsjettet, betalte 102,6 mrd kr i lønn i 2025, mot 77,1 mrd kr i 2021. Den gjennomsnittlige årslønnen i Norge steg 22 % i samme periode. Resten, 8,8 mrd kr eller 9 %, er vekst i antall årsverk, stillingsnivå eller overtid. Forsvarsdepartementets område står for 5,1 mrd kr av dette, 58 %. Forsvaret alene økte lønnskostnadene fra 12,2 mrd kr til 19,1 mrd kr.
 
 *Hvorfor det betyr noe:* Lønn er den største driftsutgiften i staten. Når veksten er konsentrert, viser det hvor prioriteringene faktisk har slått inn, og hvor det er bygget opp varige kostnader som må finansieres i årene framover.
 
@@ -587,25 +587,25 @@ De 149 statlige virksomhetene som fører regnskap direkte mot statsbudsjettet, b
 
 | Departementsområde | Økning ut over lønnsvekst (2025-kr) | Andel av økningen |
 |---|---|---|
-| Forsvarsdepartementet | 5,1 mrd. kr | 58 % |
-| Justis- og beredskapsdepartementet | 1,7 mrd. kr | 19 % |
-| Barne- og familiedepartementet | 398 mill. kr | 4 % |
-| Nærings- og fiskeridepartementet | 339 mill. kr | 4 % |
-| Helse- og omsorgsdepartementet | 279 mill. kr | 3 % |
-| Samferdselsdepartementet | 276 mill. kr | 3 % |
+| Forsvarsdepartementet | 5,1 mrd kr | 58 % |
+| Justis- og beredskapsdepartementet | 1,7 mrd kr | 19 % |
+| Barne- og familiedepartementet | 398 mill kr | 4 % |
+| Nærings- og fiskeridepartementet | 339 mill kr | 4 % |
+| Helse- og omsorgsdepartementet | 279 mill kr | 3 % |
+| Samferdselsdepartementet | 276 mill kr | 3 % |
 
 **Virksomhetene med størst økning**
 
 | Virksomhet | Lønn 2021 | Lønn 2025 | Vekst ut over lønnsvekst |
 |---|---|---|---|
-| Forsvaret (ført under Forsvarets regnskapsadministrasjon) | 12,2 mrd. kr | 19,1 mrd. kr | 30 % |
-| Politi- og lensmannsetaten | 12,6 mrd. kr | 16,4 mrd. kr | 7 % |
-| Forsvarsbygg | 1,0 mrd. kr | 1,8 mrd. kr | 43 % |
-| Barne-, ungdoms- og familiedirektoratet | 2,9 mrd. kr | 3,9 mrd. kr | 11 % |
-| Statens vegvesen | 3,4 mrd. kr | 4,4 mrd. kr | 7 % |
-| Forsvarsmateriell | 1,0 mrd. kr | 1,5 mrd. kr | 20 % |
-| Politiets sikkerhetstjeneste | 548 mill. kr | 916 mill. kr | 38 % |
-| Direktoratet for høyere utdanning og kompetanse | 130 mill. kr | 402 mill. kr | 154 % |
+| Forsvaret (ført under Forsvarets regnskapsadministrasjon) | 12,2 mrd kr | 19,1 mrd kr | 30 % |
+| Politi- og lensmannsetaten | 12,6 mrd kr | 16,4 mrd kr | 7 % |
+| Forsvarsbygg | 1,0 mrd kr | 1,8 mrd kr | 43 % |
+| Barne-, ungdoms- og familiedirektoratet | 2,9 mrd kr | 3,9 mrd kr | 11 % |
+| Statens vegvesen | 3,4 mrd kr | 4,4 mrd kr | 7 % |
+| Forsvarsmateriell | 1,0 mrd kr | 1,5 mrd kr | 20 % |
+| Politiets sikkerhetstjeneste | 548 mill kr | 916 mill kr | 38 % |
+| Direktoratet for høyere utdanning og kompetanse | 130 mill kr | 402 mill kr | 154 % |
 
 **Metode.** Lønnskostnader er summen av artskontoene 500–516 (lønn og overtid for faste og midlertidige) per organisasjonsnummer i DFØ sine rådata for bevilgningsregnskapet, alle poster. Arbeidsgiveravgift og pensjon er ikke med. Vi bruker bare virksomheter som har lønnskostnader alle fem årene, og deler veksten på SSBs indeks for gjennomsnittlig årslønn for alle lønnstakere (tabell 09786, +22 % 2021–2025). Departementsområdet er fagdepartementet for kapitlet der virksomheten har mest driftsutgifter. Forsvarets lønn føres under organisasjonsnummeret til Forsvarets regnskapsadministrasjon (kap. 1720 Forsvaret).
 
@@ -641,9 +641,9 @@ Data: [`data/innsikt/staten-vokser.csv`](../data/innsikt/staten-vokser.csv) · S
 <a id="konsulenter-staten"></a>
 ### Statens konsulentkjøp har falt 5 % i faste kroner siden 2021, mens Forsvarsmateriell har mer enn tredoblet sine
 
-**12,9 mrd. kr til konsulenter i 2025**
+**12,9 mrd kr til konsulenter i 2025**
 
-Statlige virksomheter i bevilgningsregnskapet kjøpte konsulenttjenester for 12,9 mrd. kr i 2025. For de 162 virksomhetene som er med alle fem årene, økte kjøpene med 13 % fra 2021, men prisene steg 19 %, så i faste kroner er det en endring på −5 %. Lønnskostnadene i de samme virksomhetene økte 33 % i samme periode. Bak gjennomsnittet skjuler det seg store forskjeller: Forsvarsmateriell kjøpte for 1,3 mrd. kr i 2025 mot 388 mill. kr i 2021. 43 % av alle konsulentkjøp i 2025 var IKT-utvikling. I de samme virksomhetene økte kjøp av andre tjenester, som ikke regnes som konsulenter, 34 % i faste kroner, til 26,0 mrd. kr.
+Statlige virksomheter i bevilgningsregnskapet kjøpte konsulenttjenester for 12,9 mrd kr i 2025. For de 162 virksomhetene som er med alle fem årene, økte kjøpene med 13 % fra 2021, men prisene steg 19 %, så i faste kroner er det en endring på −5 %. Lønnskostnadene i de samme virksomhetene økte 33 % i samme periode. Bak gjennomsnittet skjuler det seg store forskjeller: Forsvarsmateriell kjøpte for 1,3 mrd kr i 2025 mot 388 mill kr i 2021. 43 % av alle konsulentkjøp i 2025 var IKT-utvikling. I de samme virksomhetene økte kjøp av andre tjenester, som ikke regnes som konsulenter, 34 % i faste kroner, til 26,0 mrd kr.
 
 *Hvorfor det betyr noe:* Konsulentbruk er et av de mest omtalte effektiviseringsspørsmålene i staten. Totalen alene skjuler at noen få virksomheter står for mye av veksten.
 
@@ -651,24 +651,24 @@ Statlige virksomheter i bevilgningsregnskapet kjøpte konsulenttjenester for 12,
 
 | Virksomhet | 2021 | 2025 | Endring i faste kroner | Konsulenter i % av lønn, 2025 |
 |---|---|---|---|---|
-| Forsvarsmateriell | 388 mill. kr | 1,3 mrd. kr | 178 % | 84 % |
-| Politi- og lensmannsetaten | 317 mill. kr | 702 mill. kr | 87 % | 4 % |
-| Forsvarsdepartementet | 460 mill. kr | 811 mill. kr | 48 % | 202 % |
-| Statens kartverk | 86 mill. kr | 270 mill. kr | 164 % | 45 % |
-| Utlendingsdirektoratet | 149 mill. kr | 311 mill. kr | 76 % | 36 % |
-| Norges vassdrags- og energidirektorat (NVE) | 164 mill. kr | 316 mill. kr | 62 % | 45 % |
-| Kriminalomsorgsdirektoratet | 49 mill. kr | 129 mill. kr | 123 % | 3 % |
-| Norsk nukleær dekommisjonering | 151 mill. kr | 246 mill. kr | 38 % | 173 % |
+| Forsvarsmateriell | 388 mill kr | 1,3 mrd kr | 178 % | 84 % |
+| Politi- og lensmannsetaten | 317 mill kr | 702 mill kr | 87 % | 4 % |
+| Forsvarsdepartementet | 460 mill kr | 811 mill kr | 48 % | 202 % |
+| Statens kartverk | 86 mill kr | 270 mill kr | 164 % | 45 % |
+| Utlendingsdirektoratet | 149 mill kr | 311 mill kr | 76 % | 36 % |
+| Norges vassdrags- og energidirektorat (NVE) | 164 mill kr | 316 mill kr | 62 % | 45 % |
+| Kriminalomsorgsdirektoratet | 49 mill kr | 129 mill kr | 123 % | 3 % |
+| Norsk nukleær dekommisjonering | 151 mill kr | 246 mill kr | 38 % | 173 % |
 
 **Største nedgang i faste kroner**
 
 | Virksomhet | 2021 | 2025 | Endring i faste kroner | Konsulenter i % av lønn, 2025 |
 |---|---|---|---|---|
-| Statens vegvesen | 2,8 mrd. kr | 2,3 mrd. kr | −32 % | 52 % |
-| Skatteetaten | 908 mill. kr | 470 mill. kr | −56 % | 9 % |
-| Helsedirektoratet | 410 mill. kr | 295 mill. kr | −39 % | 35 % |
-| Utdanningsdirektoratet | 277 mill. kr | 209 mill. kr | −36 % | 67 % |
-| Direktoratet for forvaltning og økonomistyring (DFØ) | 122 mill. kr | 36 mill. kr | −75 % | 5 % |
+| Statens vegvesen | 2,8 mrd kr | 2,3 mrd kr | −32 % | 52 % |
+| Skatteetaten | 908 mill kr | 470 mill kr | −56 % | 9 % |
+| Helsedirektoratet | 410 mill kr | 295 mill kr | −39 % | 35 % |
+| Utdanningsdirektoratet | 277 mill kr | 209 mill kr | −36 % | 67 % |
+| Direktoratet for forvaltning og økonomistyring (DFØ) | 122 mill kr | 36 mill kr | −75 % | 5 % |
 
 **Metode.** Summen av artskontoene 670–673 per organisasjonsnummer i DFØ sine rådata for bevilgningsregnskapet, desember hvert år, alle poster. Lønn er artskontoene 50x–51x. Faste kroner er regnet om med konsumprisindeksen (årsgjennomsnitt). Vekst sammenlignes bare for virksomheter som finnes alle fem årene. Topplistene viser virksomheter som kjøpte for minst 50 mill. kr (2025-kroner) i 2021.
 
@@ -676,7 +676,7 @@ Statlige virksomheter i bevilgningsregnskapet kjøpte konsulenttjenester for 12,
 
 - Faste kroner er regnet med konsumprisindeksen. Konsulentpriser følger ofte lønnsveksten, som var høyere. Med SSBs årslønnsindeks i stedet blir endringen for de 162 virksomhetene −7 % i stedet for −5 %, altså samme retning.
 - Bare virksomheter som fører regnskap direkte mot bevilgningen (bruttobudsjetterte) er med. Universiteter, høyskoler og andre nettobudsjetterte virksomheter, helseforetak og statlige selskaper er ikke med.
-- Hvordan kjøp føres (konsulent eller annen fremmed tjeneste, art 675–679) varierer mellom virksomheter. I de samme virksomhetene økte kjøp av andre fremmede tjenester fra 16,4 mrd. kr i 2021 til 26,0 mrd. kr i 2025 (34 % i faste kroner). Mest økte Forsvarets regnskapsadministrasjon, Barne-, ungdoms- og familiedirektoratet og Utlendingsdirektoratet. Dette er i hovedsak tjenester kjøpt inn til selve driften, ikke rådgivning, men det viser at fallet i konsulentkjøp ikke betyr at staten kjøper mindre tjenester utenfra.
+- Hvordan kjøp føres (konsulent eller annen fremmed tjeneste, art 675–679) varierer mellom virksomheter. I de samme virksomhetene økte kjøp av andre fremmede tjenester fra 16,4 mrd kr i 2021 til 26,0 mrd kr i 2025 (34 % i faste kroner). Mest økte Forsvarets regnskapsadministrasjon, Barne-, ungdoms- og familiedirektoratet og Utlendingsdirektoratet. Dette er i hovedsak tjenester kjøpt inn til selve driften, ikke rådgivning, men det viser at fallet i konsulentkjøp ikke betyr at staten kjøper mindre tjenester utenfra.
 - Omorganiseringer flytter tall mellom virksomheter, for eksempel da Direktoratet for e-helse ble lagt inn i Helsedirektoratet i 2024.
 
 **Mulige legitime forklaringer.**

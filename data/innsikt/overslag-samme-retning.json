@@ -7,56 +7,56 @@
   "enhet": "ordninger",
   "tekst": "12 av 87 ordninger over vedtatt alle fem år, 10 under alle fem år"
  },
- "ingress": "For regelstyrte ordninger som trygd og stønader vedtar Stortinget et anslag (overslagsbevilgning). Av 87 slike poster som fantes alle fem årene, endte 12 over anslaget hvert år og 10 under hvert år. Hvis bommene var tilfeldige, ville vi ventet rundt 3 i hver gruppe. Størst er arbeidsavklaringspenger: 12,7 mrd. kr mer enn vedtatt over fem år. Til sammen ble de 12 ordningene 25,5 mrd. kr dyrere enn vedtatt, mens de 10 som alltid lå under brukte 1,2 mrd. kr mindre. For alle de 12 ordningene la Stortinget til minst halvparten av merbehovet underveis i året, i revidert budsjett eller nysalderingen.",
+ "ingress": "For regelstyrte ordninger som trygd og stønader vedtar Stortinget et anslag (overslagsbevilgning). Av 87 slike poster som fantes alle fem årene, endte 12 over anslaget hvert år og 10 under hvert år. Hvis bommene var tilfeldige, ville vi ventet rundt 3 i hver gruppe. Størst er arbeidsavklaringspenger: 12,7 mrd kr mer enn vedtatt over fem år. Til sammen ble de 12 ordningene 25,5 mrd kr dyrere enn vedtatt, mens de 10 som alltid lå under brukte 1,2 mrd kr mindre. For alle de 12 ordningene la Stortinget til minst halvparten av merbehovet underveis i året, i revidert budsjett eller nysalderingen.",
  "hvorfor_viktig": "Når et anslag bommer i samme retning år etter år, er det et tegn på at forutsetningene bak det kan ha en skjevhet. Det påvirker hvor mye handlingsrom Stortinget tror det har når budsjettet vedtas.",
  "metode": "Saldert budsjett per post er hentet fra DFØ sin bevilgningshistorikk (linjen «Saldert budsjett»). Regnskapet er kolonnen «Regnskap HIÅ» i DFØ sin desemberrapport for samme år. Vi tar med alle utgiftsposter med «overslagsbevilgning» i navnet som fantes med positivt saldert beløp i alle årene 2021–2025, og teller hvor mange år regnskapet var over og under. Beløp er løpende kroner. «Forventet ved tilfeldighet» er antall poster × 1/32 i hver gruppe, altså sannsynligheten for fem over (eller fem under) på rad hvis over og under var like sannsynlig.",
  "tabell": [
   {
    "Ordning": "Arbeidsavklaringspenger",
    "Kap./post": "2651.70",
-   "Mer enn vedtatt, 2021–2025": "12,7 mrd. kr",
+   "Mer enn vedtatt, 2021–2025": "12,7 mrd kr",
    "Avvik per år": "2,8 % til 13 %"
   },
   {
    "Ordning": "Regionale helseforetak: Laboratorie- og radiologiske undersøkelser",
    "Kap./post": "732.77",
-   "Mer enn vedtatt, 2021–2025": "3,2 mrd. kr",
+   "Mer enn vedtatt, 2021–2025": "3,2 mrd kr",
    "Avvik per år": "9,9 % til 36 %"
   },
   {
    "Ordning": "Bolig- og bomiljøtiltak: Bostøtte",
    "Kap./post": "581.70",
-   "Mer enn vedtatt, 2021–2025": "2,9 mrd. kr",
+   "Mer enn vedtatt, 2021–2025": "2,9 mrd kr",
    "Avvik per år": "0,9 % til 45 %"
   },
   {
    "Ordning": "Sykepenger: Pleie-, opplærings- og omsorgspenger mv.",
    "Kap./post": "2650.72",
-   "Mer enn vedtatt, 2021–2025": "2,4 mrd. kr",
+   "Mer enn vedtatt, 2021–2025": "2,4 mrd kr",
    "Avvik per år": "10 % til 48 %"
   },
   {
    "Ordning": "Regionale helseforetak: Kompensasjon for merverdiavgift",
    "Kap./post": "732.80",
-   "Mer enn vedtatt, 2021–2025": "2,2 mrd. kr",
+   "Mer enn vedtatt, 2021–2025": "2,2 mrd kr",
    "Avvik per år": "1,8 % til 10 %"
   },
   {
    "Ordning": "Tilskudd til private skoler mv.: Private grunnskoler",
    "Kap./post": "228.70",
-   "Mer enn vedtatt, 2021–2025": "785 mill. kr",
+   "Mer enn vedtatt, 2021–2025": "785 mill kr",
    "Avvik per år": "1,3 % til 7,2 %"
   },
   {
    "Ordning": "Grunn- og hjelpestønad, hjelpemidler mv.: Hjelpestønad",
    "Kap./post": "2661.71",
-   "Mer enn vedtatt, 2021–2025": "350 mill. kr",
+   "Mer enn vedtatt, 2021–2025": "350 mill kr",
    "Avvik per år": "0,3 % til 7,9 %"
   },
   {
    "Ordning": "Tilskudd til private skoler mv.: Private videregående skoler",
    "Kap./post": "228.71",
-   "Mer enn vedtatt, 2021–2025": "304 mill. kr",
+   "Mer enn vedtatt, 2021–2025": "304 mill kr",
    "Avvik per år": "1,3 % til 7,0 %"
   }
  ],
@@ -64,49 +64,49 @@
   {
    "Ordning": "Miljødirektoratet: Utbetaling for vrakpant til kjøretøy og tilskudd til kassering av fritidsbåter",
    "Kap./post": "1420.75",
-   "Mindre enn vedtatt, 2021–2025": "330 mill. kr",
+   "Mindre enn vedtatt, 2021–2025": "330 mill kr",
    "Avvik per år": "−22 % til −2,7 %"
   },
   {
    "Ordning": "Naturskade - erstatninger",
    "Kap./post": "1148.71",
-   "Mindre enn vedtatt, 2021–2025": "319 mill. kr",
+   "Mindre enn vedtatt, 2021–2025": "319 mill kr",
    "Avvik per år": "−79 % til −10 %"
   },
   {
    "Ordning": "Historiske pensjonskostnader: Tilskudd",
    "Kap./post": "737.70",
-   "Mindre enn vedtatt, 2021–2025": "259 mill. kr",
+   "Mindre enn vedtatt, 2021–2025": "259 mill kr",
    "Avvik per år": "−82 % til −7,7 %"
   },
   {
    "Ordning": "Tilskudd til trossamfunn m.m.: Tilskudd til tros- og livssynssamfunn",
    "Kap./post": "881.70",
-   "Mindre enn vedtatt, 2021–2025": "160 mill. kr",
+   "Mindre enn vedtatt, 2021–2025": "160 mill kr",
    "Avvik per år": "−9,3 % til −0,6 %"
   },
   {
    "Ordning": "Stønad under arbeidsledighet til fiskere og fangstmenn: Tilskudd",
    "Kap./post": "2540.70",
-   "Mindre enn vedtatt, 2021–2025": "69 mill. kr",
+   "Mindre enn vedtatt, 2021–2025": "69 mill kr",
    "Avvik per år": "−30 % til 0,0 %"
   },
   {
    "Ordning": "Adopsjonsstøtte: Tilskudd til foreldre som adopterer barn fra utlandet",
    "Kap./post": "843.70",
-   "Mindre enn vedtatt, 2021–2025": "21 mill. kr",
+   "Mindre enn vedtatt, 2021–2025": "21 mill kr",
    "Avvik per år": "−74 % til −18 %"
   },
   {
    "Ordning": "Kulturdirektoratet og Kulturrådet m.m.: Garantiinntekter og langvarige stipend",
    "Kap./post": "320.73",
-   "Mindre enn vedtatt, 2021–2025": "21 mill. kr",
+   "Mindre enn vedtatt, 2021–2025": "21 mill kr",
    "Avvik per år": "−3,2 % til −0,5 %"
   },
   {
    "Ordning": "Samliv og konfliktløsning: Refusjon av utgifter til DNA-analyser",
    "Kap./post": "841.23",
-   "Mindre enn vedtatt, 2021–2025": "6 mill. kr",
+   "Mindre enn vedtatt, 2021–2025": "6 mill kr",
    "Avvik per år": "−42 % til −11 %"
   }
  ],

@@ -48,8 +48,8 @@
     "tittel": "Helseforetakene brukte 1,3 milliarder på konsulenter i 2023",
     "sammendrag": "Helse Sør-Øst brukte 582 millioner, Helse Midt-Norge 399 millioner, Helse Vest 170 millioner og Helse Nord 142 millioner kroner på konsulenter i 2023, i alt 1 293 millioner.",
     "tall": [{"etikett": "Helse Sør-Øst", "verdi": "582 mill kr"}, {"etikett": "Helse Midt-Norge", "verdi": "399 mill kr"}, {"etikett": "Helse Vest", "verdi": "170 mill kr"}, {"etikett": "Helse Nord", "verdi": "142 mill kr"}],
-    "mulige_forklaringer": "Foretakene er ulikt store, og store bygge- og IT-prosjekter krever ofte innleid kompetanse. Tallene bør sammenlignes per ansatt eller per budsjettkrone før man trekker konklusjoner.",
-    "kilde": {"tittel": "Digi.no om helseministerens svar til Stortinget om konsulentbruk i helseforetakene", "url": "https://digi.no/nyhetsstudio/49046", "dato": "2024"}
+    "mulige_forklaringer": "Foretakene er ulikt store, og store bygge- og IT-prosjekter krever ofte innleid kompetanse. Ifølge svaret er konsulentkjøpene om lag 0,7 % av helseforetakenes driftskostnader. Helse Midt-Norge (1,4 %) har med Helseplattformen, som kjøpte eksterne konsulenttjenester for 207 mill kr i 2023.",
+    "kilde": {"tittel": "Helse- og omsorgsministerens svar på skriftlig spørsmål nr. 2419 (2023–2024) om konsulentbruk i helsevesenet, 5. juli 2024 (tall fra RHF-enes årsregnskap)", "url": "https://stortinget.no/globalassets/pdf/dokumentserien/2023-2024/dok15-202324-2419-vedlegg.pdf", "dato": "2024-07-05"}
   },
   {
     "id": "helseplattformen-2025",

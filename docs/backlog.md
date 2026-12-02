@@ -17,7 +17,7 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 - [ ] Kommune: vis utvikling over flere år i KOSTRA og rammetilskudd per innbygger mot landet.
 
 ## Kvalitet og ytelse
-- [ ] graph.json (kjernen) er 2,4 MB rå og 340 kB gzip. Neste steg: flytt prosjekter og merknader til detaljer, eller del detaljene per område.
+- [ ] graph.json (kjernen) er 2,7 MB rå og 370 kB gzip. Forsiden venter ikke lenger på den (topp.json), men dype lenker gjør det. Neste steg: flytt prosjekter og merknader til detaljer, eller del detaljene per område.
 - [ ] Mobil: alle tabellene er gjennomgått på 390 px og har ikke sidescroll. Gjenstår: kommunetabellen med mange tjenester er lang; vurder å folde ut underkategoriene.
 - [ ] Støttevelgeren: tilskudd.no-postene står ved siden av Støtteregisteret-giverne. Vurder egne faner for «statsstøtte» og «tilskudd til organisasjoner».
 - [ ] Lederlønn: vis utviklingen over år for samme leder (eldre år står bare som merknad nå).

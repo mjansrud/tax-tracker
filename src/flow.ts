@@ -59,6 +59,9 @@ export class Flow {
   private ribs: { p: P; w: number }[] = [];
   private raf = 0;
   private last = 0;
+  private iBildet = true;
+  private sist = 0;
+  private hvile = 0;
   private reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   private view?: View;
   private first = true;
@@ -74,6 +77,12 @@ export class Flow {
     document.fonts?.ready.then(() => { malCtx = null; if (this.view) this.render(this.view, false); });
     ro.observe(stage);
     document.addEventListener('visibilitychange', () => { if (!document.hidden) this.loop(); });
+    // Prikkene hviler etter 20 sekunder uten at noen rører siden, og starter igjen ved neste trykk, rulling eller tast. Det sparer batteri.
+    const vekk = () => { clearTimeout(this.hvile); const sov = !this.raf; this.hvile = window.setTimeout(() => { cancelAnimationFrame(this.raf); this.raf = 0; }, 20000); if (sov && !document.hidden) this.loop(); };
+    for (const t of ['pointerdown', 'pointermove', 'keydown', 'scroll', 'touchstart']) addEventListener(t, vekk, { passive: true });
+    vekk();
+    // Prikkene står stille når flyttreet er rullet ut av skjermen, så telefonen ikke tegner noe ingen ser
+    if ('IntersectionObserver' in window) new IntersectionObserver((e) => { const v = e.some((x) => x.isIntersecting); if (v !== this.iBildet) { this.iBildet = v; if (v) this.loop(); else { cancelAnimationFrame(this.raf); this.raf = 0; } } }).observe(canvas);
     svgEl.addEventListener('click', (e) => {
       const g = (e.target as Element).closest('g.k') as SVGGElement | null;
       if (g?.dataset.id) { this.husk(); this.go(g.dataset.id); }
@@ -106,11 +115,13 @@ export class Flow {
     const xL = labL + (view.left.length ? 0 : 0);
     const xR = W - labR - nw;
     const xM = view.left.length && view.right.length ? (xL + nw + xR) / 2 - nw / 2 : view.left.length ? W - Math.max(120, W * 0.25) : Math.max(8, W * 0.06);
-    const stack = (links: VLink[]) => {
+    // På smal skjerm får et navn som ikke får plass på én linje, høyde nok til to linjer i stedet for å bli kuttet
+    const toLinjer = (l: VLink, lab: number) => narrow && bredde(l.node.label + (l.node.clickable ? ' ›' : '')) > lab - 14 - (l.node.flag ? 14 : 0);
+    const stack = (links: VLink[], lab: number) => {
       let y = 0;
-      return links.map((l) => { const h = Math.max(1.2, l.value * k); const s = Math.max(h, slot); const o = { l, h, y, s }; y += s + gap; return o; });
+      return links.map((l) => { const h = Math.max(1.2, l.value * k); const s = Math.max(h, toLinjer(l, lab) ? 48 : slot); const o = { l, h, y, s }; y += s + gap; return o; });
     };
-    const L = stack(view.left), R = stack(view.right);
+    const L = stack(view.left, labL), R = stack(view.right, labR);
     const colH = (a: { y: number; s: number }[]) => (a.length ? a[a.length - 1].y + a[a.length - 1].s : 0);
     const mh = Math.max(4, view.center.value * k);
     const H = Math.max(baseH, top + Math.max(colH(L), colH(R), mh) + 24);
@@ -259,6 +270,9 @@ export class Flow {
     this.last = performance.now();
     const color = getComputedStyle(this.stage).getPropertyValue('--dot').trim() || 'rgba(16,34,58,.5)';
     const step = (now: number) => {
+      // Rundt 30 bilder i sekundet holder for prikker som beveger seg sakte, og halverer arbeidet på eldre telefoner
+      if (now - this.sist < 30) { this.raf = requestAnimationFrame(step); return; }
+      this.sist = now;
       const dt = Math.min(0.05, (now - this.last) / 1000); this.last = now;
       const { ctx } = this;
       ctx.clearRect(0, 0, this.canvas.width, this.canvas.height);
@@ -272,9 +286,10 @@ export class Flow {
         const y = ya + (yb - ya) * q.u;
         ctx.beginPath(); ctx.arc(x, y, r.w > 6 ? 1.8 : 1.3, 0, 6.283); ctx.fill();
       }
-      if (this.parts.length && !document.hidden) this.raf = requestAnimationFrame(step);
+      this.raf = this.parts.length && !document.hidden && this.iBildet ? requestAnimationFrame(step) : 0;
     };
-    if (this.parts.length) this.raf = requestAnimationFrame(step);
+    this.raf = 0;
+    if (this.parts.length && this.iBildet) this.raf = requestAnimationFrame(step);
     else this.ctx.clearRect(0, 0, this.canvas.width, this.canvas.height);
   }
 }

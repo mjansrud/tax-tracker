@@ -384,8 +384,8 @@ details.metode{margin-top:16px}details.metode summary{cursor:pointer;font-weight
 .dims button,.dims span{flex:none;white-space:nowrap}
 @media (max-width:600px){html{scroll-padding-top:150px}}
 .hit{fill:transparent;pointer-events:all}
-.hero .prov{margin-top:12px;font-size:15px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline}.hero .prov a{color:inherit;text-decoration:underline;text-underline-offset:3px}.hero .prov a:hover{text-decoration-thickness:2px}
-@media (max-width:600px){.hero .prov{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;scrollbar-width:none;margin-inline:-16px;padding-inline:16px}.hero .prov>*{flex-shrink:0}}
+.prov{margin-top:12px;font-size:15px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline}.prov a{color:inherit;text-decoration:underline;text-underline-offset:3px}.prov a:hover{text-decoration-thickness:2px}
+@media (max-width:600px){.prov{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;scrollbar-width:none;margin-inline:-16px;padding-inline:16px}.prov>*{flex-shrink:0}}
 svg tspan.din{fill:var(--ink);font-weight:600}
 .dinhint b{color:var(--ink)}
 body[data-side=bistand] .aarvalg{display:none} /* bistandsdataene har sitt eget år */
@@ -393,7 +393,7 @@ body[data-side=bistand] .aarvalg{display:none} /* bistandsdataene har sitt eget 
 @media (max-width:600px){.mtab .sure{white-space:normal;min-width:7em}}
 
 /* Delt lenke rett til en node: kort topp (src/sider.ts) */
-body.dyplenke .hero .lead,body.dyplenke .hero .prov,body.dyplenke .hero .hundred{display:none}body.dyplenke .hero h1{font-size:clamp(22px,3vw,30px);margin-bottom:0}body.dyplenke .hero{padding-bottom:16px}
+body.dyplenke .hero .lead,body.dyplenke .hero .hundred{display:none}body.dyplenke .hero h1{font-size:clamp(22px,3vw,30px);margin-bottom:0}body.dyplenke .hero{padding-bottom:16px}
 
 /* Effektivitet og avvik: hovedfunn, én rangert liste og metoden bak (src/avvik.ts) */
 .hfband{padding-top:8px}
@@ -520,3 +520,24 @@ svg text.forste{fill:var(--accink);font-size:12px;font-weight:500;animation:fors
 .ktab tr.kav td{font-weight:600}.ktab tr.kav td .sure{font-weight:400}
 .avgr .avkort{max-width:520px;margin-bottom:12px}
 @media (max-width:700px){.ktab .mhide{display:none}.ktab table{font-size:13px}.ktab th{white-space:normal;line-height:1.2}.ktab td,.ktab th{padding:7px 3px}.ktab th.num{max-width:72px}}
+.dinskatt{margin:14px 0 18px;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:var(--card,transparent);max-width:720px}
+.dinskatt h2{font-size:18px;margin:0 0 6px}
+.dinskatt label{display:block;font-size:15px;margin-bottom:6px}
+.dinskatt input{font:inherit;font-size:16px;padding:8px 10px;width:100%;max-width:280px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+.dsres{margin:10px 0 4px}
+.dsreg summary{cursor:pointer;font-size:14px}
+.dsreg ul{margin:6px 0;padding-left:18px;font-size:14px}
+.dsreg li{margin:2px 0}
+.top .lang{margin-left:auto;margin-right:12px;font-size:14px;align-self:center}
+@media (max-width:600px){.top .lang{display:none}}
+@media (max-width:600px){
+  .dinskatt{padding:12px 14px;margin:10px 0 12px}.dinskatt h2{font-size:17px}
+}
+.kdinbox{margin:14px 0;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.kdinbox h3{margin:0 0 6px}
+.kdin{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0}
+.kdin input{font:inherit;padding:7px 9px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);max-width:200px}
+/* Forsiden: én setning, søket og treet. Din skatt og eksempler ligger under treet */
+.etterflyt{padding-block:8px 28px}
+.etterflyt .mytax{margin-top:12px}.etterflyt .mytax label{font-size:14px;font-weight:400;color:var(--mut)}
+.etterflyt .mytax input{max-width:200px}

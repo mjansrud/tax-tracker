@@ -178,7 +178,7 @@ const norfund = existsSync(join(ROOT, nfFil)) ? (() => {
 })() : null;
 
 // ---------- Beregnede, nøytrale signaler ----------
-const kr = (x: number) => x >= 1e9 ? `${(x / 1e9).toFixed(1).replace('.', ',')} mrd kr` : `${Math.round(x / 1e6).toLocaleString('nb-NO')} mill. kr`;
+const kr = (x: number) => x >= 1e9 ? `${(x / 1e9).toFixed(1).replace('.', ',')} mrd kr` : `${Math.round(x / 1e6).toLocaleString('nb-NO')} mill kr`;
 const signaler: any[] = [];
 {
   const ledd = liste.filter((a) => a.g >= 0);

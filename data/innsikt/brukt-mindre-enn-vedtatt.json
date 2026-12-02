@@ -5,45 +5,45 @@
  "tall": {
   "verdi": 6275838000,
   "enhet": "kr",
-  "tekst": "6,3 mrd. kr mindre enn vedtatt i 5 kapitler, 2021–2025"
+  "tekst": "6,3 mrd kr mindre enn vedtatt i 5 kapitler, 2021–2025"
  },
- "ingress": "Av 240 kapitler med over 100 mill. kr i budsjettet for 2025 og tall for alle fem årene, traff 38 innenfor ±5 % av vedtaket hvert år. 5 kapitler brukte derimot minst 10 % mindre enn vedtatt hvert eneste år 2021–2025, til sammen 6,3 mrd. kr. Størst er redningshelikoptertjenesten (3,9 mrd. kr).",
+ "ingress": "Av 240 kapitler med over 100 mill. kr i budsjettet for 2025 og tall for alle fem årene, traff 38 innenfor ±5 % av vedtaket hvert år. 5 kapitler brukte derimot minst 10 % mindre enn vedtatt hvert eneste år 2021–2025, til sammen 6,3 mrd kr. Størst er redningshelikoptertjenesten (3,9 mrd kr).",
  "hvorfor_viktig": "Penger som vedtas, men ikke brukes, er bundet opp og kunne vært prioritert til noe annet det året. Når det skjer fem år på rad, er det et spørsmål om bevilgningen er riktig dimensjonert.",
  "metode": "Saldert budsjett og regnskap summeres per kapittel for postene 01–89 (utlån og kapitalposter 90–99 er utelatt). Bare kapitler som hadde saldert budsjett alle fem årene, og minst 100 mill. kr i 2025, er med. Kapittel 2309 Tilfeldige utgifter er tatt ut fordi det er en reserve som etter formålet sjelden brukes. Vi summerer per kapittel og ikke per post, fordi mange poster kan brukes under hverandre («kan nyttes under post …»).",
  "tabell": [
   {
    "Kapittel": "454 Redningshelikoptertjenesten",
-   "Vedtatt 2025": "2,2 mrd. kr",
-   "Brukt 2025": "1,9 mrd. kr",
-   "Mindre enn vedtatt, 2021–2025": "3,9 mrd. kr",
+   "Vedtatt 2025": "2,2 mrd kr",
+   "Brukt 2025": "1,9 mrd kr",
+   "Mindre enn vedtatt, 2021–2025": "3,9 mrd kr",
    "Avvik per år": "−42 % til −14 %"
   },
   {
    "Kapittel": "470 Fri rettshjelp",
-   "Vedtatt 2025": "974 mill. kr",
-   "Brukt 2025": "771 mill. kr",
-   "Mindre enn vedtatt, 2021–2025": "810 mill. kr",
+   "Vedtatt 2025": "974 mill kr",
+   "Brukt 2025": "771 mill kr",
+   "Mindre enn vedtatt, 2021–2025": "810 mill kr",
    "Avvik per år": "−25 % til −14 %"
   },
   {
    "Kapittel": "907 Norsk nukleær dekommisjonering",
-   "Vedtatt 2025": "730 mill. kr",
-   "Brukt 2025": "657 mill. kr",
-   "Mindre enn vedtatt, 2021–2025": "710 mill. kr",
+   "Vedtatt 2025": "730 mill kr",
+   "Brukt 2025": "657 mill kr",
+   "Mindre enn vedtatt, 2021–2025": "710 mill kr",
    "Avvik per år": "−37 % til −10 %"
   },
   {
    "Kapittel": "604 Utviklingstiltak i arbeids- og velferdsforvaltningen",
-   "Vedtatt 2025": "445 mill. kr",
-   "Brukt 2025": "300 mill. kr",
-   "Mindre enn vedtatt, 2021–2025": "567 mill. kr",
+   "Vedtatt 2025": "445 mill kr",
+   "Brukt 2025": "300 mill kr",
+   "Mindre enn vedtatt, 2021–2025": "567 mill kr",
    "Avvik per år": "−37 % til −13 %"
   },
   {
    "Kapittel": "1148 Naturskade - erstatninger",
-   "Vedtatt 2025": "136 mill. kr",
-   "Brukt 2025": "123 mill. kr",
-   "Mindre enn vedtatt, 2021–2025": "318 mill. kr",
+   "Vedtatt 2025": "136 mill kr",
+   "Brukt 2025": "123 mill kr",
+   "Mindre enn vedtatt, 2021–2025": "318 mill kr",
    "Avvik per år": "−79 % til −10 %"
   }
  ],

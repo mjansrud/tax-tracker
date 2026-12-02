@@ -1,6 +1,7 @@
 // Bygger public/data/graph.json fra data/seed, data/prosjekter og eventuelle hentede data i data/raw.
 // Stopper med feil hvis en kontrollsum ikke stemmer: heller ingen oppdatering enn feil tall.
 import { writeFileSync, mkdirSync, existsSync } from 'node:fs';
+import { execSync } from 'node:child_process';
 import { join } from 'node:path';
 import { ROOT, readCsv, readJson, listJson, slug, num } from './lib.ts';
 import type { Graph, GNode, Flyt, Relasjon, Signal, Kilde, SignalType } from '../src/types.ts';
@@ -514,11 +515,42 @@ let landbruk: any = null;
     for (const a of d.avtaler) {
       const k = a.orgnr ?? slug(a.operator);
       const v = per.get(k) ?? { navn: a.operator, orgnr: a.orgnr, sum: 0, avtaler: [] as string[] };
-      v.sum += a.utbetalt; v.avtaler.push(`${a.avtale}: ${(a.utbetalt / 1000).toLocaleString('nb-NO', { maximumFractionDigits: 1 })} mill. kr`);
+      v.sum += a.utbetalt; v.avtaler.push(`${a.avtale}: ${(a.utbetalt / 1000).toLocaleString('nb-NO', { maximumFractionDigits: 1 })} mill kr`);
       per.set(k, v);
     }
     fordel('post-1352-70', [...per.entries()].map(([k, v]) => [`tog-${k}`, v.navn, v.sum,
       { orgType: 'selskap', orgnr: v.orgnr ?? undefined, merknad: `Trafikkavtaler med Jernbanedirektoratet. Utbetalt i ${d.aar}: ${v.avtaler.join('; ')}.` }]), 'selskap', 'persontog-fordeling', 'persontog');
+  }
+}
+
+// 5m2. Private grunnskoler: kap. 228 post 70 fordelt på skoleeierne etter elevtall (Nasjonalt skoleregister, Udir).
+// Statstilskuddet per elev varierer med skolestørrelse og kommune, så beløpet per skoleeier er et anslag.
+if (existsSync(join(ROOT, 'data/seed/privatskoler.json')) && noder['post-228-70'] && !flyt.some((f) => f.fra === 'post-228-70')) {
+  const d = readJson<any>('data/seed/privatskoler.json');
+  kilder.privatskoler = { tittel: d.kilde.tittel, url: d.kilde.url, data: d.kilde.data, type: 'offentlig_primær', hentet: d.hentet, beregning: d.merknad };
+  kilder['privatskoler-fordeling'] = { tittel: `Beregnet: post 228.70 i ${AAR} fordelt på skoleeierne etter elevtall i grunnskolen`, url: d.kilde.url, type: 'beregning',
+    beregning: `Beløp = post 228.70 (private grunnskoler) i saldert budsjett ${AAR} × skoleeierens andel av elevene i private grunnskoler i Nasjonalt skoleregister. `
+      + 'Tilskuddet per elev er høyere for små skoler og varierer med kommunens utgifter, så beløpet er et anslag. Posten dekker også norske skoler i utlandet. De 80 største skoleeierne vises hver for seg.' };
+  const e = (d.eiere as any[]).filter((x) => x.gs > 0).sort((a, b) => b.gs - a.gs);
+  const topp = e.slice(0, 80), rest = e.slice(80);
+  fordel('post-228-70', [
+    ...topp.map((x) => [`privatskole-${x.orgnr}`, titleCaseNo(x.navn), x.gs, { orgType: 'skole', orgnr: x.orgnr,
+      merknad: `${x.gs.toLocaleString('nb-NO')} elever i grunnskolen (${x.skoler.length === 1 ? x.skoler[0] : `${x.skoler.length} skoler`}).` }] as [string, string, number, any]),
+    ['privatskole-andre', `Andre private grunnskoler (${rest.length})`, rest.reduce((t, x) => t + x.gs, 0), { orgType: 'skole' }],
+  ], 'skole', 'privatskoler-fordeling', 'privatskoler');
+}
+
+// 5m3. Private høyskoler: kap. 260 post 70 fordelt etter statstilskuddet hver fikk i siste årsregnskap (DBH tabell 703)
+{
+  const f = listJson('data/seed').filter((x) => /private-hoyskoler-\d{4}\.json$/.test(x)).sort().pop();
+  if (f && noder['post-260-70'] && !flyt.some((x) => x.fra === 'post-260-70')) {
+    const d = readJson<any>(f);
+    kilder['private-hoyskoler'] = { tittel: d.kilde.tittel, url: d.kilde.url, data: d.kilde.data, type: 'offentlig_primær', hentet: d.hentet };
+    kilder['private-hoyskoler-fordeling'] = { tittel: `Beregnet: post 260.70 i ${AAR} fordelt etter statstilskuddet hver høyskole fikk i ${d.aar}`, url: d.kilde.url, type: 'beregning',
+      beregning: `Beløp = post 260.70 i saldert budsjett ${AAR} × høyskolens andel av statstilskuddet fra KD til drift i årsregnskapet for ${d.aar} (DBH tabell 703, note 1). Høyskoler som ikke rapporterer til DBH, er ikke med.` };
+    fordel('post-260-70', (d.institusjoner as any[]).map((x) => [`hoyskole-${x.orgnr}`, x.navn, x.tilskudd,
+      { orgType: 'høyskole', orgnr: x.orgnr, merknad: `Statstilskudd fra KD til drift i ${d.aar}: ${(x.tilskudd / 1e6).toLocaleString('nb-NO', { maximumFractionDigits: 1 })} mill kr.` }] as [string, string, number, any]),
+      'høyskole', 'private-hoyskoler-fordeling', 'private-hoyskoler');
   }
 }
 
@@ -534,7 +566,7 @@ let landbruk: any = null;
     fordel('post-1332-66', d.omrader.map((o: any) => {
       const deler = Object.entries<number>(o.deler), sum = deler.reduce((s, [, v]) => s + v, 0);
       return [`byomrade-${o.id}`, `Byavtalen for ${o.navn}`, Math.round(sum * 1e6), { orgType: 'offentlig', kort: o.navn,
-        merknad: `Pengene går til ${o.parter}. Brukt i ${d.aar}: ${deler.map(([k, v]) => `${k} ${mill(v)} mill. kr`).join('; ')}.` }];
+        merknad: `Pengene går til ${o.parter}. Brukt i ${d.aar}: ${deler.map(([k, v]) => `${k} ${mill(v)} mill kr`).join('; ')}.` }];
     }), 'offentlig', 'byomrader-fordeling', 'byomrader');
   }
 }
@@ -686,7 +718,7 @@ let tilskudd: any = null;
           if (!noder[nid]) add({ id: nid, type: 'mottaker', navn: titleCaseNo(m.navn.toUpperCase()), orgType: 'organisasjon', side: 'ut', kilde: 'tilskudd', beregnet: true, orgnr: m.orgnr || undefined });
           if (m.orgnr) perOrg.set(m.orgnr, nid);
         }
-        if (nid.startsWith('org-')) merk.set(nid, [...(merk.get(nid) ?? []), ...Object.entries<number>(m.ordninger).map(([o, v]) => `${ordn.get(o)?.tittel ?? o} (kap. ${post.replace('.', ', post ')}): ${mill(v)} mill. kr`)]);
+        if (nid.startsWith('org-')) merk.set(nid, [...(merk.get(nid) ?? []), ...Object.entries<number>(m.ordninger).map(([o, v]) => `${ordn.get(o)?.tittel ?? o} (kap. ${post.replace('.', ', post ')}): ${mill(v)} mill kr`)]);
         flow(id, nid, b, 'tilskudd-fordeling'); fordelt += b;
       }
       const andre = Math.floor(inn * p.rest.sum / base);
@@ -859,8 +891,11 @@ if (feil.length) {
   process.exit(1);
 }
 
+// Versjonen som bygges, så et sitat kan vise til nøyaktig de samme tallene (GitHub Actions setter GITHUB_SHA)
+const COMMIT = (() => { if (process.env.GITHUB_SHA) return process.env.GITHUB_SHA; try { return execSync('git rev-parse HEAD', { cwd: ROOT }).toString().trim(); } catch { return undefined; } })();
+
 const graph: Graph = {
-  meta: { aar: AAR, generert: new Date().toISOString(), budsjett: 'Saldert budsjett 2026', total: ut, forbruk, versjon: '0.2' },
+  meta: { aar: AAR, generert: new Date().toISOString(), budsjett: 'Saldert budsjett 2026', total: ut, forbruk, versjon: '0.2', commit: COMMIT },
   kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, direktorer, kostra, virksomheter, stotte, ytelser, kjopere, leverandorer, leverandorerKommunal, landbruk, uh, tilskudd, ytelseDimensjoner, veikostnad, fylker: fylkeTall, dekning, ufulgt: ufulgt.sort((a, b) => b.belop - a.belop).slice(0, 20), kontroll: { antall: kontroller, bygget: new Date().toISOString().slice(0, 10) },
 };
 mkdirSync(join(ROOT, 'public/data'), { recursive: true });
@@ -871,6 +906,34 @@ const kjerne: any = { ...graph };
 for (const k of DETALJER) { detaljer[k] = (graph as any)[k]; kjerne[k] = null; }
 kjerne.meta = { ...graph.meta, detaljer: 'detaljer.json' };
 writeFileSync(join(ROOT, 'public/data/graph.json'), JSON.stringify(kjerne));
+// Første bilde (statskassen med inntektene til venstre og utgiftene til høyre), ferdig regnet ut, så strømmen kan
+// tegnes før hele graph.json er lastet på et tregt mobilnett. Samme regler som view() i src/main.ts: sortert etter
+// beløp, de 12 største og «Øvrige». Appen bytter til de fulle dataene når de kommer, med de samme id-ene.
+{
+  const inn = new Map<string, Flyt[]>(), utF = new Map<string, Flyt[]>();
+  for (const f of flyt) { (utF.get(f.fra) ?? utF.set(f.fra, []).get(f.fra)!).push(f); (inn.get(f.til) ?? inn.set(f.til, []).get(f.til)!).push(f); }
+  for (const m of [inn, utF]) for (const l of m.values()) l.sort((x, y) => y.belop - x.belop);
+  const sumF = (l?: Flyt[]) => (l ?? []).reduce((t, f) => t + f.belop, 0);
+  const verdi = (id: string) => noder[id].belop ?? Math.max(sumF(inn.get(id)), sumF(utF.get(id)));
+  const sigBy = new Map<string, any[]>();
+  for (const sg of signaler) for (const id of sg.noder) (sigBy.get(id) ?? sigBy.set(id, []).get(id)!).push(sg);
+  const dyp = (id: string, sett = new Set<string>()): boolean => {
+    if (sett.has(id)) return false; sett.add(id);
+    if ((sigBy.get(id) ?? []).some((x) => x.styrke !== 'ukjent')) return true;
+    for (const r of relasjoner) if (r.fra === id && (sigBy.get(r.til) ?? []).some((x) => x.styrke !== 'ukjent')) return true;
+    return (utF.get(id) ?? []).some((f) => f.til !== 'statskassen' && dyp(f.til, sett));
+  };
+  const vn = (id: string) => { const n = noder[id]; return { id, label: n.kort ?? n.navn, value: verdi(id), clickable: true, flag: dyp(id), calc: n.beregnet, forbruk: n.side === 'ut' && !n.ikkeForbruk && n.type !== 'prosjekt' && n.type !== 'statskasse',
+    title: n.navn + (n.type === 'post' ? ` (kap. ${n.kap}, post ${n.post})` : n.kap ? ` (kap. ${n.kap})` : '') }; };
+  const side = (l: Flyt[], dir: 'inn' | 'ut') => {
+    const lenke = (f: Flyt) => ({ node: vn(dir === 'ut' ? f.til : f.fra), value: f.belop });
+    if (l.length <= 13) return l.map(lenke);
+    const rest = l.slice(12);
+    return [...l.slice(0, 12).map(lenke), { node: { id: `statskassen--ovrige-${dir}`, label: `Øvrige (${rest.length})`, value: sumF(rest), clickable: true, flag: dir === 'ut' && rest.some((f) => dyp(f.til)), forbruk: false }, value: sumF(rest) }];
+  };
+  const topp = { aar: AAR, forbruk, center: { ...vn('statskassen'), clickable: false }, left: side(inn.get('statskassen') ?? [], 'inn'), right: side(utF.get('statskassen') ?? [], 'ut') };
+  writeFileSync(join(ROOT, 'public/data/topp.json'), JSON.stringify(topp));
+}
 writeFileSync(join(ROOT, 'public/data/detaljer.json'), JSON.stringify(detaljer));
 console.log(`graph.json: ${Object.keys(noder).length} noder, ${flyt.length} flyter, ${signaler.length} signaler, ${Object.keys(prosjekter).length} prosjekter. Alle kontroller OK.`);
 if (existsSync(join(ROOT, 'data/raw'))) console.log('Merk: data/raw finnes, men brukes bare etter at hentede data er kontrollert (se scripts/fetch-all.ts).');

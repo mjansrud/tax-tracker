@@ -13,6 +13,7 @@ import { setupShare, perCapTxt, projectGrowth, population, KPI_KILDE, KPI_AAR } 
 import { setupAvvik } from './avvik.ts';
 import { setupSammenlign } from './sammenlign.ts';
 import { setupForslag, forslagAar } from './forslag.ts';
+import { beregnSkatt, dinSkattHtml, SATSER } from './dinskatt.ts';
 
 const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
 
@@ -398,7 +399,7 @@ const IKON_ID: Record<string, string> = {
 };
 const IKON_ORG: Record<string, string> = {
   kommune: 'map-pin', kommuner: 'map-pin', fylkeskommune: 'map-pin', fylkeskommuner: 'map-pin', helseforetak: 'hospital', 'regionalt helseforetak': 'hospital', foretak: 'hospital',
-  'privat ideelt sykehus': 'hospital', universitet: 'graduation-cap', forskningssektor: 'flask-conical', forskningsmottaker: 'flask-conical', kulturmottaker: 'drama', jordbruk: 'wheat',
+  'privat ideelt sykehus': 'hospital', universitet: 'graduation-cap', 'høyskole': 'graduation-cap', skole: 'graduation-cap', forskningssektor: 'flask-conical', forskningsmottaker: 'flask-conical', kulturmottaker: 'drama', jordbruk: 'wheat',
   jordbruksforetak: 'wheat', organisasjon: 'users', selskap: 'building-2', stiftelse: 'building-2', trossamfunn: 'church', stat: 'flag', virksomhet: 'landmark', offentlig: 'landmark',
 };
 const ikonSvg = (k?: string) => (k && IKON[k] ? `<svg class="pico" viewBox="0 0 24 24" aria-hidden="true">${IKON[k]}</svg>` : '');
@@ -498,13 +499,23 @@ function yours(n: RNode) {
   return `<div class="yours">Av din skatt: <b>${kr((value(n) / G.meta.forbruk) * tax)}</b> i året</div>`;
 }
 
+/** Når signalet ikke har en egen forklaring, vises en generell for typen, merket som generell. */
+const GENERELL: Record<string, string> = {
+  revisjon: 'Riksrevisjonens merknader gjelder ofte rutiner, kontroll og dokumentasjon. En merknad betyr ikke i seg selv at penger er tapt.',
+  overskridelse: 'Kostnader kan øke fordi prosjektet er utvidet eller endret, fordi bygg og anlegg har blitt dyrere enn vanlig prisstigning, eller fordi anslaget var for lavt fra start.',
+  forsinkelse: 'Store prosjekter kan bli forsinket av endret omfang, krevende grunnforhold, leverandørproblemer eller bevisste valg om å utsette for å holde kostnadene nede.',
+  konkurranse: 'Spesialiserte leveranser har få aktuelle leverandører, og få tilbud kan likevel gi riktig pris.',
+  konsulenter: 'Innleid kompetanse kan være billigere enn å ansette for kortvarige behov, for eksempel i store IT- og byggeprosjekter.',
+  kontrakt: 'Kontrakter endres ofte fordi behovet endrer seg underveis.',
+  annet: 'Tallet sier ikke alene om pengene er brukt godt eller dårlig.',
+};
 function sigCard(s: Signal, withGo = false) {
   const tall = s.tall?.length ? `<dl>${s.tall.map((t) => `<div><dt>${esc(t.etikett)}</dt><dd>${esc(t.verdi)}</dd></div>`).join('')}</dl>` : '';
   const src = s.kilder.map((k) => `<a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a>`).join(' · ');
   return `<article class="sig ${s.styrke === 'ukjent' ? 'ukjent' : s.styrke === 'lav' ? 'lav' : ''}">
     <span class="tag">${esc(SIGTYPE[s.type] ?? s.type)}</span>${s.styrke === 'ukjent' ? '<span class="tag calc">Hull i dataene</span>' : ''}
     <h4>${esc(s.tittel)}</h4><p>${esc(s.sammendrag)}</p>${tall}
-    ${s.mulige_forklaringer ? `<p class="why"><b>Kan ha en god grunn:</b> ${esc(s.mulige_forklaringer)}</p>` : ''}
+    ${s.mulige_forklaringer ? `<p class="why"><b>Kan ha en god grunn:</b> ${esc(s.mulige_forklaringer)}</p>` : GENERELL[s.type] ? `<p class="why"><b>Kan ha en god grunn</b> (generelt for denne typen signal, ikke undersøkt for akkurat dette)<b>:</b> ${esc(GENERELL[s.type])}</p>` : ''}
     ${src ? `<p class="s">Kilde: ${src}${s.sikkerhet ? ` · Sikkerhet: ${esc(s.sikkerhet)}` : ''}</p>` : ''}
     ${withGo ? `<button class="go" data-go="${esc(s.noder[0])}">Vis i flyten ›</button>` : ''}</article>`;
 }
@@ -1392,7 +1403,26 @@ function kommuneHtml(kode: string, panel = false) {
     <p>Netto driftsutgifter per innbygger i ${K.aar}: <b>${nok(sumK)}</b>. Snittet for hele landet er ${nok(sumL)}, og den typiske kommunen bruker ${nok(sumM)}.</p>
     <div class="scroll"><table class="ktab"><thead><tr><th>Tjeneste, kr per innbygger</th><th class="num">${esc(k.navn)}</th><th class="num">Snitt i landet</th><th class="num">Typisk kommune</th><th class="kbar"></th></tr></thead><tbody>${rows}</tbody></table></div>
     <p class="kleg"><span><i></i>Kommunen</span><span><i class="hi"></i>Minst 50 % over typisk kommune</span><span><i class="m"></i>Typisk kommune (median). Stolpen er full ved dobbelt så mye.</span></p>
+    ${dinKommuneskatt(k)}
     <p class="sub"><b>Kan ha en god grunn:</b> Små kommuner har høyere faste kostnader per innbygger, og spredt bosetting, mange eldre eller mange barn gir høyere utgifter på enkelte tjenester. Kommunene får derfor ulikt rammetilskudd per innbygger. Høye tall er et spørsmål å stille, ikke bevis på ineffektiv drift.</p>`;
+}
+
+/** «Hva betyr dette for deg?» for kommunen: kommuneskatten av lønna (src/dinskatt.ts) fordelt som kommunens netto driftsutgifter. */
+function dinKommuneskatt(k: { navn: string; v: (number | null)[] }) {
+  let raa = ''; try { raa = localStorage.getItem('skatteflyt:lonn') ?? ''; } catch { /* privat modus */ }
+  const lonn = Number(raa.replace(/[^\d]/g, '')) || 0;
+  const K = G.kostra!;
+  const inp = `<label class="kdin"><span>Din lønn før skatt</span><input id="klonn" inputmode="numeric" autocomplete="off" placeholder="f.eks. 600 000" value="${esc(raa)}"></label>`;
+  if (!lonn) return `<div class="kdinbox"><h3>Hva betyr dette for deg?</h3><p class="sub">Skriv inn lønna di, så ser du hvordan skatten du betaler til kommunen fordeles på tjenestene i ${esc(k.navn)}.</p>${inp}</div>`;
+  const sk = beregnSkatt(lonn);
+  const deler = K.omrader.map((o, i) => ({ navn: o.navn, v: Math.max(0, k.v[i] ?? 0) })).filter((d) => d.v > 0);
+  const tot = deler.reduce((t, d) => t + d.v, 0);
+  if (!tot) return '';
+  const rader = deler.sort((a, b) => b.v - a.v).map((d) => `<tr><td>${esc(d.navn)}</td><td class="num"><b>${kr((d.v / tot) * sk.kommune)}</b></td><td class="num">${pct(d.v / tot)}</td></tr>`).join('');
+  return `<div class="kdinbox"><h3>Hva betyr dette for deg?</h3>${inp}
+    <p>Med ${kr(lonn)} i lønn betaler du om lag <b>${kr(sk.kommune)}</b> i skatt til kommunen (${(SATSER.alminnelig.kommune * 100).toLocaleString('nb-NO')} % av alminnelig inntekt). Fordelt slik ${esc(k.navn)} bruker pengene sine, går det til:</p>
+    <div class="scroll"><table class="ktab tight"><thead><tr><th>Tjeneste</th><th class="num">Din del</th><th class="num">Andel</th></tr></thead><tbody>${rader}</tbody></table></div>
+    <p class="sub">Slik er det regnet: din kommuneskatt × tjenestens andel av kommunens netto driftsutgifter i ${K.aar}. Kommunen har også rammetilskudd fra staten og andre inntekter, så dette viser hvordan pengene brukes, ikke hvilke kroner som går hvor. ${kr(sk.fylke)} går i tillegg til fylket, og ${kr(sk.staten)} til staten (se <a href="#/">pengestrømmen</a>). Utregningen av skatten står under «Hva betyr dette for deg?» på forsiden.</p></div>`;
 }
 
 function kommunePanel(n: RNode) {
@@ -1440,6 +1470,10 @@ function setupKommune() {
     $('kout').innerHTML = kommuneHtml(kode) + (byId.has(`kommune-${kode}`) ? `<p><a href="#n-kommune-${kode}" data-go="kommune-${kode}">Se ${esc(k.navn)} i pengestrømmen</a></p>` : '');
   };
   q.addEventListener('input', draw);
+  // Lønna her er den samme som på forsiden (samme lagring), og tabellen tegnes på nytt når den endres
+  $('kout').addEventListener('input', (e) => { const t = e.target as HTMLInputElement; if (t.id !== 'klonn') return;
+    try { localStorage.setItem('skatteflyt:lonn', t.value); } catch { /* ignorer */ }
+    const pos = t.selectionStart; draw(); const ny = $<HTMLInputElement>('klonn'); ny.focus(); if (pos != null) ny.setSelectionRange(pos, pos); });
   let start = 'Oslo - Oslove';
   try { start = localStorage.getItem('skatteflyt:kommune') ?? start; } catch { /* privat modus */ }
   q.value = start; draw();
@@ -1578,7 +1612,7 @@ function provenance(n: RNode) {
 // ---------- Innledningen på forsiden ----------
 function setupLead() {
   const per = Math.round(G.meta.forbruk / population(G).n / 1000) * 1000;
-  $('lead').innerHTML = `Staten bruker <b>${kr(per)} per innbygger</b> i ${G.meta.aar}. Her kan du følge hver krone ned til hvem som får den, og se hvor Riksrevisjonen og andre har funnet noe som bør sjekkes. Alle tall har kilde og utregning.`;
+  $('lead').innerHTML = `Staten bruker <b>${kr(per)} per innbygger</b> i ${G.meta.aar}: følg hver krone fra statskassen til den som får den, med kilde på hvert tall.`;
 }
 
 // ---------- Prosjekter ----------
@@ -1606,12 +1640,24 @@ async function main() {
   $('panel').innerHTML = '<p class="sub">Laster budsjettdata …</p>';
   // Kjernen (strømmen) hentes først, og detaljene (støtte, innkjøp, KOSTRA m.m.) etterpå, så de ikke deler båndbredden
   // på et tregt mobilnett. Strømmen vises så snart kjernen er klar.
-  const r = await fetch(new URL('data/graph.json', document.baseURI));
+  // Forsiden tegnes først fra topp.json (noen få kB, ferdig regnet ut av scripts/build-graph.ts), så strømmen vises
+  // før hele graph.json er lastet på et tregt mobilnett. Klikk venter til alt er klart.
+  const h0 = rute(), forside = (!h0 || h0 === '/' || h0 === '/budsjett') && !new URLSearchParams(location.search).get('ar');
+  const toppP = forside ? fetch(new URL('data/topp.json', document.baseURI)).then((x) => (x.ok ? x.json() : null)).catch(() => null) : null;
+  const graf = fetch(new URL('data/graph.json', document.baseURI));
+  let klar!: () => void; const erKlar = new Promise<void>((ok) => { klar = ok; });
+  flow = new Flow($('flow') as unknown as SVGSVGElement, $('particles') as HTMLCanvasElement, $('stage'), (id) => { void erKlar.then(() => go(id)); });
+  const topp = toppP && await toppP;
+  if (topp && !byId.size) {
+    let skatt = 0; try { skatt = Number((localStorage.getItem('skatteflyt:skatt') ?? '').replace(/[^\d]/g, '')) || 0; } catch { /* privat modus */ }
+    const vn = (v: any): VNode => ({ ...v, icon: IKON_ID[v.id], din: skatt && v.forbruk ? kr((v.value / topp.forbruk) * skatt) : undefined });
+    flow.render({ center: vn(topp.center), left: topp.left.map((l: any) => ({ ...l, node: vn(l.node) })), right: topp.right.map((l: any) => ({ ...l, node: vn(l.node) })) }, false);
+  }
+  const r = await graf;
   if (!r.ok) throw new Error('Fikk ikke lastet data');
   index(await r.json());
   const det = fetch(new URL('data/detaljer.json', document.baseURI)).then((r) => { if (!r.ok) throw new Error('Fikk ikke lastet detaljene'); return r.json(); });
   setupAar();
-  flow = new Flow($('flow') as unknown as SVGSVGElement, $('particles') as HTMLCanvasElement, $('stage'), go);
   $('panel').addEventListener('input', (e) => {
     const t = e.target as HTMLInputElement; if (t.id !== 'endsl') return;
     const n = byId.get((t.closest('.endr') as HTMLElement).dataset.node!); if (!n) return;
@@ -1636,6 +1682,17 @@ async function main() {
     try { localStorage.setItem('skatteflyt:skatt', ti.value); } catch { /* ignorer */ }
     const n = byId.get(current); if (n && n.type !== 'prosjekt') { panelNode(n); flow.render(view(n.id), false); }
   });
+  // «Hva betyr dette for deg?»: lønn → skatt til staten (src/dinskatt.ts), som fyller inn skattefeltet (#tax)
+  const lonnInp = $<HTMLInputElement>('lonn');
+  const visLonn = (oppdater: boolean) => {
+    const l = Number(lonnInp.value.replace(/[^\d]/g, '')) || 0;
+    if (!l) { $('dsut').innerHTML = ''; return; }
+    const sk = beregnSkatt(l);
+    $('dsut').innerHTML = dinSkattHtml(sk);
+    if (oppdater) { ti.value = Math.round(sk.staten).toLocaleString('nb-NO'); ti.dispatchEvent(new Event('input')); }
+  };
+  try { const l = localStorage.getItem('skatteflyt:lonn'); if (l) { lonnInp.value = l; visLonn(false); } } catch { /* privat modus */ }
+  lonnInp.addEventListener('input', () => { visLonn(true); try { localStorage.setItem('skatteflyt:lonn', lonnInp.value); } catch { /* ignorer */ } });
   let oversikt = false;
   // Mottakertabellen henter hele mottakerregisteret, så den lastes først når siden den ligger på vises
   const visOversikt = (side: string) => { if (side !== 'data' || oversikt) return; oversikt = true;
@@ -1665,6 +1722,10 @@ async function main() {
   const li = (k: { url: string; tittel: string }) => `<li><a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a></li>`;
   $('sources').innerHTML = other.map(li).join('') + (ted.length ? `<li><details><summary>${ted.length} kunngjøringer fra TED (EUs database for offentlige anskaffelser)</summary><ul>${ted.map(li).join('')}</ul></details></li>` : '');
   $('meta').textContent = `${G.meta.budsjett}. Data bygget ${new Date(G.meta.generert).toLocaleDateString('nb-NO')}. ${Object.keys(G.noder).length} noder og ${G.signaler.length} signaler.`;
+  // Fast versjon å vise til: commit-en dataene ble bygget fra, med lenke til nøyaktig den koden og de dataene
+  if (G.meta.commit) { const v = $('versjon'); v.hidden = false;
+    v.innerHTML = `<b>Vis til en fast versjon:</b> tallene du ser, er bygget ${new Date(G.meta.generert).toLocaleDateString('nb-NO', { day: 'numeric', month: 'long', year: 'numeric' })} fra versjon <a href="https://github.com/mjansrud/tax-tracker/tree/${esc(G.meta.commit)}" rel="noopener"><code>${esc(G.meta.commit.slice(0, 7))}</code></a> av koden og dataene. Oppgi den når du siterer, så kan andre bygge nøyaktig de samme tallene.`;
+    $('meta').textContent += ` Versjon ${G.meta.commit.slice(0, 7)}.`; }
   const detaljer = det.then((d) => {
     Object.assign(G, d);
     buildOrgs();
@@ -1680,6 +1741,7 @@ async function main() {
   addEventListener('hashchange', () => { if (rute().startsWith('o-')) detaljer.then(route); else route(); });
   if (rute().startsWith('o-')) await detaljer;
   route();
+  klar();
   await detaljer;
   // Panelet kan ha detaljer (støtte, innkjøp, kommunetall) som kom etter første visning
   const n = byId.get(current); if (n && n.type !== 'prosjekt') { panelNode(n); flow.render(view(n.id)); dimChips(n); const kv = kxValg(n); if (kv.length) settNodeTittel(`${visNavn(n)}: ${kxTekst(kv)} – Skatteflyt`); }
