@@ -238,7 +238,7 @@ export class Flow {
     ce.append('text').attr('class', 'v');
     const cm = ce.merge(c);
     const anchor = xM < W * 0.3 ? 'start' : xM > W * 0.7 ? 'end' : 'middle';
-    cm.select('text.big').attr('x', nw / 2).attr('y', 18 - my).attr('text-anchor', anchor).text(cut(view.center.label, Math.min(W * 0.5, 420)));
+    cm.select('text.big').attr('x', nw / 2).attr('y', 18 - my).attr('text-anchor', anchor).text(cut(view.center.label, anchor === 'middle' ? Math.min(2 * Math.min(xM + nw / 2, W - xM - nw / 2) - 8, 520) : Math.min(W * 0.5, 420)));
     cm.select('text.v').attr('x', nw / 2).attr('y', 34 - my).attr('text-anchor', anchor).text(fmtKr(view.center.value) + (view.center.din ? ` · din del ${view.center.din}` : ''));
     cm.transition(t as any).attr('transform', `translate(${xM},${my})`);
     cm.select('rect').transition(t as any).attr('height', mh);
