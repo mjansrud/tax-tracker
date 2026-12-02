@@ -297,8 +297,8 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
         regel: lr.regel, rang: 'Topplederens godtgjørelse delt på lønnskostnaden per ansatt',
         rader: l.map(({ r, ld }) => ({
           navn: r.navn, lenke: `#o-${r.orgnr}`,
-          tekst: `${ld ? `Topplederen (${ld.rolle.toLowerCase()}) fikk ${kroner(r.leder!)} i samlet godtgjørelse i ${ld.aar}` : `Topplederen fikk ${kroner(r.leder!)} i samlet godtgjørelse`}. Lønnskostnaden per ansatt i virksomheten er ${kroner(r.lonnPerAnsatt ?? r.leder! / r.lederMotSnitt!)}.`,
-          tall: `${nf(r.lederMotSnitt!)} ganger`, under: 'lønnen per ansatt', sort: r.lederMotSnitt!,
+          tekst: `${ld ? `Topplederen (${ld.rolle.toLowerCase()}) fikk ${kroner(r.leder!)} i samlet godtgjørelse i ${ld.aar}` : `Topplederen fikk ${kroner(r.leder!)} i samlet godtgjørelse`}. En ansatt koster i snitt ${kroner(Math.round((r.lonnPerAnsatt ?? r.leder! / r.lederMotSnitt!) / 1e3) * 1e3)} i lønn, pensjon og arbeidsgiveravgift.`,
+          tall: `${nf(r.lederMotSnitt!)} ganger`, under: 'lønnskostnaden per ansatt', sort: r.lederMotSnitt!,
           kilde: ld?.url ? { tittel: `${r.navn}: lederlønn ${ld.aar}`, url: ld.url } : meta.kilder.lederlonn ? { tittel: meta.kilder.lederlonn.tittel, url: meta.kilder.lederlonn.url } : undefined,
         })).sort((a, b) => b.sort - a.sort),
         metode: `${meta.metode.lederMotSnitt} ${lr.regel}`, forbehold: [lr.forbehold],
@@ -336,7 +336,7 @@ function hovedfunn(typer: Type[], idx: any, G: Graph): Funn[] {
   const e = ins('ett-tilbud');
   if (e && has('konkurranse')) {
     const per = String(e.tall?.tekst ?? '').match(/\d{4}–\d{4}/)?.[0];
-    out.push({ id: 'ett-tilbud', type: 'konkurranse', tekst: `${nf(e.tall.verdi, 0)} % av offentlige kontrakter over EØS-terskelen fikk bare ett tilbud${per ? ` i ${per}` : ''}, og ingen konkurranse om prisen`, kilde: e.id });
+    out.push({ id: 'ett-tilbud', type: 'konkurranse', tekst: `${nf(e.tall.verdi, 0)} % av offentlige kontrakter over EØS-terskelen fikk bare ett tilbud${per ? ` i ${per}` : ''}`, kilde: e.id });
   }
   const k = ins('konsulenter-staten'), kt = typer.find((t) => t.id === 'konsulenter');
   if (k && kt) {
