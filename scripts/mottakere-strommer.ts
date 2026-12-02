@@ -10,7 +10,7 @@ import { join } from 'node:path';
 import { ROOT, readCsv, readJson, listJson } from './lib.ts';
 
 export type Art = 'aar' | 'kontrakt' | 'skatt';
-export type StromType = 'bevilgning' | 'tilskudd' | 'stotte' | 'skattefordel' | 'kontrakt-stat' | 'kontrakt-kommune';
+export type StromType = 'bevilgning' | 'tilskudd' | 'bistand' | 'stotte' | 'skattefordel' | 'kontrakt-stat' | 'kontrakt-kommune';
 
 export interface Strom {
   type: StromType; art: Art;
@@ -97,6 +97,26 @@ export function samleStrommer(G: any): Map<string, Rå> {
     for (const [, f] of Object.entries<any>(L.fylker)) for (const t of f.topp) {
       if (!gyldig(t.orgnr) || sett.has(t.orgnr)) continue; sett.add(t.orgnr);
       add(t.orgnr, t.navn, { type: 'tilskudd', art: 'aar', fra: 'Produksjons- og avløsertilskudd i jordbruket', node: 'kap-1150', aar: L.aar, belop: t.sum, kilde: L.kilde });
+    }
+  }
+
+  // 2b) Bistand: avtaler med norske organisasjoner og selskaper (Norad, utbetalt i året), per budsjettpost
+  if (existsSync(join(ROOT, 'public/data/bistand.json')) && existsSync(join(ROOT, 'data/seed/bistand-orgnr.csv'))) {
+    const B = readJson<any>('public/data/bistand.json');
+    const orgnr = new Map(readCsv('data/seed/bistand-orgnr.csv').filter((r) => gyldig(r.orgnr)).map((r) => [r.partner, r.orgnr]));
+    const F = Object.fromEntries(B.afelt.map((f: string, i: number) => [f, i]));
+    const sum = new Map<string, { orgnr: string; navn: string; kap: number; post: number; kr: number; n: number }>();
+    for (const a of B.avtaler) {
+      const p = B.partnere[a[F.p]]; const nr = p && orgnr.get(p.navn); if (!nr || !(a[F.kr] > 0)) continue;
+      const k = `${nr}:${a[F.kap]}:${a[F.post]}`;
+      const e = sum.get(k) ?? { orgnr: nr, navn: p.navn, kap: a[F.kap], post: a[F.post], kr: 0, n: 0 };
+      e.kr += a[F.kr]; e.n++; sum.set(k, e);
+    }
+    for (const e of sum.values()) {
+      const post = `post-${e.kap}-${e.post}`, node = G.noder[post] ? post : G.noder[`kap-${e.kap}`] ? `kap-${e.kap}` : null;
+      const kn = B.kapitler?.[e.kap];
+      add(e.orgnr, e.navn, { type: 'bistand', art: 'aar', fra: `${kn?.navn ?? 'Kap. ' + e.kap}, ${kn?.poster?.[e.post] ?? 'post ' + e.post}`, node, aar: B.meta.aar,
+        belop: e.kr, antall: e.n, kilde: 'bistand-norad', merknad: `Kap. ${e.kap} post ${e.post}` });
     }
   }
 

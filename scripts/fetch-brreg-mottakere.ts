@@ -88,6 +88,27 @@ const csvRader = [...kjent.values()].sort((a, b) => a.node.localeCompare(b.node)
 writeFileSync(join(ROOT, CSV), 'node;navn;orgnr;navn_brreg;metode\n' + csvRader.map((r) => [r.node, r.navn, r.orgnr, r.navn_brreg, r.metode].map((x) => String(x ?? '').replace(/;/g, ',')).join(';')).join('\n') + '\n');
 console.log(`mottaker-orgnr.csv: ${csvRader.filter((r) => r.orgnr).length} av ${csvRader.length} med org.nr. (${nye} nye)`);
 
+// 2b) Norske bistandspartnere fra Norad (organisasjoner og næringsliv) har bare navn: org.nr. via eksakt navnetreff
+if (existsSync(join(ROOT, 'public/data/bistand.json'))) {
+  const B = readJson<any>('public/data/bistand.json');
+  const BCSV = 'data/seed/bistand-orgnr.csv';
+  const før = new Map((existsSync(join(ROOT, BCSV)) ? readCsv(BCSV) : []).map((r) => [r.partner, r]));
+  const aktuelle = B.partnere.filter((p: any) => ['Norske organisasjoner', 'Norsk næringsliv'].includes(p.gruppe) && !før.has(p.navn));
+  await parallelt(aktuelle, 4, async (p: any) => {
+    let r = { partner: p.navn, gruppe: p.gruppe, orgnr: '', navn_brreg: '', metode: 'ikke funnet' };
+    for (const navn of [p.navn.replace(/\s*\([^)]*\)\s*/g, ' ').trim(), p.navn.replace(/\s+Norge$/i, '').trim()]) {
+      const d = await hent(`${ER}enheter?navn=${encodeURIComponent(navn)}&size=20`);
+      const treff = (d?._embedded?.enheter ?? []).filter((e: any) => norm(e.navn) === norm(navn) && !e.slettedato);
+      if (treff.length === 1) { r = { ...r, orgnr: treff[0].organisasjonsnummer, navn_brreg: treff[0].navn, metode: navn === p.navn ? 'eksakt navn' : 'eksakt navn uten «Norge»' }; break; }
+      if (treff.length > 1) r.metode = `flere treff (${treff.length})`;
+    }
+    før.set(p.navn, r);
+  });
+  const rr = [...før.values()].sort((a, b) => a.partner.localeCompare(b.partner));
+  writeFileSync(join(ROOT, BCSV), 'partner;gruppe;orgnr;navn_brreg;metode\n' + rr.map((r) => [r.partner, r.gruppe, r.orgnr, r.navn_brreg, r.metode].map((x) => String(x ?? '').replace(/;/g, ',')).join(';')).join('\n') + '\n');
+  console.log(`bistand-orgnr.csv: ${rr.filter((r) => r.orgnr).length} av ${rr.length} norske partnere med org.nr.`);
+}
+
 // 3) Enhetsopplysninger
 const rå = samleStrommer(G);
 for (const l of readJson<any>('data/lederlonn/lederlonn.json').registreringer ?? []) if (gyldig(l.orgnr) && !rå.has(l.orgnr)) rå.set(l.orgnr, { orgnr: l.orgnr, navn: l.organisasjon, strommer: [], prosjekter: [], kilder: new Set() });

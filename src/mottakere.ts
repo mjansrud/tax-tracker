@@ -48,7 +48,7 @@ const brreg = (orgnr: string) => `https://virksomhet.brreg.no/nb/oppslag/enheter
 const rrApi = (orgnr: string) => `https://data.brreg.no/regnskapsregisteret/regnskap/${orgnr}`;
 const p1 = (x: number) => `${(x * 100).toLocaleString('nb-NO', { maximumFractionDigits: Math.abs(x) < 0.1 ? 1 : 0 })} %`;
 const ganger = (x: number) => `${x.toLocaleString('nb-NO', { maximumFractionDigits: 1 })} ganger`;
-const TYPE: Record<string, string> = { bevilgning: 'Bevilgning eller andel av en budsjettpost', tilskudd: 'Tilskudd', stotte: 'Støtte (Støtteregisteret)', skattefordel: 'Skattefordel', 'kontrakt-stat': 'Kontrakter med staten', 'kontrakt-kommune': 'Kontrakter med kommuner og fylkeskommuner' };
+const TYPE: Record<string, string> = { bevilgning: 'Bevilgning eller andel av en budsjettpost', tilskudd: 'Tilskudd', bistand: 'Bistand (Norad, utbetalt)', stotte: 'Støtte (Støtteregisteret)', skattefordel: 'Skattefordel', 'kontrakt-stat': 'Kontrakter med staten', 'kontrakt-kommune': 'Kontrakter med kommuner og fylkeskommuner' };
 
 /** Plassering i gruppen som en liten skala, med teksten ved siden av */
 function skala(i: Ind | undefined, fmt: (x: number) => string, meta: Meta): string {
