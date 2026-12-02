@@ -553,7 +553,7 @@ function setupKontekst(typer: Type[]) {
     if (!wrap) return;
     let el = document.getElementById('avkontekst');
     if (!el) {
-      el = document.createElement('aside'); el.id = 'avkontekst'; el.className = 'avkont'; el.setAttribute('aria-label', 'Står på avvikslisten');
+      el = document.createElement('section'); el.id = 'avkontekst'; el.className = 'avkont'; el.setAttribute('aria-label', 'Står på avvikslisten');
       wrap.querySelector('.crumbrow')?.after(el) ?? wrap.prepend(el);
     }
     // Listen du kom fra først, ellers der raden står høyest
