@@ -875,7 +875,7 @@ function setupSearch() {
       .map((r) => ({ id: 'org-' + r.orgnr, navn: titleCase(r.navn), s: score(t, r.navn), v: r.aarSum ?? 0, sub: `Mottaker${r.aarSum ? ' · ' + fmtKr(r.aarSum) : ''}` }))
       .sort((a, b) => rang(b) - rang(a)).slice(0, 3);
     const orgHits = [...orgs.values()].filter((o) => !medNode.has(o.orgnr) && (har(o.navn) || o.orgnr === t))
-      .map((o) => { const v = o.stotte.reduce((s, x) => s + x.sum, 0) + o.kontrakter.reduce((s, x) => s + (x.belop ?? 0), 0); return { id: 'org-' + o.orgnr, navn: o.navn, s: score(t, o.navn), v, sub: `Selskap · ${fmtKr(v)}` }; })
+      .map((o) => { const v = o.stotte.reduce((s, x) => s + x.sum, 0) + o.kontrakter.reduce((s, x) => s + (x.belop ?? 0), 0) + (o.kjop ?? []).reduce((s, x) => s + x.sum, 0); return { id: 'org-' + o.orgnr, navn: o.navn, s: score(t, o.navn), v, sub: `Selskap${v > 0 ? ' · ' + fmtKr(v) : ''}` }; })
       .sort((a, b) => rang(b) - rang(a)).slice(0, 3);
     const bHits = bistand.sok(t, norm).map((h) => ({ id: '#' + h.hash, navn: h.navn, s: score(t, h.navn), v: h.kr, sub: `${h.hva} · ${fmtKr(h.kr)}` })).slice(0, 3);
     // Navn først, slik at et søk på et navn lander på noden i strømmen. Funn og signaler kommer etter.
