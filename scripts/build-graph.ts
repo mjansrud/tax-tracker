@@ -271,6 +271,13 @@ if (kostra && existsSync(join(ROOT, 'data/seed/kostra-historikk.json'))) {
     kommuner: Object.fromEntries(Object.keys(kommuner).filter((k) => h.frie.kommuner[k]).map((k) => [k, h.frie.kommuner[k].slice(0, sist + 1)])) } : undefined;
   kostra.historikk = { aar: h.aar.slice(0, sist + 1), landet: h.landet.slice(0, sist + 1), kommuner, grenseendring: h.grenseendring ?? {}, kilde: h.kilde, frie };
 }
+// Økonomisk sosialhjelp per kommune (scripts/fetch-sosialhjelp.ts). Kommunene skal summere til landet; SSB skjuler små tall, så litt kan mangle.
+if (kostra && existsSync(join(ROOT, 'data/seed/sosialhjelp.json'))) {
+  const s = readJson<any>('data/seed/sosialhjelp.json');
+  const sum = Object.values<any>(s.kommuner).reduce((a, k) => a + (k.tilfeller ?? 0), 0);
+  if (sum > s.landet.tilfeller || sum < s.landet.tilfeller * 0.98) feil.push(`Sosialhjelp: kommunene summerer til ${sum}, landet er ${s.landet.tilfeller}`);
+  kostra.sosialhjelp = { aar: s.aar, kilde: s.kilde, landet: s.landet, kommuner: s.kommuner };
+}
 if (kostra) kilder.kostra = { tittel: kostra.kilde.tittel, url: kostra.kilde.url, type: 'offentlig_primær', hentet: String(kostra.oppdatert ?? '').slice(0, 10),
   tabell: `SSB 12362 (netto driftsutgifter, art AGD2), 13553 (rammetilskudd A800 og skatt AG12), 13549 (fylkeskommuner) og 07459 (folketall), år ${kostra.aar}`, beregning: 'Typisk kommune er medianen av alle kommunene. VAR, næring og fellesutgifter er utelatt.' };
 // Hvem får rammetilskuddet: årets beløp fordeles på kommunene og fylkeskommunene etter andelen hver fikk i
