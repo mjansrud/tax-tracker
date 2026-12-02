@@ -46,3 +46,15 @@ Typen «Under budsjett» (`/effektivitet/ubrukt`) bruker analysen `brukt-mindre-
 | 1148 Naturskade – erstatninger | 2021 | 159 000 | 33 382 | −79,0 % | Grunnlag 2021 | Stemmer med analysen (største avvik i raden) |
 
 Tall i 1 000 kr. Stortinget endret flere av bevilgningene i løpet av året (for kap. 454 i 2025: +434 594 i revidert og −398 890 i nysalderingen på post 45). Sammenligningen er mot saldert budsjett, og det står som forbehold.
+
+## Ny type: lønnskostnader (2. desember 2026)
+
+Typen «Lønnskostnader» (`/effektivitet/lonnsvekst`) bruker analysen `staten-vokser`. Lønnskostnadene for 2025 (artskonto 500–516) er summert på nytt fra DFØs originale rådatafil for desember 2025.
+
+| Virksomhet | Orgnr | Analysen | DFØ rådata 2025 | Resultat |
+|---|---|---|---|---|
+| Forsvarsbygg | 975950662 | 1 778 755 536 kr | 1 778 755 535 kr | Stemmer (avrunding) |
+| Politiets sikkerhetstjeneste | 974769484 | 916 191 782 kr | 916 191 783 kr | Stemmer (avrunding) |
+| Helsedirektoratet | 983544622 | 836 935 994 kr | 836 935 994 kr | Stemmer |
+
+Veksten ut over lønnsveksten er også regnet om for Forsvarsbygg: 1 778,8 mill / 1 021,1 mill / (171,4 / 141,0) = 1,433, altså 43 %, som i listen. Indeksen er SSBs årslønnsindeks (tabell 09786) i `data/innsikt/grunnlag/ssb-lonn.csv`.
