@@ -27,7 +27,7 @@ export function sideFor(h: string): string | null {
   if (h === '' || h === '/') return 'budsjett';
   if (h.startsWith('/')) { const p = h.slice(1).split(/[/?]/)[0]; return p in SIDER ? p : GAMLE[p] ?? 'budsjett'; }
   if (/^[npo]-/.test(h)) return 'budsjett';
-  if (h.startsWith('innsikt/') || h.startsWith('s-')) return 'effektivitet';
+  if (h.startsWith('innsikt/') || h.startsWith('s-') || h.startsWith('metode-')) return 'effektivitet'; // metode-<type> bygges av avvik.ts etter første visning
   if (h === 'b' || h.startsWith('b/')) return 'bistand';
   const el = document.getElementById(h);
   return el?.closest<HTMLElement>('[data-page]')?.dataset.page?.split(' ')[0] ?? null;
