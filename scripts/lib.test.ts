@@ -113,6 +113,14 @@ test('Investeringslånene til sykehusbygg står per prosjekt og summerer til pos
   assert.equal(f.reduce((a: number, x: any) => a + x.belop, 0), g.noder['post-732-82'].belop);
 });
 
+test('Øremerkede poster til Forskningsrådet og Enova går til mottakeren', () => {
+  const g = lesGraf();
+  for (const [post, til] of [['post-1850-73', 'mottaker-forskningsradet'], ['post-1410-73', 'mottaker-forskningsradet'], ['post-1825-50', 'mottaker-enova']]) {
+    if (!g.noder[post]) continue;
+    assert.ok(g.flyt.some((f: any) => f.fra === post && f.til === til), `${post} går ikke til ${til}`);
+  }
+});
+
 test('Havbruksfondet fordeles på kommunene og fylkeskommunene', () => {
   const g = lesGraf();
   if (!g.kilder.havbruksfondet) return;
