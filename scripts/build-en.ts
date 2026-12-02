@@ -58,7 +58,8 @@ if (RV && RV.aar === AAR + 1 && RV.sum && RV.omrader?.length === 22) {
   for (const p of RV.partier) if (!PARTI[p]) throw new Error(`Missing English name for party ${p}`);
   for (const o of RV.omrader) if (!OMR[o.nr]) throw new Error(`Missing English name for area ${o.nr}`);
   const b = RV.behandling, idag = new Date().toISOString().slice(0, 10);
-  const status = b?.plenum ? (b.plenum > idag ? ` The Storting is scheduled to vote on the framework on ${datoEn(b.plenum)}.` : ` The Storting voted on the framework on ${datoEn(b.plenum)}.`) : '';
+  // The page is static, so a small script switches to the past tense once the vote date has passed
+  const status = b?.plenum ? (b.plenum > idag ? ` <span data-plenum="${esc(b.plenum)}" data-etter="The Storting voted on the framework on ${esc(datoEn(b.plenum))}.">The Storting is scheduled to vote on the framework on ${datoEn(b.plenum)}.</span><script>document.querySelectorAll('[data-plenum]').forEach(function(e){if(new Date().toISOString().slice(0,10)>=e.dataset.plenum)e.textContent=e.dataset.etter})</script>` : ` The Storting voted on the framework on ${datoEn(b.plenum)}.`) : '';
   const storst = (p: string, tegn: 1 | -1) => { const o = [...RV.omrader].map((o: any) => ({ o, d: o.partier[p] - o.regjeringen })).filter((x) => x.d * tegn > 0).sort((a, c) => (c.d - a.d) * tegn)[0]; if (!o) return '–';
     // Income areas: a higher net figure means less income, so say it in words
     if (o.o.nr === 21) return `${o.d > 0 ? 'Lower' : 'Higher'} taxes and duties, ${bn(Math.abs(o.d))}`;
