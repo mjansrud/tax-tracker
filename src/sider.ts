@@ -11,7 +11,7 @@ export const SIDER: Record<string, string> = {
 };
 /** Sider fra før forenklingen, slik at lenker som er delt fortsatt virker. */
 const GAMLE: Record<string, string> = {
-  forside: 'budsjett', prosjekter: 'effektivitet', innkjop: 'effektivitet', funn: 'effektivitet',
+  forside: 'budsjett', prosjekter: 'data', innkjop: 'data', funn: 'effektivitet',
   stotte: 'data', kommune: 'data', lederlonn: 'data', metode: 'data',
 };
 /** Gamle sider som nå er en del av en større side: rull til seksjonen. */
@@ -61,8 +61,8 @@ function vis() {
   const gammel = h.startsWith('/') ? SEKSJON[h.slice(1)] : undefined;
   const el = gammel ? document.getElementById(gammel) : h && !h.startsWith('/') && !/^[npo]-/.test(h) && !h.startsWith('innsikt/') ? document.getElementById(h) : null;
   // En delt lenke til et funn får funnet som tittel, så fanen og bokmerket sier hva det er
-  const funn = el?.closest('.story');
-  if (funn) document.title = `${`${funn.querySelector('.sbig')?.textContent ?? ''} ${funn.querySelector('h3')?.textContent ?? ''}`.trim()} – Skatteflyt`;
+  const funn = el?.closest('.hf');
+  if (funn) document.title = `${funn.querySelector('.hft')?.textContent ?? ''} – Skatteflyt`;
   if (el) { if (el.hidden && el.tagName === 'SECTION') el.hidden = false; requestAnimationFrame(() => el.scrollIntoView({ block: 'start' })); }
   else if (endret) scrollTo(0, 0);
 }

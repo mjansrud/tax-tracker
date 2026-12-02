@@ -5,14 +5,14 @@ Nettstedet har to hovedvisninger og en side for alt bak dem. Alt ligger i én `i
 | Side | Adresse | Innhold |
 | --- | --- | --- |
 | Følg pengene | `#/` | Pengestrømmen (`flyt`). Du klikker deg ned fra statskassen til område, departement, kapittel, post, virksomhet, prosjekt og selskap. Panelet til høyre viser detaljene. |
-| Effektivitet og avvik | `#/effektivitet` | Rangerte lister: hovedfunn (`funn`), kostnadsutvikling (`prosjekter`), konkurranse i innkjøp (`innkjop`), konsulenter (`konsulenter`), revisjonsfunn (`signaler`) analyser (`innsikt`), budsjett mot regnskap (`regnskap`) og størst økning (`endring`). |
-| Tabeller, data og metode | `#/data` | `stotte`, `kommune`, `lederlonn` og `metode`. Lenket diskret fra bunnen av siden. |
+| Effektivitet og avvik | `#/effektivitet` | Fem hovedfunn (`funn`), én rangert avviksliste (`avvik`) som filtreres på type, og «Slik er det beregnet» (`beregnet`) med regel, forbehold og kilder per type og analysene bak tallene (`innsikt`). Bygges av `src/avvik.ts`. |
+| Tabeller, data og metode | `#/data` | Alle tabellene: `prosjekter`, `regnskap`, `endring`, `innkjop`, `konsulenter`, `signaler`, `mottakere`, `stotte`, `kommune`, `lederlonn` og `metode`. Lenket fra bunnen av siden og fra «Slik er det beregnet». |
 | Bistand | `#/bistand`, `#b…` | Bistandssporet i pengestrømmen. Det nås fra bistandspostene i treet. |
 
 ## Delte lenker virker fortsatt
 
 - `#n-<node>`, `#p-<prosjekt>` og `#o-<orgnr>` åpner pengestrømmen på noden, prosjektet eller selskapet.
-- `#innsikt/<id>` og `#s-<id>` åpner effektivitetssiden ved funnet.
+- `#innsikt/<id>` og `#s-<id>` åpner effektivitetssiden ved funnet. Gamle `#s-<id>` for funn som ikke lenger er hovedfunn, åpner toppen av siden.
 - Sider fra før forenklingen (`#/prosjekter`, `#/innkjop`, `#/funn`, `#/stotte`, `#/kommune`, `#/lederlonn`, `#/metode`, `#/forside`, `#/budsjett`) går til siden innholdet ligger på nå, og ruller til seksjonen.
 - Ankerlenker som `#lederlonn` eller `#signaler` går til siden der seksjonen ligger.
 
@@ -30,7 +30,7 @@ Adressefeltet viser lesbare stier (`src/url.ts`). Internt brukes fortsatt de kor
 | `/folg-pengene/folketrygden/uforhet/uforetrygd` | En node i treet. Stien er navnene fra toppen og ned. Der to søsken heter det samme, får de postnummer eller kapittel på slutten. |
 | `/mottaker/norsk-rikskringkasting` | Mottakerprofilen (slug fra mottakerregisteret, ellers `navn-orgnr`) |
 | `/prosjekt/fornebubanen` | Et prosjekt |
-| `/effektivitet`, `/effektivitet/funn/<id>` | Effektivitet og avvik, og et analysefunn |
+| `/effektivitet`, `/effektivitet/<type>`, `/effektivitet/funn/<id>` | Effektivitet og avvik, én type avvik (`budsjett`, `prosjekter`, `konkurranse`, `konsulenter`, `revisjon`, `mottakere`, `lederlonn`), og et analysefunn |
 | `/tabeller#lederlonn` | Tabeller, data og metode, rullet til en seksjon |
 | `/bistand/…` | Bistandssporet |
 
@@ -45,3 +45,7 @@ GitHub Pages har ingen ruting på tjenersiden, så byggesteget kopierer `index.h
 | `?fylke=Nordland&alder=18-34+år&kjonn=Kvinner` | Grupper valgt i en krysstabell (uføretrygd og AAP). Klikk på et fylke, så en aldersgruppe, så deles gruppen videre opp. Beløpet er fordelt etter antall personer, så det er beregnet. |
 
 `fordelt`, `fylke`, `alder` og `kjonn` fjernes når du går til en annen node.
+
+## Avvikslisten
+
+Hver type avvik i `src/avvik.ts` har en fast regel (lik for alle, satt før vi så resultatet), et rangeringsmål og kilder. Typene leser tallene fra analysene i `data/innsikt/` (CSV-ene), prosjektrammene i `graph.json` og mottakerregisteret (`data/mottakere/indeks.json`). Ny type: legg den til i `lagTyper()` og i `REKKEFOLGE`. Tonen er nøktern: et avvik er et spørsmål, ikke en dom, og ordet «sløsing» brukes ikke.

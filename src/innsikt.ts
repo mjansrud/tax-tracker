@@ -82,6 +82,8 @@ function fromHash() {
   if (!h.startsWith('innsikt/')) return;
   const el = document.getElementById(h);
   if (!el) return;
+  // Analysene ligger inni «Slik er det beregnet» på effektivitetssiden
+  el.closest<HTMLDetailsElement>('details.beregnet')?.setAttribute('open', '');
   const d = el.querySelector('details')!; d.open = true; open(el);
   const t = el.querySelector('h3')?.textContent; if (t) document.title = `${t} – Skatteflyt`;
   el.scrollIntoView({ block: 'start' });
