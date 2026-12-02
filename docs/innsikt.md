@@ -25,6 +25,7 @@ Stabile adresser på nettsiden: `data/innsikt/index.json`, `data/innsikt/<id>.js
 - [Nesten hver femte offentlige kontrakt over EØS-terskelen fikk bare ett tilbud](#ett-tilbud)
 - [Offentlige oppdragsgivere varslet 860 kjøp uten konkurranse over EØS-terskelen i 2024–2025](#uten-konkurranse)
 - [I enkelte markeder vinner én leverandør nesten halvparten av de offentlige konkurransene](#dominerende-leverandorer)
+- [9 leverandører vant minst 5 offentlige kontrakter som eneste tilbyder i 2024–2025, hos minst 3 ulike oppdragsgivere](#eneste-tilbyder)
 - [Lønnskostnadene i staten har vokst 9 % mer enn lønnsveksten siden 2021, og 58 % av økningen er i forsvarssektoren](#staten-vokser)
 - [Statens konsulentkjøp har falt 5 % i faste kroner siden 2021, mens Forsvarsmateriell har mer enn tredoblet sine](#konsulenter-staten)
 - [Riksrevisjonen godkjente ikke 9 statlige årsregnskap uten forbehold for 2025, mot 1 for 2019. 4 av dem er under Forsvarsdepartementet](#riksrevisjonen-forbehold)
@@ -461,6 +462,58 @@ Av 5572 tildelingskunngjøringer over EØS-terskelen i 2024–2025 har vi sett p
 - [Enhetsregisteret (Brønnøysundregistrene): organisasjonsform og sektor for oppdragsgiverne](https://data.brreg.no/enhetsregisteret/api/docs/index.html)
 
 Data: [`data/innsikt/dominerende-leverandorer.csv`](../data/innsikt/dominerende-leverandorer.csv) · Skript: [`analyse/konkurranse.py`](../analyse/konkurranse.py) · Grunnlag hentet 2026-12-01
+
+<a id="eneste-tilbyder"></a>
+### 9 leverandører vant minst 5 offentlige kontrakter som eneste tilbyder i 2024–2025, hos minst 3 ulike oppdragsgivere
+
+**VISMA ENTERPRISE AS vant 13 av 14 som eneste tilbyder**
+
+Av 2714 kunngjorte kontrakter over EØS-terskelen i 2024–2025 med én vinner, fikk 789 (29 %) bare ett tilbud. De fleste leverandørene som vinner slik, gjør det én eller to ganger. 9 leverandører gjorde det minst 5 ganger, hos minst 3 ulike oppdragsgivere. Flest har VISMA ENTERPRISE AS: 13 av 14 kontrakter, hos 13 oppdragsgivere.
+
+*Hvorfor det betyr noe:* Når samme leverandør gang på gang er eneste tilbyder hos forskjellige oppdragsgivere, er det et tegn på at markedet har få aktører, eller at kravene i konkurransene passer best for én leverandør. Det er verdt å spørre om det finnes alternativer.
+
+**Leverandører med minst 5 kontrakter som eneste tilbyder**
+
+| Leverandør | Som eneste tilbyder | Ulike oppdragsgivere |
+|---|---|---|
+| VISMA ENTERPRISE AS | 13 av 14 | 13 |
+| ELKJØP NORGE AS | 10 av 12 | 8 |
+| ATEA AS | 9 av 24 | 9 |
+| GARTNER NORGE AS | 9 av 9 | 9 |
+| LÆRE AS | 8 av 8 | 8 |
+| EGENES BRANNTEKNIKK AS | 8 av 10 | 7 |
+| SOFTWAREONE AS | 7 av 21 | 7 |
+| NORSK SCANIA AS | 6 av 8 | 6 |
+| TINE SA | 6 av 6 | 6 |
+
+**Metode.** Tildelingskunngjøringer i TED 2024–2025 med norsk oppdragsgiver. Vi tar bare med kunngjøringer med én vinner (organisasjonsnummer), der antall tilbud kan kobles til hver delkontrakt. En kontrakt telles som vunnet som eneste tilbyder når alle delkontraktene leverandøren vant, fikk bare ett tilbud. Listen viser leverandører med minst 5 slike kontrakter hos minst 3 ulike oppdragsgivere, rangert etter antall. Rammeavtaler med flere vinnere er utelatt, fordi TED ikke sier hvilken vinner som fikk hvilken delkontrakt.
+
+**Forbehold.**
+
+- Bare kontrakter over EØS-terskelverdiene kunngjøres i TED. Mindre anskaffelser er ikke med.
+- Antall tilbud fylles ut av oppdragsgiveren. Kunngjøringer der feltet mangler, er utelatt.
+- Kontrakter med flere vinnere (de fleste rammeavtaler) er ikke med, så tallene er et nedre anslag.
+- Navnet er dagens navn i Enhetsregisteret. I kunngjøringen kan selskapet stå med et eldre navn (for eksempel Crayon AS, som nå heter SoftwareOne AS, og BS Undervisning AS, som nå heter Lære AS).
+- Når flere oppdragsgivere kjøper sammen, teller vi den første norske oppdragsgiveren med organisasjonsnummer.
+
+**Mulige legitime forklaringer.**
+
+- Lisenser og videreutvikling av egne systemer kan i praksis bare kjøpes fra den som eier produktet.
+- Noen varer og tjenester har få leverandører i Norge.
+- Oppdragsgiveren kan ha kunngjort åpent og gjort alt riktig, uten at flere leverte tilbud.
+
+**Tips til journalister.**
+
+- Les kunngjøringene (publikasjonsnumrene står i CSV-en): er det samme type kjøp hver gang?
+- Har oppdragsgiverne spurt markedet hvorfor ingen andre leverte tilbud?
+
+**Slik etterprøver du.** CSV-en har publikasjonsnumrene for kontraktene der leverandøren var eneste tilbyder. Søk opp et nummer på ted.europa.eu og se «Number of tenders received» og vinneren under resultatet.
+
+**Kilder.**
+
+- [TED (Tenders Electronic Daily), Search API v3: norske tildelingskunngjøringer](https://docs.ted.europa.eu/api/latest/search.html)
+
+Data: [`data/innsikt/eneste-tilbyder.csv`](../data/innsikt/eneste-tilbyder.csv) · Skript: [`analyse/konkurranse.py`](../analyse/konkurranse.py) · Grunnlag hentet 2026-12-01
 
 <a id="staten-vokser"></a>
 ### Lønnskostnadene i staten har vokst 9 % mer enn lønnsveksten siden 2021, og 58 % av økningen er i forsvarssektoren

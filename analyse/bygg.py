@@ -20,7 +20,7 @@ for a in ANALYSER:
     runpy.run_path(str(HER / a), run_name='__main__')
 
 # Rekkefølgen her er rekkefølgen funnene vises i (viktigst først).
-REKKEFØLGE = ['flere-signaler', 'overslag-samme-retning', 'ubrukt-overfort', 'brukt-mindre-enn-vedtatt', 'ett-tilbud', 'uten-konkurranse', 'dominerende-leverandorer', 'staten-vokser', 'konsulenter-staten', 'riksrevisjonen-forbehold']
+REKKEFØLGE = ['flere-signaler', 'overslag-samme-retning', 'ubrukt-overfort', 'brukt-mindre-enn-vedtatt', 'ett-tilbud', 'uten-konkurranse', 'dominerende-leverandorer', 'eneste-tilbyder', 'staten-vokser', 'konsulenter-staten', 'riksrevisjonen-forbehold']
 funn = {p.stem: json.loads(p.read_text()) for p in UT.glob('*.json') if p.stem != 'index'}
 ukjent = sorted(set(funn) - set(REKKEFØLGE))
 if ukjent:

@@ -18,3 +18,18 @@ Stikkprøve av ti rader på `/effektivitet`, kontrollert mot primærkilden 2. de
 Alle ti tallene kan føres tilbake til kilden. Ingen tall på siden var feil. Ett avvik i kilden er meldt videre (punkt 3).
 
 Slik gjentar du: hent kilden fra lenken i raden (eller «Slik er det beregnet»), og regn ut tallet slik regelen for typen sier.
+
+## Ny type: eneste tilbyder (2. desember 2026)
+
+Typen «Eneste tilbyder» (`/effektivitet/leverandorer`) ble kontrollert før publisering. Seks kunngjøringer ble trukket tilfeldig (én per leverandør, frø 7) fra `data/innsikt/eneste-tilbyder.csv` og slått opp i TEDs søke-API på publikasjonsnummer.
+
+| Leverandør | Kunngjøring | Oppdragsgiver i TED | Tilbud | Vinner i TED |
+|---|---|---|---|---|
+| Tine SA | 280463-2024 | Stange, Ringsaker, Hamar, Løten og Elverum kommune | 1 | Tine SA (947942638) |
+| Gartner Norge AS | 285590-2024 | Innovasjon Norge | 1 | Gartner Norge AS (951456306) |
+| Visma Enterprise AS | 627249-2024 | Drangedal kommune | 1 | Visma Enterprise AS (982410339) |
+| SoftwareOne AS | 690770-2024 | Jernbanedirektoratet | 1 | Crayon AS (991124810) |
+| Norsk Scania AS | 654815-2025 | Hvaler kommune | 1 | Norsk Scania AS (879263662) |
+| Lære AS | 242378-2024 | Agder fylkeskommune | 1 | BS Undervisning AS (989639722) |
+
+Alle seks stemmer: ett tilbud, og vinneren har organisasjonsnummeret i listen. To selskaper står med eldre navn i TED (Crayon AS og BS Undervisning AS). Listen bruker dagens navn i Enhetsregisteret, og det står som forbehold under «Slik er det beregnet». Fellesinnkjøp (Tine-kunngjøringen) telles hos den første oppdragsgiveren.
