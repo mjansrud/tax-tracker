@@ -60,7 +60,7 @@ export class Flow {
     });
     svgEl.addEventListener('keydown', (e) => {
       const g = (e.target as Element).closest('g.k') as SVGGElement | null;
-      if (g?.dataset.id && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); this.go(g.dataset.id); }
+      if (g?.dataset.id && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); this.tastatur = true; this.go(g.dataset.id); }
     });
     svgEl.addEventListener('pointerover', (e) => this.hl((e.target as Element).closest('g.k')?.getAttribute('data-key') ?? null));
     svgEl.addEventListener('pointerleave', () => this.hl(null));
@@ -70,6 +70,7 @@ export class Flow {
     this.svg.selectAll<SVGPathElement, Lay>('path.rib').classed('hl', (d) => d.key === key);
   }
 
+  private tastatur = false;
   render(view: View, animate = true) {
     this.view = view;
     const W = this.stage.clientWidth;
@@ -188,6 +189,12 @@ export class Flow {
     cm.transition(t as any).attr('transform', `translate(${xM},${my})`);
     cm.select('rect').transition(t as any).attr('height', mh);
     cm.raise();
+    // Åpnet med tastaturet: noden som hadde fokus, er borte, så fokus flyttes til det første valget videre ned (ellers første valg tilbake)
+    if (this.tastatur) {
+      this.tastatur = false;
+      const neste = nm.filter((d) => d.side === 'R' && !!d.n.clickable).node() ?? nm.filter((d) => !!d.n.clickable).node(); // bare de nye nodene, ikke de som er på vei ut
+      neste?.focus({ preventScroll: true });
+    }
 
     // Partikler
     this.ribs = lays.map((d) => ({ p: d.p, w: d.h }));
