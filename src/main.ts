@@ -492,6 +492,8 @@ function bistandLenke(n: RNode) {
   return `<p class="blink"><a href="#${h}">Hvem fikk pengene? Se avtalene, organisasjonene og landene i ${G.meta.aar - 1} ›</a></p>`;
 }
 
+/** Forklaringene kan ha kildelenker skrevet som [tekst](https://…). Teksten er allerede escapet. */
+const lenker = (s: string) => s.replace(/\[([^\]]+)\]\((https:\/\/[^)\s"]+)\)/g, '<a href="$2" rel="noopener">$1</a>');
 function panelNode(n: RNode) {
   const sigs = deepSignals(n.id);
   const direct = sigBy.get(n.id) ?? [];
@@ -508,7 +510,7 @@ function panelNode(n: RNode) {
     ${tidligereAar() ? '' : underPanel(n)}
     ${provenance(n)}
     ${yours(n)}
-    ${n.forklaring ? `<p>${esc(n.forklaring)}</p>` : n.type === 'post' && n.postgruppe ? `<p>${esc(PG[n.postgruppe][1])}</p>` : ''}
+    ${n.forklaring ? `<p>${lenker(esc(n.forklaring))}</p>` : n.type === 'post' && n.postgruppe ? `<p>${esc(PG[n.postgruppe][1])}</p>` : ''}
     ${bistandLenke(n)}
     ${history(n)}
     ${endring(n)}
