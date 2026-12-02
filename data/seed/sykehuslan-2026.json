@@ -1,0 +1,117 @@
+{
+ "aar": 2026,
+ "hentet": "2026-12-02",
+ "sum": 6992500000,
+ "kilde": {
+  "tittel": "Helse- og omsorgsdepartementet: Oppdragsdokument 2026 til de regionale helseforetakene, avsnitt «Kap 732, post 82 Investeringslån»",
+  "url": "https://www.regjeringen.no/contentassets/bd8a11644b744dec8a8dc452794000e4/oppdragsdokument-2026-hso2.pdf"
+ },
+ "merknad": "Lån tildelt hvert regionalt helseforetak for 2026, per prosjekt slik oppdragsdokumentet lister dem. Summen er lik post 732.82 i saldert budsjett 2026. Helseforetaket er det prosjektet hører til; lånet gis til det regionale helseforetaket.",
+ "prosjekter": [
+  {
+   "prosjekt": "Sunnaas",
+   "helseforetak": "Sunnaas sykehus HF",
+   "rhf": "Helse Sør-Øst RHF",
+   "belop": 40000000,
+   "kilde": "https://www.regjeringen.no/contentassets/bd8a11644b744dec8a8dc452794000e4/oppdragsdokument-2026-hso2.pdf"
+  },
+  {
+   "prosjekt": "Stråle- og somatikkbygg, Sykehuset Østfold",
+   "helseforetak": "Sykehuset Østfold HF",
+   "rhf": "Helse Sør-Øst RHF",
+   "belop": 130000000,
+   "kilde": "https://www.regjeringen.no/contentassets/bd8a11644b744dec8a8dc452794000e4/oppdragsdokument-2026-hso2.pdf"
+  },
+  {
+   "prosjekt": "Somatikkbygg Ahus",
+   "helseforetak": "Akershus universitetssykehus HF",
+   "rhf": "Helse Sør-Øst RHF",
+   "belop": 90000000,
+   "kilde": "https://www.regjeringen.no/contentassets/bd8a11644b744dec8a8dc452794000e4/oppdragsdokument-2026-hso2.pdf"
+  },
+  {
+   "prosjekt": "Videreutvikling Sykehuset Innlandet (Mjøssykehuset)",
+   "helseforetak": "Sykehuset Innlandet HF",
+   "rhf": "Helse Sør-Øst RHF",
+   "belop": 270000000,
+   "kilde": "https://www.regjeringen.no/contentassets/bd8a11644b744dec8a8dc452794000e4/oppdragsdokument-2026-hso2.pdf"
+  },
+  {
+   "prosjekt": "Akuttbygg Kristiansand, Sørlandet sykehus",
+   "helseforetak": "Sørlandet sykehus HF",
+   "rhf": "Helse Sør-Øst RHF",
+   "belop": 473400000,
+   "kilde": "https://www.regjeringen.no/contentassets/bd8a11644b744dec8a8dc452794000e4/oppdragsdokument-2026-hso2.pdf"
+  },
+  {
+   "prosjekt": "Etappe 2 ny sikkerhetspsykiatri OUS",
+   "helseforetak": "Oslo universitetssykehus HF",
+   "rhf": "Helse Sør-Øst RHF",
+   "belop": 107200000,
+   "kilde": "https://www.regjeringen.no/contentassets/bd8a11644b744dec8a8dc452794000e4/oppdragsdokument-2026-hso2.pdf"
+  },
+  {
+   "prosjekt": "Telemark, Skien – strålebygg/somatikk",
+   "helseforetak": "Sykehuset Telemark HF",
+   "rhf": "Helse Sør-Øst RHF",
+   "belop": 103600000,
+   "kilde": "https://www.regjeringen.no/contentassets/bd8a11644b744dec8a8dc452794000e4/oppdragsdokument-2026-hso2.pdf"
+  },
+  {
+   "prosjekt": "Ahus psykisk helsevern",
+   "helseforetak": "Akershus universitetssykehus HF",
+   "rhf": "Helse Sør-Øst RHF",
+   "belop": 64600000,
+   "kilde": "https://www.regjeringen.no/contentassets/bd8a11644b744dec8a8dc452794000e4/oppdragsdokument-2026-hso2.pdf"
+  },
+  {
+   "prosjekt": "Regional sikkerhetsavdeling OUS",
+   "helseforetak": "Oslo universitetssykehus HF",
+   "rhf": "Helse Sør-Øst RHF",
+   "belop": 99500000,
+   "kilde": "https://www.regjeringen.no/contentassets/bd8a11644b744dec8a8dc452794000e4/oppdragsdokument-2026-hso2.pdf"
+  },
+  {
+   "prosjekt": "Nye Oslo universitetssykehus",
+   "helseforetak": "Oslo universitetssykehus HF",
+   "rhf": "Helse Sør-Øst RHF",
+   "belop": 4930300000,
+   "kilde": "https://www.regjeringen.no/contentassets/bd8a11644b744dec8a8dc452794000e4/oppdragsdokument-2026-hso2.pdf"
+  },
+  {
+   "prosjekt": "Ombygging av Årstadhuset ved Haukeland universitetssjukehus",
+   "helseforetak": "Helse Bergen HF",
+   "rhf": "Helse Vest RHF",
+   "belop": 169900000,
+   "kilde": "https://www.regjeringen.no/contentassets/bd8a11644b744dec8a8dc452794000e4/oppdragsdokument-2026-hv-nn.pdf"
+  },
+  {
+   "prosjekt": "Byggetrinn av Haugesund sjukehus",
+   "helseforetak": "Helse Fonna HF",
+   "rhf": "Helse Vest RHF",
+   "belop": 102100000,
+   "kilde": "https://www.regjeringen.no/contentassets/bd8a11644b744dec8a8dc452794000e4/oppdragsdokument-2026-hv-nn.pdf"
+  },
+  {
+   "prosjekt": "Fase 1 av byggetrinn 2 ved nytt sjukehus i Stavanger",
+   "helseforetak": "Helse Stavanger HF",
+   "rhf": "Helse Vest RHF",
+   "belop": 20000000,
+   "kilde": "https://www.regjeringen.no/contentassets/bd8a11644b744dec8a8dc452794000e4/oppdragsdokument-2026-hv-nn.pdf"
+  },
+  {
+   "prosjekt": "Oppgradering og nybygg Ålesund sjukehus",
+   "helseforetak": "Helse Møre og Romsdal HF",
+   "rhf": "Helse Midt-Norge RHF",
+   "belop": 341900000,
+   "kilde": "https://www.regjeringen.no/contentassets/bd8a11644b744dec8a8dc452794000e4/oppdragsdokument-2026-hmn.pdf"
+  },
+  {
+   "prosjekt": "Nybygg og ombygging ved Åsgård, UNN",
+   "helseforetak": "Universitetssykehuset Nord-Norge HF",
+   "rhf": "Helse Nord RHF",
+   "belop": 50000000,
+   "kilde": "https://www.regjeringen.no/contentassets/bd8a11644b744dec8a8dc452794000e4/oppdragsdokument-2026-hn2.pdf"
+  }
+ ]
+}

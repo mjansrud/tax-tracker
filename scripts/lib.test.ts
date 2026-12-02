@@ -105,6 +105,14 @@ test('Landbrukets utviklingsfond fordeles på ordningene', () => {
   assert.equal(f.reduce((a: number, x: any) => a + x.belop, 0), g.flyt.filter((x: any) => x.til === 'post-1150-50').reduce((a: number, x: any) => a + x.belop, 0));
 });
 
+test('Investeringslånene til sykehusbygg står per prosjekt og summerer til posten', () => {
+  const g = lesGraf();
+  if (!g.kilder.sykehuslan) return;
+  const f = g.flyt.filter((x: any) => x.fra === 'post-732-82');
+  assert.ok(f.length >= 10 && f.every((x: any) => x.kilde === 'sykehuslan'));
+  assert.equal(f.reduce((a: number, x: any) => a + x.belop, 0), g.noder['post-732-82'].belop);
+});
+
 test('Helseforetakene: hvert RHF fordeles på sine foretak, og summen stemmer', () => {
   const g = lesGraf();
   for (const rhf of ['helse-sor-ost', 'helse-vest', 'helse-midt-norge', 'helse-nord']) {
