@@ -26,6 +26,7 @@ Tallene ligger i `data/seed/`, og `scripts/build-graph.ts` kontrollerer alle sum
 | Togoperatørene: vederlag per trafikkavtale (kap. 1352.70) | Jernbanedirektoratets årsrapport 2025, tabell 17 (s. 68), skrevet av til `data/seed/persontog-2025.json` | 1000 kr |
 | Byvekst- og belønningsavtalene (kap. 1332.66) per byområde | Statens vegvesens årsrapport 2025, vedlegg 3 (tabell 3–23), skrevet av til `data/seed/byomrader-2025.json` | mill. kr |
 | Hva kommunene bruker penger på, per kommune og tjeneste | SSB, KOSTRA tabell 12362 (netto driftsutgifter, kommunekonsern), hentet med `scripts/fetch-kostra.ts` til `data/seed/kostra.json` | 1000 kr og kr per innbygger |
+| Utviklingen i kommunenes utgifter, de siste seks årene | SSB, KOSTRA tabell 12362, samme tjenesteområder, hentet med `scripts/fetch-kostra-historikk.ts` til `data/seed/kostra-historikk.json`. Kommuner som fikk nytt nummer i 2020 og 2024, føres videre under dagens nummer når navnet er det samme (Våler i Østfold er koblet for hånd). Bygget stopper hvis siste år ikke er likt `kostra.json`. | kr per innbygger, løpende kroner |
 
 ## Kontrollsummer (alle stemmer til kronen)
 - Hvert ledd i pengestrømmen som sender penger videre, sender nøyaktig det det får inn. Negative poster (for eksempel driftsresultat i forvaltningsbedriftene) trekkes fra kapitlet og forklares i panelet. Antallet kontroller vises på siden under «Slik er tallene laget».

@@ -103,6 +103,8 @@ export interface Kostra {
   aar: number; forrige: number; oppdatert: string; kilde: { tittel: string; url: string };
   omrader: { id: string; navn: string; netto1000: number | null; nettoForrige1000: number | null; perInnbygger: number | null }[];
   median: (number | null)[];
+  /** Netto driftsutgifter per innbygger, alle tjenesteområdene til sammen, de siste årene (data/seed/kostra-historikk.json) */
+  historikk?: { aar: number[]; landet: number[]; kommuner: Record<string, (number | null)[]>; grenseendring: Record<string, string>; kilde: { tittel: string; url: string } };
   kommuner: Record<string, { navn: string; v: (number | null)[] }>;
 }
 

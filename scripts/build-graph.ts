@@ -253,6 +253,20 @@ function fordel(fra: string, liste: [string, string, number, any][], type: strin
 
 // 5b. KOSTRA: hva kommunene bruker frie inntekter på (data/seed/kostra.json, scripts/fetch-kostra.ts)
 const kostra = existsSync(join(ROOT, 'data/seed/kostra.json')) ? readJson<any>('data/seed/kostra.json') : null;
+// Utviklingen over flere år (scripts/fetch-kostra-historikk.ts). Siste år skal være det samme tallet som i kostra.json.
+if (kostra && existsSync(join(ROOT, 'data/seed/kostra-historikk.json'))) {
+  const h = readJson<any>('data/seed/kostra-historikk.json');
+  const sist = h.aar.indexOf(kostra.aar);
+  if (sist < 0) feil.push(`KOSTRA-historikk mangler ${kostra.aar}`);
+  const kommuner: Record<string, (number | null)[]> = {};
+  for (const [kode, k] of Object.entries<any>(kostra.kommuner)) {
+    const v = h.kommuner[kode]; if (!v) continue;
+    const sum = k.v.every((x: any) => typeof x === 'number') ? k.v.reduce((s: number, x: number) => s + x, 0) : null;
+    if (sum !== null && sist >= 0 && v[sist] !== sum) feil.push(`KOSTRA-historikk ${kode}: ${v[sist]} i ${kostra.aar}, men ${sum} i kostra.json`);
+    kommuner[kode] = v.slice(0, sist + 1);
+  }
+  kostra.historikk = { aar: h.aar.slice(0, sist + 1), landet: h.landet.slice(0, sist + 1), kommuner, grenseendring: h.grenseendring ?? {}, kilde: h.kilde };
+}
 if (kostra) kilder.kostra = { tittel: kostra.kilde.tittel, url: kostra.kilde.url, type: 'offentlig_primær', hentet: String(kostra.oppdatert ?? '').slice(0, 10),
   tabell: `SSB 12362 (netto driftsutgifter, art AGD2), 13553 (rammetilskudd A800 og skatt AG12), 13549 (fylkeskommuner) og 07459 (folketall), år ${kostra.aar}`, beregning: 'Typisk kommune er medianen av alle kommunene. VAR, næring og fellesutgifter er utelatt.' };
 // Hvem får rammetilskuddet: årets beløp fordeles på kommunene og fylkeskommunene etter andelen hver fikk i
