@@ -133,7 +133,7 @@ for (const p of profiler) {
     const tre = r.filter((x) => x.driftsresultat != null).slice(0, 3);
     if (tre.length >= 2) p.ind.margin3 = { v: tre.reduce((t, x) => t + x.driftsresultat, 0) / tre.reduce((t, x) => t + x.inntekter, 0) };
     const o = off(siste.aar);
-    if (o && o.sum > 0) { p.ind.offAndel = { v: o.sum / I }; if (o.år !== siste.aar) p.merk.push(`offAndel:${o.år}`); }
+    if (o && o.sum > 0) { p.ind.offAndel = { v: o.sum / I, sum: Math.round(o.sum), aar: o.år } as any; if (o.år !== siste.aar) p.merk.push(`offAndel:${o.år}`); }
     if (p.sum.kontrakt > 0 && p.sum.kontraktFra) p.ind.kontraktAndel = { v: p.sum.kontrakt / PERIODE_AAR(p.sum.kontraktFra) / I };
     if (siste.lonn != null && p.ansatte && p.ansatte >= 5) p.ind.lonnPerAnsatt = { v: siste.lonn / p.ansatte };
     if (siste.lonn != null && siste.lonn > 0) p.ind.lonnAndel = { v: siste.lonn / I };
@@ -284,14 +284,23 @@ for (const p of profiler) {
   const s0 = slug(p.navn.replace(/\b(as|asa|sf|hf|rhf|sa|iks|ks|da|ans|nuf|kf|fkf)\b\.?$/i, '').trim()) || p.orgnr;
   const s1 = brukt.has(s0) ? `${s0}-${p.orgnr}` : s0; brukt.add(s1); slugs.set(p.orgnr, s1);
 }
-const FELT = ['slug', 'orgnr', 'navn', 'nace', 'kommune', 'form', 'aarSum', 'aarAar', 'kontrakt', 'skatt', 'inntekter', 'regnAar', 'ansatte', 'margin', 'marginPct', 'lonnPerAnsatt', 'lonnPct', 'offAndel', 'kontraktAndel', 'lederMotSnitt', 'leder', 'avvik', 'status'];
+// Nye felt legges til bakerst, så eldre lesere av indeksen fortsatt virker.
+// aarBeregnet: minst halvparten av aarSum er en beregnet andel (fordelt etter en nøkkel), ikke et oppgitt beløp.
+// offSum/offAar: tilskudd og bevilgninger i året som offAndel bygger på (regnskapsåret eller nærmeste år).
+const FELT = ['slug', 'orgnr', 'navn', 'nace', 'kommune', 'form', 'aarSum', 'aarAar', 'kontrakt', 'skatt', 'inntekter', 'regnAar', 'ansatte', 'margin', 'marginPct', 'lonnPerAnsatt', 'lonnPct', 'offAndel', 'kontraktAndel', 'lederMotSnitt', 'leder', 'avvik', 'status', 'aarBeregnet', 'offSum', 'offAar'];
+const beregnetAndel = (p: Profil, år: number) => {
+  const l = p.s.filter((s) => s.art === 'aar' && s.aar === år && s.belop > 0);
+  const tot = l.reduce((t, s) => t + s.belop, 0);
+  return tot > 0 ? l.filter((s) => s.beregnet).reduce((t, s) => t + s.belop, 0) / tot : 0;
+};
 const rader = profiler.map((p) => {
   const siste = selskap(p)[0]; const år = Object.keys(p.sum.aar).map(Number).sort((a, b) => b - a)[0];
   const top = p.ledere.find((l) => l.topp && l.helaar);
   return [slugs.get(p.orgnr), p.orgnr, p.navn, p.nace, p.kommune, p.form, år ? Math.round(p.sum.aar[år]) : 0, år ?? null, Math.round(p.sum.kontrakt), Math.round(p.sum.skatt),
     siste?.inntekter ?? null, siste?.aar ?? null, p.ansatte, p.ind.margin ? r3(p.ind.margin.v) : null, p.ind.margin?.peer?.pct ?? null,
     p.ind.lonnPerAnsatt ? Math.round(p.ind.lonnPerAnsatt.v) : null, p.ind.lonnPerAnsatt?.peer?.pct ?? null, p.ind.offAndel ? r3(p.ind.offAndel.v) : null,
-    p.ind.kontraktAndel ? r3(p.ind.kontraktAndel.v) : null, p.ind.lederMotSnitt ? r3(p.ind.lederMotSnitt.v) : null, top?.total ?? null, (p as any).avvik.join(','), p.status];
+    p.ind.kontraktAndel ? r3(p.ind.kontraktAndel.v) : null, p.ind.lederMotSnitt ? r3(p.ind.lederMotSnitt.v) : null, top?.total ?? null, (p as any).avvik.join(','), p.status,
+    år ? beregnetAndel(p, år) >= 0.5 : false, (p.ind.offAndel as any)?.sum ?? null, (p.ind.offAndel as any)?.aar ?? null];
 }).filter((r) => (r[6] as number) + (r[8] as number) >= 1e5 || r[10] != null || (r[21] as string));
 // Mottakerne under hver node i strømmen (innkjøpers leverandører, giveres tilskudds- og støttemottakere), slik at treet kan
 // drilles videre fra en virksomhet eller post som ikke har flere ledd i budsjettstrømmen. Bevilgninger er allerede ledd i strømmen.

@@ -61,3 +61,12 @@ test('regnskapsår i feil enhet (1 000 ganger for høyt) forkastes', { skip: !fi
   const p = profil('983974791'); // Helse Nord-Trøndelag HF, 2023 oppgitt i feil enhet i Regnskapsregisteret
   for (const r of p.r ?? []) assert.ok(r.inntekter < 1e11, `${r.aar}: ${r.inntekter}`);
 });
+
+test('indeksen sier når årsbeløpet er beregnet, og hvilket beløp andelen offentlige penger bygger på', { skip: !finnes }, () => {
+  const F: string[] = indeks.felt, rad = (o: string) => Object.fromEntries(F.map((f, i) => [f, indeks.rader.find((r: any[]) => r[1] === o)[i]]));
+  assert.deepEqual(F.slice(0, 23), ['slug', 'orgnr', 'navn', 'nace', 'kommune', 'form', 'aarSum', 'aarAar', 'kontrakt', 'skatt', 'inntekter', 'regnAar', 'ansatte', 'margin', 'marginPct', 'lonnPerAnsatt', 'lonnPct', 'offAndel', 'kontraktAndel', 'lederMotSnitt', 'leder', 'avvik', 'status'], 'eksisterende felt står på samme plass');
+  assert.equal(rad('917587728').aarBeregnet, true); // SJ Norge: post 1352.70 fordelt på togoperatørene
+  const b = rad('931419897'); // Bacon Pictures Oslo: offAndel bygger på 2025, ikke aarAar
+  assert.ok(b.offSum > 0 && b.offAar === b.regnAar);
+  assert.ok(Math.abs(b.offSum / b.inntekter - b.offAndel) < 0.01);
+});
