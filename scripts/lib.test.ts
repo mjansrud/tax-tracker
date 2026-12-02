@@ -97,6 +97,14 @@ test('CO2-kompensasjonen fordeles på foretak med org.nr.', () => {
   assert.ok(g.noder['co2-917537534'], 'Hydro Aluminium AS mangler');
 });
 
+test('Landbrukets utviklingsfond fordeles på ordningene', () => {
+  const g = lesGraf();
+  if (!g.kilder.luf) return;
+  const f = g.flyt.filter((x: any) => x.fra === 'post-1150-50');
+  assert.ok(f.length > 20);
+  assert.equal(f.reduce((a: number, x: any) => a + x.belop, 0), g.flyt.filter((x: any) => x.til === 'post-1150-50').reduce((a: number, x: any) => a + x.belop, 0));
+});
+
 test('Helseforetakene: hvert RHF fordeles på sine foretak, og summen stemmer', () => {
   const g = lesGraf();
   for (const rhf of ['helse-sor-ost', 'helse-vest', 'helse-midt-norge', 'helse-nord']) {

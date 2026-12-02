@@ -1,0 +1,172 @@
+{
+ "aar": 2025,
+ "hentet": "2026-12-02",
+ "sum": 2658315000,
+ "kilde": {
+  "tittel": "Landbruksdirektoratet: Årsrapport Landbrukets utviklingsfond 2025, tabell 3.4 «Utbetalte tilskudd fra fondet i 2025»",
+  "url": "https://www.landbruksdirektoratet.no/nb/filarkiv/arsrapporter/%C3%85rsrapport%20Landbrukets%20utviklingsfond%202025.pdf"
+ },
+ "merknad": "Kolonnen «Utbetalt i 2025», mill. kr, per ordning med forvalteren som står i tabellen. Summen er 2 658,3 mill. kr. Årsregnskapet viser 2 741,2 mill. kr, der differansen i hovedsak er rentestøtte (94,3 mill. kr) og tapsavsetning.",
+ "ordninger": [
+  {
+   "ordning": "Bedriftsretta midlar til investering og utvikling",
+   "forvalter": "Innovasjon Norge",
+   "utbetalt": 1303600000
+  },
+  {
+   "ordning": "Nasjonale tilretteleggingsmidlar",
+   "forvalter": "Landbruksdirektoratet",
+   "utbetalt": 13778000
+  },
+  {
+   "ordning": "Det store norske Grøntløftet",
+   "forvalter": "Landbruksdirektoratet",
+   "utbetalt": 5000000
+  },
+  {
+   "ordning": "Inn på tunet-løftet del 2",
+   "forvalter": "Landbruksdirektoratet",
+   "utbetalt": 498000
+  },
+  {
+   "ordning": "Regionale tilretteleggingsmidlar",
+   "forvalter": "fylkeskommunene",
+   "utbetalt": 61000000
+  },
+  {
+   "ordning": "Bærekraftig matproduksjon i nord",
+   "forvalter": "Landbruks- og matdepartementet",
+   "utbetalt": 20000000
+  },
+  {
+   "ordning": "Arktisk landbruk",
+   "forvalter": "Landbruks- og matdepartementet",
+   "utbetalt": 446000
+  },
+  {
+   "ordning": "Fjellandbruket",
+   "forvalter": "Landbruks- og matdepartementet",
+   "utbetalt": 10556000
+  },
+  {
+   "ordning": "Pilotprosjekt videreutvikling av landbruksutdanning",
+   "forvalter": "fylkeskommunene",
+   "utbetalt": 15000000
+  },
+  {
+   "ordning": "Nasjonal modell for vaksenagronom",
+   "forvalter": "fylkeskommunene",
+   "utbetalt": 2000000
+  },
+  {
+   "ordning": "Regionale kompetansenettverk for lokalmat",
+   "forvalter": "fylkeskommunene",
+   "utbetalt": 17000000
+  },
+  {
+   "ordning": "Forskning og utvikling",
+   "forvalter": "Landbruksdirektoratet",
+   "utbetalt": 66296000
+  },
+  {
+   "ordning": "PRESIS- Presisjonsjordbruk i praksis",
+   "forvalter": "Landbruks- og matdepartementet",
+   "utbetalt": 4244000
+  },
+  {
+   "ordning": "Stiftinga Norsk Mat",
+   "forvalter": "Stiftelsen Norsk Mat",
+   "utbetalt": 78000000
+  },
+  {
+   "ordning": "Utviklingsprogrammet",
+   "forvalter": "Innovasjon Norge",
+   "utbetalt": 83545000
+  },
+  {
+   "ordning": "Bondens marked og Norsk Gardsost",
+   "forvalter": "Innovasjon Norge",
+   "utbetalt": 3000000
+  },
+  {
+   "ordning": "Verdiskapingsprogrammet for fornybar energi og teknologiutvikling i landbruket",
+   "forvalter": "Landbruksdirektoratet",
+   "utbetalt": 145562000
+  },
+  {
+   "ordning": "Skogbruk",
+   "forvalter": "Landbruks- og matdepartementet",
+   "utbetalt": 311961000
+  },
+  {
+   "ordning": "Oppfølging av handlingsplan mot villsvin",
+   "forvalter": "statsforvalterne",
+   "utbetalt": 2500000
+  },
+  {
+   "ordning": "Midlar til konfliktføreb. tiltak jordbruk/reindrift",
+   "forvalter": "Landbruksdirektoratet",
+   "utbetalt": 4363000
+  },
+  {
+   "ordning": "Spesielle miljøtiltak i jordbruket (SMIL)",
+   "forvalter": "Landbruksdirektoratet",
+   "utbetalt": 184279000
+  },
+  {
+   "ordning": "Drenering",
+   "forvalter": "Landbruksdirektoratet",
+   "utbetalt": 140203000
+  },
+  {
+   "ordning": "MetanHUB",
+   "forvalter": "Landbruksdirektoratet",
+   "utbetalt": 10000000
+  },
+  {
+   "ordning": "Tilskott til tiltak i beiteområde",
+   "forvalter": "Landbruksdirektoratet",
+   "utbetalt": 32194000
+  },
+  {
+   "ordning": "Handlingsplan for plantevernmidlar",
+   "forvalter": "Landbruksdirektoratet",
+   "utbetalt": 11862000
+  },
+  {
+   "ordning": "Klima- og miljøprogram",
+   "forvalter": "Landbruksdirektoratet",
+   "utbetalt": 34678000
+  },
+  {
+   "ordning": "Klimasmart landbruk",
+   "forvalter": "Landbruksdirektoratet",
+   "utbetalt": 9838000
+  },
+  {
+   "ordning": "Biogass",
+   "forvalter": "Landbruksdirektoratet",
+   "utbetalt": 17740000
+  },
+  {
+   "ordning": "Verdensarvområda og utvalde kulturlandskap",
+   "forvalter": "Landbruksdirektoratet og statsforvalterne",
+   "utbetalt": 47318000
+  },
+  {
+   "ordning": "Utviklingstiltak innen økologisk jordbruk",
+   "forvalter": "Landbruksdirektoratet",
+   "utbetalt": 15300000
+  },
+  {
+   "ordning": "Tilskudd til utdanningstilbud i håndtverksysting",
+   "forvalter": "Landbruksdirektoratet",
+   "utbetalt": 2000000
+  },
+  {
+   "ordning": "Administrasjonskostnader",
+   "forvalter": "Landbruksdirektoratet",
+   "utbetalt": 4554000
+  }
+ ]
+}

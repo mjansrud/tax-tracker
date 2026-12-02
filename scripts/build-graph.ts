@@ -646,6 +646,23 @@ let landbruk: any = null;
   }
 }
 
+// 5i4. Landbrukets utviklingsfond (kap. 1150 post 50): utbetalt per ordning i fondets årsrapport, med forvalteren
+{
+  const f = listJson('data/seed').filter((x) => /luf-\d{4}\.json$/.test(x)).sort().pop();
+  if (f && noder['post-1150-50'] && !flyt.some((x) => x.fra === 'post-1150-50')) {
+    const d = readJson<any>(f);
+    kilder.luf = { tittel: d.kilde.tittel, url: d.kilde.url, type: 'offentlig_primær', hentet: d.hentet, tabell: 'Tabell 3.4, kolonnen «Utbetalt i 2025»', beregning: d.merknad };
+    kilder['luf-fordeling'] = { tittel: `Beregnet: tilskuddet til Landbrukets utviklingsfond i ${AAR} fordelt etter utbetalingene per ordning i ${d.aar}`, url: d.kilde.url, type: 'beregning',
+      beregning: `Beløp = post 1150.50 i saldert budsjett ${AAR} × ordningens andel av utbetalingene fra fondet i ${d.aar}. Forvalteren fordeler pengene videre til søkerne.` };
+    const ORG: Record<string, string> = { 'Stiftelsen Norsk Mat': '990675627' };
+    fordel('post-1150-50', d.ordninger.map((o: any) => {
+      const orgnr = o.ordning === 'Stiftinga Norsk Mat' ? ORG[o.forvalter] : undefined;
+      return [`luf-${slug(o.ordning)}`, orgnr ? 'Stiftelsen Norsk Mat' : o.ordning, o.utbetalt,
+        { orgType: orgnr ? 'stiftelse' : 'ordning', ...(orgnr ? { orgnr } : { merknad: `Forvaltes av ${o.forvalter}, som fordeler pengene videre til søkerne.` }) }];
+    }), 'ordning', 'luf-fordeling', 'luf');
+  }
+}
+
 // 5m. Persontog: kap. 1352 post 70 fordelt på togoperatørene etter utbetalt vederlag (Jernbanedirektoratets årsrapport)
 {
   const f = listJson('data/seed').filter((x) => /persontog-\d{4}\.json$/.test(x)).sort().pop();
