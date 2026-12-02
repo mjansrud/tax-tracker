@@ -264,6 +264,10 @@ test('Ytelsesdimensjoner: uføretrygd og AAP kan deles opp, med kilde og uttrekk
     assert.equal(ung.length, 1, `${y.node}: unge i Nordland`);
     assert.ok(ung[0].antall > 0 && ung[0].prosent > 0);
   }
+  // Alderspensjon: dimensjonene vises, men beløpet fordeles ikke etter antall (pensjonen per person varierer for mye)
+  const ap = Y.find((y: any) => y.node === 'kap-2670');
+  assert.ok(ap && ap.fordel === false && ap.fordelGrunn, 'alderspensjon skal ha fordel: false med grunn');
+  for (const id of ['kjonn', 'alder', 'fylke', 'bosetting']) assert.ok(ap.dimensjoner.some((d: any) => d.id === id), `alderspensjon/${id}`);
   // «Kommune (aldersjustert)» for begge ytelsene, med alle kommunene; grunnlaget sendes ikke til appen
   for (const y of Y.filter((y: any) => ['post-2655-70', 'post-2651-70'].includes(y.node))) {
     const kj = y.dimensjoner.find((d: any) => d.id === 'kommune-aldersjustert'), km = y.dimensjoner.find((d: any) => d.id === 'kommune');

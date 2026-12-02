@@ -18137,6 +18137,373 @@
      }
     ]
    }
+  },
+  {
+   "node": "kap-2670",
+   "navn": "Alderspensjon",
+   "hvem": "alderspensjonister",
+   "dimensjoner": [
+    {
+     "id": "kjonn",
+     "navn": "Kjønn",
+     "aar": "2025",
+     "kilde": {
+      "tittel": "SSB 11725: Alderspensjonister, etter kjønn, alder og utdanningsnivå 2015-2025",
+      "url": "https://www.ssb.no/statbank/table/11725",
+      "data": "https://data.ssb.no/api/v0/no/table/11725"
+     },
+     "uttrekk": "62 år eller eldre, Utdanningsnivå i alt, 2025",
+     "rader": [
+      {
+       "navn": "Kvinner",
+       "antall": 526113,
+       "prosent": 78.9
+      },
+      {
+       "navn": "Menn",
+       "antall": 497078,
+       "prosent": 81.5
+      }
+     ],
+     "rekkefolge": "fast",
+     "maal": "Andel av befolkningen i gruppen",
+     "total": {
+      "antall": 1023191,
+      "prosent": 80.1
+     }
+    },
+    {
+     "id": "alder",
+     "navn": "Alder",
+     "aar": "2025",
+     "kilde": {
+      "tittel": "SSB 11725: Alderspensjonister, etter kjønn, alder og utdanningsnivå 2015-2025",
+      "url": "https://www.ssb.no/statbank/table/11725",
+      "data": "https://data.ssb.no/api/v0/no/table/11725"
+     },
+     "uttrekk": "Begge kjønn, Utdanningsnivå i alt, 2025",
+     "rader": [
+      {
+       "navn": "62 år",
+       "antall": 14338,
+       "prosent": 21.5
+      },
+      {
+       "navn": "63 år",
+       "antall": 14717,
+       "prosent": 22.8
+      },
+      {
+       "navn": "64 år",
+       "antall": 16327,
+       "prosent": 25.8
+      },
+      {
+       "navn": "65 år",
+       "antall": 18491,
+       "prosent": 29.8
+      },
+      {
+       "navn": "66 år",
+       "antall": 20563,
+       "prosent": 33.5
+      },
+      {
+       "navn": "67 år",
+       "antall": 52552,
+       "prosent": 87.3
+      },
+      {
+       "navn": "68 år",
+       "antall": 55490,
+       "prosent": 95.2
+      },
+      {
+       "navn": "69 år",
+       "antall": 56135,
+       "prosent": 96.5
+      },
+      {
+       "navn": "70-74 år",
+       "antall": 259426,
+       "prosent": 98.6
+      },
+      {
+       "navn": "75-79 år",
+       "antall": 232738,
+       "prosent": 99.1
+      },
+      {
+       "navn": "80-84 år",
+       "antall": 155589,
+       "prosent": 99.3
+      },
+      {
+       "navn": "85 år eller eldre",
+       "antall": 126825,
+       "prosent": 98.9
+      }
+     ],
+     "rekkefolge": "fast",
+     "maal": "Andel av befolkningen i gruppen",
+     "merknad": "Fra 62 år kan man ta ut alderspensjon hvis man har tjent opp nok. Fra 67 år får alle med botid i Norge minst garantipensjon. Andelen under 67 år viser hvor mange som tar ut pensjonen tidlig, ofte ved siden av arbeid.",
+     "total": {
+      "antall": 1023191,
+      "prosent": 80.1
+     }
+    },
+    {
+     "id": "utdanning",
+     "navn": "Utdanning",
+     "aar": "2025",
+     "kilde": {
+      "tittel": "SSB 11725: Alderspensjonister, etter kjønn, alder og utdanningsnivå 2015-2025",
+      "url": "https://www.ssb.no/statbank/table/11725",
+      "data": "https://data.ssb.no/api/v0/no/table/11725"
+     },
+     "uttrekk": "Begge kjønn, 62 år eller eldre, 2025",
+     "rader": [
+      {
+       "navn": "Grunnskolenivå",
+       "antall": 221976,
+       "prosent": 78.9
+      },
+      {
+       "navn": "Videregående skolenivå",
+       "antall": 514205,
+       "prosent": 84.7
+      },
+      {
+       "navn": "Universitets- og høgskolenivå",
+       "antall": 278727,
+       "prosent": 75.6
+      },
+      {
+       "navn": "Uoppgitt eller ingen fullført utdanning",
+       "antall": 8283,
+       "prosent": 40.9
+      }
+     ],
+     "rekkefolge": "fast",
+     "maal": "Andel av befolkningen i gruppen",
+     "total": {
+      "antall": 1023191,
+      "prosent": 80.1
+     }
+    },
+    {
+     "id": "fylke",
+     "navn": "Fylke",
+     "aar": "2025",
+     "kilde": {
+      "tittel": "SSB 11724: Alderspensjonister, etter kjønn og alder (F) 2015-2025",
+      "url": "https://www.ssb.no/statbank/table/11724",
+      "data": "https://data.ssb.no/api/v0/no/table/11724"
+     },
+     "uttrekk": "Begge kjønn, 62 år eller eldre, 2025",
+     "rader": [
+      {
+       "navn": "Østfold",
+       "antall": 63915,
+       "prosent": 80.5
+      },
+      {
+       "navn": "Akershus",
+       "antall": 122712,
+       "prosent": 78
+      },
+      {
+       "navn": "Oslo - Oslove",
+       "antall": 89415,
+       "prosent": 75
+      },
+      {
+       "navn": "Innlandet",
+       "antall": 87719,
+       "prosent": 81.8
+      },
+      {
+       "navn": "Buskerud",
+       "antall": 53121,
+       "prosent": 80.7
+      },
+      {
+       "navn": "Vestfold",
+       "antall": 54459,
+       "prosent": 80.8
+      },
+      {
+       "navn": "Telemark",
+       "antall": 39219,
+       "prosent": 82
+      },
+      {
+       "navn": "Agder",
+       "antall": 60214,
+       "prosent": 80.4
+      },
+      {
+       "navn": "Rogaland",
+       "antall": 82619,
+       "prosent": 80.7
+      },
+      {
+       "navn": "Vestland",
+       "antall": 121516,
+       "prosent": 81.2
+      },
+      {
+       "navn": "Møre og Romsdal",
+       "antall": 57135,
+       "prosent": 82.2
+      },
+      {
+       "navn": "Trøndelag - Trööndelage",
+       "antall": 90891,
+       "prosent": 80.9
+      },
+      {
+       "navn": "Nordland - Nordlánnda",
+       "antall": 52859,
+       "prosent": 80.9
+      },
+      {
+       "navn": "Troms - Romsa - Tromssa",
+       "antall": 33014,
+       "prosent": 80
+      },
+      {
+       "navn": "Finnmark - Finnmárku - Finmarkku",
+       "antall": 14383,
+       "prosent": 79.1
+      }
+     ],
+     "rekkefolge": "antall",
+     "maal": "Andel av befolkningen i gruppen",
+     "merknad": "Andel av befolkningen 62 år og eldre. Bare pensjonister som er registrert bosatt i Norge er fordelt på fylke.",
+     "total": {
+      "antall": 1023191,
+      "prosent": 80.1
+     }
+    },
+    {
+     "id": "bosetting",
+     "navn": "Bor i Norge eller utlandet",
+     "aar": "2025",
+     "kilde": {
+      "tittel": "SSB 11722: Alderspensjonister, etter bosettingsstatus 2015-2025",
+      "url": "https://www.ssb.no/statbank/table/11722",
+      "data": "https://data.ssb.no/api/v0/no/table/11722"
+     },
+     "uttrekk": ", 2025",
+     "rader": [
+      {
+       "navn": "Bosatt i Norge",
+       "antall": 1023191,
+       "prosent": null
+      },
+      {
+       "navn": "Bor i utlandet",
+       "antall": 105282,
+       "prosent": null
+      }
+     ],
+     "rekkefolge": "fast",
+     "maal": null,
+     "merknad": "Alderspensjon kan tas med til utlandet. «Bor i utlandet» er pensjonister som ikke er registrert bosatt i Norge. De andre inndelingene gjelder bare dem som bor i Norge.",
+     "total": {
+      "antall": 1128473,
+      "prosent": null
+     }
+    },
+    {
+     "id": "landbakgrunn",
+     "navn": "Landbakgrunn (62–74 år)",
+     "aar": "2025",
+     "kilde": {
+      "tittel": "SSB 11744: Alderspensjonister, etter kjønn, alder, landbakgrunn og pensjonsgrad 2015-2025",
+      "url": "https://www.ssb.no/statbank/table/11744",
+      "data": "https://data.ssb.no/api/v0/no/table/11744"
+     },
+     "uttrekk": "Begge kjønn, 62-74 år, Alle pensjonsgrader, 2025",
+     "rader": [
+      {
+       "navn": "Innvandrere fra Norden, EU/EFTA, Storbritannia, USA, Canada, Australia og New Zealand",
+       "antall": 15652,
+       "prosent": null
+      },
+      {
+       "navn": "Innvandrere fra resten av Europa, Afrika, Asia, Latin-Amerika og Oseania",
+       "antall": 20559,
+       "prosent": null
+      },
+      {
+       "navn": "Resten av befolkningen (ikke innvandrere)",
+       "antall": 471828,
+       "prosent": null
+      }
+     ],
+     "rekkefolge": "fast",
+     "maal": null,
+     "merknad": "SSB fordeler bare pensjonister fra 62 til 74 år etter landbakgrunn. Tallene er antall personer.",
+     "total": {
+      "antall": 508039,
+      "prosent": null
+     }
+    },
+    {
+     "id": "pensjonsgrad",
+     "navn": "Pensjonsgrad (62–74 år)",
+     "aar": "2025",
+     "kilde": {
+      "tittel": "SSB 11730: Alderspensjonister, etter kjønn, alder og pensjonsgrad 2015-2025",
+      "url": "https://www.ssb.no/statbank/table/11730",
+      "data": "https://data.ssb.no/api/v0/no/table/11730"
+     },
+     "uttrekk": "Begge kjønn, 62-74 år, 2025",
+     "rader": [
+      {
+       "navn": "20 prosent",
+       "antall": 9999,
+       "prosent": null
+      },
+      {
+       "navn": "40 prosent",
+       "antall": 1823,
+       "prosent": null
+      },
+      {
+       "navn": "50 prosent",
+       "antall": 3496,
+       "prosent": null
+      },
+      {
+       "navn": "60 prosent",
+       "antall": 2353,
+       "prosent": null
+      },
+      {
+       "navn": "80 prosent",
+       "antall": 4048,
+       "prosent": null
+      },
+      {
+       "navn": "100 prosent",
+       "antall": 486320,
+       "prosent": null
+      }
+     ],
+     "rekkefolge": "fast",
+     "maal": null,
+     "merknad": "Hvor stor del av pensjonen som tas ut. Med gradert uttak kan resten tas ut senere, og pensjonen blir da høyere per år.",
+     "total": {
+      "antall": 508039,
+      "prosent": null
+     }
+    }
+   ],
+   "fordel": false,
+   "fordelGrunn": "Pengestrømmen deles ikke opp etter disse gruppene, fordi pensjonen per person varierer mye med tidligere inntekt og botid. Antall personer sier derfor lite om hvor mye av pengene hver gruppe får."
   }
  ]
 }
