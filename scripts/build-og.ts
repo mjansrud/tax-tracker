@@ -45,14 +45,14 @@ for (const n of byId.values()) {
   if (n.id === 'statskassen' || n.synth) continue;
   const s = sti.nodeSti(n.id);
   if (!s) continue;
-  const v = verdi(n), navn = n.kort ?? n.navn;
+  const v = verdi(n), navn = n.kort ?? n.navn, vis = n.type === 'post' && n.kort ? n.kort : n.navn;
   const rel = (n.type === 'prosjekt' ? 'prosjekt/' + sti.nslug(n) : 'folg-pengene/' + s.join('/'));
   const beskr = n.type === 'prosjekt'
     ? `${n.navn}: kostnadsramme, endringer over tid og hvem som har fått kontraktene. Med kilde på hvert tall.`
     : n.side === 'inn'
-      ? `${n.navn}: ${fmtKr(v)} inn til staten i ${AAR}. Se hvor pengene kommer fra, med kilde og utregning på hvert tall.`
-      : `${n.navn}: ${fmtKr(v)} i statsbudsjettet for ${AAR}. Følg pengene videre til hvem som får dem, med kilde og utregning på hvert tall.`;
-  side(rel, `${n.navn} – Skatteflyt`, n.type === 'prosjekt' || !v ? navn : `${navn}: ${fmtKr(v)}`, beskr);
+      ? `${vis}: ${fmtKr(v)} inn til staten i ${AAR}. Se hvor pengene kommer fra, med kilde og utregning på hvert tall.`
+      : `${vis}: ${fmtKr(v)} i statsbudsjettet for ${AAR}. Følg pengene videre til hvem som får dem, med kilde og utregning på hvert tall.`;
+  side(rel, `${vis} – Skatteflyt`, n.type === 'prosjekt' || !v ? navn : `${navn}: ${fmtKr(v)}`, beskr);
   antall++;
 }
 side('effektivitet', 'Effektivitet og avvik – Skatteflyt', 'Effektivitet og avvik i statsbudsjettet',

@@ -93,7 +93,7 @@ export function setupSammenlign(c: SamCtx) {
     const hvor = f >= 1.995 ? `${f.toLocaleString('nb-NO', { maximumFractionDigits: f >= 10 ? 0 : 1 })} ganger så mye som` : `${pct(f - 1)} mer enn`;
     const ka = na.orgType === 'kommune' ? na.kommune?.innbyggere : null, kb = nb.orgType === 'kommune' ? nb.kommune?.innbyggere : null;
     const perInnb = ka && kb ? ` Per innbygger er det ${Math.round(va / ka).toLocaleString('nb-NO')} kr mot ${Math.round(vb / kb).toLocaleString('nb-NO')} kr.` : '';
-    const faste = a.aar !== b.aar ? ' Beløpene er i løpende kroner, så noe av forskjellen er prisstigning.' : '';
+    const faste = a.aar !== b.aar ? ' Beløpene er ikke justert for prisstigning, så noe av forskjellen er prisstigning.' : '';
     return `<p class="samsetn"><b>${esc(st)}</b> ${ys < AAR ? 'hadde' : 'har'} ${fmtKr(vs)}, ${hvor} <b>${esc(li)}</b> (${fmtKr(vl)}). Forskjellen er ${fmtKr(vs - vl)}.${perInnb}${faste}</p>`;
   };
 

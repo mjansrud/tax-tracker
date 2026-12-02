@@ -73,11 +73,11 @@ function history(n: RNode) {
     const under = (outF.get(n.id) ?? []).map((f) => byId.get(f.til)).filter((c): c is RNode => !!c && !c.synth && (c.historikk?.[py] !== undefined || c.type === 'kapittel'));
     const best = under.map((c) => ({ c, d: baseValue(c) - (c.historikk?.[py] ?? 0), ny: c.historikk?.[py] === undefined })).filter((x) => Math.sign(x.d) === Math.sign(d)).sort((x, y) => Math.abs(y.d) - Math.abs(x.d))[0];
     if (under.length > 1 && best && Math.abs(best.d) >= Math.abs(d) / 3)
-      storst = ` Størst endring: <a href="#n-${esc(best.c.id)}">${esc(best.c.navn)}</a>, ${best.d >= 0 ? '+' : '−'}${fmtKr(Math.abs(best.d))}${best.ny ? ` (nytt kapittel i ${G.meta.aar}, pengene kan ha ligget i et annet kapittel før)` : ''}.`;
+      storst = ` Størst endring: <a href="#n-${esc(best.c.id)}">${esc(visNavn(best.c))}</a>, ${best.d >= 0 ? '+' : '−'}${fmtKr(Math.abs(best.d))}${best.ny ? ` (nytt kapittel i ${G.meta.aar}, pengene kan ha ligget i et annet kapittel før)` : ''}.`;
   }
   const navn = n.tidligereNavn ? Object.entries(n.tidligereNavn).map(([y, s]) => `${y}: «${esc(s)}»`).join(', ') : '';
   return `<h3>Utvikling</h3><div class="hist">${years.map((y, i) => `<button class="lnk" data-aar="${y}" title="Følg pengene i ${y}"${Number(y) === AAR ? ' aria-current="true"' : ''}><i style="height:${Math.max(2, (vals[i] / max) * 54)}px"></i><span>${fmtKr(vals[i])}</span><b>${y}</b></button>`).join('')}</div><p class="sub">Klikk på et år for å følge pengene det året.</p>
-    ${ch !== null && Math.abs(ch) < 0.005 ? `<p class="sub">Omtrent uendret fra ${G.meta.aar - 1}, i løpende kroner. Prisstigningen er typisk 3–4 % i året, så i faste kroner er det litt mindre.</p>` : ch !== null ? `<p class="sub">${ch >= 0 ? 'Økt' : 'Redusert'} med ${pct(Math.abs(ch))} (${ch >= 0 ? '+' : '−'}${fmtKr(Math.abs(now - prev))}) fra ${G.meta.aar - 1}, i løpende kroner.${storst} Prisstigningen er typisk 3–4 % i året. Omorganiseringer kan gi store hopp.</p>` : ''}
+    ${ch !== null && Math.abs(ch) < 0.005 ? `<p class="sub">Omtrent uendret fra ${G.meta.aar - 1}, ikke justert for prisstigning. Prisstigningen er typisk 3–4 % i året, så i faste kroner er det litt mindre.</p>` : ch !== null ? `<p class="sub">${ch >= 0 ? 'Økt' : 'Redusert'} med ${pct(Math.abs(ch))} (${ch >= 0 ? '+' : '−'}${fmtKr(Math.abs(now - prev))}) fra ${G.meta.aar - 1}, ikke justert for prisstigning.${storst} Prisstigningen er typisk 3–4 % i året. Omorganiseringer kan gi store hopp.</p>` : ''}
     ${navn ? `<p class="sub">Tidligere navn: ${navn}</p>` : ''}
     ${n.flytting ? `<p class="sub">${esc(n.flytting)}</p>` : ''}`;
 }
@@ -131,6 +131,8 @@ function aarFlyt(list: Flyt[], dir: 'inn' | 'ut'): Flyt[] {
 }
 const sum = (l?: Flyt[]) => (l ?? []).reduce((s, f) => s + f.belop, 0);
 const label = (n: RNode) => n.kort ?? n.navn;
+/** Navnet vi viser: poster uten budsjettfaguttrykk som «overslagsbevilgning» og «kan overføres» (hele navnet står under). */
+const visNavn = (n: RNode) => (n.type === 'post' && n.kort ? n.kort : n.navn);
 
 /** Signaler på noden og alt som ligger under den i strømmen. */
 const deepMemo = new Map<string, Signal[]>();
@@ -415,7 +417,7 @@ function trail(id: string): RNode[] {
 // ---------- Visning ----------
 function share(n: RNode) {
   const v = value(n);
-  if (tidligereAar()) return n.side === 'inn' ? `Inntektene finnes foreløpig bare for ${G.meta.aar}` : `${pct(v / value(byId.get('statskassen')!))} av statens utgifter i saldert budsjett ${AAR}`;
+  if (tidligereAar()) return n.side === 'inn' ? `Inntektene finnes foreløpig bare for ${G.meta.aar}` : `${pct(v / value(byId.get('statskassen')!))} av statens utgifter i ${AAR}`;
   if (n.side === 'inn') return `${pct(v / G.meta.total)} av statens inntekter i ${G.meta.aar}`;
   return `${pct(v / G.meta.total)} av statens utgifter i ${G.meta.aar}`;
 }
@@ -503,10 +505,10 @@ function panelNode(n: RNode) {
   const typ = n.type === 'post' ? `Post ${n.post} i kapittel ${n.kap} · ${PG[n.postgruppe!]?.[0] ?? ''}` : n.type === 'kapittel' && n.kap ? `Budsjettkapittel ${n.kap}` : n.type === 'mottaker' && n.orgType ? `Mottaker · ${n.orgType}` : TYPE[n.type];
   $('panel').innerHTML = `
     <p class="type">${ikonSvg(ikonFor(n))}${esc(typ)}${n.beregnet ? ' <span class="tag calc">Beregnet</span>' : ''}</p>
-    <h2>${esc(n.navn)}</h2>
+    <h2>${esc(visNavn(n))}</h2>${visNavn(n) !== n.navn ? `<p class="sub">Navn i budsjettet: «${esc(n.navn)}»</p>` : ''}
     <p class="amount">${fmtKr(value(n))}</p><p class="sub">${share(n)}${scaleNote(n)}</p>
     ${resolver.nodeSti(n.id) ? `<p class="small samlnk"><a href="#/sammenlign/${esc(resolver.nodeSti(n.id)!.join('/'))}/mot">Sammenlign med noe annet</a></p>` : ''}
-    ${tidligereAar() ? `<p class="aarinfo">Viser saldert budsjett ${AAR}. Inntektene og fordelingen på mottakere finnes bare for ${G.meta.aar}. <button class="lnk" data-aar="${G.meta.aar}">Tilbake til ${G.meta.aar}</button></p>` : ''}
+    ${tidligereAar() ? `<p class="aarinfo">Viser budsjettet for ${AAR} slik det endte etter Stortingets endringer gjennom året (saldert budsjett). Inntektene og fordelingen på mottakere finnes bare for ${G.meta.aar}. <button class="lnk" data-aar="${G.meta.aar}">Tilbake til ${G.meta.aar}</button></p>` : ''}
     ${tidligereAar() ? '' : underPanel(n)}
     ${provenance(n)}
     ${yours(n)}
@@ -759,7 +761,7 @@ function setupAar() {
   const les = () => { const y = Number(new URLSearchParams(location.search).get('ar')); return aar.includes(y) ? y : G.meta.aar; };
   AAR = les();
   const sel = $<HTMLSelectElement>('aar');
-  sel.innerHTML = aar.map((y) => `<option value="${y}"${y === AAR ? ' selected' : ''}>${y}${y === G.meta.aar ? ' (vedtatt budsjett)' : ' (saldert budsjett)'}</option>`).join('');
+  sel.innerHTML = aar.map((y) => `<option value="${y}"${y === AAR ? ' selected' : ''}>${y}${y === G.meta.aar ? ' (vedtatt budsjett)' : ' (endelig budsjett)'}</option>`).join('');
   const sett = (y: number, skrivUrl = true) => {
     if (y === AAR) return;
     AAR = y; ymemo.clear(); sel.value = String(y);
@@ -838,7 +840,7 @@ function route() {
     panelNode(n);
     videreTilMottakere(n);
   }
-  { const kv = kxValg(n); settNodeTittel(`${n.navn}${kv.length ? `: ${kxTekst(kv)}` : ''} – Skatteflyt`); }
+  { const kv = kxValg(n); settNodeTittel(`${visNavn(n)}${kv.length ? `: ${kxTekst(kv)}` : ''} – Skatteflyt`); }
 }
 
 // ---------- Søk ----------
@@ -878,7 +880,7 @@ function setupSearch() {
     // En post heter ofte bare «Driftsutgifter»: søk også på kapitlet den ligger under («nav drift»), og vis det i treffet
     const forelder = (n: RNode) => (n.type === 'post' ? byId.get(inF.get(n.id)?.[0]?.fra ?? '') : undefined);
     const nodeHits = all.filter((n) => har(`${n.navn} ${n.kort ?? ''} ${n.kap ? 'kap ' + n.kap : ''} ${alias(n) ?? ''} ${forelder(n) ? label(forelder(n)!) : ''}`))
-      .map((n) => ({ id: n.id, navn: alias(n) ?? n.navn, s: nscore(n), v: n.type === 'prosjekt' ? 0 : value(n), sub: `${n.type === 'kapittel' && n.kap ? 'kap. ' + n.kap : n.type === 'mottaker' && n.orgType ? n.orgType[0].toUpperCase() + n.orgType.slice(1) : forelder(n) ? `Post under ${label(forelder(n)!)}` : TYPE[n.type]}${n.type === 'prosjekt' ? '' : value(n) === 0 && tidligereAar() ? ` · ingen tall for ${AAR}` : ' · ' + fmtKr(value(n))}` }))
+      .map((n) => ({ id: n.id, navn: alias(n) ?? visNavn(n), s: nscore(n), v: n.type === 'prosjekt' ? 0 : value(n), sub: `${n.type === 'kapittel' && n.kap ? 'kap. ' + n.kap : n.type === 'mottaker' && n.orgType ? n.orgType[0].toUpperCase() + n.orgType.slice(1) : forelder(n) ? `Post under ${label(forelder(n)!)}` : TYPE[n.type]}${n.type === 'prosjekt' ? '' : value(n) === 0 && tidligereAar() ? ` · ingen tall for ${AAR}` : ' · ' + fmtKr(value(n))}` }))
       .sort((a, b) => rang(b) - rang(a));
     // Mottakere: fra detaljdataene og mottakerregisteret. Har mottakeren en node i strømmen, vises bare noden.
     const medNode = new Set([...byId.values()].map((n) => n.orgnr).filter(Boolean));
@@ -983,7 +985,7 @@ function spent(n: RNode) {
     const kilde = G.kilder[`regnskap${y}`];
     return `<div class="spent"><p class="sl"><b>${y}${r.mnd < 12 ? `, hittil per ${MNDN[r.mnd - 1]}` : ''}</b><span>${fmtKr(r.regnskap)} av ${fmtKr(r.bevilget)}</span></p>
       <div class="sb${over ? ' over' : ''}"><i style="width:${Math.min(100, andel * 100).toFixed(1)}%"></i>${r.mnd < 12 ? `<b style="left:${(tid * 100).toFixed(1)}%" title="${r.mnd} av 12 måneder"></b>` : ''}</div>
-      <p class="sub">${r.mnd < 12 ? `Brukt ${pct(andel)} av rammen etter ${r.mnd} av 12 måneder (streken).` : `Brukt ${pct(andel)} av rammen${over ? ', altså mer enn bevilget. Det skjer ofte på regelstyrte ordninger der Stortinget har gitt en overslagsbevilgning' : andel < 0.95 ? `. ${fmtKr(r.bevilget - r.regnskap)} ble ikke brukt. Penger på poster merket «kan overføres» kan tas med til neste år, så dette er ikke nødvendigvis spart` : ''}.`}${sal && Math.abs(r.bevilget - sal) / sal > 0.02 ? ` Rammen inkluderer endringer gjennom året og overføringer fra året før. Saldert budsjett var ${fmtKr(sal)}.` : ''}${kilde ? ` <a href="${esc(kilde.url)}" rel="noopener">Kilde</a>` : ''}</p></div>`;
+      <p class="sub">${r.mnd < 12 ? `Brukt ${pct(andel)} av rammen etter ${r.mnd} av 12 måneder (streken).` : `Brukt ${pct(andel)} av rammen${over ? ', altså mer enn bevilget. Det skjer ofte på regelstyrte ordninger der Stortinget har gitt en overslagsbevilgning' : andel < 0.95 ? `. ${fmtKr(r.bevilget - r.regnskap)} ble ikke brukt. Penger på poster merket «kan overføres» kan tas med til neste år, så dette er ikke nødvendigvis spart` : ''}.`}${sal && Math.abs(r.bevilget - sal) / sal > 0.02 ? ` Rammen inkluderer endringer gjennom året og overføringer fra året før. Vedtatt budsjett (saldert) var ${fmtKr(sal)}.` : ''}${kilde ? ` <a href="${esc(kilde.url)}" rel="noopener">Kilde</a>` : ''}</p></div>`;
   }).join('');
   return `<h3>Brukt i praksis</h3>${rows}`;
 }
@@ -1297,7 +1299,7 @@ function setupChanges() {
   const li = (r: typeof rows[number]) => `<li><button data-go="${esc(r.n.id)}">${esc(label(r.n))}</button><span>${r.now >= r.prev ? '+' : '−'}${fmtKr(Math.abs(r.now - r.prev))} · ${r.now >= r.prev ? '+' : '−'}${pct(Math.abs(r.now / r.prev - 1))}</span></li>`;
   const ks = [G.kilder[`saldert${prevY}`], G.kilder.saldert].filter(Boolean);
   const kpiR = KPI_AAR[String(G.meta.aar - 1)] && KPI_AAR[String(G.meta.aar - 2)] ? KPI_AAR[String(G.meta.aar - 1)] / KPI_AAR[String(G.meta.aar - 2)] - 1 : null;
-  $('chsrc').innerHTML = `Slik er tallene beregnet: saldert budsjett ${G.meta.aar} minus saldert budsjett ${prevY} for samme kapittelnummer, i løpende kroner.${kpiR ? ` Til sammenligning steg konsumprisene ${pct(kpiR)} fra ${G.meta.aar - 2} til ${G.meta.aar - 1} (SSB).` : ''} Kilder: ${ks.map((k) => `<a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a>`).join(' og ')}.`;
+  $('chsrc').innerHTML = `Slik er tallene beregnet: saldert budsjett ${G.meta.aar} minus saldert budsjett ${prevY} for samme kapittelnummer, ikke justert for prisstigning.${kpiR ? ` Til sammenligning steg konsumprisene ${pct(kpiR)} fra ${G.meta.aar - 2} til ${G.meta.aar - 1} (SSB).` : ''} Kilder: ${ks.map((k) => `<a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a>`).join(' og ')}.`;
   $('changes').innerHTML = `<div><h3>Mest økning i kroner</h3><ul class="lst">${byKr.map(li).join('')}</ul></div><div><h3>Mest økning i prosent (kapitler over 1 mrd)</h3><ul class="lst">${byPct.map(li).join('')}</ul></div>`;
 }
 
@@ -1619,6 +1621,6 @@ async function main() {
   route();
   await detaljer;
   // Panelet kan ha detaljer (støtte, innkjøp, kommunetall) som kom etter første visning
-  const n = byId.get(current); if (n && n.type !== 'prosjekt') { panelNode(n); flow.render(view(n.id)); dimChips(n); const kv = kxValg(n); if (kv.length) settNodeTittel(`${n.navn}: ${kxTekst(kv)} – Skatteflyt`); }
+  const n = byId.get(current); if (n && n.type !== 'prosjekt') { panelNode(n); flow.render(view(n.id)); dimChips(n); const kv = kxValg(n); if (kv.length) settNodeTittel(`${visNavn(n)}: ${kxTekst(kv)} – Skatteflyt`); }
 }
 main().catch((e) => { $('panel').innerHTML = `<p>Noe gikk galt: ${esc(e.message)}. Prøv å laste siden på nytt.</p>`; });
