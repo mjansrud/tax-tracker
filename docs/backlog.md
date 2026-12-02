@@ -17,14 +17,14 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 - [ ] Kommune: vis utvikling over flere år i KOSTRA og rammetilskudd per innbygger mot landet.
 
 ## Kvalitet og ytelse
-- [ ] graph.json (kjernen) er 2,7 MB rå og 370 kB gzip. Forsiden venter ikke lenger på den (topp.json), men dype lenker gjør det. Neste steg: flytt prosjekter og merknader til detaljer, eller del detaljene per område.
+- [ ] graph.json (kjernen) er 2,7 MB rå og 360 kB gzip. Forsiden venter ikke lenger på den (topp.json), men dype lenker gjør det (om lag 4,7 s på Moto G4-profil, der nettet er 3,2 s). En lenke til strømmen tegnes nå før resten av siden bygges. Å flytte merknader og artskonti til detaljene sparer bare om lag 33 kB gzip; neste reelle steg er å dele kjernen per område.
 - [ ] Mobil: alle tabellene er gjennomgått på 390 px og har ikke sidescroll. Gjenstår: kommunetabellen med mange tjenester er lang; vurder å folde ut underkategoriene.
 - [ ] Støttevelgeren: tilskudd.no-postene står ved siden av Støtteregisteret-giverne. Vurder egne faner for «statsstøtte» og «tilskudd til organisasjoner».
 - [ ] Lederlønn: vis utviklingen over år for samme leder (eldre år står bare som merknad nå).
 - [ ] Tilgjengelighet: flyten har tastaturnavigasjon. Siden har ikke mørk modus; vurder om det trengs.
-- [ ] Kontroll: varsle når regnskapet avviker kraftig fra bevilgningen (alle kapitler har regnskapskobling i dag).
 
 ## Ferdig
+- [x] Kontroll av regnskap mot bevilgning: «Under budsjett» og «Mer enn bevilget» under Effektivitet og avvik
 - [x] Uføretrygd og arbeidsavklaringspenger kan deles opp på kjønn, alder, utdanning, landbakgrunn, innvandringsgrunn, fødeland, fylke, kommune, uføregrad og diagnose (18–29 år), med antall og andel av gruppen, fra SSB og Nav
 - [x] Gjennomgang av hele siden på desktop og mobil (1. desember): støttevelger med de største giverne som knapper og resten i en liste, tilskudd.no-givere navngitt etter posten, lederlønn med én rad per virksomhet og rolle (siste år), responsivt lederlønnsplott, mobiltabeller uten sidescroll, hundrelappen uten avkuttet tekst, ryddigere kildetekster
 - [x] Kontrakter med oppgitt timepris eller enhetspris (under 100 000 kr) vises som det, ikke som totalverdi
