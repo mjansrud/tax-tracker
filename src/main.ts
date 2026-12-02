@@ -11,6 +11,7 @@ import { lagSti } from './sti.ts';
 import { setupSider, settNodeTittel, naarSideVises } from './sider.ts';
 import { setupShare, perCapTxt, projectGrowth, population, KPI_KILDE, KPI_AAR } from './stories.ts';
 import { setupAvvik } from './avvik.ts';
+import { setupSammenlign } from './sammenlign.ts';
 
 const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
 
@@ -502,6 +503,7 @@ function panelNode(n: RNode) {
     <p class="type">${ikonSvg(ikonFor(n))}${esc(typ)}${n.beregnet ? ' <span class="tag calc">Beregnet</span>' : ''}</p>
     <h2>${esc(n.navn)}</h2>
     <p class="amount">${fmtKr(value(n))}</p><p class="sub">${share(n)}${scaleNote(n)}</p>
+    ${resolver.nodeSti(n.id) ? `<p class="small samlnk"><a href="#/sammenlign/${esc(resolver.nodeSti(n.id)!.join('/'))}/mot">Sammenlign med noe annet</a></p>` : ''}
     ${tidligereAar() ? `<p class="aarinfo">Viser saldert budsjett ${AAR}. Inntektene og fordelingen på mottakere finnes bare for ${G.meta.aar}. <button class="lnk" data-aar="${G.meta.aar}">Tilbake til ${G.meta.aar}</button></p>` : ''}
     ${tidligereAar() ? '' : underPanel(n)}
     ${provenance(n)}
@@ -1577,6 +1579,8 @@ async function main() {
   naarSideVises(visOversikt);
   setupUrl(resolver);
   setupSider();
+  const sam = setupSammenlign({ G, byId, outF, inF, baseValue, byPostgroup, PG, perCapTxt: (v) => perCapTxt(G, v), sti: (id) => resolver.nodeSti(id), fraSti: (seg) => resolver.nodeFra(seg),
+    typeTxt: (n) => (n.type === 'kapittel' && n.kap ? `Kapittel ${n.kap}` : n.type === 'post' ? `Post ${n.post} i kapittel ${n.kap}` : n.type === 'mottaker' && n.orgType ? n.orgType[0].toUpperCase() + n.orgType.slice(1) : TYPE[n.type]) });
   if (document.body.dataset.side === 'data') visOversikt('data');
   setupLead();
   setupInnsikt();
@@ -1606,6 +1610,7 @@ async function main() {
     setupInnkjop();
     setupYtelseDim();
     setupAvvik({ G, byId, label }); // konsulentlisten trenger detaljene
+    sam?.tegn(); // kommunetallene (KOSTRA) kommer med detaljene
   });
   addEventListener('hashchange', () => { if (rute().startsWith('o-')) detaljer.then(route); else route(); });
   if (rute().startsWith('o-')) await detaljer;

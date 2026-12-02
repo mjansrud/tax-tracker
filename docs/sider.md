@@ -33,6 +33,7 @@ Adressefeltet viser lesbare stier (`src/url.ts`). Internt brukes fortsatt de kor
 | `/effektivitet`, `/effektivitet/<type>`, `/effektivitet/<type>/<regel>`, `/effektivitet/funn/<id>` | Effektivitet og avvik, én type avvik (`revisjon`, `prosjekter`, `konsulenter`, `lonnsvekst`, `konkurranse`, `direkte`, `leverandorer`, `budsjett`, `bevilget`, `ubrukt`, `mottakere`, `lederlonn`, `flere`), et underfilter (for eksempel `mottakere/hoy-lonn` eller `revisjon/undersokelser`), og et analysefunn |
 | `/tabeller#lederlonn` | Tabeller, data og metode, rullet til en seksjon |
 | `/bistand/…` | Bistandssporet |
+| `/sammenlign/forsvar/mot/justis-og-beredskap` | To noder side om side. Hver side er stien fra «Følg pengene» (bare siste del når den er entydig, for eksempel `bergen`), eventuelt med et år til slutt: `/sammenlign/forsvar/2024/mot/forsvar`. To kommuner får også KOSTRA-tallene side om side. Åpnes fra «Sammenlign med noe annet» i panelet |
 
 GitHub Pages har ingen ruting på tjenersiden, så byggesteget kopierer `index.html` til `404.html`. Et lite skript øverst i `index.html` setter `<base>` til roten av nettstedet, slik at filer og data hentes riktig fra alle stier. Gamle `#`-lenker gjøres om til lesbare adresser når siden åpnes, og interne `href="#…"`-lenker fanges opp og vises som lesbare adresser.
 
