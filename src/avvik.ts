@@ -14,6 +14,8 @@ interface Rad {
   navn: string;
   /** Intern lenke (#n-…, #p-…, #o-…) eller tom */
   lenke: string;
+  /** Lenke til siden med alle avvikene for samme virksomhet, når den står på flere lister */
+  samlet?: string;
   /** Én eller to setninger som sier hva avviket er */
   tekst: string;
   /** Tallet raden rangeres etter, vist til høyre */
@@ -568,7 +570,7 @@ const kildeLenke = (k?: Kilde) => (k ? `<a href="${esc(k.url)}" rel="noopener">K
 function radHtml(r: Rad, i: number) {
   const navn = r.lenke ? `<a class="avt" href="${esc(r.lenke)}">${esc(r.navn)}</a>` : `<span class="avt">${esc(r.navn)}</span>`;
   return `<li class="av"><span class="avn" aria-hidden="true">${i + 1}</span>
-    <div class="avb">${navn}<p>${esc(r.tekst)} ${kildeLenke(r.kilde)}</p></div>
+    <div class="avb">${navn}<p>${esc(r.tekst)} ${kildeLenke(r.kilde)}${r.samlet ? ` · <a href="${esc(r.samlet)}">Alle avvik samlet</a>` : ''}</p></div>
     <div class="avv"><b>${esc(r.tall)}</b>${r.under ? `<small>${esc(r.under)}</small>` : ''}</div></li>`;
 }
 const typeLenke = (t: Type) => `#/effektivitet/${t.id}`;
@@ -587,7 +589,42 @@ function metodeHtml(t: Type) {
 }
 
 /** Valgt type fra adressen: /effektivitet/<type>. */
-const valgt = () => { const m = /^\/effektivitet\/([a-z-]+(?:\/[a-z-]+)?)$/.exec(rute()); return m ? m[1] : 'alle'; };
+const valgt = () => { const m = /^\/effektivitet\/([a-z-]+(?:\/[a-z0-9-]+)?)$/.exec(rute()); return m ? m[1] : 'alle'; };
+
+/** Alle avvik for én virksomhet, kapittel eller mottaker, samlet på lenken til pengestrømmen. */
+interface Etat { slug: string; lenke: string; navn: string; treff: { t: Type; r: Rad; plass: number }[] }
+const slugAv = (t: string) => t.toLowerCase().replace(/æ/g, 'ae').replace(/[øö]/g, 'o').replace(/å/g, 'a').normalize('NFKD').replace(/[̀-ͯ]/g, '')
+  .replace(/\s*\((kap|post)\.?[^)]*\)/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
+function lagEtater(typer: Type[]) {
+  const per = new Map<string, Etat>(), slug = new Map<string, Etat>();
+  for (const t of typer) {
+    if (t.id === 'flere') continue; // «På flere lister» er de andre listene lagt sammen
+    t.rader.forEach((r, i) => {
+      const k = r.lenke.replace(/^#/, '');
+      if (!k) return;
+      let e = per.get(k);
+      if (!e) {
+        let s = slugAv(r.navn.replace(/\s*\(.*\)$/, '')) || k, n = 2;
+        while (slug.has(s)) s = `${slugAv(r.navn.replace(/\s*\(.*\)$/, ''))}-${n++}`;
+        e = { slug: s, lenke: r.lenke, navn: r.navn, treff: [] };
+        per.set(k, e); slug.set(s, e);
+      }
+      e.treff.push({ t, r, plass: i + 1 });
+    });
+  }
+  return { per, slug };
+}
+const etatLenke = (e: Etat) => `#/effektivitet/etat/${e.slug}`;
+
+function etatHtml(e: Etat): string {
+  const treff = e.treff.slice().sort((a, b) => a.plass / a.t.rader.length - b.plass / b.t.rader.length);
+  return `<div class="avgr"><h3>${esc(e.navn)}</h3>
+    <p class="avk">Står på ${treff.length === 1 ? 'én liste' : `${treff.length} lister`} over avvik. Et avvik er et spørsmål verdt å stille, ikke en konklusjon. Hver liste har sin egen regel, som står ved listen.</p>
+    <p class="avr"><a href="${esc(e.lenke)}">Se ${esc(e.navn)} i pengestrømmen ›</a></p>
+    <ol class="avl avetat">${treff.map(({ t, r, plass }) => `<li class="av"><span class="avn" aria-hidden="true"></span>
+      <div class="avb"><a class="avt" href="${typeLenke(t)}">${esc(t.chip)}, nr. ${plass} av ${t.rader.length}</a><p>${esc(r.tekst)} ${kildeLenke(r.kilde)}</p></div>
+      <div class="avv"><b>${esc(r.tall)}</b>${r.under ? `<small>${esc(r.under)}</small>` : ''}</div></li>`).join('')}</ol></div>`;
+}
 
 export async function setupAvvik(c: AvvikCtx) {
   const liste = document.getElementById('avliste')!, chips = document.getElementById('avchips')!, hf = document.getElementById('hovedfunn')!;
@@ -616,11 +653,24 @@ export async function setupAvvik(c: AvvikCtx) {
   hf.insertAdjacentHTML('afterend', `<p class="small sub hfdato">${dato ? `Datagrunnlaget ble sist oppdatert ${esc(dato)}. ` : ''}Hvert tall lenker til den offentlige kilden det kommer fra.</p>`);
 
   document.getElementById('avmetode')!.innerHTML = typer.map(metodeHtml).join('');
-  setupKontekst(typer);
+  const etater = lagEtater(typer);
+  for (const t of typer) for (const r of t.rader) {
+    const e = etater.per.get(r.lenke.replace(/^#/, ''));
+    if (e && (e.treff.length > 1 || t.id === 'flere')) r.samlet = etatLenke(e);
+  }
+  setupKontekst(typer, etater.per);
 
   let forrige = valgt(), forrigeType = forrige.split('/')[0];
   const tegn = () => {
     const [v, uv] = forrige.split('/'), t = typer.find((x) => x.id === v), u = t?.under?.find((x) => x.id === uv);
+    if (v === 'etat') {
+      chips.innerHTML = `<a href="#/effektivitet">Alle</a>` + typer.map((x) => `<a href="${typeLenke(x)}">${esc(x.chip)} <span>${x.rader.length}</span></a>`).join('');
+      const e = etater.slug.get(uv ?? '');
+      liste.innerHTML = e ? etatHtml(e) : '<div class="avgr"><p class="sub">Fant ingen avvik med det navnet. <a href="#/effektivitet">Se alle avvik</a>.</p></div>';
+      aktive = [];
+      document.title = `${e ? `Avvik: ${e.navn}` : 'Avvik'} – Skatteflyt`;
+      return;
+    }
     chips.innerHTML = `<a href="#/effektivitet" ${(!t) ? 'aria-current="true"' : ''}>Alle</a>` + typer.map((x) => `<a href="${typeLenke(x)}" ${(x === t) ? 'aria-current="true"' : ''}>${esc(x.chip)} <span>${x.rader.length}</span></a>`).join('');
     // På mobil er typene én rad som rulles sidelengs: vis den valgte uten å rulle siden
     const valgt = chips.querySelector<HTMLElement>('[aria-current]');
@@ -688,7 +738,7 @@ export async function setupAvvik(c: AvvikCtx) {
 
 /** «Dette avviket gjelder her»: når noden, prosjektet eller mottakeren i pengestrømmen står på avvikslisten, vises det
  * over strømmen, med lenke tilbake til listen. Gjelder både den som kommer fra listen og den som klikker seg ned i treet. */
-function setupKontekst(typer: Type[]) {
+function setupKontekst(typer: Type[], etater: Map<string, Etat>) {
   const per = new Map<string, { t: Type; r: Rad; plass: number }[]>();
   for (const t of typer) t.rader.forEach((r, i) => {
     const k = r.lenke.replace(/^#/, '');
@@ -714,7 +764,7 @@ function setupKontekst(typer: Type[]) {
     el.innerHTML = `<p class="avkh">Står på avvikslisten</p>
       <p><b>${esc(t.chip)}, nr. ${plass} av ${t.rader.length}:</b> ${esc(r.tekst)} <span class="avkt">${esc(r.tall)}${r.under ? ` ${esc(r.under)}` : ''}</span></p>
       ${andre.length ? `<p>Også på listen: ${andre.map((x) => `<a href="${typeLenke(x.t)}">${esc(x.t.chip.toLowerCase())}</a> (nr. ${x.plass})`).join(', ')}.</p>` : ''}
-      <p class="avkn"><a href="${typeLenke(t)}">Tilbake til listen</a> · ${kildeLenke(r.kilde)} · Et avvik er et spørsmål verdt å stille, ikke en konklusjon.</p>`;
+      <p class="avkn"><a href="${typeLenke(t)}">Tilbake til listen</a>${etater.get(rute()) ? ` · <a href="${etatLenke(etater.get(rute())!)}">Alle avvik samlet</a>` : ''} · ${kildeLenke(r.kilde)} · Et avvik er et spørsmål verdt å stille, ikke en konklusjon.</p>`;
   };
   addEventListener('hashchange', vis);
   addEventListener('popstate', vis);

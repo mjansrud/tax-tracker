@@ -37,7 +37,7 @@ export function pen(r: string): string {
   if (r === '/sammenlign' || r.startsWith('/sammenlign/')) return r.slice(1);
   if (r === 'b') return 'bistand';
   if (r.startsWith('b/')) return 'bistand/' + r.slice(2);
-  if (/^\/effektivitet\/[a-z-]+(\/[a-z-]+)?$/.test(r)) return r.slice(1); // en type avvik: /effektivitet/konsulenter, /effektivitet/mottakere/hoy-lonn
+  if (/^\/effektivitet\/[a-z-]+(\/[a-z0-9-]+)?$/.test(r)) return r.slice(1); // en type avvik: /effektivitet/konsulenter, /effektivitet/mottakere/hoy-lonn, /effektivitet/etat/forsvarsmateriell
   if (r.startsWith('/')) { const p = r.slice(1); return p in SIDE_STI ? SIDE_STI[p] : GAMLE[p] ?? '#' + r; }
   // Anker på en side: /side#anker
   const side = R?.sideFor(r);
