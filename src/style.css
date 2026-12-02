@@ -499,3 +499,8 @@ svg text.forste{fill:var(--accink);font-size:12px;font-weight:500;animation:fors
 .ts .tsl{stroke:var(--line);stroke-width:1}
 .ts details{margin-top:4px}.ts summary{cursor:pointer;color:var(--mut)}
 .ts .tst{border-collapse:collapse;margin:6px 0}.ts .tst td{padding:2px 12px 2px 0}
+.veikm summary{cursor:pointer}
+.veikm summary h3{display:inline}
+.veikm td.sure{white-space:normal;padding-top:0}
+.veikm tr.vkrad td{border-bottom:0}
+@media (max-width:600px){.veikm table{font-size:13px}.veikm td{overflow-wrap:break-word}}

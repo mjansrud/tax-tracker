@@ -528,6 +528,23 @@ function bistandLenke(n: RNode) {
   return `<p class="blink"><a href="#${h}">Hvem fikk pengene? Se avtalene, organisasjonene og landene i ${G.meta.aar - 1} ›</a></p>`;
 }
 
+/** Kostnad per km for veiprosjekter der samme prosjektside oppgir både lengde og kostnad (data/seed/veikostnad.csv). */
+function veikostnadPanel(id: string) {
+  const rader = (G.veikostnad ?? []).filter((r) => r.etat === id);
+  if (!rader.length) return '';
+  const nf = (x: number, d = 0) => x.toLocaleString('nb-NO', { maximumFractionDigits: d });
+  const sortert = [...rader].sort((a, b) => b.mill / b.km - a.mill / a.km);
+  const kontrakt = rader.every((r) => r.type.startsWith('kontraktsverdi'));
+  const per = (r: (typeof rader)[number]) => r.mill / r.km;
+  const rad = (r: (typeof rader)[number]) => `<tr class="vkrad"><td><a href="${esc(r.url)}" rel="noopener">${esc(r.navn)}</a></td><td class="num">${nf(r.km, 2)} km</td><td class="num">${nf(r.mill)} mill</td><td class="num">${nf(per(r))} mill</td></tr><tr class="vkkilde"><td colspan="4" class="sure">«${esc(r.tekst)}» · ${esc(r.type)}${r.prisnivaa ? `, ${esc(r.prisnivaa)}-kroner` : ', prisnivå ikke oppgitt'}${r.finansiering ? ` · Finansiering: ${esc(r.finansiering)}` : ''}</td></tr>`;
+  return `<details class="veikm"><summary><h3>Kostnad per kilometer i ${rader.length} prosjekter</h3></summary>
+    <p class="sub">${kontrakt
+      ? 'Nye Veiers prosjektsider oppgir bare verdien av byggekontrakten, ikke hele prosjektkostnaden. Vi viser bare prosjekter der siden oppgir både kontraktsverdi og lengde. Planlegging, grunnerverv og merverdiavgift kommer i tillegg, så tallene kan ikke sammenlignes direkte med Statens vegvesens totalkostnader.'
+      : 'Vi viser bare prosjekter der Statens vegvesens prosjektside oppgir både lengde og kostnad. Typen kostnad og prisnivået varierer, og de står under hvert navn. Bruer, tunneler og veier i by koster mer per km enn vei i åpent terreng, så forskjellene sier mest om hva som bygges.'}</p>
+    <table class="ktab tight"><thead><tr><th>Prosjekt</th><th class="num">Lengde</th><th class="num">Kostnad</th><th class="num">Per km</th></tr></thead><tbody>${sortert.map(rad).join('')}</tbody></table>
+    <p class="src">Slik er det regnet: kostnad delt på lengde, slik prosjektsiden oppgir dem. Tallene er ikke justert til samme prisnivå. Hentet ${esc(rader[0].hentet.split('-').reverse().join('.'))}. Data: data/seed/veikostnad.csv.</p></details>`;
+}
+
 /** Forklaringene kan ha kildelenker skrevet som [tekst](https://…). Teksten er allerede escapet. */
 const lenker = (s: string) => s.replace(/\[([^\]]+)\]\((https:\/\/[^)\s"]+)\)/g, '<a href="$2" rel="noopener">$1</a>');
 function panelNode(n: RNode) {
@@ -555,6 +572,7 @@ function panelNode(n: RNode) {
     ${helsePanel(n)}
     ${ytelsePanel(n.id)}
     ${ytelseDimPanel(n.id)}
+    ${veikostnadPanel(n.id)}
     ${landbrukPanel(n.id)}
     ${(() => { const U = G.uh; const i = U && n.id.startsWith('uh-') ? U.institusjoner.find((x) => 'uh-' + x.orgnr === n.id) : null; const k = U ? G.kilder[U.kilde] : null;
       return i && k ? `<h3>Bevilgning i regnskapet (${U!.aar})</h3><p>${esc(n.navn)} førte ${fmtKr(i.bevilgning)} som inntekt fra bevilgning fra Kunnskapsdepartementet i ${U!.aar}. Beløpet over er årets post 260.50 fordelt etter denne andelen.</p><p class="src">Kilde: <a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a>. Org.nr. <a href="${brreg(i.orgnr)}" rel="noopener">${i.orgnr}</a>.</p>` : ''; })()}
