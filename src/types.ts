@@ -107,8 +107,11 @@ export interface Kostra {
   historikk?: { aar: number[]; landet: number[]; kommuner: Record<string, (number | null)[]>; grenseendring: Record<string, string>; kilde: { tittel: string; url: string };
     /** Frie inntekter (skatt og rammetilskudd) per innbygger, samme år */
     frie?: { landet: number[]; kommuner: Record<string, (number | null)[]>; kilde: { tittel: string; url: string } } };
-  kommuner: Record<string, { navn: string; v: (number | null)[] }>;
+  kommuner: Record<string, { navn: string; v: (number | null)[]; innbyggere?: number | null }>;
+  /** Økonomisk sosialhjelp (SSB 14019): stønadstilfeller (husstander), barn i familiene og samlet stønadssum i 1000 kr */
+  sosialhjelp?: { aar: number; kilde: { tittel: string; url: string }; landet: Sosialhjelp; kommuner: Record<string, Sosialhjelp> };
 }
+export interface Sosialhjelp { tilfeller: number | null; barn: number | null; sum1000: number | null }
 
 export interface Direktorer { virksomhet: string; omrade?: string; tidspunkt?: string; antall: number; lonn: number | null; snitt: number | null;
   ansatte: number | null; andel: number | null; merknad: string | null; kilde: string; node: string | null }

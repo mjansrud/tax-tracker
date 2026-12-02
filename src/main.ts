@@ -1443,13 +1443,14 @@ function kommuneHtml(kode: string, panel = false) {
   }).join('');
   if (panel) return `<h3>Hva kommunen bruker per innbygger (${K.aar})</h3>
     <table class="ktab"><thead><tr><th>Tjeneste</th><th class="num">Kommunen</th><th class="num">Typisk</th></tr></thead><tbody>${rows}</tbody></table>
-    <p class="sub">Til sammen ${nok(sumK)} per innbygger, mot ${nok(sumM)} i en typisk kommune. Oransje betyr minst 50 % over typisk kommune. Små kommuner, spredt bosetting og alderssammensetning gir store forskjeller, så høye tall er et spørsmål, ikke en dom. <a href="#kommune">Sammenlign</a></p>${utviklingKort(kode)}${kommuneYtelser(k.navn, true)}`;
+    <p class="sub">Til sammen ${nok(sumK)} per innbygger, mot ${nok(sumM)} i en typisk kommune. Oransje betyr minst 50 % over typisk kommune. Små kommuner, spredt bosetting og alderssammensetning gir store forskjeller, så høye tall er et spørsmål, ikke en dom. <a href="#kommune">Sammenlign</a></p>${utviklingKort(kode)}${kommuneYtelser(k.navn, true)}${kommuneSosialhjelp(kode, true)}`;
   return `<h3>${esc(k.navn)} <span class="sub">(kommunenr. ${kode})</span></h3>
     <p>Netto driftsutgifter per innbygger i ${K.aar}: <b>${nok(sumK)}</b>. Snittet for hele landet er ${nok(sumL)}, og den typiske kommunen bruker ${nok(sumM)}.</p>
     <div class="scroll"><table class="ktab"><thead><tr><th>Tjeneste, kr per innbygger</th><th class="num">${esc(k.navn)}</th><th class="num">Snitt i landet</th><th class="num">Typisk kommune</th><th class="kbar"><span class="vh">Stolpe</span></th></tr></thead><tbody>${rows}</tbody></table></div>
     <p class="kleg"><span><i></i>Kommunen</span><span><i class="hi"></i>Minst 50 % over typisk kommune</span><span><i class="m"></i>Typisk kommune (median). Stolpen er full ved dobbelt så mye.</span></p>
     ${kommuneUtvikling(kode, k.navn)}
     ${kommuneYtelser(k.navn)}
+    ${kommuneSosialhjelp(kode)}
     ${dinKommuneskatt(k, kode)}
     <p class="sub"><b>Kan ha en god grunn:</b> Små kommuner har høyere faste kostnader per innbygger, og spredt bosetting, mange eldre eller mange barn gir høyere utgifter på enkelte tjenester. Kommunene får derfor ulikt rammetilskudd per innbygger. Høye tall er et spørsmål å stille, ikke bevis på ineffektiv drift.</p>`;
 }
@@ -1478,6 +1479,22 @@ function kommuneYtelser(navn: string, kompakt = false) {
   return `<h4>Uføretrygd og AAP i ${esc(navn)}</h4>
     <div class="scroll"><table class="ktab kutv"><thead><tr><th>Ytelse</th>${kompakt ? '' : '<th class="num fm">Mottakere</th>'}<th class="num">Andel</th><th class="num">Justert for alder</th><th class="num">Landet</th></tr></thead><tbody>${rader.map((x) => `<tr><td><a href="#n-${esc(x.y.node)}">${esc(x.y.navn === 'Arbeidsavklaringspenger' ? (kompakt ? 'AAP' : 'Arbeidsavklarings\u00adpenger (AAP)') : x.y.navn)}</a></td>${kompakt ? '' : `<td class="num fm">${x.r.antall.toLocaleString('nb-NO')}</td>`}<td class="num"><b>${p1(x.r.prosent!)}</b></td><td class="num">${x.j?.prosent != null ? p1(x.j.prosent) : '–'}</td><td class="num">${p1(x.land)}</td></tr>`).join('')}</tbody></table></div>
     ${kompakt ? `<p class="sub">Andel av befolkningen 18–67 år. Staten betaler ytelsene over folketrygden. «Justert for alder» er andelen med samme alderssammensetning som landet. <a href="#kommune">Mer om tallene</a></p>` : `<p class="sub">Andel av befolkningen 18–67 år som får ytelsen. Staten betaler begge over folketrygden, ikke kommunen. «Justert for alder» viser andelen kommunen ville hatt med samme alderssammensetning som landet, så en kommune med mange eldre ikke ser høy ut bare av den grunn. Forskjeller sier ikke noe om hvorfor: helse, utdanning og arbeidsmarked henger sammen. Kilder: ${rader.map((x) => `<a href="${esc(x.km.kilde.url)}" rel="noopener">${esc(x.km.kilde.tittel)}</a> (${esc(x.km.aar)})`).join(', ')}. Metoden står under «Kommune (aldersjustert)» på hver ytelse.</p>`}${apTxt}`;
+}
+
+/** Økonomisk sosialhjelp i kommunen mot landet. Betales av kommunen selv, så den står ikke i statens strøm. */
+function kommuneSosialhjelp(kode: string, kompakt = false) {
+  const K = G.kostra, S = K?.sosialhjelp, x = S?.kommuner[kode], inb = K?.kommuner[kode]?.innbyggere;
+  if (!K || !S || !x || x.tilfeller == null || !inb || S.landet.tilfeller == null) return '';
+  const landInb = Object.values(K.kommuner).reduce((a, k) => a + (k.innbyggere ?? 0), 0);
+  const navn = K.kommuner[kode].navn.replace(/^Oslo - Oslove$/, 'Oslo');
+  const p1 = (v: number) => v.toLocaleString('nb-NO', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  const per = (v: number, i: number) => v / i * 1000;
+  const krTxt = x.sum1000 != null && S.landet.sum1000 != null ? `${kompakt ? 'Utbetalt' : `${esc(navn)} betalte ut ${fmtKr(x.sum1000 * 1000).replace(/ (mrd|mill)$/, ' $1. kr')},`} ${nok(x.sum1000 * 1000 / inb)} per innbygger (landet ${nok(S.landet.sum1000 * 1000 / landInb)}).` : '';
+  const kilde = `<a href="${esc(S.kilde.url)}" rel="noopener">${esc(S.kilde.tittel)}</a>`;
+  if (kompakt) return `<h4>Sosialhjelp (${S.aar})</h4><p class="sub">${x.tilfeller.toLocaleString('nb-NO')} husstander, ${p1(per(x.tilfeller, inb))} per 1 000 innbyggere (landet ${p1(per(S.landet.tilfeller, landInb))}). ${krTxt} Kommunen betaler sosialhjelpen selv. Kilde: ${kilde}.</p>`;
+  return `<h4>Sosialhjelp i ${esc(navn)} (${S.aar})</h4>
+    <p>${x.tilfeller.toLocaleString('nb-NO')} husstander fikk økonomisk sosialhjelp, <b>${p1(per(x.tilfeller, inb))} per 1 000 innbyggere</b> (landet ${p1(per(S.landet.tilfeller, landInb))}). ${krTxt}${x.barn != null ? ` ${x.barn.toLocaleString('nb-NO')} barn bodde i familier som fikk sosialhjelp.` : ''}</p>
+    <p class="sub">Sosialhjelp er det siste sikkerhetsnettet når arbeid, trygd og andre ytelser ikke strekker til. Kommunen betaler den selv, av skatten og rammetilskuddet, så den står ikke som egen post i statens budsjett. Forskjeller mellom kommuner henger blant annet sammen med boutgifter, arbeidsmarked og hvem som bor der. En husstand telles én gang selv om den fikk støtte flere måneder. Antall er for hele ${S.aar}; innbyggertallet er per 1. januar ${(K as { befolkningAar?: number }).befolkningAar ?? S.aar + 1}. Kilde: ${kilde}.</p>`;
 }
 
 /** Netto driftsutgifter per innbygger de siste årene, kommunen mot landet (løpende kroner). */
