@@ -80,7 +80,8 @@ function history(n: RNode) {
 function pgBar(id: string) {
   const g = byPostgroup(id);
   const tot = Object.values(g).reduce((a, b) => a + b, 0);
-  if (!tot || byId.get(id)!.type === 'post') return '';
+  // Inntektene er ikke øremerket, så fordelingen på mottakere hører til statskassen og utgiftene, ikke til en inntekt
+  if (!tot || byId.get(id)!.type === 'post' || byId.get(id)!.side === 'inn') return '';
   const rows = Object.entries(g).sort((a, b) => b[1] - a[1]);
   return `<h3>Hvem får pengene?${tidligereAar() ? ` (fordelingen i ${G.meta.aar})` : ''}</h3><div class="pgbar">${rows.map(([k, v]) => `<i style="flex:${v / tot};background:${PG[k][2]}" title="${esc(PG[k][0])}: ${pct(v / tot)}"></i>`).join('')}</div>
     <ul class="lst pgl">${rows.map(([k, v]) => `<li><span class="sw" style="background:${PG[k][2]}"></span><span style="flex:1;color:inherit" title="${esc(PG[k][1])}">${esc(PG[k][0])}</span><span>${pct(v / tot)}</span></li>`).join('')}</ul>
@@ -363,6 +364,8 @@ function view(id: string): View {
   // Ingen grener til høyre: si hvorfor rett under strømmen, ikke bare i panelet (som ligger langt nede på mobil)
   const sl = $('slutt'), u = right.length ? null : tidligereAar() ? { note: `Fordelingen under denne noden finnes bare for ${G.meta.aar}.` } : under(n);
   sl.hidden = !u?.note; if (u?.note) sl.innerHTML = `<b>Her stopper sporet</b>${esc(u.note)}`;
+  // En inntekt uten noe til venstre: her begynner strømmen
+  if (!u && n.side === 'inn' && !ins.length) { sl.hidden = false; sl.innerHTML = '<b>Her begynner pengestrømmen</b>Dette er en av statens inntekter. Budsjettet viser ikke hvem som betaler den, så sporet bakover stopper her. Følg pengene til høyre for å se hvor de går.'; }
   return {
     center: { ...vnode(n), clickable: false },
     left: ins.map<VLink>((f) => ({ node: vnode(byId.get(f.fra)!), value: f.belop })),
@@ -384,7 +387,6 @@ function trail(id: string): RNode[] {
     else cur = inF.get(cur)?.[0]?.fra ?? G.relasjoner.find((r) => r.til === cur)?.fra;
   }
   if (path[0]?.id !== 'statskassen') path.unshift(byId.get('statskassen')!);
-  if (byId.get(id)?.side === 'inn') { const s = path.shift()!; path.reverse(); path.unshift(s); path.splice(1, 0); }
   return path.filter((p, i, a) => a.findIndex((q) => q.id === p.id) === i);
 }
 
