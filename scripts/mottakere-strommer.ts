@@ -87,6 +87,20 @@ export function samleStrommer(G: any): Map<string, Rå> {
       beregnet: f.kilde !== 'saldert' || !!n.beregnet, kilde: f.kilde });
   }
 
+  // 1b) Statlige virksomheter med eget kapittel (DFØ): postene 01–49 (drift og investeringer) i kapitlet er virksomhetens egne midler.
+  // Tilskuddsposter (50 og over) går videre til andre og tas ikke med. Kapitler som deles av flere virksomheter hoppes over.
+  const perKap = new Map<string, any[]>();
+  for (const v of G.virksomheter ?? []) if (v.node?.startsWith('kap-') && gyldig(v.orgnr)) (perKap.get(v.node) ?? perKap.set(v.node, []).get(v.node)!).push(v);
+  for (const [kap, vs] of perKap) {
+    if (vs.length !== 1 || ut.get(vs[0].orgnr)?.strommer.some((s) => s.type === 'bevilgning')) continue;
+    for (const f of G.flyt) {
+      const p = G.noder[f.til];
+      if (f.fra !== kap || p?.type !== 'post' || !(p.post < 50) || !(f.belop > 0)) continue;
+      add(vs[0].orgnr, vs[0].navn, { type: 'bevilgning', art: 'aar', fra: p.navn, node: p.id, aar, belop: f.belop, beregnet: false, kilde: f.kilde,
+        merknad: 'Post i virksomhetens eget kapittel (drift eller investering)' });
+    }
+  }
+
   // 2) Tilskudd og støtte med navngitte mottakere (faktiske tildelinger)
   for (const g of G.stotte?.givere ?? []) for (const m of g.mottakere) {
     if (!gyldig(m.orgnr)) continue;
