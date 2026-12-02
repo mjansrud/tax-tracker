@@ -113,6 +113,15 @@ test('Investeringslånene til sykehusbygg står per prosjekt og summerer til pos
   assert.equal(f.reduce((a: number, x: any) => a + x.belop, 0), g.noder['post-732-82'].belop);
 });
 
+test('Havbruksfondet fordeles på kommunene og fylkeskommunene', () => {
+  const g = lesGraf();
+  if (!g.kilder.havbruksfondet) return;
+  const f = g.flyt.filter((x: any) => x.fra === 'post-919-60');
+  assert.ok(f.length > 100 && f.every((x: any) => /^(kommune|fylke)-/.test(x.til)));
+  assert.ok(f.some((x: any) => x.til.startsWith('fylke-')));
+  assert.equal(f.reduce((a: number, x: any) => a + x.belop, 0), g.flyt.filter((x: any) => x.til === 'post-919-60').reduce((a: number, x: any) => a + x.belop, 0));
+});
+
 test('Helseforetakene: hvert RHF fordeles på sine foretak, og summen stemmer', () => {
   const g = lesGraf();
   for (const rhf of ['helse-sor-ost', 'helse-vest', 'helse-midt-norge', 'helse-nord']) {

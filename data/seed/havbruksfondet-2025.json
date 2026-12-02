@@ -1,0 +1,619 @@
+{
+ "aar": 2025,
+ "hentet": "2026-12-02",
+ "total": 1409923000,
+ "kilde": {
+  "tittel": "Fiskeridirektoratet: Havbruksfondet, beregning av utbetaling 2025",
+  "url": "https://www.fiskeridir.no/Akvakultur/Tema/Havbruksfondet",
+  "data": "https://www.fiskeridir.no/akvakultur/havbruksfondet/_/attachment/download/b12e6b1e-c8b3-43ae-a48f-488da2e8814f:f0231d436604716aa32f9860468847e802127fd9/01_Beregning%20utbetaling%202025_til%20publisering.xlsx"
+ },
+ "merknad": "Kolonnen TOTALT (ordinær utbetaling etter andel av lokalitetskapasiteten, pluss andel for nyklarerte lokaliteter) per kommune, og beløpet til hver fylkeskommune.",
+ "kommuner": {
+  "1103": {
+   "navn": "STAVANGER",
+   "belop": 17257721.72
+  },
+  "1106": {
+   "navn": "HAUGESUND",
+   "belop": 2269369.34
+  },
+  "1108": {
+   "navn": "SANDNES",
+   "belop": 6775993.32
+  },
+  "1122": {
+   "navn": "GJESDAL",
+   "belop": 2556429.81
+  },
+  "1130": {
+   "navn": "STRAND",
+   "belop": 1596570.66
+  },
+  "1133": {
+   "navn": "HJELMELAND",
+   "belop": 3125735.13
+  },
+  "1134": {
+   "navn": "SULDAL",
+   "belop": 2992522.68
+  },
+  "1144": {
+   "navn": "KVITSØY",
+   "belop": 1969641.32
+  },
+  "1145": {
+   "navn": "BOKN",
+   "belop": 8337447.79
+  },
+  "1146": {
+   "navn": "TYSVÆR",
+   "belop": 5495013.82
+  },
+  "1149": {
+   "navn": "KARMØY",
+   "belop": 2041005.13
+  },
+  "1151": {
+   "navn": "UTSIRA",
+   "belop": 1298821.45
+  },
+  "1160": {
+   "navn": "VINDAFJORD",
+   "belop": 7364388.2
+  },
+  "1505": {
+   "navn": "KRISTIANSUND",
+   "belop": 4267556.19
+  },
+  "1506": {
+   "navn": "MOLDE",
+   "belop": 8863533.73
+  },
+  "1508": {
+   "navn": "ÅLESUND",
+   "belop": 1227457.63
+  },
+  "1511": {
+   "navn": "VANYLVEN",
+   "belop": 2597642.9
+  },
+  "1514": {
+   "navn": "SANDE I MØRE OG ROMSDAL",
+   "belop": 1361636.16
+  },
+  "1515": {
+   "navn": "HERØY I MØRE OG ROMSDAL",
+   "belop": 979100.56
+  },
+  "1516": {
+   "navn": "ULSTEIN",
+   "belop": 556637.76
+  },
+  "1520": {
+   "navn": "ØRSTA",
+   "belop": 8154280.66
+  },
+  "1525": {
+   "navn": "STRANDA",
+   "belop": 1484367.37
+  },
+  "1528": {
+   "navn": "SYKKYLVEN",
+   "belop": 742183.68
+  },
+  "1532": {
+   "navn": "GISKE",
+   "belop": 5044927.29
+  },
+  "1535": {
+   "navn": "VESTNES",
+   "belop": 3339826.58
+  },
+  "1539": {
+   "navn": "RAUMA",
+   "belop": 1298821.45
+  },
+  "1547": {
+   "navn": "AUKRA",
+   "belop": 10804257.02
+  },
+  "1554": {
+   "navn": "AVERØY",
+   "belop": 7723586.07
+  },
+  "1557": {
+   "navn": "GJEMNES",
+   "belop": 1669913.29
+  },
+  "1560": {
+   "navn": "TINGVOLL",
+   "belop": 6712092.89
+  },
+  "1566": {
+   "navn": "SURNADAL",
+   "belop": 185545.92
+  },
+  "1573": {
+   "navn": "SMØLA",
+   "belop": 22255770.67
+  },
+  "1576": {
+   "navn": "AURE",
+   "belop": 10566781.27
+  },
+  "1577": {
+   "navn": "VOLDA",
+   "belop": 2968734.74
+  },
+  "1578": {
+   "navn": "FJORD",
+   "belop": 1484367.37
+  },
+  "1579": {
+   "navn": "HUSTADVIKA",
+   "belop": 2041005.13
+  },
+  "1580": {
+   "navn": "HARAM",
+   "belop": 10359567.28
+  },
+  "1804": {
+   "navn": "BODØ",
+   "belop": 10891320.88
+  },
+  "1806": {
+   "navn": "NARVIK",
+   "belop": 5004982.29
+  },
+  "1811": {
+   "navn": "BINDAL",
+   "belop": 13787264.53
+  },
+  "1812": {
+   "navn": "SØMNA",
+   "belop": 1782975.31
+  },
+  "1813": {
+   "navn": "BRØNNØY",
+   "belop": 5938631.02
+  },
+  "1815": {
+   "navn": "VEGA",
+   "belop": 1812640.92
+  },
+  "1816": {
+   "navn": "VEVELSTAD",
+   "belop": 2968734.74
+  },
+  "1818": {
+   "navn": "HERØY I NORDLAND",
+   "belop": 13449371.47
+  },
+  "1820": {
+   "navn": "ALSTAHAUG",
+   "belop": 10903781.23
+  },
+  "1822": {
+   "navn": "LEIRFJORD",
+   "belop": 1113275.53
+  },
+  "1824": {
+   "navn": "VEFSN",
+   "belop": 742183.68
+  },
+  "1827": {
+   "navn": "DØNNA",
+   "belop": 6979381.19
+  },
+  "1828": {
+   "navn": "NESNA",
+   "belop": 2412096.98
+  },
+  "1833": {
+   "navn": "RANA",
+   "belop": 1484367.37
+  },
+  "1834": {
+   "navn": "LURØY",
+   "belop": 18053022.77
+  },
+  "1835": {
+   "navn": "TRÆNA",
+   "belop": 856365.79
+  },
+  "1836": {
+   "navn": "RØDØY",
+   "belop": 18154144.1
+  },
+  "1837": {
+   "navn": "MELØY",
+   "belop": 6351379.61
+  },
+  "1838": {
+   "navn": "GILDESKÅL",
+   "belop": 15916522.91
+  },
+  "1840": {
+   "navn": "SALTDAL",
+   "belop": 7169222.12
+  },
+  "1841": {
+   "navn": "FAUSKE",
+   "belop": 2044811.2
+  },
+  "1845": {
+   "navn": "SØRFOLD",
+   "belop": 5923196.72
+  },
+  "1848": {
+   "navn": "STEIGEN",
+   "belop": 16199228.6
+  },
+  "1851": {
+   "navn": "LØDINGEN",
+   "belop": 9614750.72
+  },
+  "1853": {
+   "navn": "EVENES",
+   "belop": 6427276.32
+  },
+  "1859": {
+   "navn": "FLAKSTAD",
+   "belop": 742183.68
+  },
+  "1860": {
+   "navn": "VESTVÅGØY",
+   "belop": 6692331.38
+  },
+  "1865": {
+   "navn": "VÅGAN",
+   "belop": 10100450.42
+  },
+  "1866": {
+   "navn": "HADSEL",
+   "belop": 18330012.8
+  },
+  "1867": {
+   "navn": "BØ I NORDLAND",
+   "belop": 4085914.01
+  },
+  "1868": {
+   "navn": "ØKSNES",
+   "belop": 6227444.45
+  },
+  "1870": {
+   "navn": "SORTLAND",
+   "belop": 12189571.37
+  },
+  "1871": {
+   "navn": "ANDØY",
+   "belop": 757407.97
+  },
+  "1875": {
+   "navn": "HAMARØY",
+   "belop": 16037603.52
+  },
+  "4206": {
+   "navn": "FARSUND",
+   "belop": 556637.76
+  },
+  "4207": {
+   "navn": "FLEKKEFJORD",
+   "belop": 6308561.32
+  },
+  "4215": {
+   "navn": "LILLESAND",
+   "belop": 355629.68
+  },
+  "4225": {
+   "navn": "LYNGDAL",
+   "belop": 556637.76
+  },
+  "4602": {
+   "navn": "KINN",
+   "belop": 17691089.95
+  },
+  "4611": {
+   "navn": "ETNE",
+   "belop": 2143293.27
+  },
+  "4612": {
+   "navn": "SVEIO",
+   "belop": 9267556.19
+  },
+  "4613": {
+   "navn": "BØMLO",
+   "belop": 11075664.22
+  },
+  "4614": {
+   "navn": "STORD",
+   "belop": 1113275.53
+  },
+  "4615": {
+   "navn": "FITJAR",
+   "belop": 4086767.85
+  },
+  "4616": {
+   "navn": "TYSNES",
+   "belop": 7964201.85
+  },
+  "4617": {
+   "navn": "KVINNHERAD",
+   "belop": 18061824.2
+  },
+  "4618": {
+   "navn": "ULLENSVANG",
+   "belop": 4082010.27
+  },
+  "4622": {
+   "navn": "KVAM",
+   "belop": 5309230.02
+  },
+  "4623": {
+   "navn": "SAMNANGER",
+   "belop": 742183.68
+  },
+  "4624": {
+   "navn": "BJØRNAFJORDEN",
+   "belop": 9441432.84
+  },
+  "4625": {
+   "navn": "AUSTEVOLL",
+   "belop": 13026275.19
+  },
+  "4626": {
+   "navn": "ØYGARDEN",
+   "belop": 13537715.87
+  },
+  "4627": {
+   "navn": "ASKØY",
+   "belop": 1484367.37
+  },
+  "4628": {
+   "navn": "VAKSDAL",
+   "belop": 556637.76
+  },
+  "4630": {
+   "navn": "OSTERØY",
+   "belop": 4267556.19
+  },
+  "4631": {
+   "navn": "ALVER",
+   "belop": 10874765.23
+  },
+  "4632": {
+   "navn": "AUSTRHEIM",
+   "belop": 1694807.78
+  },
+  "4633": {
+   "navn": "FEDJE",
+   "belop": 742183.68
+  },
+  "4634": {
+   "navn": "MASFJORDEN",
+   "belop": 2621430.84
+  },
+  "4635": {
+   "navn": "GULEN",
+   "belop": 10602284.24
+  },
+  "4636": {
+   "navn": "SOLUND",
+   "belop": 15433389.88
+  },
+  "4637": {
+   "navn": "HYLLESTAD",
+   "belop": 6308561.32
+  },
+  "4638": {
+   "navn": "HØYANGER",
+   "belop": 5380831.72
+  },
+  "4645": {
+   "navn": "ASKVOLL",
+   "belop": 7792928.69
+  },
+  "4646": {
+   "navn": "FJALER",
+   "belop": 2783188.82
+  },
+  "4648": {
+   "navn": "BREMANGER",
+   "belop": 13535112.38
+  },
+  "4649": {
+   "navn": "STAD",
+   "belop": 8825100.53
+  },
+  "4650": {
+   "navn": "GLOPPEN",
+   "belop": 927729.61
+  },
+  "5007": {
+   "navn": "NAMSOS",
+   "belop": 8102171.89
+  },
+  "5014": {
+   "navn": "FRØYA",
+   "belop": 45646450.72
+  },
+  "5020": {
+   "navn": "OSEN",
+   "belop": 4453102.11
+  },
+  "5049": {
+   "navn": "FLATANGER",
+   "belop": 12855002.03
+  },
+  "5052": {
+   "navn": "LEKA",
+   "belop": 7935656.32
+  },
+  "5055": {
+   "navn": "HEIM",
+   "belop": 11741325.55
+  },
+  "5056": {
+   "navn": "HITRA",
+   "belop": 29675228.73
+  },
+  "5057": {
+   "navn": "ØRLAND",
+   "belop": 5195285.79
+  },
+  "5058": {
+   "navn": "ÅFJORD",
+   "belop": 18801761.99
+  },
+  "5059": {
+   "navn": "ORKLAND",
+   "belop": 4572041.8
+  },
+  "5060": {
+   "navn": "NÆRØYSUND",
+   "belop": 40738761.1
+  },
+  "5501": {
+   "navn": "TROMSØ",
+   "belop": 18931168.37
+  },
+  "5503": {
+   "navn": "HARSTAD",
+   "belop": 14523725.92
+  },
+  "5510": {
+   "navn": "KVÆFJORD",
+   "belop": 4660057.18
+  },
+  "5512": {
+   "navn": "TJELDSUND",
+   "belop": 5528316.93
+  },
+  "5514": {
+   "navn": "IBESTAD",
+   "belop": 10745011.87
+  },
+  "5516": {
+   "navn": "GRATANGEN",
+   "belop": 4310374.48
+  },
+  "5518": {
+   "navn": "LOABÁK - LAVANGEN",
+   "belop": 2140914.48
+  },
+  "5522": {
+   "navn": "SALANGEN",
+   "belop": 2283642.11
+  },
+  "5526": {
+   "navn": "SØRREISA",
+   "belop": 856365.79
+  },
+  "5528": {
+   "navn": "DYRØY",
+   "belop": 5845885.92
+  },
+  "5530": {
+   "navn": "SENJA",
+   "belop": 36067999.35
+  },
+  "5534": {
+   "navn": "KARLSØY",
+   "belop": 21851375.72
+  },
+  "5536": {
+   "navn": "LYNGEN",
+   "belop": 1284548.69
+  },
+  "5540": {
+   "navn": "GÁIVUOTNA - KÅFJORD - KAIVUONO",
+   "belop": 856365.79
+  },
+  "5542": {
+   "navn": "SKJERVØY",
+   "belop": 13837443.89
+  },
+  "5544": {
+   "navn": "NORDREISA",
+   "belop": 1688943.64
+  },
+  "5546": {
+   "navn": "KVÆNANGEN",
+   "belop": 6539304.33
+  },
+  "5601": {
+   "navn": "ALTA",
+   "belop": 22011944.3
+  },
+  "5603": {
+   "navn": "HAMMERFEST",
+   "belop": 33357839.51
+  },
+  "5605": {
+   "navn": "SØR-VARANGER",
+   "belop": 3867918.82
+  },
+  "5614": {
+   "navn": "LOPPA",
+   "belop": 12704304.55
+  },
+  "5616": {
+   "navn": "HASVIK",
+   "belop": 11297143.11
+  },
+  "5618": {
+   "navn": "MÅSØY",
+   "belop": 9889597.6
+  },
+  "5620": {
+   "navn": "NORDKAPP",
+   "belop": 12905921.4
+  },
+  "5624": {
+   "navn": "LEBESBY",
+   "belop": 9906262.34
+  },
+  "5632": {
+   "navn": "BÅTSFJORD",
+   "belop": 7752264.5
+  },
+  "5636": {
+   "navn": "UNJÁRGA - NESSEBY",
+   "belop": 2512006.32
+  }
+ },
+ "fylker": {
+  "11": {
+   "navn": "Rogaland",
+   "belop": 14932527.05
+  },
+  "15": {
+   "navn": "Møre og Romsdal",
+   "belop": 23663507.8
+  },
+  "18": {
+   "navn": "Nordland",
+   "belop": 57623952.94
+  },
+  "42": {
+   "navn": "Agder",
+   "belop": 2430644.51
+  },
+  "46": {
+   "navn": "Vestland",
+   "belop": 58702656.48
+  },
+  "50": {
+   "navn": "Trøndelag",
+   "belop": 53040559.81
+  },
+  "55": {
+   "navn": "Troms",
+   "belop": 42800605.44
+  },
+  "56": {
+   "navn": "Finnmark",
+   "belop": 28790145.98
+  }
+ }
+}
