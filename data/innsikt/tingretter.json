@@ -1,0 +1,186 @@
+{
+ "id": "tingretter",
+ "tema": "Domstoler",
+ "tittel": "2 tingretter bruker minst 30 % lengre tid enn de andre på samme type saker, to år på rad. I Hordaland tok straffesaker med meddommere 5,3 måneder, mot 2,8 i midten",
+ "tall": {
+  "verdi": 5.3,
+  "enhet": "måneder",
+  "tekst": "5,3 måneder i snitt for en tvistesak i 2024"
+ },
+ "ingress": "Domstoladministrasjonen publiserer hvor lang tid sakene tar i hver av de 23 tingrettene. Vi har sammenlignet hver tingrett med midten av de 22 andre for tvistesaker, straffesaker med meddommere og saker etter barneloven. 3 tingretter ligger minst 30 % over eller under for minst én sakstype både i 2023 og 2024. Kostnad per sak kan ikke regnes ut per tingrett, fordi Domstoladministrasjonen ikke publiserer kostnader per domstol.",
+ "hvorfor_viktig": "Lang saksbehandlingstid betyr at folk venter lenger på å få avgjort en tvist, en straffesak eller hvor barna skal bo. Tingrettene har samme oppgaver, så store forskjeller er verdt å spørre om.",
+ "metode": "Gjennomsnittlig saksbehandlingstid i måneder per tingrett og sakstype fra Domstoladministrasjonens statistikk for 2023 og 2024. Hver tingrett sammenlignes med midten (medianen) av de 22 andre. Et avvik er når tiden er minst 30 % lengre eller kortere både i 2023 og 2024. Enedommersaker (tilståelsessaker) er ikke med, fordi de tar noen dager og små forskjeller gir store prosenter.",
+ "tabell": [
+  {
+   "Tingrett": "Agder",
+   "Tvistesaker 2024 (mnd)": "5,3",
+   "Meddomsrett 2024 (mnd)": "2,5",
+   "Barneloven 2024 (mnd)": "8,5"
+  },
+  {
+   "Tingrett": "Buskerud",
+   "Tvistesaker 2024 (mnd)": "4,9",
+   "Meddomsrett 2024 (mnd)": "2,3",
+   "Barneloven 2024 (mnd)": "8,1"
+  },
+  {
+   "Tingrett": "Follo og Nordre Østfold",
+   "Tvistesaker 2024 (mnd)": "4,9",
+   "Meddomsrett 2024 (mnd)": "2,7",
+   "Barneloven 2024 (mnd)": "7,1"
+  },
+  {
+   "Tingrett": "Haugaland og Sunnhordland",
+   "Tvistesaker 2024 (mnd)": "5,6",
+   "Meddomsrett 2024 (mnd)": "2,4",
+   "Barneloven 2024 (mnd)": "7,6"
+  },
+  {
+   "Tingrett": "Helgeland",
+   "Tvistesaker 2024 (mnd)": "4,9",
+   "Meddomsrett 2024 (mnd)": "2,8",
+   "Barneloven 2024 (mnd)": "7,6"
+  },
+  {
+   "Tingrett": "Hordaland",
+   "Tvistesaker 2024 (mnd)": "8,1",
+   "Meddomsrett 2024 (mnd)": "5,3",
+   "Barneloven 2024 (mnd)": "13,1"
+  },
+  {
+   "Tingrett": "Indre- og Østre Finnmark",
+   "Tvistesaker 2024 (mnd)": "4,4",
+   "Meddomsrett 2024 (mnd)": "2,8",
+   "Barneloven 2024 (mnd)": "8,6"
+  },
+  {
+   "Tingrett": "Midtre Hålogaland",
+   "Tvistesaker 2024 (mnd)": "5,1",
+   "Meddomsrett 2024 (mnd)": "2,6",
+   "Barneloven 2024 (mnd)": "8,0"
+  },
+  {
+   "Tingrett": "Møre og Romsdal",
+   "Tvistesaker 2024 (mnd)": "5,1",
+   "Meddomsrett 2024 (mnd)": "2,8",
+   "Barneloven 2024 (mnd)": "7,3"
+  },
+  {
+   "Tingrett": "Nord-Troms og Senja",
+   "Tvistesaker 2024 (mnd)": "5,1",
+   "Meddomsrett 2024 (mnd)": "1,9",
+   "Barneloven 2024 (mnd)": "7,6"
+  },
+  {
+   "Tingrett": "Oslo",
+   "Tvistesaker 2024 (mnd)": "4,5",
+   "Meddomsrett 2024 (mnd)": "3,0",
+   "Barneloven 2024 (mnd)": "9,0"
+  },
+  {
+   "Tingrett": "Ringerike, Asker og Bærum",
+   "Tvistesaker 2024 (mnd)": "5,9",
+   "Meddomsrett 2024 (mnd)": "4,2",
+   "Barneloven 2024 (mnd)": "8,8"
+  },
+  {
+   "Tingrett": "Romerike og Glåmdal",
+   "Tvistesaker 2024 (mnd)": "5,9",
+   "Meddomsrett 2024 (mnd)": "4,3",
+   "Barneloven 2024 (mnd)": "8,3"
+  },
+  {
+   "Tingrett": "Salten og Lofoten",
+   "Tvistesaker 2024 (mnd)": "6,0",
+   "Meddomsrett 2024 (mnd)": "3,1",
+   "Barneloven 2024 (mnd)": "9,2"
+  },
+  {
+   "Tingrett": "Sogn og Fjordane",
+   "Tvistesaker 2024 (mnd)": "6,6",
+   "Meddomsrett 2024 (mnd)": "3,3",
+   "Barneloven 2024 (mnd)": "11,3"
+  },
+  {
+   "Tingrett": "Søndre Østfold",
+   "Tvistesaker 2024 (mnd)": "5,2",
+   "Meddomsrett 2024 (mnd)": "2,5",
+   "Barneloven 2024 (mnd)": "10,0"
+  },
+  {
+   "Tingrett": "Sør-Rogaland",
+   "Tvistesaker 2024 (mnd)": "4,7",
+   "Meddomsrett 2024 (mnd)": "1,6",
+   "Barneloven 2024 (mnd)": "6,6"
+  },
+  {
+   "Tingrett": "Telemark",
+   "Tvistesaker 2024 (mnd)": "6,6",
+   "Meddomsrett 2024 (mnd)": "2,5",
+   "Barneloven 2024 (mnd)": "10,1"
+  },
+  {
+   "Tingrett": "Trøndelag",
+   "Tvistesaker 2024 (mnd)": "3,7",
+   "Meddomsrett 2024 (mnd)": "1,4",
+   "Barneloven 2024 (mnd)": "4,4"
+  },
+  {
+   "Tingrett": "Vestfold",
+   "Tvistesaker 2024 (mnd)": "6,1",
+   "Meddomsrett 2024 (mnd)": "3,3",
+   "Barneloven 2024 (mnd)": "9,5"
+  },
+  {
+   "Tingrett": "Vestre Finnmark",
+   "Tvistesaker 2024 (mnd)": "5,2",
+   "Meddomsrett 2024 (mnd)": "2,4",
+   "Barneloven 2024 (mnd)": "6,5"
+  },
+  {
+   "Tingrett": "Vestre Innlandet",
+   "Tvistesaker 2024 (mnd)": "6,0",
+   "Meddomsrett 2024 (mnd)": "3,1",
+   "Barneloven 2024 (mnd)": "9,4"
+  },
+  {
+   "Tingrett": "Østre Innlandet",
+   "Tvistesaker 2024 (mnd)": "5,5",
+   "Meddomsrett 2024 (mnd)": "3,3",
+   "Barneloven 2024 (mnd)": "8,6"
+  }
+ ],
+ "tabell_tittel": "Saksbehandlingstid i tingrettene 2024, måneder",
+ "kilder": [
+  {
+   "tittel": "Domstoladministrasjonen: Tingrettene 2020–2024, saksavvikling og saksbehandlingstid per tingrett",
+   "url": "https://www.domstol.no/contentassets/b6c751a96c724cfdad1d2b6c671eff7f/tingrettene-2020-2024.pdf",
+   "lisens": "NLOD"
+  }
+ ],
+ "forbehold": [
+  "Tingretter med få saker kan få store utslag av noen få lange saker. Antall saker står i CSV-en.",
+  "Saksbehandlingstiden sier ikke noe om kostnad eller kvalitet. Domstoladministrasjonen publiserer ikke kostnader eller årsverk per tingrett.",
+  "Sakene er ikke like tunge overalt. En tingrett med mange store straffesaker (for eksempel narkotika eller økonomi) får lengre tid.",
+  "Siste publiserte tall per tingrett er for 2024."
+ ],
+ "legitime_forklaringer": [
+  "Ledige dommerstillinger, sykefravær eller en stor enkeltsak kan gi lang saksbehandlingstid i en periode.",
+  "Domstolsreformen i 2021 slo sammen tingretter, og omstillingen kan ha påvirket tidene.",
+  "Kort tid kan bety effektiv drift, men også at sakene er enklere."
+ ],
+ "vinkler_for_presse": [
+  "Hordaland: hva er grunnen til at straffesaker med meddommere tar lengre tid enn i andre tingretter?",
+  "Hvilke tingretter har kort saksbehandlingstid på alle sakstyper, og hva gjør de?",
+  "Hvor lenge venter familier på avgjørelse i saker etter barneloven der du bor?"
+ ],
+ "etterprov": "Åpne PDF-en fra Domstoladministrasjonen og finn tabellene for saksbehandlingstid. Tallene i CSV-en er de samme.",
+ "skript": "analyse/domstoler.py",
+ "hentet": "2026-12-02",
+ "aar": 2024,
+ "regel": {
+  "grense": 0.3
+ },
+ "csv": "data/innsikt/tingretter.csv",
+ "grunnlag_hentet": "2026-12-01"
+}

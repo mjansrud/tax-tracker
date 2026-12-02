@@ -15,7 +15,7 @@
     "test": "node --test scripts/*.test.ts",
     "shots": "bash scripts/shots.sh",
     "innsikt": "python3 -I analyse/bygg.py",
-    "innsikt:fetch": "python3 -I analyse/hent_dfo.py && python3 -I analyse/hent_ssb.py && python3 -I analyse/hent_kostra.py && python3 -I analyse/hent_ted.py && python3 -I analyse/hent_brreg.py && python3 -I analyse/hent_dbh.py && python3 -I analyse/hent_helse.py"
+    "innsikt:fetch": "python3 -I analyse/hent_dfo.py && python3 -I analyse/hent_ssb.py && python3 -I analyse/hent_kostra.py && python3 -I analyse/hent_ted.py && python3 -I analyse/hent_brreg.py && python3 -I analyse/hent_dbh.py && python3 -I analyse/hent_helse.py && python3 -I analyse/hent_politi.py && python3 -I analyse/hent_domstol.py"
   },
   "engines": {
     "node": ">=22.18"

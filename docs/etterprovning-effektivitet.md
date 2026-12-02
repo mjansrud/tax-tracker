@@ -210,3 +210,36 @@ Molde, Sykehuset i Vestfold, Ahus, Norges idrettshøgskole, Universitetet i Innl
 
 Ingen feil funnet. Én ting å vite: Høgskolen i Innlandet ble Universitetet i Innlandet i 2025 og fikk ny kode i DBH (0264 til 1177).
 Analysen slår de to sammen, ellers ville institusjonen falt ut av regelen som krever to år.
+
+## Nye typer: politidistrikter og tingretter (2. desember 2026)
+
+**Politi** (`/effektivitet/politi`) sammenligner de tolv politidistriktene med midten av de elleve andre på kostnad per anmeldt
+lovbrudd (grense 25 %), oppklaringsprosent (20 %) og saksbehandlingstid for oppklarte saker (20 %), alt for 2025.
+Driftskostnader per distrikt (Politiets ressursanalyse 2025, figur B.2) og saksbehandlingstid (Politiets straffesaksbehandling
+2025, figur 3.3.3) finnes bare som figurer i PDF. Tallene er skrevet av til `data/innsikt/grunnlag/pod-politidistrikter.csv`.
+Anmeldelser og oppklaringsprosent hentes fra SSB (tabell 08485 og 09408).
+
+**Tingretter** (`/effektivitet/tingretter`) sammenligner de 23 tingrettene på saksbehandlingstid for tvistesaker, straffesaker
+med meddommere og saker etter barneloven, mot midten av de 22 andre. Et avvik må gjelde både 2023 og 2024 (grense 30 %). Siste
+publiserte tall per tingrett er for 2024. Domstoladministrasjonen publiserer ikke kostnader eller årsverk per tingrett, så
+«kostnad per sak» kan ikke regnes ut per domstol. Det står på siden.
+
+**Nav** er ikke med. Nav publiserer antall mottakere per fylke, men ikke kostnader eller saksbehandlingstid per fylke eller
+Nav-kontor. Uten et mål på ressursbruk eller tid blir en sammenligning bare et bilde av hvem som bor der. Sosialhjelp per
+kommune ligger allerede i kommunesammenligningen (KOSTRA).
+
+### Stikkprøve: alle ti radene i de nye listene
+
+De to listene har til sammen ti rader (sju politidistrikter, tre tingretter), så alle er kontrollert.
+
+- **Driftskostnader per politidistrikt** ble lest av to ganger, først fra hele siden og så fra et forstørret utsnitt av figuren.
+  Summen av de tolv distriktene (19 989 mill. kr i 2025 mot 19 265 mill. kr i 2024) gir en realvekst på 3,8 %. Det er det samme
+  som rapporten skriver i sammendraget. Årsverkene summerer til 15 320, som er «Sum politidistrikt» i tabell 3.4.
+- **Saksbehandlingstid** er lest av figur 3.3.3. Rapportens egen tekst sier det samme som tallene: Agder har klart lengst tid,
+  og Øst, Oslo og Møre og Romsdal har kort tid.
+- **Oppklaringsprosent og anmeldelser** for de sju distriktene er hentet på nytt fra SSB som CSV og er like. Politiets egen
+  rapport bruker påtaleavgjorte saker og får litt andre tall (for eksempel 59 % oppklaring av vold i Finnmark), så vi bruker SSB.
+- **Tingrettene** (Hordaland, Sogn og Fjordane, Trøndelag) er kontrollert mot tabellene i PDF-en for begge årene. Alle stemmer.
+  Hordaland hadde også 13,1 måneder i barnelovsaker i 2024, men bare 9,6 i 2023, så den regnes ikke som avvik der (regelen krever to år).
+
+Ingen feil funnet.

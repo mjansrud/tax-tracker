@@ -109,3 +109,34 @@ test('universiteter: avvik bare når forskjellen fra forventet er over grensen i
     }
   }
 });
+
+test('politidistrikter: kostnad per anmeldt lovbrudd regnes fra grunnlaget, og hvert avvik følger regelen', () => {
+  const f = json('politidistrikter'), rader = csv('politidistrikter'), a = f.aar, g = f.regel;
+  const les = (fil: string) => { const [h, ...l] = readFileSync(join(DIR, 'grunnlag', fil), 'utf8').trim().split('\n'); const k = h.split(';'); return l.map((x) => Object.fromEntries(x.split(';').map((v, i) => [k[i], v]))); };
+  const pod = les('pod-politidistrikter.csv'), ssb = les('ssb-politi.csv');
+  assert.equal(rader.length, 12);
+  for (const r of rader) {
+    const p = pod.find((x) => x.distrikt === r.politidistrikt)!, s = ssb.find((x) => x.aar === String(a) && x.distrikt === r.politidistrikt && x.lovbruddsgruppe === 'Alle lovbruddsgrupper')!;
+    assert.ok(Math.abs(Number(p[`driftskostnader_${a}_mill`]) * 1e6 / Number(s.anmeldt) - Number(r[`kr_per_anmeldt_lovbrudd_${a}`])) <= 1, r.politidistrikt);
+    assert.equal(Number(r[`oppklaringsprosent_${a}`]), Number(s.oppklaringsprosent));
+    const sjekk = (felt: string, v: number, m: number, grense: number) => {
+      const ut = Math.abs(v / m - 1) >= grense;
+      assert.equal(Boolean(r[felt]), ut, `${r.politidistrikt} ${felt}`);
+      if (ut) assert.equal(r[felt], v > m ? 'høyere' : 'lavere');
+    };
+    sjekk('avvik_kostnad', Number(r[`kr_per_anmeldt_lovbrudd_${a}`]), Number(r.median_andre_kr_per_anmeldt), g.kostnad);
+    sjekk('avvik_oppklaring', Number(r[`oppklaringsprosent_${a}`]), Number(r.median_andre_oppklaringsprosent), g.oppklaring);
+    sjekk('avvik_saksbehandlingstid', Number(r[`saksbehandlingstid_oppklarte_${a}_dager`]), Number(r.median_andre_saksbehandlingstid_dager), g.saksbehandlingstid);
+  }
+});
+
+test('tingretter: avvik bare når tiden er over grensen i samme retning begge år', () => {
+  const f = json('tingretter'), rader = csv('tingretter'), a1 = f.aar, gr = f.regel.grense;
+  assert.equal(rader.length, 23);
+  for (const r of rader) for (const k of ['tvist', 'meddom', 'barnelov']) {
+    const d1 = Number(r[`${k}_${a1}_mnd`]) / Number(r[`${k}_median_andre_${a1}_mnd`]) - 1, d0 = Number(r[`${k}_${a1 - 1}_mnd`]) / Number(r[`${k}_median_andre_${a1 - 1}_mnd`]) - 1;
+    // Medianen er avrundet til én desimal i CSV-en, så grensetilfeller sjekkes med litt slingringsmonn
+    if (Math.abs(Math.abs(d1) - gr) < 0.02 || Math.abs(Math.abs(d0) - gr) < 0.02) continue;
+    assert.equal(Boolean(r[`avvik_${k}`]), Math.abs(d1) >= gr && Math.abs(d0) >= gr && d1 > 0 === d0 > 0, `${r.tingrett} ${k}`);
+  }
+});

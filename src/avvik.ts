@@ -113,7 +113,7 @@ const UNDER_ID: Record<string, string> = { 'margin-offentlig': 'hoy-margin', 'un
 const UNDER_CHIP: Record<string, string> = { 'margin-offentlig': 'Høy margin', 'underskudd-offentlig': 'Underskudd flere år', 'lonn-hoy': 'Høy lønn per ansatt', status: 'Konkurs eller avvikling', konkurranse: 'Lite konkurranse' };
 
 // Rekkefølgen er den samme i hovedfunnene og i listen: det tyngste først (Riksrevisjonen), det mest tekniske sist
-const REKKEFOLGE = ['revisjon', 'prosjekter', 'konsulenter', 'lonnsvekst', 'konkurranse', 'direkte', 'leverandorer', 'budsjett', 'bevilget', 'ubrukt', 'helseforetak', 'universiteter', 'mottakere', 'lederlonn', 'flere'];
+const REKKEFOLGE = ['revisjon', 'prosjekter', 'konsulenter', 'lonnsvekst', 'konkurranse', 'direkte', 'leverandorer', 'budsjett', 'bevilget', 'ubrukt', 'helseforetak', 'universiteter', 'politi', 'tingretter', 'mottakere', 'lederlonn', 'flere'];
 
 async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
   const { G, byId } = c;
@@ -391,7 +391,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
   // Navnene skrives litt ulikt i kildene («Høgskolen i Molde, vitenskapelig høgskole i logistikk», «… (NMBU)»), så første del av navnet holder
   const norm = (t: string) => t.toLowerCase().replace(/\(.*\)|,.*$/g, '').replace(/\bhf\b|\bi\b|[^a-zæøå]/g, '');
   const nodeMed = (pref: string, navn: string) => [...byId.values()].find((g) => g.id.startsWith(pref) && norm(g.navn) === norm(navn))?.id ?? nodeForNavn(navn);
-  const fortegn = (x: number) => `${x >= 0 ? '+' : '−'}${nf(Math.abs(x) * 100, 0)} %`;
+  const fortegn = (x: number) => `${x >= 0 ? '+' : '−'}${nf(Math.abs(x) * 100, 0)}\u00a0%`;
   const hele = (x: number) => `${nf(Math.round(x / 1000) * 1000, 0)} kr`;
   if (hfJ && hfC) {
     const { kostnad: ak, ventetid: av, fristbrudd: af } = hfJ.aar as { kostnad: number; ventetid: number; fristbrudd: number };
@@ -443,6 +443,64 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
         };
       }).sort((a, b) => b.sort - a.sort),
       metode: uhJ.metode, forbehold: uhJ.forbehold, forklaringer: uhJ.legitime_forklaringer, kilder: uhJ.kilder ?? [], data: csvLenke(uhJ),
+    });
+  }
+
+  // Politidistriktene og tingrettene: hver enhet mot midten av de andre (analyse/politi.py og analyse/domstoler.py)
+  const [poJ, poC, tiJ, tiC] = await Promise.all([
+    hentJson('data/innsikt/politidistrikter.json').catch(() => null), hentTekst('data/innsikt/politidistrikter.csv').catch(() => ''),
+    hentJson('data/innsikt/tingretter.json').catch(() => null), hentTekst('data/innsikt/tingretter.csv').catch(() => ''),
+  ]);
+  if (poJ && poC) {
+    const a = poJ.aar as number, G_ = poJ.regel as Record<string, number>;
+    // Ugunstig retning: dyrere, lavere oppklaring, lengre tid
+    const UGUNSTIG = { kostnad: 'høyere', oppklaring: 'lavere', saksbehandlingstid: 'høyere' } as const;
+    const TEKST = { kostnad: ['dyrere per anmeldt lovbrudd', 'billigere per anmeldt lovbrudd'], oppklaring: ['høyere oppklaring', 'lavere oppklaring'], saksbehandlingstid: ['lengre saksbehandlingstid', 'kortere saksbehandlingstid'] } as const;
+    typer.push({
+      id: 'politi', chip: 'Politi', tittel: 'Politidistrikter som skiller seg ut fra de andre',
+      klart: 'De tolv politidistriktene har samme oppdrag. Her er de som skiller seg tydelig ut på hva en anmeldelse koster, hvor mange saker som blir oppklart, eller hvor lang tid oppklarte saker tar.',
+      regel: `Distriktet ligger langt fra midten av de elleve andre på minst ett mål i ${a}: kostnad per anmeldt lovbrudd minst ${nf(G_.kostnad * 100, 0)} % over eller under, oppklaringsprosent minst ${nf(G_.oppklaring * 100, 0)} % høyere eller lavere, eller saksbehandlingstid for oppklarte saker minst ${nf(G_.saksbehandlingstid * 100, 0)} % lengre eller kortere.`,
+      rang: 'Avvik i ugunstig retning først (dyrere, lavere oppklaring, lengre tid), deretter hvor stort avviket er',
+      rader: csv(poC).filter((r) => r.avvik_kostnad || r.avvik_oppklaring || r.avvik_saksbehandlingstid).map((r) => {
+        const k = tall(r[`kr_per_anmeldt_lovbrudd_${a}`]), km = tall(r.median_andre_kr_per_anmeldt);
+        const o = tall(r[`oppklaringsprosent_${a}`]), om = tall(r.median_andre_oppklaringsprosent);
+        const t = tall(r[`saksbehandlingstid_oppklarte_${a}_dager`]), tm = tall(r.median_andre_saksbehandlingstid_dager);
+        const rel = { kostnad: k / km - 1, oppklaring: o / om - 1, saksbehandlingstid: t / tm - 1 };
+        const flagg = (['kostnad', 'oppklaring', 'saksbehandlingstid'] as const).filter((m) => r[`avvik_${m}`]);
+        const ugunstig = flagg.filter((m) => r[`avvik_${m}`] === UGUNSTIG[m]);
+        const vis = (ugunstig.length ? ugunstig : flagg).sort((x, y) => Math.abs(rel[y]) - Math.abs(rel[x]))[0];
+        return {
+          navn: `${r.politidistrikt} politidistrikt`, lenke: byId.has('kap-440') ? '#n-kap-440' : '',
+          tekst: `Brukte ${hele(k)} per anmeldt lovbrudd i ${a}, mot ${hele(km)} i midten av de andre distriktene (${fortegn(rel.kostnad)}). ${nf(o, 0)} % av de etterforskede lovbruddene ble oppklart, mot ${nf(om, 0)} %. Oppklarte saker tok ${nf(t, 0)} dager, mot ${nf(tm, 0)} dager.`,
+          tall: fortegn(rel[vis]), under: `${TEKST[vis][rel[vis] > 0 ? 0 : 1]} enn de andre`, sort: ugunstig.length * 10 + Math.abs(rel[vis]),
+          kilde: (poJ.kilder as Kilde[])[vis === 'kostnad' ? 0 : vis === 'oppklaring' ? 1 : 2], verdi: Math.round(rel[vis] * 1000) / 1000,
+        };
+      }).sort((x, y) => y.sort - x.sort),
+      metode: poJ.metode, forbehold: poJ.forbehold, forklaringer: poJ.legitime_forklaringer, kilder: poJ.kilder ?? [], data: csvLenke(poJ),
+    });
+  }
+  if (tiJ && tiC) {
+    const a1 = tiJ.aar as number, a0 = a1 - 1;
+    const NAVN = { tvist: 'tvistesaker', meddom: 'straffesaker med meddommere', barnelov: 'saker etter barneloven' } as const;
+    const mnd = (x: number) => `${nf(x, 1)} mnd`;
+    typer.push({
+      id: 'tingretter', chip: 'Tingretter', tittel: 'Tingretter der sakene tar mye lengre eller kortere tid',
+      klart: 'De 23 tingrettene har de samme sakene. Her er de der en type sak tar mye lengre eller kortere tid enn i de andre, to år på rad. Domstoladministrasjonen publiserer ikke kostnader per tingrett, så kostnad per sak kan ikke sammenlignes.',
+      regel: `Saksbehandlingstiden for tvistesaker, straffesaker med meddommere eller saker etter barneloven er minst ${nf(tiJ.regel.grense * 100, 0)} % lengre eller kortere enn midten av de andre tingrettene, både i ${a0} og ${a1}.`,
+      rang: 'Lengre tid først, deretter hvor stort avviket er',
+      rader: csv(tiC).filter((r) => r.avvik_tvist || r.avvik_meddom || r.avvik_barnelov).map((r) => {
+        const flagg = (['tvist', 'meddom', 'barnelov'] as const).filter((k) => r[`avvik_${k}`]);
+        const rel = (k: (typeof flagg)[number], å: number) => tall(r[`${k}_${å}_mnd`]) / tall(r[`${k}_median_andre_${å}_mnd`]) - 1;
+        const lengre = flagg.filter((k) => r[`avvik_${k}`] === 'lengre');
+        const vis = (lengre.length ? lengre : flagg).sort((x, y) => Math.abs(rel(y, a1)) - Math.abs(rel(x, a1)))[0];
+        return {
+          navn: `${r.tingrett} tingrett`, lenke: byId.has('kap-410') ? '#n-kap-410' : '',
+          tekst: flagg.map((k) => `${stor(NAVN[k])} tok ${mnd(tall(r[`${k}_${a1}_mnd`]))} i ${a1}, mot ${mnd(tall(r[`${k}_median_andre_${a1}_mnd`]))} i midten av de andre (${a0}: ${mnd(tall(r[`${k}_${a0}_mnd`]))} mot ${mnd(tall(r[`${k}_median_andre_${a0}_mnd`]))})`).join('. ') + '.',
+          tall: fortegn(rel(vis, a1)), under: `${rel(vis, a1) > 0 ? 'lengre' : 'kortere'} tid for ${NAVN[vis]}`, sort: (lengre.length ? 10 : 0) + rel(vis, a1),
+          kilde: (tiJ.kilder as Kilde[])[0], verdi: Math.round(rel(vis, a1) * 1000) / 1000,
+        };
+      }).sort((x, y) => y.sort - x.sort),
+      metode: tiJ.metode, forbehold: tiJ.forbehold, forklaringer: tiJ.legitime_forklaringer, kilder: tiJ.kilder ?? [], data: csvLenke(tiJ),
     });
   }
 
@@ -581,7 +639,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
   const dag = (d?: string) => (d ? new Date(d).toLocaleDateString('nb-NO', { day: 'numeric', month: 'long', year: 'numeric' }) : '');
   const FUNN: Record<string, string> = { budsjett: 'overslag-samme-retning', ubrukt: 'brukt-mindre-enn-vedtatt', bevilget: 'brukt-mer-enn-bevilget', lonnsvekst: 'staten-vokser',
     konkurranse: 'ett-tilbud', direkte: 'uten-konkurranse', leverandorer: 'eneste-tilbyder', konsulenter: 'konsulenter-staten', revisjon: 'riksrevisjonen-forbehold',
-    helseforetak: 'helseforetak', universiteter: 'universiteter' };
+    helseforetak: 'helseforetak', universiteter: 'universiteter', politi: 'politidistrikter', tingretter: 'tingretter' };
   for (const t of typer) {
     const dg = (idx.funn ?? []).find((f: any) => f.id === FUNN[t.id])?.datagrunnlag?.kilder as { kilde: string; periode?: string; fra?: string; til?: string; hentet?: string; publisert?: string }[] | undefined;
     if (dg?.length) t.grunnlag = dg.map((k) => `${k.kilde.charAt(0).toUpperCase()}${k.kilde.slice(1)}${k.periode ? (/^\d/.test(k.periode) ? ` ${k.periode}` : `, ${k.periode}`) : ''}${k.fra ? `, publisert ${dag(k.fra)}–${dag(k.til)}` : ''}${k.hentet ? `, hentet ${dag(k.hentet)}` : ''}`).join('. ') + '.';
@@ -670,6 +728,7 @@ const VERDI: Record<string, [string, (x: number) => number]> = {
   mottakere: ['kr (0 = ikke oppgitt)', Math.round], prosjekter: ['andel (0,25 = 25 %)', (x) => Math.round(x * 1e4) / 1e4], konkurranse: ['prosent', (x) => Math.round(x * 10) / 10],
   direkte: ['antall', Math.round], leverandorer: ['antall', Math.floor], lederlonn: ['ganger', (x) => Math.round(x * 100) / 100],
   helseforetak: ['andel over (+) eller under (−) midten (0,55 = 55 %)', (x) => x], universiteter: ['andel over (+) eller under (−) forventet (0,37 = 37 %)', (x) => x],
+  politi: ['andel over (+) eller under (−) midten (0,27 = 27 %)', (x) => x], tingretter: ['andel over (+) eller under (−) midten (0,93 = 93 %)', (x) => x],
 };
 const typeLenke = (t: Type) => `#/effektivitet/${t.id}`;
 
@@ -697,6 +756,8 @@ function lagEtater(typer: Type[]) {
   const per = new Map<string, Etat>(), slug = new Map<string, Etat>();
   for (const t of typer) {
     if (t.id === 'flere') continue; // «På flere lister» er de andre listene lagt sammen
+    // Politidistriktene og tingrettene lenker til kapitlet (Politiet, Domstolene), ikke til en egen node, så de samles ikke
+    if (t.id === 'politi' || t.id === 'tingretter') continue;
     t.rader.forEach((r, i) => {
       const k = r.lenke.replace(/^#/, '');
       if (!k) return;

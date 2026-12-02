@@ -1,0 +1,138 @@
+{
+ "id": "politidistrikter",
+ "tema": "Politi",
+ "tittel": "Oppklarte saker tok 128 dager i Agder politidistrikt, mot 94 i midten av distriktene. Finnmark bruker mest per anmeldt lovbrudd, men oppklarer også mest",
+ "tall": {
+  "verdi": 19989000000,
+  "enhet": "kr",
+  "tekst": "20,0 mrd kr i driftskostnader i de 12 politidistriktene i 2025"
+ },
+ "ingress": "De tolv politidistriktene brukte 20,0 mrd kr i 2025. Vi har sammenlignet hvert distrikt med midten av de elleve andre på tre mål: kostnad per anmeldt lovbrudd, hvor stor andel av de etterforskede lovbruddene som ble oppklart, og hvor lang tid oppklarte saker tok. 7 distrikter skiller seg tydelig ut på minst ett av dem. Agder brukte lengst tid: 128 dager i snitt for oppklarte saker, mot 94 dager i midten.",
+ "hvorfor_viktig": "Politiet er organisert i tolv distrikter med samme oppdrag. Store forskjeller i kostnad, oppklaring og tid er et naturlig sted å spørre hvorfor.",
+ "metode": "Driftskostnader per politidistrikt i faste 2025-kroner fra Politiets ressursanalyse, delt på anmeldte lovbrudd med gjerningssted i distriktet (SSB tabell 08485). Oppklaringsprosent for etterforskede lovbrudd fra SSB tabell 09408. Saksbehandlingstid er gjennomsnittlig tid for oppklarte saker som ble påtaleavgjort i 2025, fra Politiets straffesaksrapport. Hvert distrikt sammenlignes med midten (medianen) av de elleve andre. Avvik: kostnaden minst 25 % over eller under, oppklaringsprosenten minst 20 % høyere eller lavere, eller saksbehandlingstiden minst 20 % lengre eller kortere. Driftskostnader og saksbehandlingstid er skrevet av fra figurer i Politidirektoratets rapporter.",
+ "tabell": [
+  {
+   "Politidistrikt": "Finnmark",
+   "Kr per anmeldt lovbrudd": "146 000 kr",
+   "Oppklart": "60 %",
+   "Saksbehandlingstid, oppklarte (dager)": "86"
+  },
+  {
+   "Politidistrikt": "Nordland",
+   "Kr per anmeldt lovbrudd": "87 000 kr",
+   "Oppklart": "43 %",
+   "Saksbehandlingstid, oppklarte (dager)": "108"
+  },
+  {
+   "Politidistrikt": "Troms",
+   "Kr per anmeldt lovbrudd": "85 000 kr",
+   "Oppklart": "48 %",
+   "Saksbehandlingstid, oppklarte (dager)": "108"
+  },
+  {
+   "Politidistrikt": "Møre og Romsdal",
+   "Kr per anmeldt lovbrudd": "66 000 kr",
+   "Oppklart": "55 %",
+   "Saksbehandlingstid, oppklarte (dager)": "76"
+  },
+  {
+   "Politidistrikt": "Innlandet",
+   "Kr per anmeldt lovbrudd": "60 000 kr",
+   "Oppklart": "46 %",
+   "Saksbehandlingstid, oppklarte (dager)": "89"
+  },
+  {
+   "Politidistrikt": "Vest",
+   "Kr per anmeldt lovbrudd": "59 000 kr",
+   "Oppklart": "40 %",
+   "Saksbehandlingstid, oppklarte (dager)": "94"
+  },
+  {
+   "Politidistrikt": "Sør-Vest",
+   "Kr per anmeldt lovbrudd": "54 000 kr",
+   "Oppklart": "34 %",
+   "Saksbehandlingstid, oppklarte (dager)": "101"
+  },
+  {
+   "Politidistrikt": "Oslo",
+   "Kr per anmeldt lovbrudd": "54 000 kr",
+   "Oppklart": "30 %",
+   "Saksbehandlingstid, oppklarte (dager)": "84"
+  },
+  {
+   "Politidistrikt": "Trøndelag",
+   "Kr per anmeldt lovbrudd": "54 000 kr",
+   "Oppklart": "33 %",
+   "Saksbehandlingstid, oppklarte (dager)": "101"
+  },
+  {
+   "Politidistrikt": "Øst",
+   "Kr per anmeldt lovbrudd": "54 000 kr",
+   "Oppklart": "39 %",
+   "Saksbehandlingstid, oppklarte (dager)": "72"
+  },
+  {
+   "Politidistrikt": "Agder",
+   "Kr per anmeldt lovbrudd": "51 000 kr",
+   "Oppklart": "34 %",
+   "Saksbehandlingstid, oppklarte (dager)": "128"
+  },
+  {
+   "Politidistrikt": "Sør-Øst",
+   "Kr per anmeldt lovbrudd": "50 000 kr",
+   "Oppklart": "37 %",
+   "Saksbehandlingstid, oppklarte (dager)": "105"
+  }
+ ],
+ "tabell_tittel": "Alle politidistriktene 2025, dyrest per anmeldt lovbrudd først",
+ "kilder": [
+  {
+   "tittel": "Politidirektoratet: Politiets ressursanalyse 2025 (POD-rapport 2/2026), figur B.2 og tabell 3.4",
+   "url": "https://www.politiet.no/globalassets/tall-og-fakta/bemanning-ressurser-og-dekningsgrad/ressursanalyser/politiets-ressursanalyse-2025.pdf",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "SSB tabell 09408: Lovbrudd etterforsket, etter politidistrikt. Oppklaringsprosent",
+   "url": "https://www.ssb.no/statbank/table/09408",
+   "lisens": "CC BY 4.0"
+  },
+  {
+   "tittel": "Politidirektoratet: Politiets straffesaksbehandling 2025 (POD-rapport 1/2026), figur 3.3.3",
+   "url": "https://politiet.no/globalassets/dokumenter-strategier-og-horinger/pod/arsrapport-2025/vedlegg-1-politiets-straffesaksbehandling.-politiet-og-riksadvokaten.pdf",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "SSB tabell 08485: Anmeldte lovbrudd, etter politidistrikt",
+   "url": "https://www.ssb.no/statbank/table/08485",
+   "lisens": "CC BY 4.0"
+  }
+ ],
+ "forbehold": [
+  "Få anmeldelser gir høy kostnad per anmeldelse. I distrikter med lange avstander og få innbyggere må politiet likevel ha vakter og patruljer, så kostnaden per anmeldelse blir høy uten at driften er dårligere. Kostnad per innbygger står i CSV-en.",
+  "Oslo politidistrikt har oppgaver for hele landet (beredskap, ambassader, statsbesøk, grensekontroll på Gardermoen ligger i Øst) som ikke henger sammen med anmeldelser i distriktet.",
+  "Oppklaringsprosenten avhenger av hva som anmeldes. Trafikk- og narkotikasaker avdekkes ofte av politiet selv og blir nesten alltid oppklart. CSV-en har også oppklaringsprosenten uten trafikk og rus, som gir de samme distriktene på topp og bunn.",
+  "Saksbehandlingstid og driftskostnader er lest av fra figurer i Politidirektoratets PDF-rapporter, fordi tallene ikke finnes som data. Avlesningen er kontrollert (se etterprøvingen).",
+  "Saksbehandlingstiden finnes bare for 2025 per distrikt. Kostnad og oppklaring er også vist for året før i CSV-en."
+ ],
+ "legitime_forklaringer": [
+  "Spredt bosetting gir mange små lensmannskontorer og lange utrykninger, og det koster mer per sak.",
+  "Et distrikt som prioriterer de tunge sakene (vold, overgrep, økonomi) får lengre saksbehandlingstid og lavere oppklaring, men kan gjøre det riktige.",
+  "Høy oppklaring kan komme av mange saker politiet avdekker selv, som fartskontroller."
+ ],
+ "vinkler_for_presse": [
+  "Agder: hvorfor tar oppklarte saker lengre tid enn i andre distrikter?",
+  "Hvilke distrikter har både lav kostnad og høy oppklaring, og hva gjør de annerledes?",
+  "Henger saksbehandlingstiden sammen med antall etterforskere per sak?"
+ ],
+ "etterprov": "Oppklaringsprosent og anmeldelser kan hentes direkte fra SSB-tabellene. Driftskostnader: Politiets ressursanalyse 2025, figur B.2. Saksbehandlingstid: Politiets straffesaksbehandling 2025, figur 3.3.3.",
+ "skript": "analyse/politi.py",
+ "hentet": "2026-12-02",
+ "aar": 2025,
+ "regel": {
+  "kostnad": 0.25,
+  "oppklaring": 0.2,
+  "saksbehandlingstid": 0.2
+ },
+ "csv": "data/innsikt/politidistrikter.csv",
+ "grunnlag_hentet": "2026-12-01"
+}
