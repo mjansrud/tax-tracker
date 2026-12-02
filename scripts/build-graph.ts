@@ -514,7 +514,7 @@ let landbruk: any = null;
     for (const a of d.avtaler) {
       const k = a.orgnr ?? slug(a.operator);
       const v = per.get(k) ?? { navn: a.operator, orgnr: a.orgnr, sum: 0, avtaler: [] as string[] };
-      v.sum += a.utbetalt; v.avtaler.push(`${a.avtale}: ${(a.utbetalt / 1000).toLocaleString('nb-NO', { maximumFractionDigits: 1 })} mill. kr`);
+      v.sum += a.utbetalt; v.avtaler.push(`${a.avtale}: ${(a.utbetalt / 1000).toLocaleString('nb-NO', { maximumFractionDigits: 1 })} mill kr`);
       per.set(k, v);
     }
     fordel('post-1352-70', [...per.entries()].map(([k, v]) => [`tog-${k}`, v.navn, v.sum,
@@ -548,7 +548,7 @@ if (existsSync(join(ROOT, 'data/seed/privatskoler.json')) && noder['post-228-70'
     kilder['private-hoyskoler-fordeling'] = { tittel: `Beregnet: post 260.70 i ${AAR} fordelt etter statstilskuddet hver høyskole fikk i ${d.aar}`, url: d.kilde.url, type: 'beregning',
       beregning: `Beløp = post 260.70 i saldert budsjett ${AAR} × høyskolens andel av statstilskuddet fra KD til drift i årsregnskapet for ${d.aar} (DBH tabell 703, note 1). Høyskoler som ikke rapporterer til DBH, er ikke med.` };
     fordel('post-260-70', (d.institusjoner as any[]).map((x) => [`hoyskole-${x.orgnr}`, x.navn, x.tilskudd,
-      { orgType: 'høyskole', orgnr: x.orgnr, merknad: `Statstilskudd fra KD til drift i ${d.aar}: ${(x.tilskudd / 1e6).toLocaleString('nb-NO', { maximumFractionDigits: 1 })} mill. kr.` }] as [string, string, number, any]),
+      { orgType: 'høyskole', orgnr: x.orgnr, merknad: `Statstilskudd fra KD til drift i ${d.aar}: ${(x.tilskudd / 1e6).toLocaleString('nb-NO', { maximumFractionDigits: 1 })} mill kr.` }] as [string, string, number, any]),
       'høyskole', 'private-hoyskoler-fordeling', 'private-hoyskoler');
   }
 }
@@ -565,7 +565,7 @@ if (existsSync(join(ROOT, 'data/seed/privatskoler.json')) && noder['post-228-70'
     fordel('post-1332-66', d.omrader.map((o: any) => {
       const deler = Object.entries<number>(o.deler), sum = deler.reduce((s, [, v]) => s + v, 0);
       return [`byomrade-${o.id}`, `Byavtalen for ${o.navn}`, Math.round(sum * 1e6), { orgType: 'offentlig', kort: o.navn,
-        merknad: `Pengene går til ${o.parter}. Brukt i ${d.aar}: ${deler.map(([k, v]) => `${k} ${mill(v)} mill. kr`).join('; ')}.` }];
+        merknad: `Pengene går til ${o.parter}. Brukt i ${d.aar}: ${deler.map(([k, v]) => `${k} ${mill(v)} mill kr`).join('; ')}.` }];
     }), 'offentlig', 'byomrader-fordeling', 'byomrader');
   }
 }
@@ -717,7 +717,7 @@ let tilskudd: any = null;
           if (!noder[nid]) add({ id: nid, type: 'mottaker', navn: titleCaseNo(m.navn.toUpperCase()), orgType: 'organisasjon', side: 'ut', kilde: 'tilskudd', beregnet: true, orgnr: m.orgnr || undefined });
           if (m.orgnr) perOrg.set(m.orgnr, nid);
         }
-        if (nid.startsWith('org-')) merk.set(nid, [...(merk.get(nid) ?? []), ...Object.entries<number>(m.ordninger).map(([o, v]) => `${ordn.get(o)?.tittel ?? o} (kap. ${post.replace('.', ', post ')}): ${mill(v)} mill. kr`)]);
+        if (nid.startsWith('org-')) merk.set(nid, [...(merk.get(nid) ?? []), ...Object.entries<number>(m.ordninger).map(([o, v]) => `${ordn.get(o)?.tittel ?? o} (kap. ${post.replace('.', ', post ')}): ${mill(v)} mill kr`)]);
         flow(id, nid, b, 'tilskudd-fordeling'); fordelt += b;
       }
       const andre = Math.floor(inn * p.rest.sum / base);
