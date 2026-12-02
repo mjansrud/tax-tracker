@@ -2,6 +2,7 @@ import './style.css';
 import type { Graph, GNode, Flyt, Signal, Leder } from './types.ts';
 import { Flow, type View, type VLink, type VNode } from './flow.ts';
 import { fmtKr, pct, kr, esc } from './format.ts';
+import { IKON } from './ikoner.ts';
 import * as bistand from './bistand.ts';
 import { setupInnsikt } from './innsikt.ts';
 import * as mott from './mottakere.ts';
@@ -344,8 +345,24 @@ function underPanel(n: RNode) {
 
 /** Din del av skatten (for eksempel «37 700 kr») når skatten er fylt inn, for utgifter som regnes som forbruk. */
 const dinDel = (n: RNode) => (tax && n.side === 'ut' && !n.ikkeForbruk && n.type !== 'prosjekt' && n.type !== 'statskasse' ? kr((value(n) / G.meta.forbruk) * tax) : undefined);
+// Ikoner der de hjelper å kjenne igjen noden: statskassen, inntektene, områdene og mottakertypene. Kapitler og poster får ingen, de ville bare gjentatt områdets ikon.
+const IKON_ID: Record<string, string> = {
+  statskassen: 'landmark', 'inn-skatter': 'receipt', 'inn-petroleum': 'fuel', 'inn-spu': 'piggy-bank', 'inn-annet': 'coins', 'inn-tilbakebetalinger': 'undo-2', 'inn-lan': 'hand-coins',
+  'omrade-statsstyre': 'landmark', 'omrade-folketrygden': 'heart-handshake', 'omrade-spu': 'piggy-bank', 'omrade-kdd': 'house', 'omrade-helse': 'hospital', 'omrade-statsbankene': 'banknote',
+  'omrade-forsvar': 'shield', 'omrade-finans': 'coins', 'omrade-samferdsel': 'train-front', 'omrade-kunnskap': 'graduation-cap', 'omrade-arbeid': 'briefcase', 'omrade-justis': 'scale',
+  'omrade-utenriks': 'globe', 'omrade-bfd': 'baby', 'omrade-petroleum': 'fuel', 'omrade-landbruk': 'wheat', 'omrade-klima': 'leaf', 'omrade-kultur': 'drama', 'omrade-dfd': 'monitor',
+  'omrade-nfd': 'factory', 'omrade-energi': 'zap', 'omrade-forvaltningsbedrifter': 'building-2', 'omrade-stortinget': 'landmark', 'omrade-regjeringen': 'landmark', 'omrade-kongehuset': 'crown',
+  'omrade-hoyesterett': 'gavel',
+};
+const IKON_ORG: Record<string, string> = {
+  kommune: 'map-pin', kommuner: 'map-pin', fylkeskommune: 'map-pin', fylkeskommuner: 'map-pin', helseforetak: 'hospital', 'regionalt helseforetak': 'hospital', foretak: 'hospital',
+  'privat ideelt sykehus': 'hospital', universitet: 'graduation-cap', forskningssektor: 'flask-conical', forskningsmottaker: 'flask-conical', kulturmottaker: 'drama', jordbruk: 'wheat',
+  jordbruksforetak: 'wheat', organisasjon: 'users', selskap: 'building-2', stiftelse: 'building-2', trossamfunn: 'church', stat: 'flag', virksomhet: 'landmark', offentlig: 'landmark',
+};
+const ikonSvg = (k?: string) => (k && IKON[k] ? `<svg class="pico" viewBox="0 0 24 24" aria-hidden="true">${IKON[k]}</svg>` : '');
+const ikonFor = (n: RNode): string | undefined => IKON_ID[n.id] ?? (n.type === 'prosjekt' ? 'construction' : n.type === 'mottaker' && n.orgType ? IKON_ORG[n.orgType] : undefined);
 function vnode(n: RNode): VNode {
-  return { id: n.id, label: label(n), value: value(n), clickable: true, flag: deepSignals(n.id).some((s) => s.styrke !== 'ukjent'), calc: n.beregnet, din: dinDel(n),
+  return { id: n.id, label: label(n), value: value(n), clickable: true, icon: ikonFor(n), flag: deepSignals(n.id).some((s) => s.styrke !== 'ukjent'), calc: n.beregnet, din: dinDel(n),
     title: n.navn + (n.type === 'post' ? ` (kap. ${n.kap}, post ${n.post})` : n.kap ? ` (kap. ${n.kap})` : '') };
 }
 
@@ -478,7 +495,7 @@ function panelNode(n: RNode) {
   const kilde = n.kilde ? G.kilder[n.kilde] : undefined;
   const typ = n.type === 'post' ? `Post ${n.post} i kapittel ${n.kap} · ${PG[n.postgruppe!]?.[0] ?? ''}` : n.type === 'kapittel' && n.kap ? `Budsjettkapittel ${n.kap}` : n.type === 'mottaker' && n.orgType ? `Mottaker · ${n.orgType}` : TYPE[n.type];
   $('panel').innerHTML = `
-    <p class="type">${esc(typ)}${n.beregnet ? ' <span class="tag calc">Beregnet</span>' : ''}</p>
+    <p class="type">${ikonSvg(ikonFor(n))}${esc(typ)}${n.beregnet ? ' <span class="tag calc">Beregnet</span>' : ''}</p>
     <h2>${esc(n.navn)}</h2>
     <p class="amount">${fmtKr(value(n))}</p><p class="sub">${share(n)}${scaleNote(n)}</p>
     ${tidligereAar() ? `<p class="aarinfo">Viser saldert budsjett ${AAR}. Inntektene og fordelingen på mottakere finnes bare for ${G.meta.aar}. <button class="lnk" data-aar="${G.meta.aar}">Tilbake til ${G.meta.aar}</button></p>` : ''}
