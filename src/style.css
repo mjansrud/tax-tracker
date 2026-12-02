@@ -483,3 +483,7 @@ svg text.forste{fill:var(--accink);font-size:12px;font-weight:500;animation:fors
 .samkort h3{margin-top:18px}
 #sam .ktab th,#sam .ktab td{white-space:nowrap}#sam .ktab td:first-child{white-space:normal}
 @media(max-width:600px){.samgrid{gap:8px}.samkort{padding:10px}.samkort h2{font-size:17px}.samkort .amount{font-size:22px}.samkort .lst{font-size:13px}}
+
+/* «Visste du at» på områdene */
+.visste{border-left:3px solid var(--acc);background:var(--soft);padding:10px 14px;border-radius:0 8px 8px 0;margin:12px 0}
+.visste p{margin:0}.visste .sub{margin-top:4px}

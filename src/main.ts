@@ -56,6 +56,40 @@ function byPostgroup(id: string): Record<string, number> {
   pgMemo.set(id, acc);
   return acc;
 }
+/** «Visste du at»: ett overraskende tall per område, regnet ut fra tallene på siden, med utregningen rett under. */
+function visste(n: RNode) {
+  if (n.type !== 'omrade' || tidligereAar()) return '';
+  const v = baseValue(n), navn = label(n), hvem = navn.replace(/^Til /, '');
+  if (v <= 0) return '';
+  const punkt = (t: string) => t.replace(/\.$/, '') + '.';
+  const barn = (outF.get(n.id) ?? []).filter((f) => f.til !== 'statskassen').map((f) => ({ n: byId.get(f.til)!, v: f.belop })).filter((x) => x.n && !x.n.synth);
+  const fakta: { tekst: string; regnet: string }[] = [];
+  // 1) Én del dominerer
+  const topp = barn[0];
+  if (topp && barn.length > 1 && topp.v / v >= 0.5)
+    fakta.push({ tekst: `${pct(topp.v / v)} av pengene til ${hvem} går til én ting: ${punkt(visNavn(topp.n))}`, regnet: `${fmtKr(topp.v)} av ${fmtKr(v)} i budsjettet for ${G.meta.aar}.` });
+  // 2) Stor endring fra i fjor
+  const prev = n.historikk?.[String(G.meta.aar - 1)];
+  if (prev && Math.abs(v / prev - 1) >= 0.25)
+    fakta.push({ tekst: `pengene til ${hvem} er ${pct(Math.abs(v / prev - 1))} ${v > prev ? 'høyere' : 'lavere'} enn i ${G.meta.aar - 1}.`, regnet: `${fmtKr(v)} i ${G.meta.aar} mot ${fmtKr(prev)} i ${G.meta.aar - 1}, ikke justert for prisstigning.` });
+  // 3) Mer enn flere andre hovedområder til sammen (bare områdene på øverste nivå, og bare de som teller: minst en tidel)
+  const topp1 = new Set((outF.get('statskassen') ?? []).map((f) => f.til));
+  if (topp1.has(n.id) && !n.ikkeForbruk) {
+    const andre = [...topp1].map((id) => byId.get(id)!).filter((x) => x && x.type === 'omrade' && !x.ikkeForbruk && x.id !== n.id).map((x) => ({ x, v: baseValue(x) })).filter((x) => x.v < v && x.v >= v * 0.1).sort((a, b) => b.v - a.v);
+    const valgt: typeof andre = []; let sumA = 0;
+    for (const a of andre) if (sumA + a.v < v && valgt.length < 3) { valgt.push(a); sumA += a.v; }
+    if (valgt.length >= 2)
+      fakta.push({ tekst: `${navn} får mer enn ${valgt.slice(0, -1).map((a) => label(a.x)).join(', ')} og ${label(valgt[valgt.length - 1].x)} til sammen.`,
+        regnet: `${fmtKr(v)} mot ${valgt.map((a) => fmtKr(a.v)).join(' + ')} = ${fmtKr(sumA)} i budsjettet for ${G.meta.aar}.` });
+  }
+  // 4) Per innbygger per dag: alltid mulig
+  const per = v / population(G).n / 365;
+  fakta.push({ tekst: `${navn} tilsvarer ${per >= 10 ? Math.round(per).toLocaleString('nb-NO') : per.toLocaleString('nb-NO', { maximumFractionDigits: 1 })} kr per innbygger hver dag.`,
+    regnet: `${fmtKr(v)} ÷ ${population(G).n.toLocaleString('nb-NO')} innbyggere ÷ 365 dager.` });
+  const f = fakta[0];
+  return `<div class="visste"><p><b>Visste du at</b> ${esc(f.tekst)}</p><p class="sub">Slik er det regnet: ${esc(f.regnet)}</p></div>`;
+}
+
 function history(n: RNode) {
   const h = n.historikk;
   if (!h || n.type === 'statskasse') return '';
@@ -509,6 +543,7 @@ function panelNode(n: RNode) {
     <p class="amount">${fmtKr(value(n))}</p><p class="sub">${share(n)}${scaleNote(n)}</p>
     ${resolver.nodeSti(n.id) ? `<p class="small samlnk"><a href="#/sammenlign/${esc(resolver.nodeSti(n.id)!.join('/'))}/mot">Sammenlign med noe annet</a></p>` : ''}
     ${tidligereAar() ? `<p class="aarinfo">Viser budsjettet for ${AAR} slik det endte etter Stortingets endringer gjennom året (saldert budsjett). Inntektene og fordelingen på mottakere finnes bare for ${G.meta.aar}. <button class="lnk" data-aar="${G.meta.aar}">Tilbake til ${G.meta.aar}</button></p>` : ''}
+    ${visste(n)}
     ${tidligereAar() ? '' : underPanel(n)}
     ${provenance(n)}
     ${yours(n)}
