@@ -560,3 +560,4 @@ svg text.forste{fill:var(--accink);font-size:12px;font-weight:500;animation:fors
 }
 .fsl th:not(.num){text-align:left}.fslstatus{max-width:70ch}
 .ktab.kutv td:first-child{white-space:normal}
+.stgr{display:flex;flex-wrap:wrap;gap:8px;flex-basis:100%;padding-bottom:10px;margin-bottom:4px;border-bottom:1px solid var(--line)}.stgr button{font-weight:600}

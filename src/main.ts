@@ -1204,10 +1204,14 @@ function setupStotte() {
   const givere = S.givere.filter((g) => g.sum >= 3e7).sort((a, b) => b.sum - a.sum);
   let cur = givere.find((g) => !g.skatt)?.orgnr ?? givere[0].orgnr, all = false, q = '';
   const gNavn = (g: { navn: string }) => esc(navnFin(g.navn).replace(/ - Selskapet For Industrivekst/, ''));
-  const CH = matchMedia('(max-width:600px)').matches ? 8 : 14, chipG = givere.slice(0, CH), flere = givere.slice(CH);
+  // To grupper: statsstøtte til næringslivet (Støtteregisteret) og tilskudd til organisasjoner og kultur (tilskudd.no, Kulturrådet)
+  const gruppe = (g: { kilde?: string | null }) => (g.kilde === 'tilskudd' || g.kilde === 'kultur' ? 'org' : 'stat');
+  const GRUPPER = [{ id: 'stat', navn: 'Statsstøtte til næringslivet' }, { id: 'org', navn: 'Tilskudd til organisasjoner og kultur' }].filter((x) => givere.some((g) => gruppe(g) === x.id));
+  const CH = matchMedia('(max-width:600px)').matches ? 8 : 14;
   const chips = () => {
+    const gr = gruppe(givere.find((x) => x.orgnr === cur)!), iGr = givere.filter((g) => gruppe(g) === gr), chipG = iGr.slice(0, CH), flere = iGr.slice(CH);
     const iFlere = flere.some((g) => g.orgnr === cur);
-    $('stchips').innerHTML = chipG.map((g) => `<button aria-pressed="${g.orgnr === cur}" data-st="${g.orgnr}">${gNavn(g).replace(/ \([^)]*\)$/, '')}</button>`).join('')
+    $('stchips').innerHTML = (GRUPPER.length > 1 ? `<div class="stgr" role="group" aria-label="Type støtte">${GRUPPER.map((x) => `<button aria-pressed="${x.id === gr}" data-stgr="${x.id}">${x.navn}</button>`).join('')}</div>` : '') + chipG.map((g) => `<button aria-pressed="${g.orgnr === cur}" data-st="${g.orgnr}">${gNavn(g).replace(/ \([^)]*\)$/, '')}</button>`).join('')
       + (flere.length ? `<select id="stflere" aria-label="Flere givere"${iFlere ? ' class="on"' : ''}><option value="">Flere givere (${flere.length})</option>${flere.map((g) => `<option value="${g.orgnr}"${g.orgnr === cur ? ' selected' : ''}>${gNavn(g)} (${fmtKr(g.sum)})</option>`).join('')}</select>` : '');
   };
   $('stchips').addEventListener('change', (e) => { const v = (e.target as HTMLSelectElement).value; if (v) { cur = v; all = false; draw(); } });
@@ -1225,6 +1229,8 @@ function setupStotte() {
     chips();
   };
   document.addEventListener('click', (e) => {
+    const gb = (e.target as Element).closest('[data-stgr]') as HTMLElement | null;
+    if (gb) { const g = givere.find((x) => gruppe(x) === gb.dataset.stgr && !x.skatt) ?? givere.find((x) => gruppe(x) === gb.dataset.stgr); if (g) { cur = g.orgnr; all = false; draw(); } return; }
     const c = (e.target as Element).closest('[data-st],[data-giver]') as HTMLElement | null;
     if (!c) return;
     const o = c.dataset.st ?? c.dataset.giver!;
