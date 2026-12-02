@@ -1888,9 +1888,15 @@ async function main() {
   // Utskrift: adressen og versjonen står nederst, så papiret kan spores tilbake til nøyaktig de samme tallene
   addEventListener('beforeprint', () => { const e = $('printinfo'); e.hidden = false;
     e.textContent = `Skrevet ut ${new Date().toLocaleDateString('nb-NO', { day: 'numeric', month: 'long', year: 'numeric' })} fra ${location.href}. ${G.meta.budsjett}.${G.meta.commit ? ` Versjon ${G.meta.commit.slice(0, 7)}.` : ''}`; });
+  // Lenker til en seksjon (tabeller#kommune): tabellene over den fylles først når detaljene kommer, så seksjonen flytter seg
+  // nedover. Rull til den igjen da, med mindre leseren har begynt å rulle selv.
+  let rullet = false; const merk = () => { rullet = true; };
+  for (const t of ['wheel', 'touchmove', 'keydown', 'mousedown']) addEventListener(t, merk, { once: true, passive: true });
   oppsettFerdig();
   if (!tidlig) { if (rute().startsWith('o-')) await detaljer; route(); klar(); }
   await detaljer;
+  { const h = location.hash.slice(1), el = h && !h.startsWith('/') && !/^[npo]-/.test(h) ? document.getElementById(h) : null;
+    if (el && !rullet && Math.abs(el.getBoundingClientRect().top) > 100) requestAnimationFrame(() => el.scrollIntoView({ block: 'start' })); }
   // Panelet kan ha detaljer (støtte, innkjøp, kommunetall) som kom etter første visning
   const n = byId.get(current); if (n && n.type !== 'prosjekt') { panelNode(n); flow.render(view(n.id)); dimChips(n); const kv = kxValg(n); if (kv.length) settNodeTittel(`${visNavn(n)}: ${kxTekst(kv)} – Skatteflyt`); }
 }
