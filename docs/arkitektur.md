@@ -15,7 +15,7 @@ Alt ligger i `public/data/graph.json` (kjernen: strømmen, kilder, signaler, pro
 En node kan få penger fra flere steder (f.eks. Forskningsrådet fra både Kunnskapsdepartementet og Nærings- og fiskeridepartementet). Derfor er det en graf og ikke et tre.
 
 ## Pipeline
-1. `npm run data:fetch` henter kildene og lagrer sjekksum i `data/kilder-status.json`. Den nattlige jobben åpner en PR når en kilde endres.
+1. `npm run data:fetch` henter kildene og lagrer sjekksum i `data/kilder-status.json`. Den nattlige jobben åpner en PR når en kilde endres. Den og de ukentlige innhentingene (prosjekter, lederlønn) lager PR-er med `peter-evans/create-pull-request`, så innstillingen «Allow GitHub Actions to create and approve pull requests» (Settings → Actions → General) må være slått på. Uten den stopper jobben med «GitHub Actions is not permitted to create or approve pull requests».
 2. `npm run data:build` leser `data/seed`, `data/prosjekter` (og senere `data/lederlonn`) og bygger grafen. Den stopper med feil hvis:
    - inntekter eller utgifter ikke stemmer med totalene i Blå bok,
    - kapitlene i et område ikke summerer til områdets total,
