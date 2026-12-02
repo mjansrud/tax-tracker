@@ -591,6 +591,9 @@ let stotte: any = null;
     kilder['prop-tilskudd-kd'] = { tittel: 'Kunnskapsdepartementet: Prop. 1 S (2025–2026), tabeller over tilskotsmottakarar under kap. 224, 225, 227 og 228',
       url: 'https://www.regjeringen.no/contentassets/72218bc7254643a9be7a159542838324/nn-no/pdfs/prp202520260001_kdddddpdfs.pdf', type: 'offentlig_primær',
       tabell: 'Kap. 224 post 70, kap. 227 post 78 og kap. 228 post 79: tilskot 2026 (1000 kr). Kap. 225 post 74 og 75: tildelingane i 2025 (kroner), brukt som fordeling av posten i 2026. Tatt inn i data/seed/navngitte-tilskudd-2026.csv.', beregning: beregn };
+    kilder['prop-tilskudd-bfd'] = { tittel: 'Barne- og familiedepartementet: Prop. 1 S (2025–2026), «Oversikt over einskildståande tilskot»',
+      url: 'https://www.regjeringen.no/contentassets/c758f24128ea4f0486bee5386835cf99/nn-no/pdfs/prp202520260001bfddddpdfs.pdf', type: 'offentlig_primær',
+      tabell: 'Tabellen over einskildståande tilskot (kap./post og namn, utan beløp). Bare poster med éin namngitt mottakar er tatt med, og mottakaren får heile posten (saldert budsjett 2026).', beregning: 'Mottakaren får heile posten.' };
     const perPost = new Map<string, { navn: string; kr: number; kilde: string }[]>();
     for (const r of readCsv(f)) {
       const id = `post-${r.kap}-${r.post}`;
