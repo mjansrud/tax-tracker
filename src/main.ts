@@ -347,10 +347,14 @@ function view(id: string): View {
       left: [{ node: { id: 'kx-opp', label: opp.length ? kxTekst(opp) : label(n), title: 'Tilbake ett nivå', value: x, clickable: true }, value: x }],
       right: valgtDim(n)?.links ?? [] };
   }
+  const right = (() => { const vd = valgtDim(n); return vd && vd.id !== 'budsjett' ? vd.links : outs.length ? outs.map<VLink>((f) => ({ node: vnode(byId.get(f.til)!), value: f.belop })) : tidligereAar() ? [] : under(n)?.links ?? []; })();
+  // Ingen grener til høyre: si hvorfor rett under strømmen, ikke bare i panelet (som ligger langt nede på mobil)
+  const sl = $('slutt'), u = right.length ? null : tidligereAar() ? { note: `Fordelingen under denne noden finnes bare for ${G.meta.aar}.` } : under(n);
+  sl.hidden = !u?.note; if (u?.note) sl.innerHTML = `<b>Her stopper sporet</b>${esc(u.note)}`;
   return {
     center: { ...vnode(n), clickable: false },
     left: ins.map<VLink>((f) => ({ node: vnode(byId.get(f.fra)!), value: f.belop })),
-    right: (() => { const vd = valgtDim(n); return vd && vd.id !== 'budsjett' ? vd.links : outs.length ? outs.map<VLink>((f) => ({ node: vnode(byId.get(f.til)!), value: f.belop })) : tidligereAar() ? [] : under(n)?.links ?? []; })(),
+    right,
   };
 }
 
@@ -663,7 +667,7 @@ async function orgRoute(orgnr: string) {
   if (rest > 0) left.push({ node: { id: 'fra-ovrige', label: `Øvrige (${fra.length - 12})`, value: rest, clickable: false }, value: rest });
   const tot = fra.reduce((t, f) => t + f.value, 0);
   $('hint').textContent = 'Til venstre: hvor pengene kom fra. Årlige tilskudd og bevilgninger og tildelt kontraktsverdi over flere år vises sammen her, men holdes adskilt i tallene i panelet.';
-  if (($('flow') as any).querySelector('rect:not(.n)')) ($('flow') as any).replaceChildren();
+  if (($('flow') as any).querySelector('rect:not(.n):not(.hit)')) ($('flow') as any).replaceChildren();
   flow.render({ center: { id: 'org-' + orgnr, label: p.navn, value: Math.max(tot, 1), clickable: false }, left: left as any, right: [] });
   $('panel').innerHTML = mott.profilHtml(p, I.meta, (k) => G.kilder[k]?.url ?? I.meta.kilder[k]?.url ?? '') + `<p class="src"><button class="share" data-share="o-${orgnr}">Del lenke hit</button></p>`;
   settNodeTittel(`${p.navn} – Skatteflyt`);
@@ -692,7 +696,7 @@ function orgRouteGammel(orgnr: string) {
   const ls = [...left.values()].sort((a, b) => b.value - a.value);
   const tot = ls.reduce((s, l) => s + l.value, 0);
   $('hint').textContent = 'Strømmene viser støtte og kontrakter selskapet har fått fra det offentlige, slik de står i Støtteregisteret, Kulturdirektoratets vedtaksliste og kontraktskunngjøringer i TED. Beløpene gjelder ulike år og er tildelt eller avtalt, ikke nødvendigvis utbetalt.';
-  if (($('flow') as any).querySelector('rect:not(.n)')) ($('flow') as any).replaceChildren();
+  if (($('flow') as any).querySelector('rect:not(.n):not(.hit)')) ($('flow') as any).replaceChildren();
   flow.render({ center: { id: 'org-' + orgnr, label: o.navn, value: Math.max(tot, 1), clickable: false }, left: ls.map((l) => ({ node: { ...l.node, value: l.value }, value: l.value })), right: [] });
   const S = G.stotte;
   $('panel').innerHTML = `<p class="type">Selskap eller organisasjon · org.nr. ${orgnr}</p><h2>${esc(o.navn)}</h2>
@@ -781,6 +785,7 @@ const resolver = {
 let sistKx = '';
 function route() {
   const h = rute();
+  $('slutt').hidden = true;
   if (!h || /^([npo]-|b$|b\/)/.test(h)) $('dims').innerHTML = '';
   if (h === 'b' || h.startsWith('b/') || h === '/bistand') {
     const bh = h === '/bistand' ? 'b' : h;
@@ -809,7 +814,7 @@ function route() {
     panelProject(id);
   } else {
     $('hint').textContent = 'Strømmenes tykkelse viser beløpet. Prikkene viser pengene i bevegelse. Klikk på et navn til høyre for å følge pengene videre, eller til venstre for å se hvor de kom fra. Oransje prikk betyr at det finnes et signal.';
-    if (($('flow') as any).querySelector('rect:not(.n)')) ($('flow') as any).replaceChildren();
+    if (($('flow') as any).querySelector('rect:not(.n):not(.hit)')) ($('flow') as any).replaceChildren();
     flow.render(view(id));
     dimChips(n);
     panelNode(n);
@@ -840,31 +845,32 @@ function setupSearch() {
     const t = norm(q.value.trim());
     if (t.length < 2) { hits.hidden = true; q.setAttribute('aria-expanded', 'false'); return; }
     const ex = extraOf().filter((x) => norm(x.txt).includes(t)).slice(0, 3);
-    const nodeHits = all.filter((n) => norm(`${n.navn} ${n.kort ?? ''} ${n.kap ? 'kap ' + n.kap : ''}`).includes(t))
-      .sort((a, b) => score(t, b.navn, b.kort) - score(t, a.navn, a.kort) || value(b) - value(a))
-      .map((n) => ({ id: n.id, navn: n.navn, kort: n.kort, sub: `${n.type === 'kapittel' && n.kap ? 'kap. ' + n.kap : n.type === 'mottaker' && n.orgType ? n.orgType[0].toUpperCase() + n.orgType.slice(1) : TYPE[n.type]}${n.type !== 'prosjekt' ? ' · ' + fmtKr(value(n)) : ''}` }));
+    // Flere ord («oslo kommune», «politi oslo»): alle ordene må finnes, i hvilken som helst rekkefølge
+    const deler = t.split(/\s+/).filter(Boolean), har = (x: string) => { const y = norm(x); return deler.every((d) => y.includes(d)); };
+    // Et kapittel eller område er et bedre landingssted enn en enkeltpost med samme ord i navnet
+    const nscore = (n: RNode) => { const x = score(t, n.navn, n.kort); return x === 3 && (n.type === 'kapittel' || n.type === 'omrade') ? 3.5 : x; };
+    // Rangering: treffkvaliteten først, så beløpet (i størrelsesorden), slik at Helse Bergen kommer før en liten festival som heter Bergen …
+    const rang = (x: { s: number; v: number }) => x.s + Math.log10(Math.max(x.v, 1)) / 4;
+    const nodeHits = all.filter((n) => har(`${n.navn} ${n.kort ?? ''} ${n.kap ? 'kap ' + n.kap : ''}`))
+      .map((n) => ({ id: n.id, navn: n.navn, s: nscore(n), v: n.type === 'prosjekt' ? 0 : value(n), sub: `${n.type === 'kapittel' && n.kap ? 'kap. ' + n.kap : n.type === 'mottaker' && n.orgType ? n.orgType[0].toUpperCase() + n.orgType.slice(1) : TYPE[n.type]}${n.type !== 'prosjekt' ? ' · ' + fmtKr(value(n)) : ''}` }))
+      .sort((a, b) => rang(b) - rang(a));
     // Mottakere: fra detaljdataene og mottakerregisteret. Har mottakeren en node i strømmen, vises bare noden.
     const medNode = new Set([...byId.values()].map((n) => n.orgnr).filter(Boolean));
-    const regHits = mottRader.filter((r) => !orgs.has(r.orgnr) && !medNode.has(r.orgnr) && (norm(r.navn).includes(t) || r.orgnr === t))
-      .sort((a, b) => score(t, b.navn) - score(t, a.navn) || (b.aarSum ?? 0) - (a.aarSum ?? 0)).slice(0, 3)
-      .map((r) => ({ id: 'org-' + r.orgnr, navn: titleCase(r.navn), sub: `Mottaker${r.aarSum ? ' · ' + fmtKr(r.aarSum) : ''}` }));
-    const orgHits = [...orgs.values()].filter((o) => !medNode.has(o.orgnr) && (norm(o.navn).includes(t) || o.orgnr === t))
-      .map((o) => ({ id: 'org-' + o.orgnr, navn: o.navn, sum: o.stotte.reduce((s, x) => s + x.sum, 0) + o.kontrakter.reduce((s, x) => s + (x.belop ?? 0), 0) }))
-      .sort((a, b) => score(t, b.navn) - score(t, a.navn) || b.sum - a.sum)
-      .map((o) => ({ id: o.id, navn: o.navn, sub: `Selskap · ${fmtKr(o.sum)}` }));
-    const bHits = bistand.sok(t, norm).map((h) => ({ id: '#' + h.hash, navn: h.navn, sub: `${h.hva} · ${fmtKr(h.kr)}` }));
-    const room = 8 - ex.length;
-    const andre = Math.min(orgHits.length, 3) + Math.min(bHits.length, 3);
-    // Noder og mottakere først, slik at et søk på et navn lander på noden i strømmen. Funn og signaler kommer etter.
-    const forst = (x: { navn: string; kort?: string | null }) => score(t, x.navn, x.kort);
+    const regHits = mottRader.filter((r) => !orgs.has(r.orgnr) && !medNode.has(r.orgnr) && (har(r.navn) || r.orgnr === t))
+      .map((r) => ({ id: 'org-' + r.orgnr, navn: titleCase(r.navn), s: score(t, r.navn), v: r.aarSum ?? 0, sub: `Mottaker${r.aarSum ? ' · ' + fmtKr(r.aarSum) : ''}` }))
+      .sort((a, b) => rang(b) - rang(a)).slice(0, 3);
+    const orgHits = [...orgs.values()].filter((o) => !medNode.has(o.orgnr) && (har(o.navn) || o.orgnr === t))
+      .map((o) => { const v = o.stotte.reduce((s, x) => s + x.sum, 0) + o.kontrakter.reduce((s, x) => s + (x.belop ?? 0), 0); return { id: 'org-' + o.orgnr, navn: o.navn, s: score(t, o.navn), v, sub: `Selskap · ${fmtKr(v)}` }; })
+      .sort((a, b) => rang(b) - rang(a)).slice(0, 3);
+    const bHits = bistand.sok(t, norm).map((h) => ({ id: '#' + h.hash, navn: h.navn, s: score(t, h.navn), v: h.kr, sub: `${h.hva} · ${fmtKr(h.kr)}` })).slice(0, 3);
+    // Navn først, slik at et søk på et navn lander på noden i strømmen. Funn og signaler kommer etter.
     const nSett = new Set<string>(), nodeUnike = nodeHits.filter((x) => { const k = nokkel(x.navn); if (nSett.has(k)) return false; nSett.add(k); return true; });
-    const navnTreff = [...nodeUnike.slice(0, andre ? Math.max(room - andre, 3) : room), ...orgHits.slice(0, 3), ...regHits.slice(0, Math.max(0, 3 - orgHits.length)), ...bHits.slice(0, 3)];
-    navnTreff.sort((a, b) => forst(b) - forst(a)); // stabil: de beste navnetreffene først
+    const navnTreff = [...nodeUnike.slice(0, 8), ...orgHits, ...regHits.slice(0, Math.max(0, 3 - orgHits.length)), ...bHits].sort((a, b) => rang(b) - rang(a));
     // Samme navn flere steder i treet (kapittel, virksomhet, mottaker): vis bare det første
     const sett = new Set<string>();
     const unike = navnTreff.filter((x) => { const k = nokkel(x.navn); if (sett.has(k)) return false; sett.add(k); return true; });
     // Er ingen navn et godt treff (for eksempel «konsulent»), kommer funnene og signalene først
-    const godt = unike.length && forst(unike[0]) >= 3;
+    const godt = unike.some((x) => x.s >= 3);
     res = godt ? [...unike.slice(0, 8 - Math.min(ex.length, 2)), ...ex.slice(0, 2)].slice(0, 8) : [...ex.slice(0, 3), ...unike].slice(0, 8);
     sel = 0;
     hits.innerHTML = res.length ? res.map((n, i) => `<li role="option" id="hit${i}" aria-selected="${i === sel}" data-go="${esc(n.id)}"><span>${esc(n.navn)}</span><small>${esc(n.sub)}</small></li>`).join('') : '<li>Ingen treff. Prøv et annet ord.</li>';

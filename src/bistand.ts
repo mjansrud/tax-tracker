@@ -219,7 +219,7 @@ function flowView(b: Bistand, s: State, as: Avtale[], d: Dim, gs: Grp[], total: 
   clearStage(ctx);
   ctx.flow.render({ center, left, right });
 }
-function clearStage(ctx: Ctx) { if (ctx.svg.querySelector('rect:not(.n)')) ctx.svg.replaceChildren(); }
+function clearStage(ctx: Ctx) { if (ctx.svg.querySelector('rect:not(.n):not(.hit)')) ctx.svg.replaceChildren(); }
 
 function sigHtml(b: Bistand, sg: Sig, s?: State) {
   const k = sg.kilde ? b.kilder[sg.kilde] : b.kilder.norad;
