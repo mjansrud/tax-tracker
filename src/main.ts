@@ -938,10 +938,26 @@ function setupSearch() {
     fengsel: 'kriminalomsorgen', fengsler: 'kriminalomsorgen', fengsla: 'kriminalomsorgen', fastlege: 'allmennlegehjelp', fastleger: 'allmennlegehjelp', fastlegen: 'allmennlegehjelp',
     'u-hjelp': 'utenriks og bistand', uhjelp: 'utenriks og bistand', utviklingshjelp: 'utenriks og bistand', matmoms: 'merverdiavgift', moms: 'merverdiavgift',
     lærer: 'rammetilskudd til kommuner', lærere: 'rammetilskudd til kommuner', lærerne: 'rammetilskudd til kommuner', grunnskolen: 'rammetilskudd til kommuner',
-    strømstøtte: 'strøm', strømstøtten: 'strøm' };
+    strømstøtte: 'strøm', strømstøtten: 'strøm',
+    alderspensjon: 'alderdom', alderspensjonen: 'alderdom', minstepensjon: 'alderdom', pensjonen: 'alderdom', aap: 'arbeidsavklaringspenger',
+    eldreomsorg: 'rammetilskudd til kommuner', eldreomsorgen: 'rammetilskudd til kommuner', sykehjem: 'rammetilskudd til kommuner', hjemmetjenester: 'rammetilskudd til kommuner',
+    forsvarsbudsjettet: 'forsvar', kampfly: 'forsvarsmateriell', fregatter: 'forsvarsmateriell', ubater: 'forsvarsmateriell', 'u-båter': 'forsvarsmateriell',
+    pressestøtte: 'mediestøtte', produksjonstilskudd: 'mediestøtte', veibygging: 'riksveiinvesteringer', veiutbygging: 'riksveiinvesteringer', motorvei: 'riksveiinvesteringer',
+    barnehageplass: 'barnehager', psykiatri: 'psykisk helse' };
   // Kort forklaring når et hverdagsord peker et annet sted enn man kanskje venter
   const SYNFORKLARING: Record<string, string> = {
-    'rammetilskudd til kommuner': 'Lærere i grunnskolen lønnes av kommunene, som betaler med skatt og rammetilskudd fra staten.',
+    lærer: 'Lærere i grunnskolen lønnes av kommunene, som betaler med skatt og rammetilskudd fra staten.',
+    lærere: 'Lærere i grunnskolen lønnes av kommunene, som betaler med skatt og rammetilskudd fra staten.',
+    lærerne: 'Lærere i grunnskolen lønnes av kommunene, som betaler med skatt og rammetilskudd fra staten.',
+    grunnskolen: 'Grunnskolen drives av kommunene, som betaler med skatt og rammetilskudd fra staten.',
+    eldreomsorg: 'Eldreomsorgen (sykehjem og hjemmetjenester) drives av kommunene, som betaler med skatt og rammetilskudd fra staten.',
+    eldreomsorgen: 'Eldreomsorgen (sykehjem og hjemmetjenester) drives av kommunene, som betaler med skatt og rammetilskudd fra staten.',
+    sykehjem: 'Sykehjemmene drives av kommunene, som betaler med skatt og rammetilskudd fra staten.',
+    hjemmetjenester: 'Hjemmetjenestene drives av kommunene, som betaler med skatt og rammetilskudd fra staten.',
+    minstepensjon: 'Minste pensjonsnivå er en del av alderspensjonen fra folketrygden.',
+    barnehageplass: 'Barnehagene betales i hovedsak av kommunene og foreldrene. Her er statens egne tilskudd.',
+    kampfly: 'Kampfly, fregatter og annet forsvarsmateriell kjøpes over kapitlet for forsvarsmateriell.',
+    fregatter: 'Kampfly, fregatter og annet forsvarsmateriell kjøpes over kapitlet for forsvarsmateriell.',
     allmennlegehjelp: 'Fastlegene får betalt av kommunen og av folketrygden (allmennlegehjelp).',
     bompenge: 'Bompengene betales direkte til bompengeselskapene og står ikke i statsbudsjettet. Her er statens tilskudd til lavere takster.',
     merverdiavgift: 'Momsen på mat er en del av merverdiavgiften.' };
@@ -993,7 +1009,7 @@ function setupSearch() {
     const godt = unike.some((x) => x.s >= 3);
     res = godt ? [...unike.slice(0, 8 - Math.min(ex.length, 2)), ...ex.slice(0, 2)].slice(0, 8) : [...ex.slice(0, 3), ...unike].slice(0, 8);
     sel = 0;
-    const synTekst = syn ? `<li class="synhint" role="presentation">Viser treff for «${esc(syn)}».${SYNFORKLARING[syn] ? ' ' + esc(SYNFORKLARING[syn]) : ''}</li>` : '';
+    const synTekst = syn ? `<li class="synhint" role="presentation">Viser treff for «${esc(syn)}».${(SYNFORKLARING[t0] ?? SYNFORKLARING[syn]) ? ' ' + esc(SYNFORKLARING[t0] ?? SYNFORKLARING[syn]) : ''}</li>` : '';
     hits.innerHTML = synTekst + (res.length ? res.map((n, i) => `<li role="option" id="hit${i}" aria-selected="${i === sel}" data-go="${esc(n.id)}"><span>${esc(n.navn)}</span><small>${esc(n.sub)}</small></li>`).join('') : '<li>Ingen treff. Prøv et annet ord.</li>');
     hits.hidden = false; q.setAttribute('aria-expanded', 'true');
   };
