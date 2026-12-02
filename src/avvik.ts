@@ -625,7 +625,9 @@ function setupKontekst(typer: Type[]) {
     const hit = (per.get(rute()) ?? []).slice().sort((a, b) => Number(b.t.id === fra) - Number(a.t.id === fra) || a.plass / a.t.rader.length - b.plass / b.t.rader.length);
     el.hidden = !hit.length;
     if (!hit.length) return;
-    const [{ t, r, plass }, ...andre] = hit;
+    const [{ t, r, plass }, ...resten] = hit;
+    // «På flere lister» er bare de andre listene lagt sammen, så den nevnes ikke en gang til
+    const andre = t.id === 'flere' ? [] : resten.filter((x) => x.t.id !== 'flere');
     el.innerHTML = `<p class="avkh">Står på avvikslisten</p>
       <p><b>${esc(t.chip)}, nr. ${plass} av ${t.rader.length}:</b> ${esc(r.tekst)} <span class="avkt">${esc(r.tall)}${r.under ? ` ${esc(r.under)}` : ''}</span></p>
       ${andre.length ? `<p>Også på listen: ${andre.map((x) => `<a href="${typeLenke(x.t)}">${esc(x.t.chip.toLowerCase())}</a> (nr. ${x.plass})`).join(', ')}.</p>` : ''}
