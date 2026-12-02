@@ -1428,7 +1428,7 @@ function kommuneHtml(kode: string, panel = false) {
   }).join('');
   if (panel) return `<h3>Hva kommunen bruker per innbygger (${K.aar})</h3>
     <table class="ktab"><thead><tr><th>Tjeneste</th><th class="num">Kommunen</th><th class="num">Typisk</th></tr></thead><tbody>${rows}</tbody></table>
-    <p class="sub">Til sammen ${nok(sumK)} per innbygger, mot ${nok(sumM)} i en typisk kommune. Oransje betyr minst 50 % over typisk kommune. Små kommuner, spredt bosetting og alderssammensetning gir store forskjeller, så høye tall er et spørsmål, ikke en dom. <a href="#kommune">Sammenlign</a></p>`;
+    <p class="sub">Til sammen ${nok(sumK)} per innbygger, mot ${nok(sumM)} i en typisk kommune. Oransje betyr minst 50 % over typisk kommune. Små kommuner, spredt bosetting og alderssammensetning gir store forskjeller, så høye tall er et spørsmål, ikke en dom. <a href="#kommune">Sammenlign</a></p>${utviklingKort(kode)}`;
   return `<h3>${esc(k.navn)} <span class="sub">(kommunenr. ${kode})</span></h3>
     <p>Netto driftsutgifter per innbygger i ${K.aar}: <b>${nok(sumK)}</b>. Snittet for hele landet er ${nok(sumL)}, og den typiske kommunen bruker ${nok(sumM)}.</p>
     <div class="scroll"><table class="ktab"><thead><tr><th>Tjeneste, kr per innbygger</th><th class="num">${esc(k.navn)}</th><th class="num">Snitt i landet</th><th class="num">Typisk kommune</th><th class="kbar"><span class="vh">Stolpe</span></th></tr></thead><tbody>${rows}</tbody></table></div>
@@ -1436,6 +1436,14 @@ function kommuneHtml(kode: string, panel = false) {
     ${kommuneUtvikling(kode, k.navn)}
     ${dinKommuneskatt(k)}
     <p class="sub"><b>Kan ha en god grunn:</b> Små kommuner har høyere faste kostnader per innbygger, og spredt bosetting, mange eldre eller mange barn gir høyere utgifter på enkelte tjenester. Kommunene får derfor ulikt rammetilskudd per innbygger. Høye tall er et spørsmål å stille, ikke bevis på ineffektiv drift.</p>`;
+}
+
+/** Én setning om utviklingen til panelet: endring i utgifter per innbygger fra første til siste år, mot landet */
+function utviklingKort(kode: string) {
+  const H = G.kostra?.historikk, v = H?.kommuner[kode]; if (!H || !v) return '';
+  const i0 = v.findIndex((x) => x !== null), i1 = v.length - 1; if (i0 < 0 || i0 >= i1 || v[i1] === null) return '';
+  const e = (a: number, b: number) => `${b >= a ? '+' : '−'}${pct(Math.abs(b / a - 1))}`;
+  return `<p class="sub">Fra ${H.aar[i0]} til ${H.aar[i1]} endret utgiftene per innbygger seg med ${e(v[i0]!, v[i1]!)}, mot ${e(H.landet[i0], H.landet[i1])} i hele landet (løpende kroner).${H.grenseendring[kode] ? ` ${esc(H.grenseendring[kode])}` : ''}</p>`;
 }
 
 /** Netto driftsutgifter per innbygger de siste årene, kommunen mot landet (løpende kroner). */
