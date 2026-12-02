@@ -5,6 +5,7 @@ import { fmtKr, pct, kr, esc } from './format.ts';
 import * as bistand from './bistand.ts';
 import { setupInnsikt } from './innsikt.ts';
 import * as mott from './mottakere.ts';
+import { setupUrl, rute, nav, slugify } from './url.ts';
 import { setupSider, settNodeTittel, naarSideVises } from './sider.ts';
 import { buildStories, storyCard, setupShare, perCapTxt, projectGrowth, population, KPI_KILDE, KPI_AAR } from './stories.ts';
 
@@ -477,8 +478,8 @@ function panelProject(id: string) {
 // ---------- Ruting ----------
 let current = '';
 function go(id: string) {
-  if (id.startsWith('#')) { location.hash = id.slice(1); return; }
-  location.hash = id.startsWith('org-') ? 'o-' + id.slice(4) : (id.startsWith('prosjekt-') ? 'p-' : 'n-') + id;
+  if (id.startsWith('#')) { nav(id.slice(1)); return; }
+  nav(id.startsWith('org-') ? 'o-' + id.slice(4) : (id.startsWith('prosjekt-') ? 'p-' : 'n-') + id);
 }
 
 // ---------- Selskaper og organisasjoner: alt vi vet om ett org.nr. ----------
@@ -508,6 +509,7 @@ function buildOrgs() {
   for (const v of G.virksomheter ?? []) { const o = orgs.get(v.orgnr); if (o && v.node) o.node = v.node; }
 }
 async function orgRoute(orgnr: string) {
+  if (orgnr.startsWith('slug:')) { const nr = await orgFraSlug(orgnr.slice(5)); if (!nr) { nav(''); return; } orgnr = nr; }
   current = 'org-' + orgnr;
   const [p, I] = await Promise.all([mott.lastProfil(orgnr).catch(() => null), mott.lastIndeks().catch(() => null)]);
   if (current !== 'org-' + orgnr) return;
@@ -529,7 +531,7 @@ async function orgRoute(orgnr: string) {
 }
 function orgRouteGammel(orgnr: string) {
   const o = orgs.get(orgnr);
-  if (!o) { location.hash = ''; return; }
+  if (!o) { nav(''); return; }
   current = 'org-' + orgnr;
   $('crumbs').innerHTML = `<button data-go="statskassen">Statskassen</button><i>›</i><button aria-current="page">${esc(o.navn)}</button>`;
   const left = new Map<string, { node: any; value: number }>();
@@ -563,8 +565,48 @@ function orgRouteGammel(orgnr: string) {
     <p class="src">Mer om selskapet: <a href="${brreg(orgnr)}" rel="noopener">Enhetsregisteret</a>${S && o.stotte.length ? ' · Støtte: ' + [...new Set(o.stotte.map((s) => s.kilde ?? S.kilde))].map((k) => `<a href="${esc(G.kilder[k]?.url ?? '')}" rel="noopener">${({ kultur: 'Kulturdirektoratets vedtaksliste', landbruk: 'Landbruksdirektoratet' } as Record<string, string>)[k] ?? 'Støtteregisteret'}</a>`).join(' · ') : ''}</p>`;
   settNodeTittel(`${o.navn} – Skatteflyt`);
 }
+// ---------- Lesbare adresser ----------
+const slugMemo = new Map<string, string>();
+const nslug = (n: RNode) => slugMemo.get(n.id) ?? (slugMemo.set(n.id, slugify(label(n))), slugMemo.get(n.id)!);
+/** Barna til en node i treet, i begge retninger (inntekter til venstre, utgifter til høyre) og prosjekter. */
+const barn = (id: string) => [...(outF.get(id) ?? []).map((f) => f.til), ...(inF.get(id) ?? []).map((f) => f.fra), ...G.relasjoner.filter((r) => r.fra === id).map((r) => r.til)]
+  .map((x) => byId.get(x)!).filter((x) => x && !x.synth && x.id !== 'statskassen');
+/** Adressedelen for en node blant søsknene: navnet, og postnummer eller kapittel der to søsken heter det samme. */
+function segFor(n: RNode, parent?: string) {
+  const s = nslug(n);
+  if (!parent) return s;
+  const like = barn(parent).filter((x) => nslug(x) === s);
+  return like.length > 1 ? `${s}-${n.type === 'post' ? 'post-' + n.post : n.kap ? 'kap-' + n.kap : n.id}` : s;
+}
+const orgSlugs = new Map<string, string>(), slugOrg = new Map<string, string>();
+mott.lastIndeks().then((I) => { for (const r of mott.rader(I)) { if (r.slug) { orgSlugs.set(r.orgnr, r.slug); slugOrg.set(r.slug, r.orgnr); } } }).catch(() => {});
+async function orgFraSlug(s: string) {
+  await mott.lastIndeks().catch(() => null);
+  return slugOrg.get(s) ?? [...orgs.values()].find((o) => slugify(o.navn) === s)?.orgnr ?? null;
+}
+const resolver = {
+  nodeSti(id: string) {
+    if (!byId.has(id) || id.includes('--')) return null;
+    const tr = trail(id);
+    return tr.slice(1).map((n, i) => segFor(n, tr[i].id));
+  },
+  nodeFra(seg: string[]) {
+    let cur = 'statskassen';
+    for (const s of seg) {
+      const nx = barn(cur).find((n) => segFor(n, cur) === s || nslug(n) === s);
+      if (!nx) { const last = seg[seg.length - 1]; return [...byId.values()].find((n) => !n.synth && nslug(n) === last)?.id ?? null; }
+      cur = nx.id;
+    }
+    return cur;
+  },
+  prosjektSlug: (id: string) => (byId.has(id) ? nslug(byId.get(id)!) : null),
+  prosjektFra: (s: string) => [...byId.values()].find((n) => n.type === 'prosjekt' && nslug(n) === s)?.id ?? null,
+  orgSlug: (nr: string) => orgSlugs.get(nr) ?? (orgs.get(nr) ? `${slugify(orgs.get(nr)!.navn)}-${nr}` : null),
+  sideFor: (a: string) => document.getElementById(a)?.closest<HTMLElement>('[data-page]')?.dataset.page?.split(' ')[0] ?? null,
+};
+
 function route() {
-  const h = location.hash.slice(1);
+  const h = rute();
   if (h === 'b' || h.startsWith('b/') || h === '/bistand') {
     const bh = h === '/bistand' ? 'b' : h;
     if (current === 'b:' + bh) return;
@@ -1245,7 +1287,7 @@ function setupStories() {
   const ORDER = ['per-innbygger', 'nav-forbehold', 'kostnadsvekst', 'ubrukt', 'konsulenter', 'bedriftsstotte', 'ett-tilbud', 'helseplattformen', 'lederlonn'];
   const st = buildStories({ G, byId, value, label }).filter((s) => s.id !== 'per-innbygger').sort((a, b) => (ORDER.indexOf(a.id) + 99) % 99 - (ORDER.indexOf(b.id) + 99) % 99);
   // Seks kort først, så siden ikke blir en vegg for den som har to minutter. Et delt kort vises alltid.
-  const want = location.hash.slice(1);
+  const want = rute();
   const many = st.length > 6 && !st.slice(6).some((s) => 's-' + s.id === want);
   $('stories').innerHTML = st.map((s, i) => storyCard(s).replace('<article class="story"', `<article class="story"${many && i >= 6 ? ' hidden' : ''}`)).join('')
     + (many ? `<button class="more smore" id="smore">Vis ${st.length - 6} funn til</button>` : '');
@@ -1308,6 +1350,7 @@ async function main() {
   const visOversikt = (side: string) => { if (side !== 'effektivitet' || oversikt) return; oversikt = true;
     mott.setupOversikt($('mottoversikt')).catch((e) => { $('mottoversikt').innerHTML = `<p class="sub">Fikk ikke lastet mottakerne: ${esc(e.message)}</p>`; }); };
   naarSideVises(visOversikt);
+  setupUrl(resolver);
   setupSider();
   if (document.body.dataset.side === 'effektivitet') visOversikt('effektivitet');
   setupStories();
@@ -1339,10 +1382,10 @@ async function main() {
     setupYtelseDim();
     setupStories(); // konsulent- og støttehistoriene trenger detaljene
   });
-  addEventListener('hashchange', () => { if (location.hash.startsWith('#o-')) detaljer.then(route); else route(); });
-  if (location.hash.startsWith('#o-')) await detaljer;
+  addEventListener('hashchange', () => { if (rute().startsWith('o-')) detaljer.then(route); else route(); });
+  if (rute().startsWith('o-')) await detaljer;
   route();
-  const h = location.hash.slice(1);
+  const h = rute();
   await detaljer;
   if (h.startsWith('s-')) document.getElementById(h)?.scrollIntoView();
   // Panelet kan ha detaljer (støtte, innkjøp, kommunetall) som kom etter første visning

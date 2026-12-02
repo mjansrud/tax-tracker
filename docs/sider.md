@@ -19,3 +19,19 @@ Nettstedet har to hovedvisninger og en side for alt bak dem. Alt ligger i én `i
 ## Ny seksjon
 
 Gi seksjonen `data-page="effektivitet"` eller `data-page="data"`, og legg gjerne en lenke i hoppelisten (`.chips.jump`) øverst på siden. En graf som trenger bredden sin, kan tegnes på nytt med `naarSideVises()`, siden skjulte seksjoner har bredde 0.
+
+## Lesbare adresser
+
+Adressefeltet viser lesbare stier (`src/url.ts`). Internt brukes fortsatt de korte rutene.
+
+| Adresse | Viser |
+| --- | --- |
+| `/` | Pengestrømmen fra statskassen |
+| `/folg-pengene/folketrygden/uforhet/uforetrygd` | En node i treet. Stien er navnene fra toppen og ned. Der to søsken heter det samme, får de postnummer eller kapittel på slutten. |
+| `/mottaker/norsk-rikskringkasting` | Mottakerprofilen (slug fra mottakerregisteret, ellers `navn-orgnr`) |
+| `/prosjekt/fornebubanen` | Et prosjekt |
+| `/effektivitet`, `/effektivitet/funn/<id>` | Effektivitet og avvik, og et analysefunn |
+| `/tabeller#lederlonn` | Tabeller, data og metode, rullet til en seksjon |
+| `/bistand/…` | Bistandssporet |
+
+GitHub Pages har ingen ruting på tjenersiden, så byggesteget kopierer `index.html` til `404.html`. Et lite skript øverst i `index.html` setter `<base>` til roten av nettstedet, slik at filer og data hentes riktig fra alle stier. Gamle `#`-lenker gjøres om til lesbare adresser når siden åpnes, og interne `href="#…"`-lenker fanges opp og vises som lesbare adresser.

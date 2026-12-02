@@ -1,6 +1,7 @@
 // «Funn fra analysene»: innsikt fra analyse/-laget (data/innsikt/*.json), med metode, forbehold,
 // vinkler for presse og nedlasting av dataene bak hvert tall. Stabile lenker: #innsikt/<id>.
 import { esc, fmtKr } from './format.ts';
+import { rute } from './url.ts';
 
 interface Tall { verdi: number; enhet: string; tekst: string }
 interface Kort { id: string; tema: string; tittel: string; tall: Tall; ingress: string; fil: string; csv?: string; skript?: string }
@@ -77,7 +78,7 @@ async function open(el: HTMLElement) {
 
 /** Åpner og ruller til funnet når adressen er #innsikt/<id>. */
 function fromHash() {
-  const h = decodeURIComponent(location.hash.slice(1));
+  const h = rute();
   if (!h.startsWith('innsikt/')) return;
   const el = document.getElementById(h);
   if (!el) return;
