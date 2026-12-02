@@ -336,3 +336,18 @@ bemanningen på nytt fra Udir for bare 2025.
 | Flå | billigere med færre voksne | 224 589 kr, 5,4 | 224 589 kr, 5,4 | Ja |
 
 Ingen feil funnet.
+
+## Hver rad ned i strømmen
+
+Vi gikk gjennom alle radene på alle listene og så hvor lenken går. Fire rader hadde ingen lenke, og noen gikk høyere opp i treet
+enn nødvendig. Nå:
+
+- **Innkjøperne** (ett tilbud og uten konkurranse) går til helseforetaket, universitetet eller kommunen i strømmen (`hf-`, `uh-`,
+  `kommune-`) i stedet for mottakerprofilen. Politiets fellestjenester går til Politiet (kap. 440), og Sykehusinnkjøp HF og
+  Sykehusbygg HF til Regionale helseforetak (kap. 732), som er der pengene deres kommer fra.
+- **Politidistriktene og tingrettene** går til driftsposten (kap. 440 post 1 og kap. 410 post 1), der pengene til distriktene og
+  domstolene ligger. Det finnes ingen node per distrikt eller domstol.
+- **Riksrevisjonens undersøkelser** går til det mest presise leddet funnet er knyttet til: en post før et kapittel, et kapittel før
+  et område. Undersøkelsen av materiellinvesteringene i forsvaret er nå knyttet til Forsvarsmateriell (kap. 1760).
+
+Konsulentlisten viser også kjøpene år for år for hver virksomhet.

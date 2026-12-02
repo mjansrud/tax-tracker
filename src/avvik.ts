@@ -138,7 +138,25 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
   for (const v of G.virksomheter ?? []) if (v.node && byId.has(v.node)) nodeFor.set(v.orgnr, v.node);
   if (I) for (const [node, orgnr] of Object.entries<string>(I.noder ?? {})) if (byId.has(node) && !iNode.has(orgnr)) iNode.set(orgnr, node);
   const iRegister = new Set<string>(I ? I.rader.map((r: any[]) => r[I.felt.indexOf('orgnr')]) : []);
-  const orgLenke = (orgnr: string) => (nodeFor.has(orgnr) ? `#n-${nodeFor.get(orgnr)}` : iRegister.has(orgnr) ? `#o-${orgnr}` : iNode.has(orgnr) ? `#n-${iNode.get(orgnr)}` : '');
+  // Helseforetak, universiteter og kommuner har egne noder i strømmen (hf-<orgnr>, uh-<orgnr>, kommune-<nr>). Der ender
+  // raden i treet, der pengene kommer inn, i stedet for på mottakerprofilen.
+  const kommuneNavn = new Map<string, string>();
+  for (const g of byId.values()) if (g.id.startsWith('kommune-')) for (const n of g.navn.toLowerCase().split(' - ')) kommuneNavn.set(n, g.id);
+  // Innkjøpere uten egen node, men som får pengene sine fra ett kapittel: Politiets fellestjenester fra Politiet,
+  // de felles helseforetakene for innkjøp og sykehusbygg fra de regionale helseforetakene
+  const EIER: Record<string, string> = { 'politiets fellestjenester': 'kap-440', 'sykehusinnkjøp hf': 'kap-732', 'sykehusbygg hf': 'kap-732' };
+  const iTreet = (orgnr: string, navn = '') => {
+    for (const p of ['hf-', 'uh-']) if (byId.has(p + orgnr)) return p + orgnr;
+    const k = /^(.+?) kommune\b/i.exec(navn)?.[1]?.toLowerCase();
+    if (k && kommuneNavn.has(k)) return kommuneNavn.get(k)!;
+    const e = EIER[navn.toLowerCase()];
+    return e && byId.has(e) ? e : null;
+  };
+  const orgLenke = (orgnr: string, navn = '') => {
+    if (nodeFor.has(orgnr)) return `#n-${nodeFor.get(orgnr)}`;
+    const t = iTreet(orgnr, navn);
+    return t ? `#n-${t}` : iRegister.has(orgnr) ? `#o-${orgnr}` : iNode.has(orgnr) ? `#n-${iNode.get(orgnr)}` : '';
+  };
   const virkNavn = new Map<string, string>();
   for (const v of G.virksomheter ?? []) if (v.node && byId.has(v.node)) virkNavn.set(v.navn.toLowerCase(), v.node);
   const nodeForNavn = (navn: string) => {
@@ -299,7 +317,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
       regel: `Offentlige innkjøpere med minst ${MIN} kontrakter over EØS-terskelen i ${per}, der minst ${TERSKEL} % fikk bare ett tilbud. Snittet for alle er ${nf(snitt)} %.`,
       rang: 'Andel kontrakter med bare ett tilbud',
       rader: rows.map((r) => ({
-        navn: navnFra(r.oppdragsgiver), lenke: orgLenke(r.orgnr),
+        navn: navnFra(r.oppdragsgiver), lenke: orgLenke(r.orgnr, navnFra(r.oppdragsgiver)),
         tekst: `${r.med_ett_tilbud} av ${r.delkontrakter} kontrakter i ${per} fikk bare ett tilbud, mot ${nf(snitt, 0)} % i snitt.`,
         tall: `${nf(tall(r.andel_ett_tilbud_pst), 0)} %`, under: 'med ett tilbud', sort: tall(r.andel_ett_tilbud_pst) + tall(r.delkontrakter) / 1e6,
         kilde: { tittel: 'TED, EUs database for offentlige anskaffelser', url: `https://ted.europa.eu/en/search/result?search-scope=ALL&FT=${encodeURIComponent(r.orgnr)}` },
@@ -328,7 +346,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
       rader: rows.map((p) => {
         const [m, mn] = [...p.marked].sort((a, b) => b[1] - a[1])[0] ?? ['', 0];
         return {
-          navn: navnFra(p.navn), lenke: p.orgnr ? orgLenke(p.orgnr) : '',
+          navn: navnFra(p.navn), lenke: p.orgnr ? orgLenke(p.orgnr, navnFra(p.navn)) : '',
           tekst: `Varslet ${p.n} kjøp uten konkurranse i 2024–2025${m ? `, flest innen ${m.toLowerCase().replace(/\bit-/g, 'IT-')} (${mn})` : ''}.`,
           tall: String(p.n), under: 'kjøp uten konkurranse', sort: p.n,
           kilde: { tittel: 'TED, EUs database for offentlige anskaffelser', url: `https://ted.europa.eu/en/search/result?search-scope=ALL&FT=${encodeURIComponent(p.orgnr || p.navn)}` },
@@ -374,8 +392,8 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
         const id = nodeFor.get(r.orgnr) ?? nodeForNavn(r.virksomhet);
         return {
           navn: r.virksomhet, lenke: id ? `#n-${id}` : '',
-          tekst: `Fra ${kroner(fra)} i ${a0} til ${kroner(til)} i ${a1}. Justert for prisstigning er det ${pct(tall(r.realvekst_pst) / 100)} mer.${Number.isFinite(andel) ? ` Det tilsvarer ${nf(andel, 0)} kr per 100 kr i lønn.` : ''}`,
-          tall: `+${kroner(tall(r.endring_faste_kr))}`, under: `i faste kroner siden ${a0}`, sort: tall(r.endring_faste_kr), kilde: siste(konsJ.kilder, /Rådata/),
+          tekst: `Fra ${kroner(fra)} i ${a0} til ${kroner(til)} i ${a1}. Justert for prisstigning er det ${pct(tall(r.realvekst_pst) / 100)} mer.${Number.isFinite(andel) ? ` Det tilsvarer ${nf(andel, 0)} kr per 100 kr i lønn.` : ''} År for år, uten justering: ${aar.map((å) => `${å} ${kroner(tall(r[`konsulent_${å}_kr`]))}`).join(', ')}.`,
+          tall: `+${kroner(tall(r.endring_faste_kr))}`, under: `mer enn i ${a0}, justert for prisstigning`, sort: tall(r.endring_faste_kr), kilde: siste(konsJ.kilder, /Rådata/),
         };
       }).sort((a, b) => b.sort - a.sort),
       metode: konsJ.metode, forbehold: konsJ.forbehold, forklaringer: konsJ.legitime_forklaringer, kilder: konsJ.kilder ?? [], data: csvLenke(konsJ),
@@ -470,7 +488,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
         const ugunstig = flagg.filter((m) => r[`avvik_${m}`] === UGUNSTIG[m]);
         const vis = (ugunstig.length ? ugunstig : flagg).sort((x, y) => Math.abs(rel[y]) - Math.abs(rel[x]))[0];
         return {
-          navn: `${r.politidistrikt} politidistrikt`, lenke: byId.has('kap-440') ? '#n-kap-440' : '',
+          navn: `${r.politidistrikt} politidistrikt`, lenke: byId.has('post-440-1') ? '#n-post-440-1' : byId.has('kap-440') ? '#n-kap-440' : '',
           tekst: `Brukte ${hele(k)} per anmeldt lovbrudd i ${a}, mot ${hele(km)} i midten av de andre distriktene (${fortegn(rel.kostnad)}). ${nf(o, 0)} % av de etterforskede lovbruddene ble oppklart, mot ${nf(om, 0)} %. Oppklarte saker tok ${nf(t, 0)} dager, mot ${nf(tm, 0)} dager.`,
           tall: fortegn(rel[vis]), under: `${TEKST[vis][rel[vis] > 0 ? 0 : 1]} enn de andre`, sort: ugunstig.length * 10 + Math.abs(rel[vis]),
           kilde: (poJ.kilder as Kilde[])[vis === 'kostnad' ? 0 : vis === 'oppklaring' ? 1 : 2], verdi: Math.round(rel[vis] * 1000) / 1000,
@@ -494,7 +512,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
         const lengre = flagg.filter((k) => r[`avvik_${k}`] === 'lengre');
         const vis = (lengre.length ? lengre : flagg).sort((x, y) => Math.abs(rel(y, a1)) - Math.abs(rel(x, a1)))[0];
         return {
-          navn: `${r.tingrett} tingrett`, lenke: byId.has('kap-410') ? '#n-kap-410' : '',
+          navn: `${r.tingrett} tingrett`, lenke: byId.has('post-410-1') ? '#n-post-410-1' : byId.has('kap-410') ? '#n-kap-410' : '',
           tekst: flagg.map((k) => `${stor(NAVN[k])} tok ${mnd(tall(r[`${k}_${a1}_mnd`]))} i ${a1}, mot ${mnd(tall(r[`${k}_median_andre_${a1}_mnd`]))} i midten av de andre (${a0}: ${mnd(tall(r[`${k}_${a0}_mnd`]))} mot ${mnd(tall(r[`${k}_median_andre_${a0}_mnd`]))})`).join('. ') + '.',
           tall: fortegn(rel(vis, a1)), under: `${rel(vis, a1) > 0 ? 'lengre' : 'kortere'} tid for ${NAVN[vis]}`, sort: (lengre.length ? 10 : 0) + rel(vis, a1),
           kilde: (tiJ.kilder as Kilde[])[0], verdi: Math.round(rel(vis, a1) * 1000) / 1000,
@@ -588,7 +606,9 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
     });
     // Alvorlige funn fra Riksrevisjonens undersøkelser (signaler med tall og kilde)
     for (const s of G.signaler.filter((x) => x.type === 'revisjon' && (x.styrke === 'hoy' || x.styrke === 'middels') && x.tall?.length && !/: Revisjonsfunn$/.test(x.tittel))) {
-      const id = s.noder.find((n) => byId.has(n));
+      // Det mest presise leddet i treet: en post før et kapittel, et kapittel før et område
+      const dybde = (n: string) => (/^post-/.test(n) ? 0 : /^kap-/.test(n) ? 1 : /^omrade-/.test(n) ? 3 : 2);
+      const id = s.noder.filter((n) => byId.has(n)).sort((x, y) => dybde(x) - dybde(y))[0];
       rader.push({
         navn: s.tittel.replace(/^Riksrevisjonen:\s*/, ''), lenke: id ? `#n-${id}` : '',
         tekst: s.sammendrag.split(/(?<=\.)\s/)[0], tall: s.tall![0].verdi.replace(/^ca\.\s*/, ''), under: s.tall![0].etikett.toLowerCase(),
