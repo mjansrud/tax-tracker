@@ -390,10 +390,42 @@ forsk-yara-international-asa;Yara International ASA;986228608;YARA INTERNATIONAL
 forsk-zeg-power-as;Zeg Power AS;992315970;ZEG POWER AS;eksakt navn
 forsk-zero-emission-resource-organisation-sti;Zero Emission Resource Organisation STI;984143028;ZERO EMISSION RESOURCE ORGANISATION STI;eksakt navn
 kommune-2111;Longyearbyen;984047851;LONGYEARBYEN LOKALSTYRE;manuelt kontrollert
+luf-administrasjonskostnader;Administrasjonskostnader;;;ikke funnet
+luf-arktisk-landbruk;Arktisk landbruk;;;ikke funnet
+luf-baerekraftig-matproduksjon-i-nord;Bærekraftig matproduksjon i nord;;;ikke funnet
+luf-bedriftsretta-midlar-til-investering-og-utvikling;Bedriftsretta midlar til investering og utvikling;;;ikke funnet
+luf-biogass;Biogass;;;ikke funnet
+luf-bondens-marked-og-norsk-gardsost;Bondens marked og Norsk Gardsost;;;ikke funnet
+luf-det-store-norske-grontloftet;Det store norske Grøntløftet;;;ikke funnet
+luf-drenering;Drenering;;;ikke funnet
+luf-fjellandbruket;Fjellandbruket;;;ikke funnet
+luf-forskning-og-utvikling;Forskning og utvikling;;;ikke funnet
+luf-handlingsplan-for-plantevernmidlar;Handlingsplan for plantevernmidlar;;;ikke funnet
+luf-inn-pa-tunet-loftet-del-2;Inn på tunet-løftet del 2;;;ikke funnet
+luf-klima-og-miljoprogram;Klima- og miljøprogram;;;ikke funnet
+luf-klimasmart-landbruk;Klimasmart landbruk;;;ikke funnet
+luf-metanhub;MetanHUB;;;ikke funnet
+luf-midlar-til-konfliktforeb-tiltak-jordbruk-reindrift;Midlar til konfliktføreb. tiltak jordbruk/reindrift;;;ikke funnet
+luf-nasjonal-modell-for-vaksenagronom;Nasjonal modell for vaksenagronom;;;ikke funnet
+luf-nasjonale-tilretteleggingsmidlar;Nasjonale tilretteleggingsmidlar;;;ikke funnet
+luf-oppfolging-av-handlingsplan-mot-villsvin;Oppfølging av handlingsplan mot villsvin;;;ikke funnet
+luf-pilotprosjekt-videreutvikling-av-landbruksutdanning;Pilotprosjekt videreutvikling av landbruksutdanning;;;ikke funnet
+luf-presis-presisjonsjordbruk-i-praksis;PRESIS- Presisjonsjordbruk i praksis;;;ikke funnet
+luf-regionale-kompetansenettverk-for-lokalmat;Regionale kompetansenettverk for lokalmat;;;ikke funnet
+luf-regionale-tilretteleggingsmidlar;Regionale tilretteleggingsmidlar;;;ikke funnet
+luf-skogbruk;Skogbruk;;;ikke funnet
+luf-spesielle-miljotiltak-i-jordbruket-smil;Spesielle miljøtiltak i jordbruket (SMIL);;;ikke funnet
+luf-tilskott-til-tiltak-i-beiteomrade;Tilskott til tiltak i beiteområde;;;ikke funnet
+luf-tilskudd-til-utdanningstilbud-i-handtverksysting;Tilskudd til utdanningstilbud i håndtverksysting;;;ikke funnet
+luf-utviklingsprogrammet;Utviklingsprogrammet;;;ikke funnet
+luf-utviklingstiltak-innen-okologisk-jordbruk;Utviklingstiltak innen økologisk jordbruk;;;ikke funnet
+luf-verdensarvomrada-og-utvalde-kulturlandskap;Verdensarvområda og utvalde kulturlandskap;;;ikke funnet
+luf-verdiskapingsprogrammet-for-fornybar-energi-og-teknologiutvikling-i-landbruket;Verdiskapingsprogrammet for fornybar energi og teknologiutvikling i landbruket;;;ikke funnet
 mottaker-avinor;Avinor AS;985198292;AVINOR AS;eksakt navn
 mottaker-bane-nor;Bane NOR SF;917082308;BANE NOR SF;eksakt navn
 mottaker-enova;Enova SF (Klima- og energifondet);983609155;ENOVA SF;eksakt navn
 mottaker-forskningsradet;Norges forskningsråd;970141669;NORGES FORSKNINGSRÅD;eksakt navn
+mottaker-gassnova;Gassnova SF;991627626;GASSNOVA SF;eksakt navn
 mottaker-helse-midt-norge;Helse Midt-Norge RHF;983658776;HELSE MIDT-NORGE RHF;eksakt navn
 mottaker-helse-nord;Helse Nord RHF;883658752;HELSE NORD RHF;eksakt navn
 mottaker-helse-sor-ost;Helse Sør-Øst RHF;991324968;HELSE SØR-ØST RHF;eksakt navn
@@ -402,12 +434,29 @@ mottaker-ife;Institutt for energiteknikk;959432538;INSTITUTT FOR ENERGITEKNIKK S
 mottaker-investinor;Investinor AS;992447141;INVESTINOR AS;eksakt navn
 mottaker-kirken;Den norske kirke;818066872;DEN NORSKE KIRKE;eksakt navn
 mottaker-nav;Arbeids- og velferdsetaten (Nav);889640782;ARBEIDS- OG VELFERDSETATEN;eksakt navn
+mottaker-nofima;Nofima AS;989278835;NOFIMA AS;manuelt kontrollert
 mottaker-norfund;Norfund;879554802;NORFUND;eksakt navn
+mottaker-norsk-helsenett;Norsk helsenett SF;994598759;NORSK HELSENETT SF;eksakt navn
 mottaker-nrk;Norsk rikskringkasting AS (NRK);976390512;NORSK RIKSKRINGKASTING AS;eksakt navn
 mottaker-nye-veier;Nye Veier AS;915488099;NYE VEIER AS;eksakt navn
 mottaker-petoro;Petoro AS;983382355;PETORO AS;eksakt navn
 mottaker-politiet;Politiet;915429785;POLITIET;eksakt navn
 mottaker-store-norske;Store Norske Spitsbergen Kulkompani AS;916300395;Store Norske Spitsbergen Kulkompani AS;eksakt navn
+sykehuslan-ahus-psykisk-helsevern;Ahus psykisk helsevern;;;ikke funnet
+sykehuslan-akuttbygg-kristiansand-sorlandet-sykehus;Akuttbygg Kristiansand, Sørlandet sykehus;;;ikke funnet
+sykehuslan-byggetrinn-av-haugesund-sjukehus;Byggetrinn av Haugesund sjukehus;;;ikke funnet
+sykehuslan-etappe-2-ny-sikkerhetspsykiatri-ous;Etappe 2 ny sikkerhetspsykiatri OUS;;;ikke funnet
+sykehuslan-fase-1-av-byggetrinn-2-ved-nytt-sjukehus-i-stavanger;Fase 1 av byggetrinn 2 ved nytt sjukehus i Stavanger;;;ikke funnet
+sykehuslan-nybygg-og-ombygging-ved-asgard-unn;Nybygg og ombygging ved Åsgård, UNN;;;ikke funnet
+sykehuslan-nye-oslo-universitetssykehus;Nye Oslo universitetssykehus;;;ikke funnet
+sykehuslan-ombygging-av-arstadhuset-ved-haukeland-universitetssjukehus;Ombygging av Årstadhuset ved Haukeland universitetssjukehus;;;ikke funnet
+sykehuslan-oppgradering-og-nybygg-alesund-sjukehus;Oppgradering og nybygg Ålesund sjukehus;;;ikke funnet
+sykehuslan-regional-sikkerhetsavdeling-ous;Regional sikkerhetsavdeling OUS;;;ikke funnet
+sykehuslan-somatikkbygg-ahus;Somatikkbygg Ahus;;;ikke funnet
+sykehuslan-strale-og-somatikkbygg-sykehuset-ostfold;Stråle- og somatikkbygg, Sykehuset Østfold;;;ikke funnet
+sykehuslan-sunnaas;Sunnaas;;;ikke funnet
+sykehuslan-telemark-skien-stralebygg-somatikk;Telemark, Skien – strålebygg/somatikk;;;ikke funnet
+sykehuslan-videreutvikling-sykehuset-innlandet-mjossykehuset;Videreutvikling Sykehuset Innlandet (Mjøssykehuset);;;ikke funnet
 tilsk-abm-media;ABM Media;990863970;ABM-MEDIA AS;eksakt navn
 tilsk-andoya-space-education-as;Andøya Space Education AS;982222559;ANDØYA SPACE EDUCATION AS;eksakt navn
 tilsk-anno-museum;Anno museum;994933272;ANNO MUSEUM AS;eksakt navn
