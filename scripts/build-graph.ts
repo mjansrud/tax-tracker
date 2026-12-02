@@ -85,6 +85,9 @@ function postgruppe(post: number): string {
   if (post < 90) return 'private';
   return 'utlan';
 }
+const MND = ['januar', 'februar', 'mars', 'april', 'mai', 'juni', 'juli', 'august', 'september', 'oktober', 'november', 'desember'];
+/** «2023-11» → «november 2023» */
+const maanedTekst = (s: string) => { const m = /^(\d{4})-(\d{2})/.exec(s ?? ''); return m ? `${MND[Number(m[2]) - 1]} ${m[1]}` : s; };
 const kortPost = (s: string) => s.replace(/,? (kan overføres|kan nyttes|overslagsbevilgning|kan benyttes).*$/i, '').replace(/\s*\.\.\.$/, '').trim();
 let utSum = 0;
 const ikkeForbruk = new Set(['spu', 'statsbankene']);
@@ -452,7 +455,7 @@ for (const mappe of ['data/kjopere', 'data/kommunale-kjopere']) if (existsSync(j
     if (!node) feil.push(`Innkjøper ${d.id}: fant ikke noden for kapittel ${d.budsjett?.kapittel}`);
     const kid = `kjoper-${d.id}`;
     const ted = d.kilder?.['ted-sok'];
-    kilder[kid] = { tittel: `TED: kontrakter tildelt av ${d.navn} siden ${d.periode_fra}`, url: 'https://ted.europa.eu/', data: ted?.url, type: 'offentlig_primær', hentet: d.sist_innhentet,
+    kilder[kid] = { tittel: `TED (EUs database over offentlige innkjøp): kontrakter tildelt av ${d.navn} siden ${maanedTekst(d.periode_fra)}`, url: 'https://ted.europa.eu/', data: ted?.url, type: 'offentlig_primær', hentet: d.sist_innhentet,
       tabell: ted?.tittel, beregning: 'Summert per leverandør. Kontrakter delt mellom flere vinnere er holdt utenfor «alene»-summen. Tildelt kontraktsverdi, ikke utbetalinger. Rammeavtaler oppgis ofte med maksimal verdi.' };
     kjopere.push({ id: d.id, navn: d.navn, node, kilde: kid, nivaa: d.budsjett?.nivaa ?? 'stat', fra: d.periode_fra, sum: d.sum_kjent_kontraktsverdi_nok, kunngjoringer: d.antall_kunngjoringer,
       leverandorer: d.leverandorer.length, merknad: d.budsjett?.merknad ?? null, signaler: (d.signaler ?? []).filter((s: any) => s?.tekst).map((s: any) => ({ type: s.type, tekst: s.tekst })),
