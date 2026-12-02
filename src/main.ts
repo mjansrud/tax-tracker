@@ -1813,6 +1813,9 @@ async function main() {
   if (G.meta.commit) { const v = $('versjon'); v.hidden = false;
     v.innerHTML = `<b>Vis til en fast versjon:</b> tallene du ser, er bygget ${new Date(G.meta.generert).toLocaleDateString('nb-NO', { day: 'numeric', month: 'long', year: 'numeric' })} fra versjon <a href="https://github.com/mjansrud/tax-tracker/tree/${esc(G.meta.commit)}" rel="noopener"><code>${esc(G.meta.commit.slice(0, 7))}</code></a> av koden og dataene. Oppgi den når du siterer, så kan andre bygge nøyaktig de samme tallene.`;
     $('meta').textContent += ` Versjon ${G.meta.commit.slice(0, 7)}.`; }
+  // Utskrift: adressen og versjonen står nederst, så papiret kan spores tilbake til nøyaktig de samme tallene
+  addEventListener('beforeprint', () => { const e = $('printinfo'); e.hidden = false;
+    e.textContent = `Skrevet ut ${new Date().toLocaleDateString('nb-NO', { day: 'numeric', month: 'long', year: 'numeric' })} fra ${location.href}. ${G.meta.budsjett}.${G.meta.commit ? ` Versjon ${G.meta.commit.slice(0, 7)}.` : ''}`; });
   oppsettFerdig();
   if (!tidlig) { if (rute().startsWith('o-')) await detaljer; route(); klar(); }
   await detaljer;
