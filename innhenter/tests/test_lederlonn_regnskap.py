@@ -51,6 +51,14 @@ class Tolk(unittest.TestCase):
         sider = [_side(["Administrerende direktør   Styret", "Lønn 2117 482 0"])]
         self.assertEqual(L.tolk(sider, 2_261_117_480)["lonn"], 2117482)
 
+    def test_etterlonn_og_samlet_for_flere_avvises(self):
+        self.assertIsNone(L.tolk([_side(["Teatersjef har rett til etterlønn.", "2023 ble det avsatt etterlønn til teatersjef kr. 631.680."])]))
+        self.assertIsNone(L.tolk([_side(["Det ble kostnadsført bonus til", "adm.dir og øvrige ledende ansatte på til sammen kr 3 631 000"])]))
+
+    def test_lonnskostnadslinje_avvises_utenfor_kolonnehode(self):
+        sider = [_side(["Det er ikke gitt lån til daglig leder eller styrets leder.", "Lønnskostnader 3355313 2 930 768"])]
+        self.assertIsNone(L.tolk(sider, 7_176_657))
+
     def test_under_450_000_avvises(self):
         sider = [_side(["Ytelser til ledende personer: Lønn Annen godtgjørelse Styrehonorar", "Daglig leder 406 333 2 616"])]
         self.assertIsNone(L.tolk(sider))
