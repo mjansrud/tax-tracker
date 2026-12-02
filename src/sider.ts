@@ -28,7 +28,7 @@ export function sideFor(h: string): string | null {
   if (h.startsWith('s-')) return 'forside';
   if (h === 'b' || h.startsWith('b/')) return 'bistand';
   const el = document.getElementById(h);
-  return el?.closest<HTMLElement>('[data-page]')?.dataset.page ?? null;
+  return el?.closest<HTMLElement>('[data-page]')?.dataset.page?.split(' ')[0] ?? null;
 }
 
 export const aktivSide = () => side;
@@ -43,7 +43,7 @@ function vis() {
   const endret = ny !== side;
   side = ny;
   document.body.dataset.side = ny;
-  document.querySelectorAll<HTMLElement>('main [data-page]').forEach((s) => s.classList.toggle('skjult', s.dataset.page !== ny));
+  document.querySelectorAll<HTMLElement>('main [data-page]').forEach((s) => s.classList.toggle('skjult', !s.dataset.page!.split(' ').includes(ny)));
   document.querySelectorAll<HTMLAnchorElement>('.toc a').forEach((a) => {
     const on = sideFor(a.hash.slice(1)) === ny;
     a.toggleAttribute('aria-current', on);
@@ -60,7 +60,7 @@ function vis() {
 
 export function setupSider() {
   // Skjul lenker til sider som ikke finnes i denne versjonen (for eksempel bistand før den er lagt til)
-  document.querySelectorAll<HTMLElement>('[data-krever]').forEach((x) => { x.hidden = !document.querySelector(`main [data-page="${x.dataset.krever}"]`); });
+  document.querySelectorAll<HTMLElement>('[data-krever]').forEach((x) => { x.hidden = !document.querySelector(`main [data-page~="${x.dataset.krever}"]`); });
   addEventListener('hashchange', vis);
   vis();
 }

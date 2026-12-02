@@ -1,0 +1,85 @@
+[
+ {
+  "id": "rr-misligheter",
+  "noder": [
+   "omrade-utenriks",
+   "kap-140"
+  ],
+  "type": "revisjon",
+  "styrke": "hoy",
+  "tittel": "Riksrevisjonen: UD og Norad håndterer ikke risikoen for økonomiske misligheter i bistanden godt nok",
+  "sammendrag": "Riksrevisjonen fant at den samlede styringen i Utenriksdepartementet og Norad ikke i tilstrekkelig grad håndterer risikoen for økonomiske misligheter. Det er svakheter i risikovurderingene i tilskuddsforvaltningen, i forebyggende og avdekkende tiltak, og oppfølgingen av mistanker om misligheter er mangelfull. Utbetalingene over UDs budsjett økte fra 31,6 mrd kr i 2013 til 50,8 mrd kr i 2023.",
+  "tall": [
+   {
+    "etikett": "Riksrevisjonens vurdering",
+    "verdi": "Kritikkverdig"
+   },
+   {
+    "etikett": "Utbetalt over UDs budsjett 2023",
+    "verdi": "50,8 mrd kr"
+   }
+  ],
+  "mulige_forklaringer": "Undersøkelsen så på systemene, ikke på enkeltsaker, og har ikke selv avdekket misligheter. Bistand gis ofte i land med høy korrupsjonsrisiko og svake institusjoner, der noe risiko er uunngåelig.",
+  "kilde": {
+   "tittel": "Riksrevisjonen: Handteringen av risikoen for økonomiske misligheter i forvaltningen av bistanden (Dokument 3:4 (2024–2025))",
+   "url": "https://www.riksrevisjonen.no/globalassets/rapporter/no-2024-2025/handteringen-av-risikoen-for-okonomiske-misligheter-i-forvaltningen-av-bistanden.pdf",
+   "dato": "2024-12-03"
+  }
+ },
+ {
+  "id": "rr-nansen-sivil",
+  "noder": [
+   "post-159-73",
+   "kap-159",
+   "omrade-utenriks"
+  ],
+  "type": "revisjon",
+  "styrke": "middels",
+  "tittel": "Riksrevisjonen: Korrupsjonsrisiko ikke vurdert før avtaler om Ukraina-støtte",
+  "sammendrag": "Riksrevisjonen vurderer forvaltningen av den sivile delen av Nansen-programmet som ikke tilfredsstillende. Bistandsforvaltningen har i flere tilfeller ikke vurdert risiko for korrupsjon før avtalene ble inngått, og UD har ikke rutiner som sikrer at Norad får all informasjon som trengs for å forvalte bistanden til Ukraina. Det er heller ikke dokumentert godt nok at mottakerne har gode kontrollsystemer.",
+  "tall": [
+   {
+    "etikett": "Overordnet vurdering",
+    "verdi": "Ikke tilfredsstillende"
+   },
+   {
+    "etikett": "Bevilget til Ukraina og naboland 2026",
+    "verdi": "14,4 mrd kr"
+   }
+  ],
+  "mulige_forklaringer": "Riksrevisjonen påpeker selv at støtten er gitt raskt i en krevende situasjon og i tråd med Ukrainas behov. Funnene gjelder svakheter i kontrollen, ikke påvist misbruk.",
+  "kilde": {
+   "tittel": "Riksrevisjonen: Norsk støtte gjennom den sivile delen av Nansen-programmet (Dokument 3:12 (2025–2026))",
+   "url": "https://www.riksrevisjonen.no/globalassets/rapporter/no-2025-2026/norsk-stotte-gjennom-den-sivile-delen-av-nansen-programmet.pdf",
+   "dato": "2026"
+  }
+ },
+ {
+  "id": "rr-klimatilpasning",
+  "noder": [
+   "kap-163",
+   "post-163-70",
+   "omrade-utenriks"
+  ],
+  "type": "revisjon",
+  "styrke": "middels",
+  "tittel": "Riksrevisjonen: UD vet ikke sikkert hvor mye som går til klimatilpasning, eller hva det gir",
+  "sammendrag": "Riksrevisjonen fant at UD og Norad ikke har sikret korrekt informasjon om hvor stor bistanden til klimatilpasning er, og at styringen ikke gir tilstrekkelig informasjon om resultater. I Malawi og Mosambik var det lite oppmerksomhet om klimatilpasning i oppfølgingen av avtalene. Bistanden skal økes fra 1,06 mrd kr (2020) til 3,18 mrd kr årlig.",
+  "tall": [
+   {
+    "etikett": "Overordnet vurdering",
+    "verdi": "Ikke tilfredsstillende"
+   },
+   {
+    "etikett": "Mål for klimatilpasning",
+    "verdi": "3,18 mrd kr i året"
+   }
+  ],
+  "mulige_forklaringer": "Det er krevende å måle resultater av klimatilpasning, og bistanden har økt raskt. Funnene gjelder styring og oversikt, ikke misbruk.",
+  "kilde": {
+   "tittel": "Riksrevisjonen: Bistand til klimatilpasning i utviklingsland (Dokument 3:4 (2025–2026))",
+   "url": "https://stortinget.no/globalassets/pdf/dokumentserien/2025-2026/dok3-202526-004.pdf",
+   "dato": "2025"
+  }
+ }
+]

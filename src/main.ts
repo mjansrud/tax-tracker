@@ -2,6 +2,7 @@ import './style.css';
 import type { Graph, GNode, Flyt, Signal, Leder } from './types.ts';
 import { Flow, type View, type VLink, type VNode } from './flow.ts';
 import { fmtKr, pct, kr, esc } from './format.ts';
+import * as bistand from './bistand.ts';
 import { setupInnsikt } from './innsikt.ts';
 import { setupSider, settNodeTittel, naarSideVises } from './sider.ts';
 import { buildStories, storyCard, setupShare, perCapTxt, projectGrowth, population, KPI_KILDE, KPI_AAR } from './stories.ts';
@@ -219,6 +220,14 @@ function list(title: string, flows: Flyt[], key: 'fra' | 'til', max = 8) {
   return `<h3>${title}</h3><ul class="lst">${rows}${more}</ul>`;
 }
 
+/** Bistandskapitler: lenke ned til avtalene og hvem som fikk pengene (src/bistand.ts). */
+function bistandLenke(n: RNode) {
+  const ud = n.type === 'omrade' && n.navn === 'Utenriksdepartementet';
+  if (!ud && !((n.type === 'kapittel' || n.type === 'post') && bistand.erBistand(n.kap))) return '';
+  const h = ud ? 'b' : bistand.hashFor(n.kap!, n.type === 'post' ? n.post : undefined);
+  return `<p class="blink"><a href="#${h}">Hvem fikk pengene? Se avtalene, organisasjonene og landene i ${G.meta.aar - 1} ›</a></p>`;
+}
+
 function panelNode(n: RNode) {
   const sigs = deepSignals(n.id);
   const direct = sigBy.get(n.id) ?? [];
@@ -234,6 +243,7 @@ function panelNode(n: RNode) {
     ${whatIf(n)}
     ${yours(n)}
     ${n.forklaring ? `<p>${esc(n.forklaring)}</p>` : n.type === 'post' && n.postgruppe ? `<p>${esc(PG[n.postgruppe][1])}</p>` : ''}
+    ${bistandLenke(n)}
     ${history(n)}
     ${endring(n)}
     ${spent(n)}
@@ -401,6 +411,18 @@ function orgRoute(orgnr: string) {
 }
 function route() {
   const h = location.hash.slice(1);
+  if (h === 'b' || h.startsWith('b/') || h === '/bistand') {
+    const bh = h === '/bistand' ? 'b' : h;
+    if (current === 'b:' + bh) return;
+    current = 'b:' + bh;
+    bistand.route(bh, { flow, panel: $('panel'), crumbs: $('crumbs'), hint: $('hint'), svg: $('flow') as unknown as SVGSVGElement,
+      node: (id) => byId.get(id), value: (id) => (byId.has(id) ? value(byId.get(id)!) : 0),
+      signaler: (id) => (sigBy.get(id) ?? []).map((s) => sigCard(s)).join('') })
+      .catch((e) => { $('panel').innerHTML = `<p>Noe gikk galt: ${esc(e.message)}.</p>`; });
+    return;
+  }
+  // Fra bistand til budsjettsiden: vis statsbudsjettet igjen i pengestrømmen.
+  if (current.startsWith('b:') && h === '/budsjett') current = '';
   if (current && h && !/^[npo]-/.test(h)) return; // anker på siden, ikke en node
   if (h.startsWith('o-')) { if (current !== 'org-' + h.slice(2)) orgRoute(h.slice(2)); return; }
   let id = h.startsWith('n-') || h.startsWith('p-') ? h.slice(2) : 'statskassen';
@@ -444,13 +466,17 @@ function setupSearch() {
       .map((o) => ({ id: 'org-' + o.orgnr, navn: o.navn, sum: o.stotte.reduce((s, x) => s + x.sum, 0) + o.kontrakter.reduce((s, x) => s + (x.belop ?? 0), 0) }))
       .sort((a, b) => Number(norm(b.navn).startsWith(t)) - Number(norm(a.navn).startsWith(t)) || b.sum - a.sum)
       .map((o) => ({ id: o.id, navn: o.navn, sub: `selskap · ${fmtKr(o.sum)}` }));
+    const bHits = bistand.sok(t, norm).map((h) => ({ id: '#' + h.hash, navn: h.navn, sub: `${h.hva} · ${fmtKr(h.kr)}` }));
     const room = 8 - ex.length;
-    res = [...ex, ...nodeHits.slice(0, orgHits.length ? Math.max(room - 2, 3) : room), ...orgHits].slice(0, 8);
+    const andre = Math.min(orgHits.length, 3) + Math.min(bHits.length, 3);
+    res = [...ex, ...nodeHits.slice(0, andre ? Math.max(room - andre, 3) : room), ...orgHits.slice(0, 3), ...bHits.slice(0, 3)].slice(0, 8);
     sel = 0;
     hits.innerHTML = res.length ? res.map((n, i) => `<li role="option" id="hit${i}" aria-selected="${i === sel}" data-go="${esc(n.id)}"><span>${esc(n.navn)}</span><small>${esc(n.sub)}</small></li>`).join('') : '<li>Ingen treff. Prøv et annet ord.</li>';
     hits.hidden = false; q.setAttribute('aria-expanded', 'true');
   };
   q.addEventListener('input', show);
+  // Bistandsdata lastes først når noen begynner å søke, så partnere og land også gir treff.
+  q.addEventListener('focus', () => { bistand.load().then(() => { if (q.value.trim().length >= 2) show(); }).catch(() => {}); }, { once: true });
   q.addEventListener('keydown', (e) => {
     if (hits.hidden) return;
     if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
