@@ -753,9 +753,10 @@ function segFor(n: RNode, parent?: string) {
   return like.length > 1 ? `${s}-${n.type === 'post' ? 'post-' + n.post : n.kap ? 'kap-' + n.kap : n.id}` : s;
 }
 const orgSlugs = new Map<string, string>(), slugOrg = new Map<string, string>();
-mott.lastIndeks().then((I) => { for (const r of mott.rader(I)) { if (r.slug) { orgSlugs.set(r.orgnr, r.slug); slugOrg.set(r.slug, r.orgnr); } } }).catch(() => {});
+// Mottakerregisteret (1,8 MB) hentes først når strømmen er tegnet, så det ikke konkurrerer med budsjettdataene på mobilnett
+const hentSlugs = () => mott.lastIndeks().then((I) => { for (const r of mott.rader(I)) { if (r.slug) { orgSlugs.set(r.orgnr, r.slug); slugOrg.set(r.slug, r.orgnr); } } }).catch(() => {});
 async function orgFraSlug(s: string) {
-  await mott.lastIndeks().catch(() => null);
+  await hentSlugs();
   return slugOrg.get(s) ?? [...orgs.values()].find((o) => slugify(o.navn) === s)?.orgnr ?? null;
 }
 const resolver = {
@@ -880,7 +881,11 @@ function setupSearch() {
     hits.hidden = false; q.setAttribute('aria-expanded', 'true');
   };
   q.addEventListener('input', show);
-  mott.lastIndeks().then((I) => { mottRader = mott.rader(I); }).catch(() => {});
+  // Mottakerregisteret hentes når noen begynner å søke, eller etter noen sekunder, så det ikke forsinker strømmen
+  let reg = false;
+  const hentReg = () => { if (reg) return; reg = true; hentSlugs(); mott.lastIndeks().then((I) => { mottRader = mott.rader(I); if (q.value.trim().length >= 2) show(); }).catch(() => {}); };
+  setTimeout(hentReg, 4000);
+  q.addEventListener('focus', hentReg, { once: true });
   // Bistandsdata lastes først når noen begynner å søke, så partnere og land også gir treff.
   q.addEventListener('focus', () => { bistand.load().then(() => { if (q.value.trim().length >= 2) show(); }).catch(() => {}); }, { once: true });
   q.addEventListener('keydown', (e) => {
