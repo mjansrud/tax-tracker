@@ -27,23 +27,10 @@
   <div class="in bar">
     <a class="brand" href="#n-statskassen" aria-label="Skatteflyt, til start"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 8c10 0 10 16 28 16" /><path d="M2 16c10 0 12 0 28 0" /><path d="M2 24c10 0 10-16 28-16" /></svg>Skatteflyt</a>
     <a class="lang" href="en" hreflang="en" lang="en">English</a>
-    <div class="mytax">
-      <label for="tax">Din skatt i året</label>
-      <input id="tax" inputmode="numeric" placeholder="f.eks. 150 000" autocomplete="off">
-    </div>
   </div>
   <div class="in hero" id="hero">
     <h1 id="title">Hvor går skatten?</h1>
-    <p id="lead" class="lead">Tallene er hele statsbudsjettet for 2026, slik Stortinget vedtok det. Under kan du følge pengene helt ned til budsjettkapitler, virksomheter og prosjekter. Der revisorer og offentlige dokumenter har funnet noe verdt å se nærmere på, er det merket med en oransje prikk.</p>
-    <p class="prov"><b>Prøv:</b> <a href="folg-pengene/folketrygden/uforhet/uforetrygd?fylke=Nordland&amp;alder=18-34+%C3%A5r">Uføretrygd blant unge i Nordland</a> <a href="folg-pengene/samferdsel/statens-vegvesen?fordelt=leverandorer">Hvem Statens vegvesen kjøper fra</a> <a href="#/effektivitet/prosjekter">Prosjekter som ble dyrere</a></p>
-    <button type="button" class="tilflyt" id="tilflyt">Se hvor pengene går ↓</button>
-    <div class="dinskatt" id="dinskatt">
-      <h2>Hva betyr dette for deg?</h2>
-      <label for="lonn" class="dslab">Skriv inn lønna di før skatt, så ser du hvor mye av skatten din som går hvor.</label>
-      <input id="lonn" inputmode="numeric" placeholder="Lønn i året, f.eks. 600 000" autocomplete="off">
-      <div id="dsut" aria-live="polite"></div>
-    </div>
-    <div class="hundred" id="hundred" aria-label="Av hver hundrelapp staten bruker"></div>
+    <p id="lead" class="lead">Følg hver krone i statsbudsjettet for 2026 fra statskassen til den som får den, med kilde på hvert tall.</p>
   </div>
 </header>
 
@@ -134,10 +121,23 @@
       </div>
       <p class="slutt" id="slutt" hidden></p>
       <p class="hint dinhint" id="dinhint" hidden></p>
-      <p class="hint" id="hint">Strømmenes tykkelse viser beløpet. Prikkene viser pengene i bevegelse. Klikk på et navn for å gå videre, eller på et navn til venstre for å se hvor pengene kom fra.</p>
+      <p class="hint" id="hint">Strømmenes tykkelse viser beløpet. Prikkene viser pengene i bevegelse. Klikk på et navn for å gå videre, eller på et navn til venstre for å se hvor pengene kom fra. En oransje prikk betyr at revisorer eller offentlige dokumenter har funnet noe verdt å se nærmere på.</p>
     </div>
     <section class="panel" id="panel" tabindex="-1" aria-label="Detaljer"></section>
     <p id="melding" class="sr" aria-live="polite"></p>
+  </section>
+
+  <section class="in etterflyt" id="etterflyt" data-page="budsjett" aria-label="Din skatt og eksempler">
+    <div class="dinskatt" id="dinskatt">
+      <h2>Hva betyr dette for deg?</h2>
+      <label for="lonn" class="dslab">Skriv inn lønna di før skatt, så ser du hvor mye av skatten din som går hvor.</label>
+      <input id="lonn" inputmode="numeric" placeholder="Lønn i året, f.eks. 600 000" autocomplete="off">
+      <div id="dsut" aria-live="polite"></div>
+      <div class="mytax"><label for="tax">Vet du allerede hva du betaler i skatt i året? Skriv det her</label>
+      <input id="tax" inputmode="numeric" placeholder="f.eks. 150 000" autocomplete="off"></div>
+    </div>
+    <p class="prov"><b>Eksempler å følge:</b> <a href="folg-pengene/folketrygden/uforhet/uforetrygd?fylke=Nordland&amp;alder=18-34+%C3%A5r">Uføretrygd blant unge i Nordland</a> <a href="folg-pengene/samferdsel/statens-vegvesen?fordelt=leverandorer">Hvem Statens vegvesen kjøper fra</a> <a href="#/effektivitet/prosjekter">Prosjekter som ble dyrere</a></p>
+    <div class="hundred" id="hundred" aria-label="Av hver hundrelapp staten bruker"></div>
   </section>
 
   <section class="band data-head" id="data" data-page="data" aria-labelledby="datah">
