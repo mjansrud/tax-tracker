@@ -43,7 +43,7 @@ const ORD: [string, string][] = [
   ['Handlingsregelen', 'The fiscal rule: withdrawals should over time match the expected real return of the fund, about 3 %'],
   ['Effektivitet og avvik', 'Efficiency and deviations: findings from the Office of the Auditor General and others, ranked by a fixed rule'],
   ['Signal (orange dot)', 'Something an auditor or public document has flagged as worth a closer look. It is a question, not a verdict'],
-  ['Din skatt i året', 'Your tax per year: enter it to see your share of each item in bold'], ['mrd / mill', 'billion / million (NOK)'],
+  ['Hva betyr dette for deg?', 'What does this mean for you: enter your salary or tax to see your share of each item in bold'], ['mrd / mill', 'billion / million (NOK)'],
 ];
 const body = `<!doctype html><html lang="en"><head><meta charset="utf-8"><base href="${BASE}"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Where do Norway's taxes go? – Skatteflyt</title>

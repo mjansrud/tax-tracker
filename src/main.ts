@@ -1612,7 +1612,7 @@ function provenance(n: RNode) {
 // ---------- Innledningen på forsiden ----------
 function setupLead() {
   const per = Math.round(G.meta.forbruk / population(G).n / 1000) * 1000;
-  $('lead').innerHTML = `Staten bruker <b>${kr(per)} per innbygger</b> i ${G.meta.aar}. Her kan du følge hver krone ned til hvem som får den, og se hvor Riksrevisjonen og andre har funnet noe som bør sjekkes. Alle tall har kilde og utregning.`;
+  $('lead').innerHTML = `Staten bruker <b>${kr(per)} per innbygger</b> i ${G.meta.aar}: følg hver krone fra statskassen til den som får den, med kilde på hvert tall.`;
 }
 
 // ---------- Prosjekter ----------
@@ -1682,7 +1682,7 @@ async function main() {
     try { localStorage.setItem('skatteflyt:skatt', ti.value); } catch { /* ignorer */ }
     const n = byId.get(current); if (n && n.type !== 'prosjekt') { panelNode(n); flow.render(view(n.id), false); }
   });
-  // «Hva betyr dette for deg?»: lønn → skatt til staten (src/dinskatt.ts), som fyller inn «Din skatt i året»
+  // «Hva betyr dette for deg?»: lønn → skatt til staten (src/dinskatt.ts), som fyller inn skattefeltet (#tax)
   const lonnInp = $<HTMLInputElement>('lonn');
   const visLonn = (oppdater: boolean) => {
     const l = Number(lonnInp.value.replace(/[^\d]/g, '')) || 0;
@@ -1692,7 +1692,6 @@ async function main() {
     if (oppdater) { ti.value = Math.round(sk.staten).toLocaleString('nb-NO'); ti.dispatchEvent(new Event('input')); }
   };
   try { const l = localStorage.getItem('skatteflyt:lonn'); if (l) { lonnInp.value = l; visLonn(false); } } catch { /* privat modus */ }
-  $('tilflyt').addEventListener('click', () => $('flyt').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }));
   lonnInp.addEventListener('input', () => { visLonn(true); try { localStorage.setItem('skatteflyt:lonn', lonnInp.value); } catch { /* ignorer */ } });
   let oversikt = false;
   // Mottakertabellen henter hele mottakerregisteret, så den lastes først når siden den ligger på vises
