@@ -806,7 +806,7 @@ function hovedfunn(typer: Type[], idx: any, G: Graph): Funn[] {
   }
   // Ett funn fra sammenligningene med like: det er der kommunepolitikere kjenner seg igjen
   const sk = ins('grunnskole');
-  if (sk && has('skoler')) out.push({ id: 'skoler', type: 'skoler', kilde: sk.id, tekst: sk.tittel.replace(/\.\s+I (\d+) kommuner/, ': i $1 kommuner') });
+  if (sk && has('skoler')) out.push({ id: 'skoler', type: 'skoler', kilde: sk.id, tekst: ((m) => m ? `${m[1]} kommuner bruker minst ${m[2]} % mer på skolen enn like kommuner, mens elevene får lavere karakterer enn bakgrunnen tilsier` : forste(sk.tittel))(/I (\d+) kommuner som bruker minst (\d+) %/.exec(sk.tittel)) });
   return out.sort((a, b) => REKKEFOLGE.indexOf(a.type) - REKKEFOLGE.indexOf(b.type));
 }
 /** Uthev det første tallet i setningen (med enhet), så øyet finner det. */
