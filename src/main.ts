@@ -13,7 +13,7 @@ import { setupShare, perCapTxt, projectGrowth, population, KPI_KILDE, KPI_AAR } 
 import { setupAvvik } from './avvik.ts';
 import { setupSammenlign } from './sammenlign.ts';
 import { setupForslag, forslagAar } from './forslag.ts';
-import { beregnSkatt, dinSkattHtml } from './dinskatt.ts';
+import { beregnSkatt, dinSkattHtml, SATSER } from './dinskatt.ts';
 
 const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
 
@@ -1393,7 +1393,26 @@ function kommuneHtml(kode: string, panel = false) {
     <p>Netto driftsutgifter per innbygger i ${K.aar}: <b>${nok(sumK)}</b>. Snittet for hele landet er ${nok(sumL)}, og den typiske kommunen bruker ${nok(sumM)}.</p>
     <div class="scroll"><table class="ktab"><thead><tr><th>Tjeneste, kr per innbygger</th><th class="num">${esc(k.navn)}</th><th class="num">Snitt i landet</th><th class="num">Typisk kommune</th><th class="kbar"></th></tr></thead><tbody>${rows}</tbody></table></div>
     <p class="kleg"><span><i></i>Kommunen</span><span><i class="hi"></i>Minst 50 % over typisk kommune</span><span><i class="m"></i>Typisk kommune (median). Stolpen er full ved dobbelt så mye.</span></p>
+    ${dinKommuneskatt(k)}
     <p class="sub"><b>Kan ha en god grunn:</b> Små kommuner har høyere faste kostnader per innbygger, og spredt bosetting, mange eldre eller mange barn gir høyere utgifter på enkelte tjenester. Kommunene får derfor ulikt rammetilskudd per innbygger. Høye tall er et spørsmål å stille, ikke bevis på ineffektiv drift.</p>`;
+}
+
+/** «Hva betyr dette for deg?» for kommunen: kommuneskatten av lønna (src/dinskatt.ts) fordelt som kommunens netto driftsutgifter. */
+function dinKommuneskatt(k: { navn: string; v: (number | null)[] }) {
+  let raa = ''; try { raa = localStorage.getItem('skatteflyt:lonn') ?? ''; } catch { /* privat modus */ }
+  const lonn = Number(raa.replace(/[^\d]/g, '')) || 0;
+  const K = G.kostra!;
+  const inp = `<label class="kdin"><span>Din lønn før skatt</span><input id="klonn" inputmode="numeric" autocomplete="off" placeholder="f.eks. 600 000" value="${esc(raa)}"></label>`;
+  if (!lonn) return `<div class="kdinbox"><h3>Hva betyr dette for deg?</h3><p class="sub">Skriv inn lønna di, så ser du hvordan skatten du betaler til kommunen fordeles på tjenestene i ${esc(k.navn)}.</p>${inp}</div>`;
+  const sk = beregnSkatt(lonn);
+  const deler = K.omrader.map((o, i) => ({ navn: o.navn, v: Math.max(0, k.v[i] ?? 0) })).filter((d) => d.v > 0);
+  const tot = deler.reduce((t, d) => t + d.v, 0);
+  if (!tot) return '';
+  const rader = deler.sort((a, b) => b.v - a.v).map((d) => `<tr><td>${esc(d.navn)}</td><td class="num"><b>${kr((d.v / tot) * sk.kommune)}</b></td><td class="num">${pct(d.v / tot)}</td></tr>`).join('');
+  return `<div class="kdinbox"><h3>Hva betyr dette for deg?</h3>${inp}
+    <p>Med ${kr(lonn)} i lønn betaler du om lag <b>${kr(sk.kommune)}</b> i skatt til kommunen (${(SATSER.alminnelig.kommune * 100).toLocaleString('nb-NO')} % av alminnelig inntekt). Fordelt slik ${esc(k.navn)} bruker pengene sine, går det til:</p>
+    <div class="scroll"><table class="ktab tight"><thead><tr><th>Tjeneste</th><th class="num">Din del</th><th class="num">Andel</th></tr></thead><tbody>${rader}</tbody></table></div>
+    <p class="sub">Slik er det regnet: din kommuneskatt × tjenestens andel av kommunens netto driftsutgifter i ${K.aar}. Kommunen har også rammetilskudd fra staten og andre inntekter, så dette viser hvordan pengene brukes, ikke hvilke kroner som går hvor. ${kr(sk.fylke)} går i tillegg til fylket, og ${kr(sk.staten)} til staten (se <a href="#/">pengestrømmen</a>). Utregningen av skatten står under «Hva betyr dette for deg?» på forsiden.</p></div>`;
 }
 
 function kommunePanel(n: RNode) {
@@ -1441,6 +1460,10 @@ function setupKommune() {
     $('kout').innerHTML = kommuneHtml(kode) + (byId.has(`kommune-${kode}`) ? `<p><a href="#n-kommune-${kode}" data-go="kommune-${kode}">Se ${esc(k.navn)} i pengestrømmen</a></p>` : '');
   };
   q.addEventListener('input', draw);
+  // Lønna her er den samme som på forsiden (samme lagring), og tabellen tegnes på nytt når den endres
+  $('kout').addEventListener('input', (e) => { const t = e.target as HTMLInputElement; if (t.id !== 'klonn') return;
+    try { localStorage.setItem('skatteflyt:lonn', t.value); } catch { /* ignorer */ }
+    const pos = t.selectionStart; draw(); const ny = $<HTMLInputElement>('klonn'); ny.focus(); if (pos != null) ny.setSelectionRange(pos, pos); });
   let start = 'Oslo - Oslove';
   try { start = localStorage.getItem('skatteflyt:kommune') ?? start; } catch { /* privat modus */ }
   q.value = start; draw();

@@ -527,3 +527,7 @@ svg text.forste{fill:var(--accink);font-size:12px;font-weight:500;animation:fors
   .dinskatt{padding:12px 14px;margin:10px 0 12px}.dinskatt h2{font-size:17px}
   .tilflyt{display:block;width:100%;margin:6px 0 4px;padding:12px;font:inherit;font-weight:600;border:0;border-radius:10px;background:var(--ink);color:var(--bg);cursor:pointer}
 }
+.kdinbox{margin:14px 0;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.kdinbox h3{margin:0 0 6px}
+.kdin{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:6px 0}
+.kdin input{font:inherit;padding:7px 9px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);max-width:200px}
