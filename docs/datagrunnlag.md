@@ -104,6 +104,8 @@ Oljefondet og statsbankenes utlån holdes utenfor. Klassifiseringen summerer til
 | | fylke | SSB 11724 | samme |
 | | bor i Norge eller utlandet | SSB 11722 | antall |
 | | landbakgrunn, pensjonsgrad | SSB 11744, 11730 | antall, bare 62–74 år (SSB fordeler ikke eldre) |
+| | kommune | Nav, alderspensjonister per kommune (PST011, regneark på Navs statistikkside) | antall; andelen er regnet mot folketallet 62 år og eldre (SSB 07459), merket som beregnet |
+| | snitt per år (kjønn, fylke, bosatt i utlandet) | Nav, gjennomsnittlig utbetalt alderspensjon (PST020) | kroner per pensjonist og år, før skatt |
 
 - **Fylke og alder (kryss)**: dimensjonen `fylke-alder` har `rader` (begge kjønn, navn «Fylke, alder») og `kryss.rader` med `{ fylke, alder, kjonn, antall, prosent }` for alle kombinasjoner av fylke, aldersgruppe og kjønn (Begge kjønn, Kvinner, Menn). AAP fra SSB 13058 (antall og prosent av befolkningen). Uføretrygd fra SSB 11696 (antall); andelen er beregnet med folketallet 1. januar året etter (SSB 07459, `kildeBef`) og kontrollert mot SSB sin landsandel. Bygget sjekker at kvinner + menn = begge kjønn i hver celle og at cellene summerer til landet.
 - Alderspensjon har `fordel: false`: dimensjonene vises i panelet, men beløpet i strømmen fordeles ikke etter antall personer, fordi pensjonen per person varierer mye med tidligere inntekt og botid (`fordelGrunn` vises i panelet).

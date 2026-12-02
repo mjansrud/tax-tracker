@@ -1280,6 +1280,7 @@ function ydimHtml(id: string) {
   const n = (x: number) => Math.round(x).toLocaleString('nb-NO');
   const p1 = (x: number) => x.toLocaleString('nb-NO', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + ' %';
   const harP = !!d.maal && d.rader.some((r) => r.prosent != null);
+  const harS = d.rader.some((r) => r.snitt != null);
   let rows = d.rader.slice();
   if (st.sort === 'andel' && harP) rows.sort((a, b) => (b.prosent ?? -1) - (a.prosent ?? -1));
   else if (d.rekkefolge === 'antall') rows.sort((a, b) => b.antall - a.antall);
@@ -1293,11 +1294,12 @@ function ydimHtml(id: string) {
   const bar = (r: { antall: number; prosent?: number | null }) => { const v = harP ? r.prosent ?? 0 : r.antall; return `<span class="ydbar"><i style="width:${(v / maxV * 100).toFixed(1)}%"></i>${harP && d.total?.prosent ? `<b style="left:${(d.total.prosent / maxV * 100).toFixed(1)}%"></b>` : ''}</span>`; };
   const k = d.kilde;
   return `${harP || many ? `<div class="ydtools">${harP ? `<span class="sub">Sorter:</span><button class="lnk" aria-pressed="${st.sort !== 'andel'}" data-ysort="standard">${d.rekkefolge === 'antall' ? 'flest personer' : 'gruppene i rekkefølge'}</button><button class="lnk" aria-pressed="${st.sort === 'andel'}" data-ysort="andel">høyest andel</button>` : ''}${d.rader.length > 30 ? `<input type="search" class="ydq" data-yq placeholder="Søk etter ${esc(d.navn.toLowerCase())}" value="${esc(st.q)}" aria-label="Søk">` : ''}</div>` : ''}
-    <table class="ktab tight ydtab"><thead><tr><th>${esc(d.navn)}</th><th class="num">Personer</th><th class="num fm">Av alle</th>${harP ? '<th class="num">Andel av gruppen</th>' : ''}</tr></thead>
-    <tbody>${show.map((r) => `<tr><td>${esc(r.navn)}</td><td class="num">${n(r.antall)}${harP ? '' : bar(r)}</td><td class="num fm">${tot ? pct(r.antall / tot) : '–'}</td>${harP ? `<td class="num"><b>${r.prosent != null ? p1(r.prosent) : '–'}</b>${bar(r)}</td>` : ''}</tr>`).join('')}
-    ${d.total ? `<tr class="ydtot"><td>${d.id === 'fodeland' ? 'Alle innvandrere' : d.id === 'diagnose' ? 'Alle 18–29 år' : d.id === 'bosetting' ? 'I alt' : /62–74/.test(d.navn) ? 'Alle 62–74 år' : 'Hele landet'}</td><td class="num">${n(d.total.antall)}</td><td class="num fm"></td>${harP ? `<td class="num">${d.total.prosent != null ? p1(d.total.prosent) : ''}</td>` : ''}</tr>` : ''}</tbody></table>
+    <table class="ktab tight ydtab"><thead><tr><th>${esc(d.navn)}</th><th class="num${harP && harS ? ' fm' : ''}">Personer</th><th class="num fm">Av alle</th>${harP ? '<th class="num">Andel av gruppen</th>' : ''}${harS ? `<th class="num">Snitt/år<span class="fm"> (${esc(d.snittAar ?? '')})</span></th>` : ''}</tr></thead>
+    <tbody>${show.map((r) => `<tr><td>${esc(r.navn)}</td><td class="num${harP && harS ? ' fm' : ''}">${n(r.antall)}${harP ? '' : bar(r)}</td><td class="num fm">${tot ? pct(r.antall / tot) : '–'}</td>${harP ? `<td class="num"><b>${r.prosent != null ? p1(r.prosent) : '–'}</b>${bar(r)}</td>` : ''}${harS ? `<td class="num">${r.snitt != null ? kr(r.snitt) : '–'}</td>` : ''}</tr>`).join('')}
+    ${d.total ? `<tr class="ydtot"><td>${d.id === 'fodeland' ? 'Alle innvandrere' : d.id === 'diagnose' ? 'Alle 18–29 år' : d.id === 'bosetting' ? 'I alt' : /62–74/.test(d.navn) ? 'Alle 62–74 år' : 'Hele landet'}</td><td class="num${harP && harS ? ' fm' : ''}">${n(d.total.antall)}</td><td class="num fm"></td>${harP ? `<td class="num">${d.total.prosent != null ? p1(d.total.prosent) : ''}</td>` : ''}${harS ? `<td class="num">${d.snittLand ? kr(d.snittLand) : ''}</td>` : ''}</tr>` : ''}</tbody></table>
     ${many && !q ? `<button class="more" data-yall>${st.alle ? 'Vis færre' : `Vis alle ${d.rader.length}`}</button>` : ''}
     ${harP ? `<p class="sub">«Andel av gruppen» er hvor mange i gruppen som får ytelsen (${esc(d.maal!.replace('Andel av befolkningen', 'andel av befolkningen').replace(' i gruppen', ''))}). Den er bedre enn antall for å sammenligne grupper av ulik størrelse.${d.total?.prosent ? ' Streken i stolpen er snittet for hele landet.' : ''}</p>` : ''}
+    ${harS ? `<p class="sub">«Snitt/år» er gjennomsnittlig utbetalt alderspensjon per pensjonist i ${esc(d.snittAar ?? '')}, før skatt. Den avhenger av tidligere inntekt og hvor lenge man har bodd og jobbet i Norge. Kilde: <a href="${esc(d.snittKilde?.url ?? '')}" rel="noopener">${esc(d.snittKilde?.tittel ?? '')}</a>${d.snittKilde?.data ? ` (<a href="${esc(d.snittKilde.data)}" rel="noopener">regneark</a>)` : ''}.</p>` : ''}
     ${d.merknad ? `<p class="sub">${esc(d.merknad)}</p>` : ''}
     <p class="sub"><b>Kan ha en god grunn:</b> Forskjeller mellom grupper sier ikke noe om hvorfor. Alder, helse, utdanning, yrke og arbeidsmarked henger sammen, så én dimensjon alene forklarer lite.</p>
     <p class="src">Kilde: <a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a>. Uttrekk: ${esc(d.uttrekk)}.${k.data ? ` <a href="${esc(k.data)}" rel="noopener">Rådata</a>.` : ''}</p>`;
@@ -1464,7 +1466,7 @@ function utviklingKort(kode: string) {
 function kommuneYtelser(navn: string, kompakt = false) {
   const deler = (n: string) => n.split(' - ').map((x) => x.trim().toLowerCase());
   const finn = (d: YtelseDim | undefined) => d?.rader.find((r) => r.navn === navn) ?? d?.rader.find((r) => deler(r.navn).some((x) => deler(navn).includes(x)));
-  const rader = (G.ytelseDimensjoner?.ytelser ?? []).map((y) => {
+  const rader = (G.ytelseDimensjoner?.ytelser ?? []).filter((y) => y.node !== 'kap-2670').map((y) => { // alderspensjon gjelder 62 år og eldre
     const km = y.dimensjoner.find((d) => d.id === 'kommune'), kj = y.dimensjoner.find((d) => d.id === 'kommune-aldersjustert');
     const r = finn(km), j = finn(kj);
     return r && r.prosent != null && km?.total?.prosent != null ? { y, km, kj, r, j, land: km.total.prosent } : null;
