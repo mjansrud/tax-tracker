@@ -667,6 +667,23 @@ let landbruk: any = null;
   }
 }
 
+// 5i5. Investeringslån til sykehusbygg (kap. 732 post 82): beløpet per prosjekt i oppdragsdokumentene for budsjettåret
+{
+  const fil = `data/seed/sykehuslan-${AAR}.json`;
+  if (existsSync(join(ROOT, fil)) && noder['post-732-82'] && !flyt.some((x) => x.fra === 'post-732-82')) {
+    const d = readJson<any>(fil);
+    kilder.sykehuslan = { tittel: d.kilde.tittel, url: d.kilde.url, type: 'offentlig_primær', hentet: d.hentet, tabell: 'Kap 732, post 82 Investeringslån, beløp per prosjekt', beregning: d.merknad };
+    const tot = flyt.filter((x) => x.til === 'post-732-82').reduce((a, x) => a + x.belop, 0);
+    if (tot !== d.sum) feil.push(`Sykehuslån: oppdragsdokumentene har ${d.sum}, posten er ${tot}`);
+    else for (const p of d.prosjekter) {
+      const id = `sykehuslan-${slug(p.prosjekt)}`;
+      add({ id, type: 'mottaker', navn: p.prosjekt, orgType: 'sykehusprosjekt', side: 'ut', kilde: 'sykehuslan',
+        merknad: `Lån til ${p.rhf}. Prosjektet hører til ${p.helseforetak}. Lånet skal betales tilbake.` });
+      flow('post-732-82', id, p.belop, 'sykehuslan');
+    }
+  }
+}
+
 // 5m. Persontog: kap. 1352 post 70 fordelt på togoperatørene etter utbetalt vederlag (Jernbanedirektoratets årsrapport)
 {
   const f = listJson('data/seed').filter((x) => /persontog-\d{4}\.json$/.test(x)).sort().pop();
