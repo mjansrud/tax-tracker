@@ -610,6 +610,9 @@ let stotte: any = null;
     kilder['prop-tilskudd-bfd'] = { tittel: 'Barne- og familiedepartementet: Prop. 1 S (2025–2026), «Oversikt over einskildståande tilskot»',
       url: 'https://www.regjeringen.no/contentassets/c758f24128ea4f0486bee5386835cf99/nn-no/pdfs/prp202520260001bfddddpdfs.pdf', type: 'offentlig_primær',
       tabell: 'Tabellen over einskildståande tilskot (kap./post og namn, utan beløp). Bare poster med éin namngitt mottakar er tatt med, og mottakaren får heile posten (saldert budsjett 2026).', beregning: 'Mottakaren får heile posten.' };
+    kilder['prop-tilskudd-sd'] = { tittel: 'Samferdselsdepartementet: Prop. 1 S (2025–2026), kap. 1370 Posttjenester',
+      url: 'https://www.regjeringen.no/contentassets/2eaad89d75a84555b16981e2943b3278/no/pdfs/prp202520260001_sddddpdfs.pdf', type: 'offentlig_primær',
+      tabell: 'Kap. 1370 post 70 Kjøp av posttjenester: statens kjøp av ulønnsomme posttjenester fra Posten Bring AS (tidligere Posten Norge AS), som har leveringsplikten.', beregning: 'Mottakeren får hele posten (saldert budsjett 2026).' };
     const perPost = new Map<string, { navn: string; kr: number; kilde: string }[]>();
     for (const r of readCsv(f)) {
       const id = `post-${r.kap}-${r.post}`;

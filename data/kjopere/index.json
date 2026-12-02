@@ -9,9 +9,9 @@
     "departement": "Samferdselsdepartementet",
     "kapittel": 1320
    },
-   "sum_kjent_kontraktsverdi_nok": 61527119317.68,
-   "antall_kunngjoringer": 301,
-   "antall_leverandorer": 264,
+   "sum_kjent_kontraktsverdi_nok": 58772809659.68,
+   "antall_kunngjoringer": 300,
+   "antall_leverandorer": 263,
    "storste_leverandorer": [
     {
      "orgnr": "980332977",
@@ -50,12 +50,6 @@
      "antall_kontrakter": 14
     },
     {
-     "orgnr": "983472583",
-     "navn": "FJORD1 AS",
-     "sum_alene_nok": 2754309658.0,
-     "antall_kontrakter": 1
-    },
-    {
      "orgnr": "962392687",
      "navn": "NORCONSULT NORGE AS",
      "sum_alene_nok": 2201275000.0,
@@ -72,6 +66,12 @@
      "navn": "OBRASCÓN HUARTE LAIN S.A",
      "sum_alene_nok": 1744440959.0,
      "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "911274426",
+     "navn": "NCC NORGE AS",
+     "sum_alene_nok": 1464280572.15,
+     "antall_kontrakter": 1
     }
    ],
    "signaler": [
@@ -80,6 +80,32 @@
    ],
    "sist_innhentet": "2026-12-02",
    "fil": "statens-vegvesen.json"
+  },
+  {
+   "id": "statens-vegvesen-ferjer",
+   "navn": "Statens vegvesen: riksvegferjer",
+   "budsjett": {
+    "departement": "Samferdselsdepartementet",
+    "kapittel": 1320,
+    "node": "post-1320-72"
+   },
+   "sum_kjent_kontraktsverdi_nok": 2754309658.0,
+   "antall_kunngjoringer": 1,
+   "antall_leverandorer": 1,
+   "storste_leverandorer": [
+    {
+     "orgnr": "983472583",
+     "navn": "FJORD1 AS",
+     "sum_alene_nok": 2754309658.0,
+     "antall_kontrakter": 1
+    }
+   ],
+   "signaler": [
+    "lav_konkurranse",
+    "konsentrasjon"
+   ],
+   "sist_innhentet": "2026-12-02",
+   "fil": "statens-vegvesen-ferjer.json"
   },
   {
    "id": "nye-veier",
@@ -565,9 +591,9 @@
     "departement": "Arbeids- og inkluderingsdepartementet",
     "kapittel": 605
    },
-   "sum_kjent_kontraktsverdi_nok": 15372962500.0,
-   "antall_kunngjoringer": 85,
-   "antall_leverandorer": 183,
+   "sum_kjent_kontraktsverdi_nok": 420800000.0,
+   "antall_kunngjoringer": 4,
+   "antall_leverandorer": 5,
    "storste_leverandorer": [
     {
      "orgnr": "993965294",
@@ -575,6 +601,276 @@
      "sum_alene_nok": 350000000.0,
      "antall_kontrakter": 1
     },
+    {
+     "orgnr": "933012867",
+     "navn": "TIETO NORWAY AS",
+     "sum_alene_nok": 41000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": null,
+     "navn": "Enkätfabriken AB",
+     "sum_alene_nok": 5000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "991743634",
+     "navn": "STADSSALG AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": null,
+     "navn": "Stadssalg AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 4
+    }
+   ],
+   "signaler": [
+    "lav_konkurranse",
+    "konsentrasjon"
+   ],
+   "sist_innhentet": "2026-12-02",
+   "fil": "nav.json"
+  },
+  {
+   "id": "nav-ortopedi",
+   "navn": "Nav: ortopediske hjelpemidler",
+   "budsjett": {
+    "departement": "Arbeids- og inkluderingsdepartementet",
+    "kapittel": 2661,
+    "node": "post-2661-77"
+   },
+   "sum_kjent_kontraktsverdi_nok": 5825600000.0,
+   "antall_kunngjoringer": 1,
+   "antall_leverandorer": 18,
+   "storste_leverandorer": [
+    {
+     "orgnr": "936787819",
+     "navn": "FORMOTION NORWAY AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "957547281",
+     "navn": "BT ORTOPEDI AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "943575142",
+     "navn": "DREVELIN ORTOPEDI AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "986116710",
+     "navn": "SOPHIES MINDE ORTOPEDI AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "987033800",
+     "navn": "TRØNDELAG ORTOPEDISKE VERKSTED AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "914120349",
+     "navn": "OTTOBOCK CARE NORGE AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "930614785",
+     "navn": "ORTOPEDITEKNIKK AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "954472299",
+     "navn": "NORSK TEKNISK ORTOPEDI AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "956651301",
+     "navn": "HAMAR ORTOPEDISKE AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "983815251",
+     "navn": "TEKNOMED AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    }
+   ],
+   "signaler": [
+    "lav_konkurranse"
+   ],
+   "sist_innhentet": "2026-12-02",
+   "fil": "nav-ortopedi.json"
+  },
+  {
+   "id": "nav-horsel",
+   "navn": "Nav: høreapparater",
+   "budsjett": {
+    "departement": "Arbeids- og inkluderingsdepartementet",
+    "kapittel": 2661,
+    "node": "post-2661-78"
+   },
+   "sum_kjent_kontraktsverdi_nok": 881800000.0,
+   "antall_kunngjoringer": 1,
+   "antall_leverandorer": 8,
+   "storste_leverandorer": [
+    {
+     "orgnr": "932106663",
+     "navn": "OSENTI AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "917995222",
+     "navn": "PRESBYACUSIS AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": null,
+     "navn": "AB Transistor Sweden",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "938307040",
+     "navn": "BELLMAN & SYMFON NORGE AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "976847350",
+     "navn": "SONOVA NORWAY AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "919415223",
+     "navn": "SENSIO AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": null,
+     "navn": "Sensio AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 3
+    },
+    {
+     "orgnr": null,
+     "navn": "Sonova Norway AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 2
+    }
+   ],
+   "signaler": [
+    "lav_konkurranse"
+   ],
+   "sist_innhentet": "2026-12-02",
+   "fil": "nav-horsel.json"
+  },
+  {
+   "id": "nav-hjelpemidler",
+   "navn": "Nav: hjelpemidler",
+   "budsjett": {
+    "departement": "Arbeids- og inkluderingsdepartementet",
+    "kapittel": 2661,
+    "node": "post-2661-75"
+   },
+   "sum_kjent_kontraktsverdi_nok": 5594544500.0,
+   "antall_kunngjoringer": 24,
+   "antall_leverandorer": 94,
+   "storste_leverandorer": [
+    {
+     "orgnr": "914561973",
+     "navn": "TOPRO INDUSTRI AS",
+     "sum_alene_nok": 144784000.0,
+     "antall_kontrakter": 4
+    },
+    {
+     "orgnr": "997557409",
+     "navn": "SITSKI NORWAY AS",
+     "sum_alene_nok": 8420000.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "919498080",
+     "navn": "ITIDE AS",
+     "sum_alene_nok": 8000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "913537122",
+     "navn": "SKENO AS",
+     "sum_alene_nok": 6400000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "966042028",
+     "navn": "SUNRISE MEDICAL AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 8
+    },
+    {
+     "orgnr": "981080262",
+     "navn": "MEDIQ NORGE AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 4
+    },
+    {
+     "orgnr": "916347561",
+     "navn": "EUROVEMA MOBILITY AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 3
+    },
+    {
+     "orgnr": "876597152",
+     "navn": "ETAC AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 8
+    },
+    {
+     "orgnr": "937162103",
+     "navn": "HEPRO AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 5
+    },
+    {
+     "orgnr": "919571039",
+     "navn": "VARODD VELFERDSTEKNOLOGI AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 3
+    }
+   ],
+   "signaler": [
+    "lav_konkurranse",
+    "konsentrasjon"
+   ],
+   "sist_innhentet": "2026-12-02",
+   "fil": "nav-hjelpemidler.json"
+  },
+  {
+   "id": "nav-tiltak",
+   "navn": "Nav: arbeidsmarkedstiltak",
+   "budsjett": {
+    "departement": "Arbeids- og inkluderingsdepartementet",
+    "kapittel": 634,
+    "node": "post-634-76"
+   },
+   "sum_kjent_kontraktsverdi_nok": 2650218000.0,
+   "antall_kunngjoringer": 46,
+   "antall_leverandorer": 50,
+   "storste_leverandorer": [
     {
      "orgnr": "816285712",
      "navn": "HERO KOMPETANSE AS",
@@ -586,12 +882,6 @@
      "navn": "IFRONT KARRIERE AS",
      "sum_alene_nok": 215000000.0,
      "antall_kontrakter": 3
-    },
-    {
-     "orgnr": "914561973",
-     "navn": "TOPRO INDUSTRI AS",
-     "sum_alene_nok": 144784000.0,
-     "antall_kontrakter": 4
     },
     {
      "orgnr": "991441654",
@@ -628,14 +918,25 @@
      "navn": "NAVIGATOR KOMPETANSE AS",
      "sum_alene_nok": 70000000.0,
      "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "927234955",
+     "navn": "SIGNO ARBEID OG DELTAGELSE",
+     "sum_alene_nok": 51000000.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "991977392",
+     "navn": "A2G KOMPETANSE AS",
+     "sum_alene_nok": 47000000.0,
+     "antall_kontrakter": 3
     }
    ],
    "signaler": [
-    "lav_konkurranse",
-    "direkte_anskaffelse"
+    "lav_konkurranse"
    ],
    "sist_innhentet": "2026-12-02",
-   "fil": "nav.json"
+   "fil": "nav-tiltak.json"
   },
   {
    "id": "politiet",

@@ -35,6 +35,8 @@ Rammer, finansiering og revisjonsfunn ligger i prosjektfilene og legges inn for 
 
 - `data/kjopere/<id>.json`: `leverandorer[]` (sum alene, sum i delte rammeavtaler, antall kontrakter, antall med ett tilbud, antall uten konkurranse), `kontrakter[]`, `signaler[]`, `aktorer`, `kilder`.
 - `data/kjopere/index.json`: oppsummering med de 10 største leverandørene per innkjøper.
+- `deler` i registeret skiller ut kontrakter etter tittel (regex) som egne innkjøpere koblet til posten som betaler dem. Nav er delt i hjelpemidler, ortopediske hjelpemidler og høreapparater (folketrygden, kap. 2661), arbeidsmarkedstiltak (kap. 634, post 76) og resten (drift, kap. 605). Statens vegvesens kontrakter om drift av riksvegferjer kobles til kap. 1320, post 72. Første mønster med treff vinner.
+- `kjopernavn_unntak` i registeret fjerner kjøpere som treffer søket, men er andre virksomheter (søket på «NAV» ga også «NAV Portugal», som driver flysikring).
 - `data/kjopere/leverandorer.json` (fra `innhenter/leverandorer.py`, uten nettverkskall): de 300 største leverandørene samlet på tvers av alle innkjøperne, med `kjopere[]` per leverandør, antall tildelinger med ett tilbud og uten konkurranse, og `status_brreg` når selskapet er konkurs eller under avvikling i Enhetsregisteret. Felles anskaffelser er telt én gang.
 - Felles anskaffelser (for eksempel politiet, kriminalomsorgen og Tolletaten, eller Helse Sør-Øst og Sykehusbygg) står hos hver innkjøper som er oppført i kunngjøringen. Summer derfor ikke beløp på tvers av innkjøpere uten å fjerne like `kunngjoring`-numre først.
 

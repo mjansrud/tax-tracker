@@ -1,0 +1,94 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "statens-vegvesen-ferjer",
+ "navn": "Statens vegvesen: riksvegferjer",
+ "orgnr": null,
+ "budsjett": {
+  "departement": "Samferdselsdepartementet",
+  "kapittel": 1320,
+  "node": "post-1320-72"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp. Delt ut fra Statens vegvesen etter kontraktstittel (mønster: ferry route|ferjesamband|riksveg?ferje(?!kai)).",
+ "sum_kjent_kontraktsverdi_nok": 2754309658.0,
+ "antall_kunngjoringer": 1,
+ "leverandorer": [
+  {
+   "orgnr": "983472583",
+   "navn": "FJORD1 AS",
+   "land": "NOR",
+   "sum_alene_nok": 2754309658.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 1.0
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "797752-2026",
+   "navn": "Operation of the national road ferry route Lavik-Oppedal 2026-2034",
+   "dato": "2023-10-30",
+   "leverandor": "983472583",
+   "belop_nok": 2754309658.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "comp-dial",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "0 av 1 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.0,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "konsentrasjon",
+   "tekst": "FJORD1 AS har 100% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "983472583": {
+   "navn": "FJORD1 AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2001-05-09",
+   "kommune": "KINN",
+   "naering": "Innenriks kystruter med passasjerer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Statens vegvesen\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

@@ -1,0 +1,347 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "nav-horsel",
+ "navn": "Nav: høreapparater",
+ "orgnr": null,
+ "budsjett": {
+  "departement": "Arbeids- og inkluderingsdepartementet",
+  "kapittel": 2661,
+  "node": "post-2661-78"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp. Delt ut fra Arbeids- og velferdsetaten etter kontraktstittel (mønster: hearing aid|høreapparat).",
+ "sum_kjent_kontraktsverdi_nok": 881800000.0,
+ "antall_kunngjoringer": 1,
+ "leverandorer": [
+  {
+   "orgnr": "932106663",
+   "navn": "OSENTI AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 881800000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "917995222",
+   "navn": "PRESBYACUSIS AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 881800000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": null,
+   "navn": "AB Transistor Sweden",
+   "land": "SWE",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 881800000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "938307040",
+   "navn": "BELLMAN & SYMFON NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 881800000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "976847350",
+   "navn": "SONOVA NORWAY AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 881800000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "919415223",
+   "navn": "SENSIO AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 881800000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": null,
+   "navn": "Sensio AS",
+   "land": null,
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 3,
+   "antall_delte": 3,
+   "sum_delt_nok": 2645400000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": null,
+   "navn": "Sonova Norway AS",
+   "land": null,
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 2,
+   "antall_delte": 2,
+   "sum_delt_nok": 1763600000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": null
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "51253-2025",
+   "navn": "23/26873 Hearing aids",
+   "dato": "2025-01-24",
+   "leverandor": "932106663",
+   "belop_nok": null,
+   "delt_verdi_nok": 881800000.0,
+   "antall_vinnere": 11,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "51253-2025",
+   "navn": "23/26873 Hearing aids",
+   "dato": "2025-01-24",
+   "leverandor": "917995222",
+   "belop_nok": null,
+   "delt_verdi_nok": 881800000.0,
+   "antall_vinnere": 11,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "51253-2025",
+   "navn": "23/26873 Hearing aids",
+   "dato": "2025-01-24",
+   "leverandor": "AB TRANSISTOR SWEDEN",
+   "belop_nok": null,
+   "delt_verdi_nok": 881800000.0,
+   "antall_vinnere": 11,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "51253-2025",
+   "navn": "23/26873 Hearing aids",
+   "dato": "2025-01-24",
+   "leverandor": "938307040",
+   "belop_nok": null,
+   "delt_verdi_nok": 881800000.0,
+   "antall_vinnere": 11,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "51253-2025",
+   "navn": "23/26873 Hearing aids",
+   "dato": "2025-01-24",
+   "leverandor": "976847350",
+   "belop_nok": null,
+   "delt_verdi_nok": 881800000.0,
+   "antall_vinnere": 11,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "51253-2025",
+   "navn": "23/26873 Hearing aids",
+   "dato": "2025-01-24",
+   "leverandor": "919415223",
+   "belop_nok": null,
+   "delt_verdi_nok": 881800000.0,
+   "antall_vinnere": 11,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "51253-2025",
+   "navn": "23/26873 Hearing aids",
+   "dato": "2025-01-24",
+   "leverandor": "SENSIO AS",
+   "belop_nok": null,
+   "delt_verdi_nok": 881800000.0,
+   "antall_vinnere": 11,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "51253-2025",
+   "navn": "23/26873 Hearing aids",
+   "dato": "2025-01-24",
+   "leverandor": "SONOVA NORWAY AS",
+   "belop_nok": null,
+   "delt_verdi_nok": 881800000.0,
+   "antall_vinnere": 11,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "51253-2025",
+   "navn": "23/26873 Hearing aids",
+   "dato": "2025-01-24",
+   "leverandor": "SENSIO AS",
+   "belop_nok": null,
+   "delt_verdi_nok": 881800000.0,
+   "antall_vinnere": 11,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "51253-2025",
+   "navn": "23/26873 Hearing aids",
+   "dato": "2025-01-24",
+   "leverandor": "SONOVA NORWAY AS",
+   "belop_nok": null,
+   "delt_verdi_nok": 881800000.0,
+   "antall_vinnere": 11,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "51253-2025",
+   "navn": "23/26873 Hearing aids",
+   "dato": "2025-01-24",
+   "leverandor": "SENSIO AS",
+   "belop_nok": null,
+   "delt_verdi_nok": 881800000.0,
+   "antall_vinnere": 11,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "0 av 11 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.0,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "932106663": {
+   "navn": "OSENTI AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2023-07-22",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med informasjons- og kommunikasjonsteknologiutstyr",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "917995222": {
+   "navn": "PRESBYACUSIS AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2016-09-30",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med apotekvarer og medisinske varer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "938307040": {
+   "navn": "BELLMAN & SYMFON NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1985-06-11",
+   "kommune": "ASKER",
+   "naering": "Engroshandel med apotekvarer og medisinske varer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "976847350": {
+   "navn": "SONOVA NORWAY AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1996-10-10",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med apotekvarer og medisinske varer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "919415223": {
+   "navn": "SENSIO AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2017-06-02",
+   "kommune": "OSLO",
+   "naering": "Dataprogrammeringstjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Arbeids- og velferdsetaten\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101 | buyer-name ~ (\"NAV\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

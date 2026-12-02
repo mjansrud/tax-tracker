@@ -10,7 +10,19 @@
    "budsjett": {
     "departement": "Samferdselsdepartementet",
     "kapittel": 1320
-   }
+   },
+   "deler": [
+    {
+     "id": "statens-vegvesen-ferjer",
+     "navn": "Statens vegvesen: riksvegferjer",
+     "tittel": "ferry route|ferjesamband|riksveg?ferje(?!kai)",
+     "budsjett": {
+      "departement": "Samferdselsdepartementet",
+      "kapittel": 1320,
+      "node": "post-1320-72"
+     }
+    }
+   ]
   },
   {
    "id": "nye-veier",
@@ -91,7 +103,52 @@
    "budsjett": {
     "departement": "Arbeids- og inkluderingsdepartementet",
     "kapittel": 605
-   }
+   },
+   "deler": [
+    {
+     "id": "nav-ortopedi",
+     "navn": "Nav: ortopediske hjelpemidler",
+     "tittel": "orthop|ortoped|prosthe|protese",
+     "budsjett": {
+      "departement": "Arbeids- og inkluderingsdepartementet",
+      "kapittel": 2661,
+      "node": "post-2661-77"
+     }
+    },
+    {
+     "id": "nav-horsel",
+     "navn": "Nav: høreapparater",
+     "tittel": "hearing aid|høreapparat",
+     "budsjett": {
+      "departement": "Arbeids- og inkluderingsdepartementet",
+      "kapittel": 2661,
+      "node": "post-2661-78"
+     }
+    },
+    {
+     "id": "nav-hjelpemidler",
+     "navn": "Nav: hjelpemidler",
+     "tittel": "\\baids?\\b|hjelpemid|wheelchair|rullestol|ramps?\\b|lifter|lifting|chairs?\\b|seat|cushion|walking|stroller|loupe|reading tv|toilet|alarm|alert devices|epilepsy|furniture|standing frame|optician|footmuff|bikes?\\b",
+     "budsjett": {
+      "departement": "Arbeids- og inkluderingsdepartementet",
+      "kapittel": 2661,
+      "node": "post-2661-75"
+     }
+    },
+    {
+     "id": "nav-tiltak",
+     "navn": "Nav: arbeidsmarkedstiltak",
+     "tittel": "\\bAMO\\b|follow-?up|clarification|labour market|arbeidsmarked|\\bjob|course|training|kurs|opplæring|norwegian|vocational|career|guidance|rehabilitation|\\bIPS\\b|driving licen|qualification|education|practice|avklaring|oppfølging",
+     "budsjett": {
+      "departement": "Arbeids- og inkluderingsdepartementet",
+      "kapittel": 634,
+      "node": "post-634-76"
+     }
+    }
+   ],
+   "kjopernavn_unntak": [
+    "portugal"
+   ]
   },
   {
    "id": "politiet",

@@ -32,6 +32,7 @@ jobs:
           python3 -I innhenter/tests/test_innhent.py
           python3 -I innhenter/tests/test_kjopere.py
           python3 -I innhenter/tests/test_leverandorer.py
+          python3 -I innhenter/tests/test_lederlonn_regnskap.py
       - name: Hent kontrakter, leverandører og roller
         env:
           PROSJEKT: ${{ github.event.inputs.prosjekt }}

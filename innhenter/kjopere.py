@@ -57,6 +57,12 @@ def kjoper_matcher(n, krav):
     return any(re.search(r"(?<![\wæøå])" + re.escape(k.lower()) + r"(?![\wæøå])", navn) for k in krav)
 
 
+def kjoper_unntatt(n, unntak):
+    """Kjøpernavn som treffer søket, men er en annen virksomhet (f.eks. «NAV Portugal», flysikring i Portugal)."""
+    navn = json.dumps(n.get("buyer-name") or {}, ensure_ascii=False)
+    return bool(unntak) and any(re.search(u, navn, re.I) for u in unntak)
+
+
 def antall_kjopere(n):
     """Antall innkjøpere på kunngjøringen (felles anskaffelser lister alle deltakerne)."""
     b = n.get("buyer-name") or {}
@@ -81,6 +87,29 @@ def brreg_batch(numre):
                 "under_avvikling": e.get("underAvvikling"), "kilde": "brreg"}
 
 
+def lag_signaler(kontrakter, lev):
+    med_tilbud = [k for k in kontrakter if k["antall_tilbud"] is not None]
+    signaler = []
+    ett = [k for k in med_tilbud if k["antall_tilbud"] == 1]
+    if med_tilbud:
+        signaler.append({"type": "lav_konkurranse",
+                         "tekst": f"{len(ett)} av {len(med_tilbud)} tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+                         "andel": round(len(ett) / len(med_tilbud), 3), "kilder": ["ted-sok"]})
+    uten = [k for k in kontrakter if k["prosedyre"] in I.DIREKTE or k["type"] == "veat"]
+    if uten:
+        verdi = sum(k["belop_nok"] or 0 for k in uten)
+        signaler.append({"type": "direkte_anskaffelse",
+                         "tekst": f"{len(uten)} tildelinger uten forutgående konkurranse, til sammen {f'{verdi / 1e6:,.0f}'.replace(',', ' ')} mill. kr der verdien er oppgitt.",
+                         "kilder": ["ted-sok"]})
+    if lev and lev[0]["andel_av_sum_alene"] and lev[0]["andel_av_sum_alene"] > 0.25:
+        signaler.append({"type": "konsentrasjon",
+                         "tekst": f"{lev[0]['navn']} har {lev[0]['andel_av_sum_alene']:.0%} av kontraktsverdien som ikke er delt mellom flere leverandører.",
+                         "kilder": ["ted-sok"]})
+    for s in signaler:
+        s.update({"opprinnelse": "auto", "sikkerhet": "verifisert"})
+    return signaler
+
+
 def kjor(reg, felles_som_delt=False):
     I.logg(f"\n== {reg['navn']} ({reg['id']})")
     treff = {}
@@ -89,7 +118,7 @@ def kjor(reg, felles_som_delt=False):
         t, q = sok(s, reg.get("fra_dato", FRA))
         sporringer.append(q)
         for n in t:
-            if kjoper_matcher(n, reg.get("kjopernavn_krav", reg.get("ted_sok", [reg["navn"]]))):
+            if kjoper_matcher(n, reg.get("kjopernavn_krav", reg.get("ted_sok", [reg["navn"]]))) and not kjoper_unntatt(n, reg.get("kjopernavn_unntak")):
                 treff.setdefault(n["publication-number"], n)
     I.logg(f"  {len(treff)} kunngjøringer")
 
@@ -147,25 +176,7 @@ def kjor(reg, felles_som_delt=False):
     sum_alene = sum(x["sum_alene_nok"] for x in lev)
     for x in lev:
         x["andel_av_sum_alene"] = round(x["sum_alene_nok"] / sum_alene, 4) if sum_alene else None
-    med_tilbud = [k for k in kontrakter if k["antall_tilbud"] is not None]
-    signaler = []
-    ett = [k for k in med_tilbud if k["antall_tilbud"] == 1]
-    if med_tilbud:
-        signaler.append({"type": "lav_konkurranse",
-                         "tekst": f"{len(ett)} av {len(med_tilbud)} tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-                         "andel": round(len(ett) / len(med_tilbud), 3), "kilder": ["ted-sok"]})
-    uten = [k for k in kontrakter if k["prosedyre"] in I.DIREKTE or k["type"] == "veat"]
-    if uten:
-        verdi = sum(k["belop_nok"] or 0 for k in uten)
-        signaler.append({"type": "direkte_anskaffelse",
-                         "tekst": f"{len(uten)} tildelinger uten forutgående konkurranse, til sammen {f'{verdi / 1e6:,.0f}'.replace(',', ' ')} mill. kr der verdien er oppgitt.",
-                         "kilder": ["ted-sok"]})
-    if lev and lev[0]["andel_av_sum_alene"] and lev[0]["andel_av_sum_alene"] > 0.25:
-        signaler.append({"type": "konsentrasjon",
-                         "tekst": f"{lev[0]['navn']} har {lev[0]['andel_av_sum_alene']:.0%} av kontraktsverdien som ikke er delt mellom flere leverandører.",
-                         "kilder": ["ted-sok"]})
-    for s in signaler:
-        s.update({"opprinnelse": "auto", "sikkerhet": "verifisert"})
+    signaler = lag_signaler(kontrakter, lev)
 
     doc = {
         "skjema": "skatteflyt/kjoper v0.1",
@@ -181,6 +192,48 @@ def kjor(reg, felles_som_delt=False):
     }
     I.logg(f"  {len(kontrakter)} tildelingsrader, {len(lev)} leverandører, sum {doc['sum_kjent_kontraktsverdi_nok'] / 1e9:.1f} mrd.")
     return doc
+
+
+def del_opp(doc, deler):
+    """Deler en innkjøpers kontrakter etter tittel (regex), slik at de kan kobles til posten som betaler dem.
+    Nav kjøper for eksempel hjelpemidler (folketrygden, kap. 2661) og arbeidsmarkedstiltak (kap. 634) i tillegg til egen drift (kap. 605).
+    Første del med treff vinner. Kontrakter uten treff blir igjen hos innkjøperen."""
+    grupper = {d["id"]: [] for d in deler}
+    rest = []
+    for k in doc["kontrakter"]:
+        d = next((d for d in deler if re.search(d["tittel"], k["navn"] or "", re.I)), None)
+        (grupper[d["id"]] if d else rest).append(k)
+
+    def ny(id_, navn, budsjett, kontrakter, merknad=None):
+        lev = {}
+        for k in kontrakter:
+            g = next((x for x in doc["leverandorer"] if (x.get("orgnr") or (x.get("navn") or "").upper()) == k["leverandor"]), {})
+            L = lev.setdefault(k["leverandor"], {"orgnr": g.get("orgnr"), "navn": g.get("navn"), "land": g.get("land"),
+                                                  "sum_alene_nok": 0, "antall_kontrakter": 0, "antall_delte": 0, "sum_delt_nok": 0,
+                                                  "ett_tilbud": 0, "uten_konkurranse": 0, **({"organisasjonsform": g["organisasjonsform"]} if g.get("organisasjonsform") else {})})
+            L["antall_kontrakter"] += 1
+            if k["delt_verdi_nok"] is not None:
+                L["antall_delte"] += 1
+                L["sum_delt_nok"] += k["delt_verdi_nok"] or 0
+            else:
+                L["sum_alene_nok"] += k["belop_nok"] or 0
+            L["ett_tilbud"] += k["antall_tilbud"] == 1
+            L["uten_konkurranse"] += k["prosedyre"] in I.DIREKTE or k["type"] == "veat"
+        ls = sorted(lev.values(), key=lambda x: -x["sum_alene_nok"])
+        sa = sum(x["sum_alene_nok"] for x in ls)
+        for x in ls:
+            x["andel_av_sum_alene"] = round(x["sum_alene_nok"] / sa, 4) if sa else None
+        sig = lag_signaler(kontrakter, ls)
+        orgnr = {x["orgnr"] for x in ls if x["orgnr"]}
+        return {**doc, "id": id_, "navn": navn, "budsjett": budsjett,
+                "merknad": doc["merknad"] + (" " + merknad if merknad else ""),
+                "sum_kjent_kontraktsverdi_nok": sa + sum({k["kunngjoring"]: k["delt_verdi_nok"] or 0 for k in kontrakter if k["delt_verdi_nok"]}.values()),
+                "antall_kunngjoringer": len({k["kunngjoring"] for k in kontrakter}),
+                "leverandorer": ls, "kontrakter": kontrakter, "signaler": sig,
+                "aktorer": {o: e for o, e in doc["aktorer"].items() if o in orgnr}}
+
+    ut = [ny(d["id"], d["navn"], d["budsjett"], grupper[d["id"]], f"Delt ut fra {doc['navn']} etter kontraktstittel (mønster: {d['tittel']}).") for d in deler]
+    return ny(doc["id"], doc["navn"], doc["budsjett"], rest, "Kontrakter som gjelder " + ", ".join(d["navn"] for d in deler) + " er skilt ut som egne innkjøpere.") , ut
 
 
 def oppsummer(doc):
@@ -205,11 +258,16 @@ def main():
         if a.kjoper and reg["id"] != a.kjoper:
             continue
         doc = kjor(reg, felles)
-        with open(os.path.join(mappe, f"{reg['id']}.json"), "w", encoding="utf-8") as f:
-            json.dump(doc, f, ensure_ascii=False, indent=1)
+        docs = [doc]
+        if reg.get("deler"):
+            doc, ut = del_opp(doc, reg["deler"])
+            docs = [doc, *ut]
+        for d in docs:
+            with open(os.path.join(mappe, f"{d['id']}.json"), "w", encoding="utf-8") as f:
+                json.dump(d, f, ensure_ascii=False, indent=1)
     idx = []
-    for reg in register:
-        p = os.path.join(mappe, f"{reg['id']}.json")
+    for id_ in [x for reg in register for x in [reg["id"], *(d["id"] for d in reg.get("deler", []))]]:
+        p = os.path.join(mappe, f"{id_}.json")
         if os.path.exists(p):
             with open(p, encoding="utf-8") as f:
                 idx.append(oppsummer(json.load(f)))

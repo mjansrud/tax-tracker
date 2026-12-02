@@ -28,7 +28,7 @@ export interface Profil { slug?: string; orgnr: string; navn: string; form: stri
   r: { aar: number; type: string; valuta: string; inntekter: number | null; kostnader: number | null; lonn: number | null; driftsresultat: number | null; aarsresultat: number | null;
     egenkapital: number | null; eiendeler: number | null; smaa: boolean; ikkeRevidert: boolean; journalnr: string }[] | null;
   dfo: { navn: string; node: string | null; aar: Record<string, { drift: number; lonn: number; konsulenter: number }> } | null;
-  ledere: { rolle: string; navn: string; aar: number; helaar: boolean; total: number; fast: number | null; topp: boolean; url: string }[];
+  ledere: { rolle: string; navn: string; aar: number; helaar: boolean; total: number; fast: number | null; topp: boolean; url: string; kildeTekst?: string; merknad?: string }[];
   ind: Record<string, Ind>; merk: string[]; avvik: string[] }
 
 const base = (p: string) => new URL(`data/mottakere/${p}`, document.baseURI);
@@ -86,7 +86,7 @@ export function profilHtml(p: Profil, meta: Meta, kildeUrl: (k: string) => strin
   if (p.ind.lonnPerAnsatt && s0) nk.push(nokkeltall('Lønnskostnad per ansatt', fmtKr(p.ind.lonnPerAnsatt.v), skala(p.ind.lonnPerAnsatt, fmtKr, meta),
     `${esc(meta.metode.lonnPerAnsatt)} ${kr(s0.lonn!)} / ${p.ansatte} = ${kr(p.ind.lonnPerAnsatt.v)}.`));
   if (top) nk.push(nokkeltall(`Toppleder ${top.aar}`, fmtKr(top.total), p.ind.lederMotSnitt ? `<div class="sure">${ganger(p.ind.lederMotSnitt.v)} lønnskostnaden per ansatt</div>` : '',
-    `${esc(top.rolle)} ${esc(top.navn)}: samlet godtgjørelse ${kr(top.total)}${top.helaar ? '' : ' (deler av året)'}. Kilde: <a href="${esc(top.url)}" rel="noopener">årsrapport eller lederlønnsrapport</a>.${p.ind.lederMotSnitt ? ` ${esc(meta.metode.lederMotSnitt)} ${kr(top.total)} / ${kr(p.ind.lonnPerAnsatt!.v)} = ${ganger(p.ind.lederMotSnitt.v)}.` : ''}`));
+    `${esc(top.rolle)} ${esc(top.navn)}: samlet godtgjørelse ${kr(top.total)}${top.helaar ? '' : ' (deler av året)'}. Kilde: <a href="${esc(top.url)}" rel="noopener">${esc(top.kildeTekst ?? 'årsrapport eller lederlønnsrapport')}</a>.${top.merknad ? ` ${esc(top.merknad)}` : ''}${p.ind.lederMotSnitt ? ` ${esc(meta.metode.lederMotSnitt)} ${kr(top.total)} / ${kr(p.ind.lonnPerAnsatt!.v)} = ${ganger(p.ind.lederMotSnitt.v)}.` : ''}`));
 
   const grupper = new Map<string, Strom[]>();
   for (const s of p.s) (grupper.get(s.type) ?? grupper.set(s.type, []).get(s.type)!).push(s);
