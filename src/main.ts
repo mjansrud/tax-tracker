@@ -7,6 +7,7 @@ import * as bistand from './bistand.ts';
 import { setupInnsikt } from './innsikt.ts';
 import * as mott from './mottakere.ts';
 import { setupUrl, rute, nav, slugify } from './url.ts';
+import { lagSti } from './sti.ts';
 import { setupSider, settNodeTittel, naarSideVises } from './sider.ts';
 import { setupShare, perCapTxt, projectGrowth, population, KPI_KILDE, KPI_AAR } from './stories.ts';
 import { setupAvvik } from './avvik.ts';
@@ -100,6 +101,7 @@ function index(g: Graph) {
     (inF.get(f.til) ?? inF.set(f.til, []).get(f.til)!).push(f);
   }
   for (const a of [outF, inF]) for (const l of a.values()) l.sort((x, y) => y.belop - x.belop);
+  sti = lagSti(byId, outF, inF, g.relasjoner);
   for (const s of g.signaler) for (const n of s.noder) (sigBy.get(n) ?? sigBy.set(n, []).get(n)!).push(s);
 }
 const baseValue = (n: RNode) => n.belop ?? Math.max(sum(inF.get(n.id)), sum(outF.get(n.id)));
@@ -776,18 +778,8 @@ function setupAar() {
 }
 
 // ---------- Lesbare adresser ----------
-const slugMemo = new Map<string, string>();
-const nslug = (n: RNode) => slugMemo.get(n.id) ?? (slugMemo.set(n.id, slugify(label(n))), slugMemo.get(n.id)!);
-/** Barna til en node i treet, i begge retninger (inntekter til venstre, utgifter til høyre) og prosjekter. */
-const barn = (id: string) => [...(outF.get(id) ?? []).map((f) => f.til), ...(inF.get(id) ?? []).map((f) => f.fra), ...G.relasjoner.filter((r) => r.fra === id).map((r) => r.til)]
-  .map((x) => byId.get(x)!).filter((x) => x && !x.synth && x.id !== 'statskassen');
-/** Adressedelen for en node blant søsknene: navnet, og postnummer eller kapittel der to søsken heter det samme. */
-function segFor(n: RNode, parent?: string) {
-  const s = nslug(n);
-  if (!parent) return s;
-  const like = barn(parent).filter((x) => nslug(x) === s);
-  return like.length > 1 ? `${s}-${n.type === 'post' ? 'post-' + n.post : n.kap ? 'kap-' + n.kap : n.id}` : s;
-}
+let sti: ReturnType<typeof lagSti<RNode>>;
+const nslug = (n: RNode) => sti.nslug(n);
 const orgSlugs = new Map<string, string>(), slugOrg = new Map<string, string>();
 // Mottakerregisteret (1,8 MB) hentes først når strømmen er tegnet, så det ikke konkurrerer med budsjettdataene på mobilnett
 const hentSlugs = () => mott.lastIndeks().then((I) => { for (const r of mott.rader(I)) { if (r.slug) { orgSlugs.set(r.orgnr, r.slug); slugOrg.set(r.slug, r.orgnr); } } }).catch(() => {});
@@ -796,26 +788,8 @@ async function orgFraSlug(s: string) {
   return slugOrg.get(s) ?? [...orgs.values()].find((o) => slugify(o.navn) === s)?.orgnr ?? null;
 }
 const resolver = {
-  nodeSti(id: string) {
-    if (!byId.has(id) || id.includes('--')) return null;
-    // Kjeden oppover til statskassen: inntekter flyter inn i statskassen, utgifter ut av den
-    const kjede: RNode[] = []; let cur: string | undefined = id; const sett = new Set<string>();
-    while (cur && cur !== 'statskassen' && !sett.has(cur)) {
-      sett.add(cur); const n: RNode = byId.get(cur)!; kjede.unshift(n);
-      cur = n.side === 'inn' ? outF.get(cur)?.[0]?.til : inF.get(cur)?.[0]?.fra ?? G.relasjoner.find((r) => r.til === cur)?.fra;
-    }
-    if (cur !== 'statskassen') return null;
-    return kjede.map((n, i) => segFor(n, i ? kjede[i - 1].id : 'statskassen'));
-  },
-  nodeFra(seg: string[]) {
-    let cur = 'statskassen';
-    for (const s of seg) {
-      const nx = barn(cur).find((n) => segFor(n, cur) === s || nslug(n) === s);
-      if (!nx) { const last = seg[seg.length - 1]; return [...byId.values()].find((n) => !n.synth && nslug(n) === last)?.id ?? null; }
-      cur = nx.id;
-    }
-    return cur;
-  },
+  nodeSti: (id: string) => sti.nodeSti(id),
+  nodeFra: (seg: string[]) => sti.nodeFra(seg),
   prosjektSlug: (id: string) => (byId.has(id) ? nslug(byId.get(id)!) : null),
   prosjektFra: (s: string) => [...byId.values()].find((n) => n.type === 'prosjekt' && nslug(n) === s)?.id ?? null,
   orgSlug: (nr: string) => orgSlugs.get(nr) ?? (orgs.get(nr) ? `${slugify(orgs.get(nr)!.navn)}-${nr}` : null),
