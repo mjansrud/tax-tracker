@@ -365,3 +365,17 @@ Hele «Alle avvik» ble lest på en iPhone-skjerm (390 px), rad for rad, med sp�
 | På flere lister | Øverste rad het «Bare 6 av 38 forsvarsinvesteringer …», som er et revisjonssignal og ikke en virksomhet | Navnet hentes fra en liste der raden er virksomheten (Forsvarsmateriell) |
 | Over budsjett | «Sykepenger for arbeidstakere mv. (Sykepenger)» | Kapitlet gjentas ikke når postnavnet allerede begynner med det |
 | Lederlønn | «lønnskostnaden per ansatt 11,1 ganger» | «lederens lønn mot det en ansatt koster: 11,1 ganger» |
+
+## Sykehusene mot andre i samme helseregion
+
+Kostnad per DRG-poeng henger mye sammen med bosettingen. Alle de tre foretakene i Helse Nord som var flagget som dyre, er dyre mot landet, men bare Finnmarkssykehuset er dyrt mot de andre i Helse Nord. Raden viser nå begge tallene, og når forskjellen mot egen region er under grensen på 15 %, står det «men ikke mot de andre i Helse Nord». Sunnaas er ikke med i midten, slik som i resten av sammenligningen.
+
+Kontroll mot CSV-en (kostnad per DRG-poeng 2025):
+
+| Foretak | Kostnad | Andre i regionen (midten) | Forskjell |
+|---|---|---|---|
+| Finnmarkssykehuset | 95 685 | UNN, Helgeland, Nordland: 74 015 | +29 % |
+| Universitetssykehuset i Nord-Norge | 74 113 | Finnmark, Helgeland, Nordland: 74 015 | 0 % |
+| Helgelandssykehuset | 74 015 | Finnmark, UNN, Nordland: 74 113 | 0 % |
+| Helse Nord-Trøndelag | 72 606 | Møre og Romsdal, St. Olav: 67 497 | +8 % |
+| Sykehuset i Vestfold | 52 132 | seks andre i Sør-Øst: 58 568 | −11 % |
