@@ -432,3 +432,10 @@ svg g.ico{color:var(--mut);fill:none;stroke:currentColor;stroke-width:2;stroke-l
 #innsikt .ins .sscale{-webkit-line-clamp:2}
 #innsikt .inslist{gap:10px}#innsikt .ins{padding:14px 16px 10px}
 .sec3t{margin-top:24px}
+.avk{margin:0 0 8px;max-width:75ch;font-size:15px}
+.avkont{margin:4px 0 10px;padding:10px 14px;border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:10px;background:var(--card);font-size:14px}
+.avkont[hidden]{display:none}
+.avkont p{margin:4px 0 0}
+.avkh{margin:0;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--accink)}
+.avkt{white-space:nowrap;font-weight:600}.avkn{margin:6px 0 0;color:var(--mut);font-size:13px}.avkn a{color:var(--mut)}
+.avsok{display:block;margin:10px 0 8px}.avsok input{width:min(420px,100%);min-height:44px;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:16px}

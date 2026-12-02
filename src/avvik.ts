@@ -26,6 +26,7 @@ interface Rad {
 }
 interface Type {
   id: string; chip: string; tittel: string;
+  /** Hva avviket betyr, i klart språk for den som ikke kjenner fagordene */ klart: string;
   /** Regelen i én setning */ regel: string;
   /** Hva listen er rangert etter */ rang: string;
   rader: Rad[];
@@ -112,6 +113,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
     const per = `${aar[0]}–${aar.at(-1)}`;
     typer.push({
       id: 'budsjett', chip: 'Over budsjett', tittel: 'Ordninger som kostet mer enn Stortinget vedtok',
+      klart: 'Trygd og stønader betales etter regler, ikke etter et fast beløp. Stortinget vedtar derfor et anslag. Når regningen blir høyere enn anslaget år etter år, er anslagene for lave, og pengene må finnes i revidert budsjett.',
       regel: `Regelstyrte ordninger (overslagsbevilgninger) der regnskapet var høyere enn det Stortinget vedtok i desember, minst ${n - 1} av ${n} år ${per}. Slike ordninger kan lovlig koste mer enn vedtatt, og Stortinget justerer dem i løpet av året, men et avvik i samme retning år etter år tyder på at anslagene er for lave.`,
       rang: `Sum over vedtatt budsjett ${per}`,
       rader: rows.map((r) => {
@@ -140,6 +142,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
       return md && m ? `${/^før/.test(s) ? 'før ' : ''}${MND[Number(m[2]) - 1]} ${m[1]}` : y; };
     typer.push({
       id: 'prosjekter', chip: 'Kostnadsøkning', tittel: 'Store prosjekter som har fått økt kostnadsramme',
+      klart: 'Stortinget setter en øvre grense for hva et stort prosjekt kan koste. Her har grensen blitt hevet mer enn prisstigningen, altså har prosjektet blitt dyrere enn planlagt.',
       regel: 'Statlige prosjekter der vi har kostnadsrammen fra minst to tidspunkter, og den siste er høyere enn den første, også etter at prisstigningen er trukket fra.',
       rang: 'Økning i kostnadsrammen, justert for prisstigning',
       rader: gr.map((g) => {
@@ -169,6 +172,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
     const rows = csv(ettC).filter((r) => tall(r.delkontrakter) >= MIN && tall(r.andel_ett_tilbud_pst) >= TERSKEL);
     typer.push({
       id: 'konkurranse', chip: 'Ett tilbud', tittel: 'Innkjøpere der mange kontrakter fikk bare ett tilbud',
+      klart: 'Når bare én leverandør gir tilbud, har det offentlige ingen annen pris å sammenligne med. Det kan ha gode grunner, men en høy andel er verdt et spørsmål om hvordan konkurransen er lagt opp.',
       regel: `Offentlige innkjøpere med minst ${MIN} kontrakter over EØS-terskelen i ${per}, der minst ${TERSKEL} % fikk bare ett tilbud. Snittet for alle er ${nf(snitt)} %.`,
       rang: 'Andel kontrakter med bare ett tilbud',
       rader: rows.map((r) => ({
@@ -189,6 +193,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
     const [a0, a1] = [aar[0], aar.at(-1)!];
     typer.push({
       id: 'konsulenter', chip: 'Konsulenter', tittel: 'Statlige virksomheter der konsulentkjøpene har vokst mest',
+      klart: 'Statlige virksomheter som har kjøpt mye mer konsulenthjelp enn før, også etter at prisstigningen er trukket fra. Det kan være riktig i en oppbygging, men det er verdt å spørre om de bygger egen kompetanse.',
       regel: `Konsulentkjøpene økte minst ${VEKST} % i faste kroner fra ${a0} til ${a1}, og var minst ${fmtKr(MIN)} kr i ${a1}.`,
       rang: `Økning i faste kroner fra ${a0} til ${a1}`,
       rader: rows.map((r) => {
@@ -229,6 +234,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
     }
     typer.push({
       id: 'revisjon', chip: 'Revisjon', tittel: 'Funn fra Riksrevisjonen',
+      klart: 'Riksrevisjonen kontrollerer statens regnskaper og pengebruk på vegne av Stortinget. Her er regnskapene de ikke kunne godkjenne uten forbehold, og de alvorligste funnene fra undersøkelsene deres.',
       regel: `Statlige årsregnskap for ${siste} som fikk forbehold, eller der Riksrevisjonen ikke kunne uttale seg, og Riksrevisjonens alvorligste funn i undersøkelser av forvaltningen.`,
       rang: 'Hvor alvorlig Riksrevisjonen vurderer det: ingen uttalelse først, så alvorlige funn, så forbehold',
       rader: rader.sort((a, b) => b.sort - a.sort),
@@ -259,6 +265,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
     const m = R.filter((r) => r.avvik && r.avvik.split(',').some((a) => reglerM.includes(a)));
     typer.push({
       id: 'mottakere', chip: 'Mottakere', tittel: 'Mottakere som skiller seg ut fra like aktører',
+      klart: 'Selskaper og organisasjoner som lever mye av offentlige penger, og som skiller seg tydelig ut fra andre i samme bransje, for eksempel med svært høy fortjeneste, høye lønninger eller underskudd år etter år.',
       regel: 'Selskaper, stiftelser og foretak som får offentlige penger, og som avviker tydelig fra andre mottakere i samme næring etter en av fem faste regler.',
       rang: 'Hvor mye offentlige penger mottakeren får (tilskudd, bevilgninger og kontrakter)',
       under: reglerM.map((id) => ({ id: UNDER_ID[id], chip: UNDER_CHIP[id], regel: `${regel(id)!.tittel}: ${regel(id)!.regel}` })),
@@ -284,6 +291,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
         .filter(({ ld }) => !ld || ld.helaar);
       typer.push({
         id: 'lederlonn', chip: 'Lederlønn', tittel: 'Toppledere som tjener langt mer enn sine egne ansatte',
+      klart: 'Toppledere i offentlig eide selskaper som får mange ganger så mye som det en ansatt i snitt koster virksomheten.',
         regel: lr.regel, rang: 'Topplederens godtgjørelse delt på lønnskostnaden per ansatt',
         rader: l.map(({ r, ld }) => ({
           navn: r.navn, lenke: `#o-${r.orgnr}`,
@@ -354,7 +362,7 @@ function metodeHtml(t: Type) {
   const ul = (xs?: string[]) => (xs?.length ? `<ul>${xs.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : '');
   const ks = t.kilder.slice(0, 6);
   return `<details class="calc avmet" id="metode-${t.id}"><summary>${esc(t.tittel)}</summary>
-    <p><b>Regel:</b> ${esc(t.regel)}</p><p><b>Rangert etter:</b> ${esc(t.rang)}.</p>
+    <p>${esc(t.klart)}</p><p><b>Regel:</b> ${esc(t.regel)}</p><p><b>Rangert etter:</b> ${esc(t.rang)}.</p>
     ${t.metode ? `<p><b>Slik er det beregnet:</b> ${esc(t.metode)}</p>` : ''}
     ${t.forbehold?.length ? `<p><b>Forbehold</b></p>${ul(t.forbehold)}` : ''}
     ${t.forklaringer?.length ? `<p><b>Kan ha en god grunn</b></p>${ul(t.forklaringer)}` : ''}
@@ -380,32 +388,45 @@ export async function setupAvvik(c: AvvikCtx) {
   }).join('');
 
   document.getElementById('avmetode')!.innerHTML = typer.map(metodeHtml).join('');
+  setupKontekst(typer);
 
-  let alle = false, forrige = valgt(), forrigeType = forrige.split('/')[0];
+  let forrige = valgt(), forrigeType = forrige.split('/')[0];
   const tegn = () => {
     const [v, uv] = forrige.split('/'), t = typer.find((x) => x.id === v), u = t?.under?.find((x) => x.id === uv);
     chips.innerHTML = `<a href="#/effektivitet" role="button" aria-pressed="${!t}">Alle</a>` + typer.map((x) => `<a href="${typeLenke(x)}" role="button" aria-pressed="${x === t}">${esc(x.chip)} <span>${x.rader.length}</span></a>`).join('');
     if (!t) {
-      liste.innerHTML = typer.map((x) => `<div class="avgr"><h3>${esc(x.tittel)}</h3><p class="avr">${esc(x.regel)} Rangert etter ${esc(stor(x.rang).charAt(0).toLowerCase() + x.rang.slice(1))}.</p>
+      liste.innerHTML = typer.map((x) => `<div class="avgr"><h3>${esc(x.tittel)}</h3><p class="avk">${esc(x.klart)}</p>
         <ol class="avl">${x.rader.slice(0, PER_TYPE).map(radHtml).join('')}</ol>
         ${x.rader.length > PER_TYPE ? `<a class="avmer" href="${typeLenke(x)}">Se alle ${x.rader.length} ›</a>` : ''}</div>`).join('');
       return;
     }
     const rader = u ? t.rader.filter((r) => r.grupper?.includes(u.id)) : t.rader;
-    const vis = alle ? rader : rader.slice(0, FORSTE);
     const sub = t.under?.length ? `<div class="chips avsub" role="group" aria-label="Velg regel"><a href="${typeLenke(t)}" role="button" aria-pressed="${!u}">Alle ${t.rader.length}</a>${t.under.map((x) => `<a href="${typeLenke(t)}/${x.id}" role="button" aria-pressed="${x === u}">${esc(x.chip)} <span>${t.rader.filter((r) => r.grupper?.includes(x.id)).length}</span></a>`).join('')}</div>` : '';
-    liste.innerHTML = `<div class="avgr"><h3>${esc(t.tittel)}</h3>${sub}<p class="avr">${esc(u ? u.regel : t.regel)} Rangert etter ${esc(t.rang.charAt(0).toLowerCase() + t.rang.slice(1))}. <a href="#metode-${t.id}">Slik er det beregnet</a></p>
-      <ol class="avl">${vis.map(radHtml).join('')}</ol>
-      ${rader.length > vis.length ? `<button class="more" id="avalle">Vis alle ${rader.length}</button>` : ''}</div>`;
+    // Lange lister får søk på navn, og vises 50 om gangen så mobilen ikke får en vegg på flere hundre rader
+    const sok = rader.length > FORSTE ? `<label class="avsok"><span class="vh">Søk i listen</span><input id="avsok" type="search" placeholder="Søk etter navn i listen (${rader.length})" autocomplete="off"></label>` : '';
+    liste.innerHTML = `<div class="avgr"><h3>${esc(t.tittel)}</h3><p class="avk">${esc(t.klart)}</p>${sub}<p class="avr"><b>Regel:</b> ${esc(u ? u.regel : t.regel)} Rangert etter ${esc(t.rang.charAt(0).toLowerCase() + t.rang.slice(1))}. <a href="#metode-${t.id}">Slik er det beregnet</a></p>
+      ${sok}<div id="avrader"></div></div>`;
+    aktive = rader; antall = FORSTE; tegnRader('');
     document.title = `${u ? `${t.tittel}: ${u.chip.toLowerCase()}` : t.tittel} – Skatteflyt`;
   };
-  liste.addEventListener('click', (e) => { if ((e.target as Element).id === 'avalle') { alle = true; tegn(); } });
+  let aktive: Rad[] = [], antall = FORSTE;
+  const tegnRader = (q: string) => {
+    const n = q.trim().toLowerCase();
+    // Plassen i listen beholdes når du søker, så nr. 12 fortsatt heter nr. 12
+    const treff = aktive.map((r, i) => [r, i] as const).filter(([r]) => !n || r.navn.toLowerCase().includes(n));
+    const vis = n ? treff : treff.slice(0, antall);
+    document.getElementById('avrader')!.innerHTML = `<ol class="avl">${vis.map(([r, i]) => radHtml(r, i)).join('')}</ol>
+      ${n && !treff.length ? '<p class="sub">Ingen i listen har det navnet.</p>' : ''}
+      ${!n && treff.length > vis.length ? `<button class="more" id="avalle">Vis ${Math.min(50, treff.length - vis.length)} til (${vis.length} av ${treff.length})</button>` : ''}`;
+  };
+  liste.addEventListener('click', (e) => { if ((e.target as Element).id === 'avalle') { antall += 50; tegnRader(''); } });
+  liste.addEventListener('input', (e) => { const i = e.target as HTMLInputElement; if (i.id === 'avsok') tegnRader(i.value); });
   // Når du velger en type (fra et hovedfunn eller en annen side), rulles listen fram hvis den ikke synes
   const tilListen = () => { const a = document.getElementById('avvik')!; if (a.getBoundingClientRect().top > innerHeight * 0.6 || a.getBoundingClientRect().bottom < 80) a.scrollIntoView({ block: 'start' }); };
   addEventListener('hashchange', () => {
     if (rute().startsWith('metode-')) { apneMetode(); return; } // metodelenken beholder typen som er valgt
     const v = valgt(); if (v === forrige) return;
-    forrige = v; alle = false; tegn();
+    forrige = v; tegn();
     // Bytte av underfilter skal ikke flytte siden; bytte av type ruller listen fram
     if (v !== 'alle' && v.split('/')[0] !== forrigeType) requestAnimationFrame(tilListen);
     forrigeType = v.split('/')[0];
@@ -415,6 +436,39 @@ export async function setupAvvik(c: AvvikCtx) {
   // En delt lenke til et hovedfunn (#s-…): funnene tegnes etter at siden er vist, så rull og sett tittelen nå
   const delt = rute().startsWith('s-') ? document.getElementById(rute()) : null;
   if (delt) { document.title = `${delt.querySelector('.hft')?.textContent ?? ''} – Skatteflyt`; delt.scrollIntoView({ block: 'start' }); }
+}
+
+/** «Dette avviket gjelder her»: når noden, prosjektet eller mottakeren i pengestrømmen står på avvikslisten, vises det
+ * over strømmen, med lenke tilbake til listen. Gjelder både den som kommer fra listen og den som klikker seg ned i treet. */
+function setupKontekst(typer: Type[]) {
+  const per = new Map<string, { t: Type; r: Rad; plass: number }[]>();
+  for (const t of typer) t.rader.forEach((r, i) => {
+    const k = r.lenke.replace(/^#/, '');
+    if (k) (per.get(k) ?? per.set(k, []).get(k)!).push({ t, r, plass: i + 1 });
+  });
+  let fra = '';
+  document.getElementById('avliste')!.addEventListener('click', (e) => { if ((e.target as Element).closest('.avt')) fra = valgt().split('/')[0]; });
+  const vis = () => {
+    const wrap = document.querySelector('#flyt .stagewrap');
+    if (!wrap) return;
+    let el = document.getElementById('avkontekst');
+    if (!el) {
+      el = document.createElement('aside'); el.id = 'avkontekst'; el.className = 'avkont'; el.setAttribute('aria-label', 'Står på avvikslisten');
+      wrap.querySelector('.crumbrow')?.after(el) ?? wrap.prepend(el);
+    }
+    // Listen du kom fra først, ellers der raden står høyest
+    const hit = (per.get(rute()) ?? []).slice().sort((a, b) => Number(b.t.id === fra) - Number(a.t.id === fra) || a.plass / a.t.rader.length - b.plass / b.t.rader.length);
+    el.hidden = !hit.length;
+    if (!hit.length) return;
+    const [{ t, r, plass }, ...andre] = hit;
+    el.innerHTML = `<p class="avkh">Står på avvikslisten</p>
+      <p><b>${esc(t.chip)}, nr. ${plass} av ${t.rader.length}:</b> ${esc(r.tekst)} <span class="avkt">${esc(r.tall)}${r.under ? ` ${esc(r.under)}` : ''}</span></p>
+      ${andre.length ? `<p>Også på listen: ${andre.map((x) => `<a href="${typeLenke(x.t)}">${esc(x.t.chip.toLowerCase())}</a> (nr. ${x.plass})`).join(', ')}.</p>` : ''}
+      <p class="avkn"><a href="${typeLenke(t)}">Tilbake til listen</a> · ${kildeLenke(r.kilde)} · Et avvik er et spørsmål verdt å stille, ikke en konklusjon.</p>`;
+  };
+  addEventListener('hashchange', vis);
+  addEventListener('popstate', vis);
+  vis();
 }
 
 /** #metode-<type> og #innsikt/<id> ligger inni «Slik er det beregnet», som må åpnes for at målet skal synes. */
