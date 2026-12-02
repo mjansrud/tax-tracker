@@ -524,6 +524,7 @@ svg text.forste{fill:var(--accink);font-size:12px;font-weight:500;animation:fors
 /* Avvik i din kommune (src/kommuneavvik.ts) */
 .kvelg span{display:block;font-size:14px;font-weight:600;margin-bottom:4px}
 .ksub{font-size:16px;margin:22px 0 4px}
+.kkval{margin:6px 0 0;padding-left:18px;font-size:15px;line-height:1.5}.kkval li{margin:0 0 8px}
 .ktab{overflow-x:auto}.ktab th{text-align:left;font-size:13px;color:var(--mut);font-weight:600;padding:6px 4px;border-bottom:1px solid var(--line)}.ktab th.num{text-align:right}
 .ktab tr.kav td{font-weight:600}.ktab tr.kav td .sure{font-weight:400}
 .avgr .avkort{max-width:520px;margin-bottom:12px}

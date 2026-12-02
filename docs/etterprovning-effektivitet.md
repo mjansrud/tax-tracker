@@ -387,3 +387,9 @@ Medisin er det dyreste faget, og modellen skiller ikke mellom fag. Derfor sammen
 ## Politidistriktene per innbygger
 
 Kostnad per anmeldt lovbrudd blir høy der det er få anmeldelser, selv om distriktet ikke bruker mye. Hver politirad viser derfor også driftskostnad per innbygger mot midten av de elleve andre distriktene (kolonnen `kr_per_innbygger_<år>` i politidistrikter.csv). Finnmark er dyrest på begge målene: 8 930 kr per innbygger i 2025, mot 3 173 kr i midten av de andre (+181 %). Nordland (+26 %) og Troms (+49 %) ligger også over per innbygger. Oslo ligger på midten per anmeldelse, men 56 % over per innbygger, som henger sammen med nasjonale oppgaver og mange anmeldelser.
+
+## «Din kommune»: pengene og hva innbyggerne får
+
+Siden for hver kommune (`#/effektivitet/kommune/<navn>`) viste bare kroner per tjenesteområde. Nå står også skole, sykehjem og barnehage med et mål på hva innbyggerne får, for alle kommuner og ikke bare de som står på listene: skolebidraget, minutter med lege og fysioterapeut per sykehjemsbeboer, og barn per voksen i barnehagen. Tallene er de samme radene som i grunnskole.csv, sykehjem.csv og barnehage.csv.
+
+Kontroll for Eigersund (1101) mot CSV-ene: grunnskole 161 553 kr mot 161 521 kr (0,0 %), skolebidrag −2,2 med grenser −3,1 og −1,3 (klart under). Sykehjem 1 932 775 kr per plass (+13,7 %), legetimer 0,57 (34 minutter) mot 0,62 (37), fysioterapi 0,22 (13) mot 0,40 (24). Barnehage 342 380 kr per barn (+18,3 %), 5,8 barn per årsverk mot 5,9.
