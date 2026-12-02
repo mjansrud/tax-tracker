@@ -44,10 +44,20 @@ const linjer = (s: string, px: number, plass: number): string[] => {
   for (let j = s.indexOf(' '); j > 0; j = s.indexOf(' ', j + 1)) { if (bredde(s.slice(0, j)) <= px) i = j; else break; }
   if (i > 0 && s.slice(i).trim() !== '›') return [s.slice(0, i), cut(s.slice(i).trim(), px)];
   if (i > 0) return [s]; // bare «›» igjen: la det stikke litt ut heller enn å kutte navnet
-  // Første ord er for langt: del det med bindestrek
+  // Bare «›» stikker ut: la det heller stikke litt ut enn å dele ordet («Folketrygde-n»)
+  if (s.endsWith(' ›') && bredde(s.slice(0, -2)) <= px) return [s];
+  // Første ord er for langt: del det med bindestrek, helst foran et kjent ledd i sammensatte ord
+  // («Arbeidsavklarings-penger»), ellers foran en konsonant og en vokal, og aldri så det står igjen under fire bokstaver
   let k = s.length - 1;
   while (k > 3 && bredde(s.slice(0, k) + '-') > px) k--;
-  return [s.slice(0, k) + '-', cut(s.slice(k), px)];
+  const ord = s.split(' ')[0], min = 4, ok = (j: number) => j >= min && ord.length - j >= min;
+  const ledd = /^(penger|stønad|tjeneste|trygd|tilskudd|helse|departement|direktorat|ordning|kontor|støtte|program|utvikling|forvaltning|forsvar|skole|politi|bygg|investering|tiltak|avgift|kommune|fylke|selskap|fond)/i;
+  const vokal = (c: string) => /[aeiouyæøå]/i.test(c);
+  let best = -1;
+  for (let j = Math.min(k, ord.length - min); j >= min; j--) if (ledd.test(ord.slice(j))) { best = j; break; }
+  if (best < 0) for (let j = Math.min(k, ord.length - min); j >= min; j--) if (!vokal(ord[j]) && vokal(ord[j + 1] ?? '') && vokal(ord[j - 1])) { best = j; break; }
+  if (best < 0 || !ok(best)) best = Math.max(min, Math.min(k, ord.length - min));
+  return [s.slice(0, best) + '-', cut(s.slice(best), px)];
 };
 
 interface Lay { id: string; key: string; v: number; side: 'L' | 'R'; x: number; y: number; h: number; slot: number; n: VNode; p: P }
