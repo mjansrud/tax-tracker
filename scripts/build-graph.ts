@@ -530,12 +530,16 @@ if (existsSync(join(ROOT, 'data/seed/ytelse-dimensjoner.json'))) {
     const rader = fylker.map((f) => {
       const rs = K.filter((r) => r.fylke === f);
       if (rs.length !== grupper.length) return null;
-      return { navn: f, antall: rs.reduce((s, r) => s + r.antall, 0), prosent: Math.round(rs.reduce((s, r) => s + r.prosent * bef.get(r.alder)! / tot, 0) * 10) / 10 };
-    }).filter(Boolean);
+      // Uten justering, fra de samme tallene: alle mottakere i fylket delt på folketallet i fylket (antall / andel i hver gruppe)
+      const uj = Math.round(rs.reduce((s, r) => s + r.antall, 0) / rs.reduce((s, r) => s + r.antall / (r.prosent / 100), 0) * 1000) / 10;
+      return { navn: f, antall: rs.reduce((s, r) => s + r.antall, 0), prosent: Math.round(rs.reduce((s, r) => s + r.prosent * bef.get(r.alder)! / tot, 0) * 10) / 10, uj };
+    }).filter(Boolean) as { navn: string; antall: number; prosent: number; uj: number }[];
+    const storst = [...rader].sort((a, b) => Math.abs(b.prosent - b.uj) - Math.abs(a.prosent - a.uj)).slice(0, 3)
+      .map((r) => `${r.navn} ${r.uj.toLocaleString('nb-NO')} % → ${r.prosent.toLocaleString('nb-NO')} %`).join(', ');
     const landet = Math.round(grupper.reduce((s, g) => s + (al.rader.filter((r: any) => lo(r.navn) >= lo(g) && hi(r.navn) <= hi(g)).reduce((t: number, r: any) => t + r.antall, 0)), 0) / tot * 1000) / 10;
     y.dimensjoner.push({ id: 'fylke-aldersjustert', navn: 'Fylke (aldersjustert)', aar: kx.aar, kilde: kx.kilde, kildeBef: kx.kildeBef, uttrekk: `Beregnet fra «Fylke og alder», ${kx.aar}`,
-      rader, rekkefolge: 'fast', maal: 'Aldersjustert andel av befolkningen (beregnet)', total: { antall: kx.total?.antall ?? null, prosent: landet },
-      merknad: `Andelen er justert for alder: fylkets andel i hver aldersgruppe (${grupper.join(', ')}) er vektet med hvor mange som er i aldersgruppen i hele landet. Da kan fylker med mange eldre sammenlignes med fylker med mange unge. Antallet er det faktiske antallet mottakere. Landet: ${landet.toLocaleString('nb-NO')} %.` });
+      rader: rader.map(({ uj, ...r }) => r), rekkefolge: 'fast', maal: 'Aldersjustert andel av befolkningen (beregnet)', total: { antall: kx.total?.antall ?? null, prosent: landet },
+      merknad: `Andelen er justert for alder: fylkets andel i hver aldersgruppe (${grupper.join(', ')}) er vektet med hvor mange som er i aldersgruppen i hele landet. Da kan fylker med mange eldre sammenlignes med fylker med mange unge. Antallet er det faktiske antallet mottakere. Landet: ${landet.toLocaleString('nb-NO')} %. Størst forskjell fra andelen uten justering: ${storst}.` });
   }
 }
 

@@ -549,7 +549,7 @@ svg text.forste{fill:var(--accink);font-size:12px;font-weight:500;animation:fors
 .toc #hits .synhint{font-size:13px;color:var(--mut);padding:6px 10px;cursor:default;background:none}
 /* Utskrift: strømmen, panelet og kildene; ikke søk, menyer, skjemaer og knapper */
 @media print{
-  .toc,.skip,.top .lang,.dinskatt,.prov,#particles,.aarvalg,.dims,[data-share],.endr,#dinhint,#hint,.tilflyt,.yours:has([data-tilskatt]){display:none!important}
+  .toc,.skip,.top .lang,.dinskatt,.prov,#particles,.aarvalg,.dims,[data-share],.endr,#dinhint,#hint,.tilflyt,.yours:has([data-tilskatt]),.avchips{display:none!important}
   .top,.hero{background:none!important;color:#000}
   .work{display:block}
   .panel{position:static;max-height:none;overflow:visible;border:0;box-shadow:none;padding:0}
