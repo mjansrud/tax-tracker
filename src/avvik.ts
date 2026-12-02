@@ -498,6 +498,9 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
       rang: 'Det som er dårligst for innbyggerne først (dyrere, lavere oppklaring, lengre tid), deretter hvor stort avviket er',
       rader: csv(poC).filter((r) => r.avvik_kostnad || r.avvik_oppklaring || r.avvik_saksbehandlingstid).map((r) => {
         const k = tall(r[`kr_per_anmeldt_lovbrudd_${a}`]), km = tall(r.median_andre_kr_per_anmeldt);
+        // Kostnad per innbygger som kontroll: få anmeldelser gjør hver anmeldelse dyr, uten at distriktet nødvendigvis bruker mye
+        const pi = tall(r[`kr_per_innbygger_${a}`]), piA = csv(poC).filter((x) => x.politidistrikt !== r.politidistrikt).map((x) => tall(x[`kr_per_innbygger_${a}`])).sort((x, y) => x - y);
+        const pim = piA.length % 2 ? piA[piA.length >> 1] : (piA[piA.length / 2 - 1] + piA[piA.length / 2]) / 2;
         const o = tall(r[`oppklaringsprosent_${a}`]), om = tall(r.median_andre_oppklaringsprosent);
         const t = tall(r[`saksbehandlingstid_oppklarte_${a}_dager`]), tm = tall(r.median_andre_saksbehandlingstid_dager);
         const rel = { kostnad: k / km - 1, oppklaring: o / om - 1, saksbehandlingstid: t / tm - 1 };
@@ -506,7 +509,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
         const vis = (ugunstig.length ? ugunstig : flagg).sort((x, y) => Math.abs(rel[y]) - Math.abs(rel[x]))[0];
         return {
           navn: `${r.politidistrikt} politidistrikt`, lenke: byId.has('post-440-1') ? '#n-post-440-1' : byId.has('kap-440') ? '#n-kap-440' : '',
-          tekst: `Brukte ${hele(k)} per anmeldt lovbrudd i ${a}, mot ${hele(km)} i midten av de andre distriktene (${fortegn(rel.kostnad)}). ${nf(o, 0)} % av de etterforskede lovbruddene ble oppklart, mot ${nf(om, 0)} %. Oppklarte saker tok ${nf(t, 0)} dager, mot ${nf(tm, 0)} dager.`,
+          tekst: `Brukte ${hele(k)} per anmeldt lovbrudd i ${a}, mot ${hele(km)} i midten av de andre distriktene (${fortegn(rel.kostnad)}). Per innbygger var det ${nf(Math.round(pi / 100) * 100, 0)} kr, mot ${nf(Math.round(pim / 100) * 100, 0)} kr (${fortegn(pi / pim - 1)}). ${nf(o, 0)} % av de etterforskede lovbruddene ble oppklart, mot ${nf(om, 0)} %. Oppklarte saker tok ${nf(t, 0)} dager, mot ${nf(tm, 0)} dager.`,
           tall: fortegn(rel[vis]), under: `${TEKST[vis][rel[vis] > 0 ? 0 : 1]} enn de andre`, sort: ugunstig.length * 10 + Math.abs(rel[vis]),
           kilde: (poJ.kilder as Kilde[])[vis === 'kostnad' ? 0 : vis === 'oppklaring' ? 1 : 2], verdi: Math.round(rel[vis] * 1000) / 1000,
         };

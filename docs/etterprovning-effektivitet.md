@@ -383,3 +383,7 @@ Kontroll mot CSV-en (kostnad per DRG-poeng 2025):
 ## Universitetene med medisinstudium mot hverandre
 
 Medisin er det dyreste faget, og modellen skiller ikke mellom fag. Derfor sammenlignes de fire universitetene med medisinstudium (UiO, UiB, NTNU og UiT) også med hverandre: forholdet mellom faktisk og forventet kostnad i 2025 deles på midten av de tre andre. For UiT er forholdet 1,369, og midten av UiO (0,969), NTNU (0,960) og UiB (1,124) er 0,969. 1,369 / 0,969 − 1 = +41 %. UiT er altså dyr også mot de andre universitetene med medisin, så medisin forklarer ikke hele forskjellen. Raden sier det. Mange campuser og store museer, som står i forbeholdene, kan forklare noe av resten.
+
+## Politidistriktene per innbygger
+
+Kostnad per anmeldt lovbrudd blir høy der det er få anmeldelser, selv om distriktet ikke bruker mye. Hver politirad viser derfor også driftskostnad per innbygger mot midten av de elleve andre distriktene (kolonnen `kr_per_innbygger_<år>` i politidistrikter.csv). Finnmark er dyrest på begge målene: 8 930 kr per innbygger i 2025, mot 3 173 kr i midten av de andre (+181 %). Nordland (+26 %) og Troms (+49 %) ligger også over per innbygger. Oslo ligger på midten per anmeldelse, men 56 % over per innbygger, som henger sammen med nasjonale oppgaver og mange anmeldelser.
