@@ -849,8 +849,9 @@ let uh: any = null;
       beregning: `Beløp = post 260.50 i saldert budsjett ${AAR} × institusjonens andel av bevilgningsinntekten fra KD i årsregnskapet ${d.aar}. Den faktiske fordelingen står i Prop. 1 S og tildelingsbrevene.` };
     fordel('post-260-50', inst.map((i: any) => [`uh-${i.orgnr}`, titleCaseNo(i.navn).replace(/^Norges Teknisk-Naturvitenskapelige Universitet NTNU$/, 'NTNU'), i.bevilgning, { orgType: 'universitet', orgnr: i.orgnr }]), 'universitet', 'uh-fordeling', 'uh');
     uh = { aar: d.aar, kilde: 'uh', institusjoner: inst };
-    // Innkjøperne UiO, NTNU, UiB og UiT kobles til institusjonsnoden i stedet for kapitlet
-    const UHK: Record<string, string> = { uio: '971035854', ntnu: '974767880', uib: '874789542', uit: '970422528' };
+    // Universitetene og høyskolene som innkjøpere kobles til institusjonsnoden i stedet for kapitlet
+    const UHK: Record<string, string> = { uio: '971035854', ntnu: '974767880', uib: '874789542', uit: '970422528', oslomet: '997058925', nmbu: '969159570',
+      nhh: '974789523', uis: '971564679', uia: '970546200', usn: '911770709', hvl: '917641404', nord: '970940243', inn: '918108467' };
     for (const k of kjopere) if (UHK[k.id] && noder[`uh-${UHK[k.id]}`]) k.node = `uh-${UHK[k.id]}`;
   }
 }
