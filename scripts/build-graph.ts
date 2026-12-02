@@ -631,9 +631,11 @@ const kjopere: any[] = [];
 // Samme format for statlige (data/kjopere) og kommunale innkjøpere (data/kommunale-kjopere). Kommunale kobles til kommune- eller fylkesnoden.
 const kjoperNode = (d: any, NODE: Record<string, string>) => d.budsjett?.kommunenummer ? `kommune-${d.budsjett.kommunenummer}` : d.budsjett?.fylkesnummer ? `fylke-${d.budsjett.fylkesnummer}` : [d.budsjett?.node, NODE[d.id], `kap-${d.budsjett?.kapittel}`].find((x) => x && noder[x]) ?? null;
 for (const mappe of ['data/kjopere', 'data/kommunale-kjopere']) if (existsSync(join(ROOT, `${mappe}/index.json`))) {
-  // De regionale helseforetakene som innkjøpere kobles til RHF-ets egen node (egen drift og kjøp fra private)
+  // Innkjøpere med egen node i strømmen. De regionale helseforetakene kobles til RHF-ets egen node (egen drift og kjøp fra private).
   const NODE: Record<string, string> = { 'oslo-universitetssykehus': 'hf-993467049', 'st-olavs': 'hf-883974832',
-    'helse-sor-ost': 'hf-991324968', 'helse-vest': 'hf-983658725', 'helse-midt-norge': 'hf-983658776', 'helse-nord': 'hf-883658752' };
+    'helse-sor-ost': 'hf-991324968', 'helse-vest': 'hf-983658725', 'helse-midt-norge': 'hf-983658776', 'helse-nord': 'hf-883658752',
+    // Innkjøpere som selv er mottaker av kapitlet sitt i strømmen
+    'nye-veier': 'mottaker-nye-veier', 'bane-nor': 'mottaker-bane-nor', nav: 'mottaker-nav', politiet: 'mottaker-politiet' };
   for (const k of readJson<any>(`${mappe}/index.json`).kjopere) {
     const f = `${mappe}/${k.id}.json`; if (!existsSync(join(ROOT, f))) continue;
     const d = readJson<any>(f);
