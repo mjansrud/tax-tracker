@@ -74,11 +74,11 @@ const UNDER_ID: Record<string, string> = { 'margin-offentlig': 'hoy-margin', 'un
 const UNDER_CHIP: Record<string, string> = { 'margin-offentlig': 'Høy margin', 'underskudd-offentlig': 'Underskudd flere år', 'lonn-hoy': 'Høy lønn per ansatt', status: 'Konkurs eller avvikling', konkurranse: 'Lite konkurranse' };
 
 // Rekkefølgen er den samme i hovedfunnene og i listen: det tyngste først (Riksrevisjonen), det mest tekniske sist
-const REKKEFOLGE = ['revisjon', 'prosjekter', 'konsulenter', 'lonnsvekst', 'konkurranse', 'leverandorer', 'budsjett', 'ubrukt', 'mottakere', 'lederlonn'];
+const REKKEFOLGE = ['revisjon', 'prosjekter', 'konsulenter', 'lonnsvekst', 'konkurranse', 'direkte', 'leverandorer', 'budsjett', 'ubrukt', 'mottakere', 'lederlonn'];
 
 async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
   const { G, byId } = c;
-  const [idx, overJ, overC, ettJ, ettC, konsJ, konsC, rrJ, rrC, enJ, enC, ubJ, ubC, svJ, svC, I] = await Promise.all([
+  const [idx, overJ, overC, ettJ, ettC, konsJ, konsC, rrJ, rrC, enJ, enC, ubJ, ubC, svJ, svC, ukJ, ukC, I] = await Promise.all([
     hentJson('data/innsikt/index.json'),
     hentJson('data/innsikt/overslag-samme-retning.json'), hentTekst('data/innsikt/overslag-samme-retning.csv'),
     hentJson('data/innsikt/ett-tilbud.json'), hentTekst('data/innsikt/ett-tilbud.csv'),
@@ -87,6 +87,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
     hentJson('data/innsikt/eneste-tilbyder.json'), hentTekst('data/innsikt/eneste-tilbyder.csv'),
     hentJson('data/innsikt/brukt-mindre-enn-vedtatt.json'), hentTekst('data/innsikt/brukt-mindre-enn-vedtatt.csv'),
     hentJson('data/innsikt/staten-vokser.json'), hentTekst('data/innsikt/staten-vokser.csv'),
+    hentJson('data/innsikt/uten-konkurranse.json'), hentTekst('data/innsikt/uten-konkurranse.csv'),
     mott.lastIndeks().catch(() => null),
   ]);
 
@@ -235,6 +236,36 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
         kilde: { tittel: 'TED, EUs database for offentlige anskaffelser', url: `https://ted.europa.eu/en/search/result?search-scope=ALL&FT=${encodeURIComponent(r.orgnr)}` },
       })).sort((a, b) => b.sort - a.sort),
       metode: ettJ.metode, forbehold: ettJ.forbehold, forklaringer: ettJ.legitime_forklaringer, kilder: ettJ.kilder ?? [], data: csvLenke(ettJ),
+    });
+  }
+
+  // 3a. Oppdragsgivere som ofte varsler kjøp uten konkurranse (intensjonskunngjøringer i TED)
+  {
+    const MIN = 10;
+    const veat = csv(ukC).filter((r) => r.type === 'veat');
+    const per = new Map<string, { navn: string; orgnr: string; n: number; marked: Map<string, number> }>();
+    for (const r of veat) {
+      const k = r.orgnr || r.oppdragsgiver;
+      const p = per.get(k) ?? { navn: r.oppdragsgiver, orgnr: r.orgnr, n: 0, marked: new Map() };
+      p.n++; if (r.marked) p.marked.set(r.marked, (p.marked.get(r.marked) ?? 0) + 1);
+      per.set(k, p);
+    }
+    const rows = [...per.values()].filter((p) => p.n >= MIN);
+    typer.push({
+      id: 'direkte', chip: 'Uten konkurranse', tittel: 'Oppdragsgivere som ofte kjøper uten konkurranse',
+      klart: 'Offentlige oppdragsgivere som har varslet mange kjøp der de velger leverandør direkte, uten konkurranse. Det er lovlig i bestemte tilfeller, for eksempel ved patenter eller enerett, men det gir ingen priskonkurranse.',
+      regel: `Oppdragsgivere med minst ${MIN} intensjonskunngjøringer om direkte tildeling over EØS-terskelen i 2024–2025.`,
+      rang: 'Antall varslede kjøp uten konkurranse',
+      rader: rows.map((p) => {
+        const [m, mn] = [...p.marked].sort((a, b) => b[1] - a[1])[0] ?? ['', 0];
+        return {
+          navn: navnFra(p.navn), lenke: p.orgnr ? orgLenke(p.orgnr) : '',
+          tekst: `Varslet ${p.n} kjøp uten konkurranse i 2024–2025${m ? `, flest innen ${m.toLowerCase()} (${mn})` : ''}.`,
+          tall: String(p.n), under: 'kjøp uten konkurranse', sort: p.n,
+          kilde: { tittel: 'TED, EUs database for offentlige anskaffelser', url: `https://ted.europa.eu/en/search/result?search-scope=ALL&FT=${encodeURIComponent(p.orgnr || p.navn)}` },
+        };
+      }).sort((a, b) => b.sort - a.sort),
+      metode: ukJ.metode, forbehold: ukJ.forbehold, forklaringer: ukJ.legitime_forklaringer, kilder: ukJ.kilder ?? [], data: csvLenke(ukJ),
     });
   }
 
