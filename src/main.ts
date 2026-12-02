@@ -149,7 +149,7 @@ function grouped(center: string, list: Flyt[], dir: 'inn' | 'ut'): Flyt[] {
 // Når en node ikke har flere ledd i budsjettstrømmen, henter vi neste nivå fra detaljdataene:
 // mottakere i Støtteregisteret, leverandører i TED, regnskap etter art, stønadsmottakere fordelt
 // på fylke eller alder, eller bistandsavtalene. Der sporet stopper, står det hvorfor.
-interface Under { links: VLink[]; note: string; kilde?: { tittel: string; url: string } }
+interface Under { id: string; navn: string; links: VLink[]; note: string; kilde?: { tittel: string; url: string } }
 const STOPP: Record<string, string> = {
   drift: 'Driftsutgifter går til lønn, husleie og kjøp i virksomheten selv. Regnskap fordelt på art og leverandører finnes ikke for denne virksomheten i dataene våre ennå.',
   investering: 'Investeringer går til bygg, anlegg og utstyr. Leverandørene finnes ikke i dataene våre for denne posten ennå.',
@@ -174,20 +174,20 @@ function largestIn(n: RNode, groups: string[]) {
   const posts = (outF.get(kapId(n)) ?? []).map((f) => byId.get(f.til)!).filter((p) => p?.type === 'post' && groups.includes(p.postgruppe ?? ''));
   return posts.sort((a, b) => value(b) - value(a))[0]?.id === n.id;
 }
-function under(n: RNode): Under | null {
-  if ((outF.get(n.id) ?? []).length || n.side === 'inn' || n.synth || n.type === 'prosjekt') return null;
+function under(n: RNode, ogsaMedBarn = false): Under | null {
+  if ((!ogsaMedBarn && (outF.get(n.id) ?? []).length) || n.side === 'inn' || n.synth || n.type === 'prosjekt') return null;
   const v = value(n);
   // Bistand: avtalene og landene fra Norad
   if ((n.type === 'post' || n.type === 'kapittel') && n.kap && bistand.erBistand(n.kap)) {
     const h = bistand.hashFor(n.kap, n.type === 'post' ? n.post : undefined);
-    return { links: [{ node: { id: '#' + h, label: 'Avtaler, mottakere og land', value: v, clickable: true }, value: v }], note: 'Bistandsstatistikken fra Norad viser hvem som fikk pengene, i hvilke land og gjennom hvilke avtaler.' };
+    return { id: 'bistand', navn: 'Avtaler og land', links: [{ node: { id: '#' + h, label: 'Avtaler, mottakere og land', value: v, clickable: true }, value: v }], note: 'Bistandsstatistikken fra Norad viser hvem som fikk pengene, i hvilke land og gjennom hvilke avtaler.' };
   }
   // Tilskudd: mottakerne i Støtteregisteret eller tilskuddsdataene
   const S = G.stotte;
   const giv = S?.givere.find((g) => g.node === n.id) ?? (n.type === 'post' && n.postgruppe && ['private', 'statlige-fond'].includes(n.postgruppe) ? S?.givere.find((g) => g.node === kapId(n)) : undefined);
   if (S && giv?.mottakere.length) {
     const k = G.kilder[giv.kilde ?? S.kilde];
-    return { links: orgLinks(giv.mottakere, giv.resten ?? { antall: 0, sum: 0 }, 'andre mottakere'), kilde: k,
+    return { id: 'mottakere', navn: 'Mottakere', links: orgLinks(giv.mottakere, giv.resten ?? { antall: 0, sum: 0 }, 'andre mottakere'), kilde: k,
       note: `Mottakerne er tildelingene fra ${titleCase(giv.navn)} i ${giv.aar ?? S.aar}. Det er et annet år og en annen kilde enn budsjettet, så summen trenger ikke stemme med posten.${giv.node === kapId(n) ? ' Kilden oppgir støtte per giver, ikke per post, så dette er mottakerne for hele kapitlet.' : ''}` };
   }
   // Stønader: hvem mottakerne er (fordelt etter andel av personene)
@@ -195,14 +195,14 @@ function under(n: RNode): Under | null {
   const dim = yd?.dimensjoner.find((d) => d.id === 'fylke') ?? yd?.dimensjoner.find((d) => d.rader.length > 2);
   if (yd && dim) {
     const tot = dim.rader.reduce((a, r) => a + r.antall, 0);
-    return { links: dim.rader.filter((r) => r.antall > 0).sort((a, b) => b.antall - a.antall).map((r, i) => ({ node: { id: `u-${i}`, label: r.navn, title: `${r.navn}: ${r.antall.toLocaleString('nb-NO')} ${yd.hvem}`, value: (v * r.antall) / tot, clickable: false, calc: true }, value: (v * r.antall) / tot })),
+    return { id: dim.id, navn: dim.navn, links: dim.rader.filter((r) => r.antall > 0).sort((a, b) => b.antall - a.antall).map((r, i) => ({ node: { id: `u-${i}`, label: r.navn, title: `${r.navn}: ${r.antall.toLocaleString('nb-NO')} ${yd.hvem}`, value: (v * r.antall) / tot, clickable: false, calc: true }, value: (v * r.antall) / tot })),
       kilde: dim.kilde, note: `Beløpet er fordelt etter hvor mange ${yd.hvem} det er i hver gruppe (${dim.navn.toLowerCase()}, ${dim.aar}), så det er beregnet. Se panelet for alder, kjønn og andre fordelinger.` };
   }
   // Stønader til personer: antall mottakere (opplysninger om hver enkelt er taushetsbelagt)
   const yt = n.type === 'post' && n.postgruppe === 'private' ? G.ytelser?.rader.find((r) => r.node === n.id || r.node === kapId(n)) : undefined;
   if (yt && yt.personer) {
     const lbl = `${yt.personer.toLocaleString('nb-NO')} personer`;
-    return { links: [{ node: { id: 'u-pers', label: lbl, title: `${lbl} fikk ${yt.navn.toLowerCase()} i ${G.ytelser!.aar}`, value: v, clickable: false }, value: v }], kilde: G.kilder[G.ytelser!.kilde],
+    return { id: 'personer', navn: 'Personer', links: [{ node: { id: 'u-pers', label: lbl, title: `${lbl} fikk ${yt.navn.toLowerCase()} i ${G.ytelser!.aar}`, value: v, clickable: false }, value: v }], kilde: G.kilder[G.ytelser!.kilde],
       note: `${yt.navn} ble utbetalt til ${lbl} i ${G.ytelser!.aar}, i snitt ${kr(Math.round(yt.sum / yt.personer / 1000) * 1000)} per person i året. Pengene går til enkeltpersoner, og opplysninger om hver mottaker er taushetsbelagt, så sporet stopper her.` };
   }
   // Innkjøp: leverandørene virksomheten har tildelt kontrakter
@@ -213,7 +213,7 @@ function under(n: RNode): Under | null {
     const rows: [string, number][] = [['Lønn', a.lonn], ['Konsulenter', a.konsulenter], ['IKT-tjenester', a.ikt], ['Innleid arbeidskraft', a.vikarer]];
     const annet = a.drift - rows.reduce((s, r) => s + r[1], 0);
     if (annet > 0) rows.push(['Husleie, utstyr og annen drift', annet]);
-    return { links: rows.filter((r) => r[1] > 0).map(([l, x], i) => ({ node: { id: `u-${i}`, label: l, value: x, clickable: false }, value: x })), kilde: G.kilder['regnskap'] ?? undefined,
+    return { id: 'art', navn: 'Utgiftsart', links: rows.filter((r) => r[1] > 0).map(([l, x], i) => ({ node: { id: `u-${i}`, label: l, value: x, clickable: false }, value: x })), kilde: G.kilder['regnskap'] ?? undefined,
       note: `Slik fordelte ${titleCase(vk.navn)} driftsutgiftene i statsregnskapet for ${y}, etter art. Det gjelder hele virksomheten, ikke bare denne posten.${kj ? ' Leverandørene virksomheten har brukt, finner du under investeringsposten eller i panelet.' : ''}` };
   }
   if (kj?.topp.length) {
@@ -222,20 +222,68 @@ function under(n: RNode): Under | null {
     // Kontraktsverdi over flere år kan være større enn posten: bredden fordeles på postens beløp, beløpet som står er det faktiske
     const skala = kj.sum > v && v > 0 ? v / kj.sum : 1;
     if (skala < 1) links.forEach((l) => { l.vis = l.value; l.value *= skala; });
-    return { links, kilde: G.kilder[kj.kilde],
+    return { id: 'leverandorer', navn: 'Leverandører', links, kilde: G.kilder[kj.kilde],
       note: `Leverandørene ${kj.navn} har tildelt kontrakter siden ${maaned(kj.fra)}, fra kunngjøringer i TED. Det er avtalt verdi over flere år for hele virksomheten, ikke årets utbetaling fra denne posten.` };
   }
   // Mottaker med org.nr.: profilen med støtte og kontrakter
-  if (isOrgnr(n.orgnr) && orgs.has(n.orgnr!)) return { links: [{ node: { id: 'org-' + n.orgnr, label: 'Støtte og kontrakter', value: v, clickable: true }, value: v }], note: 'Se alt selskapet har fått av støtte og kontrakter fra det offentlige.' };
+  if (isOrgnr(n.orgnr) && orgs.has(n.orgnr!)) return { id: 'profil', navn: 'Selskapet', links: [{ node: { id: 'org-' + n.orgnr, label: 'Støtte og kontrakter', value: v, clickable: true }, value: v }], note: 'Se alt selskapet har fått av støtte og kontrakter fra det offentlige.' };
   // Sporet stopper: si hvorfor
   const folketrygd = n.kap && n.kap >= 2500 && n.kap < 2800 && n.postgruppe === 'private';
   const why = folketrygd ? 'Pengene utbetales til enkeltpersoner etter regler i folketrygdloven. Opplysninger om hver mottaker er taushetsbelagt, og antall mottakere er ikke hentet for denne ytelsen ennå.' : n.type === 'post' ? STOPP[n.postgruppe ?? ''] : n.type === 'mottaker' ? 'Dette er den endelige mottakeren i budsjettet. Vi har ikke funnet støtte, kontrakter eller regnskap for den i dataene våre.' : '';
-  return why ? { links: [], note: why } : null;
+  return why ? { id: 'stopp', navn: '', links: [], note: why } : null;
+}
+// ---------- Dimensjoner: velg hva nivået under skal deles opp etter ----------
+// Hver node kan ha flere måter å dele opp pengene på. Valget står i adressen som ?fordelt=<id>.
+const lnk = (l: string, x: number, i: number, title?: string, calc?: boolean): VLink => ({ node: { id: `d-${i}`, label: l, title: title ?? l, value: x, clickable: false, calc }, value: x });
+function dimsFor(n: RNode): Under[] {
+  const d: Under[] = [];
+  if (tidligereAar() || n.synth) return d;
+  if ((outF.get(n.id) ?? []).length) d.push({ id: 'budsjett', navn: n.type === 'statskasse' ? 'Område' : n.type === 'omrade' ? 'Kapittel' : n.type === 'kapittel' ? 'Post' : 'Mottaker', links: [], note: '' });
+  const u = under(n, true);
+  if (u?.links.length) d.push(u);
+  // Stønader: alle fordelingene SSB har (alder, kjønn, fylke, diagnose …)
+  const yd = G.ytelseDimensjoner?.ytelser.find((y) => y.node === n.id);
+  for (const dim of yd?.dimensjoner ?? []) {
+    if (d.some((x) => x.id === dim.id) || dim.rader.length < 2) continue;
+    const tot = dim.rader.reduce((a, r) => a + r.antall, 0), v = value(n);
+    const rader = dim.rekkefolge === 'fast' ? dim.rader : [...dim.rader].sort((a, b) => b.antall - a.antall);
+    d.push({ id: dim.id, navn: dim.navn, kilde: dim.kilde, links: rader.filter((r) => r.antall > 0).map((r, i) => lnk(r.navn, (v * r.antall) / tot, i, `${r.navn}: ${r.antall.toLocaleString('nb-NO')} ${yd!.hvem}${r.prosent != null ? ` (${String(r.prosent).replace('.', ',')} %)` : ''}`, true)),
+      note: `Beløpet er fordelt etter hvor mange ${yd!.hvem} det er i hver gruppe (${dim.navn.toLowerCase()}, ${dim.uttrekk}). Det er beregnet, fordi SSB oppgir antall personer, ikke utbetalt beløp per gruppe.` });
+  }
+  // Støtte: etter formål og virkemiddel
+  const S = G.stotte, giv = S?.givere.find((g) => g.node === n.id);
+  if (giv) {
+    const f = new Map<string, number>(); for (const m of giv.mottakere) f.set(m.formaal ?? 'Uten oppgitt formål', (f.get(m.formaal ?? 'Uten oppgitt formål') ?? 0) + m.sum);
+    if (f.size > 1) d.push({ id: 'formal', navn: 'Formål', kilde: G.kilder[giv.kilde ?? S!.kilde], links: [...f].sort((a, b) => b[1] - a[1]).slice(0, 12).map(([k, x], i) => lnk(k, x, i)),
+      note: `De største mottakerne fra ${titleCase(giv.navn)} gruppert etter formålet som står i registeret. De ${giv.resten?.antall ?? 0} minste mottakerne er ikke med.` });
+    const ins = Object.entries(giv.instrument ?? {}).filter(([, x]) => x > 0);
+    if (ins.length > 1) d.push({ id: 'virkemiddel', navn: 'Virkemiddel', kilde: G.kilder[giv.kilde ?? S!.kilde], links: ins.sort((a, b) => b[1] - a[1]).map(([k, x], i) => lnk(k, x, i)),
+      note: `Alle tildelingene fra ${titleCase(giv.navn)} etter type støtte, slik giveren har registrert dem.` });
+  }
+  // Drift: utgiftene i virksomheten år for år
+  const vk = G.virksomheter?.find((x) => x.node === n.id || (n.type === 'post' && n.postgruppe === 'drift' && x.node === kapId(n)));
+  if (vk && Object.keys(vk.aar).length > 1) d.push({ id: 'konsulenter-aar', navn: 'Konsulenter per år', kilde: G.kilder['regnskap'] ?? undefined,
+    links: Object.entries(vk.aar).sort().map(([y, a], i) => lnk(`Konsulenter ${y}`, a.konsulenter, i)), note: `Hva ${titleCase(vk.navn)} brukte på konsulenter hvert år, fra statsregnskapets artskontoer.` });
+  // År: saldert budsjett for hvert år vi har
+  const h = n.historikk ?? {};
+  if (Object.keys(h).length) {
+    const rows = [...Object.entries(h).map(([y, x]) => [y, x] as [string, number]), [String(G.meta.aar), baseValue(n)] as [string, number]].filter((r) => r[1] > 0);
+    d.push({ id: 'ar', navn: 'År', links: rows.map(([y, x], i) => lnk(`${y}`, x, i, `Saldert budsjett ${y}`)), note: 'Saldert budsjett for hvert år, i løpende kroner. Velg et år øverst for å følge pengene det året.' });
+  }
+  return d;
+}
+const fordelt = () => new URLSearchParams(location.search).get('fordelt') ?? '';
+/** Dimensjonen som er valgt for noden, eller den første. */
+function valgtDim(n: RNode) { const ds = dimsFor(n); return ds.find((x) => x.id === fordelt()) ?? ds[0]; }
+function dimChips(n: RNode) {
+  const ds = dimsFor(n), v = valgtDim(n);
+  $('dims').innerHTML = ds.length > 1 ? `<span>Del opp etter</span>${ds.map((x) => `<button data-dim="${esc(x.id)}"${x.id === v?.id ? ' aria-pressed="true"' : ''}>${esc(x.navn)}</button>`).join('')}` : '';
 }
 function underPanel(n: RNode) {
-  const u = under(n);
+  const vd = valgtDim(n);
+  const u = vd && vd.id !== 'budsjett' ? vd : vd?.id === 'budsjett' ? null : under(n);
   if (!u) return '';
-  return `<div class="under${u.links.length ? '' : ' stopp'}"><h3>${u.links.length ? 'Nivået under' : 'Her stopper sporet'}</h3><p>${esc(u.note)}</p>${u.kilde ? `<p class="src">Kilde: <a href="${esc(u.kilde.url)}" rel="noopener">${esc(u.kilde.tittel)}</a></p>` : ''}</div>`;
+  return `<div class="under${u.links.length ? '' : ' stopp'}"><h3>${!u.links.length ? 'Her stopper sporet' : vd && vd.id !== 'budsjett' && dimsFor(n).length > 1 ? `Fordelt etter ${esc(u.navn.toLowerCase())}` : 'Nivået under'}</h3><p>${esc(u.note)}</p>${u.kilde ? `<p class="src">Kilde: <a href="${esc(u.kilde.url)}" rel="noopener">${esc(u.kilde.tittel)}</a></p>` : ''}</div>`;
 }
 
 function vnode(n: RNode): VNode {
@@ -250,7 +298,7 @@ function view(id: string): View {
   return {
     center: { ...vnode(n), clickable: false },
     left: ins.map<VLink>((f) => ({ node: vnode(byId.get(f.fra)!), value: f.belop })),
-    right: outs.length ? outs.map<VLink>((f) => ({ node: vnode(byId.get(f.til)!), value: f.belop })) : tidligereAar() ? [] : under(n)?.links ?? [],
+    right: (() => { const vd = valgtDim(n); return vd && vd.id !== 'budsjett' ? vd.links : outs.length ? outs.map<VLink>((f) => ({ node: vnode(byId.get(f.til)!), value: f.belop })) : tidligereAar() ? [] : under(n)?.links ?? []; })(),
   };
 }
 
@@ -606,6 +654,14 @@ function setupAar() {
     current = ''; route();
   };
   sel.addEventListener('change', () => sett(Number(sel.value)));
+  // Dimensjonsvelgeren: ?fordelt=<id>
+  document.addEventListener('click', (e) => {
+    const b = (e.target as Element).closest('[data-dim]') as HTMLElement | null;
+    const n = byId.get(current); if (!b || !n) return;
+    const u = new URL(location.href); if (b.dataset.dim === dimsFor(n)[0]?.id) u.searchParams.delete('fordelt'); else u.searchParams.set('fordelt', b.dataset.dim!);
+    window.history.replaceState(null, '', u);
+    flow.render(view(n.id)); panelNode(n); dimChips(n);
+  });
   document.addEventListener('click', (e) => { const b = (e.target as Element).closest('[data-aar]') as HTMLElement | null; if (b) sett(Number(b.dataset.aar)); });
   addEventListener('popstate', () => sett(les(), false));
 }
@@ -652,6 +708,7 @@ const resolver = {
 
 function route() {
   const h = rute();
+  if (!h || /^([npo]-|b$|b\/)/.test(h)) $('dims').innerHTML = '';
   if (h === 'b' || h.startsWith('b/') || h === '/bistand') {
     const bh = h === '/bistand' ? 'b' : h;
     if (current === 'b:' + bh) return;
@@ -681,6 +738,7 @@ function route() {
     $('hint').textContent = 'Strømmenes tykkelse viser beløpet. Prikkene viser pengene i bevegelse. Klikk på et navn til høyre for å følge pengene videre, eller til venstre for å se hvor de kom fra. Oransje prikk betyr at det finnes et signal.';
     if (($('flow') as any).querySelector('rect:not(.n)')) ($('flow') as any).replaceChildren();
     flow.render(view(id));
+    dimChips(n);
     panelNode(n);
     videreTilMottakere(n);
   }
@@ -1435,6 +1493,6 @@ async function main() {
   await detaljer;
   if (h.startsWith('s-')) document.getElementById(h)?.scrollIntoView();
   // Panelet kan ha detaljer (støtte, innkjøp, kommunetall) som kom etter første visning
-  const n = byId.get(current); if (n && n.type !== 'prosjekt') { panelNode(n); if (under(n)?.links.length) flow.render(view(n.id)); }
+  const n = byId.get(current); if (n && n.type !== 'prosjekt') { panelNode(n); flow.render(view(n.id)); dimChips(n); }
 }
 main().catch((e) => { $('panel').innerHTML = `<p>Noe gikk galt: ${esc(e.message)}. Prøv å laste siden på nytt.</p>`; });

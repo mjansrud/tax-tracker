@@ -356,3 +356,7 @@ details.metode{margin-top:16px}details.metode summary{cursor:pointer;font-weight
 .aarvalg{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--mut)}
 .aarvalg select{min-height:36px;padding:4px 8px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:14px}
 .aarinfo{margin:10px 0;padding:10px 12px;border-radius:10px;background:var(--soft);font-size:14px}
+.dims{margin:8px 0 0;align-items:center}
+.dims:empty{display:none}
+.dims span{font-size:14px;color:var(--mut);margin-right:2px}
+.dims button{min-height:36px;padding:4px 12px;font-size:14px}
