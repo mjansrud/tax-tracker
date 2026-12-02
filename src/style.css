@@ -492,3 +492,11 @@ svg text.forste{fill:var(--accink);font-size:12px;font-weight:500;animation:fors
 .veikm td.sure{white-space:normal;padding-top:0}
 .veikm tr.vkrad td{border-bottom:0}
 @media (max-width:600px){.veikm table{font-size:13px}.veikm td{overflow-wrap:break-word}}
+.fslvelg{display:block;margin:4px 0 8px;font-size:15px}
+.fslvelg select{margin-left:6px;font:inherit;max-width:100%}
+.fsl tr.sum td{font-weight:600;border-top:2px solid var(--line)}
+
+.fslalle{margin-top:12px}.fslalle summary{cursor:pointer}
+.fslalle .fsl th,.fslalle .fsl td{font-size:13px}
+@media (max-width:600px){.fslvelg select{display:block;margin:6px 0 0;width:100%}}
+@media (max-width:600px){#fsltab th:first-child,#fsltab td:first-child,#fsltab th:nth-child(4),#fsltab td:nth-child(4),#fsltab .sure{display:none}#fsltab{font-size:13px}#fsltab td,#fsltab th{padding:6px 3px}}
