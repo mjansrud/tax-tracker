@@ -88,7 +88,30 @@ function index(g: Graph) {
   for (const a of [outF, inF]) for (const l of a.values()) l.sort((x, y) => y.belop - x.belop);
   for (const s of g.signaler) for (const n of s.noder) (sigBy.get(n) ?? sigBy.set(n, []).get(n)!).push(s);
 }
-const value = (n: RNode) => n.belop ?? Math.max(sum(inF.get(n.id)), sum(outF.get(n.id)));
+const baseValue = (n: RNode) => n.belop ?? Math.max(sum(inF.get(n.id)), sum(outF.get(n.id)));
+// ---------- Valgt år ----------
+// Budsjettet har saldert budsjett for tidligere år på område, kapittel og post (historikk). Inntektene og fordelingen
+// på mottakere finnes bare for årets budsjett, så de vises ikke for tidligere år.
+let AAR = 0;
+const tidligereAar = () => AAR !== G.meta.aar;
+const ymemo = new Map<string, number>();
+function yearValue(n: RNode): number {
+  if (ymemo.has(n.id)) return ymemo.get(n.id)!;
+  ymemo.set(n.id, 0);
+  const h = n.historikk?.[String(AAR)];
+  const v = h != null ? h : n.side === 'inn' || n.type === 'mottaker' || n.type === 'prosjekt' || n.type === 'post' ? 0
+    : (outF.get(n.id) ?? []).filter((f) => f.til !== 'statskassen').reduce((t, f) => t + yearValue(byId.get(f.til)!), 0);
+  ymemo.set(n.id, v);
+  return v;
+}
+const value = (n: RNode) => (AAR && tidligereAar() ? yearValue(n) : baseValue(n));
+/** Flytene for valgt år: tidligere år har bare utgiftssiden ned til post. */
+function aarFlyt(list: Flyt[], dir: 'inn' | 'ut'): Flyt[] {
+  if (!tidligereAar()) return list;
+  return list.map((f) => { const o = byId.get(dir === 'ut' ? f.til : f.fra)!; const me = byId.get(dir === 'ut' ? f.fra : f.til)!;
+    return { ...f, belop: o.side === 'inn' || o.type === 'mottaker' ? 0 : dir === 'ut' ? yearValue(o) : yearValue(me) }; })
+    .filter((f) => f.belop > 0).sort((a, b) => b.belop - a.belop);
+}
 const sum = (l?: Flyt[]) => (l ?? []).reduce((s, f) => s + f.belop, 0);
 const label = (n: RNode) => n.kort ?? n.navn;
 
@@ -110,7 +133,7 @@ function deepSignals(id: string, seen = new Set<string>()): Signal[] {
 function grouped(center: string, list: Flyt[], dir: 'inn' | 'ut'): Flyt[] {
   if (list.length <= 13) return list;
   const keep = list.slice(0, 12), rest = list.slice(12);
-  const id = `${center}--ovrige-${dir}`;
+  const id = `${center}--ovrige-${dir}${tidligereAar() ? '-' + AAR : ''}`;
   if (!byId.has(id)) {
     const total = sum(rest);
     byId.set(id, { id, type: 'gruppe', navn: `Øvrige (${rest.length})`, side: byId.get(center)!.side, synth: true, ikkeForbruk: byId.get(center)!.ikkeForbruk,
@@ -222,12 +245,12 @@ function vnode(n: RNode): VNode {
 
 function view(id: string): View {
   const n = byId.get(id)!;
-  const ins = grouped(id, inF.get(id) ?? [], 'inn');
-  const outs = grouped(id, outF.get(id) ?? [], 'ut');
+  const ins = grouped(id, aarFlyt(inF.get(id) ?? [], 'inn'), 'inn');
+  const outs = grouped(id, aarFlyt(outF.get(id) ?? [], 'ut'), 'ut');
   return {
     center: { ...vnode(n), clickable: false },
     left: ins.map<VLink>((f) => ({ node: vnode(byId.get(f.fra)!), value: f.belop })),
-    right: outs.length ? outs.map<VLink>((f) => ({ node: vnode(byId.get(f.til)!), value: f.belop })) : under(n)?.links ?? [],
+    right: outs.length ? outs.map<VLink>((f) => ({ node: vnode(byId.get(f.til)!), value: f.belop })) : tidligereAar() ? [] : under(n)?.links ?? [],
   };
 }
 
@@ -252,6 +275,7 @@ function trail(id: string): RNode[] {
 // ---------- Visning ----------
 function share(n: RNode) {
   const v = value(n);
+  if (tidligereAar()) return n.side === 'inn' ? `Inntektene finnes foreløpig bare for ${G.meta.aar}` : `${pct(v / value(byId.get('statskassen')!))} av statens utgifter i saldert budsjett ${AAR}`;
   if (n.side === 'inn') return `${pct(v / G.meta.total)} av statens inntekter i ${G.meta.aar}`;
   return `${pct(v / G.meta.total)} av statens utgifter i ${G.meta.aar}`;
 }
@@ -334,7 +358,8 @@ function panelNode(n: RNode) {
     <p class="type">${esc(typ)}${n.beregnet ? ' <span class="tag calc">Beregnet</span>' : ''}</p>
     <h2>${esc(n.navn)}</h2>
     <p class="amount">${fmtKr(value(n))}</p><p class="sub">${share(n)}${scaleNote(n)}</p>
-    ${underPanel(n)}
+    ${tidligereAar() ? `<p class="aarinfo">Viser saldert budsjett ${AAR}. Inntektene og fordelingen på mottakere finnes bare for ${G.meta.aar}. <button class="lnk" data-aar="${G.meta.aar}">Tilbake til ${G.meta.aar}</button></p>` : ''}
+    ${tidligereAar() ? '' : underPanel(n)}
     ${provenance(n)}
     ${whatIf(n)}
     ${yours(n)}
@@ -373,6 +398,7 @@ function panelNode(n: RNode) {
 /** Når en node ikke har flere ledd i budsjettstrømmen, fortsetter treet til mottakerne: leverandørene til en innkjøper og
  * mottakerne av tilskudd og støtte fra en giver. For en driftspost eller investeringspost brukes kapitlets leverandører. */
 async function videreTilMottakere(n: RNode) {
+  if (tidligereAar()) return;
   const v = view(n.id);
   if (v.right.length) return;
   let u: mott.Under | null = await mott.underNode(n.id).catch(() => null), fraKap = false;
@@ -565,6 +591,25 @@ function orgRouteGammel(orgnr: string) {
     <p class="src">Mer om selskapet: <a href="${brreg(orgnr)}" rel="noopener">Enhetsregisteret</a>${S && o.stotte.length ? ' · Støtte: ' + [...new Set(o.stotte.map((s) => s.kilde ?? S.kilde))].map((k) => `<a href="${esc(G.kilder[k]?.url ?? '')}" rel="noopener">${({ kultur: 'Kulturdirektoratets vedtaksliste', landbruk: 'Landbruksdirektoratet' } as Record<string, string>)[k] ?? 'Støtteregisteret'}</a>`).join(' · ') : ''}</p>`;
   settNodeTittel(`${o.navn} – Skatteflyt`);
 }
+/** Årsvelgeren: ?ar=2024 i adressen. Årene er de som finnes i historikken, pluss årets budsjett. */
+function setupAar() {
+  const aar = [...new Set(Object.values(G.noder).flatMap((n) => Object.keys(n.historikk ?? {})).map(Number).concat(G.meta.aar))].sort((a, b) => b - a);
+  const les = () => { const y = Number(new URLSearchParams(location.search).get('ar')); return aar.includes(y) ? y : G.meta.aar; };
+  AAR = les();
+  const sel = $<HTMLSelectElement>('aar');
+  sel.innerHTML = aar.map((y) => `<option value="${y}"${y === AAR ? ' selected' : ''}>${y}${y === G.meta.aar ? ' (vedtatt budsjett)' : ' (saldert budsjett)'}</option>`).join('');
+  const sett = (y: number, skrivUrl = true) => {
+    if (y === AAR) return;
+    AAR = y; ymemo.clear(); sel.value = String(y);
+    for (const k of [...byId.keys()]) if (/--ovrige-/.test(k)) { byId.delete(k); outF.delete(k); inF.delete(k); }
+    if (skrivUrl) { const u = new URL(location.href); if (y === G.meta.aar) u.searchParams.delete('ar'); else u.searchParams.set('ar', String(y)); window.history.replaceState(null, '', u); }
+    current = ''; route();
+  };
+  sel.addEventListener('change', () => sett(Number(sel.value)));
+  document.addEventListener('click', (e) => { const b = (e.target as Element).closest('[data-aar]') as HTMLElement | null; if (b) sett(Number(b.dataset.aar)); });
+  addEventListener('popstate', () => sett(les(), false));
+}
+
 // ---------- Lesbare adresser ----------
 const slugMemo = new Map<string, string>();
 const nslug = (n: RNode) => slugMemo.get(n.id) ?? (slugMemo.set(n.id, slugify(label(n))), slugMemo.get(n.id)!);
@@ -1246,7 +1291,7 @@ function dirPanel(id: string) {
 // ---------- Skala og etterprøving ----------
 /** «· 4 830 kr per innbygger» for utgifter. */
 function scaleNote(n: RNode) {
-  if (n.side !== 'ut' || n.type === 'statskasse') return n.type === 'statskasse' ? ` · ${perCapTxt(G, G.meta.forbruk)} utenom oljefond og utlån` : '';
+  if (n.side !== 'ut' || n.type === 'statskasse') return n.type === 'statskasse' && !tidligereAar() ? ` · ${perCapTxt(G, G.meta.forbruk)} utenom oljefond og utlån` : '';
   return ` · ${perCapTxt(G, value(n))}`;
 }
 /** «Slik er tallet beregnet»: kilde, tabell, hentedato, beregning og rådata for beløpet i panelet. */
@@ -1325,6 +1370,7 @@ async function main() {
   const r = await res;
   if (!r.ok) throw new Error('Fikk ikke lastet data');
   index(await r.json());
+  setupAar();
   flow = new Flow($('flow') as unknown as SVGSVGElement, $('particles') as HTMLCanvasElement, $('stage'), go);
   $('panel').addEventListener('input', (e) => {
     const t = e.target as HTMLInputElement; if (t.id !== 'endsl') return;

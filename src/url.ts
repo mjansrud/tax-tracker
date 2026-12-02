@@ -59,9 +59,11 @@ export function rute(): string {
 }
 
 const meld = () => dispatchEvent(new HashChangeEvent('hashchange'));
+/** Adressen for en rute, med spørringen (for eksempel ?ar=2024) beholdt. */
+const full = (r: string) => { const p = pen(r), i = p.indexOf('#'); return rot() + (i < 0 ? p : p.slice(0, i)) + location.search + (i < 0 ? '' : p.slice(i)); };
 const skriv = (r: string, push: boolean) => {
-  const url = rot() + pen(r);
-  if (url === location.pathname + location.hash) return false;
+  const url = full(r);
+  if (url === location.pathname + location.search + location.hash) return false;
   history[push ? 'pushState' : 'replaceState'](null, '', url);
   return true;
 };
@@ -70,7 +72,7 @@ const skriv = (r: string, push: boolean) => {
 export function nav(r: string) { skriv(r, true); meld(); }
 
 /** Full lenke til en intern rute, til deling. */
-export const lenke = (r: string) => location.origin + rot() + pen(r);
+export const lenke = (r: string) => location.origin + full(r);
 
 /** Kalles når dataene er lest inn: gamle #-adresser gjøres lesbare, og lenker og tilbakeknappen fanges opp. */
 export function setupUrl(res: Resolver) {
