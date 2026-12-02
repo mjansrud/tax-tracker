@@ -117,7 +117,7 @@ for (const [orgnr, o] of rå) {
     s: o.strommer.sort((a, b) => b.belop - a.belop), sum: { aar, kontrakt, kontraktDelt, kontraktFra: ks?.fra ?? kontraktStrom[0]?.fraPeriode ?? null, skatt },
     prosjekter: o.prosjekter, r: rr, dfo: dfo.has(orgnr) ? { navn: dfo.get(orgnr).navn, node: dfo.get(orgnr).node, aar: dfo.get(orgnr).aar } : null,
     ledere: lederFor(orgnr), ind: {}, merk: [],
-    ideell: IDEELL.has(orgnr) ? (({ aar, url, side, felt }) => ({ aar, url, side, felt }))(IDEELL.get(orgnr)) : null,
+    ideell: IDEELL.has(orgnr) ? (({ aar, url, side, felt, poster }) => ({ aar, url, side, felt, ...(poster ? { poster } : {}) }))(IDEELL.get(orgnr)) : null,
   });
 }
 
@@ -151,7 +151,7 @@ for (const p of profiler) {
   if (id && id.sumForbrukt > 0) {
     p.ind.adminAndel = { v: id.administrasjon / id.sumForbrukt };
     p.ind.formaalAndel = { v: (id.formaal ?? id.kostFormaal ?? id.kostFormaalAktiviteter) / id.sumForbrukt };
-    p.ind.anskaffelseAndel = { v: id.kostAnskaffelse / id.sumForbrukt };
+    if (id.kostAnskaffelse != null) p.ind.anskaffelseAndel = { v: id.kostAnskaffelse / id.sumForbrukt };
     if (!siste && id.sumAnskaffet > 0) {
       const o = off(p.ideell!.aar);
       if (o && o.sum > 0) { p.ind.offAndel = { v: o.sum / id.sumAnskaffet, sum: Math.round(o.sum), aar: o.år } as any; if (o.år !== p.ideell!.aar) p.merk.push(`offAndel:${o.år}`); }

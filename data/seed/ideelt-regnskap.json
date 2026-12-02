@@ -346,6 +346,29 @@
    }
   },
   {
+   "orgnr": "928207641",
+   "navn": "Bcc Event Sti",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/928207641/2025",
+   "side": 2,
+   "felt": {
+    "offentligeTilskudd": 27862000,
+    "andreTilskudd": 158891000,
+    "sumTilskudd": 186753000,
+    "formaalsinntekter": 88708000,
+    "opptjent": 88708000,
+    "finansinntekter": 1573000,
+    "sumAnskaffet": 277285000,
+    "kostFormaalAktiviteter": 272432000,
+    "kostFormaal": 272432000,
+    "administrasjon": 4562000,
+    "sumForbrukt": 277036000,
+    "aarsresultat": 249000,
+    "formaal": 272432000,
+    "annet": 42000
+   }
+  },
+  {
    "orgnr": "952002139",
    "navn": "Strømmestiftelsen",
    "aar": 2025,
@@ -415,6 +438,80 @@
     "aarsresultat": 7373000,
     "formaal": 168671000,
     "annet": 0
+   }
+  },
+  {
+   "orgnr": "938429863",
+   "navn": "Nasjonalforeningen for Folkehelsen",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/938429863/2025",
+   "side": 2,
+   "felt": {
+    "sumForbrukt": 202566000,
+    "administrasjon": 5548000,
+    "kostAnskaffelse": 49593000,
+    "formaal": 147425000,
+    "annet": 0,
+    "sumAnskaffet": 272869000,
+    "offentligeTilskudd": 7006000,
+    "andreTilskudd": 33578000,
+    "innsamlet": 164632000,
+    "medlemsinntekter": 2889000,
+    "aarsresultat": 70303000
+   },
+   "poster": [
+    [
+     "Kostnader ved innsamling av midler",
+     49593000
+    ],
+    [
+     "Bevilget til forskning",
+     53768000
+    ],
+    [
+     "Forebyggende arbeid",
+     7582000
+    ],
+    [
+     "Informasjon og opplysningsarbeid",
+     71063000
+    ],
+    [
+     "Diverse kostnader til formålet",
+     15012000
+    ],
+    [
+     "Administrasjon",
+     5548000
+    ]
+   ],
+   "oppstilling": "egen"
+  },
+  {
+   "orgnr": "961847818",
+   "navn": "Oslo Røde Kors",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/961847818/2025",
+   "side": 2,
+   "felt": {
+    "medlemsinntekter": 3845000,
+    "offentligeTilskudd": 48261000,
+    "andreTilskudd": 66256000,
+    "sumTilskudd": 114517000,
+    "innsamlet": 24481000,
+    "formaalsinntekter": 8035000,
+    "inntektsaktiviteter": 1214000,
+    "opptjent": 9249000,
+    "annenInntekt": 10532000,
+    "finansinntekter": 25822000,
+    "sumAnskaffet": 188446000,
+    "kostFormaalAktiviteter": 180659000,
+    "kostFormaal": 180659000,
+    "administrasjon": 4582000,
+    "sumForbrukt": 185269000,
+    "aarsresultat": 3177000,
+    "formaal": 180659000,
+    "annet": 28000
    }
   },
   {
@@ -605,6 +702,67 @@
    }
   },
   {
+   "orgnr": "980453154",
+   "navn": "Right To Play Sti",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/980453154/2025",
+   "side": 2,
+   "felt": {
+    "sumForbrukt": 45966137,
+    "administrasjon": 1203898,
+    "kostAnskaffelse": 3525002,
+    "formaal": 41237237,
+    "annet": 0,
+    "sumAnskaffet": 44628521,
+    "finansinntekter": 3765,
+    "aarsresultat": -1337616
+   },
+   "poster": [
+    [
+     "Kostnader til anskaffelse av gaver og innsamlinger",
+     1484476
+    ],
+    [
+     "Andre kostnader til anskaffelse av andre midler (sponsorer)",
+     2040526
+    ],
+    [
+     "Til formålet",
+     41237237
+    ],
+    [
+     "Administrasjonskostnader",
+     1203898
+    ]
+   ],
+   "oppstilling": "egen"
+  },
+  {
+   "orgnr": "970168990",
+   "navn": "Norges Husflidslag",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/970168990/2025",
+   "side": 2,
+   "felt": {
+    "medlemsinntekter": 11398775,
+    "offentligeTilskudd": 22980274,
+    "andreTilskudd": 3967336,
+    "sumTilskudd": 26947610,
+    "formaalsinntekter": 2143329,
+    "inntektsaktiviteter": 367879,
+    "opptjent": 2511208,
+    "finansinntekter": 733819,
+    "sumAnskaffet": 41591412,
+    "kostFormaalAktiviteter": 27990649,
+    "kostFormaal": 27990649,
+    "administrasjon": 12937937,
+    "sumForbrukt": 40928586,
+    "aarsresultat": 662826,
+    "formaal": 27990649,
+    "annet": 0
+   }
+  },
+  {
    "orgnr": "971432454",
    "navn": "Kfuk-Kfum Global",
    "aar": 2025,
@@ -668,6 +826,51 @@
     "aarsresultat": 3394586,
     "formaal": 25015029,
     "annet": 1281
+   }
+  },
+  {
+   "orgnr": "988144800",
+   "navn": "Frivillighet Norge",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/988144800/2025",
+   "side": 2,
+   "felt": {
+    "medlemsinntekter": 3988736,
+    "offentligeTilskudd": 19503678,
+    "andreTilskudd": 796249,
+    "sumTilskudd": 20299927,
+    "formaalsinntekter": 2089271,
+    "opptjent": 2089271,
+    "finansinntekter": 473495,
+    "sumAnskaffet": 26895893,
+    "kostFormaalAktiviteter": 23445801,
+    "kostFormaal": 23445801,
+    "administrasjon": 2962537,
+    "sumForbrukt": 26458195,
+    "aarsresultat": 437698,
+    "formaal": 23445801,
+    "annet": 49857
+   }
+  },
+  {
+   "orgnr": "982929474",
+   "navn": "Etisk Handel Norge",
+   "aar": 2025,
+   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/982929474/2025",
+   "side": 2,
+   "felt": {
+    "medlemsinntekter": 16974055,
+    "offentligeTilskudd": 1643423,
+    "sumTilskudd": 2963943,
+    "finansinntekter": 397190,
+    "sumAnskaffet": 22161174,
+    "kostFormaalAktiviteter": 17141986,
+    "kostFormaal": 17141986,
+    "administrasjon": 4287632,
+    "sumForbrukt": 21429618,
+    "aarsresultat": 731556,
+    "formaal": 17141986,
+    "annet": 0
    }
   },
   {
@@ -892,28 +1095,6 @@
    "grunn": "ingen årsregnskap å hente"
   },
   {
-   "orgnr": "928207641",
-   "navn": "Bcc Event Sti",
-   "aar": 2025,
-   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/928207641/2025",
-   "side": 2,
-   "grunn": "delsummene stemmer ikke med sum forbrukte midler",
-   "lest": {
-    "offentligeTilskudd": 27862000,
-    "andreTilskudd": 158891000,
-    "sumTilskudd": 186753000,
-    "formaalsinntekter": 88708000,
-    "opptjent": 88708000,
-    "finansinntekter": 1573000,
-    "sumAnskaffet": 277285000,
-    "kostFormaalAktiviteter": 272432000,
-    "kostFormaal": 272432000,
-    "administrasjon": 4562000,
-    "sumForbrukt": 277036000,
-    "aarsresultat": 249000
-   }
-  },
-  {
    "orgnr": "928513831",
    "navn": "Foreningen Cod Cluster",
    "grunn": "ingen årsregnskap å hente"
@@ -932,13 +1113,6 @@
    "orgnr": "935602300",
    "navn": "Byåsen Idrettslag",
    "grunn": "ingen årsregnskap å hente"
-  },
-  {
-   "orgnr": "938429863",
-   "navn": "Nasjonalforeningen for Folkehelsen",
-   "aar": 2025,
-   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/938429863/2025",
-   "grunn": "fant ikke aktivitetsregnskap (trolig ikke ideell oppstilling)"
   },
   {
    "orgnr": "939483136",
@@ -1037,32 +1211,6 @@
    "grunn": "ingen årsregnskap å hente"
   },
   {
-   "orgnr": "961847818",
-   "navn": "Oslo Røde Kors",
-   "aar": 2025,
-   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/961847818/2025",
-   "side": 2,
-   "grunn": "delsummene stemmer ikke med sum forbrukte midler",
-   "lest": {
-    "medlemsinntekter": 3845000,
-    "offentligeTilskudd": 48261000,
-    "andreTilskudd": 66256000,
-    "sumTilskudd": 114517000,
-    "innsamlet": 24481000,
-    "formaalsinntekter": 8035000,
-    "inntektsaktiviteter": 1214000,
-    "opptjent": 9249000,
-    "annenInntekt": 10532000,
-    "finansinntekter": 25822000,
-    "sumAnskaffet": 188446000,
-    "kostFormaalAktiviteter": 180659000,
-    "kostFormaal": 180659000,
-    "administrasjon": 4582000,
-    "sumForbrukt": 185269000,
-    "aarsresultat": 3177000
-   }
-  },
-  {
    "orgnr": "969159570",
    "navn": "Norges Miljø- og Biovitenskapelige Universitet (Nmbu)",
    "grunn": "ingen årsregnskap å hente"
@@ -1076,30 +1224,6 @@
    "orgnr": "970141669",
    "navn": "Norges Forskningsråd",
    "grunn": "ingen årsregnskap å hente"
-  },
-  {
-   "orgnr": "970168990",
-   "navn": "Norges Husflidslag",
-   "aar": 2025,
-   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/970168990/2025",
-   "side": 2,
-   "grunn": "delsummene stemmer ikke med sum forbrukte midler",
-   "lest": {
-    "medlemsinntekter": 11398775,
-    "offentligeTilskudd": 22980274,
-    "andreTilskudd": 3967336,
-    "sumTilskudd": 26947610,
-    "formaalsinntekter": 2143329,
-    "inntektsaktiviteter": 367879,
-    "opptjent": 2511208,
-    "finansinntekter": 733819,
-    "sumAnskaffet": 41591412,
-    "kostFormaalAktiviteter": 27990649,
-    "kostFormaal": 27990649,
-    "administrasjon": 12937937,
-    "sumForbrukt": 40928586,
-    "aarsresultat": 662826
-   }
   },
   {
    "orgnr": "970188290",
@@ -1533,13 +1657,6 @@
    "grunn": "fant ikke aktivitetsregnskap (trolig ikke ideell oppstilling)"
   },
   {
-   "orgnr": "980453154",
-   "navn": "Right To Play Sti",
-   "aar": 2025,
-   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/980453154/2025",
-   "grunn": "fant ikke aktivitetsregnskap (trolig ikke ideell oppstilling)"
-  },
-  {
    "orgnr": "982044804",
    "navn": "Harry Benjamin Ressurssenter Hbrs",
    "grunn": "ingen årsregnskap å hente"
@@ -1555,26 +1672,6 @@
    "orgnr": "982923875",
    "navn": "Akademisk Studieforbund",
    "grunn": "ingen årsregnskap å hente"
-  },
-  {
-   "orgnr": "982929474",
-   "navn": "Etisk Handel Norge",
-   "aar": 2025,
-   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/982929474/2025",
-   "side": 2,
-   "grunn": "delsummene stemmer ikke med sum forbrukte midler",
-   "lest": {
-    "medlemsinntekter": 16974055,
-    "offentligeTilskudd": 1643423,
-    "sumTilskudd": 2963943,
-    "finansinntekter": 397190,
-    "sumAnskaffet": 22161174,
-    "kostFormaalAktiviteter": 17141986,
-    "kostFormaal": 17141986,
-    "administrasjon": 4287632,
-    "sumForbrukt": 21429618,
-    "aarsresultat": 731556
-   }
   },
   {
    "orgnr": "983424570",
@@ -1670,29 +1767,6 @@
    "orgnr": "988012203",
    "navn": "Det Albanske Kultur- og Trossamfunn i Østfold",
    "grunn": "ingen årsregnskap å hente"
-  },
-  {
-   "orgnr": "988144800",
-   "navn": "Frivillighet Norge",
-   "aar": 2025,
-   "url": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/988144800/2025",
-   "side": 2,
-   "grunn": "delsummene stemmer ikke med sum forbrukte midler",
-   "lest": {
-    "medlemsinntekter": 3988736,
-    "offentligeTilskudd": 19503678,
-    "andreTilskudd": 796249,
-    "sumTilskudd": 20299927,
-    "formaalsinntekter": 2089271,
-    "opptjent": 2089271,
-    "finansinntekter": 473495,
-    "sumAnskaffet": 26895893,
-    "kostFormaalAktiviteter": 23445801,
-    "kostFormaal": 23445801,
-    "administrasjon": 2962537,
-    "sumForbrukt": 26458195,
-    "aarsresultat": 437698
-   }
   },
   {
    "orgnr": "988983837",

@@ -31,7 +31,7 @@ export interface Profil { slug?: string; orgnr: string; navn: string; form: stri
   ledere: { rolle: string; navn: string; aar: number; helaar: boolean; total: number; fast: number | null; topp: boolean; url: string; kildeTekst?: string; merknad?: string }[];
   ind: Record<string, Ind>; merk: string[]; avvik: string[];
   /** Aktivitetsregnskap for ideelle organisasjoner, lest fra årsregnskapet */
-  ideell?: { aar: number; url: string; side: number; felt: Record<string, number> } | null }
+  ideell?: { aar: number; url: string; side: number; felt: Record<string, number>; poster?: [string, number][] } | null }
 
 const base = (p: string) => new URL(`data/mottakere/${p}`, document.baseURI);
 let indeks: Promise<Indeks> | null = null;
@@ -115,10 +115,11 @@ export function profilHtml(p: Profil, meta: Meta, kildeUrl: (k: string) => strin
   const aktivitet = id && idf ? (() => {
     const linje = (navn: string, v: number | undefined, tot: number) => v ? `<li><span style="flex:1;color:inherit">${navn}</span><span>${fmtKr(v)} <span class="sure">(${p1(v / tot)})</span></span></li>` : '';
     const inn = idf.sumAnskaffet, ut = idf.sumForbrukt, formaal = idf.formaal ?? idf.kostFormaal ?? idf.kostFormaalAktiviteter;
-    const bar = [[formaal, 'Formålet', 'var(--sky)'], [idf.kostAnskaffelse, 'Skaffe midler', 'var(--mut)'], [idf.administrasjon, 'Administrasjon', 'var(--acc)']]
+    const bar = [[formaal, 'Formålet', 'var(--sky)'], [idf.kostAnskaffelse ?? 0, 'Skaffe midler', 'var(--mut)'], [idf.administrasjon, 'Administrasjon', 'var(--acc)']]
       .map(([v, l, c]) => `<i style="width:${(100 * (v as number) / ut).toFixed(1)}%;background:${c}" title="${l}: ${fmtKr(v as number)}"></i>`).join('');
     return `<h3>Hva pengene brukes til (${id.aar})</h3><div class="abar">${bar}</div>
       <ul class="lst">${linje('Til formålet', formaal, ut)}${linje('Til å skaffe midler (innsamling, inntektsskapende aktiviteter)', idf.kostAnskaffelse, ut)}${linje('Administrasjon', idf.administrasjon, ut)}${linje('Andre kostnader (ikke fordelt i oppstillingen)', idf.annet, ut)}
+      ${id.poster ? `</ul><p class="sub">Slik står kostnadene i organisasjonens egen oppstilling:</p><ul class="lst">${id.poster.map(([n, v]) => linje(esc(n), v, ut)).join('')}` : ''}
       <li><span style="flex:1;color:inherit"><b>Sum forbrukte midler</b></span><span><b>${fmtKr(ut)}</b></span></li></ul>
       ${inn ? `<h3>Hvor pengene kommer fra (${id.aar})</h3><ul class="lst">${linje('Offentlige tilskudd', idf.offentligeTilskudd, inn)}${linje('Andre tilskudd', idf.andreTilskudd, inn)}${linje('Innsamlede midler og gaver', idf.innsamlet, inn)}${linje('Medlemsinntekter', idf.medlemsinntekter, inn)}${linje('Opptjente inntekter (salg, aktiviteter)', idf.opptjent ?? ((idf.formaalsinntekter ?? 0) + (idf.inntektsaktiviteter ?? 0) || undefined), inn)}${linje('Finans- og investeringsinntekter', idf.finansinntekter, inn)}
       <li><span style="flex:1;color:inherit"><b>Sum anskaffede midler</b></span><span><b>${fmtKr(inn)}</b></span></li></ul>` : ''}
@@ -179,9 +180,14 @@ export function pengeneUt(p: Profil, I: Indeks, inn: number, dim?: string): Ut |
   }
   if (valgt !== 'regnskap') return null;
   const f = p.ideell?.felt;
+  if (f?.sumForbrukt && p.ideell!.poster?.length) {
+    const l: [string, string, number, boolean][] = p.ideell!.poster.map(([n, v], i) => ['ut-post-' + i, n, v, false]);
+    if ((f.aarsresultat ?? 0) > 0) l.push(['ut-resultat', 'Overskudd (til formålskapitalen)', f.aarsresultat, false]);
+    return ut(l, `Til høyre: kostnadene til ${p.navn} i ${p.ideell!.aar}, slik de står i organisasjonens egen oppstilling i årsregnskapet. Bredden er fordelingen, lagt på det offentlige beløpet til venstre.`);
+  }
   if (f?.sumForbrukt) {
     const formaal = f.formaal ?? f.kostFormaal ?? f.kostFormaalAktiviteter;
-    return ut([['ut-formaal', 'Til formålet', formaal, false], ['ut-anskaffelse', 'Til å skaffe midler', f.kostAnskaffelse, false], ['ut-adm', 'Administrasjon', f.administrasjon, false],
+    return ut([['ut-formaal', 'Til formålet', formaal, false], ['ut-anskaffelse', 'Til å skaffe midler', f.kostAnskaffelse ?? 0, false], ['ut-adm', 'Administrasjon', f.administrasjon, false],
       ['ut-annet', 'Andre kostnader', f.annet ?? 0, false], ['ut-resultat', 'Overskudd (til formålskapitalen)', Math.max(0, f.aarsresultat ?? 0), false]],
       `Til høyre: hva ${p.navn} brukte alle sine midler på i ${p.ideell!.aar}, fra aktivitetsregnskapet. Bredden er fordelingen, lagt på det offentlige beløpet til venstre.`);
   }
