@@ -42,7 +42,9 @@ const linjer = (s: string, px: number, plass: number): string[] => {
   // Siste ordgrense der første linje får plass
   let i = -1;
   for (let j = s.indexOf(' '); j > 0; j = s.indexOf(' ', j + 1)) { if (bredde(s.slice(0, j)) <= px) i = j; else break; }
-  if (i > 0 && s.slice(i).trim() !== '›') return [s.slice(0, i), cut(s.slice(i).trim(), px)];
+  // Tre linjer når det er god plass i høyden og resten ellers ville blitt kuttet («Regionale / helseforetak / (sykehusene) ›»)
+  const rest = (r: string) => (plass >= 70 && bredde(r) > px ? linjer(r, px, 46) : [r.endsWith(' ›') && bredde(r.slice(0, -2)) <= px ? r : cut(r, px)]);
+  if (i > 0 && s.slice(i).trim() !== '›') return [s.slice(0, i), ...rest(s.slice(i).trim())];
   if (i > 0) return [s]; // bare «›» igjen: la det stikke litt ut heller enn å kutte navnet
   // Bare «›» stikker ut: la det heller stikke litt ut enn å dele ordet («Folketrygde-n»)
   if (s.endsWith(' ›') && bredde(s.slice(0, -2)) <= px) return [s];
@@ -57,7 +59,7 @@ const linjer = (s: string, px: number, plass: number): string[] => {
   for (let j = Math.min(k, ord.length - min); j >= min; j--) if (ledd.test(ord.slice(j))) { best = j; break; }
   if (best < 0) for (let j = Math.min(k, ord.length - min); j >= min; j--) if (!vokal(ord[j]) && vokal(ord[j + 1] ?? '') && vokal(ord[j - 1])) { best = j; break; }
   if (best < 0 || !ok(best)) best = Math.max(min, Math.min(k, ord.length - min));
-  return [s.slice(0, best) + '-', cut(s.slice(best), px)];
+  return [s.slice(0, best) + '-', ...rest(s.slice(best))];
 };
 
 interface Lay { id: string; key: string; v: number; side: 'L' | 'R'; x: number; y: number; h: number; slot: number; n: VNode; p: P }
