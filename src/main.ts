@@ -1413,15 +1413,19 @@ function kommuneHtml(kode: string, panel = false) {
 function kommuneUtvikling(kode: string, navn: string) {
   const H = G.kostra?.historikk, v = H?.kommuner[kode];
   if (!H || !v || v.filter((x) => x !== null).length < 2) return '';
-  const rader = H.aar.map((a, i) => ({ a, k: v[i], l: H.landet[i] })).filter((r) => r.k !== null) as { a: number; k: number; l: number }[];
+  const fv = H.frie?.kommuner[kode], fl = H.frie?.landet;
+  const rader = H.aar.map((a, i) => ({ a, k: v[i], l: H.landet[i], fk: fv?.[i] ?? null, fl: fl?.[i] ?? null })).filter((r) => r.k !== null) as { a: number; k: number; l: number; fk: number | null; fl: number | null }[];
   const f = rader[0], s = rader[rader.length - 1];
   const vekst = (x: number, y: number) => `${y >= x ? '+' : '−'}${pct(Math.abs(y / x - 1))}`;
-  const mot = (r: { k: number; l: number }) => { const d = r.k / r.l - 1; return Math.abs(d) < 0.005 ? 'som landet' : `${pct(Math.abs(d))} ${d > 0 ? 'over' : 'under'}`; };
+  const mot = (k: number, l: number) => { const d = k / l - 1; return Math.abs(d) < 0.005 ? 'som landet' : `${pct(Math.abs(d))} ${d > 0 ? 'over' : 'under'}`; };
+  const motL = (k: number, l: number) => (mot(k, l) === 'som landet' ? 'omtrent som landet' : `${mot(k, l)} landet`);
   const maks = Math.max(...rader.map((r) => Math.max(r.k, r.l)));
+  const harFrie = rader.some((r) => r.fk !== null && r.fl !== null);
+  const fs = [...rader].reverse().find((r) => r.fk !== null && r.fl !== null);
   return `<h4>Utviklingen ${f.a}–${s.a}</h4>
-    <p>Fra ${f.a} til ${s.a} endret netto driftsutgifter per innbygger seg med <b>${vekst(f.k, s.k)}</b> i ${esc(navn)} og ${vekst(f.l, s.l)} i hele landet. ${esc(navn)} lå ${mot(f) === 'som landet' ? 'omtrent som landet' : `${mot(f)} landet`} i ${f.a} og ${mot(s) === 'som landet' ? 'omtrent som landet' : mot(s)} i ${s.a}.</p>
-    <div class="scroll"><table class="ktab kutv"><thead><tr><th>År</th><th class="num">${esc(navn)}</th><th class="num">Landet</th><th class="num">Mot landet</th><th class="kbar"><span class="vh">Stolpe</span></th></tr></thead><tbody>${rader.map((r) => `<tr><td>${r.a}</td><td class="num"><b>${nok(r.k)}</b></td><td class="num">${nok(r.l)}</td><td class="num">${mot(r)}</td><td class="kbar"><div class="kb" title="${esc(navn)} ${r.a}"><i style="width:${(r.k / maks * 100).toFixed(1)}%"></i><b style="left:${(r.l / maks * 100).toFixed(1)}%"></b></div></td></tr>`).join('')}</tbody></table></div>
-    <p class="sub">Løpende kroner, ikke justert for prisvekst; derfor er sammenligningen med landet hvert år det sikreste. Streken er landet. Samme tjenesteområder som over.${H.grenseendring[kode] ? ` ${esc(H.grenseendring[kode])}` : ''} Kilde: <a href="${esc(H.kilde.url)}" rel="noopener">${esc(H.kilde.tittel)}</a>.</p>`;
+    <p>Fra ${f.a} til ${s.a} endret netto driftsutgifter per innbygger seg med <b>${vekst(f.k, s.k)}</b> i ${esc(navn)} og ${vekst(f.l, s.l)} i hele landet. ${esc(navn)} lå ${motL(f.k, f.l)} i ${f.a} og ${mot(s.k, s.l) === 'som landet' ? 'omtrent som landet' : mot(s.k, s.l)} i ${s.a}.${fs ? ` De frie inntektene (skatt og rammetilskudd) var ${nok(fs.fk!)} per innbygger i ${fs.a}, ${motL(fs.fk!, fs.fl!)}.` : ''}</p>
+    <div class="scroll"><table class="ktab kutv"><thead><tr><th>År</th><th class="num">Utgifter, ${esc(navn)}</th><th class="num fm">Utgifter, landet</th><th class="num">Utgifter mot landet</th>${harFrie ? `<th class="num">Frie inntekter, ${esc(navn)}</th><th class="num fm">Frie inntekter, landet</th>` : ''}<th class="kbar"><span class="vh">Stolpe</span></th></tr></thead><tbody>${rader.map((r) => `<tr><td>${r.a}</td><td class="num"><b>${nok(r.k)}</b></td><td class="num fm">${nok(r.l)}</td><td class="num">${mot(r.k, r.l)}</td>${harFrie ? `<td class="num">${r.fk !== null ? nok(r.fk) : '–'}</td><td class="num fm">${r.fl !== null ? nok(r.fl) : '–'}</td>` : ''}<td class="kbar"><div class="kb" title="${esc(navn)} ${r.a}"><i style="width:${(r.k / maks * 100).toFixed(1)}%"></i><b style="left:${(r.l / maks * 100).toFixed(1)}%"></b></div></td></tr>`).join('')}</tbody></table></div>
+    <p class="sub">Kroner per innbygger, løpende kroner, ikke justert for prisvekst; derfor er sammenligningen med landet hvert år det sikreste. Stolpen er utgiftene, og streken er landet. Utgiftene gjelder samme tjenesteområder som over.${harFrie ? ' Frie inntekter er skatt og rammetilskudd. Utgiftene dekkes også av andre inntekter, som øremerkede tilskudd, så de to tallene er ikke like.' : ''}${H.grenseendring[kode] ? ` ${esc(H.grenseendring[kode])}` : ''} Kilder: <a href="${esc(H.kilde.url)}" rel="noopener">${esc(H.kilde.tittel)}</a>${H.frie ? `, <a href="${esc(H.frie.kilde.url)}" rel="noopener">${esc(H.frie.kilde.tittel)}</a>` : ''}.</p>`;
 }
 
 /** «Hva betyr dette for deg?» for kommunen: kommuneskatten av lønna (src/dinskatt.ts) fordelt som kommunens netto driftsutgifter. */

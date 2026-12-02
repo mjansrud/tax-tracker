@@ -104,7 +104,9 @@ export interface Kostra {
   omrader: { id: string; navn: string; netto1000: number | null; nettoForrige1000: number | null; perInnbygger: number | null }[];
   median: (number | null)[];
   /** Netto driftsutgifter per innbygger, alle tjenesteområdene til sammen, de siste årene (data/seed/kostra-historikk.json) */
-  historikk?: { aar: number[]; landet: number[]; kommuner: Record<string, (number | null)[]>; grenseendring: Record<string, string>; kilde: { tittel: string; url: string } };
+  historikk?: { aar: number[]; landet: number[]; kommuner: Record<string, (number | null)[]>; grenseendring: Record<string, string>; kilde: { tittel: string; url: string };
+    /** Frie inntekter (skatt og rammetilskudd) per innbygger, samme år */
+    frie?: { landet: number[]; kommuner: Record<string, (number | null)[]>; kilde: { tittel: string; url: string } } };
   kommuner: Record<string, { navn: string; v: (number | null)[] }>;
 }
 
