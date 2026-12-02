@@ -376,3 +376,8 @@ details.metode{margin-top:16px}details.metode summary{cursor:pointer;font-weight
 .toc #hits{display:block;padding:6px;overflow:auto;gap:0}
 .toc #hits[hidden]{display:none}
 @media (max-width:600px){ .bar .brand{grid-column:1} .bar{align-items:center} }
+/* Dimensjonsvelgeren: én rad som kan rulles sidelengs, så strømmen ikke skyves ned */
+.dims{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.dims::-webkit-scrollbar{display:none}
+.dims button,.dims span{flex:none;white-space:nowrap}
+@media (max-width:600px){html{scroll-padding-top:150px}}

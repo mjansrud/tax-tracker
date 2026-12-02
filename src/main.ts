@@ -753,6 +753,8 @@ function route() {
 
 // ---------- Søk ----------
 let mottRader: mott.Rad[] = [];
+/** Rull slik at brødsmulene og dimensjonsvalget står øverst under menylinjen. */
+const visFlyt = () => requestAnimationFrame(() => document.querySelector('.crumbrow')?.scrollIntoView({ block: 'start' }));
 function setupSearch() {
   const q = $<HTMLInputElement>('q'), hits = $('hits');
   const norm = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '');
@@ -800,10 +802,10 @@ function setupSearch() {
       e.preventDefault(); sel = (sel + (e.key === 'ArrowDown' ? 1 : -1) + res.length) % res.length;
       hits.querySelectorAll('li').forEach((li, i) => li.setAttribute('aria-selected', String(i === sel)));
       q.setAttribute('aria-activedescendant', 'hit' + sel);
-    } else if (e.key === 'Enter' && res[sel]) { const id = res[sel].id; go(id); q.value = ''; hits.hidden = true; if (!id.startsWith('#')) $('stage').scrollIntoView({ block: 'nearest' }); }
+    } else if (e.key === 'Enter' && res[sel]) { const id = res[sel].id; go(id); q.value = ''; hits.hidden = true; q.blur(); if (!id.startsWith('#')) visFlyt(); }
     else if (e.key === 'Escape') hits.hidden = true;
   });
-  hits.addEventListener('click', (e) => { const li = (e.target as Element).closest('[data-go]') as HTMLElement | null; if (li) { go(li.dataset.go!); q.value = ''; hits.hidden = true; } });
+  hits.addEventListener('click', (e) => { const li = (e.target as Element).closest('[data-go]') as HTMLElement | null; if (li) { const id = li.dataset.go!; go(id); q.value = ''; hits.hidden = true; q.blur(); if (!id.startsWith('#')) visFlyt(); } });
   document.addEventListener('click', (e) => { if (!(e.target as Element).closest('.search')) hits.hidden = true; });
 }
 
