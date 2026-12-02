@@ -42,6 +42,8 @@ Filen heter `avvik-<type>-<dato>.csv`. Fra «Alle» får du alle listene i én f
 | `politi` | Politi | Hvor langt distriktet ligger fra midten av de andre distriktene på målet i `tall_forklaring`, som andel |
 | `tingretter` | Tingretter | Hvor mye lengre (+) eller kortere (−) saksbehandlingstiden er enn midten av de andre tingrettene, som andel |
 | `universiteter` | Universiteter | Hvor langt driftskostnaden ligger fra det studiepoeng og publiseringspoeng tilsier, som andel (0,37 = 37 % over) |
+| `skoler` | Skoler | Hvor mye mer (+) eller mindre (−) kommunen bruker på grunnskolen per innbygger 6–15 år enn midten av like kommuner, som andel |
+| `sykehjem` | Sykehjem | Hvor mye mer (+) eller mindre (−) en kommunal sykehjemsplass koster enn midten av like kommuner, som andel |
 | `mottakere` | Mottakere | Offentlige penger til mottakeren (tilskudd, bevilgninger og kontrakter), kr. 0 betyr at beløpet ikke er oppgitt i kildene, ikke at mottakeren fikk 0 kr |
 | `lederlonn` | Lederlønn | Topplederens godtgjørelse delt på lønnskostnaden per ansatt |
 | `flere` | På flere lister | (tom) Antall lister står i `tall` |
@@ -84,6 +86,15 @@ for begge årene. `avvik` er «høyere», «lavere» eller tom. Modellen står i
 
 Én rad per politidistrikt (12) og per tingrett (23), med tallene, midten av de andre og `avvik_*` («høyere»/«lavere» eller
 «lengre»/«kortere», eller tom). Politidistriktene har også kostnad per innbygger og oppklaringsprosent uten trafikk og rus.
+
+## Grunnskolen (`data/innsikt/grunnskole.csv`) og sykehjemmene (`data/innsikt/sykehjem.csv`)
+
+Én rad per kommune. Grunnskolen har netto driftsutgifter per innbygger 6–15 år for de to siste årene med midten av like kommuner
+(samme KOSTRA-gruppe) og forskjellen i prosent, og Udirs skolebidrag for ungdomstrinnet for de to siste periodene med nedre og
+øvre grense, antall elever og faktiske og forventede karakterpoeng. Sykehjemmene har kostnad per kommunal plass for de to siste
+årene med midten av like kommuner, og legetimer og fysioterapitimer per beboer per uke, andel langtidsbeboere vurdert av lege
+og andel enerom med bad, hver med midten av like kommuner ved siden av. `avvik` er tom eller sier hvilken retning
+(«dyrere og svakere», «dyrere uten mer helsehjelp» og så videre). Reglene står i JSON-filene (`regel`).
 
 ## Funnene (`data/innsikt/<id>.csv`)
 

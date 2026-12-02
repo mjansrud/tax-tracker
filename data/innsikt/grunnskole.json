@@ -1,0 +1,111 @@
+{
+ "id": "grunnskole",
+ "tema": "Kommuner",
+ "tittel": "Kommuner som bruker mer på skolen, løfter ikke elevene mer. I 5 kommuner som bruker minst 10 % mer enn like kommuner, får elevene lavere karakterer enn bakgrunnen tilsier, to perioder på rad",
+ "tall": {
+  "verdi": 6,
+  "enhet": "kommuner",
+  "tekst": "6 kommuner skiller seg ut på kostnad og skolebidrag"
+ },
+ "ingress": "Vi har sammenlignet hva 320 kommuner bruker på grunnskolen per innbygger 6–15 år med Udirs skolebidrag for ungdomstrinnet, som viser om elevene får bedre eller dårligere karakterer enn foreldrenes utdanning og andre bakgrunnsforhold tilsier. Det er nesten ingen sammenheng mellom de to (korrelasjon −0,05, der 0 er ingen sammenheng). Av de 69 kommunene som brukte minst 10 % mer enn like kommuner i 2025, hadde 8 et skolebidrag klart over null og 17 klart under null. Kvinnherad brukte 20 % mer enn like kommuner, og elevene fikk 1,1 karakterpoeng mindre enn forventet.",
+ "hvorfor_viktig": "Grunnskolen er kommunenes største tjenesteområde etter helse og omsorg. Skolebidraget er det beste offentlige målet på hva skolen tilfører, fordi det tar hensyn til elevenes bakgrunn.",
+ "metode": "Netto driftsutgifter til grunnskolesektoren (funksjon 202, 215, 222 og 223) per innbygger 6–15 år fra KOSTRA, 2024 og 2025. Hver kommune sammenlignes med midten (medianen) av de andre kommunene i samme KOSTRA-gruppe (Oslo med gruppe 12). Skolebidraget for ungdomstrinnet er fra Udir, offentlige skoler, periodene 2023+2024 og 2024+2025. Udir regner ut forventede karakterpoeng ut fra foreldrenes utdanning og inntekt, innvandringsbakgrunn og om eleven bor med begge foreldrene, og skolebidraget er faktiske minus forventede poeng. Et skolebidrag er klart under (over) null når Udirs øvre (nedre) grense er under (over) null. Avvik: minst 10 % mer enn like kommuner begge årene og skolebidrag klart under null begge periodene, eller minst 10 % mindre og klart over null.",
+ "tabell": [
+  {
+   "Kommune": "Kvinnherad",
+   "Kr per innbygger 6–15 år, 2025": "210 000 kr",
+   "Like kommuner": "174 000 kr",
+   "Forskjell": "20 %",
+   "Skolebidrag 2024+2025": "−1,1"
+  },
+  {
+   "Kommune": "Hjelmeland",
+   "Kr per innbygger 6–15 år, 2025": "259 000 kr",
+   "Like kommuner": "219 000 kr",
+   "Forskjell": "18 %",
+   "Skolebidrag 2024+2025": "−2,5"
+  },
+  {
+   "Kommune": "Bø",
+   "Kr per innbygger 6–15 år, 2025": "229 000 kr",
+   "Like kommuner": "199 000 kr",
+   "Forskjell": "15 %",
+   "Skolebidrag 2024+2025": "−4,3"
+  },
+  {
+   "Kommune": "Voss",
+   "Kr per innbygger 6–15 år, 2025": "185 000 kr",
+   "Like kommuner": "162 000 kr",
+   "Forskjell": "15 %",
+   "Skolebidrag 2024+2025": "−2,0"
+  },
+  {
+   "Kommune": "Tvedestrand",
+   "Kr per innbygger 6–15 år, 2025": "200 000 kr",
+   "Like kommuner": "175 000 kr",
+   "Forskjell": "14 %",
+   "Skolebidrag 2024+2025": "−2,4"
+  }
+ ],
+ "tabell_tittel": "Dyrere enn like kommuner, og lavere skolebidrag enn forventet",
+ "tabell_under": [
+  {
+   "Kommune": "Sula",
+   "Kr per innbygger 6–15 år, 2025": "146 000 kr",
+   "Like kommuner": "175 000 kr",
+   "Forskjell": "−17 %",
+   "Skolebidrag 2024+2025": "+2,1"
+  }
+ ],
+ "tabell_under_tittel": "Billigere enn like kommuner, og høyere skolebidrag",
+ "kilder": [
+  {
+   "tittel": "SSB tabell 12255: Utvalgte nøkkeltall for grunnskole (KOSTRA)",
+   "url": "https://www.ssb.no/statbank/table/12255",
+   "hentet": "2026-06-15",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "Udir: Skolebidrag ungdomstrinnet, per kommune, offentlige skoler",
+   "url": "https://www.udir.no/tall-og-forskning/statistikk/statistikk-grunnskole/skolebidrag-ungdomstrinnet/",
+   "hentet": "2026-12-02",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "SSB KLASS 112: KOSTRA-kommunegruppering",
+   "url": "https://www.ssb.no/klass/klassifikasjoner/112",
+   "lisens": "NLOD"
+  }
+ ],
+ "forbehold": [
+  "Kostnaden gjelder hele grunnskolen (1.–10. trinn), skoleskyss og skolelokaler, mens skolebidraget bare gjelder ungdomstrinnet.",
+  "Kostnaden er per innbygger 6–15 år, ikke per elev. Kommuner med mange elever i private skoler får lavere kostnad per innbygger, men skolebidraget her gjelder bare offentlige skoler.",
+  "Små kommuner har få elever, så skolebidraget svinger mye fra år til år. Derfor må det være klart under (over) null i to perioder på rad. Udir publiserer ikke tall for kommuner med færre enn 20 elever.",
+  "Spredt bosetting gir mange små skoler, og det koster mer per elev uten at driften er dårligere. KOSTRA-gruppen tar hensyn til størrelse og økonomi, ikke til avstander.",
+  "Skolebidraget måler karakterer. Det sier ikke noe om trivsel, læringsmiljø eller hvor godt skolen tar vare på elever med store behov."
+ ],
+ "legitime_forklaringer": [
+  "Mange elever med spesialundervisning eller forsterket norskopplæring gir høyere kostnad. Andelene står i KOSTRA (tabell 12255).",
+  "Små skoler med få elever per lærer er dyrere, og kan være et bevisst valg for å ha skole nær der folk bor.",
+  "Et lavt skolebidrag ett år kan komme av et lite og spesielt kull."
+ ],
+ "vinkler_for_presse": [
+  "Kvinnherad: hva går pengene til, og hvorfor gir det ikke bedre resultater?",
+  "Hva gjør kommunene som bruker lite og likevel løfter elevene mer enn forventet?",
+  "Sammenlign skolebidraget på barnetrinnet (nasjonale prøver) med ungdomstrinnet i samme kommune."
+ ],
+ "etterprov": "Kostnad: SSB tabell 12255, «Netto driftsutgifter til grunnskolesektor per innbygger 6-15 år». Skolebidrag: Udirs statistikkportal, rapporten «Skolebidrag ungdomstrinnet», enhetsnivå kommune, eierform offentlig, periodene 2023+2024 og 2024+2025.",
+ "skript": "analyse/skoler.py",
+ "aar": 2025,
+ "perioder": [
+  "2023+2024",
+  "2024+2025"
+ ],
+ "kostra_oppdatert": "2026-06-15",
+ "hentet": "2026-12-02",
+ "regel": {
+  "grense": 0.1
+ },
+ "csv": "data/innsikt/grunnskole.csv",
+ "grunnlag_hentet": "2026-12-01"
+}

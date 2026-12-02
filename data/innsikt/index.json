@@ -411,6 +411,57 @@
      }
     ]
    }
+  },
+  {
+   "id": "grunnskole",
+   "tema": "Kommuner",
+   "tittel": "Kommuner som bruker mer på skolen, løfter ikke elevene mer. I 5 kommuner som bruker minst 10 % mer enn like kommuner, får elevene lavere karakterer enn bakgrunnen tilsier, to perioder på rad",
+   "tall": {
+    "verdi": 6,
+    "enhet": "kommuner",
+    "tekst": "6 kommuner skiller seg ut på kostnad og skolebidrag"
+   },
+   "ingress": "Vi har sammenlignet hva 320 kommuner bruker på grunnskolen per innbygger 6–15 år med Udirs skolebidrag for ungdomstrinnet, som viser om elevene får bedre eller dårligere karakterer enn foreldrenes utdanning og andre bakgrunnsforhold tilsier. Det er nesten ingen sammenheng mellom de to (korrelasjon −0,05, der 0 er ingen sammenheng). Av de 69 kommunene som brukte minst 10 % mer enn like kommuner i 2025, hadde 8 et skolebidrag klart over null og 17 klart under null. Kvinnherad brukte 20 % mer enn like kommuner, og elevene fikk 1,1 karakterpoeng mindre enn forventet.",
+   "fil": "data/innsikt/grunnskole.json",
+   "csv": "data/innsikt/grunnskole.csv",
+   "skript": "analyse/skoler.py",
+   "datagrunnlag": {
+    "kilder": [
+     {
+      "kilde": "KOSTRA fra SSB",
+      "periode": "2024–2025",
+      "publisert": "2026-06-15"
+     },
+     {
+      "kilde": "skolebidrag fra Udir",
+      "periode": "2023+2024 og 2024+2025",
+      "hentet": "2026-12-02"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sykehjem",
+   "tema": "Kommuner",
+   "tittel": "28 kommuner betaler minst 25 % mer per sykehjemsplass enn like kommuner. I 5 av dem får beboerne likevel ikke mer tid med lege eller fysioterapeut",
+   "tall": {
+    "verdi": 10,
+    "enhet": "kommuner",
+    "tekst": "10 kommuner skiller seg ut på kostnad og helsehjelp i sykehjem"
+   },
+   "ingress": "En sykehjemsplass kostet 1 735 000 kr i midten av kommunene i 2025. Vi har sammenlignet hver kommune med like kommuner i samme KOSTRA-gruppe, og sett kostnaden opp mot hvor mange timer med lege og fysioterapeut beboerne får hver uke. 28 kommuner betalte minst 25 % mer per plass både i 2024 og 2025. I 5 av dem fikk beboerne like mye eller mindre tid med både lege og fysioterapeut som i like kommuner. Rindal betalte 2 346 000 kr per plass, 36 % mer enn like kommuner.",
+   "fil": "data/innsikt/sykehjem.json",
+   "csv": "data/innsikt/sykehjem.csv",
+   "skript": "analyse/sykehjem.py",
+   "datagrunnlag": {
+    "kilder": [
+     {
+      "kilde": "KOSTRA fra SSB",
+      "periode": "2024–2025",
+      "publisert": "2026-06-15"
+     }
+    ]
+   }
   }
  ]
 }

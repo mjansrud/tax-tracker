@@ -1,0 +1,152 @@
+{
+ "id": "sykehjem",
+ "tema": "Kommuner",
+ "tittel": "28 kommuner betaler minst 25 % mer per sykehjemsplass enn like kommuner. I 5 av dem får beboerne likevel ikke mer tid med lege eller fysioterapeut",
+ "tall": {
+  "verdi": 10,
+  "enhet": "kommuner",
+  "tekst": "10 kommuner skiller seg ut på kostnad og helsehjelp i sykehjem"
+ },
+ "ingress": "En sykehjemsplass kostet 1 735 000 kr i midten av kommunene i 2025. Vi har sammenlignet hver kommune med like kommuner i samme KOSTRA-gruppe, og sett kostnaden opp mot hvor mange timer med lege og fysioterapeut beboerne får hver uke. 28 kommuner betalte minst 25 % mer per plass både i 2024 og 2025. I 5 av dem fikk beboerne like mye eller mindre tid med både lege og fysioterapeut som i like kommuner. Rindal betalte 2 346 000 kr per plass, 36 % mer enn like kommuner.",
+ "hvorfor_viktig": "Sykehjem er en av de største utgiftene i kommunene, og behovet vokser når befolkningen blir eldre. Hvis en dyr plass ikke gir mer helsehjelp, er det verdt å spørre hva pengene går til.",
+ "metode": "Korrigerte brutto driftsutgifter per kommunal institusjonsplass fra KOSTRA (SSB tabell 12293), 2024 og 2025. Hver kommune sammenlignes med midten (medianen) av de andre kommunene i samme KOSTRA-gruppe (Oslo med gruppe 12). Kvalitetsmålene er legetimer og fysioterapitimer per uke per beboer i sykehjem, andelen langtidsbeboere vurdert av lege siste år (tabell 12293) og andelen brukertilpassede enerom med eget bad (tabell 12209), alle for 2025. Avvik: plassen koster minst 25 % mer enn i like kommuner begge årene, og både lege- og fysioterapitimene per beboer er på eller under midten av like kommuner. Eller: minst 25 % billigere begge årene, og minst 30 % færre timer med både lege og fysioterapeut.",
+ "tabell": [
+  {
+   "Kommune": "Rindal",
+   "Kr per plass, 2025": "2 346 000 kr",
+   "Like kommuner": "1 730 000 kr",
+   "Forskjell": "36 %",
+   "Legetimer per beboer/uke (like)": "0,39 (0,51)",
+   "Fysioterapitimer (like)": "0,19 (0,40)"
+  },
+  {
+   "Kommune": "Brønnøy",
+   "Kr per plass, 2025": "2 241 000 kr",
+   "Like kommuner": "1 677 000 kr",
+   "Forskjell": "34 %",
+   "Legetimer per beboer/uke (like)": "0,52 (0,55)",
+   "Fysioterapitimer (like)": "0,17 (0,38)"
+  },
+  {
+   "Kommune": "Sunndal",
+   "Kr per plass, 2025": "2 088 000 kr",
+   "Like kommuner": "1 618 000 kr",
+   "Forskjell": "29 %",
+   "Legetimer per beboer/uke (like)": "0,46 (0,49)",
+   "Fysioterapitimer (like)": "0,25 (0,41)"
+  },
+  {
+   "Kommune": "Gamvik",
+   "Kr per plass, 2025": "2 329 000 kr",
+   "Like kommuner": "1 807 000 kr",
+   "Forskjell": "29 %",
+   "Legetimer per beboer/uke (like)": "0,31 (0,54)",
+   "Fysioterapitimer (like)": "0,00 (0,37)"
+  },
+  {
+   "Kommune": "Loppa",
+   "Kr per plass, 2025": "2 259 000 kr",
+   "Like kommuner": "1 807 000 kr",
+   "Forskjell": "25 %",
+   "Legetimer per beboer/uke (like)": "0,47 (0,54)",
+   "Fysioterapitimer (like)": "0,23 (0,37)"
+  }
+ ],
+ "tabell_tittel": "Dyrere per plass, uten mer tid med lege og fysioterapeut",
+ "tabell_under": [
+  {
+   "Kommune": "Dielddanuorri - Tjeldsund",
+   "Kr per plass, 2025": "1 315 000 kr",
+   "Like kommuner": "1 780 000 kr",
+   "Forskjell": "−26 %",
+   "Legetimer per beboer/uke (like)": "0,23 (0,49)",
+   "Fysioterapitimer (like)": "0,17 (0,42)"
+  },
+  {
+   "Kommune": "Evenes - Evenássi",
+   "Kr per plass, 2025": "1 165 000 kr",
+   "Like kommuner": "1 674 000 kr",
+   "Forskjell": "−30 %",
+   "Legetimer per beboer/uke (like)": "0,25 (0,59)",
+   "Fysioterapitimer (like)": "0,24 (0,48)"
+  },
+  {
+   "Kommune": "Røros - Rosse",
+   "Kr per plass, 2025": "1 076 000 kr",
+   "Like kommuner": "1 706 000 kr",
+   "Forskjell": "−37 %",
+   "Legetimer per beboer/uke (like)": "0,32 (0,55)",
+   "Fysioterapitimer (like)": "0,08 (0,38)"
+  },
+  {
+   "Kommune": "Sirdal",
+   "Kr per plass, 2025": "1 218 000 kr",
+   "Like kommuner": "1 998 000 kr",
+   "Forskjell": "−39 %",
+   "Legetimer per beboer/uke (like)": "0,16 (0,75)",
+   "Fysioterapitimer (like)": "0,16 (0,55)"
+  },
+  {
+   "Kommune": "Steinkjer - Stïentje",
+   "Kr per plass, 2025": "1 268 000 kr",
+   "Like kommuner": "1 784 000 kr",
+   "Forskjell": "−29 %",
+   "Legetimer per beboer/uke (like)": "0,35 (0,77)",
+   "Fysioterapitimer (like)": "0,21 (0,35)"
+  }
+ ],
+ "tabell_under_tittel": "Billigere per plass, og mye mindre tid med lege og fysioterapeut",
+ "kilder": [
+  {
+   "tittel": "SSB tabell 12293: Omsorgstjenester, supplerende nøkkeltall (KOSTRA)",
+   "url": "https://www.ssb.no/statbank/table/12293",
+   "hentet": "2026-06-15",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "SSB tabell 12209: Utvalgte nøkkeltall for helse og omsorg (KOSTRA)",
+   "url": "https://www.ssb.no/statbank/table/12209",
+   "hentet": "2026-06-15",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "Helsedirektoratet: Nasjonale kvalitetsindikatorer, legetimer og fysioterapitimer i sykehjem",
+   "url": "https://www.helsedirektoratet.no/statistikk/kvalitetsindikatorer",
+   "lisens": "NLOD"
+  },
+  {
+   "tittel": "SSB KLASS 112: KOSTRA-kommunegruppering",
+   "url": "https://www.ssb.no/klass/klassifikasjoner/112",
+   "lisens": "NLOD"
+  }
+ ],
+ "forbehold": [
+  "Små kommuner har få plasser, og da gir faste kostnader (nattevakt, ledelse, lokaler) høy kostnad per plass. KOSTRA-gruppen tar hensyn til størrelse og økonomi, men ikke til hvor mange plasser kommunen har.",
+  "Kostnaden gjelder alle kommunale institusjonsplasser, også korttids-, rehabiliterings- og avlastningsplasser, som krever mer bemanning enn langtidsplasser. En kommune med mange slike plasser får høyere kostnad per plass.",
+  "Lege- og fysioterapitimer er de eneste målene på helsehjelp per beboer som finnes for alle kommuner. De sier ikke noe om pleie, mat, aktiviteter eller hvordan beboerne har det. Helsedirektoratet bruker de samme tallene i sine kvalitetsindikatorer.",
+  "Noen små kommuner har rapportert 0 timer med fysioterapeut. Det kan bety at timene ikke er registrert, ikke at beboerne ikke får fysioterapi.",
+  "Andelen enerom med eget bad er nesten 100 % i de fleste kommuner, så den skiller lite. Den står i CSV-en, men er ikke med i regelen.",
+  "Private plasser som kommunen kjøper, er ikke med i kostnaden per kommunal plass."
+ ],
+ "legitime_forklaringer": [
+  "Mange korttids- og rehabiliteringsplasser gir høyere kostnad, men kan spare sykehusplasser og gjøre at folk kan bo hjemme lenger.",
+  "Små sykehjem i spredtbygde kommuner gir høy kostnad per plass, men lar de eldre bo nær familien.",
+  "Høyt lønnsnivå eller vansker med å rekruttere kan gi dyre vikarer uten at beboerne får mer tid med lege."
+ ],
+ "vinkler_for_presse": [
+  "Rindal: hva gjør plassene så dyre, og hva får beboerne for pengene?",
+  "Hvor mange av plassene er korttids- og rehabiliteringsplasser, og hvor mye vikarer brukes?",
+  "Hvordan har kommuner med lav kostnad og mye legetid organisert seg?"
+ ],
+ "etterprov": "SSB tabell 12293: «Korrigerte brutto driftsutgifter, institusjon, pr. kommunal plass», «Legetimer per uke per beboer i sykehjem» og «Fysioterapitimer pr. uke pr. beboer i sykehjem». Like kommuner er de i samme KOSTRA-gruppe (kolonnen kostragruppe).",
+ "skript": "analyse/sykehjem.py",
+ "aar": 2025,
+ "kostra_oppdatert": "2026-06-15",
+ "hentet": "2026-06-15",
+ "regel": {
+  "grense": 0.25,
+  "lav_kvalitet": 0.3
+ },
+ "csv": "data/innsikt/sykehjem.csv",
+ "grunnlag_hentet": "2026-12-01"
+}

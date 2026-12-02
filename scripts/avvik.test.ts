@@ -140,3 +140,40 @@ test('tingretter: avvik bare når tiden er over grensen i samme retning begge å
     assert.equal(Boolean(r[`avvik_${k}`]), Math.abs(d1) >= gr && Math.abs(d0) >= gr && d1 > 0 === d0 > 0, `${r.tingrett} ${k}`);
   }
 });
+
+const grunnlag = (fil: string) => { const [h, ...l] = readFileSync(join(DIR, 'grunnlag', fil), 'utf8').trim().split('\n'); const k = h.split(';'); return l.map((x) => Object.fromEntries(x.split(';').map((v, i) => [k[i], v]))); };
+
+test('grunnskole: kostnaden og skolebidraget er de samme som i grunnlaget, og hvert avvik følger regelen', () => {
+  const f = json('grunnskole'), rader = csv('grunnskole'), a1 = f.aar, a0 = a1 - 1, [p0, p1] = f.perioder, gr = f.regel.grense * 100;
+  const kost = grunnlag('ssb-kostra-grunnskole.csv'), sb = grunnlag('udir-skolebidrag.csv');
+  assert.ok(rader.length > 300);
+  for (const r of rader) {
+    const k = kost.find((x) => x.aar === String(a1) && x.kommunenr === r.kommunenr)!;
+    assert.ok(Math.abs(Number(k.kr_per_innbygger_6_15) - Number(r[`kr_per_innbygger_6_15_${a1}`])) <= 1, r.kommune);
+    const b1 = sb.find((x) => x.periode === p1 && x.kommunenr === r.kommunenr), b0 = sb.find((x) => x.periode === p0 && x.kommunenr === r.kommunenr);
+    if (b1) assert.equal(Number(r[`skolebidrag_${p1}`]), Number(b1.skolebidrag), r.kommune);
+    const d1 = Number(r[`forskjell_${a1}_pst`]), d0 = Number(r[`forskjell_${a0}_pst`]);
+    const under = (b?: Record<string, string>) => !!b && Number(b.ovre_grense) < 0, over = (b?: Record<string, string>) => !!b && Number(b.nedre_grense) > 0;
+    const skal = d1 >= gr && d0 >= gr && under(b0) && under(b1) ? 'dyrere og svakere' : d1 <= -gr && d0 <= -gr && over(b0) && over(b1) ? 'billigere og sterkere' : '';
+    assert.equal(r.avvik, skal, r.kommune);
+  }
+});
+
+test('sykehjem: kostnaden per plass er den samme som i grunnlaget, og hvert avvik følger regelen', () => {
+  const f = json('sykehjem'), rader = csv('sykehjem'), a1 = f.aar, a0 = a1 - 1, gr = f.regel.grense * 100, lav = f.regel.lav_kvalitet;
+  const g = grunnlag('ssb-kostra-sykehjem.csv');
+  assert.ok(rader.length > 300);
+  for (const r of rader) {
+    const k = g.find((x) => x.aar === String(a1) && x.kommunenr === r.kommunenr)!;
+    assert.ok(Math.abs(Number(k.kr_per_plass) - Number(r[`kr_per_plass_${a1}`])) <= 1, r.kommune);
+    const d1 = Number(r[`forskjell_${a1}_pst`]), d0 = Number(r[`forskjell_${a0}_pst`]);
+    const l = r[`legetimer_per_beboer_uke_${a1}`], fy = r[`fysioterapitimer_per_beboer_uke_${a1}`];
+    const lm = r.legetimer_per_beboer_uke_median_like_kommuner, fm = r.fysioterapitimer_per_beboer_uke_median_like_kommuner;
+    const har = [l, fy, lm, fm].every((x) => x !== '');
+    const skal = har && d1 >= gr && d0 >= gr && +l <= +lm && +fy <= +fm ? 'dyrere uten mer helsehjelp'
+      : har && d1 <= -gr && d0 <= -gr && +l <= +lm * (1 - lav) && +fy <= +fm * (1 - lav) ? 'billigere og mindre helsehjelp' : '';
+    // Medianen er avrundet til to desimaler i CSV-en, så grensetilfeller hoppes over
+    if (har && (Math.abs(+l - +lm) < 0.01 || Math.abs(+fy - +fm) < 0.01 || Math.abs(Math.abs(d1) - gr) < 0.1 || Math.abs(Math.abs(d0) - gr) < 0.1)) continue;
+    assert.equal(r.avvik, skal, r.kommune);
+  }
+});

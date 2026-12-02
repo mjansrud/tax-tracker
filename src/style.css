@@ -439,6 +439,7 @@ svg g.ico{color:var(--mut);fill:none;stroke:currentColor;stroke-width:2;stroke-l
 .avk{margin:0 0 8px;max-width:75ch;font-size:15px}
 .avkont{margin:4px 0 10px;padding:10px 14px;border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:10px;background:var(--card);font-size:14px}
 .avkont[hidden]{display:none}
+.avkl{margin:4px 0 0;padding-left:18px}.avkl li{margin:2px 0}.avkl .avkt{white-space:normal}
 .avkont p{margin:4px 0 0}
 .avkh{margin:0;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--accink)}
 .avkt{white-space:nowrap;font-weight:600}.avkn{margin:6px 0 0;color:var(--mut);font-size:13px}.avkn a{color:var(--mut)}
