@@ -8,7 +8,7 @@
   "fylkesnummer": "3400"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-01",
+ "sist_innhentet": "2026-12-02",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
  "sum_kjent_kontraktsverdi_nok": 7180211134.0,
  "antall_kunngjoringer": 24,
@@ -24,7 +24,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.4428
+   "andel_av_sum_alene": 0.4582
   },
   {
    "orgnr": "976948394",
@@ -37,7 +37,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.3433
+   "andel_av_sum_alene": 0.3553
   },
   {
    "orgnr": "970904735",
@@ -50,20 +50,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.086
-  },
-  {
-   "orgnr": "910401017",
-   "navn": "MARTIN M BAKKEN AS",
-   "land": "NOR",
-   "sum_alene_nok": 223444000.0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0318
+   "andel_av_sum_alene": 0.089
   },
   {
    "orgnr": "907904735",
@@ -75,7 +62,7 @@
    "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
-   "andel_av_sum_alene": 0.0244
+   "andel_av_sum_alene": 0.0252
   },
   {
    "orgnr": "976239997",
@@ -88,7 +75,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0171
+   "andel_av_sum_alene": 0.0177
   },
   {
    "orgnr": "981420896",
@@ -101,7 +88,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0128
+   "andel_av_sum_alene": 0.0133
   },
   {
    "orgnr": "913536770",
@@ -114,7 +101,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0126
+   "andel_av_sum_alene": 0.0131
   },
   {
    "orgnr": "911866773",
@@ -127,7 +114,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0109
+   "andel_av_sum_alene": 0.0113
   },
   {
    "orgnr": "991124810",
@@ -140,7 +127,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0107
+   "andel_av_sum_alene": 0.0111
   },
   {
    "orgnr": "925880140",
@@ -153,20 +140,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0023
-  },
-  {
-   "orgnr": "993993573",
-   "navn": "STRAND STORKJØKKEN AS",
-   "land": "NOR",
-   "sum_alene_nok": 12000000.0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0017
+   "andel_av_sum_alene": 0.0024
   },
   {
    "orgnr": "970228934",
@@ -259,6 +233,32 @@
    "andel_av_sum_alene": 0.0001
   },
   {
+   "orgnr": "910401017",
+   "navn": "MARTIN M BAKKEN AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 223444000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "993993573",
+   "navn": "STRAND STORKJØKKEN AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 12000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
    "orgnr": "980672891",
    "navn": "SOLAR NORGE AS",
    "land": "NOR",
@@ -319,6 +319,7 @@
    "belop_nok": 75000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -331,6 +332,7 @@
    "belop_nok": 3000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -343,6 +345,7 @@
    "belop_nok": 3000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -355,6 +358,7 @@
    "belop_nok": 3000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -367,6 +371,7 @@
    "belop_nok": 128000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -379,6 +384,7 @@
    "belop_nok": 476000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -391,6 +397,7 @@
    "belop_nok": 171000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -403,6 +410,7 @@
    "belop_nok": 1928077364.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "comp-dial",
    "type": "can-standard"
@@ -412,9 +420,10 @@
    "navn": "Regional history centre Domkirkeodden - Stage 1",
    "dato": "2024-03-21",
    "leverandor": "910401017",
-   "belop_nok": 223444000.0,
-   "delt_verdi_nok": null,
+   "belop_nok": null,
+   "delt_verdi_nok": 223444000.0,
    "antall_vinnere": 1,
+   "antall_kjopere": 2,
    "antall_tilbud": 4,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -427,6 +436,7 @@
    "belop_nok": 16000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -439,6 +449,7 @@
    "belop_nok": 3250000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -451,6 +462,7 @@
    "belop_nok": 3250000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -460,9 +472,10 @@
    "navn": "23/4163 Framework agreement glass, crockery and kitchen equipment",
    "dato": "2024-07-05",
    "leverandor": "993993573",
-   "belop_nok": 12000000.0,
-   "delt_verdi_nok": null,
+   "belop_nok": null,
+   "delt_verdi_nok": 12000000.0,
    "antall_vinnere": 1,
+   "antall_kjopere": 7,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -475,6 +488,7 @@
    "belop_nok": 90000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "restricted",
    "type": "can-standard"
@@ -487,6 +501,7 @@
    "belop_nok": 6000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -499,6 +514,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 6000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": 5,
    "prosedyre": "open",
    "type": "can-standard"
@@ -511,6 +527,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 6000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": 5,
    "prosedyre": "open",
    "type": "can-standard"
@@ -523,6 +540,7 @@
    "belop_nok": 88659770.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -535,6 +553,7 @@
    "belop_nok": 2410000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -547,6 +566,7 @@
    "belop_nok": 1180000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -559,6 +579,7 @@
    "belop_nok": 76400000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 6,
    "prosedyre": "open",
    "type": "can-standard"
@@ -571,6 +592,7 @@
    "belop_nok": 630000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -583,6 +605,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 155000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 9,
    "antall_tilbud": 2,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -595,6 +618,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 155000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 9,
    "antall_tilbud": 2,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -607,6 +631,7 @@
    "belop_nok": 2500000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -619,6 +644,7 @@
    "belop_nok": 120000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -637,7 +663,7 @@
   },
   {
    "type": "konsentrasjon",
-   "tekst": "CONNECT BUS NORGE AS har 44% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "tekst": "CONNECT BUS NORGE AS har 46% av kontraktsverdien som ikke er delt mellom flere leverandører.",
    "kilder": [
     "ted-sok"
    ],
@@ -872,13 +898,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Innlandet fylkeskommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-02"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-02"
   }
  }
 }

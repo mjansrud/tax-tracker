@@ -1,0 +1,167 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "hustadvika",
+ "navn": "Hustadvika kommune",
+ "orgnr": "921133642",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "1579"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 1030000000.0,
+ "antall_kunngjoringer": 3,
+ "leverandorer": [
+  {
+   "orgnr": "980887995",
+   "navn": "IELEKTRO AS",
+   "land": "NOR",
+   "sum_alene_nok": 6400000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.64
+  },
+  {
+   "orgnr": "989440187",
+   "navn": "KOMPAN NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 3600000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.36
+  },
+  {
+   "orgnr": "965336796",
+   "navn": "NORSK MEDISINALDEPOT AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 1020000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "723043-2025",
+   "navn": "Playground equipment framework agreement",
+   "dato": "2025-10-28",
+   "leverandor": "989440187",
+   "belop_nok": 3600000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "259865-2026",
+   "navn": "Medicine and multi-dose (Storby 2)",
+   "dato": "2026-04-13",
+   "leverandor": "965336796",
+   "belop_nok": null,
+   "delt_verdi_nok": 1020000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 89,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "474295-2026",
+   "navn": "Framework agreement for electrician services, emergency lighting systems, fire alarm systems and building automation.",
+   "dato": "2026-07-07",
+   "leverandor": "980887995",
+   "belop_nok": 6400000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "0 av 3 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.0,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "konsentrasjon",
+   "tekst": "IELEKTRO AS har 64% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "989440187": {
+   "navn": "KOMPAN NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2006-01-01",
+   "kommune": "DRAMMEN",
+   "naering": "Engroshandel med andre husholdningsvarer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "965336796": {
+   "navn": "NORSK MEDISINALDEPOT AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1992-11-15",
+   "kommune": "OSLO",
+   "naering": "Detaljhandel med apotekvarer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "980887995": {
+   "navn": "IELEKTRO AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1999-06-21",
+   "kommune": "MOLDE",
+   "naering": "Elektrisk installasjonsarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Hustadvika kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

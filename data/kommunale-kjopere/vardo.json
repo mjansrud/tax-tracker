@@ -1,0 +1,110 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "vardo",
+ "navn": "Vardø kommune",
+ "orgnr": "972418048",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "5634"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 9052219.0,
+ "antall_kunngjoringer": 1,
+ "leverandorer": [
+  {
+   "orgnr": "985374317",
+   "navn": "NOFI TROMSØ AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 9052219.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "979555865",
+   "navn": "NORDOCKS AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 9052219.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "87452-2024",
+   "navn": "Procurement of new floating piers in Vardø Port and Kiberg Port",
+   "dato": "2024-02-12",
+   "leverandor": "985374317",
+   "belop_nok": null,
+   "delt_verdi_nok": 9052219.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 1,
+   "antall_tilbud": null,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "87452-2024",
+   "navn": "Procurement of new floating piers in Vardø Port and Kiberg Port",
+   "dato": "2024-02-12",
+   "leverandor": "979555865",
+   "belop_nok": null,
+   "delt_verdi_nok": 9052219.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 1,
+   "antall_tilbud": null,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [],
+ "aktorer": {
+  "985374317": {
+   "navn": "NOFI TROMSØ AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2003-01-16",
+   "kommune": "TROMSØ",
+   "naering": "Bearbeiding og etterbehandling av plastprodukter",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "979555865": {
+   "navn": "NORDOCKS AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1998-01-01",
+   "kommune": "SANDEFJORD",
+   "naering": "Bygging av havne- og damanlegg",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Vardø kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

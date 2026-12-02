@@ -15,7 +15,8 @@
 Beløp av ulik art summeres aldri sammen:
 
 - **aar**: penger for ett år. Bevilgninger og beregnede andeler av poster i budsjettstrømmen (2026), tilskudd fra tilskudd.no, Kulturdirektoratet og Landbruksdirektoratet, og støtte fra Støtteregisteret.
-- **kontrakt**: tildelt kontraktsverdi fra TED siden november 2023, per innkjøper. Totalen per leverandør teller felles anskaffelser én gang. Ikke utbetalt.
+- **aar, navngitte tilskudd**: teatre, orkestre, museer, festivaler, organisasjoner og skoler som har eget beløp i Prop. 1 S (2025–2026) fra Kultur- og likestillingsdepartementet (vedlegg 2) og Kunnskapsdepartementet (kap. 224, 225, 227 og 228). Tatt inn i `data/seed/navngitte-tilskudd-2026.csv` og lagt inn i budsjettstrømmen som ledd under posten (`scripts/build-graph.ts`, steg 5n). Bare poster der de navngitte dekker minst halvparten av posten er med. Er summen større enn postens saldert beløp, skaleres beløpene ned. Navn uten eksakt treff i Enhetsregisteret er koblet for hånd og merket «manuelt kontrollert» i `mottaker-orgnr.csv`; korte navn som kan bety flere enheter står uten org.nr.
+- **kontrakt**: tildelt kontraktsverdi fra TED siden november 2023, per innkjøper. 367 kommuner og fylkeskommuner er med (Herøy og Våler mangler fordi to kommuner har samme navn), og 71 statlige innkjøpere, også statlige selskaper som Vy, Avinor, NRK og Enova. Felles anskaffelser der flere kommuner står som innkjøper telles som delte. Totalen per leverandør teller felles anskaffelser én gang. Ikke utbetalt.
 - **skatt**: skattefordeler i Støtteregisteret. Vises, men telles ikke med.
 
 Fordelinger i strømmen som er laget fra en mottakerliste (`kultur`, `tilskudd-fordeling`, `landbruk-fordeling`) erstattes av selve listen, så de samme pengene ikke telles to ganger. Prosjektkontrakter vises som lenker, ikke i summene.

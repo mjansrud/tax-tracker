@@ -1,0 +1,306 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "elverum",
+ "navn": "Elverum kommune",
+ "orgnr": "952857991",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "3420"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 145000000.0,
+ "antall_kunngjoringer": 7,
+ "leverandorer": [
+  {
+   "orgnr": "914183332",
+   "navn": "BAKEHUSET AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 20000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "947942638",
+   "navn": "TINE SA",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 45000000.0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "SA",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "996251977",
+   "navn": "SMAKFULLT STORKJØKKEN AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 30000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "993993573",
+   "navn": "STRAND STORKJØKKEN AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 12000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "959216908",
+   "navn": "ODD LANGDALEN FRUKT & GRØNT EN GROS AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 38000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "985279721",
+   "navn": "PROTECTOR FORSIKRING ASA",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "ASA",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "995568217",
+   "navn": "GJENSIDIGE FORSIKRING ASA",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "ASA",
+   "andel_av_sum_alene": null
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "280349-2024",
+   "navn": "23/4159 Framework agreement Bread and Bakery Products",
+   "dato": "2024-05-13",
+   "leverandor": "914183332",
+   "belop_nok": null,
+   "delt_verdi_nok": 20000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 5,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "280463-2024",
+   "navn": "23/4158 Framework agreement, Liquid dairy products",
+   "dato": "2024-05-13",
+   "leverandor": "947942638",
+   "belop_nok": null,
+   "delt_verdi_nok": 45000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 5,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "468257-2024",
+   "navn": "23/4162 Framework agreement fish and fish products",
+   "dato": "2024-06-10",
+   "leverandor": "996251977",
+   "belop_nok": null,
+   "delt_verdi_nok": 30000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 5,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "469258-2024",
+   "navn": "23/4163 Framework agreement glass, crockery and kitchen equipment",
+   "dato": "2024-07-05",
+   "leverandor": "993993573",
+   "belop_nok": null,
+   "delt_verdi_nok": 12000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 7,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "471192-2024",
+   "navn": "23/4160 Framework agreement Fruit and vegetables",
+   "dato": "2024-06-10",
+   "leverandor": "959216908",
+   "belop_nok": null,
+   "delt_verdi_nok": 38000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 5,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "763870-2025",
+   "navn": "Contract award. Group life, framework agreement case no. 25/9398",
+   "dato": "2025-11-14",
+   "leverandor": "985279721",
+   "belop_nok": null,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 30,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "777232-2025",
+   "navn": "Contract notice. Occupational injury and accident insurance, framework agreement case 2025/11831",
+   "dato": "2025-11-17",
+   "leverandor": "995568217",
+   "belop_nok": null,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 30,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "1 av 7 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.143,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "914183332": {
+   "navn": "BAKEHUSET AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1930-08-28",
+   "kommune": "OSLO",
+   "naering": "Produksjon av brød og ferske konditorvarer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "947942638": {
+   "navn": "TINE SA",
+   "type": "SA",
+   "overordnet": null,
+   "stiftet": "1928-11-10",
+   "kommune": "OSLO",
+   "naering": "Produksjon av meierivarer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "996251977": {
+   "navn": "SMAKFULLT STORKJØKKEN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2010-11-12",
+   "kommune": "GJØVIK",
+   "naering": "Engroshandel med bredt utvalg av nærings- og nytelsesmidler",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "993993573": {
+   "navn": "STRAND STORKJØKKEN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": null,
+   "naering": null,
+   "konkurs": null,
+   "under_avvikling": null,
+   "kilde": "brreg"
+  },
+  "959216908": {
+   "navn": "ODD LANGDALEN FRUKT & GRØNT EN GROS AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1990-07-01",
+   "kommune": "NORDRE FOLLO",
+   "naering": "Engroshandel med frukt og grønnsaker",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "985279721": {
+   "navn": "PROTECTOR FORSIKRING ASA",
+   "type": "ASA",
+   "overordnet": null,
+   "stiftet": "2003-01-09",
+   "kommune": "OSLO",
+   "naering": "Skadeforsikring",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "995568217": {
+   "navn": "GJENSIDIGE FORSIKRING ASA",
+   "type": "ASA",
+   "overordnet": null,
+   "stiftet": "2010-04-23",
+   "kommune": "OSLO",
+   "naering": "Skadeforsikring",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Elverum kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

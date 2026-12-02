@@ -48,3 +48,11 @@ test('treet fortsetter fra innkjøpere og givere til mottakerne', { skip: !finne
   for (let i = 1; i < vv.k.length; i++) assert.ok(vv.k[i - 1][2] >= vv.k[i][2], 'sortert etter beløp');
   assert.ok(indeks.under['mottaker-enova']?.a?.length, 'Enovas støttemottakere skal henge under Enova');
 });
+
+test('teatre og museer får sitt navngitte tilskudd fra statsbudsjettet', { skip: !finnes }, () => {
+  const p = profil('914531365'); // Nationaltheatret AS
+  const s = p.s.find((x: any) => x.node === 'post-323-70');
+  assert.ok(s && s.kilde === 'prop-tilskudd-kud', 'Nationaltheatret skal ha tilskudd fra kap. 323 post 70');
+  assert.ok(s.belop > 2e8 && s.belop <= 281_900_000, 'beløpet følger proposisjonen (281,9 mill. kr), skalert ned om posten er mindre');
+  assert.equal(indeks.noder['tilsk-nasjonalmuseet'], '985686092');
+});

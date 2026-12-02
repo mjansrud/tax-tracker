@@ -1,0 +1,315 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "larvik",
+ "navn": "Larvik kommune",
+ "orgnr": "918082956",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "3909"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 1256500000.0,
+ "antall_kunngjoringer": 5,
+ "leverandorer": [
+  {
+   "orgnr": "997125916",
+   "navn": "NORSK GJENVINNING RENOVASJON AS",
+   "land": "NOR",
+   "sum_alene_nok": 150000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.6711
+  },
+  {
+   "orgnr": "980038661",
+   "navn": "H & K SANDNES AS",
+   "land": "NOR",
+   "sum_alene_nok": 70000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.3132
+  },
+  {
+   "orgnr": "984851006",
+   "navn": "DNB BANK ASA",
+   "land": "NOR",
+   "sum_alene_nok": 3500000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "ASA",
+   "andel_av_sum_alene": 0.0157
+  },
+  {
+   "orgnr": "983044778",
+   "navn": "APOTEK 1 GRUPPEN AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 1013000000.0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "987582561",
+   "navn": "BRAVIDA NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 20000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "912590666",
+   "navn": "INSTALLATØREN FREDRIKSTAD AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 20000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "923756493",
+   "navn": "GT ELEKTRO AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 20000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "124447-2025",
+   "navn": "24/1863 - Framework agreement for pharmaceuticals, multi-dose and pharmaceutical services",
+   "dato": "2025-02-25",
+   "leverandor": "983044778",
+   "belop_nok": null,
+   "delt_verdi_nok": 1013000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 32,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "519236-2025",
+   "navn": "23/37415 - Procurement of Bank services Part I",
+   "dato": "2025-07-31",
+   "leverandor": "984851006",
+   "belop_nok": 3500000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "749315-2025",
+   "navn": "01733 Seierstad - Fagerli transfer pipeline water",
+   "dato": "2025-11-07",
+   "leverandor": "980038661",
+   "belop_nok": 70000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 9,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "239684-2026",
+   "navn": "2025/11309 - Collection and transport of household waste Phase 1",
+   "dato": "2026-02-02",
+   "leverandor": "997125916",
+   "belop_nok": 150000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "472381-2026",
+   "navn": "25/4796 - Framework agreement electrical installation works",
+   "dato": "2026-03-30",
+   "leverandor": "987582561",
+   "belop_nok": null,
+   "delt_verdi_nok": 20000000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "472381-2026",
+   "navn": "25/4796 - Framework agreement electrical installation works",
+   "dato": "2026-03-30",
+   "leverandor": "912590666",
+   "belop_nok": null,
+   "delt_verdi_nok": 20000000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "472381-2026",
+   "navn": "25/4796 - Framework agreement electrical installation works",
+   "dato": "2026-03-30",
+   "leverandor": "923756493",
+   "belop_nok": null,
+   "delt_verdi_nok": 20000000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "2 av 7 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.286,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "konsentrasjon",
+   "tekst": "NORSK GJENVINNING RENOVASJON AS har 67% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "983044778": {
+   "navn": "APOTEK 1 GRUPPEN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2001-02-01",
+   "kommune": "LØRENSKOG",
+   "naering": "Detaljhandel med apotekvarer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "984851006": {
+   "navn": "DNB BANK ASA",
+   "type": "ASA",
+   "overordnet": null,
+   "stiftet": "2002-09-10",
+   "kommune": "OSLO",
+   "naering": "Banker og kredittforetak",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "980038661": {
+   "navn": "H & K SANDNES AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1998-03-31",
+   "kommune": "LARVIK",
+   "naering": "Bygging av vann- og kloakkanlegg",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "997125916": {
+   "navn": "NORSK GJENVINNING RENOVASJON AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2011-06-30",
+   "kommune": "BÆRUM",
+   "naering": "Innsamling av ikke-farlig avfall",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "987582561": {
+   "navn": "BRAVIDA NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2004-09-23",
+   "kommune": "OSLO",
+   "naering": "Elektrisk installasjonsarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "912590666": {
+   "navn": "INSTALLATØREN FREDRIKSTAD AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2013-10-01",
+   "kommune": "FREDRIKSTAD",
+   "naering": "Elektrisk installasjonsarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "923756493": {
+   "navn": "GT ELEKTRO AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2019-10-16",
+   "kommune": "LARVIK",
+   "naering": "Elektrisk installasjonsarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Larvik kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

@@ -1,0 +1,380 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "kragero",
+ "navn": "Kragerø kommune",
+ "orgnr": "963946902",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "4014"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 132000000.0,
+ "antall_kunngjoringer": 2,
+ "leverandorer": [
+  {
+   "orgnr": "879263662",
+   "navn": "NORSK SCANIA AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 12000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "916222122",
+   "navn": "RICH. STEEN AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 12000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "967032271",
+   "navn": "SWECO NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 120000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "988889245",
+   "navn": "HRP AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 120000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "993808415",
+   "navn": "PROSJEKTGRUPPEN AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 120000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "962392687",
+   "navn": "NORCONSULT NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 120000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "910209205",
+   "navn": "ASPLAN VIAK AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 120000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "915251293",
+   "navn": "RAMBØLL NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 120000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "881894742",
+   "navn": "WSP NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 120000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "591177-2024",
+   "navn": "Refuse collection vehicles",
+   "dato": "2024-10-02",
+   "leverandor": "879263662",
+   "belop_nok": null,
+   "delt_verdi_nok": 12000000.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "591177-2024",
+   "navn": "Refuse collection vehicles",
+   "dato": "2024-10-02",
+   "leverandor": "916222122",
+   "belop_nok": null,
+   "delt_verdi_nok": 12000000.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "491528-2025",
+   "navn": "Framework agreement for builder assistance",
+   "dato": "2025-05-16",
+   "leverandor": "967032271",
+   "belop_nok": null,
+   "delt_verdi_nok": 120000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 1,
+   "antall_tilbud": 7,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "491528-2025",
+   "navn": "Framework agreement for builder assistance",
+   "dato": "2025-05-16",
+   "leverandor": "988889245",
+   "belop_nok": null,
+   "delt_verdi_nok": 120000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 1,
+   "antall_tilbud": 7,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "491528-2025",
+   "navn": "Framework agreement for builder assistance",
+   "dato": "2025-05-16",
+   "leverandor": "993808415",
+   "belop_nok": null,
+   "delt_verdi_nok": 120000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 1,
+   "antall_tilbud": 7,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "491528-2025",
+   "navn": "Framework agreement for builder assistance",
+   "dato": "2025-05-16",
+   "leverandor": "962392687",
+   "belop_nok": null,
+   "delt_verdi_nok": 120000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 1,
+   "antall_tilbud": 7,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "491528-2025",
+   "navn": "Framework agreement for builder assistance",
+   "dato": "2025-05-16",
+   "leverandor": "910209205",
+   "belop_nok": null,
+   "delt_verdi_nok": 120000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 1,
+   "antall_tilbud": 7,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "491528-2025",
+   "navn": "Framework agreement for builder assistance",
+   "dato": "2025-05-16",
+   "leverandor": "915251293",
+   "belop_nok": null,
+   "delt_verdi_nok": 120000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 1,
+   "antall_tilbud": 7,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "491528-2025",
+   "navn": "Framework agreement for builder assistance",
+   "dato": "2025-05-16",
+   "leverandor": "881894742",
+   "belop_nok": null,
+   "delt_verdi_nok": 120000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 1,
+   "antall_tilbud": 7,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "0 av 9 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.0,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "879263662": {
+   "navn": "NORSK SCANIA AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1997-05-15",
+   "kommune": "OSLO",
+   "naering": "Reparasjon og vedlikehold av motorvogner",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "916222122": {
+   "navn": "RICH. STEEN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1963-12-16",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med maskinverktøy",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "967032271": {
+   "navn": "SWECO NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1993-07-01",
+   "kommune": "OSLO",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "988889245": {
+   "navn": "HRP AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2005-11-02",
+   "kommune": "OSLO",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "993808415": {
+   "navn": "PROSJEKTGRUPPEN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2009-02-10",
+   "kommune": "KRISTIANSAND",
+   "naering": "Annen teknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "962392687": {
+   "navn": "NORCONSULT NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1991-11-13",
+   "kommune": "BÆRUM",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "910209205": {
+   "navn": "ASPLAN VIAK AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1964-01-02",
+   "kommune": "BÆRUM",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "915251293": {
+   "navn": "RAMBØLL NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1957-02-12",
+   "kommune": "OSLO",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "881894742": {
+   "navn": "WSP NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2000-01-20",
+   "kommune": "OSLO",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Kragerø kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

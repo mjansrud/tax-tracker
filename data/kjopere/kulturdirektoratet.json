@@ -1,0 +1,240 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "kulturdirektoratet",
+ "navn": "Kulturdirektoratet",
+ "orgnr": null,
+ "budsjett": {
+  "kapittel": 320
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 24550000.0,
+ "antall_kunngjoringer": 5,
+ "leverandorer": [
+  {
+   "orgnr": "964234973",
+   "navn": "VIGMOSTAD & BJØRKE AS",
+   "land": "NOR",
+   "sum_alene_nok": 8000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.3259
+  },
+  {
+   "orgnr": "948639238",
+   "navn": "STIFTELSEN TELEMARKSFORSKING",
+   "land": "NOR",
+   "sum_alene_nok": 6200000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "STI",
+   "andel_av_sum_alene": 0.2525
+  },
+  {
+   "orgnr": "919742968",
+   "navn": "TRY RÅD AS",
+   "land": "NOR",
+   "sum_alene_nok": 6000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.2444
+  },
+  {
+   "orgnr": "968938525",
+   "navn": "AGENDA KAUPANG AS",
+   "land": "NOR",
+   "sum_alene_nok": 2400000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0978
+  },
+  {
+   "orgnr": "947636936",
+   "navn": "IPSOS AS",
+   "land": "NOR",
+   "sum_alene_nok": 1950000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0794
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "133476-2024",
+   "navn": "Award - Framework agreement for the purchase of publishing services.",
+   "dato": "2024-02-29",
+   "leverandor": "964234973",
+   "belop_nok": 8000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": null,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "381907-2024",
+   "navn": "The Cultural Council and the visual arts field. Artistic practices, structures and economy in the 2020s",
+   "dato": "2024-06-24",
+   "leverandor": "968938525",
+   "belop_nok": 2400000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "545474-2024",
+   "navn": "Framework agreement for the procurement of communications services",
+   "dato": "2024-09-09",
+   "leverandor": "919742968",
+   "belop_nok": 6000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 8,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "608423-2024",
+   "navn": "Award of User and user survey of museums",
+   "dato": "2024-09-23",
+   "leverandor": "947636936",
+   "belop_nok": 1950000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "245849-2026",
+   "navn": "Framework agreement for artist surveys",
+   "dato": "2026-04-08",
+   "leverandor": "948639238",
+   "belop_nok": 6200000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "2 av 4 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.5,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "konsentrasjon",
+   "tekst": "VIGMOSTAD & BJØRKE AS har 33% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "964234973": {
+   "navn": "VIGMOSTAD & BJØRKE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1992-01-11",
+   "kommune": "BERGEN",
+   "naering": "Utgivelse av bøker",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "968938525": {
+   "navn": "AGENDA KAUPANG AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1994-03-10",
+   "kommune": "OSLO",
+   "naering": "Bedriftsrådgivning og annen administrativ rådgivning",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "919742968": {
+   "navn": "TRY RÅD AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": null,
+   "naering": null,
+   "konkurs": null,
+   "under_avvikling": null,
+   "kilde": "brreg"
+  },
+  "947636936": {
+   "navn": "IPSOS AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1987-09-30",
+   "kommune": "OSLO",
+   "naering": "Markeds- og opinionsundersøkelser",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "948639238": {
+   "navn": "STIFTELSEN TELEMARKSFORSKING",
+   "type": "STI",
+   "overordnet": null,
+   "stiftet": "1988-04-29",
+   "kommune": "MIDT-TELEMARK",
+   "naering": "Forskning og eksperimentell utvikling innenfor samfunnsvitenskap og humanistiske fag",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Kulturdirektoratet\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

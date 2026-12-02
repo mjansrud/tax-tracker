@@ -72,7 +72,7 @@ const G = lesGraf();
 const CSV = 'data/seed/mottaker-orgnr.csv';
 const eks = existsSync(join(ROOT, CSV)) ? readCsv(CSV) : [];
 const kjent = new Map(eks.map((r) => [r.node, r]));
-const norm = (s: string) => s.toLowerCase().replace(/\([^)]*\)/g, ' ').replace(/[^a-zæøå0-9]+/g, ' ').replace(/\b(sti|stiftelsen|stiftelse|stiftinga)\b/g, ' ').replace(/\s+/g, ' ').trim();
+const norm = (s: string) => s.toLowerCase().replace(/\([^)]*\)/g, ' ').replace(/[^a-zæøå0-9]+/g, ' ').replace(/\b(sti|stiftelsen|stiftelse|stiftinga)\b/g, ' ').replace(/\s+/g, ' ').trim().replace(/ (as|asa|sa|ba|da|ans|iks|ks)$/, '');
 const kandidater = Object.values<any>(G.noder).filter((n) => n.type === 'mottaker' && !n.orgnr && !n.helse?.orgnr && !n.kommune
   && !/-andre$|-personer$/.test(n.id) && !['drift', 'gruppe', 'jordbruk', 'forskningssektor', 'offentlig', 'kommuner', 'fylkeskommuner', 'stat'].includes(n.orgType));
 let nye = 0;

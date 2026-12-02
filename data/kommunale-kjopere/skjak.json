@@ -1,0 +1,271 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "skjak",
+ "navn": "Skjåk kommune",
+ "orgnr": "961381096",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "3433"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 10104005.0,
+ "antall_kunngjoringer": 2,
+ "leverandorer": [
+  {
+   "orgnr": "985601976",
+   "navn": "LIFTCO AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 5604005.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "911179458",
+   "navn": "BRACO AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 5604005.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "979216785",
+   "navn": "ROSENDAHL AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 5604005.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "993965294",
+   "navn": "TOLKENETT AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 2,
+   "antall_delte": 2,
+   "sum_delt_nok": 9000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "920148808",
+   "navn": "INTERSPEAK AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 4500000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "918586296",
+   "navn": "SALITA AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 4500000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "128046-2024",
+   "navn": "Procurement of a fire engine for Lom and Skjåk fire service.",
+   "dato": "2024-02-15",
+   "leverandor": "985601976",
+   "belop_nok": null,
+   "delt_verdi_nok": 5604005.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": null,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "128046-2024",
+   "navn": "Procurement of a fire engine for Lom and Skjåk fire service.",
+   "dato": "2024-02-15",
+   "leverandor": "911179458",
+   "belop_nok": null,
+   "delt_verdi_nok": 5604005.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": null,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "128046-2024",
+   "navn": "Procurement of a fire engine for Lom and Skjåk fire service.",
+   "dato": "2024-02-15",
+   "leverandor": "979216785",
+   "belop_nok": null,
+   "delt_verdi_nok": 5604005.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": null,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "145703-2024",
+   "navn": "2023 - 6K - Framework agreement for interpretation and translator services.",
+   "dato": "2024-03-07",
+   "leverandor": "993965294",
+   "belop_nok": null,
+   "delt_verdi_nok": 4500000.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 7,
+   "antall_tilbud": null,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "145703-2024",
+   "navn": "2023 - 6K - Framework agreement for interpretation and translator services.",
+   "dato": "2024-03-07",
+   "leverandor": "993965294",
+   "belop_nok": null,
+   "delt_verdi_nok": 4500000.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 7,
+   "antall_tilbud": null,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "145703-2024",
+   "navn": "2023 - 6K - Framework agreement for interpretation and translator services.",
+   "dato": "2024-03-07",
+   "leverandor": "920148808",
+   "belop_nok": null,
+   "delt_verdi_nok": 4500000.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 7,
+   "antall_tilbud": null,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "145703-2024",
+   "navn": "2023 - 6K - Framework agreement for interpretation and translator services.",
+   "dato": "2024-03-07",
+   "leverandor": "918586296",
+   "belop_nok": null,
+   "delt_verdi_nok": 4500000.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 7,
+   "antall_tilbud": null,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [],
+ "aktorer": {
+  "985601976": {
+   "navn": "LIFTCO AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2003-03-10",
+   "kommune": "SARPSBORG",
+   "naering": "Reparasjon og vedlikehold av maskiner",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "911179458": {
+   "navn": "BRACO AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1932-10-14",
+   "kommune": "LIER",
+   "naering": "Produksjon av karosserier og tilhengere",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "979216785": {
+   "navn": "ROSENDAHL AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1997-08-28",
+   "kommune": "BERGEN",
+   "naering": "Engroshandel med maskiner og utstyr ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "993965294": {
+   "navn": "TOLKENETT AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": null,
+   "naering": null,
+   "konkurs": null,
+   "under_avvikling": null,
+   "kilde": "brreg"
+  },
+  "920148808": {
+   "navn": "INTERSPEAK AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2017-12-01",
+   "kommune": "OSLO",
+   "naering": "Oversettelses- og tolkevirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "918586296": {
+   "navn": "SALITA AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": null,
+   "naering": null,
+   "konkurs": null,
+   "under_avvikling": null,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Skjåk kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

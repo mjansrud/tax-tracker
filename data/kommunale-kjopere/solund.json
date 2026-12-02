@@ -1,0 +1,33 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "solund",
+ "navn": "Solund kommune",
+ "orgnr": "964967458",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "4636"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 0,
+ "antall_kunngjoringer": 0,
+ "leverandorer": [],
+ "kontrakter": [],
+ "signaler": [],
+ "aktorer": {},
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Solund kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

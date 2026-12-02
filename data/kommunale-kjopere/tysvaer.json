@@ -1,0 +1,306 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "tysvaer",
+ "navn": "Tysvær kommune",
+ "orgnr": "964979812",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "1146"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 5601185.0,
+ "antall_kunngjoringer": 1,
+ "leverandorer": [
+  {
+   "orgnr": "989829351",
+   "navn": "ENERGI & MILJØ AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 5601185.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "989540750",
+   "navn": "FILTRA AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 5601185.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "927994771",
+   "navn": "FLOW KLIMA TRØNDELAG AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 5601185.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "915892981",
+   "navn": "GK NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 5601185.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "950086122",
+   "navn": "KLIMA OG ENERGITEKNIKK AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 5601185.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "996306623",
+   "navn": "SFP KLIMA AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 5601185.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "929018761",
+   "navn": "WENT AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 5601185.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "374932-2024",
+   "navn": "Framework agreement for the procurement of ventilation filters and parts",
+   "dato": "2024-06-25",
+   "leverandor": "989829351",
+   "belop_nok": null,
+   "delt_verdi_nok": 5601185.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 13,
+   "antall_tilbud": 7,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "374932-2024",
+   "navn": "Framework agreement for the procurement of ventilation filters and parts",
+   "dato": "2024-06-25",
+   "leverandor": "989540750",
+   "belop_nok": null,
+   "delt_verdi_nok": 5601185.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 13,
+   "antall_tilbud": 7,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "374932-2024",
+   "navn": "Framework agreement for the procurement of ventilation filters and parts",
+   "dato": "2024-06-25",
+   "leverandor": "927994771",
+   "belop_nok": null,
+   "delt_verdi_nok": 5601185.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 13,
+   "antall_tilbud": 7,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "374932-2024",
+   "navn": "Framework agreement for the procurement of ventilation filters and parts",
+   "dato": "2024-06-25",
+   "leverandor": "915892981",
+   "belop_nok": null,
+   "delt_verdi_nok": 5601185.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 13,
+   "antall_tilbud": 7,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "374932-2024",
+   "navn": "Framework agreement for the procurement of ventilation filters and parts",
+   "dato": "2024-06-25",
+   "leverandor": "950086122",
+   "belop_nok": null,
+   "delt_verdi_nok": 5601185.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 13,
+   "antall_tilbud": 7,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "374932-2024",
+   "navn": "Framework agreement for the procurement of ventilation filters and parts",
+   "dato": "2024-06-25",
+   "leverandor": "996306623",
+   "belop_nok": null,
+   "delt_verdi_nok": 5601185.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 13,
+   "antall_tilbud": 7,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "374932-2024",
+   "navn": "Framework agreement for the procurement of ventilation filters and parts",
+   "dato": "2024-06-25",
+   "leverandor": "929018761",
+   "belop_nok": null,
+   "delt_verdi_nok": 5601185.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 13,
+   "antall_tilbud": 7,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "0 av 7 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.0,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "989829351": {
+   "navn": "ENERGI & MILJØ AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2006-04-24",
+   "kommune": "SANDNES",
+   "naering": "Ventilasjonsarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "989540750": {
+   "navn": "FILTRA AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2006-02-17",
+   "kommune": "ÅLESUND",
+   "naering": "Engroshandel med jernvarer, rørleggerartikler og oppvarmingsutstyr",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "927994771": {
+   "navn": "FLOW KLIMA TRØNDELAG AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": null,
+   "naering": null,
+   "konkurs": null,
+   "under_avvikling": null,
+   "kilde": "brreg"
+  },
+  "915892981": {
+   "navn": "GK NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2015-08-14",
+   "kommune": "OSLO",
+   "naering": "Ventilasjonsarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "950086122": {
+   "navn": "KLIMA OG ENERGITEKNIKK AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1988-11-01",
+   "kommune": "SAUDA",
+   "naering": "Ventilasjonsarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "996306623": {
+   "navn": "SFP KLIMA AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2010-10-28",
+   "kommune": "HÅ",
+   "naering": "Ventilasjonsarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "929018761": {
+   "navn": "WENT AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2022-03-17",
+   "kommune": "STORD",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Tysvær kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

@@ -1,0 +1,361 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "kristiansund",
+ "navn": "Kristiansund kommune",
+ "orgnr": "991891919",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "1505"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 1177474213.0,
+ "antall_kunngjoringer": 7,
+ "leverandorer": [
+  {
+   "orgnr": "984024290",
+   "navn": "VEIDEKKE ENTREPRENØR AS",
+   "land": "NOR",
+   "sum_alene_nok": 98374213.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.8374
+  },
+  {
+   "orgnr": "947054600",
+   "navn": "ELKJØP NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 6000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0511
+  },
+  {
+   "orgnr": "827627232",
+   "navn": "STRATSYS NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 6000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 1,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0511
+  },
+  {
+   "orgnr": "914761026",
+   "navn": "NORRØNA STORKJØKKEN AS",
+   "land": "NOR",
+   "sum_alene_nok": 5000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0426
+  },
+  {
+   "orgnr": "959116059",
+   "navn": "FRYDENBØ BIL KRISTIANSUND AS",
+   "land": "NOR",
+   "sum_alene_nok": 2100000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0179
+  },
+  {
+   "orgnr": "914766451",
+   "navn": "CIRCLE K NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 40000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "921757131",
+   "navn": "UNO-X MOBILITY NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 40000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "965336796",
+   "navn": "NORSK MEDISINALDEPOT AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 1020000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "29315-2024",
+   "navn": "Fuel",
+   "dato": "2024-01-16",
+   "leverandor": "914766451",
+   "belop_nok": null,
+   "delt_verdi_nok": 40000000.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 2,
+   "antall_tilbud": null,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "29315-2024",
+   "navn": "Fuel",
+   "dato": "2024-01-16",
+   "leverandor": "921757131",
+   "belop_nok": null,
+   "delt_verdi_nok": 40000000.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 2,
+   "antall_tilbud": null,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "120822-2024",
+   "navn": "KK - Prequalification - 45050 New fire station",
+   "dato": "2024-02-27",
+   "leverandor": "984024290",
+   "belop_nok": 98374213.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": null,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "238900-2024",
+   "navn": "KK - Single procurement - Electric passenger cars for inspections, fire prevention agencies",
+   "dato": "2024-04-18",
+   "leverandor": "959116059",
+   "belop_nok": 2100000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "93160-2025",
+   "navn": "KK - Framework agreement - Kitchen equipment",
+   "dato": "2025-02-11",
+   "leverandor": "914761026",
+   "belop_nok": 5000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "197806-2025",
+   "navn": "KK - Framework agreement - White goods, brown goods and small electronics.",
+   "dato": "2025-03-27",
+   "leverandor": "947054600",
+   "belop_nok": 6000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "98540-2026",
+   "navn": "KK - Contract signing notice with Stratsys Norway AS",
+   "dato": "2026-02-09",
+   "leverandor": "827627232",
+   "belop_nok": 6000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": null,
+   "prosedyre": "neg-wo-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "259865-2026",
+   "navn": "Medicine and multi-dose (Storby 2)",
+   "dato": "2026-04-13",
+   "leverandor": "965336796",
+   "belop_nok": null,
+   "delt_verdi_nok": 1020000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 89,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "2 av 4 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.5,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "direkte_anskaffelse",
+   "tekst": "1 tildelinger uten forutgående konkurranse, til sammen 6 mill. kr der verdien er oppgitt.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "konsentrasjon",
+   "tekst": "VEIDEKKE ENTREPRENØR AS har 84% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "914766451": {
+   "navn": "CIRCLE K NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1920-05-20",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med drivstoff, brensel og beslektede produkter",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "921757131": {
+   "navn": "UNO-X MOBILITY NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1932-12-13",
+   "kommune": "OSLO",
+   "naering": "Detaljhandel med drivstoff til motorvogner",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "984024290": {
+   "navn": "VEIDEKKE ENTREPRENØR AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2001-12-12",
+   "kommune": "OSLO",
+   "naering": "Oppføring av bygninger",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "959116059": {
+   "navn": "FRYDENBØ BIL KRISTIANSUND AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1990-11-01",
+   "kommune": "KRISTIANSUND",
+   "naering": "Detaljhandel med motorvogner",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "914761026": {
+   "navn": "NORRØNA STORKJØKKEN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1976-04-28",
+   "kommune": "STAVANGER",
+   "naering": "Engroshandel med maskiner og utstyr ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "947054600": {
+   "navn": "ELKJØP NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1988-03-23",
+   "kommune": "OSLO",
+   "naering": "Detaljhandel med elektriske husholdningsapparater",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "827627232": {
+   "navn": "STRATSYS NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2021-06-22",
+   "kommune": "OSLO",
+   "naering": "Konsulentvirksomhet tilknyttet informasjonsteknologi og forvaltning og drift av it-systemer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "965336796": {
+   "navn": "NORSK MEDISINALDEPOT AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1992-11-15",
+   "kommune": "OSLO",
+   "naering": "Detaljhandel med apotekvarer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Kristiansund kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

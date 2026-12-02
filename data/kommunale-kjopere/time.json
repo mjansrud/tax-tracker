@@ -1,0 +1,500 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "time",
+ "navn": "Time kommune",
+ "orgnr": "859223672",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "1121"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 1264820000.0,
+ "antall_kunngjoringer": 12,
+ "leverandorer": [
+  {
+   "orgnr": "967239615",
+   "navn": "HELLVIK HUS SØR-VEST AS",
+   "land": "NOR",
+   "sum_alene_nok": 45000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.5124
+  },
+  {
+   "orgnr": "982314097",
+   "navn": "PROSJEKTIL AS",
+   "land": "NOR",
+   "sum_alene_nok": 16000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.1822
+  },
+  {
+   "orgnr": "989059335",
+   "navn": "SINUS ELEKTRO AS",
+   "land": "NOR",
+   "sum_alene_nok": 14800000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.1685
+  },
+  {
+   "orgnr": "976700376",
+   "navn": "SIG HALVORSEN AS",
+   "land": "NOR",
+   "sum_alene_nok": 8700000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0991
+  },
+  {
+   "orgnr": "933956075",
+   "navn": "KLIMASERVICE AS",
+   "land": "NOR",
+   "sum_alene_nok": 1970000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0224
+  },
+  {
+   "orgnr": "984560443",
+   "navn": "BJELLAND AS",
+   "land": "NOR",
+   "sum_alene_nok": 1350000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0154
+  },
+  {
+   "orgnr": "945757280",
+   "navn": "Brødrene Dahl A/S",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "984884176",
+   "navn": "NCC INDUSTRY AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 20000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "884205662",
+   "navn": "KJOSAVIK AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 12000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "961284252",
+   "navn": "NAMDAL RESSURS AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 100000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "976239997",
+   "navn": "ATEA AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 25000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "965336796",
+   "navn": "NORSK MEDISINALDEPOT AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 1020000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "753043-2023",
+   "navn": "Water and sewage materials for Gjesdal, Klepp and Time municipalities.",
+   "dato": "2023-12-12",
+   "leverandor": "945757280",
+   "belop_nok": null,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 3,
+   "antall_tilbud": null,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "271971-2025",
+   "navn": "Consultant engineer and landscape architect services for Roads, Water, Sewage (RIVVA)",
+   "dato": "2025-04-28",
+   "leverandor": "982314097",
+   "belop_nok": 16000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 8,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "621880-2025",
+   "navn": "Framework agreement for the procurement of asphalt and asphalting services, second publication.",
+   "dato": "2025-08-01",
+   "leverandor": "984884176",
+   "belop_nok": null,
+   "delt_verdi_nok": 20000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 4,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "629683-2025",
+   "navn": "Framework agreement cleaning machines, second publication",
+   "dato": "2025-07-01",
+   "leverandor": "884205662",
+   "belop_nok": null,
+   "delt_verdi_nok": 12000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 5,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "152079-2026",
+   "navn": "Bottom emptying waste containers",
+   "dato": "2026-01-15",
+   "leverandor": "961284252",
+   "belop_nok": null,
+   "delt_verdi_nok": 100000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 12,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "206353-2026",
+   "navn": "Contract notice - Framework agreement audio visual equipment and accompanying services.",
+   "dato": "2026-01-01",
+   "leverandor": "976239997",
+   "belop_nok": null,
+   "delt_verdi_nok": 25000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 4,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "259865-2026",
+   "navn": "Medicine and multi-dose (Storby 2)",
+   "dato": "2026-04-13",
+   "leverandor": "965336796",
+   "belop_nok": null,
+   "delt_verdi_nok": 1020000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 89,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "284438-2026",
+   "navn": "Expansion of Kvernaland welfare centre - ventilation - EP06 - contract award",
+   "dato": "2026-04-07",
+   "leverandor": "933956075",
+   "belop_nok": 1970000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "284893-2026",
+   "navn": "Expansion of Kvernaland welfare centre - construction work - EP01 - contract award",
+   "dato": "2026-03-27",
+   "leverandor": "967239615",
+   "belop_nok": 45000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "285359-2026",
+   "navn": "Expansion of Kvernaland welfare centre - heating, sanitation and sprinklers - EP05 - contract award",
+   "dato": "2026-03-23",
+   "leverandor": "976700376",
+   "belop_nok": 8700000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "286628-2026",
+   "navn": "Expansion of Kvernaland welfare centre - electro and automation - EP03 - contract award",
+   "dato": "2026-04-20",
+   "leverandor": "989059335",
+   "belop_nok": 14800000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "286990-2026",
+   "navn": "Expansion of Kvernaland sheltered accommodation centre – ground, water and sewage, foundations and outdoor installations – EP02 – contract award",
+   "dato": "2026-04-12",
+   "leverandor": "984560443",
+   "belop_nok": 1350000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "0 av 11 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.0,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "konsentrasjon",
+   "tekst": "HELLVIK HUS SØR-VEST AS har 51% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "945757280": {
+   "navn": "Brødrene Dahl A/S",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1987-11-30",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med jernvarer, rørleggerartikler og oppvarmingsutstyr",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "982314097": {
+   "navn": "PROSJEKTIL AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2000-06-20",
+   "kommune": "STAVANGER",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "984884176": {
+   "navn": "NCC INDUSTRY AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2002-06-17",
+   "kommune": "OSLO",
+   "naering": "Produksjon av andre ikke-metalliske mineralprodukter ikke nevnt annet sted",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "884205662": {
+   "navn": "KJOSAVIK AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2002-01-02",
+   "kommune": "SOLA",
+   "naering": "Engroshandel med innsatsvarer ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "961284252": {
+   "navn": "NAMDAL RESSURS AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1991-05-13",
+   "kommune": "NAMSOS",
+   "naering": "Engroshandel med maskiner og utstyr ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "976239997": {
+   "navn": "ATEA AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1996-02-16",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med informasjons- og kommunikasjonsteknologiutstyr",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "965336796": {
+   "navn": "NORSK MEDISINALDEPOT AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1992-11-15",
+   "kommune": "OSLO",
+   "naering": "Detaljhandel med apotekvarer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "933956075": {
+   "navn": "KLIMASERVICE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1983-07-15",
+   "kommune": "SANDNES",
+   "naering": "Kuldeanlegg-, varmepumpearbeid og installasjon av peiser",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "967239615": {
+   "navn": "HELLVIK HUS SØR-VEST AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1993-07-08",
+   "kommune": "EIGERSUND",
+   "naering": "Oppføring av bygninger",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "976700376": {
+   "navn": "SIG HALVORSEN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1996-08-30",
+   "kommune": "SANDNES",
+   "naering": "Rørleggerarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "989059335": {
+   "navn": "SINUS ELEKTRO AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2005-12-02",
+   "kommune": "SANDNES",
+   "naering": "Elektrisk installasjonsarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "984560443": {
+   "navn": "BJELLAND AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2002-05-16",
+   "kommune": "KLEPP",
+   "naering": "Grunnarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Time kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

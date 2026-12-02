@@ -1,0 +1,130 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "sykkylven",
+ "navn": "Sykkylven kommune",
+ "orgnr": "964980365",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "1528"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 1026000000.0,
+ "antall_kunngjoringer": 2,
+ "leverandorer": [
+  {
+   "orgnr": "959870373",
+   "navn": "AURSNES BYGG AS",
+   "land": "NOR",
+   "sum_alene_nok": 6000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 1.0
+  },
+  {
+   "orgnr": "965336796",
+   "navn": "NORSK MEDISINALDEPOT AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 1020000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "731379-2025",
+   "navn": "Carpentry and joinery work",
+   "dato": "2025-11-04",
+   "leverandor": "959870373",
+   "belop_nok": 6000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "259865-2026",
+   "navn": "Medicine and multi-dose (Storby 2)",
+   "dato": "2026-04-13",
+   "leverandor": "965336796",
+   "belop_nok": null,
+   "delt_verdi_nok": 1020000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 89,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "0 av 2 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.0,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "konsentrasjon",
+   "tekst": "AURSNES BYGG AS har 100% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "959870373": {
+   "navn": "AURSNES BYGG AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1990-12-10",
+   "kommune": "SYKKYLVEN",
+   "naering": "Oppføring av bygninger",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "965336796": {
+   "navn": "NORSK MEDISINALDEPOT AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1992-11-15",
+   "kommune": "OSLO",
+   "naering": "Detaljhandel med apotekvarer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Sykkylven kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

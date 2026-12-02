@@ -1,0 +1,477 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "rade",
+ "navn": "Råde kommune",
+ "orgnr": "940802652",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "3112"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 2395955256.0,
+ "antall_kunngjoringer": 7,
+ "leverandorer": [
+  {
+   "orgnr": "919295104",
+   "navn": "KANTINEMAT AS",
+   "land": "NOR",
+   "sum_alene_nok": 22000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.7942
+  },
+  {
+   "orgnr": "927733536",
+   "navn": "MOOVMENT AS",
+   "land": "NOR",
+   "sum_alene_nok": 4700000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.1697
+  },
+  {
+   "orgnr": "994669249",
+   "navn": "UNIQA AS",
+   "land": "NOR",
+   "sum_alene_nok": 1000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0361
+  },
+  {
+   "orgnr": "953424894",
+   "navn": "ONEMED AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 2250000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "965165991",
+   "navn": "MEDI PARTNER AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 2,
+   "antall_delte": 2,
+   "sum_delt_nok": 20255256.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "975872378",
+   "navn": "MASKE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 2,
+   "antall_delte": 2,
+   "sum_delt_nok": 20255256.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": null,
+   "navn": "Medi Partner AS",
+   "land": null,
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 16000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "916950381",
+   "navn": "LYRECO NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 4255256.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "924496150",
+   "navn": "WJ BUSINESS PARTNER AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 4255256.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "912015238",
+   "navn": "ASKO ØST AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 98000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "942545258",
+   "navn": "SERVICEGROSSISTEN ØST AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 98000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "319951-2024",
+   "navn": "Medical consumables as well as a stand-by warehouse.",
+   "dato": "2024-05-26",
+   "leverandor": "953424894",
+   "belop_nok": null,
+   "delt_verdi_nok": 2250000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 24,
+   "antall_tilbud": 3,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "782138-2024",
+   "navn": "Cleaning products - sub-contracts",
+   "dato": "2024-12-20",
+   "leverandor": "965165991",
+   "belop_nok": null,
+   "delt_verdi_nok": 16000000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "782138-2024",
+   "navn": "Cleaning products - sub-contracts",
+   "dato": "2024-12-20",
+   "leverandor": "975872378",
+   "belop_nok": null,
+   "delt_verdi_nok": 16000000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "782138-2024",
+   "navn": "Cleaning products - sub-contracts",
+   "dato": "2024-12-20",
+   "leverandor": "MEDI PARTNER AS",
+   "belop_nok": null,
+   "delt_verdi_nok": 16000000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "45933-2025",
+   "navn": "Consumables - framework agreement",
+   "dato": "2025-01-22",
+   "leverandor": "965165991",
+   "belop_nok": null,
+   "delt_verdi_nok": 4255256.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 5,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "45933-2025",
+   "navn": "Consumables - framework agreement",
+   "dato": "2025-01-22",
+   "leverandor": "916950381",
+   "belop_nok": null,
+   "delt_verdi_nok": 4255256.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 5,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "45933-2025",
+   "navn": "Consumables - framework agreement",
+   "dato": "2025-01-22",
+   "leverandor": "924496150",
+   "belop_nok": null,
+   "delt_verdi_nok": 4255256.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 5,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "45933-2025",
+   "navn": "Consumables - framework agreement",
+   "dato": "2025-01-22",
+   "leverandor": "975872378",
+   "belop_nok": null,
+   "delt_verdi_nok": 4255256.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 5,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "9187-2026",
+   "navn": "Online-based grocery trading",
+   "dato": "2026-01-05",
+   "leverandor": "919295104",
+   "belop_nok": 22000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 6,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "288038-2026",
+   "navn": "Foodstuffs for institutional households",
+   "dato": "2026-03-03",
+   "leverandor": "912015238",
+   "belop_nok": null,
+   "delt_verdi_nok": 98000000.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 3,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "288038-2026",
+   "navn": "Foodstuffs for institutional households",
+   "dato": "2026-03-03",
+   "leverandor": "942545258",
+   "belop_nok": null,
+   "delt_verdi_nok": 98000000.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 3,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "432813-2026",
+   "navn": "Skate-elements for skate facilities at Tusenårsplassen in Råde municipality.",
+   "dato": "2026-06-23",
+   "leverandor": "994669249",
+   "belop_nok": 1000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "434629-2026",
+   "navn": "Tusenårsplassen - Uteområde og park Råde kommune - prequalification",
+   "dato": "2026-06-24",
+   "leverandor": "927733536",
+   "belop_nok": 4700000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "0 av 13 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.0,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "konsentrasjon",
+   "tekst": "KANTINEMAT AS har 79% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "953424894": {
+   "navn": "ONEMED AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1989-09-21",
+   "kommune": "LILLESTRØM",
+   "naering": "Engroshandel med apotekvarer og medisinske varer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "965165991": {
+   "navn": "MEDI PARTNER AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1992-10-18",
+   "kommune": "FREDRIKSTAD",
+   "naering": "Engroshandel med apotekvarer og medisinske varer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "975872378": {
+   "navn": "MASKE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1995-06-28",
+   "kommune": "TRONDHEIM",
+   "naering": "Engroshandel med andre husholdningsvarer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "916950381": {
+   "navn": "LYRECO NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1971-08-20",
+   "kommune": "LØRENSKOG",
+   "naering": "Engroshandel med andre husholdningsvarer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "924496150": {
+   "navn": "WJ BUSINESS PARTNER AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": null,
+   "naering": null,
+   "konkurs": null,
+   "under_avvikling": null,
+   "kilde": "brreg"
+  },
+  "919295104": {
+   "navn": "KANTINEMAT AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2017-06-21",
+   "kommune": "NORDRE FOLLO",
+   "naering": "Engroshandel med bredt utvalg av nærings- og nytelsesmidler",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "912015238": {
+   "navn": "ASKO ØST AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1962-12-19",
+   "kommune": "VESTBY",
+   "naering": "Engroshandel med bredt utvalg av nærings- og nytelsesmidler",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "942545258": {
+   "navn": "SERVICEGROSSISTEN ØST AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1986-09-20",
+   "kommune": "LIER",
+   "naering": "Engroshandel med bredt utvalg av nærings- og nytelsesmidler",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "994669249": {
+   "navn": "UNIQA AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2009-10-08",
+   "kommune": "SANDNES",
+   "naering": "Engroshandel med andre husholdningsvarer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "927733536": {
+   "navn": "MOOVMENT AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2021-08-25",
+   "kommune": "TØNSBERG",
+   "naering": "Engroshandel med maskiner og utstyr ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Råde kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

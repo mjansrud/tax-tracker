@@ -1,0 +1,241 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "bamble",
+ "navn": "Bamble kommune",
+ "orgnr": "940244145",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "4012"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 9258404.0,
+ "antall_kunngjoringer": 2,
+ "leverandorer": [
+  {
+   "orgnr": "833961942",
+   "navn": "LOGOPED MONICA ROGN OLSEN",
+   "land": "NOR",
+   "sum_alene_nok": 6000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "ENK",
+   "andel_av_sum_alene": 1.0
+  },
+  {
+   "orgnr": "998002788",
+   "navn": "TRANSPONDER AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 3258404.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "933287335",
+   "navn": "VISMA FLYT AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 3258404.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "995392755",
+   "navn": "VIGILO AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 3258404.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "997780973",
+   "navn": "MYKID AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 3258404.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "11455-2025",
+   "navn": "Procurement of logo processing services.",
+   "dato": "2024-11-15",
+   "leverandor": "833961942",
+   "belop_nok": 6000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": null,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "805013-2025",
+   "navn": "Nursery administration system",
+   "dato": "2025-10-13",
+   "leverandor": "998002788",
+   "belop_nok": null,
+   "delt_verdi_nok": 3258404.0,
+   "antall_vinnere": 5,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "805013-2025",
+   "navn": "Nursery administration system",
+   "dato": "2025-10-13",
+   "leverandor": "933287335",
+   "belop_nok": null,
+   "delt_verdi_nok": 3258404.0,
+   "antall_vinnere": 5,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "805013-2025",
+   "navn": "Nursery administration system",
+   "dato": "2025-10-13",
+   "leverandor": "995392755",
+   "belop_nok": null,
+   "delt_verdi_nok": 3258404.0,
+   "antall_vinnere": 5,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "805013-2025",
+   "navn": "Nursery administration system",
+   "dato": "2025-10-13",
+   "leverandor": "997780973",
+   "belop_nok": null,
+   "delt_verdi_nok": 3258404.0,
+   "antall_vinnere": 5,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "0 av 4 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.0,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "konsentrasjon",
+   "tekst": "LOGOPED MONICA ROGN OLSEN har 100% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "833961942": {
+   "navn": "LOGOPED MONICA ROGN OLSEN",
+   "type": "ENK",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": "BAMBLE",
+   "naering": "Andre helsetjenester ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "998002788": {
+   "navn": "TRANSPONDER AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2012-01-30",
+   "kommune": "OSLO",
+   "naering": "Dataprogrammeringstjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "933287335": {
+   "navn": "VISMA FLYT AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2024-01-02",
+   "kommune": "OSLO",
+   "naering": "Dataprogrammeringstjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "995392755": {
+   "navn": "VIGILO AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2010-01-13",
+   "kommune": "KARMØY",
+   "naering": "Konsulentvirksomhet tilknyttet informasjonsteknologi og forvaltning og drift av it-systemer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "997780973": {
+   "navn": "MYKID AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2011-11-08",
+   "kommune": "BERGEN",
+   "naering": "Dataprogrammeringstjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Bamble kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

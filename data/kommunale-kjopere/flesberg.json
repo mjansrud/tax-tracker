@@ -1,0 +1,220 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "flesberg",
+ "navn": "Flesberg kommune",
+ "orgnr": "940898862",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "3334"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 28500000.0,
+ "antall_kunngjoringer": 2,
+ "leverandorer": [
+  {
+   "orgnr": "995761440",
+   "navn": "RECOVER AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 3500000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": null,
+   "navn": "Recover AS",
+   "land": null,
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 3500000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "981038223",
+   "navn": "AUTOPLAN AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 25000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "945098775",
+   "navn": "AYVENS NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 25000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "984851006",
+   "navn": "DNB BANK ASA",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 25000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "ASA",
+   "andel_av_sum_alene": null
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "585077-2024",
+   "navn": "Contract signing - Carpentry services Flesberg municipality",
+   "dato": "2024-09-30",
+   "leverandor": "995761440",
+   "belop_nok": null,
+   "delt_verdi_nok": 3500000.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 2,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "585077-2024",
+   "navn": "Contract signing - Carpentry services Flesberg municipality",
+   "dato": "2024-09-30",
+   "leverandor": "RECOVER AS",
+   "belop_nok": null,
+   "delt_verdi_nok": 3500000.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 2,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "434222-2026",
+   "navn": "Vehicle leasing and vehicle administration, framework agreement.",
+   "dato": "2026-06-18",
+   "leverandor": "981038223",
+   "belop_nok": null,
+   "delt_verdi_nok": 25000000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "434222-2026",
+   "navn": "Vehicle leasing and vehicle administration, framework agreement.",
+   "dato": "2026-06-18",
+   "leverandor": "945098775",
+   "belop_nok": null,
+   "delt_verdi_nok": 25000000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "434222-2026",
+   "navn": "Vehicle leasing and vehicle administration, framework agreement.",
+   "dato": "2026-06-18",
+   "leverandor": "984851006",
+   "belop_nok": null,
+   "delt_verdi_nok": 25000000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "0 av 5 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.0,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "995761440": {
+   "navn": "RECOVER AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2010-07-20",
+   "kommune": "OSLO",
+   "naering": "Annen spesialisert bygge- og anleggsvirksomhet ikke nevnt annet sted",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "981038223": {
+   "navn": "AUTOPLAN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1999-08-30",
+   "kommune": "LØTEN",
+   "naering": "Utleie og leasing av biler og andre lette motorvogner",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "945098775": {
+   "navn": "AYVENS NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1987-11-11",
+   "kommune": "OSLO",
+   "naering": "Utleie og leasing av biler og andre lette motorvogner",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "984851006": {
+   "navn": "DNB BANK ASA",
+   "type": "ASA",
+   "overordnet": null,
+   "stiftet": "2002-09-10",
+   "kommune": "OSLO",
+   "naering": "Banker og kredittforetak",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Flesberg kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

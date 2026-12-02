@@ -1,0 +1,306 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "ostre-toten",
+ "navn": "Østre Toten kommune",
+ "orgnr": "964949859",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "3442"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 44346600.0,
+ "antall_kunngjoringer": 4,
+ "leverandorer": [
+  {
+   "orgnr": "985279721",
+   "navn": "PROTECTOR FORSIKRING ASA",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "ASA",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "995568217",
+   "navn": "GJENSIDIGE FORSIKRING ASA",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "ASA",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "967032271",
+   "navn": "SWECO NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 35000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "962392687",
+   "navn": "NORCONSULT NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 35000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "979364857",
+   "navn": "COWI AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 35000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "910209205",
+   "navn": "ASPLAN VIAK AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 35000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "919750359",
+   "navn": "SKOLON AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 9346600.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "763870-2025",
+   "navn": "Contract award. Group life, framework agreement case no. 25/9398",
+   "dato": "2025-11-14",
+   "leverandor": "985279721",
+   "belop_nok": null,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 30,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "777232-2025",
+   "navn": "Contract notice. Occupational injury and accident insurance, framework agreement case 2025/11831",
+   "dato": "2025-11-17",
+   "leverandor": "995568217",
+   "belop_nok": null,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 30,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "670014-2026",
+   "navn": "26126 (RA-26-002-GR) Consultant engineering services, framework agreement.",
+   "dato": "2026-09-15",
+   "leverandor": "967032271",
+   "belop_nok": null,
+   "delt_verdi_nok": 35000000.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 6,
+   "antall_tilbud": 13,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "670014-2026",
+   "navn": "26126 (RA-26-002-GR) Consultant engineering services, framework agreement.",
+   "dato": "2026-09-15",
+   "leverandor": "962392687",
+   "belop_nok": null,
+   "delt_verdi_nok": 35000000.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 6,
+   "antall_tilbud": 13,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "670014-2026",
+   "navn": "26126 (RA-26-002-GR) Consultant engineering services, framework agreement.",
+   "dato": "2026-09-15",
+   "leverandor": "979364857",
+   "belop_nok": null,
+   "delt_verdi_nok": 35000000.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 6,
+   "antall_tilbud": 13,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "670014-2026",
+   "navn": "26126 (RA-26-002-GR) Consultant engineering services, framework agreement.",
+   "dato": "2026-09-15",
+   "leverandor": "910209205",
+   "belop_nok": null,
+   "delt_verdi_nok": 35000000.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 6,
+   "antall_tilbud": 13,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "837535-2026",
+   "navn": "26196 Digital teaching aids",
+   "dato": "2026-11-23",
+   "leverandor": "919750359",
+   "belop_nok": null,
+   "delt_verdi_nok": 9346600.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 6,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "0 av 7 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.0,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "985279721": {
+   "navn": "PROTECTOR FORSIKRING ASA",
+   "type": "ASA",
+   "overordnet": null,
+   "stiftet": "2003-01-09",
+   "kommune": "OSLO",
+   "naering": "Skadeforsikring",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "995568217": {
+   "navn": "GJENSIDIGE FORSIKRING ASA",
+   "type": "ASA",
+   "overordnet": null,
+   "stiftet": "2010-04-23",
+   "kommune": "OSLO",
+   "naering": "Skadeforsikring",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "967032271": {
+   "navn": "SWECO NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1993-07-01",
+   "kommune": "OSLO",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "962392687": {
+   "navn": "NORCONSULT NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1991-11-13",
+   "kommune": "BÆRUM",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "979364857": {
+   "navn": "COWI AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1997-10-29",
+   "kommune": "OSLO",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "910209205": {
+   "navn": "ASPLAN VIAK AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1964-01-02",
+   "kommune": "BÆRUM",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "919750359": {
+   "navn": "SKOLON AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2017-10-04",
+   "kommune": "OSLO",
+   "naering": "Annen virksomhet for distribuering av innhold",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Østre Toten kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

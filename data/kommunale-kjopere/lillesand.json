@@ -1,0 +1,366 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "lillesand",
+ "navn": "Lillesand kommune",
+ "orgnr": "964965404",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "4215"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 65000000.0,
+ "antall_kunngjoringer": 7,
+ "leverandorer": [
+  {
+   "orgnr": "984959524",
+   "navn": "KAMSTRUP AS",
+   "land": "NOR",
+   "sum_alene_nok": 15000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.3488
+  },
+  {
+   "orgnr": "977344840",
+   "navn": "BYGGMESTER OLE MORTEN JOHANNESSEN AS",
+   "land": "NOR",
+   "sum_alene_nok": 12000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.2791
+  },
+  {
+   "orgnr": null,
+   "navn": "Varme & Bad AS",
+   "land": "NOR",
+   "sum_alene_nok": 7000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.1628
+  },
+  {
+   "orgnr": "967013056",
+   "navn": "OPTIMERA AS",
+   "land": "NOR",
+   "sum_alene_nok": 5000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.1163
+  },
+  {
+   "orgnr": null,
+   "navn": "AGDER EL INSTALLASJON AS",
+   "land": "NOR",
+   "sum_alene_nok": 4000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.093
+  },
+  {
+   "orgnr": "914467624",
+   "navn": "FAUSKES MALERFIRMA AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 16000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "812511432",
+   "navn": "FAGMALEREN FRED THORSEN OG SØNN AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 16000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": null,
+   "navn": "Fauskes Malerfirma AS",
+   "land": null,
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 16000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": null,
+   "navn": "Fagmaleren Fred Thorsen & sønn AS",
+   "land": null,
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 16000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "954966469",
+   "navn": "Einar Sundsdal AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 6000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "356492-2024",
+   "navn": "Framework agreement for building materials, timber, fixing agents and tools etc.",
+   "dato": "2024-06-12",
+   "leverandor": "967013056",
+   "belop_nok": 5000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "549460-2024",
+   "navn": "Procurement of a framework agreement for trade services for painters and coverings.",
+   "dato": "2024-09-12",
+   "leverandor": "914467624",
+   "belop_nok": null,
+   "delt_verdi_nok": 16000000.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 2,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "549460-2024",
+   "navn": "Procurement of a framework agreement for trade services for painters and coverings.",
+   "dato": "2024-09-12",
+   "leverandor": "812511432",
+   "belop_nok": null,
+   "delt_verdi_nok": 16000000.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 2,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "549460-2024",
+   "navn": "Procurement of a framework agreement for trade services for painters and coverings.",
+   "dato": "2024-09-12",
+   "leverandor": "FAUSKES MALERFIRMA AS",
+   "belop_nok": null,
+   "delt_verdi_nok": 16000000.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 2,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "549460-2024",
+   "navn": "Procurement of a framework agreement for trade services for painters and coverings.",
+   "dato": "2024-09-12",
+   "leverandor": "FAGMALEREN FRED THORSEN & SØNN AS",
+   "belop_nok": null,
+   "delt_verdi_nok": 16000000.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 2,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "654699-2024",
+   "navn": "Procurement of a framework agreement for plumbing services.",
+   "dato": "2024-10-23",
+   "leverandor": "954966469",
+   "belop_nok": null,
+   "delt_verdi_nok": 6000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 2,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "730850-2024",
+   "navn": "Procurement of framework agreement trade services carpentry",
+   "dato": "2024-10-31",
+   "leverandor": "977344840",
+   "belop_nok": 12000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 10,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "54331-2025",
+   "navn": "Framework agreement water meters",
+   "dato": "2024-10-01",
+   "leverandor": "984959524",
+   "belop_nok": 15000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "236734-2026",
+   "navn": "Framework agreement for plumbing services - Lillesand municipality",
+   "dato": "2026-03-31",
+   "leverandor": "VARME & BAD AS",
+   "belop_nok": 7000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "558924-2026",
+   "navn": "Framework agreement electro S",
+   "dato": "2026-07-06",
+   "leverandor": "AGDER EL INSTALLASJON AS",
+   "belop_nok": 4000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "0 av 10 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.0,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "konsentrasjon",
+   "tekst": "KAMSTRUP AS har 35% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "967013056": {
+   "navn": "OPTIMERA AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1993-06-08",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med tømmer, trelast, byggevarer og sanitærutstyr",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "914467624": {
+   "navn": "FAUSKES MALERFIRMA AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2014-11-12",
+   "kommune": "LILLESAND",
+   "naering": "Maler- og glassarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "812511432": {
+   "navn": "FAGMALEREN FRED THORSEN OG SØNN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2013-08-05",
+   "kommune": "BIRKENES",
+   "naering": "Maler- og glassarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "977344840": {
+   "navn": "BYGGMESTER OLE MORTEN JOHANNESSEN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1997-01-02",
+   "kommune": "LILLESAND",
+   "naering": "Oppføring av bygninger",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "984959524": {
+   "navn": "KAMSTRUP AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2002-09-25",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med maskiner og utstyr ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Lillesand kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

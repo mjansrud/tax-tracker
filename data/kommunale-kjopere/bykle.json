@@ -1,0 +1,229 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "bykle",
+ "navn": "Bykle kommune",
+ "orgnr": "958814968",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "4222"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 20900000.0,
+ "antall_kunngjoringer": 3,
+ "leverandorer": [
+  {
+   "orgnr": "910209205",
+   "navn": "ASPLAN VIAK AS",
+   "land": "NOR",
+   "sum_alene_nok": 9000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.6475
+  },
+  {
+   "orgnr": null,
+   "navn": "Knut Hovet Installasjoner A/S",
+   "land": "NOR",
+   "sum_alene_nok": 4900000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.3525
+  },
+  {
+   "orgnr": "992785896",
+   "navn": "HOVDEN RØRLEGGERSERVICE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 7000000.0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "926698435",
+   "navn": "UPPSTAD VVS AVDELING HOVDEN AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 7000000.0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "932149664",
+   "navn": "BROKKE VVS AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 7000000.0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "750527-2024",
+   "navn": "Framework agreement electrician services",
+   "dato": "2024-12-09",
+   "leverandor": "KNUT HOVET INSTALLASJONER A/S",
+   "belop_nok": 4900000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "165606-2025",
+   "navn": "Framework agreement for plumbing services (2nd publication).",
+   "dato": "2025-03-14",
+   "leverandor": "992785896",
+   "belop_nok": null,
+   "delt_verdi_nok": 7000000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "165606-2025",
+   "navn": "Framework agreement for plumbing services (2nd publication).",
+   "dato": "2025-03-14",
+   "leverandor": "926698435",
+   "belop_nok": null,
+   "delt_verdi_nok": 7000000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "165606-2025",
+   "navn": "Framework agreement for plumbing services (2nd publication).",
+   "dato": "2025-03-14",
+   "leverandor": "932149664",
+   "belop_nok": null,
+   "delt_verdi_nok": 7000000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "3538-2026",
+   "navn": "Framework agreement for consultancy and engineering design services within planning and building applications as well as landscape architecture (LARK)",
+   "dato": "2025-11-24",
+   "leverandor": "910209205",
+   "belop_nok": 9000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "4 av 5 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.8,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "konsentrasjon",
+   "tekst": "ASPLAN VIAK AS har 65% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "992785896": {
+   "navn": "HOVDEN RØRLEGGERSERVICE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2008-04-01",
+   "kommune": "BYKLE",
+   "naering": "Rørleggerarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "926698435": {
+   "navn": "UPPSTAD VVS AVDELING HOVDEN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2021-01-19",
+   "kommune": "BYKLE",
+   "naering": "Rørleggerarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "932149664": {
+   "navn": "BROKKE VVS AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2023-09-10",
+   "kommune": "VALLE",
+   "naering": "Rørleggerarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "910209205": {
+   "navn": "ASPLAN VIAK AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1964-01-02",
+   "kommune": "BÆRUM",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Bykle kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

@@ -1,0 +1,560 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "midt-telemark",
+ "navn": "Midt-Telemark kommune",
+ "orgnr": "920297293",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "4020"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 1158640000.0,
+ "antall_kunngjoringer": 8,
+ "leverandorer": [
+  {
+   "orgnr": "922308055",
+   "navn": "SIKRI AS",
+   "land": "NOR",
+   "sum_alene_nok": 15000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 1,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.4237
+  },
+  {
+   "orgnr": "977189888",
+   "navn": "TECHSTEP NORWAY AS",
+   "land": "NOR",
+   "sum_alene_nok": 15000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.4237
+  },
+  {
+   "orgnr": "918201548",
+   "navn": "KONE AKSJESELSKAP",
+   "land": "NOR",
+   "sum_alene_nok": 5300000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.1497
+  },
+  {
+   "orgnr": "983706150",
+   "navn": "INGENIØRFIRMA GULLIK E BRÅTHEN AS",
+   "land": "NOR",
+   "sum_alene_nok": 100000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0028
+  },
+  {
+   "orgnr": "876597152",
+   "navn": "ETAC AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 40000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "970993487",
+   "navn": "DHCARE NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 40000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "919571039",
+   "navn": "VARODD VELFERDSTEKNOLOGI AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 40000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": null,
+   "navn": "Etac AS",
+   "land": "DNK",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 3,
+   "antall_delte": 3,
+   "sum_delt_nok": 120000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "953424894",
+   "navn": "ONEMED AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 40000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "983044778",
+   "navn": "APOTEK 1 GRUPPEN AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 1013000000.0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "916950381",
+   "navn": "LYRECO NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 16400000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "992009241",
+   "navn": "ADVANIA NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 53840000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "987493348",
+   "navn": "ABACUS IT AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 53840000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "435909-2024",
+   "navn": "Medical equipment - institution beds, mattresses, tables, person lifts, moving aids and hygiene aids.",
+   "dato": "2024-07-19",
+   "leverandor": "876597152",
+   "belop_nok": null,
+   "delt_verdi_nok": 40000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 21,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "435909-2024",
+   "navn": "Medical equipment - institution beds, mattresses, tables, person lifts, moving aids and hygiene aids.",
+   "dato": "2024-07-19",
+   "leverandor": "970993487",
+   "belop_nok": null,
+   "delt_verdi_nok": 40000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 21,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "435909-2024",
+   "navn": "Medical equipment - institution beds, mattresses, tables, person lifts, moving aids and hygiene aids.",
+   "dato": "2024-07-19",
+   "leverandor": "919571039",
+   "belop_nok": null,
+   "delt_verdi_nok": 40000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 21,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "435909-2024",
+   "navn": "Medical equipment - institution beds, mattresses, tables, person lifts, moving aids and hygiene aids.",
+   "dato": "2024-07-19",
+   "leverandor": "ETAC AS",
+   "belop_nok": null,
+   "delt_verdi_nok": 40000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 21,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "435909-2024",
+   "navn": "Medical equipment - institution beds, mattresses, tables, person lifts, moving aids and hygiene aids.",
+   "dato": "2024-07-19",
+   "leverandor": "953424894",
+   "belop_nok": null,
+   "delt_verdi_nok": 40000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 21,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "435909-2024",
+   "navn": "Medical equipment - institution beds, mattresses, tables, person lifts, moving aids and hygiene aids.",
+   "dato": "2024-07-19",
+   "leverandor": "ETAC AS",
+   "belop_nok": null,
+   "delt_verdi_nok": 40000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 21,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "435909-2024",
+   "navn": "Medical equipment - institution beds, mattresses, tables, person lifts, moving aids and hygiene aids.",
+   "dato": "2024-07-19",
+   "leverandor": "ETAC AS",
+   "belop_nok": null,
+   "delt_verdi_nok": 40000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 21,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "446930-2024",
+   "navn": "Procurement of service and maintenance of lifts in buildings.",
+   "dato": "2024-07-08",
+   "leverandor": "918201548",
+   "belop_nok": 5300000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": null,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "124447-2025",
+   "navn": "24/1863 - Framework agreement for pharmaceuticals, multi-dose and pharmaceutical services",
+   "dato": "2025-02-25",
+   "leverandor": "983044778",
+   "belop_nok": null,
+   "delt_verdi_nok": 1013000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 32,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "737546-2025",
+   "navn": "Framework agreement for office supplies, free school materials and copy paper.",
+   "dato": "2025-11-05",
+   "leverandor": "916950381",
+   "belop_nok": null,
+   "delt_verdi_nok": 16400000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 3,
+   "antall_tilbud": 5,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "762093-2025",
+   "navn": "Procurement of a case and archive system.",
+   "dato": "2025-11-17",
+   "leverandor": "922308055",
+   "belop_nok": 15000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": null,
+   "prosedyre": "neg-wo-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "582067-2026",
+   "navn": "Procurement and leasing of PCs, thin clients, monitors, tablets and AV equipment for 8 municipalities in Telemark.",
+   "dato": "2026-07-16",
+   "leverandor": "992009241",
+   "belop_nok": null,
+   "delt_verdi_nok": 53840000.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "582067-2026",
+   "navn": "Procurement and leasing of PCs, thin clients, monitors, tablets and AV equipment for 8 municipalities in Telemark.",
+   "dato": "2026-07-16",
+   "leverandor": "987493348",
+   "belop_nok": null,
+   "delt_verdi_nok": 53840000.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "658174-2026",
+   "navn": "Framework agreement for the procurement of mobile telephones and additional equipment for eight municipalities in Telemark.",
+   "dato": "2026-09-23",
+   "leverandor": "977189888",
+   "belop_nok": 15000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "814296-2026",
+   "navn": "Description and tender documentation for the renovation of Gvarv Samfunnshus",
+   "dato": "2026-06-06",
+   "leverandor": "983706150",
+   "belop_nok": 100000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "restricted",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "1 av 13 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.077,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "direkte_anskaffelse",
+   "tekst": "1 tildelinger uten forutgående konkurranse, til sammen 15 mill. kr der verdien er oppgitt.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "konsentrasjon",
+   "tekst": "SIKRI AS har 42% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "876597152": {
+   "navn": "ETAC AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1996-07-10",
+   "kommune": "MOSS",
+   "naering": "Engroshandel med apotekvarer og medisinske varer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "970993487": {
+   "navn": "DHCARE NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1994-06-09",
+   "kommune": "OSLO",
+   "naering": "Agenturhandel med spesialisert vareutvalg ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "919571039": {
+   "navn": "VARODD VELFERDSTEKNOLOGI AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2017-08-25",
+   "kommune": "KRISTIANSAND",
+   "naering": "Engroshandel med apotekvarer og medisinske varer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "953424894": {
+   "navn": "ONEMED AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1989-09-21",
+   "kommune": "LILLESTRØM",
+   "naering": "Engroshandel med apotekvarer og medisinske varer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "918201548": {
+   "navn": "KONE AKSJESELSKAP",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1973-12-13",
+   "kommune": "OSLO",
+   "naering": "Annet installasjonsarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "983044778": {
+   "navn": "APOTEK 1 GRUPPEN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2001-02-01",
+   "kommune": "LØRENSKOG",
+   "naering": "Detaljhandel med apotekvarer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "916950381": {
+   "navn": "LYRECO NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1971-08-20",
+   "kommune": "LØRENSKOG",
+   "naering": "Engroshandel med andre husholdningsvarer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "922308055": {
+   "navn": "SIKRI AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2019-02-18",
+   "kommune": "OSLO",
+   "naering": "Dataprogrammeringstjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "992009241": {
+   "navn": "ADVANIA NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2007-11-12",
+   "kommune": "OSLO",
+   "naering": "Datainfrastruktur, -behandling, -lagring og tilknyttede tjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "987493348": {
+   "navn": "ABACUS IT AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2004-11-01",
+   "kommune": "VESTBY",
+   "naering": "Konsulentvirksomhet tilknyttet informasjonsteknologi og forvaltning og drift av it-systemer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "977189888": {
+   "navn": "TECHSTEP NORWAY AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1996-12-16",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med informasjons- og kommunikasjonsteknologiutstyr",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "983706150": {
+   "navn": "INGENIØRFIRMA GULLIK E BRÅTHEN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2001-07-09",
+   "kommune": "PORSGRUNN",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Midt-Telemark kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

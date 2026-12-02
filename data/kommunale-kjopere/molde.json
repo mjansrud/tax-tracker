@@ -1,0 +1,352 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "molde",
+ "navn": "Molde kommune",
+ "orgnr": "921221967",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "1506"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 1081952347.0,
+ "antall_kunngjoringer": 7,
+ "leverandorer": [
+  {
+   "orgnr": "988889245",
+   "navn": "HRP AS",
+   "land": "NOR",
+   "sum_alene_nok": 30000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.5882
+  },
+  {
+   "orgnr": "995781778",
+   "navn": "COMPILO AS",
+   "land": "NOR",
+   "sum_alene_nok": 10000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.1961
+  },
+  {
+   "orgnr": "987009713",
+   "navn": "PRICEWATERHOUSECOOPERS AS",
+   "land": "NOR",
+   "sum_alene_nok": 6000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.1176
+  },
+  {
+   "orgnr": "981036093",
+   "navn": "PROTOMORE KUNNSKAPSPARK AS",
+   "land": "NOR",
+   "sum_alene_nok": 5000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.098
+  },
+  {
+   "orgnr": "960605128",
+   "navn": "RAC NORWAY AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 4000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "985601976",
+   "navn": "LIFTCO AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 6952347.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "911179458",
+   "navn": "BRACO AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 6952347.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "965336796",
+   "navn": "NORSK MEDISINALDEPOT AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 1020000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "333299-2024",
+   "navn": "2024-034 Car hire services for Møre og Romsdal county.",
+   "dato": "2024-06-02",
+   "leverandor": "960605128",
+   "belop_nok": null,
+   "delt_verdi_nok": 4000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 11,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "402090-2025",
+   "navn": "Quality system for the ROR municipalities.",
+   "dato": "2025-06-18",
+   "leverandor": "995781778",
+   "belop_nok": 10000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "529230-2025",
+   "navn": "Framework agreement for Project management for sustainable health services - GASSROR IKS",
+   "dato": "2025-06-26",
+   "leverandor": "988889245",
+   "belop_nok": 30000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 6,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "531636-2025",
+   "navn": "Framework agreement operation of hoppid.no office for Molde municipality 2025 - 2029",
+   "dato": "2025-06-26",
+   "leverandor": "981036093",
+   "belop_nok": 5000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "772749-2025",
+   "navn": "New crew vehicle - Nordmøre and Romsdal fire and rescue IKS (NORBR)",
+   "dato": "2025-11-18",
+   "leverandor": "985601976",
+   "belop_nok": null,
+   "delt_verdi_nok": 6952347.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "772749-2025",
+   "navn": "New crew vehicle - Nordmøre and Romsdal fire and rescue IKS (NORBR)",
+   "dato": "2025-11-18",
+   "leverandor": "911179458",
+   "belop_nok": null,
+   "delt_verdi_nok": 6952347.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "93551-2026",
+   "navn": "P 03-25 Contract award - Health and Welfare - headed for 2040.",
+   "dato": "2025-12-19",
+   "leverandor": "987009713",
+   "belop_nok": 6000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "259865-2026",
+   "navn": "Medicine and multi-dose (Storby 2)",
+   "dato": "2026-04-13",
+   "leverandor": "965336796",
+   "belop_nok": null,
+   "delt_verdi_nok": 1020000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 89,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "1 av 8 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.125,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "konsentrasjon",
+   "tekst": "HRP AS har 59% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "960605128": {
+   "navn": "RAC NORWAY AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1991-04-25",
+   "kommune": "ASKER",
+   "naering": "Utleie og leasing av biler og andre lette motorvogner",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "995781778": {
+   "navn": "COMPILO AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2010-07-15",
+   "kommune": "HØYANGER",
+   "naering": "Konsulentvirksomhet tilknyttet informasjonsteknologi og forvaltning og drift av it-systemer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "988889245": {
+   "navn": "HRP AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2005-11-02",
+   "kommune": "OSLO",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "981036093": {
+   "navn": "PROTOMORE KUNNSKAPSPARK AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1999-06-10",
+   "kommune": "MOLDE",
+   "naering": "Bedriftsrådgivning og annen administrativ rådgivning",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "985601976": {
+   "navn": "LIFTCO AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2003-03-10",
+   "kommune": "SARPSBORG",
+   "naering": "Reparasjon og vedlikehold av maskiner",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "911179458": {
+   "navn": "BRACO AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1932-10-14",
+   "kommune": "LIER",
+   "naering": "Produksjon av karosserier og tilhengere",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "987009713": {
+   "navn": "PRICEWATERHOUSECOOPERS AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2004-06-24",
+   "kommune": "OSLO",
+   "naering": "Revisjon",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "965336796": {
+   "navn": "NORSK MEDISINALDEPOT AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1992-11-15",
+   "kommune": "OSLO",
+   "naering": "Detaljhandel med apotekvarer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Molde kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

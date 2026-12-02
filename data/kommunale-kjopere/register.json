@@ -1,5 +1,5 @@
 {
- "merknad": "Kommuner og fylkeskommuner som følges i TED (over EØS-terskelverdi). De er ikke statlige innkjøpere og har ikke budsjettkapittel; budsjett.kommunenummer/fylkesnummer kobler til KOSTRA (data/seed/kostra.json). Oslo er både kommune og fylke. De tolv største kommunene etter folketall og alle fylkeskommunene.",
+ "merknad": "Kommuner og fylkeskommuner som følges i TED (over EØS-terskelverdi). De er ikke statlige innkjøpere og har ikke budsjettkapittel; budsjett.kommunenummer/fylkesnummer kobler til KOSTRA (data/seed/kostra.json). Oslo er både kommune og fylke. Alle kommuner og fylkeskommuner. Mange små kommuner kjøper gjennom interkommunale innkjøpssamarbeid og har derfor få eller ingen kunngjøringer under eget navn. Felles anskaffelser med flere innkjøpere (felles_som_delt) føres som delt verdi hos hver deltaker, siden verdien gjelder alle. Herøy og Våler er utelatt fordi to kommuner har samme navn, og TED-søket ikke kan skille dem.",
  "kjopere": [
   {
    "id": "oslo",
@@ -286,6 +286,4106 @@
     "nivaa": "fylkeskommune",
     "fylkesnummer": "5600"
    }
+  },
+  {
+   "id": "eigersund",
+   "navn": "Eigersund kommune",
+   "orgnr": "944496394",
+   "ted_sok": [
+    "Eigersund kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1101"
+   }
+  },
+  {
+   "id": "haugesund",
+   "navn": "Haugesund kommune",
+   "orgnr": "944073787",
+   "ted_sok": [
+    "Haugesund kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1106"
+   }
+  },
+  {
+   "id": "sokndal",
+   "navn": "Sokndal kommune",
+   "orgnr": "964965692",
+   "ted_sok": [
+    "Sokndal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1111"
+   }
+  },
+  {
+   "id": "lund",
+   "navn": "Lund kommune",
+   "orgnr": "964966486",
+   "ted_sok": [
+    "Lund kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1112"
+   }
+  },
+  {
+   "id": "bjerkreim",
+   "navn": "Bjerkreim kommune",
+   "orgnr": "970490361",
+   "ted_sok": [
+    "Bjerkreim kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1114"
+   }
+  },
+  {
+   "id": "ha",
+   "navn": "Hå kommune",
+   "orgnr": "964969590",
+   "ted_sok": [
+    "Hå kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1119"
+   }
+  },
+  {
+   "id": "klepp",
+   "navn": "Klepp kommune",
+   "orgnr": "864969682",
+   "ted_sok": [
+    "Klepp kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1120"
+   }
+  },
+  {
+   "id": "time",
+   "navn": "Time kommune",
+   "orgnr": "859223672",
+   "ted_sok": [
+    "Time kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1121"
+   }
+  },
+  {
+   "id": "gjesdal",
+   "navn": "Gjesdal kommune",
+   "orgnr": "964978573",
+   "ted_sok": [
+    "Gjesdal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1122"
+   }
+  },
+  {
+   "id": "sola",
+   "navn": "Sola kommune",
+   "orgnr": "948243113",
+   "ted_sok": [
+    "Sola kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1124"
+   }
+  },
+  {
+   "id": "randaberg",
+   "navn": "Randaberg kommune",
+   "orgnr": "934945514",
+   "ted_sok": [
+    "Randaberg kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1127"
+   }
+  },
+  {
+   "id": "strand",
+   "navn": "Strand kommune",
+   "orgnr": "964978751",
+   "ted_sok": [
+    "Strand kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1130"
+   }
+  },
+  {
+   "id": "hjelmeland",
+   "navn": "Hjelmeland kommune",
+   "orgnr": "864979092",
+   "ted_sok": [
+    "Hjelmeland kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1133"
+   }
+  },
+  {
+   "id": "suldal",
+   "navn": "Suldal kommune",
+   "orgnr": "964979189",
+   "ted_sok": [
+    "Suldal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1134"
+   }
+  },
+  {
+   "id": "sauda",
+   "navn": "Sauda kommune",
+   "orgnr": "964979367",
+   "ted_sok": [
+    "Sauda kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1135"
+   }
+  },
+  {
+   "id": "kvitsoy",
+   "navn": "Kvitsøy kommune",
+   "orgnr": "964979634",
+   "ted_sok": [
+    "Kvitsøy kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1144"
+   }
+  },
+  {
+   "id": "bokn",
+   "navn": "Bokn kommune",
+   "orgnr": "964979723",
+   "ted_sok": [
+    "Bokn kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1145"
+   }
+  },
+  {
+   "id": "tysvaer",
+   "navn": "Tysvær kommune",
+   "orgnr": "964979812",
+   "ted_sok": [
+    "Tysvær kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1146"
+   }
+  },
+  {
+   "id": "karmoy",
+   "navn": "Karmøy kommune",
+   "orgnr": "940791901",
+   "ted_sok": [
+    "Karmøy kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1149"
+   }
+  },
+  {
+   "id": "utsira",
+   "navn": "Utsira kommune",
+   "orgnr": "964979901",
+   "ted_sok": [
+    "Utsira kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1151"
+   }
+  },
+  {
+   "id": "vindafjord",
+   "navn": "Vindafjord kommune",
+   "orgnr": "988893226",
+   "ted_sok": [
+    "Vindafjord kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1160"
+   }
+  },
+  {
+   "id": "kristiansund",
+   "navn": "Kristiansund kommune",
+   "orgnr": "991891919",
+   "ted_sok": [
+    "Kristiansund kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1505"
+   }
+  },
+  {
+   "id": "molde",
+   "navn": "Molde kommune",
+   "orgnr": "921221967",
+   "ted_sok": [
+    "Molde kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1506"
+   }
+  },
+  {
+   "id": "alesund",
+   "navn": "Ålesund kommune",
+   "orgnr": "929911709",
+   "ted_sok": [
+    "Ålesund kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1508"
+   }
+  },
+  {
+   "id": "vanylven",
+   "navn": "Vanylven kommune",
+   "orgnr": "964978662",
+   "ted_sok": [
+    "Vanylven kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1511"
+   }
+  },
+  {
+   "id": "sande",
+   "navn": "Sande kommune",
+   "orgnr": "822534422",
+   "ted_sok": [
+    "Sande kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1514"
+   }
+  },
+  {
+   "id": "ulstein",
+   "navn": "Ulstein kommune",
+   "orgnr": "964979456",
+   "ted_sok": [
+    "Ulstein kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1516"
+   }
+  },
+  {
+   "id": "hareid",
+   "navn": "Hareid kommune",
+   "orgnr": "964979278",
+   "ted_sok": [
+    "Hareid kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1517"
+   }
+  },
+  {
+   "id": "orsta",
+   "navn": "Ørsta kommune",
+   "orgnr": "939461450",
+   "ted_sok": [
+    "Ørsta kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1520"
+   }
+  },
+  {
+   "id": "stranda",
+   "navn": "Stranda kommune",
+   "orgnr": "964980098",
+   "ted_sok": [
+    "Stranda kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1525"
+   }
+  },
+  {
+   "id": "sykkylven",
+   "navn": "Sykkylven kommune",
+   "orgnr": "964980365",
+   "ted_sok": [
+    "Sykkylven kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1528"
+   }
+  },
+  {
+   "id": "sula",
+   "navn": "Sula kommune",
+   "orgnr": "964980543",
+   "ted_sok": [
+    "Sula kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1531"
+   }
+  },
+  {
+   "id": "giske",
+   "navn": "Giske kommune",
+   "orgnr": "964980721",
+   "ted_sok": [
+    "Giske kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1532"
+   }
+  },
+  {
+   "id": "vestnes",
+   "navn": "Vestnes kommune",
+   "orgnr": "939901965",
+   "ted_sok": [
+    "Vestnes kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1535"
+   }
+  },
+  {
+   "id": "rauma",
+   "navn": "Rauma kommune",
+   "orgnr": "864980902",
+   "ted_sok": [
+    "Rauma kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1539"
+   }
+  },
+  {
+   "id": "aukra",
+   "navn": "Aukra kommune",
+   "orgnr": "964981337",
+   "ted_sok": [
+    "Aukra kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1547"
+   }
+  },
+  {
+   "id": "averoy",
+   "navn": "Averøy kommune",
+   "orgnr": "962378064",
+   "ted_sok": [
+    "Averøy kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1554"
+   }
+  },
+  {
+   "id": "gjemnes",
+   "navn": "Gjemnes kommune",
+   "orgnr": "964981426",
+   "ted_sok": [
+    "Gjemnes kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1557"
+   }
+  },
+  {
+   "id": "tingvoll",
+   "navn": "Tingvoll kommune",
+   "orgnr": "964981515",
+   "ted_sok": [
+    "Tingvoll kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1560"
+   }
+  },
+  {
+   "id": "sunndal",
+   "navn": "Sunndal kommune",
+   "orgnr": "964981604",
+   "ted_sok": [
+    "Sunndal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1563"
+   }
+  },
+  {
+   "id": "surnadal",
+   "navn": "Surnadal kommune",
+   "orgnr": "964981892",
+   "ted_sok": [
+    "Surnadal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1566"
+   }
+  },
+  {
+   "id": "smola",
+   "navn": "Smøla kommune",
+   "orgnr": "945012986",
+   "ted_sok": [
+    "Smøla kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1573"
+   }
+  },
+  {
+   "id": "aure",
+   "navn": "Aure kommune",
+   "orgnr": "988913898",
+   "ted_sok": [
+    "Aure kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1576"
+   }
+  },
+  {
+   "id": "volda",
+   "navn": "Volda kommune",
+   "orgnr": "939760946",
+   "ted_sok": [
+    "Volda kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1577"
+   }
+  },
+  {
+   "id": "fjord",
+   "navn": "Fjord kommune",
+   "orgnr": "921891687",
+   "ted_sok": [
+    "Fjord kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1578"
+   }
+  },
+  {
+   "id": "hustadvika",
+   "navn": "Hustadvika kommune",
+   "orgnr": "921133642",
+   "ted_sok": [
+    "Hustadvika kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1579"
+   }
+  },
+  {
+   "id": "haram",
+   "navn": "Haram kommune",
+   "orgnr": "829912252",
+   "ted_sok": [
+    "Haram kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1580"
+   }
+  },
+  {
+   "id": "bodo",
+   "navn": "Bodø kommune",
+   "orgnr": "972418013",
+   "ted_sok": [
+    "Bodø kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1804"
+   }
+  },
+  {
+   "id": "narvik",
+   "navn": "Narvik kommune",
+   "orgnr": "959469059",
+   "ted_sok": [
+    "Narvik kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1806"
+   }
+  },
+  {
+   "id": "bindal",
+   "navn": "Bindal kommune",
+   "orgnr": "964983380",
+   "ted_sok": [
+    "Bindal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1811"
+   }
+  },
+  {
+   "id": "somna",
+   "navn": "Sømna kommune",
+   "orgnr": "944810277",
+   "ted_sok": [
+    "Sømna kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1812"
+   }
+  },
+  {
+   "id": "bronnoy",
+   "navn": "Brønnøy kommune",
+   "orgnr": "964983291",
+   "ted_sok": [
+    "Brønnøy kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1813"
+   }
+  },
+  {
+   "id": "vega",
+   "navn": "Vega kommune",
+   "orgnr": "941017975",
+   "ted_sok": [
+    "Vega kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1815"
+   }
+  },
+  {
+   "id": "vevelstad",
+   "navn": "Vevelstad kommune",
+   "orgnr": "940651034",
+   "ted_sok": [
+    "Vevelstad kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1816"
+   }
+  },
+  {
+   "id": "alstahaug",
+   "navn": "Alstahaug kommune",
+   "orgnr": "938712441",
+   "ted_sok": [
+    "Alstahaug kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1820"
+   }
+  },
+  {
+   "id": "leirfjord",
+   "navn": "Leirfjord kommune",
+   "orgnr": "945034572",
+   "ted_sok": [
+    "Leirfjord kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1822"
+   }
+  },
+  {
+   "id": "vefsn",
+   "navn": "Vefsn kommune",
+   "orgnr": "844824122",
+   "ted_sok": [
+    "Vefsn kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1824"
+   }
+  },
+  {
+   "id": "grane",
+   "navn": "Grane kommune",
+   "orgnr": "940643112",
+   "ted_sok": [
+    "Grane kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1825"
+   }
+  },
+  {
+   "id": "hattfjelldal",
+   "navn": "Hattfjelldal kommune",
+   "orgnr": "944716904",
+   "ted_sok": [
+    "Hattfjelldal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1826"
+   }
+  },
+  {
+   "id": "donna",
+   "navn": "Dønna kommune",
+   "orgnr": "945114878",
+   "ted_sok": [
+    "Dønna kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1827"
+   }
+  },
+  {
+   "id": "nesna",
+   "navn": "Nesna kommune",
+   "orgnr": "939600515",
+   "ted_sok": [
+    "Nesna kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1828"
+   }
+  },
+  {
+   "id": "hemnes",
+   "navn": "Hemnes kommune",
+   "orgnr": "846316442",
+   "ted_sok": [
+    "Hemnes kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1832"
+   }
+  },
+  {
+   "id": "rana",
+   "navn": "Rana kommune",
+   "orgnr": "872418032",
+   "ted_sok": [
+    "Rana kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1833"
+   }
+  },
+  {
+   "id": "luroy",
+   "navn": "Lurøy kommune",
+   "orgnr": "940667852",
+   "ted_sok": [
+    "Lurøy kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1834"
+   }
+  },
+  {
+   "id": "traena",
+   "navn": "Træna kommune",
+   "orgnr": "940192692",
+   "ted_sok": [
+    "Træna kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1835"
+   }
+  },
+  {
+   "id": "rodoy",
+   "navn": "Rødøy kommune",
+   "orgnr": "945717173",
+   "ted_sok": [
+    "Rødøy kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1836"
+   }
+  },
+  {
+   "id": "meloy",
+   "navn": "Meløy kommune",
+   "orgnr": "970189866",
+   "ted_sok": [
+    "Meløy kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1837"
+   }
+  },
+  {
+   "id": "gildeskal",
+   "navn": "Gildeskål kommune",
+   "orgnr": "845901422",
+   "ted_sok": [
+    "Gildeskål kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1838"
+   }
+  },
+  {
+   "id": "beiarn",
+   "navn": "Beiarn kommune",
+   "orgnr": "961147867",
+   "ted_sok": [
+    "Beiarn kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1839"
+   }
+  },
+  {
+   "id": "saltdal",
+   "navn": "Saltdal kommune",
+   "orgnr": "972417734",
+   "ted_sok": [
+    "Saltdal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1840"
+   }
+  },
+  {
+   "id": "fauske",
+   "navn": "Fauske kommune",
+   "orgnr": "972418021",
+   "ted_sok": [
+    "Fauske kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1841"
+   }
+  },
+  {
+   "id": "sorfold",
+   "navn": "Sørfold kommune",
+   "orgnr": "972417750",
+   "ted_sok": [
+    "Sørfold kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1845"
+   }
+  },
+  {
+   "id": "steigen",
+   "navn": "Steigen kommune",
+   "orgnr": "962299385",
+   "ted_sok": [
+    "Steigen kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1848"
+   }
+  },
+  {
+   "id": "lodingen",
+   "navn": "Lødingen kommune",
+   "orgnr": "945468661",
+   "ted_sok": [
+    "Lødingen kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1851"
+   }
+  },
+  {
+   "id": "evenes-evenassi-suohkan",
+   "navn": "Evenes kommune / Evenássi suohkan",
+   "orgnr": "940642140",
+   "ted_sok": [
+    "Evenes kommune",
+    "Evenássi suohkan"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1853"
+   }
+  },
+  {
+   "id": "rost",
+   "navn": "Røst kommune",
+   "orgnr": "945037687",
+   "ted_sok": [
+    "Røst kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1856"
+   }
+  },
+  {
+   "id": "vaeroy",
+   "navn": "Værøy kommune",
+   "orgnr": "964994307",
+   "ted_sok": [
+    "Værøy kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1857"
+   }
+  },
+  {
+   "id": "flakstad",
+   "navn": "Flakstad kommune",
+   "orgnr": "863320852",
+   "ted_sok": [
+    "Flakstad kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1859"
+   }
+  },
+  {
+   "id": "vestvagoy",
+   "navn": "Vestvågøy kommune",
+   "orgnr": "942570619",
+   "ted_sok": [
+    "Vestvågøy kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1860"
+   }
+  },
+  {
+   "id": "vagan",
+   "navn": "Vågan kommune",
+   "orgnr": "938644500",
+   "ted_sok": [
+    "Vågan kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1865"
+   }
+  },
+  {
+   "id": "hadsel",
+   "navn": "Hadsel kommune",
+   "orgnr": "958501420",
+   "ted_sok": [
+    "Hadsel kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1866"
+   }
+  },
+  {
+   "id": "bo",
+   "navn": "Bø kommune",
+   "orgnr": "945452676",
+   "ted_sok": [
+    "Bø kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1867"
+   }
+  },
+  {
+   "id": "oksnes",
+   "navn": "Øksnes kommune",
+   "orgnr": "845152012",
+   "ted_sok": [
+    "Øksnes kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1868"
+   }
+  },
+  {
+   "id": "sortland-suortta-souhkan",
+   "navn": "Sortland kommune / Suorttá Souhkan",
+   "orgnr": "847737492",
+   "ted_sok": [
+    "Sortland kommune",
+    "Suorttá Souhkan"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1870"
+   }
+  },
+  {
+   "id": "andoy",
+   "navn": "Andøy kommune",
+   "orgnr": "945624809",
+   "ted_sok": [
+    "Andøy kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1871"
+   }
+  },
+  {
+   "id": "moskenes",
+   "navn": "Moskenes kommune",
+   "orgnr": "945962151",
+   "ted_sok": [
+    "Moskenes kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1874"
+   }
+  },
+  {
+   "id": "habmera-suohkan-hamaroy",
+   "navn": "Hábmera suohkan - Hamarøy kommune",
+   "orgnr": "970542507",
+   "ted_sok": [
+    "Hábmera suohkan - Hamarøy kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "1875"
+   }
+  },
+  {
+   "id": "halden",
+   "navn": "Halden kommune",
+   "orgnr": "959159092",
+   "ted_sok": [
+    "Halden kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3101"
+   }
+  },
+  {
+   "id": "moss",
+   "navn": "Moss kommune",
+   "orgnr": "920817521",
+   "ted_sok": [
+    "Moss kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3103"
+   }
+  },
+  {
+   "id": "sarpsborg",
+   "navn": "Sarpsborg kommune",
+   "orgnr": "938801363",
+   "ted_sok": [
+    "Sarpsborg kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3105"
+   }
+  },
+  {
+   "id": "hvaler",
+   "navn": "Hvaler kommune",
+   "orgnr": "964947082",
+   "ted_sok": [
+    "Hvaler kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3110"
+   }
+  },
+  {
+   "id": "rade",
+   "navn": "Råde kommune",
+   "orgnr": "940802652",
+   "ted_sok": [
+    "Råde kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3112"
+   }
+  },
+  {
+   "id": "skiptvet",
+   "navn": "Skiptvet kommune",
+   "orgnr": "941962726",
+   "ted_sok": [
+    "Skiptvet kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3116"
+   }
+  },
+  {
+   "id": "indre-ostfold",
+   "navn": "Indre Østfold kommune",
+   "orgnr": "920123899",
+   "ted_sok": [
+    "Indre Østfold kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3118"
+   }
+  },
+  {
+   "id": "rakkestad",
+   "navn": "Rakkestad kommune",
+   "orgnr": "945372281",
+   "ted_sok": [
+    "Rakkestad kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3120"
+   }
+  },
+  {
+   "id": "marker",
+   "navn": "Marker kommune",
+   "orgnr": "964944334",
+   "ted_sok": [
+    "Marker kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3122"
+   }
+  },
+  {
+   "id": "aremark",
+   "navn": "Aremark kommune",
+   "orgnr": "940875560",
+   "ted_sok": [
+    "Aremark kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3124"
+   }
+  },
+  {
+   "id": "nordre-follo",
+   "navn": "Nordre Follo kommune",
+   "orgnr": "922092648",
+   "ted_sok": [
+    "Nordre Follo kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3207"
+   }
+  },
+  {
+   "id": "ullensaker",
+   "navn": "Ullensaker kommune",
+   "orgnr": "933649768",
+   "ted_sok": [
+    "Ullensaker kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3209"
+   }
+  },
+  {
+   "id": "nesodden",
+   "navn": "Nesodden kommune",
+   "orgnr": "944383565",
+   "ted_sok": [
+    "Nesodden kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3212"
+   }
+  },
+  {
+   "id": "frogn",
+   "navn": "Frogn kommune",
+   "orgnr": "963999089",
+   "ted_sok": [
+    "Frogn kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3214"
+   }
+  },
+  {
+   "id": "vestby",
+   "navn": "Vestby kommune",
+   "orgnr": "943485437",
+   "ted_sok": [
+    "Vestby kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3216"
+   }
+  },
+  {
+   "id": "as",
+   "navn": "Ås kommune",
+   "orgnr": "964948798",
+   "ted_sok": [
+    "Ås kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3218"
+   }
+  },
+  {
+   "id": "enebakk",
+   "navn": "Enebakk kommune",
+   "orgnr": "964949581",
+   "ted_sok": [
+    "Enebakk kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3220"
+   }
+  },
+  {
+   "id": "lorenskog",
+   "navn": "Lørenskog kommune",
+   "orgnr": "842566142",
+   "ted_sok": [
+    "Lørenskog kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3222"
+   }
+  },
+  {
+   "id": "raelingen",
+   "navn": "Rælingen kommune",
+   "orgnr": "952540556",
+   "ted_sok": [
+    "Rælingen kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3224"
+   }
+  },
+  {
+   "id": "aurskog-holand",
+   "navn": "Aurskog-Høland kommune",
+   "orgnr": "948164256",
+   "ted_sok": [
+    "Aurskog-Høland kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3226"
+   }
+  },
+  {
+   "id": "nes",
+   "navn": "Nes kommune",
+   "orgnr": "938679088",
+   "ted_sok": [
+    "Nes kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3228"
+   }
+  },
+  {
+   "id": "gjerdrum",
+   "navn": "Gjerdrum kommune",
+   "orgnr": "864949762",
+   "ted_sok": [
+    "Gjerdrum kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3230"
+   }
+  },
+  {
+   "id": "nittedal",
+   "navn": "Nittedal kommune",
+   "orgnr": "971643870",
+   "ted_sok": [
+    "Nittedal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3232"
+   }
+  },
+  {
+   "id": "lunner",
+   "navn": "Lunner kommune",
+   "orgnr": "961381452",
+   "ted_sok": [
+    "Lunner kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3234"
+   }
+  },
+  {
+   "id": "jevnaker",
+   "navn": "Jevnaker kommune",
+   "orgnr": "961381363",
+   "ted_sok": [
+    "Jevnaker kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3236"
+   }
+  },
+  {
+   "id": "nannestad",
+   "navn": "Nannestad kommune",
+   "orgnr": "964950202",
+   "ted_sok": [
+    "Nannestad kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3238"
+   }
+  },
+  {
+   "id": "eidsvoll",
+   "navn": "Eidsvoll kommune",
+   "orgnr": "964950113",
+   "ted_sok": [
+    "Eidsvoll kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3240"
+   }
+  },
+  {
+   "id": "hurdal",
+   "navn": "Hurdal kommune",
+   "orgnr": "939780777",
+   "ted_sok": [
+    "Hurdal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3242"
+   }
+  },
+  {
+   "id": "kongsberg",
+   "navn": "Kongsberg kommune",
+   "orgnr": "942402465",
+   "ted_sok": [
+    "Kongsberg kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3303"
+   }
+  },
+  {
+   "id": "ringerike",
+   "navn": "Ringerike kommune",
+   "orgnr": "940100925",
+   "ted_sok": [
+    "Ringerike kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3305"
+   }
+  },
+  {
+   "id": "hole",
+   "navn": "Hole kommune",
+   "orgnr": "960010833",
+   "ted_sok": [
+    "Hole kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3310"
+   }
+  },
+  {
+   "id": "lier",
+   "navn": "Lier kommune",
+   "orgnr": "857566122",
+   "ted_sok": [
+    "Lier kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3312"
+   }
+  },
+  {
+   "id": "ovre-eiker",
+   "navn": "Øvre Eiker kommune",
+   "orgnr": "954597482",
+   "ted_sok": [
+    "Øvre Eiker kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3314"
+   }
+  },
+  {
+   "id": "modum",
+   "navn": "Modum kommune",
+   "orgnr": "970491589",
+   "ted_sok": [
+    "Modum kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3316"
+   }
+  },
+  {
+   "id": "krodsherad",
+   "navn": "Krødsherad kommune",
+   "orgnr": "964962855",
+   "ted_sok": [
+    "Krødsherad kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3318"
+   }
+  },
+  {
+   "id": "fla",
+   "navn": "Flå kommune",
+   "orgnr": "964951462",
+   "ted_sok": [
+    "Flå kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3320"
+   }
+  },
+  {
+   "id": "nesbyen",
+   "navn": "Nesbyen kommune",
+   "orgnr": "964951640",
+   "ted_sok": [
+    "Nesbyen kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3322"
+   }
+  },
+  {
+   "id": "gol",
+   "navn": "Gol kommune",
+   "orgnr": "964952612",
+   "ted_sok": [
+    "Gol kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3324"
+   }
+  },
+  {
+   "id": "hemsedal",
+   "navn": "Hemsedal kommune",
+   "orgnr": "964952701",
+   "ted_sok": [
+    "Hemsedal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3326"
+   }
+  },
+  {
+   "id": "al",
+   "navn": "Ål kommune",
+   "orgnr": "864952992",
+   "ted_sok": [
+    "Ål kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3328"
+   }
+  },
+  {
+   "id": "hol",
+   "navn": "Hol kommune",
+   "orgnr": "944889116",
+   "ted_sok": [
+    "Hol kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3330"
+   }
+  },
+  {
+   "id": "sigdal",
+   "navn": "Sigdal kommune",
+   "orgnr": "964962766",
+   "ted_sok": [
+    "Sigdal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3332"
+   }
+  },
+  {
+   "id": "flesberg",
+   "navn": "Flesberg kommune",
+   "orgnr": "940898862",
+   "ted_sok": [
+    "Flesberg kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3334"
+   }
+  },
+  {
+   "id": "rollag",
+   "navn": "Rollag kommune",
+   "orgnr": "964963282",
+   "ted_sok": [
+    "Rollag kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3336"
+   }
+  },
+  {
+   "id": "nore-og-uvdal",
+   "navn": "Nore og Uvdal kommune",
+   "orgnr": "964950946",
+   "ted_sok": [
+    "Nore og Uvdal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3338"
+   }
+  },
+  {
+   "id": "kongsvinger",
+   "navn": "Kongsvinger kommune",
+   "orgnr": "944117784",
+   "ted_sok": [
+    "Kongsvinger kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3401"
+   }
+  },
+  {
+   "id": "hamar",
+   "navn": "Hamar kommune",
+   "orgnr": "970540008",
+   "ted_sok": [
+    "Hamar kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3403"
+   }
+  },
+  {
+   "id": "lillehammer",
+   "navn": "Lillehammer kommune",
+   "orgnr": "945578564",
+   "ted_sok": [
+    "Lillehammer kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3405"
+   }
+  },
+  {
+   "id": "gjovik",
+   "navn": "Gjøvik kommune",
+   "orgnr": "940155223",
+   "ted_sok": [
+    "Gjøvik kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3407"
+   }
+  },
+  {
+   "id": "ringsaker",
+   "navn": "Ringsaker kommune",
+   "orgnr": "864950582",
+   "ted_sok": [
+    "Ringsaker kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3411"
+   }
+  },
+  {
+   "id": "loten",
+   "navn": "Løten kommune",
+   "orgnr": "964950679",
+   "ted_sok": [
+    "Løten kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3412"
+   }
+  },
+  {
+   "id": "stange",
+   "navn": "Stange kommune",
+   "orgnr": "970169717",
+   "ted_sok": [
+    "Stange kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3413"
+   }
+  },
+  {
+   "id": "nord-odal",
+   "navn": "Nord-Odal kommune",
+   "orgnr": "964950768",
+   "ted_sok": [
+    "Nord-Odal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3414"
+   }
+  },
+  {
+   "id": "sor-odal",
+   "navn": "Sør-Odal kommune",
+   "orgnr": "964947716",
+   "ted_sok": [
+    "Sør-Odal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3415"
+   }
+  },
+  {
+   "id": "eidskog",
+   "navn": "Eidskog kommune",
+   "orgnr": "964948054",
+   "ted_sok": [
+    "Eidskog kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3416"
+   }
+  },
+  {
+   "id": "grue",
+   "navn": "Grue kommune",
+   "orgnr": "964948143",
+   "ted_sok": [
+    "Grue kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3417"
+   }
+  },
+  {
+   "id": "asnes",
+   "navn": "Åsnes kommune",
+   "orgnr": "964948232",
+   "ted_sok": [
+    "Åsnes kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3418"
+   }
+  },
+  {
+   "id": "elverum",
+   "navn": "Elverum kommune",
+   "orgnr": "952857991",
+   "ted_sok": [
+    "Elverum kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3420"
+   }
+  },
+  {
+   "id": "trysil",
+   "navn": "Trysil kommune",
+   "orgnr": "864948502",
+   "ted_sok": [
+    "Trysil kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3421"
+   }
+  },
+  {
+   "id": "amot",
+   "navn": "Åmot kommune",
+   "orgnr": "940152496",
+   "ted_sok": [
+    "Åmot kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3422"
+   }
+  },
+  {
+   "id": "stor-elvdal",
+   "navn": "Stor-Elvdal kommune",
+   "orgnr": "964948887",
+   "ted_sok": [
+    "Stor-Elvdal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3423"
+   }
+  },
+  {
+   "id": "rendalen",
+   "navn": "Rendalen kommune",
+   "orgnr": "940028515",
+   "ted_sok": [
+    "Rendalen kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3424"
+   }
+  },
+  {
+   "id": "engerdal",
+   "navn": "Engerdal kommune",
+   "orgnr": "964948976",
+   "ted_sok": [
+    "Engerdal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3425"
+   }
+  },
+  {
+   "id": "tolga",
+   "navn": "Tolga kommune",
+   "orgnr": "940192404",
+   "ted_sok": [
+    "Tolga kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3426"
+   }
+  },
+  {
+   "id": "tynset",
+   "navn": "Tynset kommune",
+   "orgnr": "940837685",
+   "ted_sok": [
+    "Tynset kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3427"
+   }
+  },
+  {
+   "id": "alvdal",
+   "navn": "Alvdal kommune",
+   "orgnr": "939984194",
+   "ted_sok": [
+    "Alvdal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3428"
+   }
+  },
+  {
+   "id": "folldal",
+   "navn": "Folldal kommune",
+   "orgnr": "939885684",
+   "ted_sok": [
+    "Folldal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3429"
+   }
+  },
+  {
+   "id": "os",
+   "navn": "Os kommune",
+   "orgnr": "943464723",
+   "ted_sok": [
+    "Os kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3430"
+   }
+  },
+  {
+   "id": "dovre",
+   "navn": "Dovre kommune",
+   "orgnr": "939849831",
+   "ted_sok": [
+    "Dovre kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3431"
+   }
+  },
+  {
+   "id": "lesja",
+   "navn": "Lesja kommune",
+   "orgnr": "964949204",
+   "ted_sok": [
+    "Lesja kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3432"
+   }
+  },
+  {
+   "id": "skjak",
+   "navn": "Skjåk kommune",
+   "orgnr": "961381096",
+   "ted_sok": [
+    "Skjåk kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3433"
+   }
+  },
+  {
+   "id": "lom",
+   "navn": "Lom kommune",
+   "orgnr": "959377677",
+   "ted_sok": [
+    "Lom kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3434"
+   }
+  },
+  {
+   "id": "vaga",
+   "navn": "Vågå kommune",
+   "orgnr": "939607706",
+   "ted_sok": [
+    "Vågå kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3435"
+   }
+  },
+  {
+   "id": "nord-fron",
+   "navn": "Nord-Fron kommune",
+   "orgnr": "839893132",
+   "ted_sok": [
+    "Nord-Fron kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3436"
+   }
+  },
+  {
+   "id": "sel",
+   "navn": "Sel kommune",
+   "orgnr": "939617671",
+   "ted_sok": [
+    "Sel kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3437"
+   }
+  },
+  {
+   "id": "sor-fron",
+   "navn": "Sør-Fron kommune",
+   "orgnr": "941827195",
+   "ted_sok": [
+    "Sør-Fron kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3438"
+   }
+  },
+  {
+   "id": "ringebu",
+   "navn": "Ringebu kommune",
+   "orgnr": "939864970",
+   "ted_sok": [
+    "Ringebu kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3439"
+   }
+  },
+  {
+   "id": "oyer",
+   "navn": "Øyer kommune",
+   "orgnr": "961381185",
+   "ted_sok": [
+    "Øyer kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3440"
+   }
+  },
+  {
+   "id": "gausdal",
+   "navn": "Gausdal kommune",
+   "orgnr": "961381274",
+   "ted_sok": [
+    "Gausdal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3441"
+   }
+  },
+  {
+   "id": "ostre-toten",
+   "navn": "Østre Toten kommune",
+   "orgnr": "964949859",
+   "ted_sok": [
+    "Østre Toten kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3442"
+   }
+  },
+  {
+   "id": "vestre-toten",
+   "navn": "Vestre Toten kommune",
+   "orgnr": "971028300",
+   "ted_sok": [
+    "Vestre Toten kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3443"
+   }
+  },
+  {
+   "id": "gran",
+   "navn": "Gran kommune",
+   "orgnr": "961381541",
+   "ted_sok": [
+    "Gran kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3446"
+   }
+  },
+  {
+   "id": "sondre-land",
+   "navn": "Søndre Land kommune",
+   "orgnr": "961381630",
+   "ted_sok": [
+    "Søndre Land kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3447"
+   }
+  },
+  {
+   "id": "nordre-land",
+   "navn": "Nordre Land kommune",
+   "orgnr": "861381722",
+   "ted_sok": [
+    "Nordre Land kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3448"
+   }
+  },
+  {
+   "id": "sor-aurdal",
+   "navn": "Sør-Aurdal kommune",
+   "orgnr": "961381819",
+   "ted_sok": [
+    "Sør-Aurdal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3449"
+   }
+  },
+  {
+   "id": "etnedal",
+   "navn": "Etnedal kommune",
+   "orgnr": "933038173",
+   "ted_sok": [
+    "Etnedal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3450"
+   }
+  },
+  {
+   "id": "nord-aurdal",
+   "navn": "Nord-Aurdal kommune",
+   "orgnr": "961381908",
+   "ted_sok": [
+    "Nord-Aurdal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3451"
+   }
+  },
+  {
+   "id": "vestre-slidre",
+   "navn": "Vestre Slidre kommune",
+   "orgnr": "961382157",
+   "ted_sok": [
+    "Vestre Slidre kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3452"
+   }
+  },
+  {
+   "id": "oystre-slidre",
+   "navn": "Øystre Slidre kommune",
+   "orgnr": "961382068",
+   "ted_sok": [
+    "Øystre Slidre kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3453"
+   }
+  },
+  {
+   "id": "vang",
+   "navn": "Vang kommune",
+   "orgnr": "961382246",
+   "ted_sok": [
+    "Vang kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3454"
+   }
+  },
+  {
+   "id": "horten",
+   "navn": "Horten kommune",
+   "orgnr": "964951284",
+   "ted_sok": [
+    "Horten kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3901"
+   }
+  },
+  {
+   "id": "holmestrand",
+   "navn": "Holmestrand kommune",
+   "orgnr": "917151229",
+   "ted_sok": [
+    "Holmestrand kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3903"
+   }
+  },
+  {
+   "id": "tonsberg",
+   "navn": "Tønsberg kommune",
+   "orgnr": "921383681",
+   "ted_sok": [
+    "Tønsberg kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3905"
+   }
+  },
+  {
+   "id": "sandefjord",
+   "navn": "Sandefjord kommune",
+   "orgnr": "916882807",
+   "ted_sok": [
+    "Sandefjord kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3907"
+   }
+  },
+  {
+   "id": "larvik",
+   "navn": "Larvik kommune",
+   "orgnr": "918082956",
+   "ted_sok": [
+    "Larvik kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3909"
+   }
+  },
+  {
+   "id": "faerder",
+   "navn": "Færder kommune",
+   "orgnr": "817263992",
+   "ted_sok": [
+    "Færder kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "3911"
+   }
+  },
+  {
+   "id": "porsgrunn",
+   "navn": "Porsgrunn kommune",
+   "orgnr": "939991034",
+   "ted_sok": [
+    "Porsgrunn kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4001"
+   }
+  },
+  {
+   "id": "skien",
+   "navn": "Skien kommune",
+   "orgnr": "938759839",
+   "ted_sok": [
+    "Skien kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4003"
+   }
+  },
+  {
+   "id": "notodden",
+   "navn": "Notodden kommune",
+   "orgnr": "938583986",
+   "ted_sok": [
+    "Notodden kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4005"
+   }
+  },
+  {
+   "id": "siljan",
+   "navn": "Siljan kommune",
+   "orgnr": "864953042",
+   "ted_sok": [
+    "Siljan kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4010"
+   }
+  },
+  {
+   "id": "bamble",
+   "navn": "Bamble kommune",
+   "orgnr": "940244145",
+   "ted_sok": [
+    "Bamble kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4012"
+   }
+  },
+  {
+   "id": "kragero",
+   "navn": "Kragerø kommune",
+   "orgnr": "963946902",
+   "ted_sok": [
+    "Kragerø kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4014"
+   }
+  },
+  {
+   "id": "drangedal",
+   "navn": "Drangedal kommune",
+   "orgnr": "933277461",
+   "ted_sok": [
+    "Drangedal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4016"
+   }
+  },
+  {
+   "id": "nome",
+   "navn": "Nome kommune",
+   "orgnr": "964963371",
+   "ted_sok": [
+    "Nome kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4018"
+   }
+  },
+  {
+   "id": "midt-telemark",
+   "navn": "Midt-Telemark kommune",
+   "orgnr": "920297293",
+   "ted_sok": [
+    "Midt-Telemark kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4020"
+   }
+  },
+  {
+   "id": "seljord",
+   "navn": "Seljord kommune",
+   "orgnr": "964963738",
+   "ted_sok": [
+    "Seljord kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4022"
+   }
+  },
+  {
+   "id": "hjartdal",
+   "navn": "Hjartdal kommune",
+   "orgnr": "964963649",
+   "ted_sok": [
+    "Hjartdal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4024"
+   }
+  },
+  {
+   "id": "tinn",
+   "navn": "Tinn kommune",
+   "orgnr": "864963552",
+   "ted_sok": [
+    "Tinn kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4026"
+   }
+  },
+  {
+   "id": "kviteseid",
+   "navn": "Kviteseid kommune",
+   "orgnr": "964963827",
+   "ted_sok": [
+    "Kviteseid kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4028"
+   }
+  },
+  {
+   "id": "nissedal",
+   "navn": "Nissedal kommune",
+   "orgnr": "964964343",
+   "ted_sok": [
+    "Nissedal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4030"
+   }
+  },
+  {
+   "id": "fyresdal",
+   "navn": "Fyresdal kommune",
+   "orgnr": "939772766",
+   "ted_sok": [
+    "Fyresdal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4032"
+   }
+  },
+  {
+   "id": "tokke",
+   "navn": "Tokke kommune",
+   "orgnr": "964964521",
+   "ted_sok": [
+    "Tokke kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4034"
+   }
+  },
+  {
+   "id": "vinje",
+   "navn": "Vinje kommune",
+   "orgnr": "964964610",
+   "ted_sok": [
+    "Vinje kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4036"
+   }
+  },
+  {
+   "id": "risor",
+   "navn": "Risør kommune",
+   "orgnr": "964977402",
+   "ted_sok": [
+    "Risør kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4201"
+   }
+  },
+  {
+   "id": "grimstad",
+   "navn": "Grimstad kommune",
+   "orgnr": "864964702",
+   "ted_sok": [
+    "Grimstad kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4202"
+   }
+  },
+  {
+   "id": "arendal",
+   "navn": "Arendal kommune",
+   "orgnr": "940493021",
+   "ted_sok": [
+    "Arendal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4203"
+   }
+  },
+  {
+   "id": "lindesnes",
+   "navn": "Lindesnes kommune",
+   "orgnr": "921060440",
+   "ted_sok": [
+    "Lindesnes kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4205"
+   }
+  },
+  {
+   "id": "farsund",
+   "navn": "Farsund kommune",
+   "orgnr": "964083266",
+   "ted_sok": [
+    "Farsund kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4206"
+   }
+  },
+  {
+   "id": "flekkefjord",
+   "navn": "Flekkefjord kommune",
+   "orgnr": "964967369",
+   "ted_sok": [
+    "Flekkefjord kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4207"
+   }
+  },
+  {
+   "id": "gjerstad",
+   "navn": "Gjerstad kommune",
+   "orgnr": "964964998",
+   "ted_sok": [
+    "Gjerstad kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4211"
+   }
+  },
+  {
+   "id": "vegarshei",
+   "navn": "Vegårshei kommune",
+   "orgnr": "964965048",
+   "ted_sok": [
+    "Vegårshei kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4212"
+   }
+  },
+  {
+   "id": "tvedestrand",
+   "navn": "Tvedestrand kommune",
+   "orgnr": "964965781",
+   "ted_sok": [
+    "Tvedestrand kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4213"
+   }
+  },
+  {
+   "id": "froland",
+   "navn": "Froland kommune",
+   "orgnr": "946439045",
+   "ted_sok": [
+    "Froland kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4214"
+   }
+  },
+  {
+   "id": "lillesand",
+   "navn": "Lillesand kommune",
+   "orgnr": "964965404",
+   "ted_sok": [
+    "Lillesand kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4215"
+   }
+  },
+  {
+   "id": "birkenes",
+   "navn": "Birkenes kommune",
+   "orgnr": "964965870",
+   "ted_sok": [
+    "Birkenes kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4216"
+   }
+  },
+  {
+   "id": "amli",
+   "navn": "Åmli kommune",
+   "orgnr": "864965962",
+   "ted_sok": [
+    "Åmli kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4217"
+   }
+  },
+  {
+   "id": "iveland",
+   "navn": "Iveland kommune",
+   "orgnr": "864966012",
+   "ted_sok": [
+    "Iveland kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4218"
+   }
+  },
+  {
+   "id": "evje-og-hornnes",
+   "navn": "Evje og Hornnes kommune",
+   "orgnr": "964966109",
+   "ted_sok": [
+    "Evje og Hornnes kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4219"
+   }
+  },
+  {
+   "id": "bygland",
+   "navn": "Bygland kommune",
+   "orgnr": "964966397",
+   "ted_sok": [
+    "Bygland kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4220"
+   }
+  },
+  {
+   "id": "valle",
+   "navn": "Valle kommune",
+   "orgnr": "964966575",
+   "ted_sok": [
+    "Valle kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4221"
+   }
+  },
+  {
+   "id": "bykle",
+   "navn": "Bykle kommune",
+   "orgnr": "958814968",
+   "ted_sok": [
+    "Bykle kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4222"
+   }
+  },
+  {
+   "id": "vennesla",
+   "navn": "Vennesla kommune",
+   "orgnr": "936846777",
+   "ted_sok": [
+    "Vennesla kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4223"
+   }
+  },
+  {
+   "id": "aseral",
+   "navn": "Åseral kommune",
+   "orgnr": "964966842",
+   "ted_sok": [
+    "Åseral kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4224"
+   }
+  },
+  {
+   "id": "lyngdal",
+   "navn": "Lyngdal kommune",
+   "orgnr": "922421498",
+   "ted_sok": [
+    "Lyngdal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4225"
+   }
+  },
+  {
+   "id": "haegebostad",
+   "navn": "Hægebostad kommune",
+   "orgnr": "964963916",
+   "ted_sok": [
+    "Hægebostad kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4226"
+   }
+  },
+  {
+   "id": "kvinesdal",
+   "navn": "Kvinesdal kommune",
+   "orgnr": "964964076",
+   "ted_sok": [
+    "Kvinesdal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4227"
+   }
+  },
+  {
+   "id": "sirdal",
+   "navn": "Sirdal kommune",
+   "orgnr": "964964165",
+   "ted_sok": [
+    "Sirdal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4228"
+   }
+  },
+  {
+   "id": "kinn",
+   "navn": "Kinn kommune",
+   "orgnr": "820956532",
+   "ted_sok": [
+    "Kinn kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4602"
+   }
+  },
+  {
+   "id": "etne",
+   "navn": "Etne kommune",
+   "orgnr": "959435375",
+   "ted_sok": [
+    "Etne kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4611"
+   }
+  },
+  {
+   "id": "sveio",
+   "navn": "Sveio kommune",
+   "orgnr": "864967272",
+   "ted_sok": [
+    "Sveio kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4612"
+   }
+  },
+  {
+   "id": "bomlo",
+   "navn": "Bømlo kommune",
+   "orgnr": "834210622",
+   "ted_sok": [
+    "Bømlo kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4613"
+   }
+  },
+  {
+   "id": "stord",
+   "navn": "Stord kommune",
+   "orgnr": "939866914",
+   "ted_sok": [
+    "Stord kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4614"
+   }
+  },
+  {
+   "id": "fitjar",
+   "navn": "Fitjar kommune",
+   "orgnr": "944073310",
+   "ted_sok": [
+    "Fitjar kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4615"
+   }
+  },
+  {
+   "id": "tysnes",
+   "navn": "Tysnes kommune",
+   "orgnr": "959412340",
+   "ted_sok": [
+    "Tysnes kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4616"
+   }
+  },
+  {
+   "id": "kvinnherad",
+   "navn": "Kvinnherad kommune",
+   "orgnr": "964967636",
+   "ted_sok": [
+    "Kvinnherad kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4617"
+   }
+  },
+  {
+   "id": "ullensvang",
+   "navn": "Ullensvang kommune",
+   "orgnr": "920500633",
+   "ted_sok": [
+    "Ullensvang kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4618"
+   }
+  },
+  {
+   "id": "eidfjord",
+   "navn": "Eidfjord kommune",
+   "orgnr": "944227121",
+   "ted_sok": [
+    "Eidfjord kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4619"
+   }
+  },
+  {
+   "id": "ulvik",
+   "navn": "Ulvik herad",
+   "orgnr": "971159928",
+   "ted_sok": [
+    "Ulvik herad"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4620"
+   }
+  },
+  {
+   "id": "voss",
+   "navn": "Voss herad",
+   "orgnr": "960510542",
+   "ted_sok": [
+    "Voss herad"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4621"
+   }
+  },
+  {
+   "id": "kvam",
+   "navn": "Kvam herad",
+   "orgnr": "944233199",
+   "ted_sok": [
+    "Kvam herad"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4622"
+   }
+  },
+  {
+   "id": "samnanger",
+   "navn": "Samnanger kommune",
+   "orgnr": "964968985",
+   "ted_sok": [
+    "Samnanger kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4623"
+   }
+  },
+  {
+   "id": "bjornafjorden",
+   "navn": "Bjørnafjorden kommune",
+   "orgnr": "844458312",
+   "ted_sok": [
+    "Bjørnafjorden kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4624"
+   }
+  },
+  {
+   "id": "austevoll",
+   "navn": "Austevoll kommune",
+   "orgnr": "941139787",
+   "ted_sok": [
+    "Austevoll kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4625"
+   }
+  },
+  {
+   "id": "oygarden",
+   "navn": "Øygarden kommune",
+   "orgnr": "922530890",
+   "ted_sok": [
+    "Øygarden kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4626"
+   }
+  },
+  {
+   "id": "askoy",
+   "navn": "Askøy kommune",
+   "orgnr": "964338442",
+   "ted_sok": [
+    "Askøy kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4627"
+   }
+  },
+  {
+   "id": "vaksdal",
+   "navn": "Vaksdal kommune",
+   "orgnr": "961821967",
+   "ted_sok": [
+    "Vaksdal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4628"
+   }
+  },
+  {
+   "id": "modalen",
+   "navn": "Modalen kommune",
+   "orgnr": "964969302",
+   "ted_sok": [
+    "Modalen kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4629"
+   }
+  },
+  {
+   "id": "osteroy",
+   "navn": "Osterøy kommune",
+   "orgnr": "864338712",
+   "ted_sok": [
+    "Osterøy kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4630"
+   }
+  },
+  {
+   "id": "alver",
+   "navn": "Alver kommune",
+   "orgnr": "920290922",
+   "ted_sok": [
+    "Alver kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4631"
+   }
+  },
+  {
+   "id": "austrheim",
+   "navn": "Austrheim kommune",
+   "orgnr": "948350823",
+   "ted_sok": [
+    "Austrheim kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4632"
+   }
+  },
+  {
+   "id": "fedje",
+   "navn": "Fedje kommune",
+   "orgnr": "944041036",
+   "ted_sok": [
+    "Fedje kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4633"
+   }
+  },
+  {
+   "id": "masfjorden",
+   "navn": "Masfjorden kommune",
+   "orgnr": "945627913",
+   "ted_sok": [
+    "Masfjorden kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4634"
+   }
+  },
+  {
+   "id": "gulen",
+   "navn": "Gulen kommune",
+   "orgnr": "938497524",
+   "ted_sok": [
+    "Gulen kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4635"
+   }
+  },
+  {
+   "id": "solund",
+   "navn": "Solund kommune",
+   "orgnr": "964967458",
+   "ted_sok": [
+    "Solund kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4636"
+   }
+  },
+  {
+   "id": "hyllestad",
+   "navn": "Hyllestad kommune",
+   "orgnr": "964967547",
+   "ted_sok": [
+    "Hyllestad kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4637"
+   }
+  },
+  {
+   "id": "hoyanger",
+   "navn": "Høyanger kommune",
+   "orgnr": "944439838",
+   "ted_sok": [
+    "Høyanger kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4638"
+   }
+  },
+  {
+   "id": "vik",
+   "navn": "Vik kommune",
+   "orgnr": "937498764",
+   "ted_sok": [
+    "Vik kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4639"
+   }
+  },
+  {
+   "id": "sogndal",
+   "navn": "Sogndal kommune",
+   "orgnr": "922121893",
+   "ted_sok": [
+    "Sogndal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4640"
+   }
+  },
+  {
+   "id": "aurland",
+   "navn": "Aurland kommune",
+   "orgnr": "964968063",
+   "ted_sok": [
+    "Aurland kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4641"
+   }
+  },
+  {
+   "id": "laerdal",
+   "navn": "Lærdal kommune",
+   "orgnr": "954681890",
+   "ted_sok": [
+    "Lærdal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4642"
+   }
+  },
+  {
+   "id": "ardal",
+   "navn": "Årdal kommune",
+   "orgnr": "954679721",
+   "ted_sok": [
+    "Årdal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4643"
+   }
+  },
+  {
+   "id": "luster",
+   "navn": "Luster kommune",
+   "orgnr": "964968241",
+   "ted_sok": [
+    "Luster kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4644"
+   }
+  },
+  {
+   "id": "askvoll",
+   "navn": "Askvoll kommune",
+   "orgnr": "964968330",
+   "ted_sok": [
+    "Askvoll kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4645"
+   }
+  },
+  {
+   "id": "fjaler",
+   "navn": "Fjaler kommune",
+   "orgnr": "864968422",
+   "ted_sok": [
+    "Fjaler kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4646"
+   }
+  },
+  {
+   "id": "sunnfjord",
+   "navn": "Sunnfjord kommune",
+   "orgnr": "921244207",
+   "ted_sok": [
+    "Sunnfjord kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4647"
+   }
+  },
+  {
+   "id": "bremanger",
+   "navn": "Bremanger kommune",
+   "orgnr": "959318166",
+   "ted_sok": [
+    "Bremanger kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4648"
+   }
+  },
+  {
+   "id": "stad",
+   "navn": "Stad kommune",
+   "orgnr": "921060157",
+   "ted_sok": [
+    "Stad kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4649"
+   }
+  },
+  {
+   "id": "gloppen",
+   "navn": "Gloppen kommune",
+   "orgnr": "964969124",
+   "ted_sok": [
+    "Gloppen kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4650"
+   }
+  },
+  {
+   "id": "stryn",
+   "navn": "Stryn kommune",
+   "orgnr": "963989202",
+   "ted_sok": [
+    "Stryn kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "4651"
+   }
+  },
+  {
+   "id": "steinkjer",
+   "navn": "Steinkjer kommune",
+   "orgnr": "840029212",
+   "ted_sok": [
+    "Steinkjer kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5006"
+   }
+  },
+  {
+   "id": "namsos",
+   "navn": "Namsos kommune",
+   "orgnr": "942875967",
+   "ted_sok": [
+    "Namsos kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5007"
+   }
+  },
+  {
+   "id": "froya",
+   "navn": "Frøya kommune",
+   "orgnr": "964982597",
+   "ted_sok": [
+    "Frøya kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5014"
+   }
+  },
+  {
+   "id": "osen",
+   "navn": "Osen kommune",
+   "orgnr": "944350675",
+   "ted_sok": [
+    "Osen kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5020"
+   }
+  },
+  {
+   "id": "oppdal",
+   "navn": "Oppdal kommune",
+   "orgnr": "964983003",
+   "ted_sok": [
+    "Oppdal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5021"
+   }
+  },
+  {
+   "id": "rennebu",
+   "navn": "Rennebu kommune",
+   "orgnr": "940083672",
+   "ted_sok": [
+    "Rennebu kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5022"
+   }
+  },
+  {
+   "id": "roros",
+   "navn": "Røros kommune",
+   "orgnr": "939898743",
+   "ted_sok": [
+    "Røros kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5025"
+   }
+  },
+  {
+   "id": "holtalen",
+   "navn": "Holtålen kommune",
+   "orgnr": "937697767",
+   "ted_sok": [
+    "Holtålen kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5026"
+   }
+  },
+  {
+   "id": "midtre-gauldal",
+   "navn": "Midtre Gauldal kommune",
+   "orgnr": "970187715",
+   "ted_sok": [
+    "Midtre Gauldal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5027"
+   }
+  },
+  {
+   "id": "melhus",
+   "navn": "Melhus kommune",
+   "orgnr": "938726027",
+   "ted_sok": [
+    "Melhus kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5028"
+   }
+  },
+  {
+   "id": "skaun",
+   "navn": "Skaun kommune",
+   "orgnr": "939865942",
+   "ted_sok": [
+    "Skaun kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5029"
+   }
+  },
+  {
+   "id": "malvik",
+   "navn": "Malvik kommune",
+   "orgnr": "971035560",
+   "ted_sok": [
+    "Malvik kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5031"
+   }
+  },
+  {
+   "id": "selbu",
+   "navn": "Selbu kommune",
+   "orgnr": "971197609",
+   "ted_sok": [
+    "Selbu kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5032"
+   }
+  },
+  {
+   "id": "tydal",
+   "navn": "Tydal kommune",
+   "orgnr": "864983472",
+   "ted_sok": [
+    "Tydal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5033"
+   }
+  },
+  {
+   "id": "meraker",
+   "navn": "Meråker kommune",
+   "orgnr": "835231712",
+   "ted_sok": [
+    "Meråker kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5034"
+   }
+  },
+  {
+   "id": "stjordal",
+   "navn": "Stjørdal kommune",
+   "orgnr": "939958851",
+   "ted_sok": [
+    "Stjørdal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5035"
+   }
+  },
+  {
+   "id": "frosta",
+   "navn": "Frosta kommune",
+   "orgnr": "944482253",
+   "ted_sok": [
+    "Frosta kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5036"
+   }
+  },
+  {
+   "id": "levanger",
+   "navn": "Levanger kommune",
+   "orgnr": "938587051",
+   "ted_sok": [
+    "Levanger kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5037"
+   }
+  },
+  {
+   "id": "verdal",
+   "navn": "Verdal kommune",
+   "orgnr": "938587418",
+   "ted_sok": [
+    "Verdal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5038"
+   }
+  },
+  {
+   "id": "snasa",
+   "navn": "Snåsa kommune",
+   "orgnr": "964982031",
+   "ted_sok": [
+    "Snåsa kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5041"
+   }
+  },
+  {
+   "id": "lierne",
+   "navn": "Lierne kommune",
+   "orgnr": "972417963",
+   "ted_sok": [
+    "Lierne kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5042"
+   }
+  },
+  {
+   "id": "royrvik",
+   "navn": "Røyrvik kommune",
+   "orgnr": "964982120",
+   "ted_sok": [
+    "Røyrvik kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5043"
+   }
+  },
+  {
+   "id": "namsskogan",
+   "navn": "Namsskogan kommune",
+   "orgnr": "864982212",
+   "ted_sok": [
+    "Namsskogan kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5044"
+   }
+  },
+  {
+   "id": "grong",
+   "navn": "Grong kommune",
+   "orgnr": "940010853",
+   "ted_sok": [
+    "Grong kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5045"
+   }
+  },
+  {
+   "id": "hoylandet",
+   "navn": "Høylandet kommune",
+   "orgnr": "959220476",
+   "ted_sok": [
+    "Høylandet kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5046"
+   }
+  },
+  {
+   "id": "overhalla",
+   "navn": "Overhalla kommune",
+   "orgnr": "939896600",
+   "ted_sok": [
+    "Overhalla kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5047"
+   }
+  },
+  {
+   "id": "flatanger",
+   "navn": "Flatanger kommune",
+   "orgnr": "845153272",
+   "ted_sok": [
+    "Flatanger kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5049"
+   }
+  },
+  {
+   "id": "leka",
+   "navn": "Leka kommune",
+   "orgnr": "944484574",
+   "ted_sok": [
+    "Leka kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5052"
+   }
+  },
+  {
+   "id": "inderoy",
+   "navn": "Inderøy kommune",
+   "orgnr": "997391853",
+   "ted_sok": [
+    "Inderøy kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5053"
+   }
+  },
+  {
+   "id": "indre-fosen",
+   "navn": "Indre Fosen kommune",
+   "orgnr": "944305483",
+   "ted_sok": [
+    "Indre Fosen kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5054"
+   }
+  },
+  {
+   "id": "heim",
+   "navn": "Heim kommune",
+   "orgnr": "920920004",
+   "ted_sok": [
+    "Heim kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5055"
+   }
+  },
+  {
+   "id": "hitra",
+   "navn": "Hitra kommune",
+   "orgnr": "938772924",
+   "ted_sok": [
+    "Hitra kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5056"
+   }
+  },
+  {
+   "id": "orland",
+   "navn": "Ørland kommune",
+   "orgnr": "921806027",
+   "ted_sok": [
+    "Ørland kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5057"
+   }
+  },
+  {
+   "id": "afjord",
+   "navn": "Åfjord kommune",
+   "orgnr": "921875533",
+   "ted_sok": [
+    "Åfjord kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5058"
+   }
+  },
+  {
+   "id": "orkland",
+   "navn": "Orkland kommune",
+   "orgnr": "921233418",
+   "ted_sok": [
+    "Orkland kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5059"
+   }
+  },
+  {
+   "id": "naeroysund",
+   "navn": "Nærøysund kommune",
+   "orgnr": "921785410",
+   "ted_sok": [
+    "Nærøysund kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5060"
+   }
+  },
+  {
+   "id": "rindal",
+   "navn": "Rindal kommune",
+   "orgnr": "940138051",
+   "ted_sok": [
+    "Rindal kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5061"
+   }
+  },
+  {
+   "id": "harstad-harsttaid-suohkan",
+   "navn": "Harstad kommune / Hársttáid suohkan",
+   "orgnr": "972417971",
+   "ted_sok": [
+    "Harstad kommune",
+    "Hársttáid suohkan"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5503"
+   }
+  },
+  {
+   "id": "kvaefjord",
+   "navn": "Kvæfjord kommune",
+   "orgnr": "972417998",
+   "ted_sok": [
+    "Kvæfjord kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5510"
+   }
+  },
+  {
+   "id": "dielddanuori-suohkan-tjeldsund",
+   "navn": "Dielddanuori suohkan - Tjeldsund kommune",
+   "orgnr": "959469326",
+   "ted_sok": [
+    "Dielddanuori suohkan - Tjeldsund kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5512"
+   }
+  },
+  {
+   "id": "ibestad",
+   "navn": "Ibestad kommune",
+   "orgnr": "959469792",
+   "ted_sok": [
+    "Ibestad kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5514"
+   }
+  },
+  {
+   "id": "gratangen",
+   "navn": "Gratangen kommune",
+   "orgnr": "959469415",
+   "ted_sok": [
+    "Gratangen kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5516"
+   }
+  },
+  {
+   "id": "lavangen-loabaga-suohkan",
+   "navn": "Lavangen kommune Loabága suohkan",
+   "orgnr": "959469881",
+   "ted_sok": [
+    "Lavangen kommune Loabága suohkan"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5518"
+   }
+  },
+  {
+   "id": "bardu",
+   "navn": "Bardu kommune",
+   "orgnr": "864993982",
+   "ted_sok": [
+    "Bardu kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5520"
+   }
+  },
+  {
+   "id": "salangen",
+   "navn": "Salangen kommune",
+   "orgnr": "961416388",
+   "ted_sok": [
+    "Salangen kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5522"
+   }
+  },
+  {
+   "id": "malselv",
+   "navn": "Målselv kommune",
+   "orgnr": "972418005",
+   "ted_sok": [
+    "Målselv kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5524"
+   }
+  },
+  {
+   "id": "sorreisa",
+   "navn": "Sørreisa kommune",
+   "orgnr": "940755603",
+   "ted_sok": [
+    "Sørreisa kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5526"
+   }
+  },
+  {
+   "id": "dyroy",
+   "navn": "Dyrøy kommune",
+   "orgnr": "864994032",
+   "ted_sok": [
+    "Dyrøy kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5528"
+   }
+  },
+  {
+   "id": "senja",
+   "navn": "Senja kommune",
+   "orgnr": "921369417",
+   "ted_sok": [
+    "Senja kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5530"
+   }
+  },
+  {
+   "id": "balsfjord",
+   "navn": "Balsfjord kommune",
+   "orgnr": "940208580",
+   "ted_sok": [
+    "Balsfjord kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5532"
+   }
+  },
+  {
+   "id": "karlsoy",
+   "navn": "Karlsøy kommune",
+   "orgnr": "940330408",
+   "ted_sok": [
+    "Karlsøy kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5534"
+   }
+  },
+  {
+   "id": "lyngen-ivgu-suohkan-yykean-kunta",
+   "navn": "Lyngen kommune Ivgu suohkan Yykeän Kunta",
+   "orgnr": "840014932",
+   "ted_sok": [
+    "Lyngen kommune Ivgu suohkan Yykeän Kunta"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5536"
+   }
+  },
+  {
+   "id": "storfjord",
+   "navn": "Storfjord kommune",
+   "orgnr": "964994129",
+   "ted_sok": [
+    "Storfjord kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5538"
+   }
+  },
+  {
+   "id": "gaivuona-suohkan-kafjord-kaivuonon-komuuni",
+   "navn": "Gaivuona suohkan Kåfjord kommune Kaivuonon Komuuni",
+   "orgnr": "940363586",
+   "ted_sok": [
+    "Gaivuona suohkan Kåfjord kommune Kaivuonon Komuuni"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5540"
+   }
+  },
+  {
+   "id": "skjervoy",
+   "navn": "Skjervøy kommune",
+   "orgnr": "941812716",
+   "ted_sok": [
+    "Skjervøy kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5542"
+   }
+  },
+  {
+   "id": "nordreisa",
+   "navn": "Nordreisa kommune",
+   "orgnr": "943350833",
+   "ted_sok": [
+    "Nordreisa kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5544"
+   }
+  },
+  {
+   "id": "kvaenangen",
+   "navn": "Kvænangen kommune",
+   "orgnr": "940331102",
+   "ted_sok": [
+    "Kvænangen kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5546"
+   }
+  },
+  {
+   "id": "alta",
+   "navn": "Alta kommune",
+   "orgnr": "944588132",
+   "ted_sok": [
+    "Alta kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5601"
+   }
+  },
+  {
+   "id": "hammerfest",
+   "navn": "Hammerfest kommune",
+   "orgnr": "921770669",
+   "ted_sok": [
+    "Hammerfest kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5603"
+   }
+  },
+  {
+   "id": "sor-varanger",
+   "navn": "Sør-Varanger kommune",
+   "orgnr": "942110286",
+   "ted_sok": [
+    "Sør-Varanger kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5605"
+   }
+  },
+  {
+   "id": "vadso",
+   "navn": "Vadsø kommune",
+   "orgnr": "964993602",
+   "ted_sok": [
+    "Vadsø kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5607"
+   }
+  },
+  {
+   "id": "karasjoga-gielda-karasjok",
+   "navn": "Karasjoga gielda / Karasjok kommune",
+   "orgnr": "963376030",
+   "ted_sok": [
+    "Karasjoga gielda",
+    "Karasjok kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5610"
+   }
+  },
+  {
+   "id": "guovdageainnu-suohkan-kautokeino",
+   "navn": "Guovdageainnu suohkan / Kautokeino kommune",
+   "orgnr": "945475056",
+   "ted_sok": [
+    "Guovdageainnu suohkan",
+    "Kautokeino kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5612"
+   }
+  },
+  {
+   "id": "loppa",
+   "navn": "Loppa kommune",
+   "orgnr": "963063237",
+   "ted_sok": [
+    "Loppa kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5614"
+   }
+  },
+  {
+   "id": "hasvik",
+   "navn": "Hasvik kommune",
+   "orgnr": "964830711",
+   "ted_sok": [
+    "Hasvik kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5616"
+   }
+  },
+  {
+   "id": "masoy",
+   "navn": "Måsøy kommune",
+   "orgnr": "941087957",
+   "ted_sok": [
+    "Måsøy kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5618"
+   }
+  },
+  {
+   "id": "nordkapp",
+   "navn": "Nordkapp kommune",
+   "orgnr": "938469415",
+   "ted_sok": [
+    "Nordkapp kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5620"
+   }
+  },
+  {
+   "id": "porsanger",
+   "navn": "Porsanger kommune",
+   "orgnr": "959411735",
+   "ted_sok": [
+    "Porsanger kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5622"
+   }
+  },
+  {
+   "id": "lebesby",
+   "navn": "Lebesby kommune",
+   "orgnr": "940400392",
+   "ted_sok": [
+    "Lebesby kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5624"
+   }
+  },
+  {
+   "id": "gamvik",
+   "navn": "Gamvik kommune",
+   "orgnr": "934266811",
+   "ted_sok": [
+    "Gamvik kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5626"
+   }
+  },
+  {
+   "id": "deanu-gielda-tana",
+   "navn": "Deanu gielda / Tana kommune",
+   "orgnr": "943505527",
+   "ted_sok": [
+    "Deanu gielda",
+    "Tana kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5628"
+   }
+  },
+  {
+   "id": "berlevag",
+   "navn": "Berlevåg kommune",
+   "orgnr": "962388108",
+   "ted_sok": [
+    "Berlevåg kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5630"
+   }
+  },
+  {
+   "id": "batsfjord",
+   "navn": "Båtsfjord kommune",
+   "orgnr": "938795592",
+   "ted_sok": [
+    "Båtsfjord kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5632"
+   }
+  },
+  {
+   "id": "vardo",
+   "navn": "Vardø kommune",
+   "orgnr": "972418048",
+   "ted_sok": [
+    "Vardø kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5634"
+   }
+  },
+  {
+   "id": "unjargga-gielda-nesseby",
+   "navn": "Unjargga gielda / Nesseby kommune",
+   "orgnr": "839953062",
+   "ted_sok": [
+    "Unjargga gielda",
+    "Nesseby kommune"
+   ],
+   "budsjett": {
+    "nivaa": "kommune",
+    "kommunenummer": "5636"
+   }
   }
- ]
+ ],
+ "felles_som_delt": true
 }

@@ -427,14 +427,16 @@ if (existsSync(join(ROOT, 'data/seed/ytelse-dimensjoner.json'))) {
 // 5h. Statlige innkjøpere: største leverandører etter tildelt kontraktsverdi i TED (data/kjopere/, fra innhenteren)
 const kjopere: any[] = [];
 // Samme format for statlige (data/kjopere) og kommunale innkjøpere (data/kommunale-kjopere). Kommunale kobles til kommune- eller fylkesnoden.
-const kjoperNode = (d: any, NODE: Record<string, string>) => d.budsjett?.kommunenummer ? `kommune-${d.budsjett.kommunenummer}` : d.budsjett?.fylkesnummer ? `fylke-${d.budsjett.fylkesnummer}` : [NODE[d.id], `kap-${d.budsjett?.kapittel}`].find((x) => x && noder[x]) ?? null;
+const kjoperNode = (d: any, NODE: Record<string, string>) => d.budsjett?.kommunenummer ? `kommune-${d.budsjett.kommunenummer}` : d.budsjett?.fylkesnummer ? `fylke-${d.budsjett.fylkesnummer}` : [d.budsjett?.node, NODE[d.id], `kap-${d.budsjett?.kapittel}`].find((x) => x && noder[x]) ?? null;
 for (const mappe of ['data/kjopere', 'data/kommunale-kjopere']) if (existsSync(join(ROOT, `${mappe}/index.json`))) {
   const NODE: Record<string, string> = { 'oslo-universitetssykehus': 'hf-993467049', 'st-olavs': 'hf-883974832' };
   for (const k of readJson<any>(`${mappe}/index.json`).kjopere) {
     const f = `${mappe}/${k.id}.json`; if (!existsSync(join(ROOT, f))) continue;
     const d = readJson<any>(f);
-    const node = kjoperNode(d, NODE);
-    if (!node || !noder[node]) feil.push(`Innkjøper ${d.id}: fant ikke noden ${node ?? 'for kapittel ' + d.budsjett?.kapittel}`);
+    if (!d.leverandorer?.some((l: any) => l.sum_alene_nok > 0 || l.sum_delt_nok > 0 || l.antall_kontrakter > 0)) continue; // ingen tildelinger i TED
+    // Selskapsnoder (f.eks. togselskapene) lages lenger ned, så de kontrolleres til slutt
+    const node = kjoperNode(d, NODE) ?? d.budsjett?.node ?? null;
+    if (!node) feil.push(`Innkjøper ${d.id}: fant ikke noden for kapittel ${d.budsjett?.kapittel}`);
     const kid = `kjoper-${d.id}`;
     const ted = d.kilder?.['ted-sok'];
     kilder[kid] = { tittel: `TED: kontrakter tildelt av ${d.navn} siden ${d.periode_fra}`, url: 'https://ted.europa.eu/', data: ted?.url, type: 'offentlig_primær', hentet: d.sist_innhentet,
@@ -573,6 +575,59 @@ let stotte: any = null;
       mottakere: k.topp.map((m: any) => ({ orgnr: m.orgnr ?? '', navn: m.navn, sum: m.sum, antall: m.antall, formaal: kultur.ordninger[m.ordning] ?? m.ordning, person: m.person, fylke: m.fylke })),
       resten: k.resten, node: k.node ?? (noder[kap[navn]] ? kap[navn] : null), merknad: MERK[navn] ?? null, skatt: false,
     });
+  }
+}
+
+// 5n. Navngitte tilskudd: Prop. 1 S fra Kultur- og likestillingsdepartementet, vedlegg «Fordeling av enkeltstående tilskudd».
+// Teatre, orkestre, museer, festivaler og organisasjoner med eget beløp på posten. Beløpene er regjeringens forslag;
+// postens saldert beløp fordeles etter dem. Tas bare med når de navngitte dekker minst halvparten av posten.
+{
+  const f = 'data/seed/navngitte-tilskudd-2026.csv';
+  if (existsSync(join(ROOT, f))) {
+    const beregn = `Mottakerens beløp = beløpet i tabellen. Er summen for posten større enn postens saldert beløp, skaleres alle ned forholdsmessig. Det som ikke er navngitt, står som «Ikke navngitt i proposisjonen».`;
+    kilder['prop-tilskudd-kud'] = { tittel: 'Kultur- og likestillingsdepartementet: Prop. 1 S (2025–2026), vedlegg 2 «Fordeling av enkeltstående tilskudd»',
+      url: 'https://www.regjeringen.no/contentassets/10cf7bc0012f4aae94edda040d54b011/no/pdfs/prp202520260001kuddddpdfs.pdf', type: 'offentlig_primær',
+      tabell: 'Tabellene per kapittel og post, kolonnen «Forslag 2026» (1000 kr). Tatt inn i data/seed/navngitte-tilskudd-2026.csv.', beregning: beregn };
+    kilder['prop-tilskudd-kd'] = { tittel: 'Kunnskapsdepartementet: Prop. 1 S (2025–2026), tabeller over tilskotsmottakarar under kap. 224, 225, 227 og 228',
+      url: 'https://www.regjeringen.no/contentassets/72218bc7254643a9be7a159542838324/nn-no/pdfs/prp202520260001_kdddddpdfs.pdf', type: 'offentlig_primær',
+      tabell: 'Kap. 224 post 70, kap. 227 post 78 og kap. 228 post 79: tilskot 2026 (1000 kr). Kap. 225 post 74 og 75: tildelingane i 2025 (kroner), brukt som fordeling av posten i 2026. Tatt inn i data/seed/navngitte-tilskudd-2026.csv.', beregning: beregn };
+    kilder['prop-tilskudd-bfd'] = { tittel: 'Barne- og familiedepartementet: Prop. 1 S (2025–2026), «Oversikt over einskildståande tilskot»',
+      url: 'https://www.regjeringen.no/contentassets/c758f24128ea4f0486bee5386835cf99/nn-no/pdfs/prp202520260001bfddddpdfs.pdf', type: 'offentlig_primær',
+      tabell: 'Tabellen over einskildståande tilskot (kap./post og namn, utan beløp). Bare poster med éin namngitt mottakar er tatt med, og mottakaren får heile posten (saldert budsjett 2026).', beregning: 'Mottakaren får heile posten.' };
+    const perPost = new Map<string, { navn: string; kr: number; kilde: string }[]>();
+    for (const r of readCsv(f)) {
+      const id = `post-${r.kap}-${r.post}`;
+      perPost.set(id, [...(perPost.get(id) ?? []), { navn: r.navn, kr: Math.round(Number(r.tusen_kr) * 1000), kilde: `prop-tilskudd-${r.kilde}` }]);
+    }
+    const harUt = new Set(flyt.map((x) => x.fra));
+    const perNavn = new Map<string, string>();
+    for (const [id, liste] of perPost) {
+      if (!noder[id] || harUt.has(id)) continue;
+      const inn = flyt.filter((x) => x.til === id).reduce((a, x) => a + x.belop, 0);
+      const sum = liste.reduce((a, x) => a + x.kr, 0);
+      if (!(inn > 0) || sum < inn * 0.5) continue;
+      const k = Math.min(1, inn / sum);
+      let fordelt = 0;
+      for (const m of liste) {
+        const b = Math.floor(m.kr * k);
+        if (b <= 0) continue;
+        const [hoved, ...del] = m.navn.split(' – ');
+        let nid = perNavn.get(hoved);
+        if (!nid) {
+          nid = `tilsk-${slug(hoved)}`;
+          if (!noder[nid]) add({ id: nid, type: 'mottaker', navn: hoved, orgType: 'organisasjon', side: 'ut', kilde: m.kilde, beregnet: k < 1 || undefined } as GNode);
+          perNavn.set(hoved, nid);
+        }
+        if (del.length) noder[nid].merknad = [noder[nid].merknad, `${del.join(' – ')} (kap. ${id.slice(5).replace('-', ', post ')})`].filter(Boolean).join('; ');
+        flow(id, nid, b, m.kilde); fordelt += b;
+      }
+      if (inn - fordelt > 0) {
+        add({ id: `${id}-ikke-navngitt`, type: 'mottaker', navn: 'Ikke navngitt i proposisjonen', orgType: 'drift', side: 'ut', kilde: liste[0].kilde,
+          forklaring: 'Den delen av posten som proposisjonen ikke fordeler på navngitte mottakere, eller endringer Stortinget gjorde i behandlingen.' });
+        flow(id, `${id}-ikke-navngitt`, inn - fordelt, liste[0].kilde);
+      }
+      check(`Navngitte tilskudd fra ${id}`, flyt.filter((x) => x.fra === id).reduce((a, x) => a + x.belop, 0), inn);
+    }
   }
 }
 
@@ -775,6 +830,7 @@ const ufulgt: { id: string; belop: number }[] = [];
   check('Dekning summerer til utgiftene', Object.values(dekning).reduce((a, b) => a + b, 0), ut);
 }
 
+for (const k of kjopere) if (k.node && !noder[k.node]) feil.push(`Innkjøper ${k.id}: fant ikke noden ${k.node}`);
 if (feil.length) {
   console.error('Kontroll feilet:\n - ' + feil.join('\n - '));
   process.exit(1);

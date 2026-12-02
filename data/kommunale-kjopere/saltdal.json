@@ -1,0 +1,217 @@
+{
+ "skjema": "skatteflyt/kjoper v0.1",
+ "id": "saltdal",
+ "navn": "Saltdal kommune",
+ "orgnr": "972417734",
+ "budsjett": {
+  "nivaa": "kommune",
+  "kommunenummer": "1840"
+ },
+ "periode_fra": "2023-11",
+ "sist_innhentet": "2026-12-02",
+ "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
+ "sum_kjent_kontraktsverdi_nok": 59000000.0,
+ "antall_kunngjoringer": 2,
+ "leverandorer": [
+  {
+   "orgnr": "979139268",
+   "navn": "ISHAVSKRAFT AS",
+   "land": "NOR",
+   "sum_alene_nok": 3000000.0,
+   "antall_kontrakter": 2,
+   "antall_delte": 1,
+   "sum_delt_nok": 56000000.0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 1.0
+  },
+  {
+   "orgnr": "976944682",
+   "navn": "FJORDKRAFT AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 56000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "985592144",
+   "navn": "SKS HANDEL AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 56000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "995114666",
+   "navn": "NORD-SALTEN KRAFT AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 56000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "279684-2025",
+   "navn": "Electricity contract for 2 municipalities in Nordland.",
+   "dato": "2025-04-30",
+   "leverandor": "976944682",
+   "belop_nok": null,
+   "delt_verdi_nok": 56000000.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "279684-2025",
+   "navn": "Electricity contract for 2 municipalities in Nordland.",
+   "dato": "2025-04-30",
+   "leverandor": "985592144",
+   "belop_nok": null,
+   "delt_verdi_nok": 56000000.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "279684-2025",
+   "navn": "Electricity contract for 2 municipalities in Nordland.",
+   "dato": "2025-04-30",
+   "leverandor": "979139268",
+   "belop_nok": null,
+   "delt_verdi_nok": 56000000.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "279684-2025",
+   "navn": "Electricity contract for 2 municipalities in Nordland.",
+   "dato": "2025-04-30",
+   "leverandor": "995114666",
+   "belop_nok": null,
+   "delt_verdi_nok": 56000000.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "193427-2026",
+   "navn": "Management of concession power.",
+   "dato": "2026-03-12",
+   "leverandor": "979139268",
+   "belop_nok": 3000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "1 av 5 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.2,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "konsentrasjon",
+   "tekst": "ISHAVSKRAFT AS har 100% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "976944682": {
+   "navn": "FJORDKRAFT AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1996-11-26",
+   "kommune": "BERGEN",
+   "naering": "Handel med elektrisitet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "985592144": {
+   "navn": "SKS HANDEL AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2003-03-06",
+   "kommune": "FAUSKE",
+   "naering": "Handel med elektrisitet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "979139268": {
+   "navn": "ISHAVSKRAFT AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1997-06-26",
+   "kommune": "ALTA",
+   "naering": "Handel med elektrisitet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "995114666": {
+   "navn": "NORD-SALTEN KRAFT AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2010-01-25",
+   "kommune": "HAMARØY",
+   "naering": "Produksjon av elektrisitet fra vannkraft",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
+ "kilder": {
+  "ted-sok": {
+   "tittel": "TED Search API: buyer-name ~ (\"Saltdal kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
+   "url": "https://api.ted.europa.eu/v3/notices/search",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  },
+  "brreg": {
+   "tittel": "Enhetsregisteret åpent API",
+   "url": "https://data.brreg.no/enhetsregisteret/api",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-02"
+  }
+ }
+}

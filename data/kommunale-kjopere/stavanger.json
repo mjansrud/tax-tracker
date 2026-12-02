@@ -8,24 +8,11 @@
   "kommunenummer": "1103"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-01",
+ "sist_innhentet": "2026-12-02",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
  "sum_kjent_kontraktsverdi_nok": 2752886212.0,
  "antall_kunngjoringer": 29,
  "leverandorer": [
-  {
-   "orgnr": "965336796",
-   "navn": "NORSK MEDISINALDEPOT AS",
-   "land": "NOR",
-   "sum_alene_nok": 1020000000.0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.4555
-  },
   {
    "orgnr": "992352612",
    "navn": "BACKE ROGALAND AS",
@@ -37,20 +24,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.2456
-  },
-  {
-   "orgnr": "884205662",
-   "navn": "KJOSAVIK AS",
-   "land": "NOR",
-   "sum_alene_nok": 140000000.0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 1,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0625
+   "andel_av_sum_alene": 0.6641
   },
   {
    "orgnr": "931190628",
@@ -63,20 +37,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0579
-  },
-  {
-   "orgnr": "961284252",
-   "navn": "NAMDAL RESSURS AS",
-   "land": "NOR",
-   "sum_alene_nok": 100000000.0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0447
+   "andel_av_sum_alene": 0.1566
   },
   {
    "orgnr": "935861330",
@@ -89,33 +50,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0402
-  },
-  {
-   "orgnr": "980656616",
-   "navn": "BYGGMAKKER HANDEL AS",
-   "land": "NOR",
-   "sum_alene_nok": 58000000.0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 1,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0259
-  },
-  {
-   "orgnr": "988676772",
-   "navn": "VSP AS",
-   "land": "NOR",
-   "sum_alene_nok": 40000000.0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0179
+   "andel_av_sum_alene": 0.1087
   },
   {
    "orgnr": "923238395",
@@ -128,46 +63,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 2,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0089
-  },
-  {
-   "orgnr": "996362337",
-   "navn": "DIGNIO AS",
-   "land": "NOR",
-   "sum_alene_nok": 18771600.0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0084
-  },
-  {
-   "orgnr": "858235472",
-   "navn": "KYVIK INDUSTRIVAREHUSET AS",
-   "land": "NOR",
-   "sum_alene_nok": 17280000.0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0077
-  },
-  {
-   "orgnr": "965141618",
-   "navn": "EUROFINS ENVIRONMENT TESTING NORWAY AS",
-   "land": "NOR",
-   "sum_alene_nok": 12000000.0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 1,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0054
+   "andel_av_sum_alene": 0.0242
   },
   {
    "orgnr": "940036437",
@@ -180,7 +76,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0045
+   "andel_av_sum_alene": 0.0121
   },
   {
    "orgnr": "986960562",
@@ -193,7 +89,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0036
+   "andel_av_sum_alene": 0.0097
   },
   {
    "orgnr": "915229719",
@@ -206,7 +102,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0036
+   "andel_av_sum_alene": 0.0097
   },
   {
    "orgnr": null,
@@ -218,20 +114,7 @@
    "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
-   "andel_av_sum_alene": 0.0031
-  },
-  {
-   "orgnr": "962392687",
-   "navn": "NORCONSULT NORGE AS",
-   "land": "NOR",
-   "sum_alene_nok": 5000000.0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0022
+   "andel_av_sum_alene": 0.0085
   },
   {
    "orgnr": "972055387",
@@ -244,7 +127,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "BEDR",
-   "andel_av_sum_alene": 0.0018
+   "andel_av_sum_alene": 0.0048
   },
   {
    "orgnr": "943056307",
@@ -257,7 +140,33 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0006
+   "andel_av_sum_alene": 0.0017
+  },
+  {
+   "orgnr": "858235472",
+   "navn": "KYVIK INDUSTRIVAREHUSET AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 17280000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "965141618",
+   "navn": "EUROFINS ENVIRONMENT TESTING NORWAY AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 12000000.0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
   },
   {
    "orgnr": "914761026",
@@ -280,6 +189,32 @@
    "antall_kontrakter": 1,
    "antall_delte": 1,
    "sum_delt_nok": 50500000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "962392687",
+   "navn": "NORCONSULT NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 5000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "996362337",
+   "navn": "DIGNIO AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 18771600.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -371,6 +306,19 @@
    "sum_delt_nok": 119200000.0,
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "884205662",
+   "navn": "KJOSAVIK AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 140000000.0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
    "andel_av_sum_alene": 0.0
   },
   {
@@ -517,6 +465,32 @@
    "andel_av_sum_alene": 0.0
   },
   {
+   "orgnr": "961284252",
+   "navn": "NAMDAL RESSURS AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 100000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "965336796",
+   "navn": "NORSK MEDISINALDEPOT AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 1020000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
    "orgnr": "926900765",
    "navn": "ATTENDE KOMPETANSE AS",
    "land": "NOR",
@@ -540,6 +514,32 @@
    "ett_tilbud": 2,
    "uten_konkurranse": 0,
    "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "980656616",
+   "navn": "BYGGMAKKER HANDEL AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 58000000.0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "988676772",
+   "navn": "VSP AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 40000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
   }
  ],
  "kontrakter": [
@@ -548,9 +548,10 @@
    "navn": "Work clothes, footwear and personal protective equipment (2nd publication)",
    "dato": "2024-02-16",
    "leverandor": "858235472",
-   "belop_nok": 17280000.0,
-   "delt_verdi_nok": null,
+   "belop_nok": null,
+   "delt_verdi_nok": 17280000.0,
    "antall_vinnere": 1,
+   "antall_kjopere": 4,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -563,6 +564,7 @@
    "belop_nok": 8000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "open",
    "type": "can-standard"
@@ -575,6 +577,7 @@
    "belop_nok": 5000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": null,
    "prosedyre": "neg-wo-call",
    "type": "can-standard"
@@ -584,9 +587,10 @@
    "navn": "Framework agreement analysis services",
    "dato": "2024-07-11",
    "leverandor": "965141618",
-   "belop_nok": 12000000.0,
-   "delt_verdi_nok": null,
+   "belop_nok": null,
+   "delt_verdi_nok": 12000000.0,
    "antall_vinnere": 1,
+   "antall_kjopere": 5,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -599,6 +603,7 @@
    "belop_nok": 10000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -611,6 +616,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 50500000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 4,
    "antall_tilbud": 7,
    "prosedyre": "open",
    "type": "can-standard"
@@ -623,6 +629,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 50500000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 4,
    "antall_tilbud": 7,
    "prosedyre": "open",
    "type": "can-standard"
@@ -632,9 +639,10 @@
    "navn": "P 02-24 Contract award - New roads for municipal settlement and neighbourhood development",
    "dato": "2024-12-18",
    "leverandor": "962392687",
-   "belop_nok": 5000000.0,
-   "delt_verdi_nok": null,
+   "belop_nok": null,
+   "delt_verdi_nok": 5000000.0,
    "antall_vinnere": 1,
+   "antall_kjopere": 2,
    "antall_tilbud": 5,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -644,9 +652,10 @@
    "navn": "Competition for a solution for digital home follow-up - signing of contract notice",
    "dato": "2024-11-19",
    "leverandor": "996362337",
-   "belop_nok": 18771600.0,
-   "delt_verdi_nok": null,
+   "belop_nok": null,
+   "delt_verdi_nok": 18771600.0,
    "antall_vinnere": 1,
+   "antall_kjopere": 9,
    "antall_tilbud": 2,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -659,6 +668,7 @@
    "belop_nok": 1440000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 5,
    "prosedyre": "open",
    "type": "can-standard"
@@ -671,6 +681,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 96200000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -683,6 +694,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 96200000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -695,6 +707,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 96200000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -707,6 +720,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 96200000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -719,6 +733,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 96200000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -731,6 +746,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 32000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -743,6 +759,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 32000000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -755,6 +772,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 119200000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -767,6 +785,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 119200000.0,
    "antall_vinnere": 2,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -776,9 +795,10 @@
    "navn": "Framework agreement for the purchase of cleaning products (24/2455)",
    "dato": "2025-02-17",
    "leverandor": "884205662",
-   "belop_nok": 140000000.0,
-   "delt_verdi_nok": null,
+   "belop_nok": null,
+   "delt_verdi_nok": 140000000.0,
    "antall_vinnere": 1,
+   "antall_kjopere": 4,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -791,6 +811,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 10000000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -803,6 +824,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 10000000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -815,6 +837,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 10000000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -827,6 +850,7 @@
    "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -839,6 +863,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 192000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 7,
    "prosedyre": "open",
    "type": "can-standard"
@@ -851,6 +876,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 192000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 7,
    "prosedyre": "open",
    "type": "can-standard"
@@ -863,6 +889,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 192000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 7,
    "prosedyre": "open",
    "type": "can-standard"
@@ -875,6 +902,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 192000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 7,
    "prosedyre": "open",
    "type": "can-standard"
@@ -887,6 +915,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 192000000.0,
    "antall_vinnere": 5,
+   "antall_kjopere": 1,
    "antall_tilbud": 7,
    "prosedyre": "open",
    "type": "can-standard"
@@ -899,6 +928,7 @@
    "belop_nok": 90000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -911,6 +941,7 @@
    "belop_nok": 129694612.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
@@ -923,6 +954,7 @@
    "belop_nok": 4000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -935,6 +967,7 @@
    "belop_nok": 550000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -947,6 +980,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 9000000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -959,6 +993,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 9000000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -971,6 +1006,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 9000000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -980,9 +1016,10 @@
    "navn": "Bottom emptying waste containers",
    "dato": "2026-01-15",
    "leverandor": "961284252",
-   "belop_nok": 100000000.0,
-   "delt_verdi_nok": null,
+   "belop_nok": null,
+   "delt_verdi_nok": 100000000.0,
    "antall_vinnere": 1,
+   "antall_kjopere": 12,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -995,6 +1032,7 @@
    "belop_nok": 8000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 5,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1004,9 +1042,10 @@
    "navn": "Medicine and multi-dose (Storby 2)",
    "dato": "2026-04-13",
    "leverandor": "965336796",
-   "belop_nok": 1020000000.0,
-   "delt_verdi_nok": null,
+   "belop_nok": null,
+   "delt_verdi_nok": 1020000000.0,
    "antall_vinnere": 1,
+   "antall_kjopere": 89,
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1019,6 +1058,7 @@
    "belop_nok": 7000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1031,6 +1071,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 4800000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1043,6 +1084,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 4800000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1055,6 +1097,7 @@
    "belop_nok": null,
    "delt_verdi_nok": 4800000.0,
    "antall_vinnere": 3,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1064,9 +1107,10 @@
    "navn": "Framework agreement for the purchase of kitchens and changing rooms.",
    "dato": "2026-08-31",
    "leverandor": "980656616",
-   "belop_nok": 58000000.0,
-   "delt_verdi_nok": null,
+   "belop_nok": null,
+   "delt_verdi_nok": 58000000.0,
    "antall_vinnere": 1,
+   "antall_kjopere": 3,
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1076,9 +1120,10 @@
    "navn": "Municipal fee system",
    "dato": "2026-04-23",
    "leverandor": "988676772",
-   "belop_nok": 40000000.0,
-   "delt_verdi_nok": null,
+   "belop_nok": null,
+   "delt_verdi_nok": 40000000.0,
    "antall_vinnere": 1,
+   "antall_kjopere": 14,
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
@@ -1091,6 +1136,7 @@
    "belop_nok": 15000000.0,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
+   "antall_kjopere": 1,
    "antall_tilbud": 1,
    "prosedyre": "neg-wo-call",
    "type": "can-standard"
@@ -1118,7 +1164,7 @@
   },
   {
    "type": "konsentrasjon",
-   "tekst": "NORSK MEDISINALDEPOT AS har 46% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "tekst": "BACKE ROGALAND AS har 66% av kontraktsverdien som ikke er delt mellom flere leverandører.",
    "kilder": [
     "ted-sok"
    ],
@@ -1529,13 +1575,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Stavanger kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-02"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-02"
   }
  }
 }
