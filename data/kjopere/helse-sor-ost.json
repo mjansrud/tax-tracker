@@ -10,7 +10,7 @@
  "periode_fra": "2023-11",
  "sist_innhentet": "2026-12-01",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 12981183510.35,
+ "sum_kjent_kontraktsverdi_nok": 12981183394.35,
  "antall_kunngjoringer": 82,
  "leverandorer": [
   {
@@ -715,19 +715,6 @@
    "andel_av_sum_alene": 0.0002
   },
   {
-   "orgnr": "987582561",
-   "navn": "BRAVIDA NORGE AS",
-   "land": "NOR",
-   "sum_alene_nok": 116.0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0
-  },
-  {
    "orgnr": "970107592",
    "navn": "STIFTELSEN MODUM BAD",
    "land": "NOR",
@@ -854,6 +841,19 @@
    "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "987582561",
+   "navn": "BRAVIDA NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
    "andel_av_sum_alene": 0.0
   },
   {
@@ -1778,12 +1778,13 @@
    "navn": "Contract 5401 Security Systems - New Aker",
    "dato": "2026-04-13",
    "leverandor": "987582561",
-   "belop_nok": 116.0,
+   "belop_nok": null,
    "delt_verdi_nok": null,
    "antall_vinnere": 1,
    "antall_tilbud": 2,
    "prosedyre": "neg-w-call",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 116.0
   },
   {
    "kunngjoring": "312097-2026",

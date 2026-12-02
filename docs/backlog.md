@@ -5,6 +5,8 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 ## Pågår
 
 ## Neste
+- [ ] Innsikt: kommuner som skiller seg ut når utgiftsbehovet (kostnadsnøkkelen) er tatt med.
+- [ ] Innsikt: kostnadsvekst i statlige investeringsprosjekter (styringsramme mot prognose i Prop. 1 S).
 - [ ] De største postene som ikke er fulgt til mottaker (vises under «Hvor langt kan pengene følges?»): integreringstilskudd per kommune.
 - [ ] Tilskudd (post 70–89) til navngitte mottakere: pristilskudd i jordbruket (post 1150.73), Norad (bistandstråden). Kulturrådet og direkte tilskudd i jordbruket er ferdig. Én kilde om gangen, med kontrollsum mot posten.
 - [ ] Bistand (kap. 150–172) ned til organisasjon og land (egen tråd, Norads statistikk).
@@ -14,11 +16,17 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 
 ## Kvalitet og ytelse
 - [ ] graph.json (kjernen) er 2,4 MB rå og 340 kB gzip. Neste steg: flytt prosjekter og merknader til detaljer, eller del detaljene per område.
-- [ ] Mobil: gjennomgått på 390 px (lister med to linjer, støttetabellen uten formålskolonne). Gjenstår: konsulenttabellen og kommunetabellen.
+- [ ] Mobil: alle tabellene er gjennomgått på 390 px og har ikke sidescroll. Gjenstår: kommunetabellen med mange tjenester er lang; vurder å folde ut underkategoriene.
+- [ ] Støttevelgeren: tilskudd.no-postene står ved siden av Støtteregisteret-giverne. Vurder egne faner for «statsstøtte» og «tilskudd til organisasjoner».
+- [ ] Lederlønn: vis utviklingen over år for samme leder (eldre år står bare som merknad nå).
 - [ ] Tilgjengelighet: flyten har tastaturnavigasjon. Siden har ikke mørk modus; vurder om det trengs.
 - [ ] Kontroll: varsle når regnskapet avviker kraftig fra bevilgningen (alle kapitler har regnskapskobling i dag).
 
 ## Ferdig
+- [x] Gjennomgang av hele siden på desktop og mobil (1. desember): støttevelger med de største giverne som knapper og resten i en liste, tilskudd.no-givere navngitt etter posten, lederlønn med én rad per virksomhet og rolle (siste år), responsivt lederlønnsplott, mobiltabeller uten sidescroll, hundrelappen uten avkuttet tekst, ryddigere kildetekster
+- [x] Kontrakter med oppgitt timepris eller enhetspris (under 100 000 kr) vises som det, ikke som totalverdi
+- [x] Kommunenes og fylkeskommunenes leverandører (12 største kommuner, alle fylkeskommuner): i kommune- og fylkespanelet, som eget valg i «Hvem får mest av de offentlige innkjøpene?», og på selskapssidene sammen med statlige kontrakter
+- [x] «Hva betyr et kutt eller en økning?» i panelet: glidebryter −30 % til +30 %, virkning per innbygger, for deg, per mottaker (trygd), hva det tilsvarer, og fordelt på mottakerne
 - [x] «Hvem får mest av statens innkjøp?»: de 300 største leverandørene på tvers av 50 innkjøpere (felles anskaffelser telt én gang), med ett tilbud, uten konkurranse og konkursstatus
 - [x] Data delt i kjerne (graph.json, strømmen) og detaljer (detaljer.json: støtte, innkjøp, jordbruk, KOSTRA, virksomheter), hentet samtidig; strømmen vises uten å vente på detaljene (165 kB gzip mindre før første visning)
 - [x] Lederlønn mot størrelse: spredningsplott med ansatte (log) mot samlet godtgjørelse, per sektor, delår markert
@@ -29,6 +37,7 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 - [x] Fylkeskommunene: netto driftsutgifter per tjenesteområde mot typisk fylkeskommune (KOSTRA 12163)
 - [x] Momskompensasjon (kap. 1632.61) fordelt på kommunene og fylkeskommunene etter KOSTRA art 729
 - [x] Innsatsstyrt finansiering og momskompensasjon i helse fordelt på RHF-ene (beregnet etter SSB 14022), og videre til helseforetakene
+- [x] Innsikt: ti kildebelagte funn med metode, forbehold, CSV og presseinngang (`data/innsikt/`, `docs/innsikt.md`).
 - [x] Røyktest i CI (scripts/smoke.sh): siden åpnes i headless Chrome på flere ruter før publisering, så en krasj stopper deployen
 - [x] Universiteter og høyskoler: post 260.50 fordelt på institusjonene etter bevilgningsinntekten fra KD (DBH tabell 700)
 - [x] «Hvor langt kan pengene følges?»: hele forbruket klassifisert, med de største postene som mangler mottaker. NRK, Bane NOR og långivere til staten lagt til som mottakere.

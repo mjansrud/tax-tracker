@@ -48,7 +48,10 @@ button,input{font:inherit}
 .hbar button b{font:600 20px/1 Outfit,sans-serif}.hbar button span{font-size:12px;overflow:hidden;text-overflow:ellipsis}
 .hbar button:hover,.hbar button:focus-visible{filter:brightness(1.25);outline:2px solid var(--acc);outline-offset:-2px}
 .hnote{font-size:13px;margin:6px 0 0;opacity:.85}
-@media(max-width:600px){.hbar{height:64px}.hbar button{padding:0 6px}.hbar button span{display:none}.hbar button b{font-size:16px}}
+@media(max-width:600px){.hbar{height:64px}.hbar button{padding:0 6px}.hbar button span{display:none}.hbar button b{font-size:16px}.hbar button.tiny b{display:none}}
+.chips select{min-height:40px;width:auto;max-width:min(420px,100%);padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.chips select.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+@media (max-width:600px){#inntab .sure,#lltab .sure{white-space:normal}}
 
 /* Arbeidsflate */
 .work{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:28px;padding-block:28px 40px;align-items:start}
@@ -233,6 +236,7 @@ html{scroll-padding-top:64px}
 .ins .sscale{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
 .ins:has(details[open]) .sscale{-webkit-line-clamp:unset;display:block}
 @media(max-width:600px){.stories{align-items:stretch}.story[hidden]{display:flex}.smore{display:none}}
+@media (max-width:600px){.ll{min-width:0}.ll .sure{white-space:normal}.ll td{overflow-wrap:anywhere}}
 
 #llplot{margin:8px 0 18px}
 .llsvg{width:100%;height:auto;font-size:11px;fill:var(--mut)}
@@ -242,3 +246,8 @@ html{scroll-padding-top:64px}
 .llsvg .lldot:hover circle:last-of-type{r:7}
 .lllegend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;margin-bottom:6px}
 .lllegend b{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px;box-sizing:border-box}
+
+.endr{margin:14px 0;border:1px solid light-dark(rgba(11,26,46,.15),rgba(234,246,255,.18));border-radius:10px;padding:10px 14px}
+.endr summary{cursor:pointer;font-weight:600}
+.endrl{display:flex;flex-direction:column;gap:6px;margin:12px 0 6px}
+.endrl input{width:100%;accent-color:#ff7a1a;min-height:32px}

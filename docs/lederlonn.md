@@ -50,6 +50,7 @@ Det som finnes, er samlet direktørlønn per etat (se aggregater). Lønnen til h
 
 ## Forbehold
 - **Pensjon er ikke sammenlignbar på tvers.** Noen oppgir årets pensjonsopptjening, andre kostnadsført pensjon eller innbetaling. Sammenlign helst `fast_lonn` + `variabel_lonn`.
+- **Størrelse gjelder den juridiske enheten, ikke konsernet.** `org_storrelse` kommer fra Enhetsregisteret og Regnskapsregisteret for selve organisasjonsnummeret. For konsern er det morselskapet: Hafslund AS har 120 ansatte i registeret, mens konsernet hadde 812 i 2023 ifølge Kommunerevisjonen, og Lyse, Eidsiva og Vy har på samme måte langt flere ansatte i datterselskapene. Konsernsjefens lønn bør derfor ikke leses som lønn per ansatt i morselskapet.
 - **Ulike år.** Raden for 2025 i ett selskap og 2024 i et annet er ikke direkte sammenlignbare på grunn av årlig lønnsvekst.
 - **Kilder i 1000 kr** er multiplisert med 1000; avrunding gir inntil ±2 000 kr avvik i summer.
 - **Utbetalt vs. avtalt lønn.** Posten Bring og Sporveien oppgir både avtalt årslønn og utbetalt lønn; vi bruker utbetalt (den summerer til oppgitt total) og nevner avtalt i `merknad`.

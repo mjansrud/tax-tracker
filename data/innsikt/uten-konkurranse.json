@@ -1,0 +1,121 @@
+{
+ "id": "uten-konkurranse",
+ "tema": "Konkurranse",
+ "tittel": "Offentlige oppdragsgivere varslet 860 kjøp uten konkurranse over EØS-terskelen i 2024–2025",
+ "tall": {
+  "verdi": 860,
+  "enhet": "kunngjøringer",
+  "tekst": "860 intensjonskunngjøringer om direkte tildeling, 2024–2025"
+ },
+ "ingress": "Når en offentlig oppdragsgiver vil kjøpe noe over EØS-terskelen uten konkurranse, kan den varsle det i en intensjonskunngjøring. I 2024 og 2025 kom det 860 slike fra norske oppdragsgivere. SYKEHUSINNKJØP HF står alene for 229, de fleste innen medisinsk utstyr og legemidler. Resten av helseforetakene har 83. De største oppgitte verdiene er Nye Veier (6,3 mrd. kr, bygg og anlegg), Nye Veier (4,0 mrd. kr, bygg og anlegg), VOIS - Vestfold Offentlige Innkjøpssamarbeid (550 mill. kr, helse- og sosialtjenester).",
+ "hvorfor_viktig": "Direkte anskaffelser er lovlige i bestemte tilfeller (enerett, patent, hastesituasjoner), men de gir ingen priskonkurranse. Det er derfor nyttig å vite hvem som bruker unntaket, og til hva.",
+ "metode": "Intensjonskunngjøringer (VEAT) i TED med prosedyretype «negotiated without prior call for competition» (neg-wo-call), publisert 2024–2025 med norsk oppdragsgiver. Tildelingskunngjøringer med samme prosedyre er med i CSV-en (kolonnen type), men telles ikke, fordi de ofte gjelder samme kjøp som en VEAT. Sektor fra Enhetsregisteret. Andelen per sektor er VEAT delt på alle tildelings- og intensjonskunngjøringer fra sektoren.",
+ "tabell": [
+  {
+   "Oppdragsgiver": "SYKEHUSINNKJØP HF",
+   "Direkte tildelinger": 229
+  },
+  {
+   "Oppdragsgiver": "Oslo Universitetssykehus HF (hovedenhet)",
+   "Direkte tildelinger": 38
+  },
+  {
+   "Oppdragsgiver": "Sykehusbygg HF",
+   "Direkte tildelinger": 29
+  },
+  {
+   "Oppdragsgiver": "Stiftelsen Grid-Arendal",
+   "Direkte tildelinger": 18
+  },
+  {
+   "Oppdragsgiver": "Miljødirektoratet",
+   "Direkte tildelinger": 16
+  },
+  {
+   "Oppdragsgiver": "Barne-, ungdoms- og familiedirektoratet",
+   "Direkte tildelinger": 13
+  },
+  {
+   "Oppdragsgiver": "UiT Norges arktiske universitet",
+   "Direkte tildelinger": 12
+  },
+  {
+   "Oppdragsgiver": "FORSVARSMATERIELL",
+   "Direkte tildelinger": 12
+  },
+  {
+   "Oppdragsgiver": "Universitetet i Oslo",
+   "Direkte tildelinger": 11
+  },
+  {
+   "Oppdragsgiver": "Statens vegvesen",
+   "Direkte tildelinger": 10
+  }
+ ],
+ "tabell_tittel": "Flest direkte tildelinger",
+ "tabell_under": [
+  {
+   "Sektor": "Helseforetak",
+   "Direkte tildelinger": 312,
+   "Andel av sektorens kunngjøringer": "39 %"
+  },
+  {
+   "Sektor": "Staten",
+   "Direkte tildelinger": 210,
+   "Andel av sektorens kunngjøringer": "8 %"
+  },
+  {
+   "Sektor": "Kommuner",
+   "Direkte tildelinger": 207,
+   "Andel av sektorens kunngjøringer": "10 %"
+  },
+  {
+   "Sektor": "Selskaper og andre",
+   "Direkte tildelinger": 72,
+   "Andel av sektorens kunngjøringer": "8 %"
+  },
+  {
+   "Sektor": "Kommunale foretak og samarbeid",
+   "Direkte tildelinger": 35,
+   "Andel av sektorens kunngjøringer": "5 %"
+  },
+  {
+   "Sektor": "Fylkeskommuner",
+   "Direkte tildelinger": 24,
+   "Andel av sektorens kunngjøringer": "7 %"
+  }
+ ],
+ "tabell_under_tittel": "Per sektor",
+ "kilder": [
+  {
+   "tittel": "TED (Tenders Electronic Daily), Search API v3: norske tildelingskunngjøringer",
+   "url": "https://docs.ted.europa.eu/api/latest/search.html",
+   "lisens": "Gjenbruk tillatt (EU-kommisjonens beslutning 2011/833/EU)"
+  },
+  {
+   "tittel": "Enhetsregisteret (Brønnøysundregistrene): organisasjonsform og sektor for oppdragsgiverne",
+   "url": "https://data.brreg.no/enhetsregisteret/api/docs/index.html",
+   "lisens": "NLOD"
+  }
+ ],
+ "forbehold": [
+  "Verdien mangler i mange kunngjøringer, og samme kjøp kan være kunngjort mer enn én gang. Vi summerer derfor ikke beløpene.",
+  "Kunngjøringene viser intensjon eller tildeling, ikke hva som faktisk er utbetalt.",
+  "Direkte anskaffelser under EØS-terskelen og ulovlige direkte anskaffelser som aldri ble kunngjort, er ikke med."
+ ],
+ "legitime_forklaringer": [
+  "Legemidler og utstyr med patent eller enerett kan bare kjøpes fra én leverandør (vanlig for Sykehusinnkjøp).",
+  "Forlengelse av eksisterende systemer der bytte av leverandør ville gitt uforholdsmessige kostnader.",
+  "Akutte situasjoner, for eksempel beredskap og asylmottak i 2022–2023.",
+  "Store vegkontrakter kan være fase 2 av en samhandlingskontrakt der leverandøren ble valgt i konkurranse i fase 1. Overgangen kunngjøres da som en direkte tildeling. Les kunngjøringen før du konkluderer."
+ ],
+ "vinkler_for_presse": [
+  "Les begrunnelsen i den enkelte kunngjøringen (lenke i CSV-en): holder den mål etter anskaffelsesforskriften?",
+  "Hvilke leverandører får flest direkte tildelinger på tvers av oppdragsgivere?",
+  "Klagenemnda for offentlige anskaffelser (KOFA) har avgjørelser om ulovlige direkte anskaffelser å sammenligne med."
+ ],
+ "etterprov": "CSV-en har én rad per kunngjøring med lenke til TED, der begrunnelsen for unntaket står.",
+ "skript": "analyse/konkurranse.py",
+ "csv": "data/innsikt/uten-konkurranse.csv",
+ "grunnlag_hentet": "2026-12-01"
+}

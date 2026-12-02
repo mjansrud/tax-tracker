@@ -1,0 +1,1230 @@
+aar;kapittel;post;kapittelnavn;postnavn;overfort_1000;bevilgning_1000;samlet_1000;regnskap_1000
+2022;100;1;Utenriksdepartementet;Driftsutgifter;116857;2398455;2515312;2474308
+2022;100;21;Utenriksdepartementet;Spesielle driftsutgifter, kan overføres;27340;28422;55762;27584
+2022;100;45;Utenriksdepartementet;Større utstyrsanskaffelser og vedlikehold, kan overføres;16093;38424;54517;25611
+2022;100;70;Utenriksdepartementet;Erstatning av skader på utenlandske ambassader;0;1186;1186;412
+2022;100;71;Utenriksdepartementet;Hjelp til norske borgere i utlandet;0;201;201;23
+2022;100;89;Utenriksdepartementet;Valutatap (disagio);0;0;0;6017
+2022;100;90;Utenriksdepartementet;Lån til norske borgere i utlandet;0;360;360;355
+2022;103;1;Regjeringens representasjon;Driftsutgifter;3265;57591;60856;59687
+2022;104;1;Kongefamiliens offisielle reiser til utlandet;Driftsutgifter;217;8505;8722;7497
+2022;115;21;Næringsfremme, kultur og informasjon;Spesielle driftsutgifter, kan overføres, kan nyttes under post 70 og 71;7900;13454;21354;20741
+2022;115;70;Næringsfremme, kultur og informasjon;Kultur- og informasjonsformål, kan overføres, kan nyttes under post 21;0;37051;37051;40624
+2022;115;71;Næringsfremme, kultur og informasjon;Næringsfremme, kan overføres, kan nyttes under post 21;10444;18830;29274;16759
+2022;116;70;Internasjonale organisasjoner;Pliktige bidrag;0;1465200;1465200;1453776
+2022;117;77;EØS-finansieringsordningene;EØS-finansieringsordningen 2014-2021, kan overføres;5665;2679612;2685277;2683920
+2022;117;78;EØS-finansieringsordningene;Den norske finansieringsordningen 2014-2021, kan overføres;6033;2275491;2281524;2280220
+2022;118;21;Utenrikspolitiske satsinger;Spesielle driftsutgifter, kan overføres, kan nyttes under post 70, 71, 72 og 73;8048;96931;104979;100688
+2022;118;70;Utenrikspolitiske satsinger;Nordområdetiltak, samarbeid med Russland og atomsikkerhet, kan overføres, kan nyttes under post 21;148361;209771;358132;206873
+2022;118;71;Utenrikspolitiske satsinger;Globale sikkerhetsspørsmål, kan overføres, kan nyttes under post 21;7103;11068;18171;9520
+2022;118;72;Utenrikspolitiske satsinger;Nedrustning, ikke-spredning og kjernefysisk sikkerhet mv., kan overføres, kan nyttes under post 21;9103;30273;39376;23046
+2022;118;73;Utenrikspolitiske satsinger;Klima, miljøtiltak og hav mv., kan overføres, kan nyttes under post 21;16428;12714;29142;8811
+2022;118;74;Utenrikspolitiske satsinger;Forskning, dialog og menneskerettigheter mv.;0;48450;48450;48358
+2022;140;1;Utenriksdepartementet;Driftsutgifter;61234;1688196;1749430;1663913
+2022;140;21;Utenriksdepartementet;Spesielle driftsutgifter, kan overføres;49633;81783;131416;105481
+2022;140;45;Utenriksdepartementet;Større utstyrsanskaffelser og vedlikehold, kan overføres;36380;35294;71674;38921
+2022;140;89;Utenriksdepartementet;Valutatap (disagio);0;0;0;2430
+2022;141;1;Direktoratet for utviklingssamarbeid (Norad);Driftsutgifter;13481;304662;318143;309565
+2022;141;21;Direktoratet for utviklingssamarbeid (Norad);Spesielle driftsutgifter, kan overføres;3963;37772;41735;32145
+2022;144;1;Norsk senter for utvekslingssamarbeid (Norec);Driftsutgifter;2677;55364;58041;55979
+2022;144;70;Norsk senter for utvekslingssamarbeid (Norec);Utvekslingsordninger, kan overføres;778;120477;121255;121250
+2022;150;70;Humanitær bistand;Nødhjelp og humanitær bistand, kan overføres;1857;5382539;5384396;5106324
+2022;150;71;Humanitær bistand;Verdens matvareprogram (WFP), kan overføres;0;400000;400000;400000
+2022;150;72;Humanitær bistand;Flyktninger og fordrevne, kan overføres;0;2000000;2000000;1999941
+2022;151;70;Fred, sikkerhet og globalt samarbeid;Fred og forsoning, kan overføres;21742;420260;442002;431491
+2022;151;71;Fred, sikkerhet og globalt samarbeid;Globale sikkerhetsspørsmål og nedrustning, kan overføres;83360;75070;158430;154269
+2022;151;72;Fred, sikkerhet og globalt samarbeid;Stabilisering av land i krise og konflikt, kan overføres;3796;724829;728625;691923
+2022;151;73;Fred, sikkerhet og globalt samarbeid;FN og globale utfordringer, kan overføres;3;258006;258009;255281
+2022;151;74;Fred, sikkerhet og globalt samarbeid;Pliktige bidrag til FN-organisasjoner mv., kan overføres;934;356190;357124;355383
+2022;152;70;Menneskerettigheter;Menneskerettigheter, kan overføres;25471;671651;697122;677879
+2022;152;71;Menneskerettigheter;FNs høykommissær for menneskerettigheter (OHCHR), kan overføres;0;197000;197000;197000
+2022;159;70;Regionbevilgninger;Midtøsten og Nord-Afrika, kan overføres;4011;752011;756022;748941
+2022;159;71;Regionbevilgninger;Europa og Sentral-Asia, kan overføres;130825;961384;1092209;972453
+2022;159;72;Regionbevilgninger;Afghanistan, kan overføres;3248;475241;478489;477361
+2022;159;73;Regionbevilgninger;Ukraina og naboland, kan overføres;0;3995000;3995000;3995000
+2022;159;75;Regionbevilgninger;Afrika, kan overføres;22696;2522693;2545389;2540534
+2022;159;76;Regionbevilgninger;Asia, kan overføres;17554;483503;501057;489338
+2022;159;77;Regionbevilgninger;Latin-Amerika og Karibia, kan overføres;110;192339;192449;192363
+2022;160;70;Helse;Helse, kan overføres;307;3659997;3660304;3660301
+2022;160;71;Helse;Verdens helseorganisasjon (WHO), kan overføres;270;177500;177770;177770
+2022;160;72;Helse;FNs aidsprogram (UNAIDS), kan overføres;0;45000;45000;45000
+2022;161;70;Utdanning, forskning og faglig samarbeid;Utdanning, kan overføres;34903;1123698;1158601;1158564
+2022;161;71;Utdanning, forskning og faglig samarbeid;Forskning, kan overføres;996;198846;199842;199246
+2022;161;72;Utdanning, forskning og faglig samarbeid;Kunnskapsbanken og faglig samarbeid, kan overføres;8292;953214;961506;947200
+2022;162;70;Næringsutvikling, landbruk og fornybar energi;Næringsutvikling og handel, kan overføres;313;289536;289849;289758
+2022;162;71;Næringsutvikling, landbruk og fornybar energi;Matsikkerhet, fisk og landbruk, kan overføres;589;1651966;1652555;1648397
+2022;162;72;Næringsutvikling, landbruk og fornybar energi;Fornybar energi, kan overføres;212;776500;776712;774170
+2022;162;73;Næringsutvikling, landbruk og fornybar energi;Det internasjonale finansieringsinstituttet (IFC), kan overføres;0;46700;46700;46700
+2022;162;75;Næringsutvikling, landbruk og fornybar energi;Norfund - tapsavsetting;0;438288;438288;438288
+2022;162;76;Næringsutvikling, landbruk og fornybar energi;Norfund klimainvesteringsfond - risikokapital;0;250000;250000;250000
+2022;162;95;Næringsutvikling, landbruk og fornybar energi;Norfund - grunnfondskapital ved investeringer i utviklingsland;0;1239864;1239864;1239864
+2022;162;96;Næringsutvikling, landbruk og fornybar energi;Norfund klimainvesteringsfond - kapitalinnskudd;0;750000;750000;750000
+2022;163;70;Klima, miljø og hav;Miljø og klima, kan overføres;8001;1514431;1522432;1521615
+2022;163;71;Klima, miljø og hav;Bærekraftige hav og tiltak mot marin forsøpling, kan overføres;1443;160967;162410;163808
+2022;164;70;Likestilling;Likestilling, kan overføres;653;183319;183972;183844
+2022;164;71;Likestilling;FNs organisasjon for kvinners rettigheter og likestilling (UN Women), kan overføres;0;100300;100300;100300
+2022;164;72;Likestilling;FNs befolkningsfond (UNFPA);0;589600;589600;589600
+2022;170;70;Sivilt samfunn;Sivilt samfunn, kan overføres;1382;2480705;2482087;2481849
+2022;171;70;FNs utviklingsarbeid;FNs utviklingsprogram (UNDP);0;414400;414400;414400
+2022;171;71;FNs utviklingsarbeid;FNs barnefond (UNICEF);0;440650;440650;440650
+2022;171;72;FNs utviklingsarbeid;FNs fellesfond for bærekraftig utvikling, kan overføres;0;0;0;0
+2022;171;73;FNs utviklingsarbeid;Internasjonale rekrutteringer og tilskudd til andre tiltak i FN, kan overføres;12913;22099;35012;33442
+2022;172;70;Multilaterale finansinstitusjoner og gjeldslette;Verdensbanken, kan overføres;0;1085000;1085000;1085000
+2022;172;71;Multilaterale finansinstitusjoner og gjeldslette;Regionale banker og fond, kan overføres;1415;931281;932696;932696
+2022;172;72;Multilaterale finansinstitusjoner og gjeldslette;Strategisk samarbeid, kan overføres;604;5000;5604;5600
+2022;172;73;Multilaterale finansinstitusjoner og gjeldslette;Gjeldslette, kan overføres;210;395288;395498;395498
+2022;179;21;Flyktningtiltak i Norge;Spesielle driftsutgifter;0;4689518;4689518;4689182
+2022;200;1;Kunnskapsdepartementet;Driftsutgifter;16918;370415;387333;373171
+2022;200;21;Kunnskapsdepartementet;Spesielle driftsutgifter;542;16500;17042;16421
+2022;200;45;Kunnskapsdepartementet;Større utstyrsanskaffelser og vedlikehold, kan overføres;1932;3170;5102;4198
+2022;201;21;Analyse og kunnskapsgrunnlag;Spesielle driftsutgifter;5618;262261;267879;255682
+2022;220;1;Utdanningsdirektoratet;Driftsutgifter;13203;356012;369215;359222
+2022;220;21;Utdanningsdirektoratet;Spesielle driftsutgifter, kan nyttes under post 70;3918;200805;204723;196212
+2022;220;70;Utdanningsdirektoratet;Tilskudd til læremidler mv., kan overføres, kan nyttes under post 21;4524;74700;79224;75659
+2022;221;1;Foreldreutvalgene for grunnopplæringen og barnehagene;Driftsutgifter;810;16144;16954;14778
+2022;222;1;Statlige skoler og fjernundervisningstjenester;Driftsutgifter;1952;153927;155879;158903
+2022;222;45;Statlige skoler og fjernundervisningstjenester;Større utstyrsanskaffelser og vedlikehold, kan overføres;269;2205;2474;1476
+2022;224;70;Tilskudd til freds- og menneskerettighetssentre;Freds- og menneskerettighetssentre;0;112860;112860;112860
+2022;224;71;Tilskudd til freds- og menneskerettighetssentre;Det europeiske Wergelandsenteret;0;11672;11672;11672
+2022;225;1;Tiltak i grunnopplæringen;Driftsutgifter;0;13316;13316;11890
+2022;225;21;Tiltak i grunnopplæringen;Spesielle driftsutgifter;0;24764;24764;20307
+2022;225;60;Tiltak i grunnopplæringen;Tilskudd til landslinjer;0;244976;244976;244976
+2022;225;63;Tiltak i grunnopplæringen;Tilskudd til samisk i grunnopplæringen, kan overføres;3120;83847;86967;83703
+2022;225;64;Tiltak i grunnopplæringen;Tilskudd til opplæring av barn og unge som søker opphold i Norge;0;106143;106143;103712
+2022;225;65;Tiltak i grunnopplæringen;Rentekompensasjon for skole- og svømmeanlegg, kan overføres;0;89000;89000;88887
+2022;225;66;Tiltak i grunnopplæringen;Tilskudd til skoleturer i forbindelse med handlingsplan mot antisemittisme;0;15477;15477;15345
+2022;225;67;Tiltak i grunnopplæringen;Tilskudd til opplæring i kvensk eller finsk;0;8582;8582;8423
+2022;225;68;Tiltak i grunnopplæringen;Tilskudd til opplæring i kriminalomsorgen;0;310689;310689;310689
+2022;225;69;Tiltak i grunnopplæringen;Tiltak for fullføring av videregående opplæring;0;830927;830927;830927
+2022;225;74;Tiltak i grunnopplæringen;Prosjekttilskudd;0;3579;3579;3578
+2022;225;75;Tiltak i grunnopplæringen;Grunntilskudd;0;104436;104436;104436
+2022;226;21;Kvalitetsutvikling i grunnopplæringen;Spesielle driftsutgifter, kan overføres;126201;1718205;1844406;1767176
+2022;226;22;Kvalitetsutvikling i grunnopplæringen;Videreutdanning for lærere og skoleledere;11992;1571636;1583628;1580278
+2022;226;45;Kvalitetsutvikling i grunnopplæringen;Større utstyrsanskaffelser og vedlikehold, kan overføres;21009;44000;65009;53858
+2022;226;61;Kvalitetsutvikling i grunnopplæringen;Tilskuddsordning til veiledning for nyutdannede nytilsatte lærere;0;61919;61919;61919
+2022;226;64;Kvalitetsutvikling i grunnopplæringen;Programfinansiering av 0-24-samarbeidet;0;41583;41583;41583
+2022;226;71;Kvalitetsutvikling i grunnopplæringen;Tilskudd til vitensentre;0;94651;94651;94651
+2022;227;63;Tilskudd til særskilte skoler;Tilskudd til kommuner og fylkeskommuner;0;44552;44552;43433
+2022;227;78;Tilskudd til særskilte skoler;Tilskudd;0;186434;186434;186434
+2022;228;70;Tilskudd til private skoler mv.;Private grunnskoler, overslagsbevilgning;0;3348685;3348685;3348534
+2022;228;71;Tilskudd til private skoler mv.;Private videregående skoler, overslagsbevilgning;0;1774852;1774852;1774322
+2022;228;72;Tilskudd til private skoler mv.;Diverse skoler som gir yrkesrettet opplæring, overslagsbevilgning;0;143131;143131;143131
+2022;228;73;Tilskudd til private skoler mv.;Private grunnskoler i utlandet, overslagsbevilgning;0;128593;128593;125438
+2022;228;74;Tilskudd til private skoler mv.;Private videregående skoler i utlandet, overslagsbevilgning;0;16117;16117;15804
+2022;228;75;Tilskudd til private skoler mv.;Private skoler for funksjonshemmede elever, overslagsbevilgning;0;445194;445194;444287
+2022;228;76;Tilskudd til private skoler mv.;Andre private skoler, overslagsbevilgning;0;60326;60326;60326
+2022;228;77;Tilskudd til private skoler mv.;Den tysk-norske skolen i Oslo, overslagsbevilgning;0;30528;30528;30528
+2022;228;78;Tilskudd til private skoler mv.;Kompletterende undervisning;0;24624;24624;24278
+2022;228;79;Tilskudd til private skoler mv.;Toppidrett;0;79415;79415;79415
+2022;228;81;Tilskudd til private skoler mv.;Elevutveksling til utlandet;0;1196;1196;1196
+2022;228;82;Tilskudd til private skoler mv.;Kapital- og husleietilskudd til private skoler;0;70504;70504;70487
+2022;228;83;Tilskudd til private skoler mv.;Midlertidig støtte til Møbelsnekkerskolen, Plus-skolen og Hjeleid Handverksskole;0;4300;4300;4300
+2022;228;84;Tilskudd til private skoler mv.;Redusert foreldrebetaling i skolefritidsordningen;0;22200;22200;13788
+2022;228;85;Tilskudd til private skoler mv.;Kompensasjon for merutgifter knyttet til covid-19;0;70000;70000;70000
+2022;230;1;Statlig spesialpedagogisk støttesystem;Driftsutgifter;32737;615583;648320;625527
+2022;230;21;Statlig spesialpedagogisk støttesystem;Spesielle driftsutgifter;0;25000;25000;24989
+2022;230;45;Statlig spesialpedagogisk støttesystem;Større utstyrsanskaffelser og vedlikehold, kan overføres;2312;9910;12222;3645
+2022;231;21;Barnehager;Spesielle driftsutgifter, kan overføres;54163;546163;600326;558258
+2022;231;63;Barnehager;Tilskudd til tiltak for å styrke den norskspråklige utviklingen for minoritetsspråklige barn i barnehage;0;144549;144549;144549
+2022;231;66;Barnehager;Tilskudd til økt barnehagedeltakelse for minoritetsspråklige barn;0;17342;17342;17342
+2022;231;70;Barnehager;Tilskudd til svømming i barnehagene;0;72233;72233;71652
+2022;240;60;Fagskoler;Driftstilskudd til fagskoler;0;1130826;1130826;1127323
+2022;240;61;Fagskoler;Utviklingsmidler til fagskoler, kan overføres;6460;50701;57161;49414
+2022;241;21;Felles tiltak for fagskoler;Spesielle driftsutgifter, kan overføres;27099;29754;56853;41872
+2022;242;1;Norges grønne fagskole - Vea;Driftsutgifter;391;31322;31713;36393
+2022;242;45;Norges grønne fagskole - Vea;Større utstyrsanskaffelser og vedlikehold, kan overføres;1990;1338;3328;1791
+2022;251;1;22. juli-senteret;Driftsutgifter;801;17952;18753;24628
+2022;251;45;22. juli-senteret;Større utstyrsanskaffelser og vedlikehold, kan overføres, kan nyttes under post 01;0;12300;12300;1534
+2022;253;70;Folkehøyskoler;Tilskudd til folkehøyskoler;0;1039311;1039311;1039311
+2022;253;71;Folkehøyskoler;Tilskudd til Folkehøgskolerådet;0;5693;5693;5693
+2022;253;72;Folkehøyskoler;Tilskudd til Nordiska folkhögskolan;0;726;726;726
+2022;254;70;Studieforbund mv.;Tilskudd til studieforbund;0;70712;70712;70712
+2022;254;73;Studieforbund mv.;Tilskudd til voksenopplæringsorganisasjoner;0;3601;3601;3600
+2022;256;1;Direktoratet for høyere utdanning og kompetanse;Driftsutgifter;14026;390156;404182;389883
+2022;256;21;Direktoratet for høyere utdanning og kompetanse;Spesielle driftsutgifter;192;11931;12123;3803
+2022;257;21;Kompetanseprogrammet;Spesielle driftsutgifter;0;7250;7250;3236
+2022;257;70;Kompetanseprogrammet;Tilskudd, kan overføres;424933;115873;540806;313585
+2022;258;21;Tiltak for livslang læring;Spesielle driftsutgifter, kan overføres;68372;148124;216496;147088
+2022;260;50;Universiteter og høyskoler;Statlige universiteter og høyskoler;0;39566732;39566732;39565542
+2022;260;70;Universiteter og høyskoler;Private høyskoler;0;2088032;2088032;2088032
+2022;270;74;Studentvelferd;Tilskudd til velferdsarbeid mv.;0;106588;106588;106588
+2022;270;75;Studentvelferd;Tilskudd til bygging av studentboliger, kan overføres;494738;0;494738;419196
+2022;271;1;Nasjonalt organ for kvalitet i utdanningen;Driftsutgifter;6544;169799;176343;176354
+2022;271;21;Nasjonalt organ for kvalitet i utdanningen;Spesielle driftsutgifter;0;4000;4000;9964
+2022;272;51;Tiltak for internasjonalisering og høyere utdanning;Tiltak for internasjonalisering, kan overføres, kan nyttes under post 71;145539;113562;259101;151167
+2022;272;52;Tiltak for internasjonalisering og høyere utdanning;Tiltak for høyere utdanning, kan overføres, kan nyttes under post 72;276500;284119;560619;404327
+2022;272;71;Tiltak for internasjonalisering og høyere utdanning;Tilskudd til tiltak for internasjonalisering, kan overføres, kan nyttes under post 51;0;111308;111308;79186
+2022;272;72;Tiltak for internasjonalisering og høyere utdanning;Tilskudd til tiltak for høyere utdanning, kan overføres, kan nyttes under post 52;0;116817;116817;100096
+2022;273;50;Kunnskapssektorens tjenesteleverandør;Kunnskapssektorens tjenesteleverandør;0;172809;172809;178729
+2022;274;70;Universitetssenteret på Svalbard;Tilskudd til Universitetssenteret på Svalbard;0;158265;158265;158265
+2022;275;21;Tiltak for høyere utdanning og forskning;Spesielle driftsutgifter, kan overføres, kan nyttes under post 70;23527;142713;166240;134174
+2022;275;70;Tiltak for høyere utdanning og forskning;Tilskudd, kan nyttes under post 21;0;142073;142073;149780
+2022;284;1;De nasjonale forskningsetiske komiteene;Driftsutgifter;984;20038;21022;19093
+2022;285;52;Norges forskningsråd;Langsiktig, grunnleggende forskning;0;2378476;2378476;2378476
+2022;285;53;Norges forskningsråd;Sektorovergripende og strategiske satsinger;0;2709508;2709508;2709508
+2022;285;54;Norges forskningsråd;Forskningsinfrastruktur av nasjonal, strategisk interesse;0;1005607;1005607;1005607
+2022;285;55;Norges forskningsråd;Virksomhetskostnader;0;787158;787158;787158
+2022;286;60;Regionale forskningsfond;Regionale forskningsfond, tilskudd til forskning;0;159012;159012;159012
+2022;287;57;Grunnbevilgning til samfunnsvitenskapelige forskningsinstitutter;Grunnbevilgninger til samfunnsvitenskapelige forskningsinstitutter;0;228426;228426;228426
+2022;288;21;Internasjonale samarbeidstiltak;Spesielle driftsutgifter;1804;40507;42311;39636
+2022;288;72;Internasjonale samarbeidstiltak;Internasjonale grunnforskningsorganisasjoner;0;313307;313307;313307
+2022;288;73;Internasjonale samarbeidstiltak;EUs rammeprogram for forskning og innovasjon;0;3216775;3216775;3216775
+2022;288;74;Internasjonale samarbeidstiltak;EUs program for utdanning, opplæring, ungdom og idrett;0;823048;823048;824875
+2022;288;75;Internasjonale samarbeidstiltak;UNESCO-kontingent;0;20599;20599;20599
+2022;288;76;Internasjonale samarbeidstiltak;UNESCO-formål;0;4350;4350;4350
+2022;289;51;Vitenskapelige priser;Holbergprisen;0;17492;17492;17492
+2022;289;71;Vitenskapelige priser;Abelprisen;0;17011;17011;17011
+2022;289;72;Vitenskapelige priser;Kavliprisen;0;11635;11635;11635
+2022;2410;1;Statens lånekasse for utdanning;Driftsutgifter;5993;416211;422204;414983
+2022;2410;45;Statens lånekasse for utdanning;Større utstyrsanskaffelser og vedlikehold, kan overføres, kan nyttes under post 01;3553;35500;39053;25006
+2022;2410;50;Statens lånekasse for utdanning;Avsetning til utdanningsstipend, overslagsbevilgning;0;8272693;8272693;8272692
+2022;2410;70;Statens lånekasse for utdanning;Utdanningsstipend, overslagsbevilgning;0;4045642;4045642;4101865
+2022;2410;71;Statens lånekasse for utdanning;Andre stipend, overslagsbevilgning;0;684765;684765;666003
+2022;2410;72;Statens lånekasse for utdanning;Rentestøtte, overslagsbevilgning;0;1138850;1138850;1106027
+2022;2410;73;Statens lånekasse for utdanning;Avskrivninger, overslagsbevilgning;0;860229;860229;812687
+2022;2410;74;Statens lånekasse for utdanning;Tap på utlån;0;312500;312500;281044
+2022;2410;90;Statens lånekasse for utdanning;Økt lån og rentegjeld, overslagsbevilgning;0;34859761;34859761;34992905
+2022;300;1;Kultur- og likestillingsdepartementet;Driftsutgifter;8353;183241;191594;182592
+2022;300;21;Kultur- og likestillingsdepartementet;Spesielle driftsutgifter;27;1150;1177;1151
+2022;300;78;Kultur- og likestillingsdepartementet;Tilskudd til priser og konkurranser m.m.;0;10355;10355;10288
+2022;300;79;Kultur- og likestillingsdepartementet;Til disposisjon;0;17730;17730;17337
+2022;315;21;Frivillighetsformål;Forskning, utredning og spesielle driftsutgifter, kan overføres;7661;6555;14216;9088
+2022;315;60;Frivillighetsformål;Tilskudd til frivilligsentraler;0;214940;214940;214937
+2022;315;61;Frivillighetsformål;Midlertidig tilskuddsordning for frivillige organisasjoner som følge av ekstraordinære strømpriser, kan overføres;0;565000;565000;309230
+2022;315;70;Frivillighetsformål;Merverdiavgiftskompensasjon til frivillige organisasjoner;0;2054000;2054000;2030774
+2022;315;72;Frivillighetsformål;Tilskudd til frivillig virksomhet for barn og unge;0;4080;4080;4080
+2022;315;73;Frivillighetsformål;Tilskudd til studieforbund m.m.;0;166260;166260;166260
+2022;315;75;Frivillighetsformål;Herreløs arv til frivillige organisasjoner;0;16809;16809;16809
+2022;315;78;Frivillighetsformål;Frivillighetstiltak;0;39920;39920;39920
+2022;315;82;Frivillighetsformål;Merverdiavgiftskompensasjon ved bygging av idrettsanlegg;0;345470;345470;343507
+2022;315;86;Frivillighetsformål;Idrettstiltak;0;58875;58875;58875
+2022;320;1;Norsk kulturråd;Driftsutgifter;8044;198050;206094;205644
+2022;320;51;Norsk kulturråd;Fond for lyd og bilde;0;47670;47670;47670
+2022;320;55;Norsk kulturråd;Norsk kulturfond;0;909771;909771;909771
+2022;320;71;Norsk kulturråd;Statsstipend;0;7350;7350;7161
+2022;320;72;Norsk kulturråd;Kunstnerstipend m.m., kan overføres;26139;258850;284989;269372
+2022;320;73;Norsk kulturråd;Garantiinntekter og langvarige stipend, overslagsbevilgning;0;162457;162457;157557
+2022;320;74;Norsk kulturråd;Tilskudd til organisasjoner og kompetansesentre m.m.;0;334250;334250;334250
+2022;320;75;Norsk kulturråd;Tilskudd til litteraturhus, kunstscener og kompanier m.m.;0;274060;274060;274060
+2022;322;1;Bygg og offentlige rom;Driftsutgifter;1091;24407;25498;24256
+2022;322;21;Bygg og offentlige rom;Spesielle driftsutgifter, kan overføres;4402;43082;47484;28682
+2022;322;50;Bygg og offentlige rom;Kunst i offentlige rom;0;8750;8750;8750
+2022;322;70;Bygg og offentlige rom;Nasjonale kulturbygg, kan overføres;44923;543600;588523;277800
+2022;323;1;Musikk og scenekunst;Driftsutgifter;4574;96827;101401;98798
+2022;323;21;Musikk og scenekunst;Spesielle driftsutgifter, kan overføres;11802;64458;76260;63665
+2022;323;22;Musikk og scenekunst;Forsvarets musikk;0;51215;51215;51215
+2022;323;60;Musikk og scenekunst;Landsdelsmusikerordningen i Nord-Norge;0;23145;23145;23145
+2022;323;70;Musikk og scenekunst;Musikk- og scenekunstinstitusjoner;0;2597570;2597570;2597570
+2022;325;1;Allmenne kulturformål;Driftsutgifter;3805;73662;77467;73379
+2022;325;21;Allmenne kulturformål;Forskning, utredning og spesielle driftsutgifter, kan overføres;25062;23762;48824;28743
+2022;325;52;Allmenne kulturformål;Norges forskningsråd;0;14770;14770;14770
+2022;325;71;Allmenne kulturformål;Kultur som næring;0;60938;60938;60938
+2022;325;72;Allmenne kulturformål;Kultursamarbeid i nordområdene;0;12960;12960;12960
+2022;325;73;Allmenne kulturformål;Bodø - Europeisk kulturhovedstad 2024;0;34000;34000;34000
+2022;325;75;Allmenne kulturformål;EUs program for kultur og audiovisuell sektor m.m., kan overføres;7480;89668;97148;93282
+2022;325;77;Allmenne kulturformål;Stimuleringsmidler til kultur, frivillighet og idrett ifb. covid-19, kan overføres;1175398;370000;1545398;1348759
+2022;325;78;Allmenne kulturformål;Barne- og ungdomstiltak;0;69250;69250;68836
+2022;325;82;Allmenne kulturformål;Nobels Fredssenter;0;34320;34320;34320
+2022;325;86;Allmenne kulturformål;Talentutvikling;0;55235;55235;55235
+2022;326;1;Språk- og bibliotekformål;Driftsutgifter;30468;768429;798897;775238
+2022;326;21;Språk- og bibliotekformål;Spesielle driftsutgifter, kan overføres;3695;16746;20441;19734
+2022;326;45;Språk- og bibliotekformål;Større utstyrsanskaffelser og vedlikehold, kan overføres;42232;54827;97059;79703
+2022;326;73;Språk- og bibliotekformål;Språkorganisasjoner;0;36780;36780;36780
+2022;326;74;Språk- og bibliotekformål;Det Norske Samlaget;0;21435;21435;21435
+2022;326;75;Språk- og bibliotekformål;Tilskudd til ordboksarbeid;0;14370;14370;14370
+2022;326;80;Språk- og bibliotekformål;Tilskudd til tiltak under Nasjonalbiblioteket;0;90562;90562;90562
+2022;327;1;Nidaros domkirkes restaureringsarbeider mv.;Driftsutgifter;0;77744;77744;76289
+2022;327;21;Nidaros domkirkes restaureringsarbeider mv.;Spesielle driftsutgifter;0;9097;9097;9835
+2022;327;70;Nidaros domkirkes restaureringsarbeider mv.;Utenlandske krigsgraver i Norge;0;3875;3875;3875
+2022;327;71;Nidaros domkirkes restaureringsarbeider mv.;Tilskudd til regionale pilegrimssentre;0;8385;8385;8385
+2022;328;70;Museer m.m.;Det nasjonale museumsnettverket;0;2029555;2029555;2029555
+2022;328;78;Museer m.m.;Andre museums- og kulturverntiltak;0;81180;81180;80748
+2022;329;1;Arkivformål;Driftsutgifter;10068;415811;425879;420423
+2022;329;21;Arkivformål;Spesielle driftsutgifter, kan overføres;3301;4843;8144;2766
+2022;329;45;Arkivformål;Større utstyrsanskaffelser og vedlikehold, kan overføres;43023;60460;103483;33123
+2022;329;78;Arkivformål;Arkivtiltak;0;9335;9335;9335
+2022;334;1;Film- og dataspillformål;Driftsutgifter;5560;121076;126636;120506
+2022;334;21;Film- og dataspillformål;Spesielle driftsutgifter, kan overføres;0;6818;6818;5798
+2022;334;50;Film- og dataspillformål;Filmfondet;0;588200;588200;588200
+2022;334;72;Film- og dataspillformål;Insentivordningen for film- og serieproduksjoner, kan overføres;44583;38360;82943;25656
+2022;334;73;Film- og dataspillformål;Regionale filmvirksomheter, kan overføres;3501;111340;114841;114840
+2022;334;75;Film- og dataspillformål;Internasjonale film- og medieavtaler, kan overføres;3449;19485;22934;16887
+2022;334;78;Film- og dataspillformål;Film- og dataspilltiltak;0;37860;37860;37860
+2022;335;1;Medieformål;Driftsutgifter;1024;59494;60518;59026
+2022;335;21;Medieformål;Spesielle driftsutgifter;105;2658;2763;1369
+2022;335;70;Medieformål;Kompensasjon til kommersiell allmennkringkasting;0;135000;135000;135000
+2022;335;71;Medieformål;Mediestøtte;0;451075;451075;450980
+2022;335;73;Medieformål;Medietiltak;0;26600;26600;26570
+2022;335;74;Medieformål;Tilskudd til lokale lyd- og bildemedier, kan overføres;11856;21600;33456;20249
+2022;335;79;Medieformål;Norsk rikskringkasting AS - NRK;0;6721680;6721680;6721680
+2022;337;70;Kompensasjons- og vederlagsordninger;Kompensasjon for kopiering til privat bruk;0;53000;53000;53000
+2022;337;71;Kompensasjons- og vederlagsordninger;Vederlagsordninger, kan overføres;5246;237905;243151;241060
+2022;339;1;Pengespill, lotterier og stiftelser;Driftsutgifter;4504;93523;98027;94089
+2022;339;21;Pengespill, lotterier og stiftelser;Spesielle driftsutgifter, kan overføres;610;6120;6730;12143
+2022;350;1;Sekretariatet for Diskrimineringsnemnda;Driftsutgifter;926;25400;26326;25471
+2022;351;21;Likestilling og ikke-diskriminering;Spesielle driftsutgifter, kan overføres, kan nyttes under post 70;1082;25154;26236;18654
+2022;351;70;Likestilling og ikke-diskriminering;Likestilling mellom kjønn;0;51530;51530;53314
+2022;351;72;Likestilling og ikke-diskriminering;Lesbiske, homofile, bifile, transpersoner og interkjønn;0;20095;20095;20095
+2022;351;73;Likestilling og ikke-diskriminering;Likestillingssentre;0;21430;21430;21430
+2022;352;21;Nedsatt funksjonsevne;Spesielle driftsutgifter, kan overføres, kan nyttes under post 71;5122;18897;24019;14902
+2022;352;70;Nedsatt funksjonsevne;Funksjonshemmedes organisasjoner;0;246550;246550;246550
+2022;352;71;Nedsatt funksjonsevne;Universell utforming og økt tilgjengelighet, kan nyttes under post 21;0;31175;31175;32568
+2022;352;72;Nedsatt funksjonsevne;Funksjonshemmedes levekår og livskvalitet;0;25290;25290;25290
+2022;353;50;Likestillings- og diskrimineringsombudet;Basisbevilgning;0;48980;48980;48980
+2022;61;1;Høyesterett;Driftsutgifter, kan nyttes under kap. 410, post 1;6150;127700;133850;127774
+2022;400;1;Justis- og beredskapsdepartementet;Driftsutgifter;14169;525565;539734;520052
+2022;400;23;Justis- og beredskapsdepartementet;Spesielle driftsutgifter, forskning, evaluering og kunnskapsinnhenting, kan overføres;21861;44582;66443;55268
+2022;400;50;Justis- og beredskapsdepartementet;Norges forskningsråd;0;48732;48732;48732
+2022;400;70;Justis- og beredskapsdepartementet;Overføringer til private;0;21463;21463;19988
+2022;400;71;Justis- og beredskapsdepartementet;Tilskudd til internasjonale organisasjoner;0;17364;17364;16684
+2022;410;1;Domstolene;Driftsutgifter, kan nyttes under kap. 61, post 1;70349;2958377;3028726;2981186
+2022;410;21;Domstolene;Spesielle driftsutgifter;0;98075;98075;94402
+2022;410;22;Domstolene;Vernesaker/sideutgifter, jordskiftedomstoler, kan overføres;1130;3000;4130;2914
+2022;414;1;Forliksråd og andre domsutgifter;Driftsutgifter;0;329222;329222;306623
+2022;414;21;Forliksråd og andre domsutgifter;Spesielle driftsutgifter;0;40888;40888;42844
+2022;430;1;Kriminalomsorgen;Driftsutgifter;0;5225659;5225659;5232860
+2022;430;21;Kriminalomsorgen;Spesielle driftsutgifter, kan overføres, kan nyttes under kap. 430, post 1;5655;103884;109539;122253
+2022;430;45;Kriminalomsorgen;Større utstyrsanskaffelser og vedlikehold, kan overføres;47241;38715;85956;73327
+2022;430;60;Kriminalomsorgen;Refusjoner til kommunene, forvaringsdømte mv., kan overføres;0;114041;114041;127595
+2022;430;70;Kriminalomsorgen;Tilskudd;0;36234;36234;36234
+2022;432;1;Kriminalomsorgens høgskole og utdanningssenter;Driftsutgifter;0;205860;205860;217181
+2022;433;1;Konfliktråd;Driftsutgifter;7307;140024;147331;145861
+2022;433;60;Konfliktråd;Tilskudd til kommuner, kan overføres;0;10531;10531;10531
+2022;433;70;Konfliktråd;Tilskudd;0;25622;25622;25622
+2022;440;1;Politiet;Driftsutgifter;1014614;21284865;22299479;22105190
+2022;440;22;Politiet;Søk etter antatt omkomne, kan overføres;7669;0;7669;3504
+2022;440;23;Politiet;Sideutgifter i forbindelse med sivile gjøremål;1661;30339;32000;24039
+2022;440;25;Politiet;Variable utgifter ved ankomst, mottak og retur i politiets utlendingsforvaltning;3008;171201;174209;174764
+2022;440;45;Politiet;Større utstyrsanskaffelser og vedlikehold, kan overføres;377555;0;377555;218605
+2022;440;48;Politiet;Tildeling fra EUs grense- og visumfinansieringsordninger, kan overføres;54142;11000;65142;63488
+2022;440;70;Politiet;Tilskudd;0;50956;50956;50735
+2022;440;71;Politiet;Tilskudd Norsk rettsmuseum;0;8010;8010;8010
+2022;440;73;Politiet;Internasjonale forpliktelser, mv., kan overføres;242870;51792;294662;285534
+2022;440;74;Politiet;Midlertidig destruksjonspant for enkelte typer halvautomatiske rifler;0;0;0;16
+2022;442;1;Politihøgskolen;Driftsutgifter;16397;653230;669627;673290
+2022;444;1;Politiets sikkerhetstjeneste (PST);Driftsutgifter;72470;1259697;1332167;1327711
+2022;444;45;Politiets sikkerhetstjeneste (PST);Større utstyrsanskaffelser og vedlikehold, kan overføres;80067;153000;233067;189267
+2022;445;1;Den høyere påtalemyndighet;Driftsutgifter;13450;322412;335862;318342
+2022;446;1;Den militære påtalemyndighet;Driftsutgifter;3;9277;9280;9259
+2022;448;1;Grensekommissæren;Driftsutgifter;309;6063;6372;6328
+2022;451;1;Direktoratet for samfunnssikkerhet og beredskap;Driftsutgifter;17458;1088229;1105687;1162382
+2022;451;21;Direktoratet for samfunnssikkerhet og beredskap;Spesielle driftsutgifter;1190;24299;25489;18756
+2022;451;22;Direktoratet for samfunnssikkerhet og beredskap;Spesielle driftsutgifter - Nødnett, kan overføres;42749;515487;558236;520039
+2022;451;45;Direktoratet for samfunnssikkerhet og beredskap;Større utstyrsanskaffelser og vedlikehold, kan overføres;128018;211844;339862;187337
+2022;451;60;Direktoratet for samfunnssikkerhet og beredskap;Refusjoner til kommunene og statsforvalterne mv.;614950;0;614950;428361
+2022;451;70;Direktoratet for samfunnssikkerhet og beredskap;Overføringer til private;0;7077;7077;7077
+2022;452;1;Sentral krisehåndtering;Driftsutgifter;1370;27866;29236;26822
+2022;453;1;Sivil klareringsmyndighet;Driftsutgifter;469;53074;53543;50892
+2022;454;1;Redningshelikoptertjenesten;Driftsutgifter;30179;761909;792088;739893
+2022;454;45;Redningshelikoptertjenesten;Større utstyrsanskaffelser og vedlikehold, kan overføres;0;1481496;1481496;1184437
+2022;455;1;Redningstjenesten;Driftsutgifter;3558;122900;126458;126647
+2022;455;21;Redningstjenesten;Spesielle driftsutgifter;0;36327;36327;43074
+2022;455;45;Redningstjenesten;Større utstyrsanskaffelser og vedlikehold, kan overføres;4753;6394;11147;10254
+2022;455;71;Redningstjenesten;Tilskudd til frivillige organisasjoner i redningstjenesten;0;71104;71104;60900
+2022;455;72;Redningstjenesten;Tilskudd til nød- og sikkerhetstjenester;0;121355;121355;120950
+2022;455;73;Redningstjenesten;Tilskudd til Redningsselskapet;0;133043;133043;133043
+2022;457;1;Nasjonal sikkerhetsmyndighet;Driftsutgifter;10901;409465;420366;418262
+2022;457;45;Nasjonal sikkerhetsmyndighet;Større utstyrsanskaffelser og vedlikehold, kan overføres;18220;44480;62700;40089
+2022;460;1;Spesialenheten for politisaker;Driftsutgifter;2767;60347;63114;62668
+2022;466;1;Særskilte straffesaksutgifter m.m.;Driftsutgifter;13461;1279660;1293121;1263252
+2022;467;1;Norsk Lovtidend;Driftsutgifter;0;8557;8557;8557
+2022;468;1;Kommisjonen for gjenopptakelse av straffesaker;Driftsutgifter;121;19748;19869;22255
+2022;469;1;Vergemålsordningen;Driftsutgifter;0;268231;268231;263322
+2022;469;21;Vergemålsordningen;Spesielle driftsutgifter;0;80500;80500;73498
+2022;470;1;Fri rettshjelp;Driftsutgifter;26583;604406;630989;510698
+2022;470;72;Fri rettshjelp;Tilskudd til spesielle rettshjelptiltak;0;68065;68065;67528
+2022;471;71;Statens erstatningsansvar og Stortingets rettferdsvederlagsordning;Erstatningsansvar m.m., overslagsbevilgning;0;143548;143548;115756
+2022;471;72;Statens erstatningsansvar og Stortingets rettferdsvederlagsordning;Erstatning i anledning av straffeforfølging, overslagsbevilgning;0;67129;67129;36464
+2022;471;73;Statens erstatningsansvar og Stortingets rettferdsvederlagsordning;Stortingets rettferdsvederlagsordning;0;29245;29245;29186
+2022;473;1;Statens sivilrettsforvaltning;Driftsutgifter;2309;79064;81373;78857
+2022;473;70;Statens sivilrettsforvaltning;Erstatning til voldsofre, overslagsbevilgning;0;350000;350000;374196
+2022;475;1;Bobehandling;Driftsutgifter, overslagsbevilgning;6065;130969;137034;122989
+2022;475;21;Bobehandling;Spesielle driftsutgifter, kan overføres;15852;8195;24047;9339
+2022;480;50;Svalbardbudsjettet;Tilskudd;0;421061;421061;391268
+2022;481;1;Samfunnet Jan Mayen;Driftsutgifter;2821;55399;58220;53946
+2022;490;1;Utlendingsdirektoratet;Driftsutgifter;0;1306905;1306905;1215774
+2022;490;21;Utlendingsdirektoratet;Spesielle driftsutgifter, asylmottak;28949;3688052;3717001;3704471
+2022;490;22;Utlendingsdirektoratet;Spesielle driftsutgifter, tolk og oversettelse;466;8675;9141;8022
+2022;490;23;Utlendingsdirektoratet;Spesielle driftsutgifter, kunnskapsutvikling, kan overføres;1703;6500;8203;7051
+2022;490;45;Utlendingsdirektoratet;Større utstyrsanskaffelser og vedlikehold, kan overføres;72579;119821;192400;71124
+2022;490;60;Utlendingsdirektoratet;Tilskudd til vertskommuner for asylmottak;0;622082;622082;606041
+2022;490;70;Utlendingsdirektoratet;Stønader til beboere i asylmottak;0;185185;185185;179882
+2022;490;71;Utlendingsdirektoratet;Tilskudd til aktivitetstilbud for barn i asylmottak, og veiledning for au pairer;0;8700;8700;8590
+2022;490;72;Utlendingsdirektoratet;Assistert retur og reintegrering i hjemlandet;0;28765;28765;16233
+2022;490;73;Utlendingsdirektoratet;Beskyttelse til flyktninger utenfor Norge mv., støttetiltak, kan nyttes under kap. 671, post 60;0;16376;16376;14575
+2022;490;74;Utlendingsdirektoratet;Internasjonale forpliktelser, kontingenter mv., kan overføres;215;46295;46510;9710
+2022;490;75;Utlendingsdirektoratet;Reiseutgifter for flyktninger til og fra utlandet, kan overføres;591;46315;46906;16883
+2022;490;76;Utlendingsdirektoratet;Internasjonalt migrasjonsarbeid, kan overføres;3294;22000;25294;24922
+2022;491;1;Utlendingsnemnda;Driftsutgifter, kan nyttes under post 21;12113;267078;279191;265343
+2022;491;21;Utlendingsnemnda;Spesielle driftsutgifter, nemndbehandling, kan nyttes under post 1;394;6154;6548;6484
+2022;1;1;H.M. Kongen og H.M. Dronningen;Apanasje;0;13434;13434;13434
+2022;1;50;H.M. Kongen og H.M. Dronningen;Det kongelige hoff;0;197443;197443;197225
+2022;1;51;H.M. Kongen og H.M. Dronningen;Særskilte prosjekter ved Det kongelige hoff;0;233200;233200;233200
+2022;2;1;H.K.H. Kronprinsen og H.K.H. Kronprinsessen;Apanasje;0;11181;11181;11181
+2022;500;1;Kommunal- og distriktsdepartementet;Driftsutgifter;21344;437636;458980;438998
+2022;500;21;Kommunal- og distriktsdepartementet;Spesielle driftsutgifter, kan overføres, kan nyttes under post 70;34180;100856;135036;105975
+2022;500;23;Kommunal- og distriktsdepartementet;Husleie for fellesarealer m.m.;5917;120801;126718;102801
+2022;500;25;Kommunal- og distriktsdepartementet;Nytt regjeringskvartal, kan overføres;1777;4184;5961;1970
+2022;500;27;Kommunal- og distriktsdepartementet;Sak- og arkivløsning, kan overføres;24450;39933;64383;49851
+2022;500;50;Kommunal- og distriktsdepartementet;Forskningsprogrammer;0;60103;60103;60000
+2022;500;70;Kommunal- og distriktsdepartementet;Diverse formål, kan overføres, kan nyttes under post 21;0;3120;3120;2017
+2022;502;21;Tariffavtalte avsetninger mv.;Spesielle driftsutgifter, kan overføres, kan nyttes under post 70;2000;2000;4000;3031
+2022;502;70;Tariffavtalte avsetninger mv.;Kompetanseutvikling mv., kan overføres, kan nyttes under post 21;7953;16500;24453;-1279
+2022;502;71;Tariffavtalte avsetninger mv.;Opplæring og utvikling av tillitsvalgte;0;221900;221900;221900
+2022;502;72;Tariffavtalte avsetninger mv.;Pensjonskostnader tjenestemannsorganisasjonene;0;17000;17000;16487
+2022;505;1;Boliglånsordningen i Statens pensjonskasse;Driftsutgifter;0;41000;41000;40659
+2022;505;70;Boliglånsordningen i Statens pensjonskasse;Tap/avskrivninger;0;2000;2000;1
+2022;505;90;Boliglånsordningen i Statens pensjonskasse;Utlån, overslagsbevilgning;0;14700000;14700000;15249760
+2022;506;1;Yrkesskadeforsikring;Driftsutgifter, overslagsbevilgning;0;107000;107000;92495
+2022;507;1;Gruppelivsforsikring;Driftsutgifter, overslagsbevilgning;0;240000;240000;199535
+2022;510;1;Departementenes sikkerhets- og serviceorganisasjon;Driftsutgifter;24317;693514;717831;786368
+2022;510;21;Departementenes sikkerhets- og serviceorganisasjon;Spesielle driftsutgifter, kan overføres;504;69843;70347;70224
+2022;510;22;Departementenes sikkerhets- og serviceorganisasjon;Fellesutgifter;2483;139100;141583;141097
+2022;510;45;Departementenes sikkerhets- og serviceorganisasjon;Større utstyrsanskaffelser og vedlikehold, kan overføres;10165;35393;45558;35161
+2022;510;46;Departementenes sikkerhets- og serviceorganisasjon;Sikringsanlegg og sperresystemer, kan overføres;3048;11742;14790;9934
+2022;525;1;Statsforvalterne;Driftsutgifter;88393;1921747;2010140;1983488
+2022;525;21;Statsforvalterne;Spesielle driftsutgifter, kan overføres;18604;179946;198550;59546
+2022;530;30;Byggeprosjekter utenfor husleieordningen;Prosjektering av bygg, kan overføres;20931;175000;195931;176192
+2022;530;31;Byggeprosjekter utenfor husleieordningen;Igangsetting av byggeprosjekter, kan overføres;0;180000;180000;142909
+2022;530;33;Byggeprosjekter utenfor husleieordningen;Videreføring av byggeprosjekter, kan overføres;49563;1956600;2006163;2020805
+2022;530;34;Byggeprosjekter utenfor husleieordningen;Statens eiendom på Adamstuen, kan overføres;7528;0;7528;7528
+2022;530;36;Byggeprosjekter utenfor husleieordningen;Kunstnerisk utsmykking, kan overføres;19814;33400;53214;16101
+2022;530;45;Byggeprosjekter utenfor husleieordningen;Større utstyrsanskaffelser og vedlikehold, kan overføres;54904;193600;248504;130038
+2022;531;1;Eiendommer til kongelige formål;Driftsutgifter;1133;29802;30935;30815
+2022;531;45;Eiendommer til kongelige formål;Større utstyrsanskaffelser og vedlikehold, kan overføres;54111;38533;92644;63719
+2022;533;1;Eiendommer utenfor husleieordningen;Driftsutgifter;323;22735;23058;24884
+2022;533;45;Eiendommer utenfor husleieordningen;Større utstyrsanskaffelser og vedlikehold, kan overføres;82235;163500;245735;169316
+2022;540;1;Digitaliseringsdirektoratet;Driftsutgifter;1362;134468;135830;137079
+2022;540;21;Digitaliseringsdirektoratet;Spesielle driftsutgifter, kan overføres;10066;68170;78236;60613
+2022;540;22;Digitaliseringsdirektoratet;Bruk av nasjonale fellesløsninger;0;163300;163300;158038
+2022;540;23;Digitaliseringsdirektoratet;Utvikling og forvaltning av nasjonale fellesløsninger, kan overføres;4623;334749;339372;340315
+2022;540;25;Digitaliseringsdirektoratet;Medfinansieringsordning for digitaliseringsprosjekter, kan overføres;91964;123671;215635;164622
+2022;540;26;Digitaliseringsdirektoratet;StimuLab, kan overføres;997;21032;22029;13967
+2022;540;27;Digitaliseringsdirektoratet;Tilsyn for universell utforming av ikt, kan overføres;712;26000;26712;26712
+2022;540;29;Digitaliseringsdirektoratet;Tjenesteeierfinansiert drift av Altinn, kan overføres;0;134600;134600;135365
+2022;540;71;Digitaliseringsdirektoratet;IT-standardisering;0;859;859;859
+2022;541;22;IT- og ekompolitikk;Utvikling, gjennomføring og samordning av IT- og ekompolitikken, kan overføres, kan nyttes under postene 61 og 70;7631;61218;68849;21542
+2022;541;50;IT- og ekompolitikk;Forskningsprogrammer;0;152302;152302;152302
+2022;541;60;IT- og ekompolitikk;Bredbåndsutbygging;0;304648;304648;304648
+2022;541;61;IT- og ekompolitikk;Forebygging og håndtering av digitale hendelser, kan overføres, kan nyttes under post 22;0;10000;10000;0
+2022;541;70;IT- og ekompolitikk;Forvaltningsutvikling, IT- og ekompolitikk, kan nyttes under post 22;0;40247;40247;38330
+2022;542;1;Internasjonalt samarbeid;Driftsutgifter;144;1731;1875;1712
+2022;542;70;Internasjonalt samarbeid;Internasjonale program, kan overføres;0;217618;217618;217618
+2022;543;1;Nasjonal kommunikasjonsmyndighet;Driftsutgifter, kan overføres;9756;240265;250021;227288
+2022;543;45;Nasjonal kommunikasjonsmyndighet;Større utstyrsanskaffelser og vedlikehold, kan overføres;5316;23301;28617;8428
+2022;543;70;Nasjonal kommunikasjonsmyndighet;Telesikkerhet og -beredskap, kan overføres;149141;260510;409651;204470
+2022;543;71;Nasjonal kommunikasjonsmyndighet;Funksjonell internettilgang og telefontjeneste til alle, kan overføres;0;10000;10000;0
+2022;545;1;Datatilsynet;Driftsutgifter;965;70986;71951;68410
+2022;546;1;Personvernnemnda;Driftsutgifter;106;2034;2140;1886
+2022;553;61;Regional- og distriktsutvikling;Mobiliserende og kvalifiserende næringsutvikling;0;867170;867170;867170
+2022;553;62;Regional- og distriktsutvikling;Kompetansepiloter, kan overføres;921;17360;18281;17409
+2022;553;63;Regional- og distriktsutvikling;Interreg og Arktis 2030;0;91266;91266;91266
+2022;553;65;Regional- og distriktsutvikling;Omstilling;0;88214;88214;88214
+2022;553;66;Regional- og distriktsutvikling;Utprøving av bygdevekstavtaler, kan overføres;0;10000;10000;0
+2022;553;68;Regional- og distriktsutvikling;Kommunal kompensasjonsordning til lokale virksomheter;0;250000;250000;250000
+2022;553;69;Regional- og distriktsutvikling;Mobilisering til forskningsbasert innovasjon;0;57000;57000;57000
+2022;553;74;Regional- og distriktsutvikling;Klynger og innovasjon;0;71665;71665;71665
+2022;553;76;Regional- og distriktsutvikling;Nordisk og europeisk samarbeid, kan overføres;21062;10858;31920;23723
+2022;554;1;Kompetansesenter for distriktsutvikling;Driftsutgifter;306;33866;34172;34145
+2022;554;73;Kompetansesenter for distriktsutvikling;Merkur, kan overføres;50240;84310;134550;65540
+2022;560;50;Samiske formål;Samisk språk, kultur og samfunnsliv;0;560645;560645;560644
+2022;560;51;Samiske formål;Divvun;0;7780;7780;7780
+2022;560;55;Samiske formål;Samisk høgskole;0;5616;5616;5616
+2022;563;1;Internasjonalt reindriftssenter;Driftsutgifter;249;6456;6705;6555
+2022;563;21;Internasjonalt reindriftssenter;Spesielle driftsutgifter, kan overføres;6;2921;2927;6023
+2022;567;60;Nasjonale minoriteter;Romer, kan overføres;3;6526;6529;5789
+2022;567;70;Nasjonale minoriteter;Nasjonale minoriteter;0;8197;8197;8197
+2022;567;72;Nasjonale minoriteter;Det Mosaiske Trossamfund;0;10726;10726;10726
+2022;567;73;Nasjonale minoriteter;Kvensk språk og kultur;0;11118;11118;11118
+2022;567;74;Nasjonale minoriteter;Kultur- og ressurssenter for norske romer;0;17086;17086;17086
+2022;567;75;Nasjonale minoriteter;Romanifolket/taterne, kan overføres;17071;5323;22394;3036
+2022;571;21;Rammetilskudd til kommuner;Spesielle driftsutgifter, kan overføres;7276;25450;32726;26396
+2022;571;60;Rammetilskudd til kommuner;Innbyggertilskudd;0;140567649;140567649;140567649
+2022;571;61;Rammetilskudd til kommuner;Distriktstilskudd Sør-Norge;0;808128;808128;808128
+2022;571;62;Rammetilskudd til kommuner;Distriktstilskudd Nord-Norge;0;2253346;2253346;2253346
+2022;571;64;Rammetilskudd til kommuner;Skjønnstilskudd, kan nyttes under kap. 572, post 64;0;3170000;3170000;3035716
+2022;571;65;Rammetilskudd til kommuner;Regionsentertilskudd;0;203375;203375;203375
+2022;571;66;Rammetilskudd til kommuner;Veksttilskudd;0;145756;145756;145756
+2022;571;67;Rammetilskudd til kommuner;Storbytilskudd;0;608665;608665;608665
+2022;571;90;Rammetilskudd til kommuner;Forskudd på rammestilskudd;0;0;0;523097
+2022;572;60;Rammetilskudd til fylkeskommuner;Innbyggertilskudd;0;38129892;38129892;38129892
+2022;572;62;Rammetilskudd til fylkeskommuner;Nord-Norge-tilskudd;0;710577;710577;710577
+2022;572;64;Rammetilskudd til fylkeskommuner;Skjønnstilskudd, kan nyttes under kap. 571, post 64;0;1661000;1661000;1661000
+2022;572;90;Rammetilskudd til fylkeskommuner;Forskudd på rammetilskudd;0;0;0;74097
+2022;575;60;Ressurskrevende tjenester;Toppfinansieringsordning, overslagsbevilgning;0;10695729;10695729;10695729
+2022;575;61;Ressurskrevende tjenester;Tilleggskompensasjon;0;55000;55000;55000
+2022;577;1;Tilskudd til de politiske partier;Driftsutgifter;437;8856;9293;8213
+2022;577;70;Tilskudd til de politiske partier;Sentrale organisasjoner;0;311821;311821;311730
+2022;577;71;Tilskudd til de politiske partier;Kommunale organisasjoner;0;34667;34667;34351
+2022;577;73;Tilskudd til de politiske partier;Fylkesorganisasjoner;0;75751;75751;75632
+2022;577;75;Tilskudd til de politiske partier;Fylkesungdomsorganisasjoner;0;22501;22501;21134
+2022;577;76;Tilskudd til de politiske partier;Sentrale ungdomsorganisasjoner;0;8698;8698;8207
+2022;578;1;Valgdirektoratet;Driftsutgifter;4813;52894;57707;50992
+2022;581;70;Bolig- og bomiljøtiltak;Bostøtte, overslagsbevilgning;0;4657588;4657588;4671690
+2022;581;76;Bolig- og bomiljøtiltak;Utleieboliger og forsøk med nye boligmodeller, kan overføres;83100;171101;254201;219937
+2022;581;78;Bolig- og bomiljøtiltak;Boligsosiale tiltak, kan overføres;6400;3778;10178;7089
+2022;581;79;Bolig- og bomiljøtiltak;Heis og tilstandsvurdering, kan overføres;79300;40582;119882;42035
+2022;585;1;Husleietvistutvalget;Driftsutgifter;1430;37548;38978;37083
+2022;587;1;Direktoratet for byggkvalitet;Driftsutgifter;2802;105100;107902;104922
+2022;587;22;Direktoratet for byggkvalitet;Kunnskapsutvikling og informasjonsformidling, kan overføres;2374;44943;47317;46056
+2022;590;65;Planlegging og byutvikling;Områdesatsing i byer, kan overføres;0;86890;86890;86890
+2022;590;71;Planlegging og byutvikling;DOGA;0;49001;49001;49001
+2022;590;72;Planlegging og byutvikling;Bolig- og områdeutvikling i byer, kan overføres;895;20502;21397;20807
+2022;590;81;Planlegging og byutvikling;Kompetansetiltak, kan overføres;0;7090;7090;7086
+2022;595;1;Statens kartverk;Driftsutgifter, kan nyttes under post 21 og 45;28521;919007;947528;940518
+2022;595;21;Statens kartverk;Spesielle driftsutgifter, kan overføres, kan nyttes under post 1 og 45;0;300267;300267;259130
+2022;595;30;Statens kartverk;Geodesiobservatoriet, kan overføres;84;38201;38285;21229
+2022;2412;1;Husbanken;Driftsutgifter;13563;358531;372094;359833
+2022;2412;21;Husbanken;Spesielle driftsutgifter, kan overføres;8153;11506;19659;14750
+2022;2412;45;Husbanken;Større utstyrsanskaffelser og vedlikehold, kan overføres;54002;62282;116284;69972
+2022;2412;71;Husbanken;Tap på lån;0;24000;24000;8037
+2022;2412;72;Husbanken;Rentestøtte;0;1200;1200;1149
+2022;2412;90;Husbanken;Nye lån, overslagsbevilgning;0;21131000;21131000;20356304
+2022;2445;24;Statsbygg;01 Driftsinntekter;0;-5638335;-5638335;-6248930
+2022;2445;24;Statsbygg;02 Driftsutgifter;0;2134226;2134226;2331912
+2022;2445;24;Statsbygg;03 Avskrivninger;0;1533000;1533000;1616900
+2022;2445;24;Statsbygg;04 Renter av statens kapital;0;1669450;1669450;1656644
+2022;2445;24;Statsbygg;06 Til reguleringsfondet;0;-894500;-894500;-552685
+2022;2445;24;Statsbygg;Driftsresultat:;0;0;0;0
+2022;2445;30;Statsbygg;Prosjektering av bygg, kan overføres;13133;170000;183133;72205
+2022;2445;31;Statsbygg;Igangsetting av ordinære byggeprosjekter, kan overføres;0;262300;262300;302003
+2022;2445;32;Statsbygg;Prosjektering og igangsetting av brukerfinansierte byggeprosjekter, kan overføres;56235;252000;308235;149295
+2022;2445;33;Statsbygg;Videreføring av ordinære byggeprosjekter, kan overføres;0;4140350;4140350;4016409
+2022;2445;34;Statsbygg;Videreføring av brukerfinansierte byggeprosjekter, kan overføres;55132;625000;680132;463057
+2022;2445;39;Statsbygg;Byggelånsrenter, kan overføres;0;280000;280000;275181
+2022;2445;45;Statsbygg;Større utstyrsanskaffelser og vedlikehold, kan overføres;0;319869;319869;214832
+2022;2445;49;Statsbygg;Kjøp av eiendommer, kan overføres;66786;30173;96959;119687
+2022;600;1;Arbeids- og inkluderingsdepartementet;Driftsutgifter;8994;269582;278576;266482
+2022;601;21;Utredningsvirksomhet, forskning mv.;Spesielle driftsutgifter;3556;68070;71626;67478
+2022;601;22;Utredningsvirksomhet, forskning mv.;Kunnskapsutvikling i IA-avtalen mv., kan overføres;39315;19160;58475;34897
+2022;601;50;Utredningsvirksomhet, forskning mv.;Norges forskningsråd;0;176175;176175;176175
+2022;601;70;Utredningsvirksomhet, forskning mv.;Tilskudd;0;37375;37375;37044
+2022;601;71;Utredningsvirksomhet, forskning mv.;Tilskudd til bransjeprogrammer under IA-avtalen mv., kan overføres;500;70000;70500;64380
+2022;601;72;Utredningsvirksomhet, forskning mv.;Tilskudd til Senter for seniorpolitikk;0;17700;17700;17700
+2022;601;73;Utredningsvirksomhet, forskning mv.;Tilskudd til trygderettslig/EØS-rettslig forskning og kompetanseutvikling;0;5130;5130;5130
+2022;604;21;Utviklingstiltak i arbeids- og velferdsforvaltningen;Spesielle driftsutgifter, kan overføres, kan nyttes under post 45;49770;120130;169900;147203
+2022;604;45;Utviklingstiltak i arbeids- og velferdsforvaltningen;Større utstyrsanskaffelser og vedlikehold, kan overføres, kan nyttes under post 21;0;145870;145870;128972
+2022;605;1;Arbeids- og velferdsetaten;Driftsutgifter;557386;12599373;13156759;12934457
+2022;605;21;Arbeids- og velferdsetaten;Spesielle driftsutgifter;1755;35830;37585;38548
+2022;605;22;Arbeids- og velferdsetaten;Forsknings- og utredningsaktiviteter;3008;54392;57400;46915
+2022;605;45;Arbeids- og velferdsetaten;Større utstyrsanskaffelser og vedlikehold, kan overføres;3780;354470;358250;357784
+2022;606;1;Trygderetten;Driftsutgifter;1841;104392;106233;104908
+2022;611;1;Pensjoner av statskassen;Driftsutgifter, overslagsbevilgning;0;15200;15200;15920
+2022;612;1;Tilskudd til Statens pensjonskasse;Driftsutgifter, overslagsbevilgning;0;10297000;10297000;10346262
+2022;612;22;Tilskudd til Statens pensjonskasse;Sluttoppgjør, overslagsbevilgning;0;-69000;-69000;-69193
+2022;612;70;Tilskudd til Statens pensjonskasse;For andre medlemmer av Statens pensjonskasse, overslagsbevilgning;0;141000;141000;151393
+2022;613;1;Arbeidsgiveravgift til folketrygden;Driftsutgifter, overslagsbevilgning;0;1000;1000;1000
+2022;613;70;Arbeidsgiveravgift til folketrygden;For andre medlemmer av Statens pensjonskasse, overslagsbevilgning;0;4000;4000;4000
+2022;621;21;Tilskudd til sosiale tjenester og sosial inkludering;Spesielle driftsutgifter;4350;88210;92560;85893
+2022;621;63;Tilskudd til sosiale tjenester og sosial inkludering;Sosiale tjenester og tiltak for vanskeligstilte, kan overføres;22246;156040;178286;147427
+2022;621;70;Tilskudd til sosiale tjenester og sosial inkludering;Frivillig arbeid, kan overføres;1550;103201;104751;104701
+2022;621;74;Tilskudd til sosiale tjenester og sosial inkludering;Tilskudd til pensjonistenes organisasjoner mv.;0;14930;14930;14930
+2022;634;1;Arbeidsmarkedstiltak;Driftsutgifter;19150;445020;464170;481850
+2022;634;76;Arbeidsmarkedstiltak;Tiltak for arbeidssøkere, kan overføres;448172;7325059;7773231;7775819
+2022;634;77;Arbeidsmarkedstiltak;Varig tilrettelagt arbeid, kan overføres;43051;1793383;1836434;1791518
+2022;634;78;Arbeidsmarkedstiltak;Tilskudd til arbeids- og utdanningsreiser;0;77435;77435;73086
+2022;634;79;Arbeidsmarkedstiltak;Funksjonsassistanse i arbeidslivet;0;78000;78000;84823
+2022;635;1;Ventelønn;Driftsutgifter, overslagsbevilgning;0;2300;2300;2325
+2022;640;1;Arbeidstilsynet;Driftsutgifter;63023;782855;845878;831020
+2022;640;21;Arbeidstilsynet;Spesielle driftsutgifter, regionale verneombud;0;16800;16800;16203
+2022;642;1;Petroleumstilsynet;Driftsutgifter, kan nyttes under post 21;15325;326794;342119;321358
+2022;642;21;Petroleumstilsynet;Spesielle driftsutgifter;1359;31010;32369;28913
+2022;643;50;Statens arbeidsmiljøinstitutt;Statstilskudd;0;159946;159946;159946
+2022;646;72;Pionerdykkere i Nordsjøen;Tilskudd, kan overføres;35;3085;3120;2620
+2022;648;1;Arbeidsretten, Riksmekleren mv.;Driftsutgifter;184;22730;22914;24740
+2022;648;21;Arbeidsretten, Riksmekleren mv.;Spesielle driftsutgifter, kan overføres, kan nyttes under post 1;2229;555;2784;555
+2022;648;70;Arbeidsretten, Riksmekleren mv.;Tilskudd til faglig utvikling;0;2000;2000;2000
+2022;660;70;Krigspensjon;Tilskudd, militære, overslagsbevilgning;0;33000;33000;34640
+2022;660;71;Krigspensjon;Tilskudd, sivile, overslagsbevilgning;0;98000;98000;98328
+2022;664;70;Pensjonstrygden for sjømenn;Tilskudd;0;26700;26700;26900
+2022;665;70;Pensjonstrygden for fiskere;Tilskudd;0;24100;24100;25700
+2022;666;70;Avtalefestet pensjon (AFP);Tilskudd, overslagsbevilgning;0;3350000;3350000;3350489
+2022;667;70;Supplerende stønad til personer over 67 år;Tilskudd, overslagsbevilgning;0;375000;375000;385008
+2022;670;1;Integrerings- og mangfoldsdirektoratet;Driftsutgifter;12274;342122;354396;343479
+2022;671;21;Bosetting av flyktninger og tiltak for innvandrere;Spesielle driftsutgifter, kan overføres;46171;60865;107036;81578
+2022;671;45;Bosetting av flyktninger og tiltak for innvandrere;Større utstyrsanskaffelser og vedlikehold, kan overføres;41658;44350;86008;60457
+2022;671;50;Bosetting av flyktninger og tiltak for innvandrere;Norges forskningsråd;0;10151;10151;10151
+2022;671;60;Bosetting av flyktninger og tiltak for innvandrere;Integreringstilskudd, kan overføres;186910;10991972;11178882;9802028
+2022;671;61;Bosetting av flyktninger og tiltak for innvandrere;Særskilt tilskudd ved bosetting av enslige, mindreårige flyktninger, overslagsbevilgning;0;927812;927812;871692
+2022;671;62;Bosetting av flyktninger og tiltak for innvandrere;Kommunale innvandrertiltak;0;247156;247156;246654
+2022;671;70;Bosetting av flyktninger og tiltak for innvandrere;Bosettingsordningen og integreringstilskudd, oppfølging;0;2418;2418;2400
+2022;671;71;Bosetting av flyktninger og tiltak for innvandrere;Tilskudd til integreringsarbeid i regi av sivilsamfunn og frivillige organisasjoner;0;308695;308695;307167
+2022;671;72;Bosetting av flyktninger og tiltak for innvandrere;Statsautorisasjonsordningen for tolker mv.;0;20664;20664;19680
+2022;671;73;Bosetting av flyktninger og tiltak for innvandrere;Tilskudd;0;30258;30258;30460
+2022;672;21;Opplæring i norsk og samfunnskunnskap for voksne innvandrere;Spesielle driftsutgifter, kan overføres;25449;80531;105980;67078
+2022;672;22;Opplæring i norsk og samfunnskunnskap for voksne innvandrere;Prøver i norsk og samfunnskunnskap for voksne innvandrere;2023;36219;38242;31157
+2022;672;60;Opplæring i norsk og samfunnskunnskap for voksne innvandrere;Tilskudd til opplæring i norsk og samfunnskunnskap for voksne innvandrere;0;1475959;1475959;1276144
+2022;672;61;Opplæring i norsk og samfunnskunnskap for voksne innvandrere;Kompetansekartlegging i mottak før bosetting;0;521;521;433
+2022;2470;24;Statens pensjonskasse;01 Driftsinntekter;0;-666000;-666000;-664954
+2022;2470;24;Statens pensjonskasse;02 Driftsutgifter;0;543000;543000;560458
+2022;2470;24;Statens pensjonskasse;03 Avskrivninger;0;81000;81000;80889
+2022;2470;24;Statens pensjonskasse;04 Renter av statens kapital;0;0;0;-1377
+2022;2470;24;Statens pensjonskasse;05 Til investeringsformål;0;0;0;0
+2022;2470;24;Statens pensjonskasse;06 Til reguleringsfond;0;25000;25000;7985
+2022;2470;24;Statens pensjonskasse;Driftsresultat:;0;0;0;0
+2022;2470;45;Statens pensjonskasse;Større utstyrsanskaffelser og vedlikehold, kan overføres;45122;87495;132617;107697
+2022;2541;70;Dagpenger;Dagpenger, overslagsbevilgning;0;12630000;12630000;12866285
+2022;2542;70;Statsgaranti for lønnskrav ved konkurs mv.;Statsgaranti for lønnskrav ved konkurs mv., overslagsbevilgning;0;700000;700000;667212
+2022;2543;70;Midlertidige stønadsordninger for selvstendig næringsdrivende, frilansere og lærlinger;Stønad til selvstendig næringsdrivende og frilansere, overslagsbevilgning;0;375000;375000;375848
+2022;2543;71;Midlertidige stønadsordninger for selvstendig næringsdrivende, frilansere og lærlinger;Stønad til lærlinger, overslagsbevilgning;0;6452;6452;6391
+2022;2620;70;Stønad til enslig mor eller far;Overgangsstønad, overslagsbevilgning;0;1560000;1560000;1587720
+2022;2620;72;Stønad til enslig mor eller far;Stønad til barnetilsyn til enslig mor eller far i arbeid, overslagsbevilgning;0;104000;104000;99349
+2022;2620;73;Stønad til enslig mor eller far;Tilleggsstønader og stønad til skolepenger, overslagsbevilgning;0;22000;22000;21189
+2022;2620;76;Stønad til enslig mor eller far;Bidragsforskott;0;665000;665000;664780
+2022;2650;70;Sykepenger;Sykepenger for arbeidstakere mv., overslagsbevilgning;0;46480000;46480000;47211118
+2022;2650;71;Sykepenger;Sykepenger for selvstendige, overslagsbevilgning;0;1480000;1480000;1477648
+2022;2650;72;Sykepenger;Pleie-, opplærings- og omsorgspenger mv., overslagsbevilgning;0;1950000;1950000;2120817
+2022;2650;75;Sykepenger;Feriepenger av sykepenger, overslagsbevilgning;0;2640000;2640000;2634957
+2022;2650;76;Sykepenger;Tilskudd til ekspertbistand og kompetansetiltak for sykmeldte, kan overføres;0;35000;35000;23558
+2022;2651;70;Arbeidsavklaringspenger;Arbeidsavklaringspenger, overslagsbevilgning;0;35840000;35840000;35992349
+2022;2651;71;Arbeidsavklaringspenger;Tilleggsstønad, overslagsbevilgning;0;121000;121000;119000
+2022;2651;72;Arbeidsavklaringspenger;Legeerklæringer;0;425000;425000;420484
+2022;2655;70;Uførhet;Uføretrygd, overslagsbevilgning;0;109720000;109720000;109894902
+2022;2655;75;Uførhet;Menerstatning ved yrkesskade, overslagsbevilgning;0;70000;70000;74174
+2022;2655;76;Uførhet;Yrkesskadetrygd gml. lovgivning, overslagsbevilgning;0;35000;35000;34939
+2022;2661;70;Grunn- og hjelpestønad, hjelpemidler mv.;Grunnstønad, overslagsbevilgning;0;1570000;1570000;1567300
+2022;2661;71;Grunn- og hjelpestønad, hjelpemidler mv.;Hjelpestønad, overslagsbevilgning;0;1740000;1740000;1738710
+2022;2661;72;Grunn- og hjelpestønad, hjelpemidler mv.;Stønad til servicehund;0;5622;5622;5245
+2022;2661;73;Grunn- og hjelpestønad, hjelpemidler mv.;Hjelpemidler mv. under arbeid og utdanning;0;120000;120000;119193
+2022;2661;74;Grunn- og hjelpestønad, hjelpemidler mv.;Tilskudd til biler;0;675000;675000;714725
+2022;2661;75;Grunn- og hjelpestønad, hjelpemidler mv.;Bedring av funksjonsevnen, hjelpemidler;0;3611200;3611200;3635284
+2022;2661;76;Grunn- og hjelpestønad, hjelpemidler mv.;Bedring av funksjonsevnen, hjelpemidler som tjenester;0;330000;330000;338296
+2022;2661;77;Grunn- og hjelpestønad, hjelpemidler mv.;Ortopediske hjelpemidler;0;1970000;1970000;1994418
+2022;2661;78;Grunn- og hjelpestønad, hjelpemidler mv.;Høreapparater;0;840000;840000;825612
+2022;2661;79;Grunn- og hjelpestønad, hjelpemidler mv.;Aktivitetshjelpemidler til personer over 26 år;0;56125;56125;55487
+2022;2670;70;Alderdom;Grunnpensjon, overslagsbevilgning;0;84840000;84840000;84858219
+2022;2670;71;Alderdom;Tilleggspensjon, overslagsbevilgning;0;169850000;169850000;169866842
+2022;2670;72;Alderdom;Inntektspensjon, overslagsbevilgning;0;10520000;10520000;10506694
+2022;2670;73;Alderdom;Særtillegg, pensjonstillegg mv., overslagsbevilgning;0;7120000;7120000;7126517
+2022;2680;70;Etterlatte;Grunnpensjon, overslagsbevilgning;0;1140000;1140000;1138813
+2022;2680;71;Etterlatte;Tilleggspensjon, overslagsbevilgning;0;825000;825000;830019
+2022;2680;72;Etterlatte;Særtillegg, overslagsbevilgning;0;91000;91000;88923
+2022;2680;74;Etterlatte;Tilleggsstønader og stønad til skolepenger, overslagsbevilgning;0;300;300;225
+2022;2680;75;Etterlatte;Stønad til barnetilsyn til gjenlevende i arbeid, overslagsbevilgning;0;2800;2800;2694
+2022;2686;70;Stønad ved gravferd;Stønad ved gravferd, overslagsbevilgning;0;285000;285000;289308
+2022;700;1;Helse- og omsorgsdepartementet;Driftsutgifter;3962;285937;289899;276840
+2022;701;21;E-helse, helseregistre mv.;Spesielle driftsutgifter, kan overføres, kan nyttes under post 70;255307;410774;666081;536618
+2022;701;70;E-helse, helseregistre mv.;Norsk Helsenett SF;0;90896;90896;90896
+2022;701;71;E-helse, helseregistre mv.;Medisinske kvalitetsregistre;0;39493;39493;39493
+2022;701;73;E-helse, helseregistre mv.;Tilskudd til e-helse i kommunal sektor, kan overføres;0;56400;56400;55416
+2022;702;21;Beredskap;Spesielle driftsutgifter, kan overføres, kan nyttes under post 70;6163;30257;36420;27562
+2022;702;22;Beredskap;Beredskapslagring legemidler og smittevernutstyr, kan overføres, kan nyttes under post 71;88299;2740000;2828299;263585
+2022;702;23;Beredskap;Smittesporing;2210;0;2210;0
+2022;702;70;Beredskap;Tilskudd, kan overføres, kan nyttes under post 21;100;4237;4337;13059
+2022;702;71;Beredskap;Tilskudd til beredskapslagring legemidler og smittevernutstyr, kan overføres, kan nyttes under post 22;1390847;310000;1700847;4014234
+2022;703;21;Internasjonalt samarbeid;Spesielle driftsutgifter, kan overføres;8736;1998;10734;9397
+2022;703;71;Internasjonalt samarbeid;Internasjonale organisasjoner;0;146417;146417;147394
+2022;703;72;Internasjonalt samarbeid;Tilskudd til Verdens helseorganisasjon (WHO);0;20520;20520;20492
+2022;704;1;Norsk helsearkiv;Driftsutgifter;2650;66287;68937;67926
+2022;704;21;Norsk helsearkiv;Spesielle driftsutgifter, kan overføres;13004;10802;23806;13433
+2022;708;1;Eldreombudet;Driftsutgifter;509;9846;10355;8231
+2022;709;1;Pasient- og brukerombud;Driftsutgifter;0;79405;79405;78224
+2022;710;21;Vaksiner mv.;Spesielle driftsutgifter, kan overføres;16149;278719;294868;278246
+2022;710;22;Vaksiner mv.;Salgs- og beredskapsprodukter m.m., kan overføres;0;274310;274310;252082
+2022;710;23;Vaksiner mv.;Vaksiner og vaksinasjon mot covid-19, kan overføres;478539;3392570;3871109;2914576
+2022;712;1;Bioteknologirådet;Driftsutgifter;22;12259;12281;12019
+2022;714;21;Folkehelse;Spesielle driftsutgifter, kan overføres, kan nyttes under postene 70, 74 og 79;6569;111223;117792;116771
+2022;714;60;Folkehelse;Kommunale tiltak, kan overføres, kan nyttes under post 21;4923;96948;101871;97635
+2022;714;70;Folkehelse;Rusmiddeltiltak mv., kan overføres, kan nyttes under post 21;2590;180047;182637;180859
+2022;714;74;Folkehelse;Skolefrukt mv., kan overføres, kan nyttes under post 21;8500;21050;29550;21100
+2022;714;79;Folkehelse;Andre tilskudd, kan overføres, kan nyttes under post 21;21300;97883;119183;102777
+2022;717;21;Legemiddeltiltak;Spesielle driftsutgifter, kan overføres;227;11801;12028;11602
+2022;717;70;Legemiddeltiltak;Tilskudd;0;63551;63551;63154
+2022;732;21;Regionale helseforetak;Spesielle driftsutgifter, kan overføres;19387;22396;41783;31553
+2022;732;70;Regionale helseforetak;Særskilte tilskudd, kan overføres, kan nyttes under postene 72, 73, 74 og 75;3860;3635000;3638860;3638900
+2022;732;71;Regionale helseforetak;Resultatbasert finansiering, kan overføres;0;590302;590302;590302
+2022;732;72;Regionale helseforetak;Basisbevilgning Helse Sør-Øst RHF, kan overføres;0;63207335;63207335;63207335
+2022;732;73;Regionale helseforetak;Basisbevilgning Helse Vest RHF, kan overføres;0;22389690;22389690;22389690
+2022;732;74;Regionale helseforetak;Basisbevilgning Helse Midt-Norge RHF, kan overføres;0;16767570;16767570;16767570
+2022;732;75;Regionale helseforetak;Basisbevilgning Helse Nord RHF, kan overføres;0;14869922;14869922;14869922
+2022;732;76;Regionale helseforetak;Innsatsstyrt finansiering, overslagsbevilgning;0;41939666;41939666;41939666
+2022;732;77;Regionale helseforetak;Laboratorie- og radiologiske undersøkelser, overslagsbevilgning;0;4195675;4195675;4177048
+2022;732;78;Regionale helseforetak;Forskning og nasjonale kompetansetjenester, kan overføres;0;1347102;1347102;1347102
+2022;732;80;Regionale helseforetak;Kompensasjon for merverdiavgift, overslagsbevilgning;0;8950004;8950004;9046777
+2022;732;81;Regionale helseforetak;Protonsenter, kan overføres;0;181000;181000;181000
+2022;732;82;Regionale helseforetak;Investeringslån, kan overføres;0;7260350;7260350;7260350
+2022;732;83;Regionale helseforetak;Byggelånsrenter, overslagsbevilgning;0;262000;262000;262933
+2022;732;86;Regionale helseforetak;Driftskreditter;0;3377000;3377000;3377000
+2022;733;21;Habilitering og rehabilitering;Spesielle driftsutgifter, kan nyttes under post 79;0;12782;12782;13868
+2022;733;70;Habilitering og rehabilitering;Behandlingsreiser til utlandet;0;107596;107596;107596
+2022;733;79;Habilitering og rehabilitering;Andre tilskudd, kan nyttes under post 21;3280;139;3419;1300
+2022;734;1;Særskilte tilskudd til psykisk helse og rustiltak;Driftsutgifter;563;94964;95527;96280
+2022;734;21;Særskilte tilskudd til psykisk helse og rustiltak;Spesielle driftsutgifter;2869;54922;57791;52219
+2022;734;70;Særskilte tilskudd til psykisk helse og rustiltak;Hjemhenting ved alvorlig psykisk lidelse mv.;0;3042;3042;3445
+2022;734;71;Særskilte tilskudd til psykisk helse og rustiltak;Tvungen omsorg for psykisk utviklingshemmede;0;235272;235272;233873
+2022;734;72;Særskilte tilskudd til psykisk helse og rustiltak;Utviklingsområder innen psykisk helsevern og rus;0;13448;13448;13448
+2022;737;70;Historiske pensjonskostnader;Tilskudd, overslagsbevilgning;0;65002;65002;32558
+2022;740;1;Helsedirektoratet;Driftsutgifter;13053;1337230;1350283;1389712
+2022;740;21;Helsedirektoratet;Spesielle driftsutgifter, kan overføres;63192;27665;90857;180752
+2022;740;60;Helsedirektoratet;Oppgjørsordning gjesteinnbyggeroppgjør for fastleger;0;0;0;0
+2022;740;61;Helsedirektoratet;Oppgjørsordning for covid-19 vaksinering;0;0;0;-5518
+2022;740;70;Helsedirektoratet;Oppgjørsordning helsetjenester i annet EØS-land;0;0;0;2518
+2022;740;71;Helsedirektoratet;Oppgjørsordningen h-reseptlegemidler;0;0;0;-32434
+2022;740;72;Helsedirektoratet;Oppgjørsordningen fritt behandlingsvalg;0;0;0;-1063
+2022;740;73;Helsedirektoratet;Oppgjørsordning Statens pensjonskasse;0;0;0;-49
+2022;741;1;Norsk pasientskadeerstatning;Driftsutgifter;0;228833;228833;245099
+2022;741;70;Norsk pasientskadeerstatning;Advokatutgifter;0;45067;45067;46354
+2022;741;71;Norsk pasientskadeerstatning;Særskilte tilskudd;0;25848;25848;53178
+2022;742;1;Nasjonalt klageorgan for helsetjenesten;Driftsutgifter;1541;166967;168508;166358
+2022;742;21;Nasjonalt klageorgan for helsetjenesten;Spesielle driftsutgifter, kan overføres;15008;15658;30666;28087
+2022;744;1;Direktoratet for e-helse;Driftsutgifter;26;185878;185904;185878
+2022;744;21;Direktoratet for e-helse;Spesielle driftsutgifter, kan overføres;20552;135463;156015;122063
+2022;745;1;Folkehelseinstituttet;Driftsutgifter;29409;1534986;1564395;1519211
+2022;745;21;Folkehelseinstituttet;Spesielle driftsutgifter, kan overføres;43016;154032;197048;257859
+2022;745;45;Folkehelseinstituttet;Større utstyrsanskaffelser og vedlikehold, kan overføres;11305;13463;24768;19238
+2022;746;1;Statens legemiddelverk;Driftsutgifter;18771;372898;391669;430826
+2022;746;21;Statens legemiddelverk;Spesielle driftsutgifter, kan overføres;0;32036;32036;32036
+2022;747;1;Direktoratet for strålevern og atomsikkerhet;Driftsutgifter;4166;121831;125997;124808
+2022;747;21;Direktoratet for strålevern og atomsikkerhet;Spesielle driftsutgifter, kan overføres;719;13642;14361;10374
+2022;747;45;Direktoratet for strålevern og atomsikkerhet;Større utstyrsanskaffelser og vedlikehold, kan overføres;5831;4849;10680;5388
+2022;748;1;Statens helsetilsyn;Driftsutgifter;2694;169986;172680;171744
+2022;749;1;Statens undersøkelseskommisjon for helse- og omsorgstjenesten;Driftsutgifter;2042;41629;43671;43156
+2022;761;21;Omsorgstjeneste;Spesielle driftsutgifter, kan nyttes under post 79;18137;206249;224386;157152
+2022;761;60;Omsorgstjeneste;Kommunale kompetansetiltak, kan overføres;0;9514;9514;9514
+2022;761;61;Omsorgstjeneste;Vertskommuner;0;903016;903016;903027
+2022;761;63;Omsorgstjeneste;Investeringstilskudd - rehabilitering, kan overføres, kan nyttes under post 69;3123000;2012932;5135932;2256453
+2022;761;64;Omsorgstjeneste;Kompensasjon for renter og avdrag;0;776000;776000;775174
+2022;761;65;Omsorgstjeneste;Forsøk med statlig finansiering av omsorgstjenestene, overslagsbevilgning;0;122265;122265;122233
+2022;761;67;Omsorgstjeneste;Utviklingstiltak;0;86542;86542;83367
+2022;761;68;Omsorgstjeneste;Kompetanse og innovasjon;0;381900;381900;379825
+2022;761;69;Omsorgstjeneste;Investeringstilskudd - netto tilvekst, kan overføres;219000;967985;1186985;1111617
+2022;761;71;Omsorgstjeneste;Frivillig arbeid mv.;0;20026;20026;20026
+2022;761;72;Omsorgstjeneste;Landsbystiftelsen;0;88075;88075;88075
+2022;761;73;Omsorgstjeneste;Særlige omsorgsbehov;0;96884;96884;96825
+2022;761;75;Omsorgstjeneste;Andre kompetansetiltak;0;11707;11707;10876
+2022;761;79;Omsorgstjeneste;Andre tilskudd, kan nyttes under post 21;0;206019;206019;253121
+2022;762;21;Primærhelsetjeneste;Spesielle driftsutgifter, kan nyttes under post 70;21951;260953;282904;154051
+2022;762;60;Primærhelsetjeneste;Forebyggende helsetjenester;0;508078;508078;508109
+2022;762;61;Primærhelsetjeneste;Fengselshelsetjeneste;0;193876;193876;193876
+2022;762;63;Primærhelsetjeneste;Allmennlegetjenester;133027;665455;798482;795039
+2022;762;70;Primærhelsetjeneste;Tilskudd, kan nyttes under post 21;0;55062;55062;138958
+2022;762;73;Primærhelsetjeneste;Seksuell helse, kan overføres;0;61538;61538;61491
+2022;762;74;Primærhelsetjeneste;Stiftelsen Amathea;0;26712;26712;26712
+2022;765;21;Psykisk helse, rus og vold;Spesielle driftsutgifter, kan overføres, kan nyttes under post 72;56017;210157;266174;185864
+2022;765;60;Psykisk helse, rus og vold;Kommunale tjenester, kan overføres;6224;311904;318128;276838
+2022;765;62;Psykisk helse, rus og vold;Rusarbeid, kan overføres;41391;412874;454265;458857
+2022;765;71;Psykisk helse, rus og vold;Brukere og pårørende, kan overføres;2181;184258;186439;185712
+2022;765;72;Psykisk helse, rus og vold;Frivillig arbeid mv., kan overføres, kan nyttes under post 21;2134;499705;501839;498658
+2022;765;73;Psykisk helse, rus og vold;Utviklingstiltak mv.;0;137773;137773;120843
+2022;765;74;Psykisk helse, rus og vold;Kompetansesentre, kan overføres;3338;321735;325073;323139
+2022;765;75;Psykisk helse, rus og vold;Vold og traumatisk stress, kan overføres;4989;266883;271872;267066
+2022;769;21;Utredningsvirksomhet mv.;Spesielle driftsutgifter, kan nyttes under post 70;745;12578;13323;7469
+2022;769;70;Utredningsvirksomhet mv.;Tilskudd, kan nyttes under post 21;0;3695;3695;6550
+2022;770;21;Tannhelsetjenester;Spesielle driftsutgifter, kan overføres, kan nyttes under post 70;4846;41075;45921;47585
+2022;770;70;Tannhelsetjenester;Tilskudd, kan overføres, kan nyttes under post 21;9508;414579;424087;383396
+2022;780;50;Forskning;Norges forskningsråd mv.;0;370562;370562;370562
+2022;781;21;Forsøk og utvikling mv.;Spesielle driftsutgifter, kan overføres, kan nyttes under post 79;5537;38188;43725;44809
+2022;781;79;Forsøk og utvikling mv.;Tilskudd, kan nyttes under post 21;0;78821;78821;70891
+2022;783;21;Personell;Spesielle driftsutgifter, kan nyttes under post 79;5317;60987;66304;69706
+2022;783;61;Personell;Tilskudd til kommuner;0;193338;193338;192381
+2022;783;79;Personell;Andre tilskudd, kan nyttes under post 21;0;28337;28337;17110
+2022;2711;70;Spesialisthelsetjeneste mv.;Spesialisthjelp;0;2490000;2490000;2495604
+2022;2711;71;Spesialisthelsetjeneste mv.;Psykologhjelp;0;398000;398000;396235
+2022;2711;72;Spesialisthelsetjeneste mv.;Tannbehandling;0;2490000;2490000;2488890
+2022;2711;76;Spesialisthelsetjeneste mv.;Private laboratorier og røntgeninstitutt;0;1185000;1185000;1167631
+2022;2751;70;Legemidler mv.;Legemidler;0;12370000;12370000;12279750
+2022;2751;71;Legemidler mv.;Legeerklæringer;0;15000;15000;15624
+2022;2751;72;Legemidler mv.;Medisinsk forbruksmateriell;0;2220000;2220000;2217840
+2022;2752;72;Refusjon av egenbetaling;Egenandelstak;0;7390000;7390000;7328226
+2022;2755;62;Helsetjenester i kommunene mv.;Fastlønnsordning fysioterapeuter, kan nyttes under post 71;0;489000;489000;468392
+2022;2755;70;Helsetjenester i kommunene mv.;Allmennlegehjelp;0;6671500;6671500;6546476
+2022;2755;71;Helsetjenester i kommunene mv.;Fysioterapi, kan nyttes under post 62;0;1423500;1423500;1396603
+2022;2755;72;Helsetjenester i kommunene mv.;Jordmorhjelp;0;81000;81000;78028
+2022;2755;73;Helsetjenester i kommunene mv.;Kiropraktorbehandling;0;205000;205000;203744
+2022;2755;75;Helsetjenester i kommunene mv.;Logopedisk og ortoptisk behandling;0;243000;243000;250274
+2022;2756;70;Andre helsetjenester;Helsetjenester i annet EØS-land;0;4000;4000;4009
+2022;2756;71;Andre helsetjenester;Helsetjenester i utlandet mv.;0;420000;420000;287988
+2022;2756;72;Andre helsetjenester;Helsetjenester til utenlandsboende mv.;0;260000;260000;252667
+2022;2790;70;Andre helsetiltak;Bidrag;0;230000;230000;222545
+2022;800;1;Barne- og familiedepartementet;Driftsutgifter;7710;157285;164995;155622
+2022;800;21;Barne- og familiedepartementet;Spesielle driftsutgifter;506;10137;10643;10272
+2022;840;21;Tiltak mot vold og overgrep;Spesielle driftsutgifter, kan nyttes under post 70 og kap. 846, post 62;1235;23761;24996;24231
+2022;840;61;Tiltak mot vold og overgrep;Tilskudd til incest- og voldtektssentre, overslagsbevilgning;0;111145;111145;110949
+2022;840;70;Tiltak mot vold og overgrep;Tilskudd til voldsforebyggende tiltak mv., kan nyttes under post 21 og post 61 og kap. 858, post 1;0;162212;162212;161590
+2022;840;73;Tiltak mot vold og overgrep;Tilskudd til senter for voldsutsatte barn, kan overføres;0;35856;35856;35856
+2022;841;21;Samliv og konfliktløsning;Spesielle driftsutgifter, meklingsgodtgjørelse, overslagsbevilgning;0;12307;12307;13077
+2022;841;22;Samliv og konfliktløsning;Opplæring, forskning, utvikling mv.;500;9454;9954;8303
+2022;841;23;Samliv og konfliktløsning;Refusjon av utgifter til DNA-analyser, overslagsbevilgning;0;4690;4690;4730
+2022;842;1;Familievern;Driftsutgifter, kan nyttes under post 70;11551;383441;394992;395250
+2022;842;21;Familievern;Spesielle driftsutgifter;1401;28611;30012;29184
+2022;842;70;Familievern;Tilskudd til kirkens familieverntjeneste mv., kan nyttes under post 1;0;242556;242556;240974
+2022;843;70;Adopsjonsstøtte;Tilskudd til foreldre som adopterer barn fra utlandet, overslagsbevilgning;0;7500;7500;6987
+2022;844;70;Kontantstøtte;Tilskudd, overslagsbevilgning;0;1170000;1170000;1169506
+2022;845;70;Barnetrygd;Tilskudd, overslagsbevilgning;0;18110000;18110000;18154012
+2022;846;21;Familie- og oppveksttiltak;Spesielle driftsutgifter, kan overføres, kan nyttes under post 61, post 62 og post 71;17914;30016;47930;33892
+2022;846;50;Familie- og oppveksttiltak;Norges forskningsråd, kan nyttes under post 21;0;12780;12780;12780
+2022;846;61;Familie- og oppveksttiltak;Tilskudd til inkludering av barn og unge, kan nyttes under post 71;0;615489;615489;266205
+2022;846;62;Familie- og oppveksttiltak;Utvikling i kommunene;0;60771;60771;61256
+2022;846;70;Familie- og oppveksttiltak;Barne- og ungdomsorganisasjoner;0;178565;178565;178207
+2022;846;71;Familie- og oppveksttiltak;Utviklings- og opplysningsarbeid mv., kan nyttes under post 21;0;76079;76079;427311
+2022;846;79;Familie- og oppveksttiltak;Tilskudd til internasjonalt ungdomssamarbeid mv., kan overføres;235;9917;10152;10150
+2022;847;1;EUs ungdomsprogram;Driftsutgifter, kan overføres;4205;16039;20244;15832
+2022;848;1;Barneombudet;Driftsutgifter;820;23026;23846;22606
+2022;853;1;Fylkesnemndene for barnevern og sosiale saker;Driftsutgifter;10457;243363;253820;265877
+2022;854;21;Tiltak i barne- og ungdomsvernet;Spesielle driftsutgifter;4905;49920;54825;51994
+2022;854;22;Tiltak i barne- og ungdomsvernet;Barnesakkyndig kommisjon;376;8172;8548;8148
+2022;854;23;Tiltak i barne- og ungdomsvernet;Kompetansehevingstiltak i barnevernet, kan nyttes under post 72;0;34774;34774;33104
+2022;854;45;Tiltak i barne- og ungdomsvernet;Større utstyrsanskaffelser og vedlikehold, kan overføres;16689;1570;18259;13396
+2022;854;50;Tiltak i barne- og ungdomsvernet;Forskning og utvikling;0;18960;18960;18960
+2022;854;61;Tiltak i barne- og ungdomsvernet;Utvikling i kommunene;0;74975;74975;66814
+2022;854;62;Tiltak i barne- og ungdomsvernet;Tilskudd til barnevernsfaglig videreutdanning, kan nyttes under post 23;0;27397;27397;27377
+2022;854;71;Tiltak i barne- og ungdomsvernet;Utvikling og opplysningsarbeid mv.;0;39204;39204;36451
+2022;854;72;Tiltak i barne- og ungdomsvernet;Tilskudd til forskning og kompetanseutvikling i barnevernet, kan overføres, kan nyttes under post 23;3200;126544;129744;126558
+2022;855;1;Statlig forvaltning av barnevernet;Driftsutgifter, kan nyttes under post 22 og post 60;106353;4095184;4201537;4128815
+2022;855;21;Statlig forvaltning av barnevernet;Spesielle driftsutgifter, kan overføres;6530;25938;32468;32195
+2022;855;22;Statlig forvaltning av barnevernet;Kjøp av private barnevernstjenester, kan nyttes under post 1;19648;2823492;2843140;2871506
+2022;855;60;Statlig forvaltning av barnevernet;Refusjon av kommunale utgifter til barneverntiltak, kan nyttes under post 1;0;119047;119047;114208
+2022;856;1;Barnevernets omsorgssenter for enslige, mindreårige asylsøkere;Driftsutgifter;5341;186861;192202;176785
+2022;858;1;Barne-, ungdoms- og familiedirektoratet og fellesfunksjoner i Barne-, ungdoms- og familieetaten;Driftsutgifter;30194;603960;634154;626690
+2022;858;21;Barne-, ungdoms- og familiedirektoratet og fellesfunksjoner i Barne-, ungdoms- og familieetaten;Spesielle driftsutgifter;1252;25032;26284;26278
+2022;860;50;Forbrukerrådet;Basisbevilgning;0;81641;81641;81641
+2022;860;51;Forbrukerrådet;Markedsportaler;0;32512;32512;32512
+2022;862;70;Stiftelsen Miljømerking i Norge;Driftstilskudd;0;11264;11264;11264
+2022;865;21;Forbrukerpolitiske tiltak;Spesielle driftsutgifter, kan overføres, kan nyttes under post 50;740;2873;3613;2023
+2022;865;50;Forbrukerpolitiske tiltak;Forskning og undervisning, kan nyttes under post 21;0;6202;6202;6402
+2022;865;70;Forbrukerpolitiske tiltak;Tilskudd, kan nyttes under post 21;0;1683;1683;1683
+2022;865;79;Forbrukerpolitiske tiltak;EUs rammeprogram for forbrukerpolitikk, kan overføres;1850;6897;8747;6226
+2022;868;1;Forbrukertilsynet;Driftsutgifter;2095;126789;128884;128377
+2022;880;60;Den norske kirke;Midlertidig tilskuddsordning til kirkelige fellesråd;0;30000;30000;29943
+2022;880;70;Den norske kirke;Rammetilskudd til Den norske kirke;0;2323839;2323839;2323839
+2022;880;71;Den norske kirke;Tilskudd til Sjømannskirken - Norsk kirke i utlandet;0;110777;110777;110777
+2022;881;21;Tilskudd til trossamfunn m.m.;Spesielle driftsutgifter;491;8534;9025;8001
+2022;881;70;Tilskudd til trossamfunn m.m.;Tilskudd til tros- og livssynssamfunn, overslagsbevilgning;0;942949;942949;937592
+2022;881;78;Tilskudd til trossamfunn m.m.;Ymse faste tiltak;0;32766;32766;32555
+2022;882;60;Kirkebygg og gravplasser;Rentekompensasjon - kirkebygg, kan overføres;0;22000;22000;21904
+2022;882;61;Kirkebygg og gravplasser;Tilskudd til fredete og verneverdige kirkebygg, kan overføres;106399;19822;126221;45251
+2022;882;70;Kirkebygg og gravplasser;Tilskudd til sentrale tiltak for kirkebygg og gravplasser;0;18094;18094;18094
+2022;2530;70;Foreldrepenger;Foreldrepenger ved fødsel, overslagsbevilgning;0;23290000;23290000;22694213
+2022;2530;71;Foreldrepenger;Engangsstønad ved fødsel og adopsjon, overslagsbevilgning;0;750000;750000;725978
+2022;2530;72;Foreldrepenger;Feriepenger av foreldrepenger, overslagsbevilgning;0;600000;600000;598189
+2022;2530;73;Foreldrepenger;Foreldrepenger ved adopsjon, overslagsbevilgning;0;42000;42000;37982
+2022;900;1;Nærings- og fiskeridepartementet;Driftsutgifter;22590;489568;512158;485569
+2022;900;21;Nærings- og fiskeridepartementet;Spesielle driftsutgifter, kan overføres;89316;50546;139862;40012
+2022;900;22;Nærings- og fiskeridepartementet;Nukleære utredninger og prosjektledelse, kan overføres;8709;5500;14209;5284
+2022;900;25;Nærings- og fiskeridepartementet;Drift og forvaltning av kompensasjonsordninger;4000;32100;36100;27720
+2022;900;26;Nærings- og fiskeridepartementet;Forvaltning av grunneiendom på Svalbard, kan overføres;11515;13000;24515;7377
+2022;900;27;Nærings- og fiskeridepartementet;Etablering av støtteregister, kan overføres;0;9400;9400;0
+2022;900;31;Nærings- og fiskeridepartementet;Miljøtiltak Svea og Lunckefjell, kan overføres;0;341000;341000;341000
+2022;900;70;Nærings- og fiskeridepartementet;Tilskudd til internasjonale organisasjoner;0;43500;43500;44519
+2022;900;71;Nærings- og fiskeridepartementet;Miljøtiltak Raufoss;0;2000;2000;1732
+2022;900;72;Nærings- og fiskeridepartementet;Tilskudd til beredskapsordninger;0;4100;4100;4050
+2022;900;73;Nærings- og fiskeridepartementet;Tilskudd til Ungt Entreprenørskap Norge;0;32400;32400;32400
+2022;900;74;Nærings- og fiskeridepartementet;Tilskudd til Visit Svalbard AS;0;3200;3200;3200
+2022;900;75;Nærings- og fiskeridepartementet;Tilskudd til særskilte prosjekter, kan overføres;8637;18700;27337;20116
+2022;900;76;Nærings- og fiskeridepartementet;Tilskudd til Standard Norge;0;39400;39400;39400
+2022;900;77;Nærings- og fiskeridepartementet;Tilskudd til sjømattiltak, kan overføres;26100;3000;29100;16400
+2022;900;80;Nærings- og fiskeridepartementet;Kompensasjonsordning for utgifter til innreisekarantene ved bruk av utenlandsk arbeidskraft;0;1500;1500;4205
+2022;900;81;Nærings- og fiskeridepartementet;Tilskudd til nasjonalt program for leverandørutvikling;0;9400;9400;9400
+2022;900;82;Nærings- og fiskeridepartementet;Midlertidig støtteordning for publikumsåpne arrangementer;3200;13500;16700;16109
+2022;900;83;Nærings- og fiskeridepartementet;Tilskudd til Senter for hav og Arktis;0;5400;5400;5400
+2022;900;85;Nærings- og fiskeridepartementet;Midlertidig kompensasjonsordning for foretak med stort omsetningsfall som følge av koronapandemien, overslagsbevilgning;0;670000;670000;464275
+2022;902;1;Justervesenet;Driftsutgifter;6156;126120;132276;130105
+2022;902;21;Justervesenet;Spesielle driftsutgifter;4;100;104;88
+2022;902;45;Justervesenet;Større utstyrsanskaffelser og vedlikehold, kan overføres;13570;9600;23170;9970
+2022;903;1;Norsk akkreditering;Driftsutgifter;2187;54882;57069;55834
+2022;904;1;Brønnøysundregistrene;Driftsutgifter;14583;404206;418789;399189
+2022;904;21;Brønnøysundregistrene;Spesielle driftsutgifter, kan overføres;37126;44206;81332;66949
+2022;904;45;Brønnøysundregistrene;Større utstyrsanskaffelser og vedlikehold, kan overføres;114891;62541;177432;104034
+2022;905;1;Norges geologiske undersøkelse;Driftsutgifter;2;192599;192601;188395
+2022;905;21;Norges geologiske undersøkelse;Spesielle driftsutgifter, kan overføres;3332;71734;75066;71628
+2022;905;45;Norges geologiske undersøkelse;Større utstyrsanskaffelser og vedlikehold, kan overføres;16898;16400;33298;22368
+2022;906;1;Direktoratet for mineralforvaltning med Bergmesteren for Svalbard;Driftsutgifter;1872;61064;62936;61474
+2022;906;30;Direktoratet for mineralforvaltning med Bergmesteren for Svalbard;Sikrings- og miljøtiltak, kan overføres;942;7400;8342;7150
+2022;906;31;Direktoratet for mineralforvaltning med Bergmesteren for Svalbard;Miljøtiltak Løkken, kan overføres;2602;1966;4568;3530
+2022;907;1;Norsk nukleær dekommisjonering;Driftsutgifter;2642;65446;68088;66946
+2022;907;21;Norsk nukleær dekommisjonering;Spesielle driftsutgifter, kan overføres;138190;227500;365690;207827
+2022;907;30;Norsk nukleær dekommisjonering;Opprydding Søve;0;5000;5000;1514
+2022;908;70;Institutt for energiteknikk;Tilskudd til drift av atomanlegg, kan nyttes under kap. 907, post 1;0;325000;325000;325000
+2022;908;71;Institutt for energiteknikk;Tilskudd til sikring av atomanlegg;0;42000;42000;42000
+2022;908;72;Institutt for energiteknikk;Lån til flytting av laboratorier og infrastruktur;0;15000;15000;2000
+2022;909;73;Tiltak for sysselsetting av sjøfolk;Tilskudd til sysselsetting av sjøfolk, overslagsbevilgning;0;2293000;2293000;2276632
+2022;910;1;Sjøfartsdirektoratet;Driftsutgifter;22765;460141;482906;468311
+2022;911;1;Konkurransetilsynet;Driftsutgifter;5420;123971;129391;124863
+2022;911;70;Konkurransetilsynet;Tilskudd til konkurransefaglig forskning, kan overføres;3000;2000;5000;898
+2022;912;1;Klagenemndssekretariatet;Driftsutgifter;954;39527;40481;37170
+2022;913;1;Dagligvaretilsynet;Driftsutgifter;330;6776;7106;6344
+2022;915;1;Regelrådet;Driftsutgifter;566;11340;11906;9990
+2022;917;1;Fiskeridirektoratet;Driftsutgifter;11859;489446;501305;482936
+2022;917;22;Fiskeridirektoratet;Fiskeriforskning og -overvåking, kan overføres;74007;128670;202677;156774
+2022;917;45;Fiskeridirektoratet;Større utstyrsanskaffelser og vedlikehold, kan overføres;6033;0;6033;5183
+2022;919;60;Diverse fiskeriformål;Tilskudd til kommuner og fylkeskommuner, kan overføres;0;3093094;3093094;3093094
+2022;919;61;Diverse fiskeriformål;Tilskudd til kommunale ungdomsfiskeprosjekt;0;2000;2000;1188
+2022;919;71;Diverse fiskeriformål;Tilskudd til velferdsstasjoner;0;2500;2500;2500
+2022;919;73;Diverse fiskeriformål;Tilskudd til kompensasjon for CO2-avgift;0;255000;255000;253100
+2022;919;74;Diverse fiskeriformål;Erstatninger, kan overføres;988;1900;2888;223
+2022;919;75;Diverse fiskeriformål;Tilskudd til næringstiltak i fiskeriene, kan overføres;11276;26800;38076;13789
+2022;919;76;Diverse fiskeriformål;Tilskudd til fiskeriforskning, kan overføres;13853;6400;20253;6050
+2022;920;50;Norges forskningsråd;Tilskudd til næringsrettet forskning;0;1595680;1595680;1596680
+2022;920;51;Norges forskningsråd;Tilskudd til marin og maritim forskning;0;608470;608470;608470
+2022;922;50;Romvirksomhet;Norsk Romsenter;0;92401;92401;92401
+2022;922;51;Romvirksomhet;Egenkapital Andøya Space, kan overføres;7850;127250;135100;127348
+2022;922;70;Romvirksomhet;Kontingent i European Space Agency (ESA);0;217200;217200;217200
+2022;922;71;Romvirksomhet;Internasjonal romvirksomhet, kan overføres;0;517300;517300;501500
+2022;922;72;Romvirksomhet;Nasjonale følgemidler, kan overføres;0;22800;22800;22800
+2022;922;73;Romvirksomhet;EUs romprogrammer;0;510000;510000;476793
+2022;922;74;Romvirksomhet;Nasjonal infrastruktur og tekniske aktiviteter, kan overføres;0;81700;81700;81700
+2022;922;76;Romvirksomhet;Tilskudd Andøya Space, kan overføres;48000;56500;104500;56500
+2022;922;95;Romvirksomhet;Egenkapital Space Norway AS;0;0;0;0
+2022;923;1;Havforskningsinstituttet;Driftsutgifter, kan nyttes under post 21;337;613066;613403;619967
+2022;923;21;Havforskningsinstituttet;Spesielle driftsutgifter, kan overføres;0;432764;432764;442984
+2022;923;22;Havforskningsinstituttet;Fiskeriforskning og -overvåking, kan overføres;0;209894;209894;215348
+2022;924;70;Internasjonalt samarbeid og utviklingsprogrammer;Tilskudd;0;35245;35245;35314
+2022;926;1;Havforskningsinstituttet, forskningsfartøy;Driftsutgifter;3251;193907;197158;206556
+2022;926;21;Havforskningsinstituttet, forskningsfartøy;Spesielle driftsutgifter, kan overføres;5152;220913;226065;248205
+2022;926;45;Havforskningsinstituttet, forskningsfartøy;Større utstyrsanskaffelser og vedlikehold, kan overføres;91446;0;91446;60505
+2022;928;21;Annen marin forskning og utvikling;Spesielle driftsutgifter, kan overføres;0;25200;25200;25200
+2022;928;50;Annen marin forskning og utvikling;Tilskudd til Veterinærinstituttet;0;70550;70550;70550
+2022;928;72;Annen marin forskning og utvikling;Tilskudd til Nofima AS;0;96900;96900;96900
+2022;930;70;Design og arkitektur Norge;Tilskudd;0;19749;19749;19749
+2022;935;1;Patentstyret;Driftsutgifter;3564;297365;300929;298082
+2022;936;1;Klagenemnda for industrielle rettigheter;Driftsutgifter;414;8272;8686;6872
+2022;940;21;Internasjonaliseringstiltak;Spesielle driftsutgifter, kan overføres;11277;12460;23737;17997
+2022;940;70;Internasjonaliseringstiltak;Eksportfremmetiltak, kan overføres;68815;35000;103815;0
+2022;940;73;Internasjonaliseringstiltak;Støtte ved kapitalvareeksport;0;1600;1600;1517
+2022;941;1;Eksportstrategirådet;Driftsutgifter;0;5700;5700;4305
+2022;941;21;Eksportstrategirådet;Spesielle driftsutgifter, kan nyttes under post 70;0;0;0;0
+2022;941;70;Eksportstrategirådet;Tilskudd til særskilte prosjekter;0;0;0;0
+2022;950;21;Forvaltning av statlig eierskap;Spesielle driftsutgifter;0;40400;40400;28671
+2022;950;52;Forvaltning av statlig eierskap;Risikokapital, Nysnø Klimainvesteringer AS;0;175000;175000;175000
+2022;950;54;Forvaltning av statlig eierskap;Risikokapital, Investinor AS;0;50000;50000;50000
+2022;950;70;Forvaltning av statlig eierskap;Forvaltningskostnader for særskilte oppdrag;0;8000;8000;8000
+2022;950;71;Forvaltning av statlig eierskap;Tilskudd til drift av Gruve 7, Store Norske Spitsbergen Kulkompani AS;0;0;0;0
+2022;950;72;Forvaltning av statlig eierskap;Tilskudd til pensjonsforpliktelser, Mantena AS;0;91800;91800;91800
+2022;950;73;Forvaltning av statlig eierskap;Petoro AS, tilskudd til administrasjon;0;362000;362000;362000
+2022;950;90;Forvaltning av statlig eierskap;Kapitalinnskudd, Nysnø Klimainvesteringer AS;0;325000;325000;325000
+2022;950;91;Forvaltning av statlig eierskap;Kapitalinnskudd, Investinor AS;0;92000;92000;92000
+2022;950;92;Forvaltning av statlig eierskap;Lån til Store Norske Spitsbergen Kulkompani AS;110000;109000;219000;219000
+2022;950;95;Forvaltning av statlig eierskap;Egenkapitalinnskudd til Store Norske Spitsbergen Kulkompani AS;0;16000;16000;16000
+2022;970;1;Kystverket;Driftsutgifter, kan nyttes under post 45;50351;2087785;2138136;2151225
+2022;970;21;Kystverket;Spesielle driftsutgifter, kan overføres;19948;32800;52748;8679
+2022;970;30;Kystverket;Nyanlegg og større vedlikehold, kan overføres;317583;631200;948783;617247
+2022;970;45;Kystverket;Større utstyrsanskaffelser og vedlikehold, kan overføres, kan nyttes under post 1;78091;196800;274891;172773
+2022;970;60;Kystverket;Tilskudd til fiskerihavneanlegg, kan overføres;64600;0;64600;0
+2022;970;70;Kystverket;Tilskudd for overføring av gods fra vei til sjø, kan overføres;34153;0;34153;4646
+2022;970;71;Kystverket;Tilskudd til effektive og miljøvennlige havner, kan overføres;46937;95500;142437;56614
+2022;970;72;Kystverket;Tilskudd til kystkultur;0;11700;11700;11700
+2022;2421;50;Innovasjon Norge;Tilskudd til etablerere og bedrifter, inkl. tapsavsetninger;290241;947136;1237377;1237377
+2022;2421;70;Innovasjon Norge;Basiskostnader;0;168500;168500;168500
+2022;2421;71;Innovasjon Norge;Innovative næringsmiljøer, kan overføres;143666;46940;190606;111704
+2022;2421;74;Innovasjon Norge;Reiseliv, profilering og kompetanse, kan overføres;54706;522070;576776;512499
+2022;2421;75;Innovasjon Norge;Grønn plattform, kan nyttes under post 50, 71 og 76;0;114000;114000;68978
+2022;2421;76;Innovasjon Norge;Miljøteknologi, kan overføres;437431;205080;642511;527526
+2022;2421;77;Innovasjon Norge;Tilskudd til bedrifter som har hatt inntektsbortfall ifb. krigen i Ukraina, kan overføres;0;55000;55000;2781
+2022;2421;78;Innovasjon Norge;Administrasjonsstøtte for distriktsrettede såkornfond;0;1530;1530;1529
+2022;2421;90;Innovasjon Norge;Lån fra statskassen til utlånsvirksomhet, overslagsbevilgning;0;69000000;69000000;65120000
+2022;2426;70;Siva SF;Tilskudd;0;38950;38950;38950
+2022;2426;71;Siva SF;Tilskudd til testfasiliteter;0;207100;207100;207100
+2022;2429;90;Eksportkredittordningen;Utlån;0;5000000;5000000;3636997
+2022;2440;30;Statens direkte økonomiske engasjement i petroleumsvirksomheten;Investeringer;0;28000000;28000000;28378478
+2022;2460;24;Eksportfinansiering Norge;Driftsresultat:;0;0;0;0
+2022;2460;24;Eksportfinansiering Norge;01 Driftsinntekter;0;-221588;-221588;-202945
+2022;2460;24;Eksportfinansiering Norge;02 Driftsutgifter;0;348288;348288;296087
+2022;2460;24;Eksportfinansiering Norge;06 Til reguleringsfond;0;0;0;6195
+2022;2460;25;Eksportfinansiering Norge;Forvaltning av midlertidig lånegarantiordning ifb. krigen i Ukraina, kan overføres;0;5000;5000;5000
+2022;2460;26;Eksportfinansiering Norge;Forvaltning av midlertidig lånegarantiordning ifb. høye strømpriser, kan overføres;0;5000;5000;5000
+2022;2460;27;Eksportfinansiering Norge;Forvaltning av garantiordningen for luftfarten, kan overføres;0;10000;10000;10000
+2022;2460;51;Eksportfinansiering Norge;Tilskudd til forvaltning av ny statlig garantiordning for re-forsikring av kredittforsikring;0;3000;3000;0
+2022;2460;55;Eksportfinansiering Norge;Tapsavsetning for midlertidig lånegarantiordning ifb. krigen i Ukraina;0;120000;120000;120000
+2022;2460;56;Eksportfinansiering Norge;Tapsavsetning for midlertidig lånegarantiordning ifb. høye strømpriser;0;200000;200000;200000
+2022;2460;90;Eksportfinansiering Norge;Utbetaling ifølge trekkfullmakt - alminnelig garantiordning;0;7700000;7700000;7260000
+2022;2540;70;Stønad under arbeidsledighet til fiskere og fangstmenn;Tilskudd, overslagsbevilgning;0;70000;70000;63000
+2022;1100;1;Landbruks- og matdepartementet;Driftsutgifter;8346;170240;178586;169960
+2022;1100;21;Landbruks- og matdepartementet;Spesielle driftsutgifter, kan overføres;7114;15610;22724;17695
+2022;1100;45;Landbruks- og matdepartementet;Større utstyrsanskaffelser og vedlikehold - ordinære forvaltningsorganer, kan overføres, kan nyttes under post 50;7306;2720;10026;4584
+2022;1100;50;Landbruks- og matdepartementet;Større utstyrsanskaffelser og vedlikehold - forvaltningsorganer med særskilte fullmakter;0;286;286;286
+2022;1112;50;Kunnskapsutvikling og beredskap m.m. på matområdet;Kunnskapsutvikling, formidling og beredskap, Veterinærinstituttet;0;104355;104355;104355
+2022;1115;1;Mattilsynet;Driftsutgifter;29587;1451325;1480912;1462172
+2022;1115;22;Mattilsynet;Reguleringspremie til kommunale og fylkeskommunale pensjonskasser;151;13185;13336;11119
+2022;1115;71;Mattilsynet;Tilskudd til erstatninger, overslagsbevilgning;0;49200;49200;39983
+2022;1136;50;Kunnskapsutvikling m.m.;Kunnskapsutvikling, formidling og beredskap, Norsk institutt for bioøkonomi;0;248552;248552;248552
+2022;1137;50;Forskning og innovasjon;Forskningsaktivitet, Norges forskningsråd;0;206290;206290;206290
+2022;1137;51;Forskning og innovasjon;Grunnbevilgninger m.m., Norges forskningsråd;0;194486;194486;194486
+2022;1137;54;Forskning og innovasjon;Næringsrettet matforskning m.m.;0;199900;199900;207133
+2022;1137;70;Forskning og innovasjon;Innovasjonsaktivitet m.m., kan overføres;0;3000;3000;3000
+2022;1137;71;Forskning og innovasjon;Bioøkonomiordningen, kan overføres;572;0;572;545
+2022;1138;70;Støtte til organisasjoner m.m.;Støtte til organisasjoner;0;48302;48302;48302
+2022;1138;71;Støtte til organisasjoner m.m.;Internasjonalt skogpolitisk samarbeid - organisasjoner og prosesser, kan overføres;300;1298;1598;1400
+2022;1138;72;Støtte til organisasjoner m.m.;Stiftelsen Norsk senter for økologisk landbruk;0;7927;7927;7927
+2022;1139;71;Genressurser, miljø- og ressursregistreringer;Tilskudd til genressursforvaltning og miljøtiltak, kan overføres;10324;30081;40405;28099
+2022;1140;1;Høstbare viltressurser - forvaltning og tilskudd til viltformål (Viltfondet) m.m.;Driftsutgifter;599;15829;16428;15653
+2022;1140;21;Høstbare viltressurser - forvaltning og tilskudd til viltformål (Viltfondet) m.m.;Spesielle driftsutgifter;1332;31683;33015;31496
+2022;1140;71;Høstbare viltressurser - forvaltning og tilskudd til viltformål (Viltfondet) m.m.;Tilskudd til viltformål, kan overføres;3176;36778;39954;39207
+2022;1141;23;Høstbare viltressurser - jegerprøve, tilskudd til organisasjoner m.m.;Jegerprøve m.m., kan overføres;0;3701;3701;4526
+2022;1141;75;Høstbare viltressurser - jegerprøve, tilskudd til organisasjoner m.m.;Organisasjoner - høstbare viltressurser;0;8013;8013;8013
+2022;1142;1;Landbruksdirektoratet;Driftsutgifter;9016;244452;253468;251395
+2022;1142;45;Landbruksdirektoratet;Større utstyrsanskaffelser og vedlikehold, kan overføres;2969;1051;4020;3443
+2022;1142;50;Landbruksdirektoratet;Arealressurskart;0;7592;7592;7592
+2022;1142;60;Landbruksdirektoratet;Tilskudd til veterinærdekning;0;179494;179494;178438
+2022;1142;70;Landbruksdirektoratet;Tilskudd til fjellstuer;0;816;816;816
+2022;1142;71;Landbruksdirektoratet;Tiltak for bærekraftig reindrift, kan overføres;646;18000;18646;18604
+2022;1142;72;Landbruksdirektoratet;Erstatninger ved ekspropriasjon og leie av rett til reinbeite, overslagsbevilgning;0;520;520;530
+2022;1142;73;Landbruksdirektoratet;Tilskudd til erstatninger m.m. etter offentlige pålegg i plante- og husdyrproduksjon, overslagsbevilgning;0;49010;49010;29269
+2022;1142;74;Landbruksdirektoratet;Kompensasjon til dyreeiere som blir pålagt beitenekt;0;1000;1000;0
+2022;1142;75;Landbruksdirektoratet;Stønad til jordbruks- og veksthusnæringen for ekstraordinære strømutgifter, overslagsbevilgning;0;950000;950000;779695
+2022;1142;77;Landbruksdirektoratet;Tilskudd til kompensasjon ved avvikling av pelsdyrhold, kan overføres;369727;1470000;1839727;221695
+2022;1142;78;Landbruksdirektoratet;Tilskudd til omstilling ved avvikling av pelsdyrhold, kan overføres;85595;15520;101115;25292
+2022;1142;80;Landbruksdirektoratet;Radioaktivitetstiltak, kan overføres;0;0;0;0
+2022;1148;71;Naturskade - erstatninger;Naturskade - erstatninger, overslagsbevilgning;0;64700;64700;40882
+2022;1149;51;Verdiskapings- og utviklingstiltak i landbruket;Tilskudd til Utviklingsfondet for skogbruket;0;4943;4943;4943
+2022;1149;71;Verdiskapings- og utviklingstiltak i landbruket;Tilskudd til verdiskapingstiltak i skogbruket, kan overføres;19155;61174;80329;68065
+2022;1149;73;Verdiskapings- og utviklingstiltak i landbruket;Tilskudd til skog-, klima- og energitiltak, kan overføres;8127;55852;63979;44073
+2022;1150;21;Til gjennomføring av jordbruksavtalen m.m.;Spesielle driftsutgifter, kan overføres;6188;16612;22800;15834
+2022;1150;50;Til gjennomføring av jordbruksavtalen m.m.;Tilskudd til Landbrukets utviklingsfond;0;1635823;1635823;1635823
+2022;1150;70;Til gjennomføring av jordbruksavtalen m.m.;Markedstiltak, kan overføres;6781;254619;261400;258678
+2022;1150;71;Til gjennomføring av jordbruksavtalen m.m.;Tilskudd ved avlingssvikt, overslagsbevilgning;0;87900;87900;93890
+2022;1150;73;Til gjennomføring av jordbruksavtalen m.m.;Pristilskudd, overslagsbevilgning;0;4859090;4859090;4830023
+2022;1150;74;Til gjennomføring av jordbruksavtalen m.m.;Direkte tilskudd, kan overføres;18658;12079942;12098600;12081694
+2022;1150;77;Til gjennomføring av jordbruksavtalen m.m.;Utviklingstiltak, kan overføres;15686;276614;292300;285578
+2022;1150;78;Til gjennomføring av jordbruksavtalen m.m.;Velferdsordninger, kan overføres;15779;1520349;1536128;1521826
+2022;1151;51;Til gjennomføring av reindriftsavtalen;Tilskudd til Utviklings- og investeringsfondet;0;90006;90006;90006
+2022;1151;72;Til gjennomføring av reindriftsavtalen;Tilskudd til organisasjonsarbeid;0;7300;7300;7250
+2022;1151;75;Til gjennomføring av reindriftsavtalen;Kostnadssenkende og direkte tilskudd, kan overføres;7107;93593;100700;91407
+2022;1151;79;Til gjennomføring av reindriftsavtalen;Velferdsordninger, kan overføres;399;3601;4000;3335
+2022;1161;70;Myndighetsoppgaver og sektorpolitiske oppgaver på statsgrunn;Tilskudd til Statskog SFs myndighetsoppgaver og sektorpolitiske oppgaver;0;13968;13968;13968
+2022;1161;75;Myndighetsoppgaver og sektorpolitiske oppgaver på statsgrunn;Tilskudd til oppsyn i statsallmenninger;0;9980;9980;9980
+2022;1162;90;Statskog SF - Forvaltning av statlig eierskap;Lån til Statskog SF;0;300000;300000;300000
+2022;1162;95;Statskog SF - Forvaltning av statlig eierskap;Innskudd til egenkapital i Statskog SF;0;2324900;2324900;2324900
+2022;1300;1;Samferdselsdepartementet;Driftsutgifter;9729;172570;182299;174744
+2022;1300;70;Samferdselsdepartementet;Tilskudd til internasjonale organisasjoner;0;29300;29300;27471
+2022;1300;71;Samferdselsdepartementet;Tilskudd til trafikksikkerhetsformål mv.;0;77100;77100;76625
+2022;1300;72;Samferdselsdepartementet;Tilskudd til samferdselsberedskap;0;750;750;750
+2022;1301;21;Forskning og utvikling mv.;Utredninger vedrørende miljø, trafikksikkerhet mv.;0;12100;12100;11709
+2022;1301;50;Forskning og utvikling mv.;Samferdselsforskning, kan overføres;0;135500;135500;135500
+2022;1301;70;Forskning og utvikling mv.;Pilotprosjekter for fossilfrie anleggsplasser, kan overføres;0;62000;62000;20514
+2022;1310;70;Flytransport;Kjøp av innenlandske flyruter, kan overføres;0;818200;818200;798236
+2022;1313;1;Luftfartstilsynet;Driftsutgifter;12955;276507;289462;286583
+2022;1314;1;Statens havarikommisjon;Driftsutgifter;4475;90444;94919;92546
+2022;1315;70;Tilskudd til Avinor AS;Tilskudd;0;0;0;0
+2022;1315;71;Tilskudd til Avinor AS;Tilskudd til pålagte oppgaver;54000;50000;104000;104000
+2022;1320;1;Statens vegvesen;Driftsutgifter;193479;4135984;4329463;4286194
+2022;1320;22;Statens vegvesen;Drift og vedlikehold av riksveier, kan overføres, kan nyttes under post 29 og post 30;53670;8451000;8504670;8436601
+2022;1320;28;Statens vegvesen;Trafikant- og kjøretøytilsyn, kan overføres;57599;2192800;2250399;2233563
+2022;1320;29;Statens vegvesen;OPS-prosjekter, kan overføres, kan nyttes under post 30;82304;1847400;1929704;1946142
+2022;1320;30;Statens vegvesen;Riksveiinvesteringer, kan overføres, kan nyttes under post 22, post 29 og post 36 og kap. 1332, post 66;475792;12433000;12908792;12980796
+2022;1320;36;Statens vegvesen;E16 over Filefjell, kan overføres;0;13000;13000;13000
+2022;1320;61;Statens vegvesen;Rentekompensasjon for transporttiltak i fylkene;0;150200;150200;150200
+2022;1320;63;Statens vegvesen;Tilskudd til gang- og sykkelveier;21900;0;21900;21900
+2022;1320;64;Statens vegvesen;Utbedring på fylkesveier for tømmertransport, kan overføres;38116;10500;48616;18377
+2022;1320;65;Statens vegvesen;Tilskudd til fylkesveier, kan overføres;36275;418600;454875;329004
+2022;1320;66;Statens vegvesen;Tilskudd til tryggere skoleveier og nærmiljøer, kan overføres;0;20000;20000;12921
+2022;1320;72;Statens vegvesen;Tilskudd til riksveiferjedriften, kan overføres;109791;2639400;2749191;2764418
+2022;1320;73;Statens vegvesen;Tilskudd for reduserte bompengetakster utenfor byområdene;0;1041500;1041500;1041499
+2022;1321;70;Nye Veier AS;Tilskudd til Nye Veier AS;0;5935500;5935500;5935500
+2022;1321;71;Nye Veier AS;Tilskudd til særskilte infrastrukturprosjekter;0;500000;500000;500000
+2022;1323;1;Vegtilsynet;Driftsutgifter;171;19363;19534;19206
+2022;1330;60;Særskilte transporttiltak;Utvidet TT-ordning for brukere med særskilte behov, kan overføres;50000;308400;358400;210545
+2022;1330;70;Særskilte transporttiltak;Kjøp av sjøtransporttjenester på strekningen Bergen-Kirkenes;0;888900;888900;838972
+2022;1330;71;Særskilte transporttiltak;Tilskudd til kommersielle buss- og båtruter som følge av smitteverntiltak, kan overføres;0;20000;20000;21541
+2022;1330;76;Særskilte transporttiltak;Reiseplanlegger og elektronisk billettering, kan overføres;8083;81800;89883;73930
+2022;1330;77;Særskilte transporttiltak;Kjøp av tjenester fra Entur AS;0;19400;19400;19400
+2022;1330;78;Særskilte transporttiltak;Tettere samarbeid om data;0;15000;15000;15000
+2022;1332;63;Transport i byområder mv.;Særskilt tilskudd til store kollektivprosjekter, kan overføres;448476;1950400;2398876;2041611
+2022;1332;65;Transport i byområder mv.;Konkurransen Smartere transport, kan overføres;0;15600;15600;14100
+2022;1332;66;Transport i byområder mv.;Tilskudd til byområder, kan overføres;154382;2514100;2668482;2575056
+2022;1352;1;Jernbanedirektoratet;Driftsutgifter;19043;378573;397616;369865
+2022;1352;21;Jernbanedirektoratet;Spesielle driftsutgifter - utredninger, kan overføres;15000;105600;120600;66446
+2022;1352;70;Jernbanedirektoratet;Kjøp av persontransport med tog, kan overføres, kan nyttes under post 71;490108;5281300;5771408;4858329
+2022;1352;71;Jernbanedirektoratet;Kjøp av infrastrukturtjenester - drift og vedlikehold, kan nyttes under post 70;0;7319751;7319751;7319751
+2022;1352;73;Jernbanedirektoratet;Kjøp av infrastrukturtjenester - investeringer, kan nyttes under post 74;1069922;19075500;20145422;20130025
+2022;1352;74;Jernbanedirektoratet;Tilskudd til togmateriell mv.;0;199100;199100;138497
+2022;1352;75;Jernbanedirektoratet;Tilskudd til godsoverføring fra vei til jernbane;0;92300;92300;92300
+2022;1352;76;Jernbanedirektoratet;Tilskudd til kulturminner i jernbanesektoren;0;25000;25000;24564
+2022;1354;1;Statens jernbanetilsyn;Driftsutgifter;3283;99252;102535;100094
+2022;1356;95;Bane NOR SF;Kapitalinnskudd;0;7200;7200;7200
+2022;1370;70;Posttjenester;Kjøp av posttjenester, kan overføres;5300;945600;950900;945642
+2022;1400;1;Klima- og miljødepartementet;Driftsutgifter;10077;291481;301558;294982
+2022;1400;21;Klima- og miljødepartementet;Spesielle driftsutgifter;3076;86523;89599;84656
+2022;1400;50;Klima- og miljødepartementet;Helhetlig profilering, grønne løsninger;0;10757;10757;10757
+2022;1400;70;Klima- og miljødepartementet;Frivillige klima- og miljøorganisasjoner samt klima- og miljøstiftelser;0;53907;53907;53907
+2022;1400;71;Klima- og miljødepartementet;Internasjonale organisasjoner;0;88814;88814;88809
+2022;1400;74;Klima- og miljødepartementet;Tilskudd til AMAP, kan overføres;60;5296;5356;5296
+2022;1400;76;Klima- og miljødepartementet;Støtte til nasjonale og internasjonale miljøtiltak, kan overføres;13133;135272;148405;135425
+2022;1410;21;Kunnskap om klima og miljø;Miljødata;8534;414306;422840;421041
+2022;1410;23;Kunnskap om klima og miljø;MAREANO, kan overføres;9268;52730;61998;54957
+2022;1410;50;Kunnskap om klima og miljø;Grunnbevilgninger under Norges forskningsråd til miljøforskningsinstituttene;0;221190;221190;221190
+2022;1410;51;Kunnskap om klima og miljø;Forskningsprogrammer under Norges forskningsråd;0;384190;384190;384190
+2022;1410;53;Kunnskap om klima og miljø;Internasjonalt samarbeid om miljøforskning;0;7419;7419;7419
+2022;1410;70;Kunnskap om klima og miljø;Nasjonale oppgaver ved miljøforskningsinstituttene;0;41156;41156;41157
+2022;1410;72;Kunnskap om klima og miljø;Tilskudd til NORCE - Senter for biosikkerhet;0;5448;5448;5448
+2022;1411;1;Artsdatabanken;Driftsutgifter;591;33097;33688;31995
+2022;1411;21;Artsdatabanken;Spesielle driftsutgifter, kan overføres, kan nyttes under post 70;0;10656;10656;10488
+2022;1411;70;Artsdatabanken;Tilskudd til arter og naturtyper, kan overføres, kan nyttes under post 21;477;27159;27636;26297
+2022;1412;50;Meteorologiformål;Meteorologisk institutt;0;374785;374785;374785
+2022;1412;70;Meteorologiformål;Internasjonale samarbeidsprosjekter;0;119119;119119;118496
+2022;1420;1;Miljødirektoratet;Driftsutgifter;30520;738581;769101;771078
+2022;1420;21;Miljødirektoratet;Spesielle driftsutgifter;16787;300033;316820;306690
+2022;1420;22;Miljødirektoratet;Statlige vannmiljøtiltak;8642;284449;293091;280229
+2022;1420;23;Miljødirektoratet;Oppdrags- og gebyrrelatert virksomhet, kan overføres;0;155208;155208;137383
+2022;1420;30;Miljødirektoratet;Statlige erverv, bevaring av viktige friluftslivsområder, kan overføres;1397;26891;28288;19144
+2022;1420;31;Miljødirektoratet;Tiltak i verneområder, kan overføres;3922;93419;97341;89186
+2022;1420;32;Miljødirektoratet;Statlige erverv, fylkesvise verneplaner, kan overføres;5840;1735;7575;2315
+2022;1420;33;Miljødirektoratet;Statlige erverv, nytt landbasert vern, kan overføres;166;4219;4385;2626
+2022;1420;34;Miljødirektoratet;Statlige erverv, nasjonalparker, kan overføres;5726;6968;12694;9940
+2022;1420;35;Miljødirektoratet;Statlige erverv, skogvern, kan overføres;1129;435727;436856;435479
+2022;1420;36;Miljødirektoratet;Statlige erverv, marint vern, kan overføres;4910;0;4910;4158
+2022;1420;37;Miljødirektoratet;Skogplanting, videreføring av pilotprosjekt for stedegne treslag, kan overføres;4000;0;4000;100
+2022;1420;38;Miljødirektoratet;Restaurering av myr og annen våtmark, kan overføres;18460;41090;59550;34181
+2022;1420;39;Miljødirektoratet;Oppryddingstiltak, kan overføres, kan nyttes under postene 69 og 79;0;12483;12483;-150
+2022;1420;60;Miljødirektoratet;Tilskudd til ivaretakelse av naturmangfold i kommuneplanlegging;0;3026;3026;2726
+2022;1420;61;Miljødirektoratet;Tilskudd til klimatiltak og klimatilpasning, kan overføres;22291;165938;188229;145864
+2022;1420;62;Miljødirektoratet;Tilskudd til grønn skipsfart, kan overføres;7147;53157;60304;47188
+2022;1420;63;Miljødirektoratet;Returordning for kasserte fritidsbåter;0;100;100;0
+2022;1420;64;Miljødirektoratet;Skrantesykeprøver fra fallvilt;0;1200;1200;1275
+2022;1420;66;Miljødirektoratet;Tilskudd til kommuner for å bedre tilgangen til strandsonen langs Oslofjorden;0;3000;3000;1938
+2022;1420;69;Miljødirektoratet;Oppryddingstiltak, kan overføres, kan nyttes under postene 39 og 79;48322;82662;130984;74713
+2022;1420;70;Miljødirektoratet;Tilskudd til vannmiljøtiltak, kan overføres;6815;61905;68720;62486
+2022;1420;71;Miljødirektoratet;Marin forsøpling, kan overføres;7260;50290;57550;50858
+2022;1420;72;Miljødirektoratet;Erstatning for beitedyr tatt av rovvilt, overslagsbevilgning;0;144548;144548;140554
+2022;1420;73;Miljødirektoratet;Tilskudd til rovvilttiltak, kan overføres;9153;79575;88728;82788
+2022;1420;74;Miljødirektoratet;CO2-kompensasjonsordning for industrien;0;3700000;3700000;3540707
+2022;1420;75;Miljødirektoratet;Utbetaling for vrakpant og tilskudd til kjøretøy og fritidsbåter, overslagsbevilgning;0;523500;523500;444871
+2022;1420;76;Miljødirektoratet;Refusjonsordninger, overslagsbevilgning;0;207500;207500;210084
+2022;1420;77;Miljødirektoratet;Diverse organisasjoner og stiftelser m.m.;0;16843;16843;16843
+2022;1420;78;Miljødirektoratet;Friluftsformål, kan overføres;9457;179798;189255;183051
+2022;1420;79;Miljødirektoratet;Oppryddingstiltak, kan overføres, kan nyttes under postene 39 og 69;100;450;550;120
+2022;1420;81;Miljødirektoratet;Naturarv og kulturlandskap, kan overføres;2099;68527;70626;65144
+2022;1420;82;Miljødirektoratet;Tilskudd til truede arter og naturtyper, kan overføres;2145;43919;46064;44875
+2022;1420;83;Miljødirektoratet;Tilskudd til tiltak mot fremmede arter, kan overføres;115;4104;4219;4218
+2022;1420;84;Miljødirektoratet;Internasjonalt samarbeid;0;5651;5651;5659
+2022;1420;85;Miljødirektoratet;Naturinformasjonssentre, kan overføres;1727;84801;86528;85960
+2022;1422;21;Miljøvennlig skipsfart;Spesielle driftsutgifter;201;8268;8469;8094
+2022;1422;70;Miljøvennlig skipsfart;Tilskudd til private, kan nyttes under post 21;0;33025;33025;33025
+2022;1423;1;Radioaktiv forurensning i det ytre miljø;Driftsutgifter;948;37316;38264;35968
+2022;1424;1;Senter mot marin forsøpling;Driftsutgifter;0;40795;40795;39300
+2022;1424;21;Senter mot marin forsøpling;Spesielle driftsutgifter;0;1000;1000;1000
+2022;1425;21;Fisketiltak;Spesielle driftsutgifter;0;300;300;298
+2022;1425;70;Fisketiltak;Tilskudd til fiskeformål, kan overføres;237;14743;14980;14950
+2022;1428;50;Enova SF;Overføring til Klima- og energifondet;0;4134013;4134013;4136706
+2022;1428;51;Enova SF;Midlertidig energitilskuddsordning til næringslivet ifb. høye strømpriser;0;1600000;1600000;1600000
+2022;1429;1;Riksantikvaren;Driftsutgifter;7436;153489;160925;155741
+2022;1429;21;Riksantikvaren;Spesielle driftsutgifter;1563;31155;32718;32107
+2022;1429;22;Riksantikvaren;Flerårige prosjekter kulturminneforvaltning, kan overføres;16004;27104;43108;30929
+2022;1429;60;Riksantikvaren;Kulturminnearbeid i kommunene;0;8824;8824;8724
+2022;1429;70;Riksantikvaren;Tilskudd til automatisk fredete og andre arkeologiske kulturminner, kan overføres;12;39026;39038;39028
+2022;1429;71;Riksantikvaren;Tilskudd til fredete kulturminner i privat eie, kulturmiljøer og kulturlandskap, kan overføres;3181;142759;145940;143621
+2022;1429;72;Riksantikvaren;Tilskudd til tekniske og industrielle kulturminner, kan overføres;482;58554;59036;58732
+2022;1429;73;Riksantikvaren;Tilskudd til bygninger og anlegg fra middelalderen og brannsikring, kan overføres;32533;57172;89705;59082
+2022;1429;74;Riksantikvaren;Tilskudd til fartøyvern, kan overføres;1105;72605;73710;73697
+2022;1429;75;Riksantikvaren;Tilskudd til fartøyvernsentrene, kan overføres;5401;15557;20958;16756
+2022;1429;77;Riksantikvaren;Tilskudd til verdiskapningsarbeid på kulturminneområdet, kan overføres;4166;8446;12612;7655
+2022;1429;79;Riksantikvaren;Tilskudd til verdensarven, kan overføres;0;57902;57902;55905
+2022;1432;50;Norsk kulturminnefond;Til disposisjon for kulturminnetiltak;0;121276;121276;121276
+2022;1471;1;Norsk Polarinstitutt;Driftsutgifter;5409;243062;248471;258722
+2022;1471;21;Norsk Polarinstitutt;Spesielle driftsutgifter, kan overføres;11366;121564;132930;145452
+2022;1471;50;Norsk Polarinstitutt;Stipend;0;546;546;546
+2022;1472;50;Svalbards miljøvernfond;Overføringer til Svalbards miljøvernfond;0;10329;10329;15762
+2022;1473;70;Kings Bay AS;Tilskudd;0;43946;43946;43946
+2022;1474;1;Fram - Nordområdesenter for klima- og miljøforskning;Driftsutgifter, kan nyttes under postene 50 og 70;0;252;252;166
+2022;1474;50;Fram - Nordområdesenter for klima- og miljøforskning;Tilskudd til statlige mottakere, kan overføres, kan nyttes under post 70;0;25020;25020;32025
+2022;1474;70;Fram - Nordområdesenter for klima- og miljøforskning;Tilskudd til private mottakere, kan overføres, kan nyttes under post 50;330;29001;29331;22276
+2022;1481;1;Klimakvoter;Driftsutgifter, kan overføres;0;311;311;182
+2022;1481;22;Klimakvoter;Internasjonalt samarbeid om utslippsreduksjoner, kan overføres;0;85000;85000;80124
+2022;1482;1;Internasjonale klima- og utviklingstiltak;Driftsutgifter;5017;101435;106452;103235
+2022;1482;73;Internasjonale klima- og utviklingstiltak;Klima- og skogsatsingen, kan overføres;111615;2681543;2793158;2790035
+2022;20;1;Statsministerens kontor;Driftsutgifter;4728;96173;100901;97428
+2022;20;21;Statsministerens kontor;Spesielle driftsutgifter, Koronakommisjonen, kan overføres;8946;2000;10946;10632
+2022;21;1;Statsrådet;Driftsutgifter;8862;189569;198431;190780
+2022;24;1;Regjeringsadvokaten;Driftsutgifter;5179;112540;117719;110577
+2022;24;21;Regjeringsadvokaten;Spesielle driftsutgifter;614;10100;10714;12765
+2022;41;1;Stortinget;Driftsutgifter;48470;1017185;1065655;1029017
+2022;41;21;Stortinget;Spesielle driftsutgifter, kan overføres;2750;5200;7950;5871
+2022;41;45;Stortinget;Større utstyrsanskaffelser og vedlikehold, kan overføres;100469;147400;247869;145725
+2022;41;50;Stortinget;Sannhets- og forsoningskommisjonen;0;10000;10000;10000
+2022;41;70;Stortinget;Tilskudd til partigruppene;0;224600;224600;223863
+2022;41;71;Stortinget;Tilskudd til Alfred Nobels minnestiftelse, kan overføres;0;300000;300000;300000
+2022;41;72;Stortinget;Tilskudd til Det Norske Nobelinstitutts bibliotek;0;1500;1500;1500
+2022;41;73;Stortinget;Kontingenter, internasjonale delegasjoner;0;16500;16500;14698
+2022;41;74;Stortinget;Reisetilskudd til skoler;0;5400;5400;5289
+2022;42;1;Stortingets ombudsnemnd for Forsvaret;Driftsutgifter;254;7766;8020;7726
+2022;43;1;Stortingets ombud for kontroll med forvaltningen;Driftsutgifter;3041;95683;98724;99430
+2022;44;1;Stortingets kontrollutvalg for etterretnings-, overvåkings- og sikkerhetstjeneste;Driftsutgifter;1730;35105;36835;35095
+2022;45;1;Norges institusjon for menneskerettigheter;Driftsutgifter;475;26040;26515;26970
+2022;51;1;Riksrevisjonen;Driftsutgifter;28088;572871;600959;583702
+2022;51;75;Riksrevisjonen;Internasjonale organisasjoner og nettverk;0;28600;28600;28600
+2022;1600;1;Finansdepartementet;Driftsutgifter;19382;405985;425367;402780
+2022;1600;21;Finansdepartementet;Spesielle driftsutgifter, kan overføres;41440;64200;105640;70205
+2022;1600;70;Finansdepartementet;Forskning på og allmennopplysning om finansmarkedet;0;13900;13900;13900
+2022;1602;1;Finanstilsynet;Driftsutgifter;13777;446552;460329;442534
+2022;1602;45;Finanstilsynet;Større utstyrsanskaffelser og vedlikehold, kan overføres;3106;35300;38406;25441
+2022;1605;1;Direktoratet for forvaltning og økonomistyring;Driftsutgifter;37537;949827;987364;986134
+2022;1605;22;Direktoratet for forvaltning og økonomistyring;Opplæringskontoret OK stat;0;9248;9248;11425
+2022;1605;45;Direktoratet for forvaltning og økonomistyring;Større utstyrsanskaffelser og vedlikehold, kan overføres;8018;17500;25518;23546
+2022;1610;1;Tolletaten;Driftsutgifter;56392;1668207;1724599;1680207
+2022;1610;45;Tolletaten;Større utstyrsanskaffelser og vedlikehold, kan overføres;93039;171600;264639;166434
+2022;1618;1;Skatteetaten;Driftsutgifter;219530;7325305;7544835;7252866
+2022;1618;21;Skatteetaten;Spesielle driftsutgifter;11350;130000;141350;115349
+2022;1618;22;Skatteetaten;Større IT-prosjekter, kan overføres;58400;601800;660200;427033
+2022;1618;23;Skatteetaten;Spesielle driftsutgifter, a-ordningen;4835;97638;102473;101779
+2022;1618;45;Skatteetaten;Større utstyrsanskaffelser og vedlikehold, kan overføres;19179;143400;162579;153080
+2022;1618;70;Skatteetaten;Tilskudd;0;6433;6433;6434
+2022;1619;1;Skatteklagenemnda;Driftsutgifter;2469;73479;75948;73521
+2022;1620;1;Statistisk sentralbyrå;Driftsutgifter;30829;657559;688388;654405
+2022;1620;21;Statistisk sentralbyrå;Spesielle driftsutgifter, kan overføres;2233;244194;246427;252461
+2022;1620;45;Statistisk sentralbyrå;Større utstyrsanskaffelser og vedlikehold, kan overføres;2425;3600;6025;4852
+2022;1632;61;Kompensasjon for merverdiavgift;Tilskudd til kommuner og fylkeskommuner, overslagsbevilgning;0;29000000;29000000;29612227
+2022;1632;72;Kompensasjon for merverdiavgift;Tilskudd til private og ideelle virksomheter, overslagsbevilgning;0;2400000;2400000;2423824
+2022;1633;1;Nettoordning, statlig betalt merverdiavgift;Driftsutgifter, overslagsbevilgning;0;9100000;9100000;9038428
+2022;1634;21;Kompensasjon for inntektssvikt som følge av virusutbruddet;Spesielle driftsutgifter;5850;30000;35850;27148
+2022;1634;70;Kompensasjon for inntektssvikt som følge av virusutbruddet;Tilskudd til støtteberettigete virksomheter, overslagsbevilgning;0;22900;22900;22807
+2022;1634;71;Kompensasjon for inntektssvikt som følge av virusutbruddet;Kompensasjonsordning for arbeidsgivere i tiltakssonen og på Svalbard;0;100;100;17
+2022;1634;72;Kompensasjon for inntektssvikt som følge av virusutbruddet;Støtte for å ta permitterte tilbake i jobb, overslagsbevilgning;0;2600;2600;3703
+2022;1634;73;Kompensasjon for inntektssvikt som følge av virusutbruddet;Lønnsstøtte til foretak rammet av smitteverntiltak, overslagsbevilgning;0;1090000;1090000;1080475
+2022;1645;23;Statlig garantiordning for lån til små og mellomstore bedrifter;Spesielle driftsutgifter til administrasjon av statlig garantiordning for små og mellomstore bedrifter;0;0;0;0
+2022;1650;88;Statsgjeld, renter mv.;Renter og provisjon mv. på utenlandsk statsgjeld, overslagsbevilgning;0;-219;-219;-207
+2022;1650;89;Statsgjeld, renter mv.;Renter og provisjon mv. på innenlandsk statsgjeld, overslagsbevilgning;0;8246100;8246100;7992608
+2022;1651;98;Statsgjeld, avdrag og innløsning;Avdrag på innenlandsk statsgjeld, overslagsbevilgning;0;5543000;5543000;9543000
+2022;2800;50;Statens pensjonsfond utland;Overføring til fondet;0;1315568500;1315568500;1285222572
+2022;2800;96;Statens pensjonsfond utland;Finansposter overført til fondet;0;83496100;83496100;83496088
+2022;1700;1;Forsvarsdepartementet;Driftsutgifter;45286;678770;724056;706591
+2022;1700;21;Forsvarsdepartementet;Spesielle driftsutgifter, kan overføres, overslagsbevilgning;0;140719;140719;118122
+2022;1700;22;Forsvarsdepartementet;IKT-virksomhet, kan overføres;0;431673;431673;375193
+2022;1700;43;Forsvarsdepartementet;Til disposisjon for Forsvarsdepartementet, kan overføres;5680;1500;7180;5025
+2022;1700;52;Forsvarsdepartementet;Overføringer til statlige forvaltningsorganer;0;19300;19300;19848
+2022;1700;60;Forsvarsdepartementet;Overføringer til kommuner og fylkeskommuner;0;600;600;600
+2022;1700;71;Forsvarsdepartementet;Overføringer til andre, kan overføres;3895;81892;85787;78717
+2022;1700;73;Forsvarsdepartementet;Forskning og utvikling, kan overføres;66687;150090;216777;138974
+2022;1700;78;Forsvarsdepartementet;Norges tilskudd til NATOs og internasjonale driftsbudsjetter, kan overføres;22075;979810;1001885;970778
+2022;1700;79;Forsvarsdepartementet;Militær støtte til Ukraina, kan nyttes under kap. 1720, post 01;0;2239250;2239250;2239251
+2022;1710;1;Forsvarsbygg og nybygg og nyanlegg;Driftsutgifter, kan overføres;315350;6743195;7058545;6435037
+2022;1710;47;Forsvarsbygg og nybygg og nyanlegg;Nybygg og nyanlegg, kan overføres;26167;3385372;3411539;3181231
+2022;1716;51;Forsvarets forskningsinstitutt;Tilskudd til Forsvarets forskningsinstitutt;0;274775;274775;264888
+2022;1720;1;Forsvaret;Driftsutgifter;501629;36551044;37052673;36719503
+2022;1720;71;Forsvaret;Overføringer til andre, kan overføres;390;40351;40741;34470
+2022;1735;21;Etterretningstjenesten;Spesielle driftsutgifter;0;2841489;2841489;2841489
+2022;1760;1;Forsvarsmateriell og større anskaffelser og vedlikehold;Driftsutgifter, kan nyttes under kap. 1760, post 45;39220;2224798;2264018;2217718
+2022;1760;44;Forsvarsmateriell og større anskaffelser og vedlikehold;Fellesfinansierte investeringer, nasjonalfinansiert andel, kan overføres;963;177373;178336;138859
+2022;1760;45;Forsvarsmateriell og større anskaffelser og vedlikehold;Større utstyrsanskaffelser og vedlikehold, kan overføres;317500;21363700;21681200;20812486
+2022;1760;48;Forsvarsmateriell og større anskaffelser og vedlikehold;Fellesfinansierte investeringer, fellesfinansiert andel, kan overføres;11265;357235;368500;297927
+2022;1760;75;Forsvarsmateriell og større anskaffelser og vedlikehold;Fellesfinansierte investeringer, Norges tilskudd til NATOs investeringsprogram for sikkerhet, kan overføres, kan nyttes under kap. 1760, post 44;0;133479;133479;133479
+2022;1791;1;Redningshelikoptertjenesten;Driftsutgifter;0;745722;745722;762780
+2022;1800;1;Olje- og energidepartementet;Driftsutgifter;9520;196795;206315;196760
+2022;1800;21;Olje- og energidepartementet;Spesielle driftsutgifter, kan overføres, kan nyttes under postene 50, 71 og 72;17529;43700;61229;28307
+2022;1800;50;Olje- og energidepartementet;Overføring til andre forvaltningsorganer;0;0;0;2899
+2022;1800;70;Olje- og energidepartementet;Tilskudd til internasjonale organisasjoner mv.;0;6800;6800;6608
+2022;1800;71;Olje- og energidepartementet;Norsk Oljemuseum;0;16500;16500;17000
+2022;1800;72;Olje- og energidepartementet;Tilskudd til petroleums- og energiformål, kan overføres, kan nyttes under post 21;0;4000;4000;7029
+2022;1810;1;Oljedirektoratet;Driftsutgifter;14529;322350;336879;333571
+2022;1810;21;Oljedirektoratet;Spesielle driftsutgifter, kan overføres;13481;101500;114981;83864
+2022;1810;23;Oljedirektoratet;Oppdrags- og samarbeidsvirksomhet, kan overføres;0;73500;73500;69459
+2022;1820;1;Norges vassdrags- og energidirektorat;Driftsutgifter;13969;657400;671369;656836
+2022;1820;21;Norges vassdrags- og energidirektorat;Spesielle driftsutgifter, kan overføres;7398;35300;42698;33687
+2022;1820;22;Norges vassdrags- og energidirektorat;Flom- og skredforebygging, kan overføres, kan nyttes under postene 45, 60 og 72;107215;155300;262515;221154
+2022;1820;23;Norges vassdrags- og energidirektorat;Oppdrags- og samarbeidsvirksomhet, kan overføres;6720;60500;67220;57633
+2022;1820;25;Norges vassdrags- og energidirektorat;Krise- og hastetiltak i forbindelse med flom- og skredhendelser;22810;125000;147810;85315
+2022;1820;26;Norges vassdrags- og energidirektorat;Reguleringsmyndigheten for energi;3200;68800;72000;69621
+2022;1820;45;Norges vassdrags- og energidirektorat;Større utstyrsanskaffelser og vedlikehold, kan overføres, kan nyttes under post 22;6619;25600;32219;26298
+2022;1820;60;Norges vassdrags- og energidirektorat;Tilskudd til flom- og skredforebygging, kan overføres, kan nyttes under postene 22 og 72;95769;10000;105769;87694
+2022;1820;72;Norges vassdrags- og energidirektorat;Tilskudd til flom- og skredforebygging, kan overføres, kan nyttes under postene 22 og 60;4608;6000;10608;6194
+2022;1820;73;Norges vassdrags- og energidirektorat;Tilskudd til utjevning av overføringstariffer;0;20000;20000;20000
+2022;1820;74;Norges vassdrags- og energidirektorat;Tilskudd til museums- og kulturminnetiltak, kan overføres;0;7200;7200;7200
+2022;1820;75;Norges vassdrags- og energidirektorat;Stønad til husholdninger for ekstraordinære strømutgifter, overslagsbevilgning;0;33200000;33200000;26421469
+2022;1830;50;Forskning og næringsutvikling;Norges forskningsråd;0;736500;736500;736500
+2022;1830;51;Forskning og næringsutvikling;Infrastruktur og markedsutvikling for hydrogen;0;195000;195000;195000
+2022;1830;70;Forskning og næringsutvikling;Nordisk Energiforskning;0;10000;10000;10073
+2022;1830;72;Forskning og næringsutvikling;Norwegian Energy Partners;0;29000;29000;29000
+2022;1840;50;CO2-håndtering;Forskning, utvikling og demonstrasjon av CO2-håndtering;0;164000;164000;164000
+2022;1840;70;CO2-håndtering;Gassnova SF, kan overføres;0;102000;102000;102083
+2022;1840;71;CO2-håndtering;Teknologisenter Mongstad;0;160000;160000;160000
+2022;1840;72;CO2-håndtering;Langskip - fangst og lagring av CO2, kan overføres;218159;3400000;3618159;3390086
+2022;2309;1;Tilfeldige utgifter;Driftsutgifter;0;50000;50000;1341
+2022;2315;1;Lønnsregulering for arbeidstakere i det statlige tariffområdet;Driftsutgifter;0;0;0;0

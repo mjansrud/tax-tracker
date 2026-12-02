@@ -403,34 +403,39 @@ if (existsSync(join(ROOT, 'data/seed/ytelser.json'))) {
 
 // 5h. Statlige innkjøpere: største leverandører etter tildelt kontraktsverdi i TED (data/kjopere/, fra innhenteren)
 const kjopere: any[] = [];
-if (existsSync(join(ROOT, 'data/kjopere/index.json'))) {
+// Samme format for statlige (data/kjopere) og kommunale innkjøpere (data/kommunale-kjopere). Kommunale kobles til kommune- eller fylkesnoden.
+const kjoperNode = (d: any, NODE: Record<string, string>) => d.budsjett?.kommunenummer ? `kommune-${d.budsjett.kommunenummer}` : d.budsjett?.fylkesnummer ? `fylke-${d.budsjett.fylkesnummer}` : [NODE[d.id], `kap-${d.budsjett?.kapittel}`].find((x) => x && noder[x]) ?? null;
+for (const mappe of ['data/kjopere', 'data/kommunale-kjopere']) if (existsSync(join(ROOT, `${mappe}/index.json`))) {
   const NODE: Record<string, string> = { 'oslo-universitetssykehus': 'hf-993467049', 'st-olavs': 'hf-883974832' };
-  for (const k of readJson<any>('data/kjopere/index.json').kjopere) {
-    const f = `data/kjopere/${k.id}.json`; if (!existsSync(join(ROOT, f))) continue;
+  for (const k of readJson<any>(`${mappe}/index.json`).kjopere) {
+    const f = `${mappe}/${k.id}.json`; if (!existsSync(join(ROOT, f))) continue;
     const d = readJson<any>(f);
-    const node = [NODE[d.id], `kap-${d.budsjett?.kapittel}`].find((x) => x && noder[x]) ?? null;
-    if (!node) feil.push(`Innkjøper ${d.id}: fant ikke noden for kapittel ${d.budsjett?.kapittel}`);
+    const node = kjoperNode(d, NODE);
+    if (!node || !noder[node]) feil.push(`Innkjøper ${d.id}: fant ikke noden ${node ?? 'for kapittel ' + d.budsjett?.kapittel}`);
     const kid = `kjoper-${d.id}`;
     const ted = d.kilder?.['ted-sok'];
     kilder[kid] = { tittel: `TED: kontrakter tildelt av ${d.navn} siden ${d.periode_fra}`, url: 'https://ted.europa.eu/', data: ted?.url, type: 'offentlig_primær', hentet: d.sist_innhentet,
       tabell: ted?.tittel, beregning: 'Summert per leverandør. Kontrakter delt mellom flere vinnere er holdt utenfor «alene»-summen. Tildelt kontraktsverdi, ikke utbetalinger. Rammeavtaler oppgis ofte med maksimal verdi.' };
-    kjopere.push({ id: d.id, navn: d.navn, node, kilde: kid, fra: d.periode_fra, sum: d.sum_kjent_kontraktsverdi_nok, kunngjoringer: d.antall_kunngjoringer,
-      leverandorer: d.leverandorer.length, merknad: d.budsjett?.merknad ?? null, signaler: (d.signaler ?? []).map((s: any) => ({ type: s.type, tekst: s.tekst })),
+    kjopere.push({ id: d.id, navn: d.navn, node, kilde: kid, nivaa: d.budsjett?.nivaa ?? 'stat', fra: d.periode_fra, sum: d.sum_kjent_kontraktsverdi_nok, kunngjoringer: d.antall_kunngjoringer,
+      leverandorer: d.leverandorer.length, merknad: d.budsjett?.merknad ?? null, signaler: (d.signaler ?? []).filter((s: any) => s?.tekst).map((s: any) => ({ type: s.type, tekst: s.tekst })),
       topp: d.leverandorer.slice(0, 25).map((l: any) => ({ orgnr: /^\d{9}$/.test(l.orgnr ?? '') ? l.orgnr : '', navn: l.navn ?? d.aktorer?.[l.orgnr]?.navn ?? `Org.nr. ${l.orgnr}`, land: l.land, sum: l.sum_alene_nok, antall: l.antall_kontrakter, delt: l.sum_delt_nok, ettTilbud: l.ett_tilbud, utenKonk: l.uten_konkurranse })) });
   }
 }
 // På tvers av innkjøperne: de største leverandørene, med felles anskaffelser telt én gang (data/kjopere/leverandorer.json)
-let leverandorer: any = null;
-if (existsSync(join(ROOT, 'data/kjopere/leverandorer.json'))) {
-  const d = readJson<any>('data/kjopere/leverandorer.json');
-  kilder.leverandorer = { tittel: `TED: tildelte kontrakter fra ${d.antall_innkjopere} statlige innkjøpere, samlet per leverandør`, url: 'https://ted.europa.eu/', data: d.kilder?.['ted-sok']?.url, type: 'offentlig_primær', hentet: d.generert,
-    tabell: 'Kontraktstildelinger over EØS-terskelverdi', beregning: d.merknad };
-  leverandorer = { kilde: 'leverandorer', antall: d.antall_leverandorer, sum: d.sum_alene_nok, andelTopp10: d.andel_topp10, innkjopere: d.antall_innkjopere,
+let leverandorer: any = null, leverandorerKommunal: any = null;
+const lesLeverandorer = (mappe: string, kildeId: string, hva: string) => {
+  if (!existsSync(join(ROOT, `${mappe}/leverandorer.json`))) return null;
+  const d = readJson<any>(`${mappe}/leverandorer.json`);
+  kilder[kildeId] = { tittel: `TED: tildelte kontrakter fra ${d.antall_innkjopere} ${hva}, samlet per leverandør`, url: 'https://ted.europa.eu/', data: d.kilder?.['ted-sok']?.url, type: 'offentlig_primær', hentet: d.generert,
+    tabell: 'Kontraktstildelinger over EØS-terskelverdi', beregning: String(d.merknad ?? '').replace(/ i samme mappe/, '').replace(/sum_delt_nok er verdien/, 'Beløpet merket «delt» er verdien') };
+  return { kilde: kildeId, antall: d.antall_leverandorer, sum: d.sum_alene_nok, andelTopp10: d.andel_topp10, innkjopere: d.antall_innkjopere,
     fra: kjopere.map((k) => k.fra).sort()[0] ?? null,
     topp: d.leverandorer.filter((l: any) => l.sum_alene_nok > 0).map((l: any) => ({ orgnr: /^\d{9}$/.test(l.orgnr ?? '') ? l.orgnr : '', navn: l.navn ?? `Org.nr. ${l.orgnr}`, land: l.land ?? null,
       sum: l.sum_alene_nok, delt: l.sum_delt_nok ?? 0, antall: l.antall_kontrakter, ettTilbud: l.ett_tilbud ?? 0, utenKonk: l.uten_konkurranse ?? 0, status: l.status_brreg ?? null,
       kjopere: (l.kjopere ?? []).map((k: any) => ({ id: k.id, navn: k.navn, sum: k.sum_alene_nok, antall: k.antall_kontrakter, node: kjopere.find((x) => x.id === k.id)?.node ?? null })) })) };
-}
+};
+leverandorer = lesLeverandorer('data/kjopere', 'leverandorer', 'statlige innkjøpere');
+leverandorerKommunal = lesLeverandorer('data/kommunale-kjopere', 'leverandorer-kommunal', 'kommuner og fylkeskommuner');
 
 // 5i. Jordbruket: produksjons- og avløsertilskudd per foretak (Landbruksdirektoratet), fylke → foretak
 let landbruk: any = null;
@@ -603,7 +608,7 @@ let tilskudd: any = null;
       // Vises også i Støtte-oversikten, som en giver per post
       stotte ??= { aar: d.aar, kilde: 'tilskudd', tildelinger: 0, givere: [] };
       const forv = [...new Set(p.ordninger.map((o: string) => ordn.get(o)?.forvalter).filter(Boolean))].join(', ');
-      stotte.givere.push({ orgnr: 'tilskudd-' + post, navn: p.ordninger.length === 1 ? ordTxt : `${forv}: ${p.ordninger.length} ordninger`, sum: p.sum, antall: p.antallTildelinger, antallMottakere: p.antallMottakere,
+      stotte.givere.push({ orgnr: 'tilskudd-' + post, navn: p.ordninger.length === 1 ? ordTxt : `${String(noder[id].navn).replace(/,\s*(kan|overslagsbevilgning).*$/i, '').replace(/\s+mv\.$/, '')} (${ordn.get(p.ordninger[0])?.forvalter ?? forv})`, sum: p.sum, antall: p.antallTildelinger, antallMottakere: p.antallMottakere,
         instrument: {}, kilde: 'tilskudd', aar: d.aar, node: id, skatt: false, merknad: `Kap. ${post.replace('.', ', post ')}. Forvaltes av ${forv}. ${ordTxt}.`,
         mottakere: p.topp.map((m: any) => ({ orgnr: m.orgnr, navn: m.navn, sum: m.sum, antall: Object.keys(m.ordninger).length, formaal: Object.keys(m.ordninger).map((o) => ordn.get(o)?.tittel ?? o).join('; '), fylke: m.kommune })),
         resten: { antall: p.rest.antall, sum: p.rest.sum } });
@@ -754,11 +759,11 @@ if (feil.length) {
 
 const graph: Graph = {
   meta: { aar: AAR, generert: new Date().toISOString(), budsjett: 'Saldert budsjett 2026', total: ut, forbruk, versjon: '0.2' },
-  kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, direktorer, kostra, virksomheter, stotte, ytelser, kjopere, leverandorer, landbruk, uh, tilskudd, fylker: fylkeTall, dekning, ufulgt: ufulgt.sort((a, b) => b.belop - a.belop).slice(0, 20), kontroll: { antall: kontroller, bygget: new Date().toISOString().slice(0, 10) },
+  kilder, noder, flyt, relasjoner, signaler, prosjekter, lederlonn, ledere, direktorer, kostra, virksomheter, stotte, ytelser, kjopere, leverandorer, leverandorerKommunal, landbruk, uh, tilskudd, fylker: fylkeTall, dekning, ufulgt: ufulgt.sort((a, b) => b.belop - a.belop).slice(0, 20), kontroll: { antall: kontroller, bygget: new Date().toISOString().slice(0, 10) },
 };
 mkdirSync(join(ROOT, 'public/data'), { recursive: true });
 // Detaljene som bare trengs i paneler og seksjoner lenger ned lastes etter at strømmen vises (detaljer.json)
-const DETALJER = ['stotte', 'kjopere', 'leverandorer', 'landbruk', 'kostra', 'virksomheter'] as const;
+const DETALJER = ['stotte', 'kjopere', 'leverandorer', 'leverandorerKommunal', 'landbruk', 'kostra', 'virksomheter'] as const;
 const detaljer: Record<string, unknown> = {};
 const kjerne: any = { ...graph };
 for (const k of DETALJER) { detaljer[k] = (graph as any)[k]; kjerne[k] = null; }

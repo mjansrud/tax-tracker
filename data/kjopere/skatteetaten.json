@@ -10,7 +10,7 @@
  "periode_fra": "2023-11",
  "sist_innhentet": "2026-12-01",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 8789889505.0,
+ "sum_kjent_kontraktsverdi_nok": 8789889504.0,
  "antall_kunngjoringer": 42,
  "leverandorer": [
   {
@@ -1247,7 +1247,7 @@
    "sum_alene_nok": 0,
    "antall_kontrakter": 1,
    "antall_delte": 1,
-   "sum_delt_nok": 1.0,
+   "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -1260,7 +1260,7 @@
    "sum_alene_nok": 0,
    "antall_kontrakter": 1,
    "antall_delte": 1,
-   "sum_delt_nok": 1.0,
+   "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "ENK",
@@ -2817,7 +2817,7 @@
    "dato": "2025-06-17",
    "leverandor": "881971682",
    "belop_nok": null,
-   "delt_verdi_nok": 0.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 2,
    "antall_tilbud": 2,
    "prosedyre": "neg-w-call",
@@ -2829,7 +2829,7 @@
    "dato": "2025-06-17",
    "leverandor": "945811714",
    "belop_nok": null,
-   "delt_verdi_nok": 0.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 2,
    "antall_tilbud": 2,
    "prosedyre": "neg-w-call",
@@ -2841,11 +2841,12 @@
    "dato": "2025-10-01",
    "leverandor": "867595392",
    "belop_nok": null,
-   "delt_verdi_nok": 1.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 2,
    "antall_tilbud": 2,
    "prosedyre": "open",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 1.0
   },
   {
    "kunngjoring": "776422-2025",
@@ -2853,11 +2854,12 @@
    "dato": "2025-10-01",
    "leverandor": "916329369",
    "belop_nok": null,
-   "delt_verdi_nok": 1.0,
+   "delt_verdi_nok": null,
    "antall_vinnere": 2,
    "antall_tilbud": 2,
    "prosedyre": "open",
-   "type": "can-standard"
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 1.0
   },
   {
    "kunngjoring": "781550-2025",

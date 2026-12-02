@@ -112,6 +112,14 @@
   ],
   "signaler": [
    {
+    "type": "rammevekst",
+    "tekst": "Regjeringen foreslo i 2022 å øke kostnadsrammen fra 2,4 til 3,1 mrd. kr (+29 %, prisnivå ikke oppgitt). Samtidig ble noen kvaliteter og funksjoner i museet og utendørs redusert. Forventet ferdig 2026.",
+    "kilder": [
+     "kud-2022-06-22"
+    ],
+    "sikkerhet": "verifisert"
+   },
+   {
     "type": "lav_konkurranse",
     "kontrakt": "ted-558231-2026",
     "tekst": "«1185602 VTM-BUT K906 Exhibition and effect lighting, the Viking Age Museum Phase 1.» fikk 2 tilbud.",
@@ -119,14 +127,6 @@
      "ted-558231-2026"
     ],
     "opprinnelse": "auto",
-    "sikkerhet": "verifisert"
-   },
-   {
-    "type": "rammevekst",
-    "tekst": "Regjeringen foreslo i 2022 å øke kostnadsrammen fra 2,4 til 3,1 mrd. kr (+29 %, prisnivå ikke oppgitt). Samtidig ble noen kvaliteter og funksjoner i museet og utendørs redusert. Forventet ferdig 2026.",
-    "kilder": [
-     "kud-2022-06-22"
-    ],
     "sikkerhet": "verifisert"
    }
   ],
@@ -226,12 +226,13 @@
   },
   {
    "enhet": "914601290",
-   "rolle": "Varamedlem",
-   "rollekode": "VARA",
+   "rolle": "Regnskapsfører",
+   "rollekode": "REGN",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Alfred Beck"
+    "orgnr": "983338917",
+    "navn": "AZETS INSIGHT AS"
    }
   },
   {
@@ -247,6 +248,37 @@
   },
   {
    "enhet": "914601290",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Alfred Beck"
+   }
+  },
+  {
+   "enhet": "929067576",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Björn Erik Spångmark"
+   }
+  },
+  {
+   "enhet": "929067576",
+   "rolle": "Oppl om foretaket i hjemlandet",
+   "rollekode": "HFOR",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "929070968",
+    "navn": "ERCO LIGHTING AB"
+   }
+  },
+  {
+   "enhet": "929067576",
    "rolle": "Regnskapsfører",
    "rollekode": "REGN",
    "kilde": "brreg",
@@ -254,6 +286,17 @@
    "innehaver": {
     "orgnr": "983338917",
     "navn": "AZETS INSIGHT AS"
+   }
+  },
+  {
+   "enhet": "929067576",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "993606650",
+    "navn": "BDO AS"
    }
   },
   {
@@ -298,49 +341,6 @@
    }
   },
   {
-   "enhet": "929067576",
-   "rolle": "Daglig leder",
-   "rollekode": "DAGL",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Björn Erik Spångmark"
-   }
-  },
-  {
-   "enhet": "929067576",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "993606650",
-    "navn": "BDO AS"
-   }
-  },
-  {
-   "enhet": "929067576",
-   "rolle": "Regnskapsfører",
-   "rollekode": "REGN",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "983338917",
-    "navn": "AZETS INSIGHT AS"
-   }
-  },
-  {
-   "enhet": "929067576",
-   "rolle": "Oppl om foretaket i hjemlandet",
-   "rollekode": "HFOR",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "orgnr": "929070968",
-    "navn": "ERCO LIGHTING AB"
-   }
-  },
-  {
    "enhet": "970999507",
    "rolle": "Daglig leder",
    "rollekode": "DAGL",
@@ -377,6 +377,16 @@
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
+    "person": "Jonas Gunstad"
+   }
+  },
+  {
+   "enhet": "970999507",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
     "person": "Petter Hast-Buringrud"
    }
   },
@@ -392,22 +402,13 @@
   },
   {
    "enhet": "970999507",
-   "rolle": "Styremedlem",
-   "rollekode": "MEDL",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "person": "Jonas Gunstad"
-   }
-  },
-  {
-   "enhet": "970999507",
-   "rolle": "Varamedlem",
-   "rollekode": "VARA",
-   "kilde": "brreg",
-   "sikkerhet": "verifisert",
-   "innehaver": {
-    "person": "Hans Olav Kirkeberg Haugrud"
+    "orgnr": "976389387",
+    "navn": "ERNST & YOUNG AS"
    }
   },
   {
@@ -422,13 +423,12 @@
   },
   {
    "enhet": "970999507",
-   "rolle": "Revisor",
-   "rollekode": "REVI",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
    "kilde": "brreg",
    "sikkerhet": "verifisert",
    "innehaver": {
-    "orgnr": "976389387",
-    "navn": "ERNST & YOUNG AS"
+    "person": "Hans Olav Kirkeberg Haugrud"
    }
   }
  ],
