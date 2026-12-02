@@ -105,7 +105,8 @@ Oljefondet og statsbankenes utlån holdes utenfor. Klassifiseringen summerer til
 - Kontroll: kjønn, alder, utdanning, landbakgrunn og uføregrad summerer til totalen (SSB avrunder små tall, så det tillates et lite avvik).
 - «(prosent)» i SSB 11696 og 11720 er fordelingen av mottakerne, ikke andel av befolkningen. Derfor brukes Navs tabell for fylke og kommune.
 - Fødeland viser antall personer. Land med mange innvandrere i Norge får høye tall også når andelen er vanlig. Andel av befolkningen finnes bare for SSB sine to landgrupper og for innvandringsgrunn.
-- Ingen av dimensjonene er justert for alder. Grupper med eldre befolkning har flere uføre.
+- **Fylke (aldersjustert)** beregnes i `scripts/build-graph.ts` fra «Fylke og alder» (direkte standardisering): fylkets andel i hver aldersgruppe vektes med folketallet i aldersgruppen i hele landet. Folketallet per aldersgruppe er antall mottakere delt på andelen i dimensjonen «alder» (samme kilde og år). Bygget stopper hvis aldersgruppene ikke dekker hverandre. Antallet er det faktiske antallet mottakere.
+- De andre dimensjonene er ikke justert for alder. Grupper med eldre befolkning har flere uføre.
 
 ## Statlige innkjøpere
 - `data/kjopere/` har tildelte kontrakter fra TED for 15 store statlige innkjøpere siden november 2023, summert per leverandør med org.nr. fra Enhetsregisteret.

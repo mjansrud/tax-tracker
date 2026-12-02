@@ -6,10 +6,10 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 
 ## Neste
 - [ ] Flere stønader på valgbare dimensjoner (mønsteret fra uføretrygd og AAP): alderspensjon (SSB har bare 62–74 år, Nav har mer), dagpenger (Nav), sosialhjelp (kommunalt, SSB 08900/05082), barnetrygd og kontantstøtte. Diagnose for alle aldre hvis Nav publiserer det.
-- [ ] Aldersjusterte andeler per fylke og kommune (Nav har en aldersstandardisert fylketabell).
+- [ ] Aldersjusterte andeler per kommune (fylke er ferdig, beregnet fra fylke × alder).
 - [ ] Innsikt: kommuner som skiller seg ut når utgiftsbehovet (kostnadsnøkkelen) er tatt med.
 - [ ] Innsikt: kostnadsvekst i statlige investeringsprosjekter (styringsramme mot prognose i Prop. 1 S).
-- [ ] De største postene som ikke er fulgt til mottaker (vises under «Hvor langt kan pengene følges?»): integreringstilskudd per kommune.
+- [ ] De største postene som ikke er fulgt til mottaker (vises under «Hvor langt kan pengene følges?»): integreringstilskudd per kommune (kap. 671.60, 17 mrd). IMDi viser utbetalinger per kommune på imdi.no, men har ikke et dokumentert, åpent datasett; spør IMDi om uttrekk.
 - [ ] Tilskudd (post 70–89) til navngitte mottakere: pristilskudd i jordbruket (post 1150.73), Norad (bistandstråden). Kulturrådet og direkte tilskudd i jordbruket er ferdig. Én kilde om gangen, med kontrollsum mot posten.
 - [ ] Bistand (kap. 150–172) ned til organisasjon og land (egen tråd, Norads statistikk).
 - [ ] Folketrygden: foreldrepenger og fordeling på alder og kommune (antall og snitt for de store ytelsene er ferdig, fra SSB 07778).
@@ -22,6 +22,7 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 - [ ] Tilgjengelighet: flyten har tastaturnavigasjon. Siden har ikke mørk modus; vurder om det trengs.
 
 ## Ferdig
+- [x] Uføretrygd og AAP: «Fylke (aldersjustert)», direkte standardisert mot landets alderssammensetning
 - [x] Lederlønn over år: tidligere år med beløp, navn og hva tallet består av; endring i prosent bare for samme leder, hele år og samme slags tall. Alle som hadde rollen siste år, vises (f.eks. klinikklederne ved OUS)
 - [x] Kommunens netto driftsutgifter og frie inntekter (skatt og rammetilskudd) per innbygger 2020–2025 mot landet, under «Hva bruker kommunen din pengene på?»
 - [x] Kontroll av regnskap mot bevilgning: «Under budsjett» og «Mer enn bevilget» under Effektivitet og avvik
