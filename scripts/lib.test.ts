@@ -199,4 +199,12 @@ test('Ytelsesdimensjoner: uføretrygd og AAP kan deles opp, med kilde og uttrekk
   }
   const kommune = ufore.dimensjoner.find((d: any) => d.id === 'kommune');
   assert.ok(kommune.rader.length > 300, 'for få kommuner');
+  // Kryss fylke × alder × kjønn: unge i Nordland skal kunne slås opp
+  for (const y of Y.filter((y: any) => ['post-2655-70', 'post-2651-70'].includes(y.node))) {
+    const k = y.dimensjoner.find((d: any) => d.id === 'fylke-alder')?.kryss;
+    assert.ok(k, `${y.node} mangler fylke-alder`);
+    const ung = k.rader.filter((r: any) => r.fylke === 'Nordland' && /^18-/.test(r.alder) && r.kjonn === 'Begge kjønn');
+    assert.equal(ung.length, 1, `${y.node}: unge i Nordland`);
+    assert.ok(ung[0].antall > 0 && ung[0].prosent > 0);
+  }
 });

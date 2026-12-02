@@ -98,6 +98,7 @@ Oljefondet og statsbankenes utlån holdes utenfor. Klassifiseringen summerer til
 | | landbakgrunn, innvandringsgrunn | SSB 13066, 13068 | samme |
 | | fylke, kommune | SSB 13061 | samme |
 
+- **Fylke og alder (kryss)**: dimensjonen `fylke-alder` har `rader` (begge kjønn, navn «Fylke, alder») og `kryss.rader` med `{ fylke, alder, kjonn, antall, prosent }` for alle kombinasjoner av fylke, aldersgruppe og kjønn (Begge kjønn, Kvinner, Menn). AAP fra SSB 13058 (antall og prosent av befolkningen). Uføretrygd fra SSB 11696 (antall); andelen er beregnet med folketallet 1. januar året etter (SSB 07459, `kildeBef`) og kontrollert mot SSB sin landsandel. Bygget sjekker at kvinner + menn = begge kjønn i hver celle og at cellene summerer til landet.
 - Kontroll: kjønn, alder, utdanning, landbakgrunn og uføregrad summerer til totalen (SSB avrunder små tall, så det tillates et lite avvik).
 - «(prosent)» i SSB 11696 og 11720 er fordelingen av mottakerne, ikke andel av befolkningen. Derfor brukes Navs tabell for fylke og kommune.
 - Fødeland viser antall personer. Land med mange innvandrere i Norge får høye tall også når andelen er vanlig. Andel av befolkningen finnes bare for SSB sine to landgrupper og for innvandringsgrunn.

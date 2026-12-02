@@ -2347,6 +2347,1990 @@
       "antall": 22213
      },
      "merknad": "Nav publiserer fordeling på hoveddiagnose bare for unge uføre (18–29 år). For alle aldre finnes det ikke en offentlig tabell."
+    },
+    {
+     "id": "fylke-alder",
+     "navn": "Fylke og alder",
+     "aar": "2025",
+     "kilde": {
+      "tittel": "SSB 11696: Uføretrygdede, etter kjønn, alder og uføregrad (F) 2015-2025",
+      "url": "https://www.ssb.no/statbank/table/11696",
+      "data": "https://data.ssb.no/api/v0/no/table/11696"
+     },
+     "uttrekk": "Fylke × alder × kjønn, alle uføregrader, 2025",
+     "maal": "Andel av befolkningen i gruppen (beregnet)",
+     "rekkefolge": "fast",
+     "merknad": "Antall fra SSB 11696. Andelen er beregnet med folketallet 1. januar 2026 (SSB 07459) for samme fylke, kjønn og alder. Beregnet slik blir landsandelen 10,7 %, mot 10,7 % hos SSB.",
+     "rader": [
+      {
+       "navn": "Østfold, 18-34 år",
+       "antall": 3008,
+       "prosent": 4.9
+      },
+      {
+       "navn": "Østfold, 35-44 år",
+       "antall": 3806,
+       "prosent": 9.4
+      },
+      {
+       "navn": "Østfold, 45-54 år",
+       "antall": 6610,
+       "prosent": 15.6
+      },
+      {
+       "navn": "Østfold, 55-61 år",
+       "antall": 7902,
+       "prosent": 24.9
+      },
+      {
+       "navn": "Østfold, 62-67 år",
+       "antall": 7566,
+       "prosent": 32.4
+      },
+      {
+       "navn": "Akershus, 18-34 år",
+       "antall": 4135,
+       "prosent": 2.8
+      },
+      {
+       "navn": "Akershus, 35-44 år",
+       "antall": 4984,
+       "prosent": 4.6
+      },
+      {
+       "navn": "Akershus, 45-54 år",
+       "antall": 8862,
+       "prosent": 8.4
+      },
+      {
+       "navn": "Akershus, 55-61 år",
+       "antall": 10544,
+       "prosent": 14.9
+      },
+      {
+       "navn": "Akershus, 62-67 år",
+       "antall": 10183,
+       "prosent": 20.8
+      },
+      {
+       "navn": "Oslo, 18-34 år",
+       "antall": 3504,
+       "prosent": 1.7
+      },
+      {
+       "navn": "Oslo, 35-44 år",
+       "antall": 4524,
+       "prosent": 3.8
+      },
+      {
+       "navn": "Oslo, 45-54 år",
+       "antall": 8020,
+       "prosent": 8.6
+      },
+      {
+       "navn": "Oslo, 55-61 år",
+       "antall": 9128,
+       "prosent": 16.4
+      },
+      {
+       "navn": "Oslo, 62-67 år",
+       "antall": 8806,
+       "prosent": 23.1
+      },
+      {
+       "navn": "Innlandet, 18-34 år",
+       "antall": 3607,
+       "prosent": 4.9
+      },
+      {
+       "navn": "Innlandet, 35-44 år",
+       "antall": 4720,
+       "prosent": 10.4
+      },
+      {
+       "navn": "Innlandet, 45-54 år",
+       "antall": 7966,
+       "prosent": 16.6
+      },
+      {
+       "navn": "Innlandet, 55-61 år",
+       "antall": 9556,
+       "prosent": 24.8
+      },
+      {
+       "navn": "Innlandet, 62-67 år",
+       "antall": 9326,
+       "prosent": 31
+      },
+      {
+       "navn": "Buskerud, 18-34 år",
+       "antall": 2491,
+       "prosent": 4.6
+      },
+      {
+       "navn": "Buskerud, 35-44 år",
+       "antall": 2943,
+       "prosent": 7.9
+      },
+      {
+       "navn": "Buskerud, 45-54 år",
+       "antall": 4743,
+       "prosent": 12.6
+      },
+      {
+       "navn": "Buskerud, 55-61 år",
+       "antall": 5080,
+       "prosent": 19.6
+      },
+      {
+       "navn": "Buskerud, 62-67 år",
+       "antall": 4912,
+       "prosent": 25.8
+      },
+      {
+       "navn": "Vestfold, 18-34 år",
+       "antall": 2432,
+       "prosent": 5
+      },
+      {
+       "navn": "Vestfold, 35-44 år",
+       "antall": 3080,
+       "prosent": 9
+      },
+      {
+       "navn": "Vestfold, 45-54 år",
+       "antall": 4803,
+       "prosent": 14
+      },
+      {
+       "navn": "Vestfold, 55-61 år",
+       "antall": 5536,
+       "prosent": 21.9
+      },
+      {
+       "navn": "Vestfold, 62-67 år",
+       "antall": 5714,
+       "prosent": 28.9
+      },
+      {
+       "navn": "Telemark, 18-34 år",
+       "antall": 1725,
+       "prosent": 5.1
+      },
+      {
+       "navn": "Telemark, 35-44 år",
+       "antall": 2347,
+       "prosent": 10.6
+      },
+      {
+       "navn": "Telemark, 45-54 år",
+       "antall": 3783,
+       "prosent": 16.5
+      },
+      {
+       "navn": "Telemark, 55-61 år",
+       "antall": 4406,
+       "prosent": 24.7
+      },
+      {
+       "navn": "Telemark, 62-67 år",
+       "antall": 4180,
+       "prosent": 31.1
+      },
+      {
+       "navn": "Agder, 18-34 år",
+       "antall": 3299,
+       "prosent": 4.8
+      },
+      {
+       "navn": "Agder, 35-44 år",
+       "antall": 4783,
+       "prosent": 11.4
+      },
+      {
+       "navn": "Agder, 45-54 år",
+       "antall": 7339,
+       "prosent": 17.5
+      },
+      {
+       "navn": "Agder, 55-61 år",
+       "antall": 7654,
+       "prosent": 26
+      },
+      {
+       "navn": "Agder, 62-67 år",
+       "antall": 7287,
+       "prosent": 32.9
+      },
+      {
+       "navn": "Rogaland, 18-34 år",
+       "antall": 3755,
+       "prosent": 3.4
+      },
+      {
+       "navn": "Rogaland, 35-44 år",
+       "antall": 4584,
+       "prosent": 6.3
+      },
+      {
+       "navn": "Rogaland, 45-54 år",
+       "antall": 7278,
+       "prosent": 10.8
+      },
+      {
+       "navn": "Rogaland, 55-61 år",
+       "antall": 7756,
+       "prosent": 17.5
+      },
+      {
+       "navn": "Rogaland, 62-67 år",
+       "antall": 7316,
+       "prosent": 22.9
+      },
+      {
+       "navn": "Vestland, 18-34 år",
+       "antall": 4570,
+       "prosent": 3.1
+      },
+      {
+       "navn": "Vestland, 35-44 år",
+       "antall": 5577,
+       "prosent": 6.3
+      },
+      {
+       "navn": "Vestland, 45-54 år",
+       "antall": 9029,
+       "prosent": 10.9
+      },
+      {
+       "navn": "Vestland, 55-61 år",
+       "antall": 10008,
+       "prosent": 17.3
+      },
+      {
+       "navn": "Vestland, 62-67 år",
+       "antall": 9899,
+       "prosent": 22.6
+      },
+      {
+       "navn": "Møre og Romsdal, 18-34 år",
+       "antall": 1889,
+       "prosent": 3.4
+      },
+      {
+       "navn": "Møre og Romsdal, 35-44 år",
+       "antall": 2444,
+       "prosent": 6.9
+      },
+      {
+       "navn": "Møre og Romsdal, 45-54 år",
+       "antall": 3964,
+       "prosent": 11.5
+      },
+      {
+       "navn": "Møre og Romsdal, 55-61 år",
+       "antall": 4478,
+       "prosent": 17.9
+      },
+      {
+       "navn": "Møre og Romsdal, 62-67 år",
+       "antall": 4789,
+       "prosent": 24.6
+      },
+      {
+       "navn": "Trøndelag, 18-34 år",
+       "antall": 4497,
+       "prosent": 3.9
+      },
+      {
+       "navn": "Trøndelag, 35-44 år",
+       "antall": 5398,
+       "prosent": 8.4
+      },
+      {
+       "navn": "Trøndelag, 45-54 år",
+       "antall": 8116,
+       "prosent": 13.6
+      },
+      {
+       "navn": "Trøndelag, 55-61 år",
+       "antall": 9439,
+       "prosent": 21.5
+      },
+      {
+       "navn": "Trøndelag, 62-67 år",
+       "antall": 9475,
+       "prosent": 29.3
+      },
+      {
+       "navn": "Nordland, 18-34 år",
+       "antall": 2004,
+       "prosent": 4
+      },
+      {
+       "navn": "Nordland, 35-44 år",
+       "antall": 2719,
+       "prosent": 9
+      },
+      {
+       "navn": "Nordland, 45-54 år",
+       "antall": 4338,
+       "prosent": 14.9
+      },
+      {
+       "navn": "Nordland, 55-61 år",
+       "antall": 5664,
+       "prosent": 23.5
+      },
+      {
+       "navn": "Nordland, 62-67 år",
+       "antall": 6006,
+       "prosent": 32.6
+      },
+      {
+       "navn": "Troms, 18-34 år",
+       "antall": 1258,
+       "prosent": 3.1
+      },
+      {
+       "navn": "Troms, 35-44 år",
+       "antall": 1560,
+       "prosent": 7.1
+      },
+      {
+       "navn": "Troms, 45-54 år",
+       "antall": 2846,
+       "prosent": 13.3
+      },
+      {
+       "navn": "Troms, 55-61 år",
+       "antall": 3551,
+       "prosent": 22.2
+      },
+      {
+       "navn": "Troms, 62-67 år",
+       "antall": 3521,
+       "prosent": 30
+      },
+      {
+       "navn": "Finnmark, 18-34 år",
+       "antall": 610,
+       "prosent": 3.6
+      },
+      {
+       "navn": "Finnmark, 35-44 år",
+       "antall": 752,
+       "prosent": 8
+      },
+      {
+       "navn": "Finnmark, 45-54 år",
+       "antall": 1272,
+       "prosent": 13.7
+      },
+      {
+       "navn": "Finnmark, 55-61 år",
+       "antall": 1733,
+       "prosent": 22.1
+      },
+      {
+       "navn": "Finnmark, 62-67 år",
+       "antall": 1635,
+       "prosent": 29.7
+      }
+     ],
+     "kryss": {
+      "dims": [
+       "fylke",
+       "alder",
+       "kjonn"
+      ],
+      "rader": [
+       {
+        "fylke": "Østfold",
+        "alder": "18-34 år",
+        "kjonn": "Begge kjønn",
+        "antall": 3008,
+        "prosent": 4.9
+       },
+       {
+        "fylke": "Østfold",
+        "alder": "35-44 år",
+        "kjonn": "Begge kjønn",
+        "antall": 3806,
+        "prosent": 9.4
+       },
+       {
+        "fylke": "Østfold",
+        "alder": "45-54 år",
+        "kjonn": "Begge kjønn",
+        "antall": 6610,
+        "prosent": 15.6
+       },
+       {
+        "fylke": "Østfold",
+        "alder": "55-61 år",
+        "kjonn": "Begge kjønn",
+        "antall": 7902,
+        "prosent": 24.9
+       },
+       {
+        "fylke": "Østfold",
+        "alder": "62-67 år",
+        "kjonn": "Begge kjønn",
+        "antall": 7566,
+        "prosent": 32.4
+       },
+       {
+        "fylke": "Østfold",
+        "alder": "18-34 år",
+        "kjonn": "Kvinner",
+        "antall": 1393,
+        "prosent": 4.7
+       },
+       {
+        "fylke": "Østfold",
+        "alder": "35-44 år",
+        "kjonn": "Kvinner",
+        "antall": 2181,
+        "prosent": 10.8
+       },
+       {
+        "fylke": "Østfold",
+        "alder": "45-54 år",
+        "kjonn": "Kvinner",
+        "antall": 4026,
+        "prosent": 19.2
+       },
+       {
+        "fylke": "Østfold",
+        "alder": "55-61 år",
+        "kjonn": "Kvinner",
+        "antall": 4728,
+        "prosent": 30.1
+       },
+       {
+        "fylke": "Østfold",
+        "alder": "62-67 år",
+        "kjonn": "Kvinner",
+        "antall": 4431,
+        "prosent": 38.1
+       },
+       {
+        "fylke": "Østfold",
+        "alder": "18-34 år",
+        "kjonn": "Menn",
+        "antall": 1615,
+        "prosent": 5
+       },
+       {
+        "fylke": "Østfold",
+        "alder": "35-44 år",
+        "kjonn": "Menn",
+        "antall": 1625,
+        "prosent": 8
+       },
+       {
+        "fylke": "Østfold",
+        "alder": "45-54 år",
+        "kjonn": "Menn",
+        "antall": 2584,
+        "prosent": 12
+       },
+       {
+        "fylke": "Østfold",
+        "alder": "55-61 år",
+        "kjonn": "Menn",
+        "antall": 3174,
+        "prosent": 19.8
+       },
+       {
+        "fylke": "Østfold",
+        "alder": "62-67 år",
+        "kjonn": "Menn",
+        "antall": 3135,
+        "prosent": 26.8
+       },
+       {
+        "fylke": "Akershus",
+        "alder": "18-34 år",
+        "kjonn": "Begge kjønn",
+        "antall": 4135,
+        "prosent": 2.8
+       },
+       {
+        "fylke": "Akershus",
+        "alder": "35-44 år",
+        "kjonn": "Begge kjønn",
+        "antall": 4984,
+        "prosent": 4.6
+       },
+       {
+        "fylke": "Akershus",
+        "alder": "45-54 år",
+        "kjonn": "Begge kjønn",
+        "antall": 8862,
+        "prosent": 8.4
+       },
+       {
+        "fylke": "Akershus",
+        "alder": "55-61 år",
+        "kjonn": "Begge kjønn",
+        "antall": 10544,
+        "prosent": 14.9
+       },
+       {
+        "fylke": "Akershus",
+        "alder": "62-67 år",
+        "kjonn": "Begge kjønn",
+        "antall": 10183,
+        "prosent": 20.8
+       },
+       {
+        "fylke": "Akershus",
+        "alder": "18-34 år",
+        "kjonn": "Kvinner",
+        "antall": 1999,
+        "prosent": 2.8
+       },
+       {
+        "fylke": "Akershus",
+        "alder": "35-44 år",
+        "kjonn": "Kvinner",
+        "antall": 2894,
+        "prosent": 5.4
+       },
+       {
+        "fylke": "Akershus",
+        "alder": "45-54 år",
+        "kjonn": "Kvinner",
+        "antall": 5797,
+        "prosent": 11.2
+       },
+       {
+        "fylke": "Akershus",
+        "alder": "55-61 år",
+        "kjonn": "Kvinner",
+        "antall": 6653,
+        "prosent": 19.2
+       },
+       {
+        "fylke": "Akershus",
+        "alder": "62-67 år",
+        "kjonn": "Kvinner",
+        "antall": 6181,
+        "prosent": 25.5
+       },
+       {
+        "fylke": "Akershus",
+        "alder": "18-34 år",
+        "kjonn": "Menn",
+        "antall": 2136,
+        "prosent": 2.8
+       },
+       {
+        "fylke": "Akershus",
+        "alder": "35-44 år",
+        "kjonn": "Menn",
+        "antall": 2090,
+        "prosent": 3.8
+       },
+       {
+        "fylke": "Akershus",
+        "alder": "45-54 år",
+        "kjonn": "Menn",
+        "antall": 3065,
+        "prosent": 5.7
+       },
+       {
+        "fylke": "Akershus",
+        "alder": "55-61 år",
+        "kjonn": "Menn",
+        "antall": 3891,
+        "prosent": 10.7
+       },
+       {
+        "fylke": "Akershus",
+        "alder": "62-67 år",
+        "kjonn": "Menn",
+        "antall": 4002,
+        "prosent": 16.1
+       },
+       {
+        "fylke": "Oslo",
+        "alder": "18-34 år",
+        "kjonn": "Begge kjønn",
+        "antall": 3504,
+        "prosent": 1.7
+       },
+       {
+        "fylke": "Oslo",
+        "alder": "35-44 år",
+        "kjonn": "Begge kjønn",
+        "antall": 4524,
+        "prosent": 3.8
+       },
+       {
+        "fylke": "Oslo",
+        "alder": "45-54 år",
+        "kjonn": "Begge kjønn",
+        "antall": 8020,
+        "prosent": 8.6
+       },
+       {
+        "fylke": "Oslo",
+        "alder": "55-61 år",
+        "kjonn": "Begge kjønn",
+        "antall": 9128,
+        "prosent": 16.4
+       },
+       {
+        "fylke": "Oslo",
+        "alder": "62-67 år",
+        "kjonn": "Begge kjønn",
+        "antall": 8806,
+        "prosent": 23.1
+       },
+       {
+        "fylke": "Oslo",
+        "alder": "18-34 år",
+        "kjonn": "Kvinner",
+        "antall": 1645,
+        "prosent": 1.5
+       },
+       {
+        "fylke": "Oslo",
+        "alder": "35-44 år",
+        "kjonn": "Kvinner",
+        "antall": 2409,
+        "prosent": 4.2
+       },
+       {
+        "fylke": "Oslo",
+        "alder": "45-54 år",
+        "kjonn": "Kvinner",
+        "antall": 4622,
+        "prosent": 10.3
+       },
+       {
+        "fylke": "Oslo",
+        "alder": "55-61 år",
+        "kjonn": "Kvinner",
+        "antall": 5295,
+        "prosent": 19.5
+       },
+       {
+        "fylke": "Oslo",
+        "alder": "62-67 år",
+        "kjonn": "Kvinner",
+        "antall": 4896,
+        "prosent": 25.8
+       },
+       {
+        "fylke": "Oslo",
+        "alder": "18-34 år",
+        "kjonn": "Menn",
+        "antall": 1859,
+        "prosent": 1.8
+       },
+       {
+        "fylke": "Oslo",
+        "alder": "35-44 år",
+        "kjonn": "Menn",
+        "antall": 2115,
+        "prosent": 3.5
+       },
+       {
+        "fylke": "Oslo",
+        "alder": "45-54 år",
+        "kjonn": "Menn",
+        "antall": 3398,
+        "prosent": 7.1
+       },
+       {
+        "fylke": "Oslo",
+        "alder": "55-61 år",
+        "kjonn": "Menn",
+        "antall": 3833,
+        "prosent": 13.5
+       },
+       {
+        "fylke": "Oslo",
+        "alder": "62-67 år",
+        "kjonn": "Menn",
+        "antall": 3910,
+        "prosent": 20.5
+       },
+       {
+        "fylke": "Innlandet",
+        "alder": "18-34 år",
+        "kjonn": "Begge kjønn",
+        "antall": 3607,
+        "prosent": 4.9
+       },
+       {
+        "fylke": "Innlandet",
+        "alder": "35-44 år",
+        "kjonn": "Begge kjønn",
+        "antall": 4720,
+        "prosent": 10.4
+       },
+       {
+        "fylke": "Innlandet",
+        "alder": "45-54 år",
+        "kjonn": "Begge kjønn",
+        "antall": 7966,
+        "prosent": 16.6
+       },
+       {
+        "fylke": "Innlandet",
+        "alder": "55-61 år",
+        "kjonn": "Begge kjønn",
+        "antall": 9556,
+        "prosent": 24.8
+       },
+       {
+        "fylke": "Innlandet",
+        "alder": "62-67 år",
+        "kjonn": "Begge kjønn",
+        "antall": 9326,
+        "prosent": 31
+       },
+       {
+        "fylke": "Innlandet",
+        "alder": "18-34 år",
+        "kjonn": "Kvinner",
+        "antall": 1880,
+        "prosent": 5.4
+       },
+       {
+        "fylke": "Innlandet",
+        "alder": "35-44 år",
+        "kjonn": "Kvinner",
+        "antall": 2820,
+        "prosent": 12.6
+       },
+       {
+        "fylke": "Innlandet",
+        "alder": "45-54 år",
+        "kjonn": "Kvinner",
+        "antall": 4954,
+        "prosent": 20.6
+       },
+       {
+        "fylke": "Innlandet",
+        "alder": "55-61 år",
+        "kjonn": "Kvinner",
+        "antall": 5668,
+        "prosent": 29.8
+       },
+       {
+        "fylke": "Innlandet",
+        "alder": "62-67 år",
+        "kjonn": "Kvinner",
+        "antall": 5473,
+        "prosent": 36.1
+       },
+       {
+        "fylke": "Innlandet",
+        "alder": "18-34 år",
+        "kjonn": "Menn",
+        "antall": 1727,
+        "prosent": 4.5
+       },
+       {
+        "fylke": "Innlandet",
+        "alder": "35-44 år",
+        "kjonn": "Menn",
+        "antall": 1900,
+        "prosent": 8.3
+       },
+       {
+        "fylke": "Innlandet",
+        "alder": "45-54 år",
+        "kjonn": "Menn",
+        "antall": 3012,
+        "prosent": 12.6
+       },
+       {
+        "fylke": "Innlandet",
+        "alder": "55-61 år",
+        "kjonn": "Menn",
+        "antall": 3888,
+        "prosent": 19.9
+       },
+       {
+        "fylke": "Innlandet",
+        "alder": "62-67 år",
+        "kjonn": "Menn",
+        "antall": 3853,
+        "prosent": 25.9
+       },
+       {
+        "fylke": "Buskerud",
+        "alder": "18-34 år",
+        "kjonn": "Begge kjønn",
+        "antall": 2491,
+        "prosent": 4.6
+       },
+       {
+        "fylke": "Buskerud",
+        "alder": "35-44 år",
+        "kjonn": "Begge kjønn",
+        "antall": 2943,
+        "prosent": 7.9
+       },
+       {
+        "fylke": "Buskerud",
+        "alder": "45-54 år",
+        "kjonn": "Begge kjønn",
+        "antall": 4743,
+        "prosent": 12.6
+       },
+       {
+        "fylke": "Buskerud",
+        "alder": "55-61 år",
+        "kjonn": "Begge kjønn",
+        "antall": 5080,
+        "prosent": 19.6
+       },
+       {
+        "fylke": "Buskerud",
+        "alder": "62-67 år",
+        "kjonn": "Begge kjønn",
+        "antall": 4912,
+        "prosent": 25.8
+       },
+       {
+        "fylke": "Buskerud",
+        "alder": "18-34 år",
+        "kjonn": "Kvinner",
+        "antall": 1256,
+        "prosent": 4.9
+       },
+       {
+        "fylke": "Buskerud",
+        "alder": "35-44 år",
+        "kjonn": "Kvinner",
+        "antall": 1699,
+        "prosent": 9.3
+       },
+       {
+        "fylke": "Buskerud",
+        "alder": "45-54 år",
+        "kjonn": "Kvinner",
+        "antall": 2972,
+        "prosent": 16.1
+       },
+       {
+        "fylke": "Buskerud",
+        "alder": "55-61 år",
+        "kjonn": "Kvinner",
+        "antall": 3064,
+        "prosent": 24.1
+       },
+       {
+        "fylke": "Buskerud",
+        "alder": "62-67 år",
+        "kjonn": "Kvinner",
+        "antall": 2878,
+        "prosent": 30.2
+       },
+       {
+        "fylke": "Buskerud",
+        "alder": "18-34 år",
+        "kjonn": "Menn",
+        "antall": 1235,
+        "prosent": 4.3
+       },
+       {
+        "fylke": "Buskerud",
+        "alder": "35-44 år",
+        "kjonn": "Menn",
+        "antall": 1244,
+        "prosent": 6.5
+       },
+       {
+        "fylke": "Buskerud",
+        "alder": "45-54 år",
+        "kjonn": "Menn",
+        "antall": 1771,
+        "prosent": 9.2
+       },
+       {
+        "fylke": "Buskerud",
+        "alder": "55-61 år",
+        "kjonn": "Menn",
+        "antall": 2016,
+        "prosent": 15.2
+       },
+       {
+        "fylke": "Buskerud",
+        "alder": "62-67 år",
+        "kjonn": "Menn",
+        "antall": 2034,
+        "prosent": 21.3
+       },
+       {
+        "fylke": "Vestfold",
+        "alder": "18-34 år",
+        "kjonn": "Begge kjønn",
+        "antall": 2432,
+        "prosent": 5
+       },
+       {
+        "fylke": "Vestfold",
+        "alder": "35-44 år",
+        "kjonn": "Begge kjønn",
+        "antall": 3080,
+        "prosent": 9
+       },
+       {
+        "fylke": "Vestfold",
+        "alder": "45-54 år",
+        "kjonn": "Begge kjønn",
+        "antall": 4803,
+        "prosent": 14
+       },
+       {
+        "fylke": "Vestfold",
+        "alder": "55-61 år",
+        "kjonn": "Begge kjønn",
+        "antall": 5536,
+        "prosent": 21.9
+       },
+       {
+        "fylke": "Vestfold",
+        "alder": "62-67 år",
+        "kjonn": "Begge kjønn",
+        "antall": 5714,
+        "prosent": 28.9
+       },
+       {
+        "fylke": "Vestfold",
+        "alder": "18-34 år",
+        "kjonn": "Kvinner",
+        "antall": 1170,
+        "prosent": 5
+       },
+       {
+        "fylke": "Vestfold",
+        "alder": "35-44 år",
+        "kjonn": "Kvinner",
+        "antall": 1840,
+        "prosent": 10.9
+       },
+       {
+        "fylke": "Vestfold",
+        "alder": "45-54 år",
+        "kjonn": "Kvinner",
+        "antall": 3020,
+        "prosent": 17.5
+       },
+       {
+        "fylke": "Vestfold",
+        "alder": "55-61 år",
+        "kjonn": "Kvinner",
+        "antall": 3431,
+        "prosent": 27
+       },
+       {
+        "fylke": "Vestfold",
+        "alder": "62-67 år",
+        "kjonn": "Kvinner",
+        "antall": 3473,
+        "prosent": 34.3
+       },
+       {
+        "fylke": "Vestfold",
+        "alder": "18-34 år",
+        "kjonn": "Menn",
+        "antall": 1262,
+        "prosent": 4.9
+       },
+       {
+        "fylke": "Vestfold",
+        "alder": "35-44 år",
+        "kjonn": "Menn",
+        "antall": 1240,
+        "prosent": 7.2
+       },
+       {
+        "fylke": "Vestfold",
+        "alder": "45-54 år",
+        "kjonn": "Menn",
+        "antall": 1783,
+        "prosent": 10.4
+       },
+       {
+        "fylke": "Vestfold",
+        "alder": "55-61 år",
+        "kjonn": "Menn",
+        "antall": 2105,
+        "prosent": 16.7
+       },
+       {
+        "fylke": "Vestfold",
+        "alder": "62-67 år",
+        "kjonn": "Menn",
+        "antall": 2241,
+        "prosent": 23.1
+       },
+       {
+        "fylke": "Telemark",
+        "alder": "18-34 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1725,
+        "prosent": 5.1
+       },
+       {
+        "fylke": "Telemark",
+        "alder": "35-44 år",
+        "kjonn": "Begge kjønn",
+        "antall": 2347,
+        "prosent": 10.6
+       },
+       {
+        "fylke": "Telemark",
+        "alder": "45-54 år",
+        "kjonn": "Begge kjønn",
+        "antall": 3783,
+        "prosent": 16.5
+       },
+       {
+        "fylke": "Telemark",
+        "alder": "55-61 år",
+        "kjonn": "Begge kjønn",
+        "antall": 4406,
+        "prosent": 24.7
+       },
+       {
+        "fylke": "Telemark",
+        "alder": "62-67 år",
+        "kjonn": "Begge kjønn",
+        "antall": 4180,
+        "prosent": 31.1
+       },
+       {
+        "fylke": "Telemark",
+        "alder": "18-34 år",
+        "kjonn": "Kvinner",
+        "antall": 868,
+        "prosent": 5.3
+       },
+       {
+        "fylke": "Telemark",
+        "alder": "35-44 år",
+        "kjonn": "Kvinner",
+        "antall": 1347,
+        "prosent": 12.2
+       },
+       {
+        "fylke": "Telemark",
+        "alder": "45-54 år",
+        "kjonn": "Kvinner",
+        "antall": 2271,
+        "prosent": 19.8
+       },
+       {
+        "fylke": "Telemark",
+        "alder": "55-61 år",
+        "kjonn": "Kvinner",
+        "antall": 2656,
+        "prosent": 29.9
+       },
+       {
+        "fylke": "Telemark",
+        "alder": "62-67 år",
+        "kjonn": "Kvinner",
+        "antall": 2421,
+        "prosent": 35.8
+       },
+       {
+        "fylke": "Telemark",
+        "alder": "18-34 år",
+        "kjonn": "Menn",
+        "antall": 857,
+        "prosent": 4.8
+       },
+       {
+        "fylke": "Telemark",
+        "alder": "35-44 år",
+        "kjonn": "Menn",
+        "antall": 1000,
+        "prosent": 9
+       },
+       {
+        "fylke": "Telemark",
+        "alder": "45-54 år",
+        "kjonn": "Menn",
+        "antall": 1512,
+        "prosent": 13.2
+       },
+       {
+        "fylke": "Telemark",
+        "alder": "55-61 år",
+        "kjonn": "Menn",
+        "antall": 1750,
+        "prosent": 19.5
+       },
+       {
+        "fylke": "Telemark",
+        "alder": "62-67 år",
+        "kjonn": "Menn",
+        "antall": 1759,
+        "prosent": 26.4
+       },
+       {
+        "fylke": "Agder",
+        "alder": "18-34 år",
+        "kjonn": "Begge kjønn",
+        "antall": 3299,
+        "prosent": 4.8
+       },
+       {
+        "fylke": "Agder",
+        "alder": "35-44 år",
+        "kjonn": "Begge kjønn",
+        "antall": 4783,
+        "prosent": 11.4
+       },
+       {
+        "fylke": "Agder",
+        "alder": "45-54 år",
+        "kjonn": "Begge kjønn",
+        "antall": 7339,
+        "prosent": 17.5
+       },
+       {
+        "fylke": "Agder",
+        "alder": "55-61 år",
+        "kjonn": "Begge kjønn",
+        "antall": 7654,
+        "prosent": 26
+       },
+       {
+        "fylke": "Agder",
+        "alder": "62-67 år",
+        "kjonn": "Begge kjønn",
+        "antall": 7287,
+        "prosent": 32.9
+       },
+       {
+        "fylke": "Agder",
+        "alder": "18-34 år",
+        "kjonn": "Kvinner",
+        "antall": 1721,
+        "prosent": 5.1
+       },
+       {
+        "fylke": "Agder",
+        "alder": "35-44 år",
+        "kjonn": "Kvinner",
+        "antall": 2770,
+        "prosent": 13.3
+       },
+       {
+        "fylke": "Agder",
+        "alder": "45-54 år",
+        "kjonn": "Kvinner",
+        "antall": 4508,
+        "prosent": 21.6
+       },
+       {
+        "fylke": "Agder",
+        "alder": "55-61 år",
+        "kjonn": "Kvinner",
+        "antall": 4568,
+        "prosent": 31.5
+       },
+       {
+        "fylke": "Agder",
+        "alder": "62-67 år",
+        "kjonn": "Kvinner",
+        "antall": 4288,
+        "prosent": 38.7
+       },
+       {
+        "fylke": "Agder",
+        "alder": "18-34 år",
+        "kjonn": "Menn",
+        "antall": 1578,
+        "prosent": 4.4
+       },
+       {
+        "fylke": "Agder",
+        "alder": "35-44 år",
+        "kjonn": "Menn",
+        "antall": 2013,
+        "prosent": 9.5
+       },
+       {
+        "fylke": "Agder",
+        "alder": "45-54 år",
+        "kjonn": "Menn",
+        "antall": 2831,
+        "prosent": 13.5
+       },
+       {
+        "fylke": "Agder",
+        "alder": "55-61 år",
+        "kjonn": "Menn",
+        "antall": 3086,
+        "prosent": 20.6
+       },
+       {
+        "fylke": "Agder",
+        "alder": "62-67 år",
+        "kjonn": "Menn",
+        "antall": 2999,
+        "prosent": 27.1
+       },
+       {
+        "fylke": "Rogaland",
+        "alder": "18-34 år",
+        "kjonn": "Begge kjønn",
+        "antall": 3755,
+        "prosent": 3.4
+       },
+       {
+        "fylke": "Rogaland",
+        "alder": "35-44 år",
+        "kjonn": "Begge kjønn",
+        "antall": 4584,
+        "prosent": 6.3
+       },
+       {
+        "fylke": "Rogaland",
+        "alder": "45-54 år",
+        "kjonn": "Begge kjønn",
+        "antall": 7278,
+        "prosent": 10.8
+       },
+       {
+        "fylke": "Rogaland",
+        "alder": "55-61 år",
+        "kjonn": "Begge kjønn",
+        "antall": 7756,
+        "prosent": 17.5
+       },
+       {
+        "fylke": "Rogaland",
+        "alder": "62-67 år",
+        "kjonn": "Begge kjønn",
+        "antall": 7316,
+        "prosent": 22.9
+       },
+       {
+        "fylke": "Rogaland",
+        "alder": "18-34 år",
+        "kjonn": "Kvinner",
+        "antall": 1786,
+        "prosent": 3.4
+       },
+       {
+        "fylke": "Rogaland",
+        "alder": "35-44 år",
+        "kjonn": "Kvinner",
+        "antall": 2732,
+        "prosent": 7.6
+       },
+       {
+        "fylke": "Rogaland",
+        "alder": "45-54 år",
+        "kjonn": "Kvinner",
+        "antall": 4532,
+        "prosent": 13.9
+       },
+       {
+        "fylke": "Rogaland",
+        "alder": "55-61 år",
+        "kjonn": "Kvinner",
+        "antall": 4822,
+        "prosent": 22.2
+       },
+       {
+        "fylke": "Rogaland",
+        "alder": "62-67 år",
+        "kjonn": "Kvinner",
+        "antall": 4431,
+        "prosent": 28.2
+       },
+       {
+        "fylke": "Rogaland",
+        "alder": "18-34 år",
+        "kjonn": "Menn",
+        "antall": 1969,
+        "prosent": 3.5
+       },
+       {
+        "fylke": "Rogaland",
+        "alder": "35-44 år",
+        "kjonn": "Menn",
+        "antall": 1852,
+        "prosent": 5
+       },
+       {
+        "fylke": "Rogaland",
+        "alder": "45-54 år",
+        "kjonn": "Menn",
+        "antall": 2746,
+        "prosent": 7.8
+       },
+       {
+        "fylke": "Rogaland",
+        "alder": "55-61 år",
+        "kjonn": "Menn",
+        "antall": 2934,
+        "prosent": 12.9
+       },
+       {
+        "fylke": "Rogaland",
+        "alder": "62-67 år",
+        "kjonn": "Menn",
+        "antall": 2885,
+        "prosent": 17.8
+       },
+       {
+        "fylke": "Vestland",
+        "alder": "18-34 år",
+        "kjonn": "Begge kjønn",
+        "antall": 4570,
+        "prosent": 3.1
+       },
+       {
+        "fylke": "Vestland",
+        "alder": "35-44 år",
+        "kjonn": "Begge kjønn",
+        "antall": 5577,
+        "prosent": 6.3
+       },
+       {
+        "fylke": "Vestland",
+        "alder": "45-54 år",
+        "kjonn": "Begge kjønn",
+        "antall": 9029,
+        "prosent": 10.9
+       },
+       {
+        "fylke": "Vestland",
+        "alder": "55-61 år",
+        "kjonn": "Begge kjønn",
+        "antall": 10008,
+        "prosent": 17.3
+       },
+       {
+        "fylke": "Vestland",
+        "alder": "62-67 år",
+        "kjonn": "Begge kjønn",
+        "antall": 9899,
+        "prosent": 22.6
+       },
+       {
+        "fylke": "Vestland",
+        "alder": "18-34 år",
+        "kjonn": "Kvinner",
+        "antall": 2282,
+        "prosent": 3.2
+       },
+       {
+        "fylke": "Vestland",
+        "alder": "35-44 år",
+        "kjonn": "Kvinner",
+        "antall": 3241,
+        "prosent": 7.5
+       },
+       {
+        "fylke": "Vestland",
+        "alder": "45-54 år",
+        "kjonn": "Kvinner",
+        "antall": 5532,
+        "prosent": 13.7
+       },
+       {
+        "fylke": "Vestland",
+        "alder": "55-61 år",
+        "kjonn": "Kvinner",
+        "antall": 6085,
+        "prosent": 21.5
+       },
+       {
+        "fylke": "Vestland",
+        "alder": "62-67 år",
+        "kjonn": "Kvinner",
+        "antall": 5949,
+        "prosent": 27.7
+       },
+       {
+        "fylke": "Vestland",
+        "alder": "18-34 år",
+        "kjonn": "Menn",
+        "antall": 2288,
+        "prosent": 3
+       },
+       {
+        "fylke": "Vestland",
+        "alder": "35-44 år",
+        "kjonn": "Menn",
+        "antall": 2336,
+        "prosent": 5.2
+       },
+       {
+        "fylke": "Vestland",
+        "alder": "45-54 år",
+        "kjonn": "Menn",
+        "antall": 3497,
+        "prosent": 8.2
+       },
+       {
+        "fylke": "Vestland",
+        "alder": "55-61 år",
+        "kjonn": "Menn",
+        "antall": 3923,
+        "prosent": 13.2
+       },
+       {
+        "fylke": "Vestland",
+        "alder": "62-67 år",
+        "kjonn": "Menn",
+        "antall": 3950,
+        "prosent": 17.7
+       },
+       {
+        "fylke": "Møre og Romsdal",
+        "alder": "18-34 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1889,
+        "prosent": 3.4
+       },
+       {
+        "fylke": "Møre og Romsdal",
+        "alder": "35-44 år",
+        "kjonn": "Begge kjønn",
+        "antall": 2444,
+        "prosent": 6.9
+       },
+       {
+        "fylke": "Møre og Romsdal",
+        "alder": "45-54 år",
+        "kjonn": "Begge kjønn",
+        "antall": 3964,
+        "prosent": 11.5
+       },
+       {
+        "fylke": "Møre og Romsdal",
+        "alder": "55-61 år",
+        "kjonn": "Begge kjønn",
+        "antall": 4478,
+        "prosent": 17.9
+       },
+       {
+        "fylke": "Møre og Romsdal",
+        "alder": "62-67 år",
+        "kjonn": "Begge kjønn",
+        "antall": 4789,
+        "prosent": 24.6
+       },
+       {
+        "fylke": "Møre og Romsdal",
+        "alder": "18-34 år",
+        "kjonn": "Kvinner",
+        "antall": 969,
+        "prosent": 3.7
+       },
+       {
+        "fylke": "Møre og Romsdal",
+        "alder": "35-44 år",
+        "kjonn": "Kvinner",
+        "antall": 1427,
+        "prosent": 8.3
+       },
+       {
+        "fylke": "Møre og Romsdal",
+        "alder": "45-54 år",
+        "kjonn": "Kvinner",
+        "antall": 2573,
+        "prosent": 15.4
+       },
+       {
+        "fylke": "Møre og Romsdal",
+        "alder": "55-61 år",
+        "kjonn": "Kvinner",
+        "antall": 2892,
+        "prosent": 23.8
+       },
+       {
+        "fylke": "Møre og Romsdal",
+        "alder": "62-67 år",
+        "kjonn": "Kvinner",
+        "antall": 3056,
+        "prosent": 32
+       },
+       {
+        "fylke": "Møre og Romsdal",
+        "alder": "18-34 år",
+        "kjonn": "Menn",
+        "antall": 920,
+        "prosent": 3.2
+       },
+       {
+        "fylke": "Møre og Romsdal",
+        "alder": "35-44 år",
+        "kjonn": "Menn",
+        "antall": 1017,
+        "prosent": 5.6
+       },
+       {
+        "fylke": "Møre og Romsdal",
+        "alder": "45-54 år",
+        "kjonn": "Menn",
+        "antall": 1391,
+        "prosent": 7.9
+       },
+       {
+        "fylke": "Møre og Romsdal",
+        "alder": "55-61 år",
+        "kjonn": "Menn",
+        "antall": 1586,
+        "prosent": 12.3
+       },
+       {
+        "fylke": "Møre og Romsdal",
+        "alder": "62-67 år",
+        "kjonn": "Menn",
+        "antall": 1733,
+        "prosent": 17.5
+       },
+       {
+        "fylke": "Trøndelag",
+        "alder": "18-34 år",
+        "kjonn": "Begge kjønn",
+        "antall": 4497,
+        "prosent": 3.9
+       },
+       {
+        "fylke": "Trøndelag",
+        "alder": "35-44 år",
+        "kjonn": "Begge kjønn",
+        "antall": 5398,
+        "prosent": 8.4
+       },
+       {
+        "fylke": "Trøndelag",
+        "alder": "45-54 år",
+        "kjonn": "Begge kjønn",
+        "antall": 8116,
+        "prosent": 13.6
+       },
+       {
+        "fylke": "Trøndelag",
+        "alder": "55-61 år",
+        "kjonn": "Begge kjønn",
+        "antall": 9439,
+        "prosent": 21.5
+       },
+       {
+        "fylke": "Trøndelag",
+        "alder": "62-67 år",
+        "kjonn": "Begge kjønn",
+        "antall": 9475,
+        "prosent": 29.3
+       },
+       {
+        "fylke": "Trøndelag",
+        "alder": "18-34 år",
+        "kjonn": "Kvinner",
+        "antall": 2280,
+        "prosent": 4.2
+       },
+       {
+        "fylke": "Trøndelag",
+        "alder": "35-44 år",
+        "kjonn": "Kvinner",
+        "antall": 3292,
+        "prosent": 10.5
+       },
+       {
+        "fylke": "Trøndelag",
+        "alder": "45-54 år",
+        "kjonn": "Kvinner",
+        "antall": 5087,
+        "prosent": 17.4
+       },
+       {
+        "fylke": "Trøndelag",
+        "alder": "55-61 år",
+        "kjonn": "Kvinner",
+        "antall": 5962,
+        "prosent": 27.4
+       },
+       {
+        "fylke": "Trøndelag",
+        "alder": "62-67 år",
+        "kjonn": "Kvinner",
+        "antall": 5833,
+        "prosent": 36.4
+       },
+       {
+        "fylke": "Trøndelag",
+        "alder": "18-34 år",
+        "kjonn": "Menn",
+        "antall": 2217,
+        "prosent": 3.7
+       },
+       {
+        "fylke": "Trøndelag",
+        "alder": "35-44 år",
+        "kjonn": "Menn",
+        "antall": 2106,
+        "prosent": 6.4
+       },
+       {
+        "fylke": "Trøndelag",
+        "alder": "45-54 år",
+        "kjonn": "Menn",
+        "antall": 3029,
+        "prosent": 9.9
+       },
+       {
+        "fylke": "Trøndelag",
+        "alder": "55-61 år",
+        "kjonn": "Menn",
+        "antall": 3477,
+        "prosent": 15.7
+       },
+       {
+        "fylke": "Trøndelag",
+        "alder": "62-67 år",
+        "kjonn": "Menn",
+        "antall": 3642,
+        "prosent": 22.3
+       },
+       {
+        "fylke": "Nordland",
+        "alder": "18-34 år",
+        "kjonn": "Begge kjønn",
+        "antall": 2004,
+        "prosent": 4
+       },
+       {
+        "fylke": "Nordland",
+        "alder": "35-44 år",
+        "kjonn": "Begge kjønn",
+        "antall": 2719,
+        "prosent": 9
+       },
+       {
+        "fylke": "Nordland",
+        "alder": "45-54 år",
+        "kjonn": "Begge kjønn",
+        "antall": 4338,
+        "prosent": 14.9
+       },
+       {
+        "fylke": "Nordland",
+        "alder": "55-61 år",
+        "kjonn": "Begge kjønn",
+        "antall": 5664,
+        "prosent": 23.5
+       },
+       {
+        "fylke": "Nordland",
+        "alder": "62-67 år",
+        "kjonn": "Begge kjønn",
+        "antall": 6006,
+        "prosent": 32.6
+       },
+       {
+        "fylke": "Nordland",
+        "alder": "18-34 år",
+        "kjonn": "Kvinner",
+        "antall": 1015,
+        "prosent": 4.3
+       },
+       {
+        "fylke": "Nordland",
+        "alder": "35-44 år",
+        "kjonn": "Kvinner",
+        "antall": 1631,
+        "prosent": 11
+       },
+       {
+        "fylke": "Nordland",
+        "alder": "45-54 år",
+        "kjonn": "Kvinner",
+        "antall": 2709,
+        "prosent": 18.6
+       },
+       {
+        "fylke": "Nordland",
+        "alder": "55-61 år",
+        "kjonn": "Kvinner",
+        "antall": 3471,
+        "prosent": 29.4
+       },
+       {
+        "fylke": "Nordland",
+        "alder": "62-67 år",
+        "kjonn": "Kvinner",
+        "antall": 3621,
+        "prosent": 39.4
+       },
+       {
+        "fylke": "Nordland",
+        "alder": "18-34 år",
+        "kjonn": "Menn",
+        "antall": 989,
+        "prosent": 3.8
+       },
+       {
+        "fylke": "Nordland",
+        "alder": "35-44 år",
+        "kjonn": "Menn",
+        "antall": 1088,
+        "prosent": 7.1
+       },
+       {
+        "fylke": "Nordland",
+        "alder": "45-54 år",
+        "kjonn": "Menn",
+        "antall": 1629,
+        "prosent": 11.2
+       },
+       {
+        "fylke": "Nordland",
+        "alder": "55-61 år",
+        "kjonn": "Menn",
+        "antall": 2193,
+        "prosent": 17.8
+       },
+       {
+        "fylke": "Nordland",
+        "alder": "62-67 år",
+        "kjonn": "Menn",
+        "antall": 2385,
+        "prosent": 25.8
+       },
+       {
+        "fylke": "Troms",
+        "alder": "18-34 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1258,
+        "prosent": 3.1
+       },
+       {
+        "fylke": "Troms",
+        "alder": "35-44 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1560,
+        "prosent": 7.1
+       },
+       {
+        "fylke": "Troms",
+        "alder": "45-54 år",
+        "kjonn": "Begge kjønn",
+        "antall": 2846,
+        "prosent": 13.3
+       },
+       {
+        "fylke": "Troms",
+        "alder": "55-61 år",
+        "kjonn": "Begge kjønn",
+        "antall": 3551,
+        "prosent": 22.2
+       },
+       {
+        "fylke": "Troms",
+        "alder": "62-67 år",
+        "kjonn": "Begge kjønn",
+        "antall": 3521,
+        "prosent": 30
+       },
+       {
+        "fylke": "Troms",
+        "alder": "18-34 år",
+        "kjonn": "Kvinner",
+        "antall": 661,
+        "prosent": 3.5
+       },
+       {
+        "fylke": "Troms",
+        "alder": "35-44 år",
+        "kjonn": "Kvinner",
+        "antall": 930,
+        "prosent": 8.7
+       },
+       {
+        "fylke": "Troms",
+        "alder": "45-54 år",
+        "kjonn": "Kvinner",
+        "antall": 1779,
+        "prosent": 16.9
+       },
+       {
+        "fylke": "Troms",
+        "alder": "55-61 år",
+        "kjonn": "Kvinner",
+        "antall": 2173,
+        "prosent": 27.7
+       },
+       {
+        "fylke": "Troms",
+        "alder": "62-67 år",
+        "kjonn": "Kvinner",
+        "antall": 2095,
+        "prosent": 36.1
+       },
+       {
+        "fylke": "Troms",
+        "alder": "18-34 år",
+        "kjonn": "Menn",
+        "antall": 597,
+        "prosent": 2.9
+       },
+       {
+        "fylke": "Troms",
+        "alder": "35-44 år",
+        "kjonn": "Menn",
+        "antall": 630,
+        "prosent": 5.6
+       },
+       {
+        "fylke": "Troms",
+        "alder": "45-54 år",
+        "kjonn": "Menn",
+        "antall": 1067,
+        "prosent": 9.9
+       },
+       {
+        "fylke": "Troms",
+        "alder": "55-61 år",
+        "kjonn": "Menn",
+        "antall": 1378,
+        "prosent": 16.9
+       },
+       {
+        "fylke": "Troms",
+        "alder": "62-67 år",
+        "kjonn": "Menn",
+        "antall": 1426,
+        "prosent": 24
+       },
+       {
+        "fylke": "Finnmark",
+        "alder": "18-34 år",
+        "kjonn": "Begge kjønn",
+        "antall": 610,
+        "prosent": 3.6
+       },
+       {
+        "fylke": "Finnmark",
+        "alder": "35-44 år",
+        "kjonn": "Begge kjønn",
+        "antall": 752,
+        "prosent": 8
+       },
+       {
+        "fylke": "Finnmark",
+        "alder": "45-54 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1272,
+        "prosent": 13.7
+       },
+       {
+        "fylke": "Finnmark",
+        "alder": "55-61 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1733,
+        "prosent": 22.1
+       },
+       {
+        "fylke": "Finnmark",
+        "alder": "62-67 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1635,
+        "prosent": 29.7
+       },
+       {
+        "fylke": "Finnmark",
+        "alder": "18-34 år",
+        "kjonn": "Kvinner",
+        "antall": 322,
+        "prosent": 4.1
+       },
+       {
+        "fylke": "Finnmark",
+        "alder": "35-44 år",
+        "kjonn": "Kvinner",
+        "antall": 436,
+        "prosent": 9.8
+       },
+       {
+        "fylke": "Finnmark",
+        "alder": "45-54 år",
+        "kjonn": "Kvinner",
+        "antall": 753,
+        "prosent": 16.5
+       },
+       {
+        "fylke": "Finnmark",
+        "alder": "55-61 år",
+        "kjonn": "Kvinner",
+        "antall": 963,
+        "prosent": 25.7
+       },
+       {
+        "fylke": "Finnmark",
+        "alder": "62-67 år",
+        "kjonn": "Kvinner",
+        "antall": 894,
+        "prosent": 33.5
+       },
+       {
+        "fylke": "Finnmark",
+        "alder": "18-34 år",
+        "kjonn": "Menn",
+        "antall": 288,
+        "prosent": 3.2
+       },
+       {
+        "fylke": "Finnmark",
+        "alder": "35-44 år",
+        "kjonn": "Menn",
+        "antall": 316,
+        "prosent": 6.4
+       },
+       {
+        "fylke": "Finnmark",
+        "alder": "45-54 år",
+        "kjonn": "Menn",
+        "antall": 519,
+        "prosent": 10.9
+       },
+       {
+        "fylke": "Finnmark",
+        "alder": "55-61 år",
+        "kjonn": "Menn",
+        "antall": 770,
+        "prosent": 18.9
+       },
+       {
+        "fylke": "Finnmark",
+        "alder": "62-67 år",
+        "kjonn": "Menn",
+        "antall": 741,
+        "prosent": 26.1
+       }
+      ]
+     },
+     "kildeBef": {
+      "tittel": "SSB 07459: Alders- og kjønnsfordeling i kommuner, fylker og hele landets befolkning (K) 1986-2026",
+      "url": "https://www.ssb.no/statbank/table/07459",
+      "data": "https://data.ssb.no/api/v0/no/table/07459"
+     },
+     "total": {
+      "antall": 389023,
+      "prosent": 10.7
+     }
     }
    ]
   },
@@ -4468,6 +6452,2375 @@
      ],
      "rekkefolge": "antall",
      "maal": "Andel av befolkningen i gruppen",
+     "total": {
+      "antall": 210554,
+      "prosent": 5.8
+     }
+    },
+    {
+     "id": "fylke-alder",
+     "navn": "Fylke og alder",
+     "aar": "2025",
+     "kilde": {
+      "tittel": "SSB 13058: Mottakere av arbeidsavklaringspenger, etter kjønn og alder (F) 2018-2025",
+      "url": "https://www.ssb.no/statbank/table/13058",
+      "data": "https://data.ssb.no/api/v0/no/table/13058"
+     },
+     "uttrekk": "Fylke × alder × kjønn, 2025",
+     "maal": "Andel av befolkningen i gruppen",
+     "rekkefolge": "fast",
+     "merknad": "Kombinasjon av fylke, alder og kjønn. Velg et fylke for å se aldersgruppene.",
+     "rader": [
+      {
+       "navn": "Østfold, 18-24 år",
+       "antall": 1117,
+       "prosent": 4.5
+      },
+      {
+       "navn": "Østfold, 25-34 år",
+       "antall": 3060,
+       "prosent": 8.2
+      },
+      {
+       "navn": "Østfold, 35-44 år",
+       "antall": 3540,
+       "prosent": 8.7
+      },
+      {
+       "navn": "Østfold, 45-54 år",
+       "antall": 3601,
+       "prosent": 8.5
+      },
+      {
+       "navn": "Østfold, 55-61 år",
+       "antall": 2749,
+       "prosent": 8.7
+      },
+      {
+       "navn": "Østfold, 62-67 år",
+       "antall": 1395,
+       "prosent": 6
+      },
+      {
+       "navn": "Akershus, 18-24 år",
+       "antall": 1819,
+       "prosent": 3
+      },
+      {
+       "navn": "Akershus, 25-34 år",
+       "antall": 4729,
+       "prosent": 5.5
+      },
+      {
+       "navn": "Akershus, 35-44 år",
+       "antall": 6126,
+       "prosent": 5.6
+      },
+      {
+       "navn": "Akershus, 45-54 år",
+       "antall": 6647,
+       "prosent": 6.3
+      },
+      {
+       "navn": "Akershus, 55-61 år",
+       "antall": 4388,
+       "prosent": 6.2
+      },
+      {
+       "navn": "Akershus, 62-67 år",
+       "antall": 2309,
+       "prosent": 4.7
+      },
+      {
+       "navn": "Oslo, 18-24 år",
+       "antall": 1729,
+       "prosent": 2.8
+      },
+      {
+       "navn": "Oslo, 25-34 år",
+       "antall": 5931,
+       "prosent": 4
+      },
+      {
+       "navn": "Oslo, 35-44 år",
+       "antall": 6799,
+       "prosent": 5.8
+      },
+      {
+       "navn": "Oslo, 45-54 år",
+       "antall": 6388,
+       "prosent": 6.9
+      },
+      {
+       "navn": "Oslo, 55-61 år",
+       "antall": 3805,
+       "prosent": 6.9
+      },
+      {
+       "navn": "Oslo, 62-67 år",
+       "antall": 1891,
+       "prosent": 5
+      },
+      {
+       "navn": "Innlandet, 18-24 år",
+       "antall": 1109,
+       "prosent": 3.7
+      },
+      {
+       "navn": "Innlandet, 25-34 år",
+       "antall": 2849,
+       "prosent": 6.6
+      },
+      {
+       "navn": "Innlandet, 35-44 år",
+       "antall": 3110,
+       "prosent": 6.9
+      },
+      {
+       "navn": "Innlandet, 45-54 år",
+       "antall": 3083,
+       "prosent": 6.4
+      },
+      {
+       "navn": "Innlandet, 55-61 år",
+       "antall": 2307,
+       "prosent": 6
+      },
+      {
+       "navn": "Innlandet, 62-67 år",
+       "antall": 1091,
+       "prosent": 3.6
+      },
+      {
+       "navn": "Buskerud, 18-24 år",
+       "antall": 910,
+       "prosent": 4.2
+      },
+      {
+       "navn": "Buskerud, 25-34 år",
+       "antall": 1995,
+       "prosent": 6.2
+      },
+      {
+       "navn": "Buskerud, 35-44 år",
+       "antall": 2431,
+       "prosent": 6.5
+      },
+      {
+       "navn": "Buskerud, 45-54 år",
+       "antall": 2637,
+       "prosent": 7
+      },
+      {
+       "navn": "Buskerud, 55-61 år",
+       "antall": 1797,
+       "prosent": 6.9
+      },
+      {
+       "navn": "Buskerud, 62-67 år",
+       "antall": 923,
+       "prosent": 4.8
+      },
+      {
+       "navn": "Vestfold, 18-24 år",
+       "antall": 797,
+       "prosent": 4
+      },
+      {
+       "navn": "Vestfold, 25-34 år",
+       "antall": 1989,
+       "prosent": 6.9
+      },
+      {
+       "navn": "Vestfold, 35-44 år",
+       "antall": 2416,
+       "prosent": 7.1
+      },
+      {
+       "navn": "Vestfold, 45-54 år",
+       "antall": 2332,
+       "prosent": 6.8
+      },
+      {
+       "navn": "Vestfold, 55-61 år",
+       "antall": 1573,
+       "prosent": 6.2
+      },
+      {
+       "navn": "Vestfold, 62-67 år",
+       "antall": 824,
+       "prosent": 4.2
+      },
+      {
+       "navn": "Telemark, 18-24 år",
+       "antall": 511,
+       "prosent": 3.6
+      },
+      {
+       "navn": "Telemark, 25-34 år",
+       "antall": 1493,
+       "prosent": 7.4
+      },
+      {
+       "navn": "Telemark, 35-44 år",
+       "antall": 1568,
+       "prosent": 7.1
+      },
+      {
+       "navn": "Telemark, 45-54 år",
+       "antall": 1587,
+       "prosent": 6.9
+      },
+      {
+       "navn": "Telemark, 55-61 år",
+       "antall": 1194,
+       "prosent": 6.7
+      },
+      {
+       "navn": "Telemark, 62-67 år",
+       "antall": 564,
+       "prosent": 4.2
+      },
+      {
+       "navn": "Agder, 18-24 år",
+       "antall": 1402,
+       "prosent": 4.8
+      },
+      {
+       "navn": "Agder, 25-34 år",
+       "antall": 3415,
+       "prosent": 8.5
+      },
+      {
+       "navn": "Agder, 35-44 år",
+       "antall": 3611,
+       "prosent": 8.6
+      },
+      {
+       "navn": "Agder, 45-54 år",
+       "antall": 3197,
+       "prosent": 7.6
+      },
+      {
+       "navn": "Agder, 55-61 år",
+       "antall": 2141,
+       "prosent": 7.3
+      },
+      {
+       "navn": "Agder, 62-67 år",
+       "antall": 1185,
+       "prosent": 5.3
+      },
+      {
+       "navn": "Rogaland, 18-24 år",
+       "antall": 1773,
+       "prosent": 4.1
+      },
+      {
+       "navn": "Rogaland, 25-34 år",
+       "antall": 3679,
+       "prosent": 5.6
+      },
+      {
+       "navn": "Rogaland, 35-44 år",
+       "antall": 4261,
+       "prosent": 5.8
+      },
+      {
+       "navn": "Rogaland, 45-54 år",
+       "antall": 3990,
+       "prosent": 5.9
+      },
+      {
+       "navn": "Rogaland, 55-61 år",
+       "antall": 2709,
+       "prosent": 6.1
+      },
+      {
+       "navn": "Rogaland, 62-67 år",
+       "antall": 1462,
+       "prosent": 4.6
+      },
+      {
+       "navn": "Vestland, 18-24 år",
+       "antall": 2358,
+       "prosent": 4
+      },
+      {
+       "navn": "Vestland, 25-34 år",
+       "antall": 4885,
+       "prosent": 5.5
+      },
+      {
+       "navn": "Vestland, 35-44 år",
+       "antall": 5184,
+       "prosent": 5.9
+      },
+      {
+       "navn": "Vestland, 45-54 år",
+       "antall": 4951,
+       "prosent": 6
+      },
+      {
+       "navn": "Vestland, 55-61 år",
+       "antall": 3488,
+       "prosent": 6
+      },
+      {
+       "navn": "Vestland, 62-67 år",
+       "antall": 2042,
+       "prosent": 4.7
+      },
+      {
+       "navn": "Møre og Romsdal, 18-24 år",
+       "antall": 874,
+       "prosent": 3.8
+      },
+      {
+       "navn": "Møre og Romsdal, 25-34 år",
+       "antall": 1953,
+       "prosent": 6.1
+      },
+      {
+       "navn": "Møre og Romsdal, 35-44 år",
+       "antall": 2281,
+       "prosent": 6.5
+      },
+      {
+       "navn": "Møre og Romsdal, 45-54 år",
+       "antall": 2184,
+       "prosent": 6.4
+      },
+      {
+       "navn": "Møre og Romsdal, 55-61 år",
+       "antall": 1657,
+       "prosent": 6.6
+      },
+      {
+       "navn": "Møre og Romsdal, 62-67 år",
+       "antall": 1017,
+       "prosent": 5.2
+      },
+      {
+       "navn": "Trøndelag, 18-24 år",
+       "antall": 1776,
+       "prosent": 3.9
+      },
+      {
+       "navn": "Trøndelag, 25-34 år",
+       "antall": 4094,
+       "prosent": 5.9
+      },
+      {
+       "navn": "Trøndelag, 35-44 år",
+       "antall": 3890,
+       "prosent": 6.1
+      },
+      {
+       "navn": "Trøndelag, 45-54 år",
+       "antall": 3601,
+       "prosent": 6
+      },
+      {
+       "navn": "Trøndelag, 55-61 år",
+       "antall": 2585,
+       "prosent": 5.9
+      },
+      {
+       "navn": "Trøndelag, 62-67 år",
+       "antall": 1233,
+       "prosent": 3.8
+      },
+      {
+       "navn": "Nordland, 18-24 år",
+       "antall": 853,
+       "prosent": 4.5
+      },
+      {
+       "navn": "Nordland, 25-34 år",
+       "antall": 2062,
+       "prosent": 6.7
+      },
+      {
+       "navn": "Nordland, 35-44 år",
+       "antall": 2018,
+       "prosent": 6.7
+      },
+      {
+       "navn": "Nordland, 45-54 år",
+       "antall": 2017,
+       "prosent": 6.9
+      },
+      {
+       "navn": "Nordland, 55-61 år",
+       "antall": 1529,
+       "prosent": 6.3
+      },
+      {
+       "navn": "Nordland, 62-67 år",
+       "antall": 799,
+       "prosent": 4.3
+      },
+      {
+       "navn": "Troms, 18-24 år",
+       "antall": 598,
+       "prosent": 4
+      },
+      {
+       "navn": "Troms, 25-34 år",
+       "antall": 1515,
+       "prosent": 6.1
+      },
+      {
+       "navn": "Troms, 35-44 år",
+       "antall": 1431,
+       "prosent": 6.5
+      },
+      {
+       "navn": "Troms, 45-54 år",
+       "antall": 1335,
+       "prosent": 6.3
+      },
+      {
+       "navn": "Troms, 55-61 år",
+       "antall": 1056,
+       "prosent": 6.6
+      },
+      {
+       "navn": "Troms, 62-67 år",
+       "antall": 521,
+       "prosent": 4.4
+      },
+      {
+       "navn": "Finnmark, 18-24 år",
+       "antall": 246,
+       "prosent": 3.9
+      },
+      {
+       "navn": "Finnmark, 25-34 år",
+       "antall": 587,
+       "prosent": 5.6
+      },
+      {
+       "navn": "Finnmark, 35-44 år",
+       "antall": 616,
+       "prosent": 6.6
+      },
+      {
+       "navn": "Finnmark, 45-54 år",
+       "antall": 608,
+       "prosent": 6.5
+      },
+      {
+       "navn": "Finnmark, 55-61 år",
+       "antall": 511,
+       "prosent": 6.5
+      },
+      {
+       "navn": "Finnmark, 62-67 år",
+       "antall": 261,
+       "prosent": 4.7
+      }
+     ],
+     "kryss": {
+      "dims": [
+       "fylke",
+       "alder",
+       "kjonn"
+      ],
+      "rader": [
+       {
+        "fylke": "Østfold",
+        "alder": "18-24 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1117,
+        "prosent": 4.5
+       },
+       {
+        "fylke": "Østfold",
+        "alder": "25-34 år",
+        "kjonn": "Begge kjønn",
+        "antall": 3060,
+        "prosent": 8.2
+       },
+       {
+        "fylke": "Østfold",
+        "alder": "35-44 år",
+        "kjonn": "Begge kjønn",
+        "antall": 3540,
+        "prosent": 8.7
+       },
+       {
+        "fylke": "Østfold",
+        "alder": "45-54 år",
+        "kjonn": "Begge kjønn",
+        "antall": 3601,
+        "prosent": 8.5
+       },
+       {
+        "fylke": "Østfold",
+        "alder": "55-61 år",
+        "kjonn": "Begge kjønn",
+        "antall": 2749,
+        "prosent": 8.7
+       },
+       {
+        "fylke": "Østfold",
+        "alder": "62-67 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1395,
+        "prosent": 6
+       },
+       {
+        "fylke": "Østfold",
+        "alder": "18-24 år",
+        "kjonn": "Kvinner",
+        "antall": 655,
+        "prosent": 5.7
+       },
+       {
+        "fylke": "Østfold",
+        "alder": "25-34 år",
+        "kjonn": "Kvinner",
+        "antall": 1793,
+        "prosent": 10
+       },
+       {
+        "fylke": "Østfold",
+        "alder": "35-44 år",
+        "kjonn": "Kvinner",
+        "antall": 2162,
+        "prosent": 10.7
+       },
+       {
+        "fylke": "Østfold",
+        "alder": "45-54 år",
+        "kjonn": "Kvinner",
+        "antall": 2096,
+        "prosent": 10
+       },
+       {
+        "fylke": "Østfold",
+        "alder": "55-61 år",
+        "kjonn": "Kvinner",
+        "antall": 1571,
+        "prosent": 10
+       },
+       {
+        "fylke": "Østfold",
+        "alder": "62-67 år",
+        "kjonn": "Kvinner",
+        "antall": 640,
+        "prosent": 5.5
+       },
+       {
+        "fylke": "Østfold",
+        "alder": "18-24 år",
+        "kjonn": "Menn",
+        "antall": 462,
+        "prosent": 3.5
+       },
+       {
+        "fylke": "Østfold",
+        "alder": "25-34 år",
+        "kjonn": "Menn",
+        "antall": 1267,
+        "prosent": 6.6
+       },
+       {
+        "fylke": "Østfold",
+        "alder": "35-44 år",
+        "kjonn": "Menn",
+        "antall": 1378,
+        "prosent": 6.8
+       },
+       {
+        "fylke": "Østfold",
+        "alder": "45-54 år",
+        "kjonn": "Menn",
+        "antall": 1505,
+        "prosent": 7
+       },
+       {
+        "fylke": "Østfold",
+        "alder": "55-61 år",
+        "kjonn": "Menn",
+        "antall": 1178,
+        "prosent": 7.4
+       },
+       {
+        "fylke": "Østfold",
+        "alder": "62-67 år",
+        "kjonn": "Menn",
+        "antall": 755,
+        "prosent": 6.4
+       },
+       {
+        "fylke": "Akershus",
+        "alder": "18-24 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1819,
+        "prosent": 3
+       },
+       {
+        "fylke": "Akershus",
+        "alder": "25-34 år",
+        "kjonn": "Begge kjønn",
+        "antall": 4729,
+        "prosent": 5.5
+       },
+       {
+        "fylke": "Akershus",
+        "alder": "35-44 år",
+        "kjonn": "Begge kjønn",
+        "antall": 6126,
+        "prosent": 5.6
+       },
+       {
+        "fylke": "Akershus",
+        "alder": "45-54 år",
+        "kjonn": "Begge kjønn",
+        "antall": 6647,
+        "prosent": 6.3
+       },
+       {
+        "fylke": "Akershus",
+        "alder": "55-61 år",
+        "kjonn": "Begge kjønn",
+        "antall": 4388,
+        "prosent": 6.2
+       },
+       {
+        "fylke": "Akershus",
+        "alder": "62-67 år",
+        "kjonn": "Begge kjønn",
+        "antall": 2309,
+        "prosent": 4.7
+       },
+       {
+        "fylke": "Akershus",
+        "alder": "18-24 år",
+        "kjonn": "Kvinner",
+        "antall": 1038,
+        "prosent": 3.6
+       },
+       {
+        "fylke": "Akershus",
+        "alder": "25-34 år",
+        "kjonn": "Kvinner",
+        "antall": 2665,
+        "prosent": 6.3
+       },
+       {
+        "fylke": "Akershus",
+        "alder": "35-44 år",
+        "kjonn": "Kvinner",
+        "antall": 3837,
+        "prosent": 7.2
+       },
+       {
+        "fylke": "Akershus",
+        "alder": "45-54 år",
+        "kjonn": "Kvinner",
+        "antall": 4053,
+        "prosent": 7.8
+       },
+       {
+        "fylke": "Akershus",
+        "alder": "55-61 år",
+        "kjonn": "Kvinner",
+        "antall": 2530,
+        "prosent": 7.3
+       },
+       {
+        "fylke": "Akershus",
+        "alder": "62-67 år",
+        "kjonn": "Kvinner",
+        "antall": 1110,
+        "prosent": 4.6
+       },
+       {
+        "fylke": "Akershus",
+        "alder": "18-24 år",
+        "kjonn": "Menn",
+        "antall": 781,
+        "prosent": 2.5
+       },
+       {
+        "fylke": "Akershus",
+        "alder": "25-34 år",
+        "kjonn": "Menn",
+        "antall": 2064,
+        "prosent": 4.7
+       },
+       {
+        "fylke": "Akershus",
+        "alder": "35-44 år",
+        "kjonn": "Menn",
+        "antall": 2289,
+        "prosent": 4.1
+       },
+       {
+        "fylke": "Akershus",
+        "alder": "45-54 år",
+        "kjonn": "Menn",
+        "antall": 2594,
+        "prosent": 4.8
+       },
+       {
+        "fylke": "Akershus",
+        "alder": "55-61 år",
+        "kjonn": "Menn",
+        "antall": 1858,
+        "prosent": 5.1
+       },
+       {
+        "fylke": "Akershus",
+        "alder": "62-67 år",
+        "kjonn": "Menn",
+        "antall": 1199,
+        "prosent": 4.8
+       },
+       {
+        "fylke": "Oslo",
+        "alder": "18-24 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1729,
+        "prosent": 2.8
+       },
+       {
+        "fylke": "Oslo",
+        "alder": "25-34 år",
+        "kjonn": "Begge kjønn",
+        "antall": 5931,
+        "prosent": 4
+       },
+       {
+        "fylke": "Oslo",
+        "alder": "35-44 år",
+        "kjonn": "Begge kjønn",
+        "antall": 6799,
+        "prosent": 5.8
+       },
+       {
+        "fylke": "Oslo",
+        "alder": "45-54 år",
+        "kjonn": "Begge kjønn",
+        "antall": 6388,
+        "prosent": 6.9
+       },
+       {
+        "fylke": "Oslo",
+        "alder": "55-61 år",
+        "kjonn": "Begge kjønn",
+        "antall": 3805,
+        "prosent": 6.9
+       },
+       {
+        "fylke": "Oslo",
+        "alder": "62-67 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1891,
+        "prosent": 5
+       },
+       {
+        "fylke": "Oslo",
+        "alder": "18-24 år",
+        "kjonn": "Kvinner",
+        "antall": 984,
+        "prosent": 3.1
+       },
+       {
+        "fylke": "Oslo",
+        "alder": "25-34 år",
+        "kjonn": "Kvinner",
+        "antall": 3423,
+        "prosent": 4.5
+       },
+       {
+        "fylke": "Oslo",
+        "alder": "35-44 år",
+        "kjonn": "Kvinner",
+        "antall": 3895,
+        "prosent": 6.9
+       },
+       {
+        "fylke": "Oslo",
+        "alder": "45-54 år",
+        "kjonn": "Kvinner",
+        "antall": 3715,
+        "prosent": 8.2
+       },
+       {
+        "fylke": "Oslo",
+        "alder": "55-61 år",
+        "kjonn": "Kvinner",
+        "antall": 2096,
+        "prosent": 7.7
+       },
+       {
+        "fylke": "Oslo",
+        "alder": "62-67 år",
+        "kjonn": "Kvinner",
+        "antall": 895,
+        "prosent": 4.7
+       },
+       {
+        "fylke": "Oslo",
+        "alder": "18-24 år",
+        "kjonn": "Menn",
+        "antall": 745,
+        "prosent": 2.5
+       },
+       {
+        "fylke": "Oslo",
+        "alder": "25-34 år",
+        "kjonn": "Menn",
+        "antall": 2508,
+        "prosent": 3.4
+       },
+       {
+        "fylke": "Oslo",
+        "alder": "35-44 år",
+        "kjonn": "Menn",
+        "antall": 2904,
+        "prosent": 4.8
+       },
+       {
+        "fylke": "Oslo",
+        "alder": "45-54 år",
+        "kjonn": "Menn",
+        "antall": 2673,
+        "prosent": 5.6
+       },
+       {
+        "fylke": "Oslo",
+        "alder": "55-61 år",
+        "kjonn": "Menn",
+        "antall": 1709,
+        "prosent": 6
+       },
+       {
+        "fylke": "Oslo",
+        "alder": "62-67 år",
+        "kjonn": "Menn",
+        "antall": 996,
+        "prosent": 5.2
+       },
+       {
+        "fylke": "Innlandet",
+        "alder": "18-24 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1109,
+        "prosent": 3.7
+       },
+       {
+        "fylke": "Innlandet",
+        "alder": "25-34 år",
+        "kjonn": "Begge kjønn",
+        "antall": 2849,
+        "prosent": 6.6
+       },
+       {
+        "fylke": "Innlandet",
+        "alder": "35-44 år",
+        "kjonn": "Begge kjønn",
+        "antall": 3110,
+        "prosent": 6.9
+       },
+       {
+        "fylke": "Innlandet",
+        "alder": "45-54 år",
+        "kjonn": "Begge kjønn",
+        "antall": 3083,
+        "prosent": 6.4
+       },
+       {
+        "fylke": "Innlandet",
+        "alder": "55-61 år",
+        "kjonn": "Begge kjønn",
+        "antall": 2307,
+        "prosent": 6
+       },
+       {
+        "fylke": "Innlandet",
+        "alder": "62-67 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1091,
+        "prosent": 3.6
+       },
+       {
+        "fylke": "Innlandet",
+        "alder": "18-24 år",
+        "kjonn": "Kvinner",
+        "antall": 673,
+        "prosent": 4.7
+       },
+       {
+        "fylke": "Innlandet",
+        "alder": "25-34 år",
+        "kjonn": "Kvinner",
+        "antall": 1720,
+        "prosent": 8.4
+       },
+       {
+        "fylke": "Innlandet",
+        "alder": "35-44 år",
+        "kjonn": "Kvinner",
+        "antall": 1924,
+        "prosent": 8.6
+       },
+       {
+        "fylke": "Innlandet",
+        "alder": "45-54 år",
+        "kjonn": "Kvinner",
+        "antall": 1843,
+        "prosent": 7.6
+       },
+       {
+        "fylke": "Innlandet",
+        "alder": "55-61 år",
+        "kjonn": "Kvinner",
+        "antall": 1311,
+        "prosent": 6.9
+       },
+       {
+        "fylke": "Innlandet",
+        "alder": "62-67 år",
+        "kjonn": "Kvinner",
+        "antall": 509,
+        "prosent": 3.4
+       },
+       {
+        "fylke": "Innlandet",
+        "alder": "18-24 år",
+        "kjonn": "Menn",
+        "antall": 436,
+        "prosent": 2.8
+       },
+       {
+        "fylke": "Innlandet",
+        "alder": "25-34 år",
+        "kjonn": "Menn",
+        "antall": 1129,
+        "prosent": 5
+       },
+       {
+        "fylke": "Innlandet",
+        "alder": "35-44 år",
+        "kjonn": "Menn",
+        "antall": 1186,
+        "prosent": 5.2
+       },
+       {
+        "fylke": "Innlandet",
+        "alder": "45-54 år",
+        "kjonn": "Menn",
+        "antall": 1240,
+        "prosent": 5.2
+       },
+       {
+        "fylke": "Innlandet",
+        "alder": "55-61 år",
+        "kjonn": "Menn",
+        "antall": 996,
+        "prosent": 5.1
+       },
+       {
+        "fylke": "Innlandet",
+        "alder": "62-67 år",
+        "kjonn": "Menn",
+        "antall": 582,
+        "prosent": 3.9
+       },
+       {
+        "fylke": "Buskerud",
+        "alder": "18-24 år",
+        "kjonn": "Begge kjønn",
+        "antall": 910,
+        "prosent": 4.2
+       },
+       {
+        "fylke": "Buskerud",
+        "alder": "25-34 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1995,
+        "prosent": 6.2
+       },
+       {
+        "fylke": "Buskerud",
+        "alder": "35-44 år",
+        "kjonn": "Begge kjønn",
+        "antall": 2431,
+        "prosent": 6.5
+       },
+       {
+        "fylke": "Buskerud",
+        "alder": "45-54 år",
+        "kjonn": "Begge kjønn",
+        "antall": 2637,
+        "prosent": 7
+       },
+       {
+        "fylke": "Buskerud",
+        "alder": "55-61 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1797,
+        "prosent": 6.9
+       },
+       {
+        "fylke": "Buskerud",
+        "alder": "62-67 år",
+        "kjonn": "Begge kjønn",
+        "antall": 923,
+        "prosent": 4.8
+       },
+       {
+        "fylke": "Buskerud",
+        "alder": "18-24 år",
+        "kjonn": "Kvinner",
+        "antall": 512,
+        "prosent": 5
+       },
+       {
+        "fylke": "Buskerud",
+        "alder": "25-34 år",
+        "kjonn": "Kvinner",
+        "antall": 1167,
+        "prosent": 7.6
+       },
+       {
+        "fylke": "Buskerud",
+        "alder": "35-44 år",
+        "kjonn": "Kvinner",
+        "antall": 1461,
+        "prosent": 8
+       },
+       {
+        "fylke": "Buskerud",
+        "alder": "45-54 år",
+        "kjonn": "Kvinner",
+        "antall": 1589,
+        "prosent": 8.6
+       },
+       {
+        "fylke": "Buskerud",
+        "alder": "55-61 år",
+        "kjonn": "Kvinner",
+        "antall": 995,
+        "prosent": 7.8
+       },
+       {
+        "fylke": "Buskerud",
+        "alder": "62-67 år",
+        "kjonn": "Kvinner",
+        "antall": 404,
+        "prosent": 4.2
+       },
+       {
+        "fylke": "Buskerud",
+        "alder": "18-24 år",
+        "kjonn": "Menn",
+        "antall": 398,
+        "prosent": 3.5
+       },
+       {
+        "fylke": "Buskerud",
+        "alder": "25-34 år",
+        "kjonn": "Menn",
+        "antall": 828,
+        "prosent": 4.9
+       },
+       {
+        "fylke": "Buskerud",
+        "alder": "35-44 år",
+        "kjonn": "Menn",
+        "antall": 970,
+        "prosent": 5.1
+       },
+       {
+        "fylke": "Buskerud",
+        "alder": "45-54 år",
+        "kjonn": "Menn",
+        "antall": 1048,
+        "prosent": 5.5
+       },
+       {
+        "fylke": "Buskerud",
+        "alder": "55-61 år",
+        "kjonn": "Menn",
+        "antall": 802,
+        "prosent": 6.1
+       },
+       {
+        "fylke": "Buskerud",
+        "alder": "62-67 år",
+        "kjonn": "Menn",
+        "antall": 519,
+        "prosent": 5.4
+       },
+       {
+        "fylke": "Vestfold",
+        "alder": "18-24 år",
+        "kjonn": "Begge kjønn",
+        "antall": 797,
+        "prosent": 4
+       },
+       {
+        "fylke": "Vestfold",
+        "alder": "25-34 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1989,
+        "prosent": 6.9
+       },
+       {
+        "fylke": "Vestfold",
+        "alder": "35-44 år",
+        "kjonn": "Begge kjønn",
+        "antall": 2416,
+        "prosent": 7.1
+       },
+       {
+        "fylke": "Vestfold",
+        "alder": "45-54 år",
+        "kjonn": "Begge kjønn",
+        "antall": 2332,
+        "prosent": 6.8
+       },
+       {
+        "fylke": "Vestfold",
+        "alder": "55-61 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1573,
+        "prosent": 6.2
+       },
+       {
+        "fylke": "Vestfold",
+        "alder": "62-67 år",
+        "kjonn": "Begge kjønn",
+        "antall": 824,
+        "prosent": 4.2
+       },
+       {
+        "fylke": "Vestfold",
+        "alder": "18-24 år",
+        "kjonn": "Kvinner",
+        "antall": 429,
+        "prosent": 4.6
+       },
+       {
+        "fylke": "Vestfold",
+        "alder": "25-34 år",
+        "kjonn": "Kvinner",
+        "antall": 1177,
+        "prosent": 8.4
+       },
+       {
+        "fylke": "Vestfold",
+        "alder": "35-44 år",
+        "kjonn": "Kvinner",
+        "antall": 1488,
+        "prosent": 8.8
+       },
+       {
+        "fylke": "Vestfold",
+        "alder": "45-54 år",
+        "kjonn": "Kvinner",
+        "antall": 1450,
+        "prosent": 8.4
+       },
+       {
+        "fylke": "Vestfold",
+        "alder": "55-61 år",
+        "kjonn": "Kvinner",
+        "antall": 917,
+        "prosent": 7.2
+       },
+       {
+        "fylke": "Vestfold",
+        "alder": "62-67 år",
+        "kjonn": "Kvinner",
+        "antall": 415,
+        "prosent": 4.1
+       },
+       {
+        "fylke": "Vestfold",
+        "alder": "18-24 år",
+        "kjonn": "Menn",
+        "antall": 368,
+        "prosent": 3.4
+       },
+       {
+        "fylke": "Vestfold",
+        "alder": "25-34 år",
+        "kjonn": "Menn",
+        "antall": 812,
+        "prosent": 5.5
+       },
+       {
+        "fylke": "Vestfold",
+        "alder": "35-44 år",
+        "kjonn": "Menn",
+        "antall": 928,
+        "prosent": 5.4
+       },
+       {
+        "fylke": "Vestfold",
+        "alder": "45-54 år",
+        "kjonn": "Menn",
+        "antall": 882,
+        "prosent": 5.1
+       },
+       {
+        "fylke": "Vestfold",
+        "alder": "55-61 år",
+        "kjonn": "Menn",
+        "antall": 656,
+        "prosent": 5.2
+       },
+       {
+        "fylke": "Vestfold",
+        "alder": "62-67 år",
+        "kjonn": "Menn",
+        "antall": 409,
+        "prosent": 4.2
+       },
+       {
+        "fylke": "Telemark",
+        "alder": "18-24 år",
+        "kjonn": "Begge kjønn",
+        "antall": 511,
+        "prosent": 3.6
+       },
+       {
+        "fylke": "Telemark",
+        "alder": "25-34 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1493,
+        "prosent": 7.4
+       },
+       {
+        "fylke": "Telemark",
+        "alder": "35-44 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1568,
+        "prosent": 7.1
+       },
+       {
+        "fylke": "Telemark",
+        "alder": "45-54 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1587,
+        "prosent": 6.9
+       },
+       {
+        "fylke": "Telemark",
+        "alder": "55-61 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1194,
+        "prosent": 6.7
+       },
+       {
+        "fylke": "Telemark",
+        "alder": "62-67 år",
+        "kjonn": "Begge kjønn",
+        "antall": 564,
+        "prosent": 4.2
+       },
+       {
+        "fylke": "Telemark",
+        "alder": "18-24 år",
+        "kjonn": "Kvinner",
+        "antall": 298,
+        "prosent": 4.5
+       },
+       {
+        "fylke": "Telemark",
+        "alder": "25-34 år",
+        "kjonn": "Kvinner",
+        "antall": 844,
+        "prosent": 8.7
+       },
+       {
+        "fylke": "Telemark",
+        "alder": "35-44 år",
+        "kjonn": "Kvinner",
+        "antall": 995,
+        "prosent": 9
+       },
+       {
+        "fylke": "Telemark",
+        "alder": "45-54 år",
+        "kjonn": "Kvinner",
+        "antall": 958,
+        "prosent": 8.3
+       },
+       {
+        "fylke": "Telemark",
+        "alder": "55-61 år",
+        "kjonn": "Kvinner",
+        "antall": 689,
+        "prosent": 7.8
+       },
+       {
+        "fylke": "Telemark",
+        "alder": "62-67 år",
+        "kjonn": "Kvinner",
+        "antall": 269,
+        "prosent": 4
+       },
+       {
+        "fylke": "Telemark",
+        "alder": "18-24 år",
+        "kjonn": "Menn",
+        "antall": 213,
+        "prosent": 2.9
+       },
+       {
+        "fylke": "Telemark",
+        "alder": "25-34 år",
+        "kjonn": "Menn",
+        "antall": 649,
+        "prosent": 6.2
+       },
+       {
+        "fylke": "Telemark",
+        "alder": "35-44 år",
+        "kjonn": "Menn",
+        "antall": 573,
+        "prosent": 5.1
+       },
+       {
+        "fylke": "Telemark",
+        "alder": "45-54 år",
+        "kjonn": "Menn",
+        "antall": 629,
+        "prosent": 5.5
+       },
+       {
+        "fylke": "Telemark",
+        "alder": "55-61 år",
+        "kjonn": "Menn",
+        "antall": 505,
+        "prosent": 5.6
+       },
+       {
+        "fylke": "Telemark",
+        "alder": "62-67 år",
+        "kjonn": "Menn",
+        "antall": 295,
+        "prosent": 4.4
+       },
+       {
+        "fylke": "Agder",
+        "alder": "18-24 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1402,
+        "prosent": 4.8
+       },
+       {
+        "fylke": "Agder",
+        "alder": "25-34 år",
+        "kjonn": "Begge kjønn",
+        "antall": 3415,
+        "prosent": 8.5
+       },
+       {
+        "fylke": "Agder",
+        "alder": "35-44 år",
+        "kjonn": "Begge kjønn",
+        "antall": 3611,
+        "prosent": 8.6
+       },
+       {
+        "fylke": "Agder",
+        "alder": "45-54 år",
+        "kjonn": "Begge kjønn",
+        "antall": 3197,
+        "prosent": 7.6
+       },
+       {
+        "fylke": "Agder",
+        "alder": "55-61 år",
+        "kjonn": "Begge kjønn",
+        "antall": 2141,
+        "prosent": 7.3
+       },
+       {
+        "fylke": "Agder",
+        "alder": "62-67 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1185,
+        "prosent": 5.3
+       },
+       {
+        "fylke": "Agder",
+        "alder": "18-24 år",
+        "kjonn": "Kvinner",
+        "antall": 809,
+        "prosent": 5.7
+       },
+       {
+        "fylke": "Agder",
+        "alder": "25-34 år",
+        "kjonn": "Kvinner",
+        "antall": 1944,
+        "prosent": 10
+       },
+       {
+        "fylke": "Agder",
+        "alder": "35-44 år",
+        "kjonn": "Kvinner",
+        "antall": 2269,
+        "prosent": 10.9
+       },
+       {
+        "fylke": "Agder",
+        "alder": "45-54 år",
+        "kjonn": "Kvinner",
+        "antall": 1996,
+        "prosent": 9.6
+       },
+       {
+        "fylke": "Agder",
+        "alder": "55-61 år",
+        "kjonn": "Kvinner",
+        "antall": 1258,
+        "prosent": 8.7
+       },
+       {
+        "fylke": "Agder",
+        "alder": "62-67 år",
+        "kjonn": "Kvinner",
+        "antall": 581,
+        "prosent": 5.2
+       },
+       {
+        "fylke": "Agder",
+        "alder": "18-24 år",
+        "kjonn": "Menn",
+        "antall": 593,
+        "prosent": 4
+       },
+       {
+        "fylke": "Agder",
+        "alder": "25-34 år",
+        "kjonn": "Menn",
+        "antall": 1471,
+        "prosent": 7
+       },
+       {
+        "fylke": "Agder",
+        "alder": "35-44 år",
+        "kjonn": "Menn",
+        "antall": 1342,
+        "prosent": 6.4
+       },
+       {
+        "fylke": "Agder",
+        "alder": "45-54 år",
+        "kjonn": "Menn",
+        "antall": 1201,
+        "prosent": 5.7
+       },
+       {
+        "fylke": "Agder",
+        "alder": "55-61 år",
+        "kjonn": "Menn",
+        "antall": 883,
+        "prosent": 5.9
+       },
+       {
+        "fylke": "Agder",
+        "alder": "62-67 år",
+        "kjonn": "Menn",
+        "antall": 604,
+        "prosent": 5.5
+       },
+       {
+        "fylke": "Rogaland",
+        "alder": "18-24 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1773,
+        "prosent": 4.1
+       },
+       {
+        "fylke": "Rogaland",
+        "alder": "25-34 år",
+        "kjonn": "Begge kjønn",
+        "antall": 3679,
+        "prosent": 5.6
+       },
+       {
+        "fylke": "Rogaland",
+        "alder": "35-44 år",
+        "kjonn": "Begge kjønn",
+        "antall": 4261,
+        "prosent": 5.8
+       },
+       {
+        "fylke": "Rogaland",
+        "alder": "45-54 år",
+        "kjonn": "Begge kjønn",
+        "antall": 3990,
+        "prosent": 5.9
+       },
+       {
+        "fylke": "Rogaland",
+        "alder": "55-61 år",
+        "kjonn": "Begge kjønn",
+        "antall": 2709,
+        "prosent": 6.1
+       },
+       {
+        "fylke": "Rogaland",
+        "alder": "62-67 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1462,
+        "prosent": 4.6
+       },
+       {
+        "fylke": "Rogaland",
+        "alder": "18-24 år",
+        "kjonn": "Kvinner",
+        "antall": 984,
+        "prosent": 4.7
+       },
+       {
+        "fylke": "Rogaland",
+        "alder": "25-34 år",
+        "kjonn": "Kvinner",
+        "antall": 2116,
+        "prosent": 6.6
+       },
+       {
+        "fylke": "Rogaland",
+        "alder": "35-44 år",
+        "kjonn": "Kvinner",
+        "antall": 2714,
+        "prosent": 7.6
+       },
+       {
+        "fylke": "Rogaland",
+        "alder": "45-54 år",
+        "kjonn": "Kvinner",
+        "antall": 2564,
+        "prosent": 7.9
+       },
+       {
+        "fylke": "Rogaland",
+        "alder": "55-61 år",
+        "kjonn": "Kvinner",
+        "antall": 1700,
+        "prosent": 7.8
+       },
+       {
+        "fylke": "Rogaland",
+        "alder": "62-67 år",
+        "kjonn": "Kvinner",
+        "antall": 746,
+        "prosent": 4.7
+       },
+       {
+        "fylke": "Rogaland",
+        "alder": "18-24 år",
+        "kjonn": "Menn",
+        "antall": 789,
+        "prosent": 3.5
+       },
+       {
+        "fylke": "Rogaland",
+        "alder": "25-34 år",
+        "kjonn": "Menn",
+        "antall": 1563,
+        "prosent": 4.6
+       },
+       {
+        "fylke": "Rogaland",
+        "alder": "35-44 år",
+        "kjonn": "Menn",
+        "antall": 1547,
+        "prosent": 4.2
+       },
+       {
+        "fylke": "Rogaland",
+        "alder": "45-54 år",
+        "kjonn": "Menn",
+        "antall": 1426,
+        "prosent": 4.1
+       },
+       {
+        "fylke": "Rogaland",
+        "alder": "55-61 år",
+        "kjonn": "Menn",
+        "antall": 1009,
+        "prosent": 4.4
+       },
+       {
+        "fylke": "Rogaland",
+        "alder": "62-67 år",
+        "kjonn": "Menn",
+        "antall": 716,
+        "prosent": 4.4
+       },
+       {
+        "fylke": "Vestland",
+        "alder": "18-24 år",
+        "kjonn": "Begge kjønn",
+        "antall": 2358,
+        "prosent": 4
+       },
+       {
+        "fylke": "Vestland",
+        "alder": "25-34 år",
+        "kjonn": "Begge kjønn",
+        "antall": 4885,
+        "prosent": 5.5
+       },
+       {
+        "fylke": "Vestland",
+        "alder": "35-44 år",
+        "kjonn": "Begge kjønn",
+        "antall": 5184,
+        "prosent": 5.9
+       },
+       {
+        "fylke": "Vestland",
+        "alder": "45-54 år",
+        "kjonn": "Begge kjønn",
+        "antall": 4951,
+        "prosent": 6
+       },
+       {
+        "fylke": "Vestland",
+        "alder": "55-61 år",
+        "kjonn": "Begge kjønn",
+        "antall": 3488,
+        "prosent": 6
+       },
+       {
+        "fylke": "Vestland",
+        "alder": "62-67 år",
+        "kjonn": "Begge kjønn",
+        "antall": 2042,
+        "prosent": 4.7
+       },
+       {
+        "fylke": "Vestland",
+        "alder": "18-24 år",
+        "kjonn": "Kvinner",
+        "antall": 1354,
+        "prosent": 4.7
+       },
+       {
+        "fylke": "Vestland",
+        "alder": "25-34 år",
+        "kjonn": "Kvinner",
+        "antall": 2839,
+        "prosent": 6.6
+       },
+       {
+        "fylke": "Vestland",
+        "alder": "35-44 år",
+        "kjonn": "Kvinner",
+        "antall": 3350,
+        "prosent": 7.8
+       },
+       {
+        "fylke": "Vestland",
+        "alder": "45-54 år",
+        "kjonn": "Kvinner",
+        "antall": 3131,
+        "prosent": 7.8
+       },
+       {
+        "fylke": "Vestland",
+        "alder": "55-61 år",
+        "kjonn": "Kvinner",
+        "antall": 2067,
+        "prosent": 7.3
+       },
+       {
+        "fylke": "Vestland",
+        "alder": "62-67 år",
+        "kjonn": "Kvinner",
+        "antall": 1028,
+        "prosent": 4.8
+       },
+       {
+        "fylke": "Vestland",
+        "alder": "18-24 år",
+        "kjonn": "Menn",
+        "antall": 1004,
+        "prosent": 3.3
+       },
+       {
+        "fylke": "Vestland",
+        "alder": "25-34 år",
+        "kjonn": "Menn",
+        "antall": 2046,
+        "prosent": 4.5
+       },
+       {
+        "fylke": "Vestland",
+        "alder": "35-44 år",
+        "kjonn": "Menn",
+        "antall": 1834,
+        "prosent": 4.1
+       },
+       {
+        "fylke": "Vestland",
+        "alder": "45-54 år",
+        "kjonn": "Menn",
+        "antall": 1820,
+        "prosent": 4.3
+       },
+       {
+        "fylke": "Vestland",
+        "alder": "55-61 år",
+        "kjonn": "Menn",
+        "antall": 1421,
+        "prosent": 4.8
+       },
+       {
+        "fylke": "Vestland",
+        "alder": "62-67 år",
+        "kjonn": "Menn",
+        "antall": 1014,
+        "prosent": 4.6
+       },
+       {
+        "fylke": "Møre og Romsdal",
+        "alder": "18-24 år",
+        "kjonn": "Begge kjønn",
+        "antall": 874,
+        "prosent": 3.8
+       },
+       {
+        "fylke": "Møre og Romsdal",
+        "alder": "25-34 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1953,
+        "prosent": 6.1
+       },
+       {
+        "fylke": "Møre og Romsdal",
+        "alder": "35-44 år",
+        "kjonn": "Begge kjønn",
+        "antall": 2281,
+        "prosent": 6.5
+       },
+       {
+        "fylke": "Møre og Romsdal",
+        "alder": "45-54 år",
+        "kjonn": "Begge kjønn",
+        "antall": 2184,
+        "prosent": 6.4
+       },
+       {
+        "fylke": "Møre og Romsdal",
+        "alder": "55-61 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1657,
+        "prosent": 6.6
+       },
+       {
+        "fylke": "Møre og Romsdal",
+        "alder": "62-67 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1017,
+        "prosent": 5.2
+       },
+       {
+        "fylke": "Møre og Romsdal",
+        "alder": "18-24 år",
+        "kjonn": "Kvinner",
+        "antall": 469,
+        "prosent": 4.3
+       },
+       {
+        "fylke": "Møre og Romsdal",
+        "alder": "25-34 år",
+        "kjonn": "Kvinner",
+        "antall": 1129,
+        "prosent": 7.4
+       },
+       {
+        "fylke": "Møre og Romsdal",
+        "alder": "35-44 år",
+        "kjonn": "Kvinner",
+        "antall": 1440,
+        "prosent": 8.4
+       },
+       {
+        "fylke": "Møre og Romsdal",
+        "alder": "45-54 år",
+        "kjonn": "Kvinner",
+        "antall": 1396,
+        "prosent": 8.3
+       },
+       {
+        "fylke": "Møre og Romsdal",
+        "alder": "55-61 år",
+        "kjonn": "Kvinner",
+        "antall": 1011,
+        "prosent": 8.3
+       },
+       {
+        "fylke": "Møre og Romsdal",
+        "alder": "62-67 år",
+        "kjonn": "Kvinner",
+        "antall": 509,
+        "prosent": 5.3
+       },
+       {
+        "fylke": "Møre og Romsdal",
+        "alder": "18-24 år",
+        "kjonn": "Menn",
+        "antall": 405,
+        "prosent": 3.3
+       },
+       {
+        "fylke": "Møre og Romsdal",
+        "alder": "25-34 år",
+        "kjonn": "Menn",
+        "antall": 824,
+        "prosent": 4.9
+       },
+       {
+        "fylke": "Møre og Romsdal",
+        "alder": "35-44 år",
+        "kjonn": "Menn",
+        "antall": 841,
+        "prosent": 4.6
+       },
+       {
+        "fylke": "Møre og Romsdal",
+        "alder": "45-54 år",
+        "kjonn": "Menn",
+        "antall": 788,
+        "prosent": 4.5
+       },
+       {
+        "fylke": "Møre og Romsdal",
+        "alder": "55-61 år",
+        "kjonn": "Menn",
+        "antall": 646,
+        "prosent": 5
+       },
+       {
+        "fylke": "Møre og Romsdal",
+        "alder": "62-67 år",
+        "kjonn": "Menn",
+        "antall": 508,
+        "prosent": 5.1
+       },
+       {
+        "fylke": "Trøndelag",
+        "alder": "18-24 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1776,
+        "prosent": 3.9
+       },
+       {
+        "fylke": "Trøndelag",
+        "alder": "25-34 år",
+        "kjonn": "Begge kjønn",
+        "antall": 4094,
+        "prosent": 5.9
+       },
+       {
+        "fylke": "Trøndelag",
+        "alder": "35-44 år",
+        "kjonn": "Begge kjønn",
+        "antall": 3890,
+        "prosent": 6.1
+       },
+       {
+        "fylke": "Trøndelag",
+        "alder": "45-54 år",
+        "kjonn": "Begge kjønn",
+        "antall": 3601,
+        "prosent": 6
+       },
+       {
+        "fylke": "Trøndelag",
+        "alder": "55-61 år",
+        "kjonn": "Begge kjønn",
+        "antall": 2585,
+        "prosent": 5.9
+       },
+       {
+        "fylke": "Trøndelag",
+        "alder": "62-67 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1233,
+        "prosent": 3.8
+       },
+       {
+        "fylke": "Trøndelag",
+        "alder": "18-24 år",
+        "kjonn": "Kvinner",
+        "antall": 1062,
+        "prosent": 4.9
+       },
+       {
+        "fylke": "Trøndelag",
+        "alder": "25-34 år",
+        "kjonn": "Kvinner",
+        "antall": 2429,
+        "prosent": 7.3
+       },
+       {
+        "fylke": "Trøndelag",
+        "alder": "35-44 år",
+        "kjonn": "Kvinner",
+        "antall": 2548,
+        "prosent": 8.1
+       },
+       {
+        "fylke": "Trøndelag",
+        "alder": "45-54 år",
+        "kjonn": "Kvinner",
+        "antall": 2331,
+        "prosent": 8
+       },
+       {
+        "fylke": "Trøndelag",
+        "alder": "55-61 år",
+        "kjonn": "Kvinner",
+        "antall": 1567,
+        "prosent": 7.2
+       },
+       {
+        "fylke": "Trøndelag",
+        "alder": "62-67 år",
+        "kjonn": "Kvinner",
+        "antall": 576,
+        "prosent": 3.6
+       },
+       {
+        "fylke": "Trøndelag",
+        "alder": "18-24 år",
+        "kjonn": "Menn",
+        "antall": 714,
+        "prosent": 3
+       },
+       {
+        "fylke": "Trøndelag",
+        "alder": "25-34 år",
+        "kjonn": "Menn",
+        "antall": 1665,
+        "prosent": 4.6
+       },
+       {
+        "fylke": "Trøndelag",
+        "alder": "35-44 år",
+        "kjonn": "Menn",
+        "antall": 1342,
+        "prosent": 4.1
+       },
+       {
+        "fylke": "Trøndelag",
+        "alder": "45-54 år",
+        "kjonn": "Menn",
+        "antall": 1270,
+        "prosent": 4.2
+       },
+       {
+        "fylke": "Trøndelag",
+        "alder": "55-61 år",
+        "kjonn": "Menn",
+        "antall": 1018,
+        "prosent": 4.6
+       },
+       {
+        "fylke": "Trøndelag",
+        "alder": "62-67 år",
+        "kjonn": "Menn",
+        "antall": 657,
+        "prosent": 4
+       },
+       {
+        "fylke": "Nordland",
+        "alder": "18-24 år",
+        "kjonn": "Begge kjønn",
+        "antall": 853,
+        "prosent": 4.5
+       },
+       {
+        "fylke": "Nordland",
+        "alder": "25-34 år",
+        "kjonn": "Begge kjønn",
+        "antall": 2062,
+        "prosent": 6.7
+       },
+       {
+        "fylke": "Nordland",
+        "alder": "35-44 år",
+        "kjonn": "Begge kjønn",
+        "antall": 2018,
+        "prosent": 6.7
+       },
+       {
+        "fylke": "Nordland",
+        "alder": "45-54 år",
+        "kjonn": "Begge kjønn",
+        "antall": 2017,
+        "prosent": 6.9
+       },
+       {
+        "fylke": "Nordland",
+        "alder": "55-61 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1529,
+        "prosent": 6.3
+       },
+       {
+        "fylke": "Nordland",
+        "alder": "62-67 år",
+        "kjonn": "Begge kjønn",
+        "antall": 799,
+        "prosent": 4.3
+       },
+       {
+        "fylke": "Nordland",
+        "alder": "18-24 år",
+        "kjonn": "Kvinner",
+        "antall": 505,
+        "prosent": 5.7
+       },
+       {
+        "fylke": "Nordland",
+        "alder": "25-34 år",
+        "kjonn": "Kvinner",
+        "antall": 1250,
+        "prosent": 8.5
+       },
+       {
+        "fylke": "Nordland",
+        "alder": "35-44 år",
+        "kjonn": "Kvinner",
+        "antall": 1242,
+        "prosent": 8.4
+       },
+       {
+        "fylke": "Nordland",
+        "alder": "45-54 år",
+        "kjonn": "Kvinner",
+        "antall": 1260,
+        "prosent": 8.6
+       },
+       {
+        "fylke": "Nordland",
+        "alder": "55-61 år",
+        "kjonn": "Kvinner",
+        "antall": 889,
+        "prosent": 7.5
+       },
+       {
+        "fylke": "Nordland",
+        "alder": "62-67 år",
+        "kjonn": "Kvinner",
+        "antall": 393,
+        "prosent": 4.3
+       },
+       {
+        "fylke": "Nordland",
+        "alder": "18-24 år",
+        "kjonn": "Menn",
+        "antall": 348,
+        "prosent": 3.4
+       },
+       {
+        "fylke": "Nordland",
+        "alder": "25-34 år",
+        "kjonn": "Menn",
+        "antall": 812,
+        "prosent": 5.1
+       },
+       {
+        "fylke": "Nordland",
+        "alder": "35-44 år",
+        "kjonn": "Menn",
+        "antall": 776,
+        "prosent": 5
+       },
+       {
+        "fylke": "Nordland",
+        "alder": "45-54 år",
+        "kjonn": "Menn",
+        "antall": 757,
+        "prosent": 5.2
+       },
+       {
+        "fylke": "Nordland",
+        "alder": "55-61 år",
+        "kjonn": "Menn",
+        "antall": 640,
+        "prosent": 5.2
+       },
+       {
+        "fylke": "Nordland",
+        "alder": "62-67 år",
+        "kjonn": "Menn",
+        "antall": 406,
+        "prosent": 4.4
+       },
+       {
+        "fylke": "Troms",
+        "alder": "18-24 år",
+        "kjonn": "Begge kjønn",
+        "antall": 598,
+        "prosent": 4
+       },
+       {
+        "fylke": "Troms",
+        "alder": "25-34 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1515,
+        "prosent": 6.1
+       },
+       {
+        "fylke": "Troms",
+        "alder": "35-44 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1431,
+        "prosent": 6.5
+       },
+       {
+        "fylke": "Troms",
+        "alder": "45-54 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1335,
+        "prosent": 6.3
+       },
+       {
+        "fylke": "Troms",
+        "alder": "55-61 år",
+        "kjonn": "Begge kjønn",
+        "antall": 1056,
+        "prosent": 6.6
+       },
+       {
+        "fylke": "Troms",
+        "alder": "62-67 år",
+        "kjonn": "Begge kjønn",
+        "antall": 521,
+        "prosent": 4.4
+       },
+       {
+        "fylke": "Troms",
+        "alder": "18-24 år",
+        "kjonn": "Kvinner",
+        "antall": 375,
+        "prosent": 5.2
+       },
+       {
+        "fylke": "Troms",
+        "alder": "25-34 år",
+        "kjonn": "Kvinner",
+        "antall": 900,
+        "prosent": 7.5
+       },
+       {
+        "fylke": "Troms",
+        "alder": "35-44 år",
+        "kjonn": "Kvinner",
+        "antall": 863,
+        "prosent": 8.1
+       },
+       {
+        "fylke": "Troms",
+        "alder": "45-54 år",
+        "kjonn": "Kvinner",
+        "antall": 797,
+        "prosent": 7.6
+       },
+       {
+        "fylke": "Troms",
+        "alder": "55-61 år",
+        "kjonn": "Kvinner",
+        "antall": 591,
+        "prosent": 7.5
+       },
+       {
+        "fylke": "Troms",
+        "alder": "62-67 år",
+        "kjonn": "Kvinner",
+        "antall": 231,
+        "prosent": 4
+       },
+       {
+        "fylke": "Troms",
+        "alder": "18-24 år",
+        "kjonn": "Menn",
+        "antall": 223,
+        "prosent": 2.8
+       },
+       {
+        "fylke": "Troms",
+        "alder": "25-34 år",
+        "kjonn": "Menn",
+        "antall": 615,
+        "prosent": 4.8
+       },
+       {
+        "fylke": "Troms",
+        "alder": "35-44 år",
+        "kjonn": "Menn",
+        "antall": 568,
+        "prosent": 5.1
+       },
+       {
+        "fylke": "Troms",
+        "alder": "45-54 år",
+        "kjonn": "Menn",
+        "antall": 538,
+        "prosent": 5
+       },
+       {
+        "fylke": "Troms",
+        "alder": "55-61 år",
+        "kjonn": "Menn",
+        "antall": 465,
+        "prosent": 5.7
+       },
+       {
+        "fylke": "Troms",
+        "alder": "62-67 år",
+        "kjonn": "Menn",
+        "antall": 290,
+        "prosent": 4.9
+       },
+       {
+        "fylke": "Finnmark",
+        "alder": "18-24 år",
+        "kjonn": "Begge kjønn",
+        "antall": 246,
+        "prosent": 3.9
+       },
+       {
+        "fylke": "Finnmark",
+        "alder": "25-34 år",
+        "kjonn": "Begge kjønn",
+        "antall": 587,
+        "prosent": 5.6
+       },
+       {
+        "fylke": "Finnmark",
+        "alder": "35-44 år",
+        "kjonn": "Begge kjønn",
+        "antall": 616,
+        "prosent": 6.6
+       },
+       {
+        "fylke": "Finnmark",
+        "alder": "45-54 år",
+        "kjonn": "Begge kjønn",
+        "antall": 608,
+        "prosent": 6.5
+       },
+       {
+        "fylke": "Finnmark",
+        "alder": "55-61 år",
+        "kjonn": "Begge kjønn",
+        "antall": 511,
+        "prosent": 6.5
+       },
+       {
+        "fylke": "Finnmark",
+        "alder": "62-67 år",
+        "kjonn": "Begge kjønn",
+        "antall": 261,
+        "prosent": 4.7
+       },
+       {
+        "fylke": "Finnmark",
+        "alder": "18-24 år",
+        "kjonn": "Kvinner",
+        "antall": 142,
+        "prosent": 4.9
+       },
+       {
+        "fylke": "Finnmark",
+        "alder": "25-34 år",
+        "kjonn": "Kvinner",
+        "antall": 307,
+        "prosent": 6.3
+       },
+       {
+        "fylke": "Finnmark",
+        "alder": "35-44 år",
+        "kjonn": "Kvinner",
+        "antall": 346,
+        "prosent": 7.8
+       },
+       {
+        "fylke": "Finnmark",
+        "alder": "45-54 år",
+        "kjonn": "Kvinner",
+        "antall": 332,
+        "prosent": 7.3
+       },
+       {
+        "fylke": "Finnmark",
+        "alder": "55-61 år",
+        "kjonn": "Kvinner",
+        "antall": 249,
+        "prosent": 6.6
+       },
+       {
+        "fylke": "Finnmark",
+        "alder": "62-67 år",
+        "kjonn": "Kvinner",
+        "antall": 108,
+        "prosent": 4
+       },
+       {
+        "fylke": "Finnmark",
+        "alder": "18-24 år",
+        "kjonn": "Menn",
+        "antall": 104,
+        "prosent": 3.1
+       },
+       {
+        "fylke": "Finnmark",
+        "alder": "25-34 år",
+        "kjonn": "Menn",
+        "antall": 280,
+        "prosent": 5
+       },
+       {
+        "fylke": "Finnmark",
+        "alder": "35-44 år",
+        "kjonn": "Menn",
+        "antall": 270,
+        "prosent": 5.5
+       },
+       {
+        "fylke": "Finnmark",
+        "alder": "45-54 år",
+        "kjonn": "Menn",
+        "antall": 276,
+        "prosent": 5.8
+       },
+       {
+        "fylke": "Finnmark",
+        "alder": "55-61 år",
+        "kjonn": "Menn",
+        "antall": 262,
+        "prosent": 6.4
+       },
+       {
+        "fylke": "Finnmark",
+        "alder": "62-67 år",
+        "kjonn": "Menn",
+        "antall": 153,
+        "prosent": 5.4
+       }
+      ]
+     },
      "total": {
       "antall": 210554,
       "prosent": 5.8
