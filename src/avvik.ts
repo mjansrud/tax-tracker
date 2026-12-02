@@ -526,7 +526,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
     const mnd = (x: number) => `${nf(x, 1)} mnd`;
     typer.push({
       id: 'tingretter', chip: 'Tingretter', tittel: 'Tingretter der sakene tar mye lengre eller kortere tid',
-      klart: 'De 23 tingrettene har de samme sakene. Her er de der en type sak tar mye lengre eller kortere tid enn i de andre, to år på rad. Domstoladministrasjonen publiserer ikke kostnader per tingrett, så kostnad per sak kan ikke sammenlignes.',
+      klart: 'De 23 tingrettene har de samme sakene. Her er de der en type sak tar mye lengre eller kortere tid enn i de andre, to år på rad. Tvistesaker er sivile saker mellom to parter. Straffesaker med meddommere er de alvorligere straffesakene, der to lekdommere dømmer sammen med en fagdommer. Saker etter barneloven gjelder foreldreansvar, fast bosted og samvær. Domstoladministrasjonen publiserer ikke kostnader per tingrett, så kostnad per sak kan ikke sammenlignes.',
       regel: `Saksbehandlingstiden for tvistesaker, straffesaker med meddommere eller saker etter barneloven er minst ${nf(tiJ.regel.grense * 100, 0)} % lengre eller kortere enn midten av de andre tingrettene, både i ${a0} og ${a1}.`,
       rang: 'Lengre tid først, deretter hvor stort avviket er',
       rader: csv(tiC).filter((r) => r.avvik_tvist || r.avvik_meddom || r.avvik_barnelov).map((r) => {
