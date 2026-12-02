@@ -6,7 +6,7 @@ import { easeCubicInOut } from 'd3-ease';
 import { interpolateNumber } from 'd3-interpolate';
 import { fmtKr } from './format.ts';
 
-export interface VNode { id: string; label: string; value: number; clickable: boolean; flag?: boolean; calc?: boolean; title?: string }
+export interface VNode { id: string; label: string; value: number; clickable: boolean; flag?: boolean; calc?: boolean; title?: string; /** Din del av skatten, for eksempel «3 700 kr», vist i fet skrift etter beløpet. */ din?: string }
 /** value styrer bredden på strømmen; vis er beløpet som skrives (når bredden er skalert, for eksempel kontraktsverdier over flere år) */
 export interface VLink { node: VNode; value: number; vis?: number }
 export interface View { center: VNode; left: VLink[]; right: VLink[] }
@@ -155,7 +155,8 @@ export class Flow {
       .attr('x', (d) => (d.side === 'R' ? nw + 8 + (d.n.flag ? 14 : 0) : -8 - (d.n.flag ? 14 : 0)))
       .attr('y', (d) => Math.max(d.h, d.slot) / 2 + 14)
       .attr('text-anchor', (d) => (d.side === 'R' ? 'start' : 'end'))
-      .text((d) => fmtKr(d.v) + (d.n.calc && d.side === 'R' ? ' · beregnet' : ''));
+      .text((d) => fmtKr(d.v) + (d.n.calc && d.side === 'R' && !d.n.din ? ' · beregnet' : ''))
+      .append('tspan').attr('class', 'din').text((d) => (d.n.din ? ` · ${d.n.din}` : ''));
     nm.transition(t as any).style('opacity', 1).attr('transform', (d) => `translate(${d.x},${d.y})`);
 
     // Midtnode
@@ -168,7 +169,7 @@ export class Flow {
     const cm = ce.merge(c);
     const anchor = xM < W * 0.3 ? 'start' : xM > W * 0.7 ? 'end' : 'middle';
     cm.select('text.big').attr('x', nw / 2).attr('y', 18 - my).attr('text-anchor', anchor).text(cut(view.center.label, Math.min(W * 0.5, 420)));
-    cm.select('text.v').attr('x', nw / 2).attr('y', 34 - my).attr('text-anchor', anchor).text(fmtKr(view.center.value));
+    cm.select('text.v').attr('x', nw / 2).attr('y', 34 - my).attr('text-anchor', anchor).text(fmtKr(view.center.value) + (view.center.din ? ` · din del ${view.center.din}` : ''));
     cm.transition(t as any).attr('transform', `translate(${xM},${my})`);
     cm.select('rect').transition(t as any).attr('height', mh);
     cm.raise();

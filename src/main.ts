@@ -331,8 +331,10 @@ function underPanel(n: RNode) {
   return `<div class="under${u.links.length ? '' : ' stopp'}"><h3>${!u.links.length ? 'Her stopper sporet' : vd && vd.id !== 'budsjett' && dimsFor(n).length > 1 ? `Fordelt etter ${esc(u.navn.toLowerCase())}` : 'Nivået under'}</h3><p>${esc(u.note)}</p>${u.kilde ? `<p class="src">Kilde: <a href="${esc(u.kilde.url)}" rel="noopener">${esc(u.kilde.tittel)}</a></p>` : ''}</div>`;
 }
 
+/** Din del av skatten (for eksempel «37 700 kr») når skatten er fylt inn, for utgifter som regnes som forbruk. */
+const dinDel = (n: RNode) => (tax && n.side === 'ut' && !n.ikkeForbruk && n.type !== 'prosjekt' && n.type !== 'statskasse' ? kr((value(n) / G.meta.forbruk) * tax) : undefined);
 function vnode(n: RNode): VNode {
-  return { id: n.id, label: label(n), value: value(n), clickable: true, flag: deepSignals(n.id).some((s) => s.styrke !== 'ukjent'), calc: n.beregnet,
+  return { id: n.id, label: label(n), value: value(n), clickable: true, flag: deepSignals(n.id).some((s) => s.styrke !== 'ukjent'), calc: n.beregnet, din: dinDel(n),
     title: n.navn + (n.type === 'post' ? ` (kap. ${n.kap}, post ${n.post})` : n.kap ? ` (kap. ${n.kap})` : '') };
 }
 
@@ -1546,12 +1548,16 @@ async function main() {
   });
   const ti = $<HTMLInputElement>('tax');
   try { const s = localStorage.getItem('skatteflyt:skatt'); if (s) ti.value = s; } catch { /* privat modus */ }
-  const readTax = () => { tax = Math.max(0, Number(ti.value.replace(/[^\d]/g, '')) || 0); };
+  const readTax = () => {
+    tax = Math.max(0, Number(ti.value.replace(/[^\d]/g, '')) || 0);
+    const h = $('dinhint'); h.hidden = !tax;
+    if (tax) h.innerHTML = `Tallene i <b>fet skrift</b> er din del av ${kr(tax)} i skatt: hvor mye av skatten din som går dit, fordelt som statens forbruk. Oljefondet og utlån er ikke med.`;
+  };
   readTax();
   ti.addEventListener('input', () => {
     readTax();
     try { localStorage.setItem('skatteflyt:skatt', ti.value); } catch { /* ignorer */ }
-    const n = byId.get(current); if (n && n.type !== 'prosjekt') panelNode(n);
+    const n = byId.get(current); if (n && n.type !== 'prosjekt') { panelNode(n); flow.render(view(n.id), false); }
   });
   let oversikt = false;
   const visOversikt = (side: string) => { if (side !== 'effektivitet' || oversikt) return; oversikt = true;
