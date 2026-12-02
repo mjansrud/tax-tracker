@@ -1,5 +1,5 @@
 import './style.css';
-import type { Graph, GNode, Flyt, Signal, Leder } from './types.ts';
+import type { Graph, GNode, Flyt, Signal, Leder, YtelseDim } from './types.ts';
 import { Flow, type View, type VLink, type VNode } from './flow.ts';
 import { fmtKr, pct, kr, esc } from './format.ts';
 import { IKON } from './ikoner.ts';
@@ -1436,6 +1436,7 @@ function kommuneHtml(kode: string, panel = false) {
     <div class="scroll"><table class="ktab"><thead><tr><th>Tjeneste, kr per innbygger</th><th class="num">${esc(k.navn)}</th><th class="num">Snitt i landet</th><th class="num">Typisk kommune</th><th class="kbar"><span class="vh">Stolpe</span></th></tr></thead><tbody>${rows}</tbody></table></div>
     <p class="kleg"><span><i></i>Kommunen</span><span><i class="hi"></i>Minst 50 % over typisk kommune</span><span><i class="m"></i>Typisk kommune (median). Stolpen er full ved dobbelt så mye.</span></p>
     ${kommuneUtvikling(kode, k.navn)}
+    ${kommuneYtelser(k.navn)}
     ${dinKommuneskatt(k)}
     <p class="sub"><b>Kan ha en god grunn:</b> Små kommuner har høyere faste kostnader per innbygger, og spredt bosetting, mange eldre eller mange barn gir høyere utgifter på enkelte tjenester. Kommunene får derfor ulikt rammetilskudd per innbygger. Høye tall er et spørsmål å stille, ikke bevis på ineffektiv drift.</p>`;
 }
@@ -1446,6 +1447,22 @@ function utviklingKort(kode: string) {
   const i0 = v.findIndex((x) => x !== null), i1 = v.length - 1; if (i0 < 0 || i0 >= i1 || v[i1] === null) return '';
   const e = (a: number, b: number) => `${b >= a ? '+' : '−'}${pct(Math.abs(b / a - 1))}`;
   return `<p class="sub">Fra ${H.aar[i0]} til ${H.aar[i1]} endret utgiftene per innbygger seg med ${e(v[i0]!, v[i1]!)}, mot ${e(H.landet[i0], H.landet[i1])} i hele landet (løpende kroner).${H.grenseendring[kode] ? ` ${esc(H.grenseendring[kode])}` : ''}</p>`;
+}
+
+/** Uføretrygd og AAP i kommunen mot landet, med og uten aldersjustering. Ytelsene betales av staten (folketrygden). */
+function kommuneYtelser(navn: string) {
+  const deler = (n: string) => n.split(' - ').map((x) => x.trim().toLowerCase());
+  const finn = (d: YtelseDim | undefined) => d?.rader.find((r) => r.navn === navn) ?? d?.rader.find((r) => deler(r.navn).some((x) => deler(navn).includes(x)));
+  const rader = (G.ytelseDimensjoner?.ytelser ?? []).map((y) => {
+    const km = y.dimensjoner.find((d) => d.id === 'kommune'), kj = y.dimensjoner.find((d) => d.id === 'kommune-aldersjustert');
+    const r = finn(km), j = finn(kj);
+    return r && r.prosent != null && km?.total?.prosent != null ? { y, km, kj, r, j, land: km.total.prosent } : null;
+  }).filter(Boolean) as { y: { node: string; navn: string }; km: YtelseDim; kj?: YtelseDim; r: { antall: number; prosent?: number | null }; j?: { prosent?: number | null }; land: number }[];
+  if (!rader.length) return '';
+  const p1 = (x: number) => `${x.toLocaleString('nb-NO', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} %`;
+  return `<h4>Uføretrygd og AAP i ${esc(navn)}</h4>
+    <div class="scroll"><table class="ktab kutv"><thead><tr><th>Ytelse</th><th class="num fm">Mottakere</th><th class="num">Andel</th><th class="num">Justert for alder</th><th class="num">Landet</th></tr></thead><tbody>${rader.map((x) => `<tr><td><a href="#n-${esc(x.y.node)}">${esc(x.y.navn === 'Arbeidsavklaringspenger' ? 'Arbeidsavklarings\u00adpenger (AAP)' : x.y.navn)}</a></td><td class="num fm">${x.r.antall.toLocaleString('nb-NO')}</td><td class="num"><b>${p1(x.r.prosent!)}</b></td><td class="num">${x.j?.prosent != null ? p1(x.j.prosent) : '–'}</td><td class="num">${p1(x.land)}</td></tr>`).join('')}</tbody></table></div>
+    <p class="sub">Andel av befolkningen 18–67 år som får ytelsen. Staten betaler begge over folketrygden, ikke kommunen. «Justert for alder» viser andelen kommunen ville hatt med samme alderssammensetning som landet, så en kommune med mange eldre ikke ser høy ut bare av den grunn. Forskjeller sier ikke noe om hvorfor: helse, utdanning og arbeidsmarked henger sammen. Kilder: ${rader.map((x) => `<a href="${esc(x.km.kilde.url)}" rel="noopener">${esc(x.km.kilde.tittel)}</a> (${esc(x.km.aar)})`).join(', ')}. Metoden står under «Kommune (aldersjustert)» på hver ytelse.</p>`;
 }
 
 /** Netto driftsutgifter per innbygger de siste årene, kommunen mot landet (løpende kroner). */

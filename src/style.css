@@ -559,3 +559,4 @@ svg text.forste{fill:var(--accink);font-size:12px;font-weight:500;animation:fors
   .printinfo{display:block!important;margin-top:16px}
 }
 .fsl th:not(.num){text-align:left}.fslstatus{max-width:70ch}
+.ktab.kutv td:first-child{white-space:normal}
