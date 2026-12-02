@@ -913,7 +913,12 @@ function setupSearch() {
   const extraOf = () => [...document.querySelectorAll<HTMLElement>('#stories .story')].map((a) => ({ id: '#' + a.id, navn: `${a.querySelector('.sbig')?.textContent ?? ''} ${a.querySelector('h3')?.textContent ?? ''}`.trim(), sub: 'Visste du at', txt: a.textContent ?? '' }))
     .concat(groupedSignals(G.signaler.filter((s) => s.styrke !== 'ukjent')).map((s) => ({ id: s.noder[0], navn: s.tittel, sub: 'Signal', txt: `${s.tittel} ${s.sammendrag}` })));
   const SYNONYM: Record<string, string> = { 'sykelønn': 'sykepenger', statsbudsjettet: 'statskassen', statsbudsjett: 'statskassen', budsjettet: 'statskassen',
-    trygd: 'folketrygden', arbeidsledighet: 'dagpenger', ledighetstrygd: 'dagpenger' };
+    trygd: 'folketrygden', arbeidsledighet: 'dagpenger', ledighetstrygd: 'dagpenger',
+    // Ord fra budsjettdebatten
+    oljepenger: 'uttak fra oljefondet', oljepengebruk: 'uttak fra oljefondet', oljepengebruken: 'uttak fra oljefondet', handlingsregelen: 'uttak fra oljefondet',
+    'oljekorrigert underskudd': 'uttak fra oljefondet', 'strukturelt underskudd': 'uttak fra oljefondet', 'strukturelt oljekorrigert underskudd': 'uttak fra oljefondet',
+    skatteinntekter: 'skatter og avgifter', skatteinntektene: 'skatter og avgifter', skattene: 'skatter og avgifter',
+    kommunerammen: 'rammetilskudd', 'frie inntekter': 'rammetilskudd', kommuneøkonomien: 'rammetilskudd', kommuneøkonomi: 'rammetilskudd' };
   type Hit = { id: string; navn: string; sub: string };
   let sel = 0, res: Hit[] = [];
   const show = () => {
