@@ -74,17 +74,18 @@ const UNDER_ID: Record<string, string> = { 'margin-offentlig': 'hoy-margin', 'un
 const UNDER_CHIP: Record<string, string> = { 'margin-offentlig': 'Høy margin', 'underskudd-offentlig': 'Underskudd flere år', 'lonn-hoy': 'Høy lønn per ansatt', status: 'Konkurs eller avvikling', konkurranse: 'Lite konkurranse' };
 
 // Rekkefølgen er den samme i hovedfunnene og i listen: det tyngste først (Riksrevisjonen), det mest tekniske sist
-const REKKEFOLGE = ['revisjon', 'prosjekter', 'konsulenter', 'konkurranse', 'leverandorer', 'budsjett', 'mottakere', 'lederlonn'];
+const REKKEFOLGE = ['revisjon', 'prosjekter', 'konsulenter', 'konkurranse', 'leverandorer', 'budsjett', 'ubrukt', 'mottakere', 'lederlonn'];
 
 async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
   const { G, byId } = c;
-  const [idx, overJ, overC, ettJ, ettC, konsJ, konsC, rrJ, rrC, enJ, enC, I] = await Promise.all([
+  const [idx, overJ, overC, ettJ, ettC, konsJ, konsC, rrJ, rrC, enJ, enC, ubJ, ubC, I] = await Promise.all([
     hentJson('data/innsikt/index.json'),
     hentJson('data/innsikt/overslag-samme-retning.json'), hentTekst('data/innsikt/overslag-samme-retning.csv'),
     hentJson('data/innsikt/ett-tilbud.json'), hentTekst('data/innsikt/ett-tilbud.csv'),
     hentJson('data/innsikt/konsulenter-staten.json'), hentTekst('data/innsikt/konsulenter-staten.csv'),
     hentJson('data/innsikt/riksrevisjonen-forbehold.json'), hentTekst('data/innsikt/riksrevisjonen-forbehold.csv'),
     hentJson('data/innsikt/eneste-tilbyder.json'), hentTekst('data/innsikt/eneste-tilbyder.csv'),
+    hentJson('data/innsikt/brukt-mindre-enn-vedtatt.json'), hentTekst('data/innsikt/brukt-mindre-enn-vedtatt.csv'),
     mott.lastIndeks().catch(() => null),
   ]);
 
@@ -131,6 +132,30 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
         };
       }).sort((a, b) => b.sort - a.sort),
       metode: overJ.metode, forbehold: overJ.forbehold, forklaringer: overJ.legitime_forklaringer, kilder: overJ.kilder ?? [], data: csvLenke(overJ),
+    });
+  }
+
+  // 1b. Bevilgninger som ikke blir brukt, år etter år (speilbildet av 1)
+  {
+    const MIN = 1e8;
+    const rows = csv(ubC).filter((r) => r.under_10pst_alle_ar === 'True' && r.reserve !== 'True' && tall(r.saldert_2025_kr) >= MIN);
+    const aar = Object.keys(rows[0] ?? {}).map((k) => /^saldert_(\d{4})_kr$/.exec(k)?.[1]).filter(Boolean) as string[];
+    const per = `${aar[0]}–${aar.at(-1)}`;
+    typer.push({
+      id: 'ubrukt', chip: 'Under budsjett', tittel: 'Bevilgninger som ikke blir brukt, år etter år',
+      klart: 'Budsjettkapitler der staten brukte mye mindre enn Stortinget vedtok, hvert eneste år. Pengene kan være utsatt (forsinkede kjøp) og ikke spart. Men når det skjer år etter år, binder det penger som kunne vært brukt til noe annet.',
+      regel: `Budsjettkapitler med minst ${fmtKr(MIN)} kr i vedtatt budsjett for ${aar.at(-1)}, der regnskapet var minst 10 % lavere enn vedtatt hvert år ${per}. Reserven «Tilfeldige utgifter» er utelatt.`,
+      rang: `Sum brukt mindre enn vedtatt ${per}`,
+      rader: rows.map((r) => {
+        const kap = `kap-${r.kapittel}`, sum = -tall(r.sum_avvik_kr);
+        const [lo, hi] = [Math.abs(tall(r.storste_andel_pst)), Math.abs(tall(r.minste_andel_pst))];
+        return {
+          navn: `${r.kapittelnavn} (kap. ${r.kapittel})`, lenke: byId.has(kap) ? `#n-${kap}` : '',
+          tekst: `Brukte mellom ${nf(lo, 0)} og ${nf(hi, 0)} % mindre enn vedtatt hvert år ${per}. I ${aar.at(-1)} var vedtatt ${kroner(tall(r[`saldert_${aar.at(-1)}_kr`]))}, og brukt ${kroner(tall(r[`regnskap_${aar.at(-1)}_kr`]))}.`,
+          tall: `−${kroner(sum)}`, under: `mindre enn vedtatt, ${per}`, sort: sum, kilde: siste(ubJ.kilder, /Utgifter/),
+        };
+      }).sort((a, b) => b.sort - a.sort),
+      metode: ubJ.metode, forbehold: ubJ.forbehold, forklaringer: ubJ.legitime_forklaringer, kilder: ubJ.kilder ?? [], data: csvLenke(ubJ),
     });
   }
 
