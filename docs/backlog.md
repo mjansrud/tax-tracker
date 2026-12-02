@@ -20,10 +20,10 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 - [ ] graph.json (kjernen) er 2,7 MB rå og 360 kB gzip. Forsiden venter ikke lenger på den (topp.json), men dype lenker gjør det (om lag 4,7 s på Moto G4-profil, der nettet er 3,2 s). En lenke til strømmen tegnes nå før resten av siden bygges. Å flytte merknader og artskonti til detaljene sparer bare om lag 33 kB gzip; neste reelle steg er å dele kjernen per område.
 - [ ] Mobil: alle tabellene er gjennomgått på 390 px og har ikke sidescroll. Gjenstår: kommunetabellen med mange tjenester er lang; vurder å folde ut underkategoriene.
 - [ ] Støttevelgeren: tilskudd.no-postene står ved siden av Støtteregisteret-giverne. Vurder egne faner for «statsstøtte» og «tilskudd til organisasjoner».
-- [ ] Lederlønn: vis utviklingen over år for samme leder (eldre år står bare som merknad nå).
 - [ ] Tilgjengelighet: flyten har tastaturnavigasjon. Siden har ikke mørk modus; vurder om det trengs.
 
 ## Ferdig
+- [x] Lederlønn over år: tidligere år med beløp, navn og hva tallet består av; endring i prosent bare for samme leder, hele år og samme slags tall. Alle som hadde rollen siste år, vises (f.eks. klinikklederne ved OUS)
 - [x] Kommunens netto driftsutgifter per innbygger 2020–2025 mot landet, under «Hva bruker kommunen din pengene på?»
 - [x] Kontroll av regnskap mot bevilgning: «Under budsjett» og «Mer enn bevilget» under Effektivitet og avvik
 - [x] Uføretrygd og arbeidsavklaringspenger kan deles opp på kjønn, alder, utdanning, landbakgrunn, innvandringsgrunn, fødeland, fylke, kommune, uføregrad og diagnose (18–29 år), med antall og andel av gruppen, fra SSB og Nav

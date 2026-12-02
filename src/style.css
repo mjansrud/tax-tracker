@@ -543,3 +543,4 @@ svg text.forste{fill:var(--accink);font-size:12px;font-weight:500;animation:fors
 .etterflyt{padding-block:8px 28px}
 .etterflyt .mytax{margin-top:12px}.etterflyt .mytax label{font-size:14px;font-weight:400;color:var(--mut)}
 .etterflyt .mytax input{max-width:200px}
+.llh td{padding-top:0;border-top:0}.llh .llhist{margin:0 0 4px}
