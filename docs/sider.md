@@ -5,8 +5,8 @@ Nettstedet har to hovedvisninger og en side for alt bak dem. Alt ligger i én `i
 | Side | Adresse | Innhold |
 | --- | --- | --- |
 | Følg pengene | `#/` | Pengestrømmen (`flyt`). Du klikker deg ned fra statskassen til område, departement, kapittel, post, virksomhet, prosjekt og selskap. Panelet til høyre viser detaljene. |
-| Effektivitet og avvik | `#/effektivitet` | Rangerte lister: hovedfunn (`funn`), kostnadsutvikling (`prosjekter`), konkurranse i innkjøp (`innkjop`), konsulenter (`konsulenter`), revisjonsfunn (`signaler`) og analyser (`innsikt`). |
-| Tabeller, data og metode | `#/data` | `endring`, `regnskap`, `stotte`, `kommune`, `lederlonn` og `metode`. Lenket diskret fra bunnen av siden. |
+| Effektivitet og avvik | `#/effektivitet` | Rangerte lister: hovedfunn (`funn`), kostnadsutvikling (`prosjekter`), konkurranse i innkjøp (`innkjop`), konsulenter (`konsulenter`), revisjonsfunn (`signaler`) analyser (`innsikt`), budsjett mot regnskap (`regnskap`) og størst økning (`endring`). |
+| Tabeller, data og metode | `#/data` | `stotte`, `kommune`, `lederlonn` og `metode`. Lenket diskret fra bunnen av siden. |
 | Bistand | `#/bistand`, `#b…` | Bistandssporet i pengestrømmen. Det nås fra bistandspostene i treet. |
 
 ## Delte lenker virker fortsatt
@@ -35,3 +35,13 @@ Adressefeltet viser lesbare stier (`src/url.ts`). Internt brukes fortsatt de kor
 | `/bistand/…` | Bistandssporet |
 
 GitHub Pages har ingen ruting på tjenersiden, så byggesteget kopierer `index.html` til `404.html`. Et lite skript øverst i `index.html` setter `<base>` til roten av nettstedet, slik at filer og data hentes riktig fra alle stier. Gamle `#`-lenker gjøres om til lesbare adresser når siden åpnes, og interne `href="#…"`-lenker fanges opp og vises som lesbare adresser.
+
+### Valg i adressen
+
+| Parameter | Betyr |
+| --- | --- |
+| `?ar=2024` | Året som vises. Uten parameteren vises budsjettåret. |
+| `?fordelt=alder` | Hva nivået under noden er delt opp etter (dimensjonsvalget). |
+| `?fylke=Nordland&alder=18-34+år&kjonn=Kvinner` | Grupper valgt i en krysstabell (uføretrygd og AAP). Klikk på et fylke, så en aldersgruppe, så deles gruppen videre opp. Beløpet er fordelt etter antall personer, så det er beregnet. |
+
+`fordelt`, `fylke`, `alder` og `kjonn` fjernes når du går til en annen node.
