@@ -455,6 +455,31 @@ if (existsSync(join(ROOT, 'data/seed/ytelse-dimensjoner.json'))) {
       check(`${y.navn} fordelt på ${dm.navn.toLowerCase()}`, sum, dm.total.antall, Math.max(10, dm.total.antall * 5e-4)); // SSB avrunder små tall
     }
   }
+  // Aldersjustert andel per fylke (direkte standardisering): fylkets andel i hver aldersgruppe, vektet med hvor stor
+  // aldersgruppen er i hele landet. Da sammenlignes fylkene som om de hadde samme alderssammensetning som landet.
+  // Folketallet per aldersgruppe i landet = antall mottakere / andel (dimensjonen «alder», samme kilde og år).
+  for (const y of ytelseDimensjoner.ytelser) {
+    const kx = y.dimensjoner.find((d: any) => d.id === 'fylke-alder'), al = y.dimensjoner.find((d: any) => d.id === 'alder');
+    if (!kx?.kryss || !al) continue;
+    const K = (kx.kryss.rader as any[]).filter((r) => r.kjonn === 'Begge kjønn' && r.prosent > 0);
+    const grupper = [...new Set(K.map((r) => r.alder))] as string[];
+    const lo = (a: string) => Number(a.match(/\d+/)![0]), hi = (a: string) => Number(a.match(/(\d+)\D*$/)![1]);
+    // Landets folketall i hver aldersgruppe i krysset; slår sammen finere aldersgrupper (f.eks. 18–24 og 25–34 til 18–34)
+    const bef = new Map(grupper.map((g) => [g, al.rader.filter((r: any) => r.prosent > 0 && lo(r.navn) >= lo(g) && hi(r.navn) <= hi(g)).reduce((s: number, r: any) => s + r.antall / (r.prosent / 100), 0)]));
+    const dekket = al.rader.reduce((s: number, r: any) => s + (r.prosent > 0 ? r.antall : 0), 0), iKryss = grupper.reduce((s, g) => s + al.rader.filter((r: any) => lo(r.navn) >= lo(g) && hi(r.navn) <= hi(g)).reduce((t: number, r: any) => t + r.antall, 0), 0);
+    if (Math.abs(dekket - iKryss) > 1) { feil.push(`${y.navn}: aldersgruppene i krysset dekker ikke aldersgruppene i landet`); continue; }
+    const tot = [...bef.values()].reduce((a, b) => a + b, 0);
+    const fylker = [...new Set(K.map((r) => r.fylke))] as string[];
+    const rader = fylker.map((f) => {
+      const rs = K.filter((r) => r.fylke === f);
+      if (rs.length !== grupper.length) return null;
+      return { navn: f, antall: rs.reduce((s, r) => s + r.antall, 0), prosent: Math.round(rs.reduce((s, r) => s + r.prosent * bef.get(r.alder)! / tot, 0) * 10) / 10 };
+    }).filter(Boolean);
+    const landet = Math.round(grupper.reduce((s, g) => s + (al.rader.filter((r: any) => lo(r.navn) >= lo(g) && hi(r.navn) <= hi(g)).reduce((t: number, r: any) => t + r.antall, 0)), 0) / tot * 1000) / 10;
+    y.dimensjoner.push({ id: 'fylke-aldersjustert', navn: 'Fylke (aldersjustert)', aar: kx.aar, kilde: kx.kilde, kildeBef: kx.kildeBef, uttrekk: `Beregnet fra «Fylke og alder», ${kx.aar}`,
+      rader, rekkefolge: 'fast', maal: 'Aldersjustert andel av befolkningen (beregnet)', total: { antall: kx.total?.antall ?? null, prosent: landet },
+      merknad: `Andelen er justert for alder: fylkets andel i hver aldersgruppe (${grupper.join(', ')}) er vektet med hvor mange som er i aldersgruppen i hele landet. Da kan fylker med mange eldre sammenlignes med fylker med mange unge. Antallet er det faktiske antallet mottakere. Landet: ${landet.toLocaleString('nb-NO')} %.` });
+  }
 }
 
 // 5h. Statlige innkjøpere: største leverandører etter tildelt kontraktsverdi i TED (data/kjopere/, fra innhenteren)

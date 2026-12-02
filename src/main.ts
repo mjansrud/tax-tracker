@@ -496,7 +496,7 @@ function endringTekst(n: RNode, p: number) {
 function yours(n: RNode) {
   if (n.side !== 'ut' || n.type === 'prosjekt') return '';
   if (n.ikkeForbruk) return `<div class="yours">Ikke forbruk: dette er sparing i oljefondet eller utlån som betales tilbake, så det regnes ikke inn i din skatt.</div>`;
-  if (!tax) return `<div class="yours">Skriv inn skatten din øverst, så ser du hvor mye av den som går hit.</div>`;
+  if (!tax) return `<div class="yours"><button type="button" class="lnk" data-tilskatt>Skriv inn lønna eller skatten din</button>, så ser du hvor mye av den som går hit.</div>`;
   return `<div class="yours">Av din skatt: <b>${kr((value(n) / G.meta.forbruk) * tax)}</b> i året</div>`;
 }
 
@@ -1696,6 +1696,8 @@ async function main() {
     $('endut').innerHTML = endringTekst(n, p);
   });
   document.addEventListener('click', (e) => {
+    // «Skriv inn lønna eller skatten din» i panelet: til boksen under strømmen
+    if ((e.target as Element).closest('[data-tilskatt]')) { $('dinskatt').scrollIntoView({ block: 'center' }); $('lonn').focus({ preventScroll: true }); return; }
     const b = (e.target as Element).closest('[data-go]') as HTMLElement | null;
     if (b && !b.closest('#hits')) go(b.dataset.go!);
   });
