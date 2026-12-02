@@ -57,6 +57,9 @@ function vis() {
   // Rull: til målet når adressen peker på noe på siden, ellers til toppen ved sidebytte
   const gammel = h.startsWith('/') ? SEKSJON[h.slice(1)] : undefined;
   const el = gammel ? document.getElementById(gammel) : h && !h.startsWith('/') && !/^[npo]-/.test(h) && !h.startsWith('innsikt/') ? document.getElementById(h) : null;
+  // En delt lenke til et funn får funnet som tittel, så fanen og bokmerket sier hva det er
+  const funn = el?.closest('.story');
+  if (funn) document.title = `${`${funn.querySelector('.sbig')?.textContent ?? ''} ${funn.querySelector('h3')?.textContent ?? ''}`.trim()} – Skatteflyt`;
   if (el) { if (el.hidden && el.tagName === 'SECTION') el.hidden = false; requestAnimationFrame(() => el.scrollIntoView({ block: 'start' })); }
   else if (endret) scrollTo(0, 0);
 }

@@ -1508,6 +1508,9 @@ function setupStories() {
   const many = st.length > 6 && !st.slice(6).some((s) => 's-' + s.id === want);
   $('stories').innerHTML = st.map((s, i) => storyCard(s).replace('<article class="story"', `<article class="story"${many && i >= 6 ? ' hidden' : ''}`)).join('')
     + (many ? `<button class="more smore" id="smore">Vis ${st.length - 6} funn til</button>` : '');
+  // En delt lenke til et funn (#s-…) får funnet som tittel, også når kortene tegnes etter at siden er vist
+  const delt = want.startsWith('s-') ? document.getElementById(want) : null;
+  if (delt) document.title = `${`${delt.querySelector('.sbig')?.textContent ?? ''} ${delt.querySelector('h3')?.textContent ?? ''}`.trim()} – Skatteflyt`;
   $('smore')?.addEventListener('click', (e) => { $('stories').querySelectorAll<HTMLElement>('.story[hidden]').forEach((x) => (x.hidden = false)); (e.target as HTMLElement).remove(); });
   const per = Math.round(G.meta.forbruk / population(G).n / 1000) * 1000;
   $('lead').innerHTML = `Staten bruker <b>${kr(per)} per innbygger</b> i ${G.meta.aar}. Her kan du følge hver krone ned til hvem som får den, og se hvor Riksrevisjonen og andre har funnet noe som bør sjekkes. Alle tall har kilde og utregning.`;
