@@ -73,6 +73,21 @@ test('Støtteregisteret: Enova har navngitte mottakere og summen stemmer', () =>
   assert.ok(Math.abs(s - e.sum) < 1000, `${s} ≠ ${e.sum}`);
 });
 
+test('Pristilskudd og IMDi-tilskudd fordeles helt ut på mottakerne', () => {
+  const g = lesGraf();
+  const ut = (fra: string) => g.flyt.filter((f: any) => f.fra === fra);
+  const inn = (til: string) => g.flyt.filter((f: any) => f.til === til).reduce((a: number, f: any) => a + f.belop, 0);
+  const p = ut('post-1150-73');
+  assert.ok(p.some((f: any) => f.til === 'pris-911608103'), 'Felleskjøpet Agri mangler under pristilskudd');
+  assert.equal(p.reduce((a: number, f: any) => a + f.belop, 0), inn('post-1150-73'));
+  for (const post of ['post-671-60', 'post-671-61', 'post-672-60']) {
+    const f = ut(post);
+    if (!g.kilder.imdi) continue;
+    assert.ok(f.length > 50 && f.every((x: any) => x.til.startsWith('kommune-')), post);
+    assert.equal(f.reduce((a: number, x: any) => a + x.belop, 0), inn(post));
+  }
+});
+
 test('Helseforetakene: hvert RHF fordeles på sine foretak, og summen stemmer', () => {
   const g = lesGraf();
   for (const rhf of ['helse-sor-ost', 'helse-vest', 'helse-midt-norge', 'helse-nord']) {
