@@ -21,6 +21,8 @@ interface Rad {
   under?: string;
   sort: number;
   kilde?: Kilde;
+  /** Underfiltrene raden hører til (for eksempel reglene en mottaker bryter) */
+  grupper?: string[];
 }
 interface Type {
   id: string; chip: string; tittel: string;
@@ -29,6 +31,8 @@ interface Type {
   rader: Rad[];
   metode?: string; forbehold?: string[]; forklaringer?: string[]; kilder: Kilde[];
   data?: { tittel: string; url: string }[];
+  /** Underfiltre, med egen adresse /effektivitet/<type>/<id> */
+  under?: { id: string; chip: string; regel: string }[];
 }
 
 const REPO = 'https://github.com/mjansrud/tax-tracker/blob/main/';
@@ -54,7 +58,20 @@ const tall = (s: string) => (s === '' || s == null ? NaN : Number(s));
 
 // ---------- Typene ----------
 
-const REKKEFOLGE = ['budsjett', 'prosjekter', 'konkurranse', 'konsulenter', 'revisjon', 'mottakere', 'lederlonn'];
+/** Et prosjekt er med når rammen er økt mer enn prisstigningen, og rammene ikke bare er forslag og vedtak samme år. */
+function okning(g: ReturnType<typeof projectGrowth>[number]) {
+  const y = (d: unknown) => String(d).match(/\d{4}/)?.[0];
+  const senere = y(g.first.dato) !== y(g.last.dato) || /^før/.test(String(g.first.dato));
+  const real = g.firstReal ? g.last.belop_mrd / g.firstReal - 1 : g.last.belop_mrd / g.first.belop_mrd - 1;
+  return senere && real > 0.01;
+}
+
+/** Lesbare adresser og korte navn for reglene i mottakerregisteret: /effektivitet/mottakere/hoy-lonn */
+const UNDER_ID: Record<string, string> = { 'margin-offentlig': 'hoy-margin', 'underskudd-offentlig': 'underskudd', 'lonn-hoy': 'hoy-lonn', status: 'konkurs-avvikling', konkurranse: 'lite-konkurranse' };
+const UNDER_CHIP: Record<string, string> = { 'margin-offentlig': 'Høy margin', 'underskudd-offentlig': 'Underskudd flere år', 'lonn-hoy': 'Høy lønn per ansatt', status: 'Konkurs eller avvikling', konkurranse: 'Lite konkurranse' };
+
+// Rekkefølgen er den samme i hovedfunnene og i listen: det tyngste først (Riksrevisjonen), det mest tekniske sist
+const REKKEFOLGE = ['revisjon', 'prosjekter', 'konsulenter', 'konkurranse', 'budsjett', 'mottakere', 'lederlonn'];
 
 async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
   const { G, byId } = c;
@@ -114,14 +131,16 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
 
   // 2. Store prosjekter med økt kostnadsramme
   {
-    const gr = projectGrowth(G).filter((g) => g.last.belop_mrd > g.first.belop_mrd);
+    // Med i listen: rammen er økt mer enn prisstigningen (når den kan beregnes), og de to rammene er fra ulike tidspunkter,
+    // ikke forslag og vedtak i samme sak
+    const gr = projectGrowth(G).filter(okning);
     const MND = ['januar', 'februar', 'mars', 'april', 'mai', 'juni', 'juli', 'august', 'september', 'oktober', 'november', 'desember'];
     // Året holder, men når begge rammene er fra samme år, viser vi måneden også
     const dato = (d: unknown, md: boolean) => { const s = String(d), m = /(\d{4})-(\d{2})/.exec(s), y = s.match(/\d{4}/)?.[0] ?? s;
       return md && m ? `${/^før/.test(s) ? 'før ' : ''}${MND[Number(m[2]) - 1]} ${m[1]}` : y; };
     typer.push({
       id: 'prosjekter', chip: 'Kostnadsøkning', tittel: 'Store prosjekter som har fått økt kostnadsramme',
-      regel: 'Statlige prosjekter der vi har kostnadsrammen fra Stortinget fra minst to tidspunkter, og den siste er høyere enn den første.',
+      regel: 'Statlige prosjekter der vi har kostnadsrammen fra minst to tidspunkter, og den siste er høyere enn den første, også etter at prisstigningen er trukket fra.',
       rang: 'Økning i kostnadsrammen, justert for prisstigning',
       rader: gr.map((g) => {
         const real = g.firstReal ? g.last.belop_mrd / g.firstReal - 1 : null;
@@ -154,7 +173,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
       rang: 'Andel kontrakter med bare ett tilbud',
       rader: rows.map((r) => ({
         navn: navnFra(r.oppdragsgiver), lenke: orgLenke(r.orgnr),
-        tekst: `${r.med_ett_tilbud} av ${r.delkontrakter} kontrakter i ${per} fikk bare ett tilbud. ${r.sektor}.`,
+        tekst: `${r.med_ett_tilbud} av ${r.delkontrakter} kontrakter i ${per} fikk bare ett tilbud, mot ${nf(snitt, 0)} % i snitt.`,
         tall: `${nf(tall(r.andel_ett_tilbud_pst), 0)} %`, under: 'med ett tilbud', sort: tall(r.andel_ett_tilbud_pst) + tall(r.delkontrakter) / 1e6,
         kilde: { tittel: 'TED, EUs database for offentlige anskaffelser', url: `https://ted.europa.eu/en/search/result?search-scope=ALL&FT=${encodeURIComponent(r.orgnr)}` },
       })).sort((a, b) => b.sort - a.sort),
@@ -196,7 +215,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
       return {
         navn: r.virksomhet, lenke: id ? `#n-${id}` : '',
         tekst: `${ikke ? `Riksrevisjonen kunne ikke uttale seg om årsregnskapet for ${siste}` : `Revisjonsberetning med forbehold for ${siste}`}.${t.length ? ` Også i ${t.join(', ').replace(/, (\d{4})$/, ' og $1')}.` : ''}`,
-        tall: ikke ? 'Ingen uttalelse' : 'Forbehold', under: `årsregnskapet ${siste}`, sort: (ikke ? 3 : 1) + t.length / 10, kilde: rrKilde,
+        tall: ikke ? 'Ingen uttalelse' : 'Forbehold', under: `årsregnskapet ${siste}`, sort: (ikke ? 3 : 1) + t.length / 10, kilde: rrKilde, grupper: ['arsregnskap'],
       };
     });
     // Alvorlige funn fra Riksrevisjonens undersøkelser (signaler med tall og kilde)
@@ -205,7 +224,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
       rader.push({
         navn: s.tittel.replace(/^Riksrevisjonen:\s*/, ''), lenke: id ? `#n-${id}` : '',
         tekst: s.sammendrag.split(/(?<=\.)\s/)[0], tall: s.tall![0].verdi.replace(/^ca\.\s*/, ''), under: s.tall![0].etikett.toLowerCase(),
-        sort: s.styrke === 'hoy' ? 2.5 : 0.5, kilde: s.kilder[0],
+        sort: s.styrke === 'hoy' ? 2.5 : 0.5, kilde: s.kilder[0], grupper: ['undersokelser'],
       });
     }
     typer.push({
@@ -213,6 +232,10 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
       regel: `Statlige årsregnskap for ${siste} som fikk forbehold, eller der Riksrevisjonen ikke kunne uttale seg, og Riksrevisjonens alvorligste funn i undersøkelser av forvaltningen.`,
       rang: 'Hvor alvorlig Riksrevisjonen vurderer det: ingen uttalelse først, så alvorlige funn, så forbehold',
       rader: rader.sort((a, b) => b.sort - a.sort),
+      under: [
+        { id: 'arsregnskap', chip: `Årsregnskap ${siste}`, regel: `Statlige årsregnskap for ${siste} som fikk revisjonsberetning med forbehold, eller der Riksrevisjonen ikke kunne uttale seg.` },
+        { id: 'undersokelser', chip: 'Undersøkelser', regel: 'Riksrevisjonens alvorligste funn i undersøkelser av hvordan forvaltningen bruker pengene.' },
+      ],
       metode: rrJ.metode, forbehold: rrJ.forbehold, forklaringer: rrJ.legitime_forklaringer, kilder: rrJ.kilder ?? [], data: csvLenke(rrJ),
     });
   }
@@ -238,12 +261,13 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
       id: 'mottakere', chip: 'Mottakere', tittel: 'Mottakere som skiller seg ut fra like aktører',
       regel: 'Selskaper, stiftelser og foretak som får offentlige penger, og som avviker tydelig fra andre mottakere i samme næring etter en av fem faste regler.',
       rang: 'Hvor mye offentlige penger mottakeren får (tilskudd, bevilgninger og kontrakter)',
+      under: reglerM.map((id) => ({ id: UNDER_ID[id], chip: UNDER_CHIP[id], regel: `${regel(id)!.tittel}: ${regel(id)!.regel}` })),
       rader: m.map((r) => {
         const av = r.avvik.split(',').filter((a) => beskriv[a]);
         return {
           navn: r.navn, lenke: orgLenke(r.orgnr),
           tekst: `${av.map((a) => beskriv[a](r)).join('. ')}.${penger(r) ? ` Får ${penger(r)}.` : ''}`,
-          tall: kroner(r.aarSum + r.kontrakt), under: 'offentlige penger', sort: r.aarSum + r.kontrakt, kilde: rrk(r.orgnr),
+          tall: kroner(r.aarSum + r.kontrakt), under: 'offentlige penger', sort: r.aarSum + r.kontrakt, kilde: rrk(r.orgnr), grupper: av.map((a) => UNDER_ID[a]),
         };
       }).sort((a, b) => b.sort - a.sort),
       metode: `${reglerM.map((id) => `${regel(id)!.tittel}: ${regel(id)!.regel}`).join(' ')} ${meta.metode.peer}`,
@@ -252,14 +276,20 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
     });
     const lr = regel('leder-hoy');
     if (lr) {
-      const l = R.filter((r) => r.avvik?.split(',').includes('leder-hoy') && r.leder && r.lederMotSnitt);
+      const l0 = R.filter((r) => r.avvik?.split(',').includes('leder-hoy') && r.leder && r.lederMotSnitt);
+      // Regelen gjelder helt år. Profilen sier hvem lederen var, om det var helt år, og hvor tallet står. En godtgjørelse for
+      // en del av året (for eksempel med sluttvederlag) er ikke sammenlignbar, så den raden tas ikke med.
+      const prof = await Promise.all(l0.map((r) => mott.lastProfil(r.orgnr).catch(() => null)));
+      const l = l0.map((r, i) => ({ r, ld: prof[i]?.ledere.find((x) => x.topp && x.total === r.leder) ?? prof[i]?.ledere.find((x) => x.topp) }))
+        .filter(({ ld }) => !ld || ld.helaar);
       typer.push({
         id: 'lederlonn', chip: 'Lederlønn', tittel: 'Toppledere som tjener langt mer enn sine egne ansatte',
         regel: lr.regel, rang: 'Topplederens godtgjørelse delt på lønnskostnaden per ansatt',
-        rader: l.map((r) => ({
+        rader: l.map(({ r, ld }) => ({
           navn: r.navn, lenke: `#o-${r.orgnr}`,
-          tekst: `Topplederen fikk ${kroner(r.leder!)} i samlet godtgjørelse. Lønnskostnaden per ansatt i virksomheten er ${kroner(r.lonnPerAnsatt ?? r.leder! / r.lederMotSnitt!)}.`,
-          tall: `${nf(r.lederMotSnitt!)} ganger`, under: 'lønnen per ansatt', sort: r.lederMotSnitt!, kilde: meta.kilder.lederlonn ? { tittel: meta.kilder.lederlonn.tittel, url: meta.kilder.lederlonn.url } : undefined,
+          tekst: `${ld ? `Topplederen (${ld.rolle.toLowerCase()}) fikk ${kroner(r.leder!)} i samlet godtgjørelse i ${ld.aar}` : `Topplederen fikk ${kroner(r.leder!)} i samlet godtgjørelse`}. Lønnskostnaden per ansatt i virksomheten er ${kroner(r.lonnPerAnsatt ?? r.leder! / r.lederMotSnitt!)}.`,
+          tall: `${nf(r.lederMotSnitt!)} ganger`, under: 'lønnen per ansatt', sort: r.lederMotSnitt!,
+          kilde: ld?.url ? { tittel: `${r.navn}: lederlønn ${ld.aar}`, url: ld.url } : meta.kilder.lederlonn ? { tittel: meta.kilder.lederlonn.tittel, url: meta.kilder.lederlonn.url } : undefined,
         })).sort((a, b) => b.sort - a.sort),
         metode: `${meta.metode.lederMotSnitt} ${lr.regel}`, forbehold: [lr.forbehold],
         kilder: Object.values(meta.kilder).filter((k) => /lederlønn|regnskapsregisteret/i.test(k.tittel)).map((k) => ({ tittel: k.tittel, url: k.url })),
@@ -282,7 +312,7 @@ function hovedfunn(typer: Type[], idx: any, G: Graph): Funn[] {
   const has = (id: string) => typer.some((t) => t.id === id);
   const o = ins('overslag-samme-retning');
   if (o && has('budsjett')) out.push({ id: 'overslag', type: 'budsjett', tekst: forste(o.tittel), kilde: o.id });
-  const gr = projectGrowth(G).filter((g) => g.last.belop_mrd > g.first.belop_mrd);
+  const gr = projectGrowth(G).filter(okning);
   if (gr.length && has('prosjekter')) {
     const g = gr.slice().sort((a, b) => (b.last.belop_mrd - b.first.belop_mrd) - (a.last.belop_mrd - a.first.belop_mrd))[0];
     const aar = (d: unknown) => String(d).match(/\d{4}/)?.[0] ?? '';
@@ -302,7 +332,7 @@ function hovedfunn(typer: Type[], idx: any, G: Graph): Funn[] {
   }
   const r = ins('riksrevisjonen-forbehold');
   if (r && has('revisjon')) out.push({ id: 'revisjon', type: 'revisjon', tekst: forste(r.tittel), kilde: r.id });
-  return out;
+  return out.sort((a, b) => REKKEFOLGE.indexOf(a.type) - REKKEFOLGE.indexOf(b.type));
 }
 /** Uthev det første tallet i setningen (med enhet), så øyet finner det. */
 const uthev = (t: string) => esc(t).replace(/(\d(?:[\d  ]*\d)?(?:,\d+)?(?:\s?(?:%|mrd kr|mill kr|mrd|mill))?)/, '<b>$1</b>');
@@ -334,7 +364,7 @@ function metodeHtml(t: Type) {
 }
 
 /** Valgt type fra adressen: /effektivitet/<type>. */
-const valgt = () => { const m = /^\/effektivitet\/([a-z-]+)$/.exec(rute()); return m ? m[1] : 'alle'; };
+const valgt = () => { const m = /^\/effektivitet\/([a-z-]+(?:\/[a-z-]+)?)$/.exec(rute()); return m ? m[1] : 'alle'; };
 
 export async function setupAvvik(c: AvvikCtx) {
   const liste = document.getElementById('avliste')!, chips = document.getElementById('avchips')!, hf = document.getElementById('hovedfunn')!;
@@ -351,9 +381,9 @@ export async function setupAvvik(c: AvvikCtx) {
 
   document.getElementById('avmetode')!.innerHTML = typer.map(metodeHtml).join('');
 
-  let alle = false, forrige = valgt();
+  let alle = false, forrige = valgt(), forrigeType = forrige.split('/')[0];
   const tegn = () => {
-    const v = forrige, t = typer.find((x) => x.id === v);
+    const [v, uv] = forrige.split('/'), t = typer.find((x) => x.id === v), u = t?.under?.find((x) => x.id === uv);
     chips.innerHTML = `<a href="#/effektivitet" role="button" aria-pressed="${!t}">Alle</a>` + typer.map((x) => `<a href="${typeLenke(x)}" role="button" aria-pressed="${x === t}">${esc(x.chip)} <span>${x.rader.length}</span></a>`).join('');
     if (!t) {
       liste.innerHTML = typer.map((x) => `<div class="avgr"><h3>${esc(x.tittel)}</h3><p class="avr">${esc(x.regel)} Rangert etter ${esc(stor(x.rang).charAt(0).toLowerCase() + x.rang.slice(1))}.</p>
@@ -361,11 +391,13 @@ export async function setupAvvik(c: AvvikCtx) {
         ${x.rader.length > PER_TYPE ? `<a class="avmer" href="${typeLenke(x)}">Se alle ${x.rader.length} ›</a>` : ''}</div>`).join('');
       return;
     }
-    const vis = alle ? t.rader : t.rader.slice(0, FORSTE);
-    liste.innerHTML = `<div class="avgr"><h3>${esc(t.tittel)}</h3><p class="avr">${esc(t.regel)} Rangert etter ${esc(t.rang.charAt(0).toLowerCase() + t.rang.slice(1))}. <a href="#metode-${t.id}">Slik er det beregnet</a></p>
+    const rader = u ? t.rader.filter((r) => r.grupper?.includes(u.id)) : t.rader;
+    const vis = alle ? rader : rader.slice(0, FORSTE);
+    const sub = t.under?.length ? `<div class="chips avsub" role="group" aria-label="Velg regel"><a href="${typeLenke(t)}" role="button" aria-pressed="${!u}">Alle ${t.rader.length}</a>${t.under.map((x) => `<a href="${typeLenke(t)}/${x.id}" role="button" aria-pressed="${x === u}">${esc(x.chip)} <span>${t.rader.filter((r) => r.grupper?.includes(x.id)).length}</span></a>`).join('')}</div>` : '';
+    liste.innerHTML = `<div class="avgr"><h3>${esc(t.tittel)}</h3>${sub}<p class="avr">${esc(u ? u.regel : t.regel)} Rangert etter ${esc(t.rang.charAt(0).toLowerCase() + t.rang.slice(1))}. <a href="#metode-${t.id}">Slik er det beregnet</a></p>
       <ol class="avl">${vis.map(radHtml).join('')}</ol>
-      ${t.rader.length > vis.length ? `<button class="more" id="avalle">Vis alle ${t.rader.length}</button>` : ''}</div>`;
-    document.title = `${t.tittel} – Skatteflyt`;
+      ${rader.length > vis.length ? `<button class="more" id="avalle">Vis alle ${rader.length}</button>` : ''}</div>`;
+    document.title = `${u ? `${t.tittel}: ${u.chip.toLowerCase()}` : t.tittel} – Skatteflyt`;
   };
   liste.addEventListener('click', (e) => { if ((e.target as Element).id === 'avalle') { alle = true; tegn(); } });
   // Når du velger en type (fra et hovedfunn eller en annen side), rulles listen fram hvis den ikke synes
@@ -374,7 +406,9 @@ export async function setupAvvik(c: AvvikCtx) {
     if (rute().startsWith('metode-')) { apneMetode(); return; } // metodelenken beholder typen som er valgt
     const v = valgt(); if (v === forrige) return;
     forrige = v; alle = false; tegn();
-    if (v !== 'alle') requestAnimationFrame(tilListen);
+    // Bytte av underfilter skal ikke flytte siden; bytte av type ruller listen fram
+    if (v !== 'alle' && v.split('/')[0] !== forrigeType) requestAnimationFrame(tilListen);
+    forrigeType = v.split('/')[0];
   });
   tegn(); apneMetode();
   if (forrige !== 'alle') requestAnimationFrame(tilListen);
