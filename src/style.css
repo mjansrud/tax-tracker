@@ -318,7 +318,6 @@ body[data-side=bistand] #flyt .pageh{display:none}
 @media (max-width:600px){
   .bar{flex-wrap:nowrap;display:grid;grid-template-columns:1fr 38%;gap:8px 10px;align-items:end}
   .bar .brand{grid-column:1/-1}
-  .bar .search{grid-column:1}
   .bar .mytax{grid-column:2;flex:none}
   .mytax label{font-size:12px}
   .hero h1{font-size:30px}
@@ -360,3 +359,20 @@ details.metode{margin-top:16px}details.metode summary{cursor:pointer;font-weight
 .dims:empty{display:none}
 .dims span{font-size:14px;color:var(--mut);margin-right:2px}
 .dims button{min-height:36px;padding:4px 12px;font-size:14px}
+
+/* Søket ligger i den faste menylinjen, så det alltid er synlig */
+.tocin{display:flex;align-items:center;gap:12px}
+.tocin .search{flex:1 1 320px;max-width:520px;order:2;margin-left:auto}
+.tocin ul{order:1}
+.toc .search input{width:100%;min-height:40px;padding:8px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:15px}
+.toc .search input:focus{outline:2px solid var(--ink);outline-offset:1px}
+@media (max-width:600px){
+  .tocin{flex-wrap:wrap;gap:4px 8px;padding-top:6px}
+  .tocin .search{order:0;flex:1 1 100%;max-width:none}
+  .toc ul{padding:2px 0 6px}
+  .bar{grid-template-columns:1fr 42%}
+  .bar .mytax{grid-column:2}
+}
+.toc #hits{display:block;padding:6px;overflow:auto;gap:0}
+.toc #hits[hidden]{display:none}
+@media (max-width:600px){ .bar .brand{grid-column:1} .bar{align-items:center} }

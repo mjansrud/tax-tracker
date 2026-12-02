@@ -688,8 +688,14 @@ async function orgFraSlug(s: string) {
 const resolver = {
   nodeSti(id: string) {
     if (!byId.has(id) || id.includes('--')) return null;
-    const tr = trail(id);
-    return tr.slice(1).map((n, i) => segFor(n, tr[i].id));
+    // Kjeden oppover til statskassen: inntekter flyter inn i statskassen, utgifter ut av den
+    const kjede: RNode[] = []; let cur: string | undefined = id; const sett = new Set<string>();
+    while (cur && cur !== 'statskassen' && !sett.has(cur)) {
+      sett.add(cur); const n: RNode = byId.get(cur)!; kjede.unshift(n);
+      cur = n.side === 'inn' ? outF.get(cur)?.[0]?.til : inF.get(cur)?.[0]?.fra ?? G.relasjoner.find((r) => r.til === cur)?.fra;
+    }
+    if (cur !== 'statskassen') return null;
+    return kjede.map((n, i) => segFor(n, i ? kjede[i - 1].id : 'statskassen'));
   },
   nodeFra(seg: string[]) {
     let cur = 'statskassen';
@@ -746,6 +752,7 @@ function route() {
 }
 
 // ---------- Søk ----------
+let mottRader: mott.Rad[] = [];
 function setupSearch() {
   const q = $<HTMLInputElement>('q'), hits = $('hits');
   const norm = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '');
@@ -761,20 +768,30 @@ function setupSearch() {
     const ex = extraOf().filter((x) => norm(x.txt).includes(t)).slice(0, 3);
     const nodeHits = all.filter((n) => norm(`${n.navn} ${n.kort ?? ''} ${n.kap ? 'kap ' + n.kap : ''}`).includes(t))
       .sort((a, b) => Number(norm(b.navn).startsWith(t)) - Number(norm(a.navn).startsWith(t)) || value(b) - value(a))
-      .map((n) => ({ id: n.id, navn: n.navn, sub: `${n.type === 'kapittel' && n.kap ? 'kap. ' + n.kap : TYPE[n.type]}${n.type !== 'prosjekt' ? ' · ' + fmtKr(value(n)) : ''}` }));
-    const orgHits = [...orgs.values()].filter((o) => norm(o.navn).includes(t) || o.orgnr === t)
+      .map((n) => ({ id: n.id, navn: n.navn, sub: `${n.type === 'kapittel' && n.kap ? 'kap. ' + n.kap : n.type === 'mottaker' && n.orgType ? n.orgType[0].toUpperCase() + n.orgType.slice(1) : TYPE[n.type]}${n.type !== 'prosjekt' ? ' · ' + fmtKr(value(n)) : ''}` }));
+    // Mottakere: fra detaljdataene og mottakerregisteret. Har mottakeren en node i strømmen, vises bare noden.
+    const medNode = new Set([...byId.values()].map((n) => n.orgnr).filter(Boolean));
+    const regHits = mottRader.filter((r) => !orgs.has(r.orgnr) && !medNode.has(r.orgnr) && (norm(r.navn).includes(t) || r.orgnr === t))
+      .sort((a, b) => Number(norm(b.navn).startsWith(t)) - Number(norm(a.navn).startsWith(t)) || (b.aarSum ?? 0) - (a.aarSum ?? 0)).slice(0, 3)
+      .map((r) => ({ id: 'org-' + r.orgnr, navn: titleCase(r.navn), sub: `Mottaker${r.aarSum ? ' · ' + fmtKr(r.aarSum) : ''}` }));
+    const orgHits = [...orgs.values()].filter((o) => !medNode.has(o.orgnr) && (norm(o.navn).includes(t) || o.orgnr === t))
       .map((o) => ({ id: 'org-' + o.orgnr, navn: o.navn, sum: o.stotte.reduce((s, x) => s + x.sum, 0) + o.kontrakter.reduce((s, x) => s + (x.belop ?? 0), 0) }))
       .sort((a, b) => Number(norm(b.navn).startsWith(t)) - Number(norm(a.navn).startsWith(t)) || b.sum - a.sum)
-      .map((o) => ({ id: o.id, navn: o.navn, sub: `selskap · ${fmtKr(o.sum)}` }));
+      .map((o) => ({ id: o.id, navn: o.navn, sub: `Selskap · ${fmtKr(o.sum)}` }));
     const bHits = bistand.sok(t, norm).map((h) => ({ id: '#' + h.hash, navn: h.navn, sub: `${h.hva} · ${fmtKr(h.kr)}` }));
     const room = 8 - ex.length;
     const andre = Math.min(orgHits.length, 3) + Math.min(bHits.length, 3);
-    res = [...ex, ...nodeHits.slice(0, andre ? Math.max(room - andre, 3) : room), ...orgHits.slice(0, 3), ...bHits.slice(0, 3)].slice(0, 8);
+    // Noder og mottakere først, slik at et søk på et navn lander på noden i strømmen. Funn og signaler kommer etter.
+    const forst = (x: { navn: string }) => Number(norm(x.navn).startsWith(t));
+    const navnTreff = [...nodeHits.slice(0, andre ? Math.max(room - andre, 3) : room), ...orgHits.slice(0, 3), ...regHits.slice(0, Math.max(0, 3 - orgHits.length)), ...bHits.slice(0, 3)];
+    navnTreff.sort((a, b) => forst(b) - forst(a)); // stabil: navn som begynner med søkeordet først
+    res = [...navnTreff.slice(0, 8 - Math.min(ex.length, 2)), ...ex.slice(0, 2)].slice(0, 8);
     sel = 0;
     hits.innerHTML = res.length ? res.map((n, i) => `<li role="option" id="hit${i}" aria-selected="${i === sel}" data-go="${esc(n.id)}"><span>${esc(n.navn)}</span><small>${esc(n.sub)}</small></li>`).join('') : '<li>Ingen treff. Prøv et annet ord.</li>';
     hits.hidden = false; q.setAttribute('aria-expanded', 'true');
   };
   q.addEventListener('input', show);
+  mott.lastIndeks().then((I) => { mottRader = mott.rader(I); }).catch(() => {});
   // Bistandsdata lastes først når noen begynner å søke, så partnere og land også gir treff.
   q.addEventListener('focus', () => { bistand.load().then(() => { if (q.value.trim().length >= 2) show(); }).catch(() => {}); }, { once: true });
   q.addEventListener('keydown', (e) => {
