@@ -346,7 +346,13 @@ function hovedfunn(typer: Type[], idx: any, G: Graph): Funn[] {
       tekst: `${topp.navn} kjøper konsulenter for ${topp.tall.replace(/^\+/, '')} mer enn i ${topp.under?.match(/\d{4}/)?.[0] ?? ''} i faste kroner${hele ? `, mens staten samlet har ${hele[1] === 'falt' ? 'kuttet' : 'økt'} ${hele[2]}` : ''}` });
   }
   const r = ins('riksrevisjonen-forbehold');
-  if (r && has('revisjon')) out.push({ id: 'revisjon', type: 'revisjon', tekst: forste(r.tittel), kilde: r.id });
+  if (r && has('revisjon')) {
+    // Tittelen har dobbel nektelse («godkjente ikke … uten forbehold»). Si det rett fram, og gi skalaen fra ingressen.
+    const m = /godkjente ikke (\d+) statlige årsregnskap uten forbehold for (\d{4}), mot (\d+) for (\d{4})/.exec(r.tittel);
+    const av = /rundt (\d+)/.exec(r.ingress ?? '')?.[1];
+    const tekst = m ? `Riksrevisjonen kunne ikke godkjenne ${m[1]}${av ? ` av rundt ${av}` : ''} statlige årsregnskap for ${m[2]} fullt ut, mot ${m[3]} for ${m[4]}` : forste(r.tittel);
+    out.push({ id: 'revisjon', type: 'revisjon', tekst, kilde: r.id });
+  }
   return out.sort((a, b) => REKKEFOLGE.indexOf(a.type) - REKKEFOLGE.indexOf(b.type));
 }
 /** Uthev det første tallet i setningen (med enhet), så øyet finner det. */
