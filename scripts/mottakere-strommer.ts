@@ -26,6 +26,8 @@ export interface Strom {
   /** Delt rammeavtale: verdi som ikke kan fordeles på leverandørene */
   delt?: number; ettTilbud?: number; utenKonk?: number;
   kilde: string; merknad?: string;
+  /** Org.nr. til giveren eller innkjøperen, når det er kjent */
+  giver?: string;
 }
 
 export interface Rå { orgnr: string; navn: string; strommer: Strom[]; prosjekter: { id: string; navn: string; belop: number | null; kontrakt: string }[]; kilder: Set<string> }
@@ -87,7 +89,7 @@ export function samleStrommer(G: any): Map<string, Rå> {
     if (!gyldig(m.orgnr)) continue;
     const skatt = !!g.skatt;
     add(m.orgnr, m.navn, { type: skatt ? 'skattefordel' : g.kilde === 'kultur' || g.kilde === 'tilskudd' ? 'tilskudd' : 'stotte', art: skatt ? 'skatt' : 'aar',
-      fra: g.navn, node: g.node, aar: g.aar ?? G.stotte.aar, belop: m.sum, antall: m.antall, kilde: g.kilde ?? G.stotte.kilde, merknad: m.formaal ?? undefined });
+      fra: g.navn, node: g.node, giver: gyldig(g.orgnr) ? g.orgnr : undefined, aar: g.aar ?? G.stotte.aar, belop: m.sum, antall: m.antall, kilde: g.kilde ?? G.stotte.kilde, merknad: m.formaal ?? undefined });
   }
   const L = G.landbruk;
   if (L) {
@@ -109,7 +111,7 @@ export function samleStrommer(G: any): Map<string, Rå> {
         if (!gyldig(l.orgnr)) continue;
         const sum = l.sum_alene_nok ?? 0, delt = l.sum_delt_nok ?? 0;
         if (!(sum > 0) && !(delt > 0) && !(l.antall_kontrakter > 0)) continue;
-        add(l.orgnr, l.navn, { type, art: 'kontrakt', fra: d.navn, node: k?.node ?? null, aar: null, fraPeriode: d.periode_fra,
+        add(l.orgnr, l.navn, { type, art: 'kontrakt', fra: d.navn, node: k?.node ?? null, giver: gyldig(d.orgnr) ? d.orgnr : undefined, aar: null, fraPeriode: d.periode_fra,
           belop: sum, antall: (l.antall_kontrakter ?? 0) + (l.antall_delte ?? 0), delt, ettTilbud: l.ett_tilbud ?? 0, utenKonk: l.uten_konkurranse ?? 0,
           kilde: k?.kilde ?? `kjoper-${d.id}` });
       }

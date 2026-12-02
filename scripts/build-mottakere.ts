@@ -252,7 +252,31 @@ const rader = profiler.map((p) => {
     p.ind.lonnPerAnsatt ? Math.round(p.ind.lonnPerAnsatt.v) : null, p.ind.lonnPerAnsatt?.peer?.pct ?? null, p.ind.offAndel ? r3(p.ind.offAndel.v) : null,
     p.ind.kontraktAndel ? r3(p.ind.kontraktAndel.v) : null, p.ind.lederMotSnitt ? r3(p.ind.lederMotSnitt.v) : null, top?.total ?? null, (p as any).avvik.join(','), p.status];
 }).filter((r) => (r[5] as number) + (r[7] as number) >= 1e5 || r[9] != null || (r[20] as string));
-writeFileSync(join(DIR, 'indeks.json'), JSON.stringify({ meta, felt: FELT, noder: nodeTilOrg, rader }));
+// Mottakerne under hver node i strømmen (innkjøpers leverandører, giveres tilskudds- og støttemottakere), slik at treet kan
+// drilles videre fra en virksomhet eller post som ikke har flere ledd i budsjettstrømmen. Bevilgninger er allerede ledd i strømmen.
+// a = årlige beløp (tilskudd og støtte), k = tildelt kontraktsverdi. Hver liste: de 40 største, og [antall, sum] for resten.
+const under: Record<string, { a?: [string, string, number][]; ar?: [number, number]; aAar?: number | null; k?: [string, string, number][]; kr?: [number, number]; kFra?: string | null }> = {};
+{
+  const tmp = new Map<string, { a: Map<string, number>; k: Map<string, number>; aar: Set<number>; fra: Set<string> }>();
+  const navn = new Map(profiler.map((p) => [p.orgnr, p.navn]));
+  // Giveren kan selv være en mottaker i strømmen (Enova, en fylkeskommune): da henger mottakerne også under den noden
+  const orgTilNode = new Map<string, string[]>();
+  for (const [node, o] of Object.entries(nodeTilOrg)) (orgTilNode.get(o) ?? orgTilNode.set(o, []).get(o)!).push(node);
+  for (const p of profiler) for (const s of p.s) for (const node of new Set([s.node, ...(s.giver ? orgTilNode.get(s.giver) ?? [] : [])])) {
+    if (!node || s.type === 'bevilgning' || s.art === 'skatt' || !(s.belop > 0)) continue;
+    const t = tmp.get(node) ?? tmp.set(node, { a: new Map(), k: new Map(), aar: new Set(), fra: new Set() }).get(node)!;
+    const m = s.art === 'kontrakt' ? t.k : t.a; m.set(p.orgnr, (m.get(p.orgnr) ?? 0) + s.belop);
+    if (s.aar) t.aar.add(s.aar); if (s.fraPeriode) t.fra.add(s.fraPeriode);
+  }
+  const liste = (m: Map<string, number>) => { const l = [...m].sort((x, y) => y[1] - x[1]); return { topp: l.slice(0, 40).map(([o, v]) => [o, navn.get(o) ?? o, Math.round(v)] as [string, string, number]), rest: [l.length - Math.min(40, l.length), Math.round(l.slice(40).reduce((t, x) => t + x[1], 0))] as [number, number] }; };
+  for (const [node, t] of tmp) {
+    const u: (typeof under)[string] = {};
+    if (t.a.size) { const l = liste(t.a); u.a = l.topp; u.ar = l.rest; u.aAar = t.aar.size === 1 ? [...t.aar][0] : null; }
+    if (t.k.size) { const l = liste(t.k); u.k = l.topp; u.kr = l.rest; u.kFra = [...t.fra].sort()[0] ?? null; }
+    under[node] = u;
+  }
+}
+writeFileSync(join(DIR, 'indeks.json'), JSON.stringify({ meta, felt: FELT, noder: nodeTilOrg, under, rader }));
 const deler = new Map<string, Record<string, any>>();
 for (const p of profiler) {
   const k = p.orgnr.slice(-2);

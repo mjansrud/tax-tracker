@@ -7,7 +7,8 @@ import { interpolateNumber } from 'd3-interpolate';
 import { fmtKr } from './format.ts';
 
 export interface VNode { id: string; label: string; value: number; clickable: boolean; flag?: boolean; calc?: boolean; title?: string }
-export interface VLink { node: VNode; value: number }
+/** value styrer bredden på strømmen; vis er beløpet som skrives (når bredden er skalert, for eksempel kontraktsverdier over flere år) */
+export interface VLink { node: VNode; value: number; vis?: number }
 export interface View { center: VNode; left: VLink[]; right: VLink[] }
 
 type P = [number, number, number, number, number, number]; // x0,a0,b0,x1,a1,b1
@@ -91,13 +92,13 @@ export class Flow {
     let acc = my;
     L.forEach(({ l, h, y, s }) => {
       const yy = offL + y;
-      lays.push({ id: l.node.id, key: 'L' + l.node.id, v: l.value, side: 'L', x: xL, y: yy, h, slot: s, n: l.node, p: [xL + nw, yy, yy + h, xM, acc, acc + h] });
+      lays.push({ id: l.node.id, key: 'L' + l.node.id, v: l.vis ?? l.value, side: 'L', x: xL, y: yy, h, slot: s, n: l.node, p: [xL + nw, yy, yy + h, xM, acc, acc + h] });
       acc += h;
     });
     acc = my;
     R.forEach(({ l, h, y, s }) => {
       const yy = offR + y;
-      lays.push({ id: l.node.id, key: 'R' + l.node.id, v: l.value, side: 'R', x: xR, y: yy, h, slot: s, n: l.node, p: [xM + nw, acc, acc + h, xR, yy, yy + h] });
+      lays.push({ id: l.node.id, key: 'R' + l.node.id, v: l.vis ?? l.value, side: 'R', x: xR, y: yy, h, slot: s, n: l.node, p: [xM + nw, acc, acc + h, xR, yy, yy + h] });
       acc += h;
     });
 
