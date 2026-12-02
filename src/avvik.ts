@@ -42,8 +42,10 @@ const nf = (x: number, d = 1) => x.toLocaleString('nb-NO', { maximumFractionDigi
 const mrd = (x: number) => nf(x, 1);
 const stor = (t: string) => t[0].toUpperCase() + t.slice(1);
 /** «SYKEHUSINNKJØP HF» → «Sykehusinnkjøp HF». Navn med små bokstaver beholdes. */
-const navnFra = (t: string) => (t === t.toUpperCase() ? t.toLowerCase().replace(/(^|[\s\-(/])(\p{L})/gu, (_, a, b) => a + b.toUpperCase())
-  .replace(/\b(As|Asa|Sa|Ba|Ans|Nuf|Kf|Sf|Hf|Rhf|Iks|Ks|Da|Nav|Ntnu|Uit|Nve|Fhi)\b/g, (x) => x.toUpperCase()) : t).replace(/(?<=\S) (Kommune|Fylkeskommune)\b/g, (_, k) => ` ${k.toLowerCase()}`);
+/** Ord uten vokaler (NKS, SJ, DNB) er forkortelser og skrives med store bokstaver. «St.» og «mv.» har punktum og røres ikke. */
+const akronym = (t: string) => t.replace(/(?<!\p{L})(?!(?:Chr|Dr|St|Mv|Nr|Ph|Pr|Mr|Ltd|Llc|Gmbh)(?!\p{L}))[B-DF-HJ-NP-TV-XZ][b-df-hj-np-tv-xz]{1,3}(?![\p{L}.])/gu, (x) => x.toUpperCase());
+const navnFra = (t: string) => (t === t.toUpperCase() ? akronym(t.toLowerCase().replace(/(^|[\s\-(/])(\p{L})/gu, (_, a, b) => a + b.toUpperCase())
+  .replace(/\b(As|Asa|Sa|Ba|Ans|Nuf|Kf|Sf|Hf|Rhf|Iks|Ks|Da|Nav|Ntnu|Uit|Nve|Fhi)\b/g, (x) => x.toUpperCase())) : t).replace(/(?<=\S) (Kommune|Fylkeskommune)\b/g, (_, k) => ` ${k.toLowerCase()}`);
 /** Kroner med enhet: «12,7 mrd kr», «820 mill kr». */
 const kroner = (x: number) => { const t = fmtKr(x); return /kr$/.test(t) ? t : `${t} kr`; };
 
@@ -376,7 +378,7 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
       rader: m.map((r) => {
         const av = r.avvik.split(',').filter((a) => beskriv[a]);
         return {
-          navn: r.navn, lenke: orgLenke(r.orgnr),
+          navn: akronym(r.navn), lenke: orgLenke(r.orgnr),
           tekst: `${av.map((a) => beskriv[a](r)).join('. ')}.${penger(r) ? ` Får ${penger(r)}.` : ''}`,
           tall: kroner(r.aarSum + r.kontrakt), under: 'offentlige penger', sort: r.aarSum + r.kontrakt, kilde: rrk(r.orgnr), grupper: av.map((a) => UNDER_ID[a]),
         };
