@@ -1,0 +1,362 @@
+{
+ "aar": 2027,
+ "kilde": {
+  "tittel": "Stortinget: Innst. 2 S (2026-2027), kap. 3.2 «Oversikt over partienes forslag til rammevedtak»",
+  "url": "https://www.stortinget.no/no/Saker-og-publikasjoner/Publikasjoner/Innstillinger/Stortinget/2026-2027/inns-202627-002s/?m=2",
+  "hentet": "2026-12-02"
+ },
+ "partier": [
+  "A, SV (subsidiært), Sp og R",
+  "FrP",
+  "H",
+  "SV",
+  "MDG",
+  "KrF",
+  "V"
+ ],
+ "omrader": [
+  {
+   "nr": 1,
+   "navn": "Statsforvaltning mv.",
+   "komite": "Kommunal- og forvaltningskomiteen",
+   "regjeringen": 21169123000,
+   "partier": {
+    "A, SV (subsidiært), Sp og R": 21192972000,
+    "FrP": 20910587000,
+    "H": 16972853000,
+    "SV": 21095623000,
+    "MDG": 21191123000,
+    "KrF": 21061272000,
+    "V": 20742223000
+   }
+  },
+  {
+   "nr": 2,
+   "navn": "Familie, forbruker, kirke og trossamfunn",
+   "komite": "Familie- og kulturkomiteen",
+   "regjeringen": 85006035000,
+   "partier": {
+    "A, SV (subsidiært), Sp og R": 85112635000,
+    "FrP": 83087483000,
+    "H": 85049035000,
+    "SV": 86419535000,
+    "MDG": 88424035000,
+    "KrF": 88443035000,
+    "V": 84666835000
+   }
+  },
+  {
+   "nr": 3,
+   "navn": "Kultur og likestilling mv.",
+   "komite": "Familie- og kulturkomiteen",
+   "regjeringen": 28342621000,
+   "partier": {
+    "A, SV (subsidiært), Sp og R": 28520521000,
+    "FrP": 21700323000,
+    "H": 27861059000,
+    "SV": 28948121000,
+    "MDG": 29248150000,
+    "KrF": 27352121000,
+    "V": 28721401000
+   }
+  },
+  {
+   "nr": 4,
+   "navn": "Utenriks",
+   "komite": "Utenriks- og forsvarskomiteen",
+   "regjeringen": 59355349000,
+   "partier": {
+    "A, SV (subsidiært), Sp og R": 59350849000,
+    "FrP": 46213612000,
+    "H": 56095649000,
+    "SV": 64593349000,
+    "MDG": 69044349000,
+    "KrF": 64109592000,
+    "V": 61787249000
+   }
+  },
+  {
+   "nr": 5,
+   "navn": "Justis",
+   "komite": "Justiskomiteen",
+   "regjeringen": 54226920000,
+   "partier": {
+    "A, SV (subsidiært), Sp og R": 54375620000,
+    "FrP": 56348473000,
+    "H": 54754034000,
+    "SV": 54506108000,
+    "MDG": 54895920000,
+    "KrF": 55496820000,
+    "V": 54442820000
+   }
+  },
+  {
+   "nr": 6,
+   "navn": "Innvandring, regional utvikling og bolig",
+   "komite": "Kommunal- og forvaltningskomiteen",
+   "regjeringen": 22329851000,
+   "partier": {
+    "A, SV (subsidiært), Sp og R": 22604351000,
+    "FrP": 17845954000,
+    "H": 21196661000,
+    "SV": 25299717000,
+    "MDG": 25606851000,
+    "KrF": 21947108000,
+    "V": 23083451000
+   }
+  },
+  {
+   "nr": 7,
+   "navn": "Arbeid og sosial",
+   "komite": "Arbeids- og sosialkomiteen",
+   "regjeringen": 755212769000,
+   "partier": {
+    "A, SV (subsidiært), Sp og R": 755112469000,
+    "FrP": 754544019000,
+    "H": 751964600000,
+    "SV": 756582769000,
+    "MDG": 756157769000,
+    "KrF": 755417869000,
+    "V": 745210969000
+   }
+  },
+  {
+   "nr": 8,
+   "navn": "Forsvar",
+   "komite": "Utenriks- og forsvarskomiteen",
+   "regjeringen": 180983958000,
+   "partier": {
+    "A, SV (subsidiært), Sp og R": 180989458000,
+    "FrP": 180983958000,
+    "H": 181838958000,
+    "SV": 180876958000,
+    "MDG": 195983958000,
+    "KrF": 182033958000,
+    "V": 180987958000
+   }
+  },
+  {
+   "nr": 9,
+   "navn": "Næring",
+   "komite": "Næringskomiteen",
+   "regjeringen": 11672383000,
+   "partier": {
+    "A, SV (subsidiært), Sp og R": 11193883000,
+    "FrP": 8510400000,
+    "H": 9033883000,
+    "SV": 11623383000,
+    "MDG": 12841983000,
+    "KrF": 9404383000,
+    "V": 10746483000
+   }
+  },
+  {
+   "nr": 10,
+   "navn": "Fiskeri",
+   "komite": "Næringskomiteen",
+   "regjeringen": 2774940000,
+   "partier": {
+    "A, SV (subsidiært), Sp og R": 2774940000,
+    "FrP": 2279840000,
+    "H": 2754833000,
+    "SV": 2442940000,
+    "MDG": 1819940000,
+    "KrF": 2754833000,
+    "V": 2414033000
+   }
+  },
+  {
+   "nr": 11,
+   "navn": "Landbruk",
+   "komite": "Næringskomiteen",
+   "regjeringen": 37509601000,
+   "partier": {
+    "A, SV (subsidiært), Sp og R": 37664901000,
+    "FrP": 33513927000,
+    "H": 34689783000,
+    "SV": 37534601000,
+    "MDG": 38285821000,
+    "KrF": 37573601000,
+    "V": 36589201000
+   }
+  },
+  {
+   "nr": 12,
+   "navn": "Olje og energi",
+   "komite": "Energi- og miljøkomiteen",
+   "regjeringen": -160762077000,
+   "partier": {
+    "A, SV (subsidiært), Sp og R": -160927577000,
+    "FrP": -161700077000,
+    "H": -159917077000,
+    "SV": -160368077000,
+    "MDG": -163743577000,
+    "KrF": -161222477000,
+    "V": -161047580000
+   }
+  },
+  {
+   "nr": 13,
+   "navn": "Miljø",
+   "komite": "Energi- og miljøkomiteen",
+   "regjeringen": 21080246000,
+   "partier": {
+    "A, SV (subsidiært), Sp og R": 21384346000,
+    "FrP": 13241782000,
+    "H": 17898746000,
+    "SV": 24318246000,
+    "MDG": 31914518000,
+    "KrF": 14523297000,
+    "V": 19760322000
+   }
+  },
+  {
+   "nr": 14,
+   "navn": "Kontroll og konstitusjon",
+   "komite": "Kontroll- og konstitusjonskomiteen",
+   "regjeringen": 1007439000,
+   "partier": {
+    "A, SV (subsidiært), Sp og R": 1002439000,
+    "FrP": 987439000,
+    "H": 957439000,
+    "SV": 1007439000,
+    "MDG": 1007439000,
+    "KrF": 1007439000,
+    "V": 973339000
+   }
+  },
+  {
+   "nr": 15,
+   "navn": "Helse",
+   "komite": "Helse- og omsorgskomiteen",
+   "regjeringen": 304652099000,
+   "partier": {
+    "A, SV (subsidiært), Sp og R": 305572699000,
+    "FrP": 308741368000,
+    "H": 305116689000,
+    "SV": 305964699000,
+    "MDG": 306182099000,
+    "KrF": 306530699000,
+    "V": 304359699000
+   }
+  },
+  {
+   "nr": 16,
+   "navn": "Utdanning og forskning",
+   "komite": "Utdannings- og forskningskomiteen",
+   "regjeringen": 102124957000,
+   "partier": {
+    "A, SV (subsidiært), Sp og R": 102632957000,
+    "FrP": 101406819000,
+    "H": 99765766000,
+    "SV": 105138357000,
+    "MDG": 105412709000,
+    "KrF": 103879357000,
+    "V": 105346059000
+   }
+  },
+  {
+   "nr": 17,
+   "navn": "Samferdsel",
+   "komite": "Samferdselskomiteen",
+   "regjeringen": 101733798000,
+   "partier": {
+    "A, SV (subsidiært), Sp og R": 103939898000,
+    "FrP": 106106598000,
+    "H": 100681498000,
+    "SV": 99035798000,
+    "MDG": 98526198000,
+    "KrF": 101276098000,
+    "V": 103142998000
+   }
+  },
+  {
+   "nr": 18,
+   "navn": "Rammeoverføringer til kommunesektoren mv.",
+   "komite": "Kommunal- og forvaltningskomiteen",
+   "regjeringen": 292166607000,
+   "partier": {
+    "A, SV (subsidiært), Sp og R": 297204207000,
+    "FrP": 289666857000,
+    "H": 296864053000,
+    "SV": 301555507000,
+    "MDG": 299844307000,
+    "KrF": 295773807000,
+    "V": 293541007000
+   }
+  },
+  {
+   "nr": 19,
+   "navn": "Tilfeldige utgifter og inntekter",
+   "komite": "Finanskomiteen",
+   "regjeringen": 4700000000,
+   "partier": {
+    "A, SV (subsidiært), Sp og R": 4700000000,
+    "FrP": -6890000000,
+    "H": 754000000,
+    "SV": 4700000000,
+    "MDG": 4700000000,
+    "KrF": -1340000000,
+    "V": 1680000000
+   }
+  },
+  {
+   "nr": 20,
+   "navn": "Stortinget, finansadministrasjon mv.",
+   "komite": "Finanskomiteen",
+   "regjeringen": 60085395000,
+   "partier": {
+    "A, SV (subsidiært), Sp og R": 60080395000,
+    "FrP": 59585395000,
+    "H": 59400395000,
+    "SV": 60045395000,
+    "MDG": 60160395000,
+    "KrF": 59580395000,
+    "V": 59225895000
+   }
+  },
+  {
+   "nr": 21,
+   "navn": "Skatter og avgifter",
+   "komite": "Finanskomiteen",
+   "regjeringen": -1919324572000,
+   "partier": {
+    "A, SV (subsidiært), Sp og R": -1915175072000,
+    "FrP": -1869622572000,
+    "H": -1895119572000,
+    "SV": -1968553572000,
+    "MDG": -2134655572000,
+    "KrF": -1919242772000,
+    "V": -1916283072000
+   }
+  },
+  {
+   "nr": 22,
+   "navn": "Utbytte mv.",
+   "komite": "Finanskomiteen",
+   "regjeringen": -72733354000,
+   "partier": {
+    "A, SV (subsidiært), Sp og R": -73831354000,
+    "FrP": -76581354000,
+    "H": -76531354000,
+    "SV": -72733354000,
+    "MDG": -72733354000,
+    "KrF": -75081354000,
+    "V": -74031354000
+   }
+  }
+ ],
+ "sum": {
+  "navn": "Sum før lånetransaksjoner og overføringer til og fra Statens pensjonsfond utland",
+  "regjeringen": -6685912000,
+  "partier": {
+   "A, SV (subsidiært), Sp og R": 5475537000,
+   "FrP": -9119169000,
+   "H": -7918069000,
+   "SV": -29966458000,
+   "MDG": -169884939000,
+   "KrF": -8720919000,
+   "V": -13940064000
+  }
+ }
+}

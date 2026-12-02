@@ -33,6 +33,7 @@ Adressefeltet viser lesbare stier (`src/url.ts`). Internt brukes fortsatt de kor
 | `/effektivitet`, `/effektivitet/<type>`, `/effektivitet/<type>/<regel>`, `/effektivitet/funn/<id>` | Effektivitet og avvik, én type avvik (`revisjon`, `prosjekter`, `konsulenter`, `lonnsvekst`, `konkurranse`, `direkte`, `leverandorer`, `budsjett`, `bevilget`, `ubrukt`, `mottakere`, `lederlonn`, `flere`), et underfilter (for eksempel `mottakere/hoy-lonn` eller `revisjon/undersokelser`), og et analysefunn |
 | `/effektivitet/etat/<navn>` | Alle avvik for én virksomhet, ett kapittel eller én mottaker, samlet. Lenket fra raden («Alle avvik samlet») når den står på flere lister, og fra boksen «Står på avvikslisten» i pengestrømmen |
 | `/tabeller#lederlonn` | Tabeller, data og metode, rullet til en seksjon |
+| `/tabeller#forslag` | Regjeringens forslag til neste års budsjett og partienes alternativer per rammeområde (`src/forslag.ts`) |
 | `/bistand/…` | Bistandssporet |
 | `/sammenlign/forsvar/mot/justis-og-beredskap` | To noder side om side. Hver side er stien fra «Følg pengene» (bare siste del når den er entydig, for eksempel `bergen`), eventuelt med et år til slutt: `/sammenlign/forsvar/2024/mot/forsvar`. To kommuner får også KOSTRA-tallene side om side. Åpnes fra «Sammenlign med noe annet» i panelet |
 

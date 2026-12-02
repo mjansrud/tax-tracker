@@ -12,6 +12,7 @@ import { setupSider, settNodeTittel, naarSideVises } from './sider.ts';
 import { setupShare, perCapTxt, projectGrowth, population, KPI_KILDE, KPI_AAR } from './stories.ts';
 import { setupAvvik } from './avvik.ts';
 import { setupSammenlign } from './sammenlign.ts';
+import { setupForslag, forslagAar } from './forslag.ts';
 
 const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
 
@@ -911,7 +912,8 @@ function setupSearch() {
   const nokkel = (x: string) => norm(x).replace(/\s*\(.*?\)\s*/g, ' ').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
   // Historiene og signalene er også søkbare, så «konsulent» eller «Nav» gir funnene først.
   const extraOf = () => [...document.querySelectorAll<HTMLElement>('#stories .story')].map((a) => ({ id: '#' + a.id, navn: `${a.querySelector('.sbig')?.textContent ?? ''} ${a.querySelector('h3')?.textContent ?? ''}`.trim(), sub: 'Visste du at', txt: a.textContent ?? '' }))
-    .concat(groupedSignals(G.signaler.filter((s) => s.styrke !== 'ukjent')).map((s) => ({ id: s.noder[0], navn: s.tittel, sub: 'Signal', txt: `${s.tittel} ${s.sammendrag}` })));
+    .concat(groupedSignals(G.signaler.filter((s) => s.styrke !== 'ukjent')).map((s) => ({ id: s.noder[0], navn: s.tittel, sub: 'Signal', txt: `${s.tittel} ${s.sammendrag}` })))
+    .concat([{ id: '#forslag', navn: `Budsjettet for ${forslagAar}: regjeringens forslag og partienes alternativer`, sub: 'Tabell', txt: `${forslagAar} forslag alternativt alternative budsjett budsjetter partiene rammeområder rammevedtak finansinnstillingen regjeringens forslag` }]);
   const SYNONYM: Record<string, string> = { 'sykelønn': 'sykepenger', statsbudsjettet: 'statskassen', statsbudsjett: 'statskassen', budsjettet: 'statskassen',
     trygd: 'folketrygden', arbeidsledighet: 'dagpenger', ledighetstrygd: 'dagpenger',
     // Ord fra budsjettdebatten
@@ -1654,6 +1656,7 @@ async function main() {
   setupLeaders();
   setupDirectors();
   setupChanges();
+  setupForslag($('fsl'));
   setupDekning();
   if (G.kontroll) $("kontroll").textContent = `Ved siste oppdatering (${new Date(G.kontroll.bygget).toLocaleDateString("nb-NO", { day: "numeric", month: "long", year: "numeric" })}) stemte alle ${G.kontroll.antall.toLocaleString("nb-NO")} kontrollsummene til kronen. Blant annet sender hvert ledd i pengestrømmen videre nøyaktig det det får inn.`;
   const used = new Set<string>([...G.flyt.map((f) => f.kilde), ...Object.values(G.noder).map((n) => n.kilde ?? ''), ...Object.keys(G.kilder).filter((k) => /^(regnskap|raadata|saldert20|kostra|stotte|helse|forskning|kultur|ytelser|kjoper-|leverandorer|landbruk|uh|moms|fylker)/.test(k))]);
