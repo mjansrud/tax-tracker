@@ -1477,6 +1477,9 @@ function dirPanel(id: string) {
 /** «· 4 830 kr per innbygger» for utgifter. */
 function scaleNote(n: RNode) {
   if (n.side !== 'ut' || n.type === 'statskasse') return n.type === 'statskasse' && !tidligereAar() ? ` · ${perCapTxt(G, G.meta.forbruk)} utenom oljefond og utlån` : '';
+  // En kommune: per innbygger i kommunen, ikke i hele landet («367 kr per innbygger» for Bodø var misvisende)
+  const k = n.kommune;
+  if (k?.innbyggere) { const p = value(n) / k.innbyggere; return ` · ${kr(p >= 1000 ? Math.round(p / 10) * 10 : Math.round(p))} per innbygger i ${esc(label(n))}`; }
   return ` · ${perCapTxt(G, value(n))}`;
 }
 /** «Slik er tallet beregnet»: kilde, tabell, hentedato, beregning og rådata for beløpet i panelet. */
@@ -1491,7 +1494,7 @@ function provenance(n: RNode) {
   const kl = ks.map((k) => `<li><a href="${esc(k.url)}" rel="noopener">${esc(k.tittel)}</a>${k.tabell || k.side ? `, ${esc(k.tabell ?? k.side)}` : ''}${k.hentet ? `. Hentet ${esc(new Date(k.hentet).toLocaleDateString('nb-NO'))}` : ''}.${k.beregning ? ` ${esc(k.beregning)}` : ''}${k.data ? ` <a href="${esc(k.data)}" rel="noopener">Last ned rådata</a>` : ''}</li>`).join('');
   return `<details class="calc"><summary>Slik er tallet beregnet</summary>
     <p>${how}${n.beregnet ? ' Tallet er <b>beregnet</b> av Skatteflyt, ikke oppgitt direkte i kilden.' : ''}</p>
-    ${n.side === 'ut' && n.type !== 'statskasse' ? `<p>Per innbygger: ${fmtKr(value(n))} ÷ ${pop.n.toLocaleString('nb-NO')} innbyggere. Andel: ${fmtKr(value(n))} ÷ ${fmtKr(G.meta.total)} (alle statens utgifter i ${G.meta.aar}).</p>` : ''}
+    ${n.side === 'ut' && n.type !== 'statskasse' ? `<p>Per innbygger: ${fmtKr(value(n))} ÷ ${(n.kommune?.innbyggere ?? pop.n).toLocaleString('nb-NO')} innbyggere${n.kommune?.innbyggere ? ` i ${esc(label(n))} (${G.kostra?.aar ?? ''})` : ''}. Andel: ${fmtKr(value(n))} ÷ ${fmtKr(G.meta.total)} (alle statens utgifter i ${G.meta.aar}).</p>` : ''}
     ${kl ? `<ul class="klist">${kl}</ul>` : ''}<p><a href="#metode">Om metoden</a> · <a href="data/graph.json" download>Last ned alle dataene (JSON)</a></p></details>`;
 }
 
