@@ -55,14 +55,14 @@ function byPostgroup(id: string): Record<string, number> {
 function history(n: RNode) {
   const h = n.historikk;
   if (!h || n.type === 'statskasse') return '';
-  const now = value(n);
+  const now = baseValue(n); // budsjettåret, uansett hvilket år som er valgt
   const years = [...Object.keys(h).sort(), String(G.meta.aar)];
   const vals = years.map((y) => (y === String(G.meta.aar) ? now : h[y]));
   const max = Math.max(...vals);
   const prev = h[String(G.meta.aar - 1)];
   const ch = prev ? (now - prev) / prev : null;
   const navn = n.tidligereNavn ? Object.entries(n.tidligereNavn).map(([y, s]) => `${y}: «${esc(s)}»`).join(', ') : '';
-  return `<h3>Utvikling</h3><div class="hist">${years.map((y, i) => `<div><i style="height:${Math.max(2, (vals[i] / max) * 54)}px"></i><span>${fmtKr(vals[i])}</span><b>${y}</b></div>`).join('')}</div>
+  return `<h3>Utvikling</h3><div class="hist">${years.map((y, i) => `<button class="lnk" data-aar="${y}" title="Følg pengene i ${y}"${Number(y) === AAR ? ' aria-current="true"' : ''}><i style="height:${Math.max(2, (vals[i] / max) * 54)}px"></i><span>${fmtKr(vals[i])}</span><b>${y}</b></button>`).join('')}</div><p class="sub">Klikk på et år for å følge pengene det året.</p>
     ${ch !== null ? `<p class="sub">${ch >= 0 ? 'Økt' : 'Redusert'} med ${pct(Math.abs(ch))} (${ch >= 0 ? '+' : '−'}${fmtKr(Math.abs(now - prev))}) fra ${G.meta.aar - 1}, i løpende kroner. Prisstigningen er typisk 3–4 % i året. Omorganiseringer kan gi store hopp.</p>` : ''}
     ${navn ? `<p class="sub">Tidligere navn: ${navn}</p>` : ''}`;
 }
@@ -306,16 +306,7 @@ function dimsFor(n: RNode): Under[] {
     if (ins.length > 1) d.push({ id: 'virkemiddel', navn: 'Virkemiddel', kilde: G.kilder[giv.kilde ?? S!.kilde], links: ins.sort((a, b) => b[1] - a[1]).map(([k, x], i) => lnk(k, x, i)),
       note: `Alle tildelingene fra ${titleCase(giv.navn)} etter type støtte, slik giveren har registrert dem.` });
   }
-  // Drift: utgiftene i virksomheten år for år
-  const vk = G.virksomheter?.find((x) => x.node === n.id || (n.type === 'post' && n.postgruppe === 'drift' && x.node === kapId(n)));
-  if (vk && Object.keys(vk.aar).length > 1) d.push({ id: 'konsulenter-aar', navn: 'Konsulenter per år', kilde: G.kilder['regnskap'] ?? undefined,
-    links: Object.entries(vk.aar).sort().map(([y, a], i) => lnk(`Konsulenter ${y}`, a.konsulenter, i)), note: `Hva ${titleCase(vk.navn)} brukte på konsulenter hvert år, fra statsregnskapets artskontoer.` });
-  // År: saldert budsjett for hvert år vi har
-  const h = n.historikk ?? {};
-  if (Object.keys(h).length) {
-    const rows = [...Object.entries(h).map(([y, x]) => [y, x] as [string, number]), [String(G.meta.aar), baseValue(n)] as [string, number]].filter((r) => r[1] > 0);
-    d.push({ id: 'ar', navn: 'År', links: rows.map(([y, x], i) => lnk(`${y}`, x, i, `Saldert budsjett ${y}`)), note: 'Saldert budsjett for hvert år, i løpende kroner. Velg et år øverst for å følge pengene det året.' });
-  }
+  // År og konsulenter per år vises ikke som grener: årene er ikke deler av beløpet. De står i panelet («Utvikling» og «Lønn og konsulenter»), og året velges øverst.
   return d;
 }
 const fordelt = () => new URLSearchParams(location.search).get('fordelt') ?? '';
