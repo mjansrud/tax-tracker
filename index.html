@@ -25,11 +25,6 @@
 <header class="top">
   <div class="in bar">
     <a class="brand" href="#n-statskassen" aria-label="Skatteflyt, til start"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 8c10 0 10 16 28 16" /><path d="M2 16c10 0 12 0 28 0" /><path d="M2 24c10 0 10-16 28-16" /></svg>Skatteflyt</a>
-    <div class="search">
-      <label for="q" class="vh">Søk etter område, kapittel, virksomhet eller prosjekt</label>
-      <input id="q" type="search" placeholder="Søk: politiet, Avinor …" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits">
-      <ul id="hits" role="listbox" hidden></ul>
-    </div>
     <div class="mytax">
       <label for="tax">Din skatt i året</label>
       <input id="tax" inputmode="numeric" placeholder="f.eks. 150 000" autocomplete="off">
@@ -42,7 +37,13 @@
   </div>
 </header>
 
-<nav class="toc" aria-label="Sider"><div class="in"><ul>
+<nav class="toc" aria-label="Sider"><div class="in tocin">
+  <div class="search">
+      <label for="q" class="vh">Søk etter område, kapittel, virksomhet eller prosjekt</label>
+      <input id="q" type="search" placeholder="Søk etter etat, post, kommune eller selskap" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hits">
+      <ul id="hits" role="listbox" hidden></ul>
+    </div>
+<ul>
   <li><a href="#/">Følg pengene</a></li>
   <li><a href="#/effektivitet">Effektivitet og avvik</a></li>
 </ul></div></nav>
