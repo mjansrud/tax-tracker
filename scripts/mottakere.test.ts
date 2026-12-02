@@ -41,3 +41,10 @@ test('nøkkeltallene stemmer med regnskapet (NRK)', { skip: !finnes }, () => {
 test('Oslo universitetssykehus er koblet fra helseforetaksnoden', { skip: !finnes }, () => {
   assert.equal(indeks.noder['hf-993467049'], '993467049');
 });
+
+test('treet fortsetter fra innkjøpere og givere til mottakerne', { skip: !finnes }, () => {
+  const vv = indeks.under['kap-1320'];
+  assert.ok(vv?.k?.length >= 10, 'Statens vegvesen skal ha leverandører');
+  for (let i = 1; i < vv.k.length; i++) assert.ok(vv.k[i - 1][2] >= vv.k[i][2], 'sortert etter beløp');
+  assert.ok(indeks.under['mottaker-enova']?.a?.length, 'Enovas støttemottakere skal henge under Enova');
+});

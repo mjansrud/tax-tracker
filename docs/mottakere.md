@@ -20,6 +20,10 @@ Beløp av ulik art summeres aldri sammen:
 
 Fordelinger i strømmen som er laget fra en mottakerliste (`kultur`, `tilskudd-fordeling`, `landbruk-fordeling`) erstattes av selve listen, så de samme pengene ikke telles to ganger. Prosjektkontrakter vises som lenker, ikke i summene.
 
+## Treet videre ned
+
+`indeks.under` har mottakerne under hver node som ikke er ledd i budsjettstrømmen: leverandørene til en innkjøper (kontrakter) og mottakerne av tilskudd og støtte fra en giver (årlige beløp). Er giveren selv en mottaker i strømmen (Enova, en fylkeskommune), henger mottakerne også under den noden. I strømmen vises de til høyre for en node uten flere ledd, og en drifts- eller investeringspost viser kapitlets leverandører. Når kontraktsverdiene til sammen er mer enn nodens beløp, viser bredden bare fordelingen, mens beløpene som står er de faktiske.
+
 ## Nøkkeltall og sammenligning
 
 Metode for hvert nøkkeltall står i `meta.metode` i indeksen og vises på siden. Selskapsregnskapet brukes (ikke konsern), fordi antall ansatte gjelder den juridiske enheten. Sammenligningsgruppen er de andre mottakerne i samme næring (to sifre i SN2007), med minst 8 i gruppen. Gruppen er bare virksomheter som får offentlige penger.
@@ -34,3 +38,4 @@ Seks faste regler (`REGLER` i `build-mottakere.ts`), hver med terskel og mulige 
 - Antall ansatte i Enhetsregisteret er et øyeblikksbilde og kan avvike fra årsverk.
 - Mottakerlistene har topplister per ordning (60–300 mottakere), ikke alle små mottakere.
 - 19 mottakere i strømmen fant ikke ett sikkert treff i Enhetsregisteret (se `metode` i `mottaker-orgnr.csv`).
+- Lesbare adresser: hver mottaker har `slug` (navnet uten selskapsform, med org.nr. lagt til ved navnelikhet) i indeksen og i profilen.

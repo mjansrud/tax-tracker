@@ -10,14 +10,15 @@ export interface Meta {
   naering: Record<string, string>; peer: Record<string, Record<string, { n: number; p10: number; median: number; p90: number }>>;
   regler: Regel[]; metode: Record<string, string>;
 }
-interface Indeks { meta: Meta; felt: string[]; noder: Record<string, string>; rader: any[][] }
-export interface Rad { orgnr: string; navn: string; nace: string | null; kommune: string | null; form: string | null; aarSum: number; aarAar: number | null;
+export interface Under { a?: [string, string, number][]; ar?: [number, number]; aAar?: number | null; k?: [string, string, number][]; kr?: [number, number]; kFra?: string | null }
+interface Indeks { meta: Meta; felt: string[]; noder: Record<string, string>; under: Record<string, Under>; rader: any[][] }
+export interface Rad { slug: string; orgnr: string; navn: string; nace: string | null; kommune: string | null; form: string | null; aarSum: number; aarAar: number | null;
   kontrakt: number; skatt: number; inntekter: number | null; regnAar: number | null; ansatte: number | null; margin: number | null; marginPct: number | null;
   lonnPerAnsatt: number | null; lonnPct: number | null; offAndel: number | null; kontraktAndel: number | null; lederMotSnitt: number | null; leder: number | null; avvik: string; status: string | null }
 type Ind = { v: number; peer?: { n: number; median: number; pct: number; gruppe: string } };
 export interface Strom { type: string; art: 'aar' | 'kontrakt' | 'skatt'; fra: string; node?: string | null; aar: number | null; fraPeriode?: string; belop: number; antall?: number;
   beregnet?: boolean; delt?: number; ettTilbud?: number; utenKonk?: number; kilde: string; merknad?: string }
-export interface Profil { orgnr: string; navn: string; form: string | null; formNavn: string | null; nace: string | null; naceNavn: string | null; sektor: string | null;
+export interface Profil { slug?: string; orgnr: string; navn: string; form: string | null; formNavn: string | null; nace: string | null; naceNavn: string | null; sektor: string | null;
   kommune: string | null; ansatte: number | null; stiftet: string | null; status: string | null; s: Strom[];
   sum: { aar: Record<string, number>; kontrakt: number; kontraktDelt: number; kontraktFra: string | null; skatt: number };
   prosjekter: { id: string; navn: string; belop: number | null; kontrakt: string }[];
@@ -37,6 +38,8 @@ export async function lastProfil(orgnr: string): Promise<Profil | null> {
   if (!deler.has(k)) deler.set(k, fetch(base(`${k}.json`)).then((r) => (r.ok ? r.json() : {})));
   return (await deler.get(k)!)[orgnr] ?? null;
 }
+/** Mottakerne under en node (leverandører, tilskudds- og støttemottakere) som ikke er ledd i budsjettstrømmen */
+export const underNode = async (id: string) => (await lastIndeks()).under?.[id] ?? null;
 /** Org.nr. for en node i pengestrømmen (helseforetak, universiteter, kommuner, selskaper) når mottakeren har en profil */
 export const orgnrForNode = async (id: string) => (await lastIndeks()).noder[id] ?? null;
 export function rader(I: Indeks): Rad[] { return I.rader.map((r) => Object.fromEntries(I.felt.map((f, i) => [f, r[i]])) as unknown as Rad); }

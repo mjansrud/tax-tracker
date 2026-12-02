@@ -364,6 +364,30 @@ function panelNode(n: RNode) {
     <p class="src"><button class="share" data-share="n-${esc(n.id)}">Del lenke hit</button></p>`;
   profilLenke(n);
 }
+/** Når en node ikke har flere ledd i budsjettstrømmen, fortsetter treet til mottakerne: leverandørene til en innkjøper og
+ * mottakerne av tilskudd og støtte fra en giver. For en driftspost eller investeringspost brukes kapitlets leverandører. */
+async function videreTilMottakere(n: RNode) {
+  const v = view(n.id);
+  if (v.right.length) return;
+  let u: mott.Under | null = await mott.underNode(n.id).catch(() => null), fraKap = false;
+  if (!u && n.type === 'post' && (n.postgruppe === 'drift' || n.postgruppe === 'investering')) {
+    const kap = inF.get(n.id)?.[0]?.fra; if (kap) { u = await mott.underNode(kap).catch(() => null); fraKap = !!u?.k; if (u) u = { k: u.k, kr: u.kr, kFra: u.kFra }; }
+  }
+  if (!u || current !== n.id) return;
+  const aarlig = !!u.a?.length, liste: [string, string, number][] = (aarlig ? u.a : u.k) ?? [], rest: [number, number] = (aarlig ? u.ar : u.kr) ?? [0, 0];
+  if (!liste.length) return;
+  const vis = liste.slice(0, 12), restSum = liste.slice(12).reduce((t, x) => t + x[2], 0) + rest[1], restAnt = liste.length - vis.length + rest[0];
+  const tot = vis.reduce((t, x) => t + x[2], 0) + restSum;
+  // Bredden fordeles på nodens beløp når mottakerne til sammen er mer (kontrakter over flere år); beløpene som står, er de faktiske.
+  const skala = tot > v.center.value && v.center.value > 0 ? v.center.value / tot : 1;
+  const right: VLink[] = vis.map(([orgnr, navn, b]) => ({ node: { id: 'org-' + orgnr, label: navn, value: b, clickable: true, title: navn }, value: b * skala, vis: b }));
+  if (restSum > 0) right.push({ node: { id: n.id + '--ovrige-mott', label: `Øvrige (${restAnt.toLocaleString('nb-NO')})`, value: restSum, clickable: false }, value: restSum * skala, vis: restSum });
+  flow.render({ ...v, right });
+  $('hint').textContent = aarlig
+    ? `Til høyre: de som fikk tilskudd eller støtte herfra${u.aAar ? ` i ${u.aAar}` : ''}, etter faktiske tildelinger. Klikk på et navn for regnskap, nøkkeltall og alt mottakeren får fra det offentlige.`
+    : `Til høyre: leverandørene med størst tildelt kontraktsverdi${fraKap ? ' i kapitlet' : ''} siden ${maaned(u.kFra ?? '2023-11')} (kunngjøringer i TED). Kontraktsverdi gjelder ofte flere år, så ${skala < 1 ? 'bredden viser bare fordelingen mellom leverandørene, og ' : ''}summen kan ikke sammenlignes med årets budsjett. Klikk på et navn for regnskap og nøkkeltall.`;
+}
+
 /** Mottakere med profil: lenke ned til regnskap, nøkkeltall og alt de har fått, øverst i panelet */
 function profilLenke(n: RNode) {
   if (n.type !== 'mottaker' && n.type !== 'kapittel') return;
@@ -563,6 +587,7 @@ function route() {
     if (($('flow') as any).querySelector('rect:not(.n)')) ($('flow') as any).replaceChildren();
     flow.render(view(id));
     panelNode(n);
+    videreTilMottakere(n);
   }
   settNodeTittel(`${n.navn} – Skatteflyt`);
 }
