@@ -126,6 +126,7 @@ export class Flow {
     nodes.exit().transition(t as any).style('opacity', 0).remove();
     const ne = nodes.enter().append('g').attr('class', 'side').style('opacity', 0)
       .attr('transform', (d) => `translate(${d.x},${d.y})`);
+    ne.append('rect').attr('class', 'hit'); // usynlig trykkflate over hele navnet og beløpet, så et trykk på mobil ikke bommer
     ne.append('rect').attr('class', 'n').attr('width', nw);
     ne.append('circle').attr('class', 'flag').attr('r', 4);
     ne.append('text').attr('class', 'nm');
@@ -139,7 +140,10 @@ export class Flow {
       .attr('role', (d) => (d.n.clickable ? 'button' : null))
       .attr('aria-label', (d) => `${d.n.title ?? d.n.label}, ${fmtKr(d.v)}${d.n.flag ? ', har signal' : ''}${d.n.clickable ? '. Åpne' : ''}`);
     nm.select('title').text((d) => `${d.n.title ?? d.n.label}: ${fmtKr(d.v)}`);
-    nm.select('rect').attr('class', (d) => (d.n.calc ? 'n calc' : 'n')).transition(t as any).attr('height', (d) => d.h).style('opacity', (d) => (d.side === 'L' ? 0.6 : 1));
+    nm.select('rect.n').attr('class', (d) => (d.n.calc ? 'n calc' : 'n')).transition(t as any).attr('height', (d) => d.h).style('opacity', (d) => (d.side === 'L' ? 0.6 : 1));
+    nm.select('rect.hit')
+      .attr('x', (d) => (d.side === 'R' ? 0 : -textW(d) - 26)).attr('width', (d) => nw + textW(d) + 26)
+      .attr('y', (d) => Math.min(0, Math.max(d.h, d.slot) / 2 - 18)).attr('height', (d) => Math.max(d.h, d.slot, 36));
     nm.select('circle').style('display', (d) => (d.n.flag ? null : 'none'))
       .attr('cx', (d) => (d.side === 'R' ? nw + 12 : -12)).attr('cy', (d) => Math.max(d.h, d.slot) / 2 - 6);
     nm.select('text.nm')

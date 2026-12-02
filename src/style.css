@@ -383,3 +383,4 @@ details.metode{margin-top:16px}details.metode summary{cursor:pointer;font-weight
 .dims::-webkit-scrollbar{display:none}
 .dims button,.dims span{flex:none;white-space:nowrap}
 @media (max-width:600px){html{scroll-padding-top:150px}}
+.hit{fill:transparent;pointer-events:all}

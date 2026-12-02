@@ -667,7 +667,7 @@ async function orgRoute(orgnr: string) {
   if (rest > 0) left.push({ node: { id: 'fra-ovrige', label: `Øvrige (${fra.length - 12})`, value: rest, clickable: false }, value: rest });
   const tot = fra.reduce((t, f) => t + f.value, 0);
   $('hint').textContent = 'Til venstre: hvor pengene kom fra. Årlige tilskudd og bevilgninger og tildelt kontraktsverdi over flere år vises sammen her, men holdes adskilt i tallene i panelet.';
-  if (($('flow') as any).querySelector('rect:not(.n)')) ($('flow') as any).replaceChildren();
+  if (($('flow') as any).querySelector('rect:not(.n):not(.hit)')) ($('flow') as any).replaceChildren();
   flow.render({ center: { id: 'org-' + orgnr, label: p.navn, value: Math.max(tot, 1), clickable: false }, left: left as any, right: [] });
   $('panel').innerHTML = mott.profilHtml(p, I.meta, (k) => G.kilder[k]?.url ?? I.meta.kilder[k]?.url ?? '') + `<p class="src"><button class="share" data-share="o-${orgnr}">Del lenke hit</button></p>`;
   settNodeTittel(`${p.navn} – Skatteflyt`);
@@ -696,7 +696,7 @@ function orgRouteGammel(orgnr: string) {
   const ls = [...left.values()].sort((a, b) => b.value - a.value);
   const tot = ls.reduce((s, l) => s + l.value, 0);
   $('hint').textContent = 'Strømmene viser støtte og kontrakter selskapet har fått fra det offentlige, slik de står i Støtteregisteret, Kulturdirektoratets vedtaksliste og kontraktskunngjøringer i TED. Beløpene gjelder ulike år og er tildelt eller avtalt, ikke nødvendigvis utbetalt.';
-  if (($('flow') as any).querySelector('rect:not(.n)')) ($('flow') as any).replaceChildren();
+  if (($('flow') as any).querySelector('rect:not(.n):not(.hit)')) ($('flow') as any).replaceChildren();
   flow.render({ center: { id: 'org-' + orgnr, label: o.navn, value: Math.max(tot, 1), clickable: false }, left: ls.map((l) => ({ node: { ...l.node, value: l.value }, value: l.value })), right: [] });
   const S = G.stotte;
   $('panel').innerHTML = `<p class="type">Selskap eller organisasjon · org.nr. ${orgnr}</p><h2>${esc(o.navn)}</h2>
@@ -814,7 +814,7 @@ function route() {
     panelProject(id);
   } else {
     $('hint').textContent = 'Strømmenes tykkelse viser beløpet. Prikkene viser pengene i bevegelse. Klikk på et navn til høyre for å følge pengene videre, eller til venstre for å se hvor de kom fra. Oransje prikk betyr at det finnes et signal.';
-    if (($('flow') as any).querySelector('rect:not(.n)')) ($('flow') as any).replaceChildren();
+    if (($('flow') as any).querySelector('rect:not(.n):not(.hit)')) ($('flow') as any).replaceChildren();
     flow.render(view(id));
     dimChips(n);
     panelNode(n);
