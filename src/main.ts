@@ -1538,7 +1538,23 @@ function fylkeKommuner(fnr: string, fylke: string) {
   return `<h3>Kommunene i ${esc(fylke)} (${G.kostra.aar})</h3>
     <p>De ${K.length} kommunene har ${inn.toLocaleString('nb-NO')} innbyggere og fikk <b>${fmtKr(sum(K, (k) => k.ramme))}</b> i rammetilskudd fra staten, ${nok(r)} per innbygger (${mot(r, rL)}). Skatten de fikk inn var ${nok(sk)} per innbygger (${mot(sk, skL)}).</p>
     <details><summary>Alle kommunene, etter rammetilskudd per innbygger</summary><div class="scroll"><table class="ktab tight"><thead><tr><th>Kommune</th><th class="num">Ramme&shy;tilskudd</th><th class="num">Skatt</th></tr></thead><tbody>${rader.map((y) => `<tr><td><a href="#n-${esc(y.x.id)}">${esc(y.x.navn)}</a></td><td class="num">${nok(y.r)}</td><td class="num">${nok(y.s)}</td></tr>`).join('')}<tr class="ydtot"><td>Landet</td><td class="num">${nok(rL)}</td><td class="num">${nok(skL)}</td></tr></tbody></table></div></details>
-    <p class="sub">Kroner per innbygger fra kommuneregnskapet. Rammetilskuddet jevner ut forskjeller i skatteinntekter og i hva tjenestene koster, så kommuner med lite skatt, spredt bosetting eller mange eldre får mer. Høyt rammetilskudd er derfor ikke et tegn på høy pengebruk.</p>`;
+    <p class="sub">Kroner per innbygger fra kommuneregnskapet. Rammetilskuddet jevner ut forskjeller i skatteinntekter og i hva tjenestene koster, så kommuner med lite skatt, spredt bosetting eller mange eldre får mer. Høyt rammetilskudd er derfor ikke et tegn på høy pengebruk.</p>${fylkeAndre(fnr, fylke)}`;
+}
+
+/** Andre statlige penger til folk og foretak i fylket: jordbrukstilskudd og andelen som får de store trygdeytelsene. */
+function fylkeAndre(fnr: string, fylke: string) {
+  const li: string[] = [];
+  const p1 = (x: number) => `${x.toLocaleString('nb-NO', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} %`;
+  const L = G.landbruk?.fylker[`landbruk-${fnr}`] ?? G.landbruk?.fylker[fnr];
+  if (L && G.landbruk) li.push(`<li><span style="flex:1;color:inherit;white-space:normal">${byId.has(`landbruk-${fnr}`) ? `<a href="#n-landbruk-${fnr}">Jordbrukstilskudd</a>` : 'Jordbrukstilskudd'} til ${L.antall.toLocaleString('nb-NO')} foretak (${G.landbruk.aar})</span><span>${fmtKr(L.sum)}</span></li>`);
+  const deler = (n: string) => n.split(' - ').map((x) => x.trim().toLowerCase());
+  for (const y of G.ytelseDimensjoner?.ytelser ?? []) {
+    const d = y.dimensjoner.find((x) => x.id === 'fylke'), r = d?.rader.find((x) => deler(x.navn).some((p) => deler(fylke).includes(p)));
+    if (!d || !r || r.prosent == null || d.total?.prosent == null) continue;
+    const grp = /62/.test(d.merknad ?? '') || y.node === 'kap-2670' ? '62 år og eldre' : '18–67 år';
+    li.push(`<li><span style="flex:1;color:inherit;white-space:normal"><a href="#n-${esc(y.node)}">${esc(y.navn)}</a>: ${r.antall.toLocaleString('nb-NO')} personer, ${p1(r.prosent)} av ${grp} (landet ${p1(d.total.prosent)})</span></li>`);
+  }
+  return li.length ? `<h3>Andre statlige penger til folk og foretak i ${esc(fylke)}</h3><ul class="lst">${li.join('')}</ul><p class="sub">Trygdeytelsene betales av staten over folketrygden. Andelene er ikke justert for alder; velg «Fylke (aldersjustert)» på ytelsen for det.</p>` : '';
 }
 
 function fylkePanel(id: string) {
