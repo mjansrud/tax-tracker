@@ -9,6 +9,8 @@ Nettstedet har to hovedvisninger og en side for alt bak dem. Alt ligger i én `i
 | Tabeller, data og metode | `#/data` | Alle tabellene: `prosjekter`, `regnskap`, `endring`, `innkjop`, `konsulenter`, `signaler`, `mottakere`, `stotte`, `kommune`, `lederlonn` og `metode`. Lenket fra bunnen av siden og fra «Slik er det beregnet». |
 | Bistand | `#/bistand`, `#b…` | Bistandssporet i pengestrømmen. Det nås fra bistandspostene i treet. |
 
+**Engelsk sammendrag.** `/en` er én statisk side for utenlandsk presse, laget av `scripts/build-en.ts` fra `graph.json`: nøkkeltall, inntekter og områder med engelske navn (og det norske navnet under), en ordliste for de norske ordene i treet, og kilder. Resten av nettstedet er på norsk. Får et nytt område ikke engelsk navn, stopper bygget.
+
 ## Delte lenker virker fortsatt
 
 - `#n-<node>`, `#p-<prosjekt>` og `#o-<orgnr>` åpner pengestrømmen på noden, prosjektet eller selskapet.
