@@ -206,6 +206,21 @@ const kryssDim = (id: string, navn: string, k: { aar: string; kilde: Dim['kilde'
   aap.push(kryssDim('fylke-alder', 'Fylke og alder', k, kryss, `Fylke × alder × kjønn, ${k.aar}`, 'Andel av befolkningen i gruppen',
     'Kombinasjon av fylke, alder og kjønn. Velg et fylke for å se aldersgruppene.'));
 }
+// AAP: SSB 13061 har andel av befolkningen per kommune i tre aldersgrupper. Brukes bare til å aldersjustere
+// kommunene i build-graph (vises ikke som egen dimensjon), så kommuner med mange unge eller eldre kan sammenlignes.
+let aapKommuneAlder: { aar: string; kilde: Dim['kilde']; rader: { kommune: string; alder: string; antall: number; prosent: number | null }[] } | null = null;
+{
+  const k = await ssbKryss('13061', { Region: (c) => nyKommune(c), Alder: (_c, n) => n !== '18-67 år', ContentsCode: () => true });
+  const map = new Map<string, any>();
+  for (const r of k.rows) {
+    if (r.v == null) continue;
+    const key = `${r.kode.Region}|${r.kode.Alder}`;
+    const o = map.get(key) ?? map.set(key, { kommune: r.navn.Region, alder: r.navn.Alder, antall: 0, prosent: null }).get(key);
+    if (/prosent/i.test(r.navn.ContentsCode)) o.prosent = r.v; else o.antall = r.v;
+  }
+  aapKommuneAlder = { aar: k.aar, kilde: k.kilde, rader: [...map.values()].filter((r) => r.antall > 0 || r.prosent != null) };
+  if (aapKommuneAlder.rader.length < 900) throw new Error('AAP kommune × alder: for få rader');
+}
 {
   // Uføretrygd: SSB 11696 har antall per fylke, kjønn og alder, men ikke andel av befolkningen.
   // Andelen beregnes med befolkningen 1. januar året etter (SSB 07459), samme aldersgrupper. Kontrolleres mot SSB sin egen landsandel.
@@ -234,6 +249,29 @@ const kryssDim = (id: string, navn: string, k: { aar: string; kilde: Dim['kilde'
     kildeBef: { tittel: b.kilde.tittel, url: b.kilde.url, data: b.kilde.data } } as any);
 }
 
+// Uføretrygd per kommune finnes ikke etter alder. For å aldersjustere kommunene i build-graph (indirekte standardisering)
+// trengs folketallet i hver kommune i de samme aldersgruppene som landstallene (SSB 07459, 1. januar året etter Navs tall).
+let uforeKommuneBef: { aar: string; kilde: Dim['kilde']; grupper: string[]; kommuner: Record<string, number[]> } | null = null;
+{
+  const grupper = ufore.find((d) => d.id === 'alder')!.rader.map((r) => r.navn);
+  const km = ufore.find((d) => d.id === 'kommune')!;
+  const b = await ssbKryss('07459', { Region: (c) => nyKommune(c), Kjonn: () => true, Alder: (c) => Number(c) >= 18 && Number(c) <= 67, ContentsCode: () => true }, km.aar);
+  const kommuner: Record<string, number[]> = {};
+  for (const r of b.rows) {
+    const g = grupper.findIndex((x) => { const m = x.match(/(\d+)-(\d+)/)!; return Number(r.kode.Alder) >= Number(m[1]) && Number(r.kode.Alder) <= Number(m[2]); });
+    if (g < 0 || !r.v) continue;
+    (kommuner[r.navn.Region] ??= grupper.map(() => 0))[g] += r.v;
+  }
+  // Navs og SSBs navn kan skille seg i rekkefølgen på samiske og norske navn (Evenes - Evenášši). Kobles på navnedelene.
+  const deler = (n: string) => n.split(' - ').map((x) => x.trim().toLowerCase());
+  const finn = (n: string) => kommuner[n] ?? Object.entries(kommuner).find(([k]) => deler(k).some((d) => deler(n).includes(d)))?.[1];
+  for (const r of km.rader) { const v = finn(r.navn); if (v) kommuner[r.navn] = v; }
+  const mangler = km.rader.filter((r) => !kommuner[r.navn]).map((r) => r.navn);
+  if (mangler.length) throw new Error(`Folketall mangler for kommunene ${mangler.join(', ')}`);
+  uforeKommuneBef = { aar: b.aar, kilde: { tittel: b.kilde.tittel, url: b.kilde.url, data: b.kilde.data }, grupper,
+    kommuner: Object.fromEntries(km.rader.map((r) => [r.navn, kommuner[r.navn]])) };
+}
+
 // Totalen for hele landet, som referanse for «andel av befolkningen»
 const total = async (t: string, fast: Record<string, string>, v: string, lab: string) => (await ssb(t, fast, v, { filter: (_k, n) => n === lab })).rader[0];
 const uT = await total('11714', { Kjonn: 'Begge kjønn', UtdNivaa: 'Utdanningsnivå i alt' }, 'Alder', '18-67 år');
@@ -247,8 +285,8 @@ if (!(uT.antall > 300000)) throw new Error('Uventet få uføretrygdede');
 writeFileSync(join(ROOT, 'data/seed/ytelse-dimensjoner.json'), JSON.stringify({
   hentet: new Date().toISOString().slice(0, 10),
   ytelser: [
-    { node: 'post-2655-70', navn: 'Uføretrygd', hvem: 'uføretrygdede', dimensjoner: ufore },
-    { node: 'post-2651-70', navn: 'Arbeidsavklaringspenger', hvem: 'mottakere av AAP', dimensjoner: aap },
+    { node: 'post-2655-70', navn: 'Uføretrygd', hvem: 'uføretrygdede', dimensjoner: ufore, kommuneBef: uforeKommuneBef },
+    { node: 'post-2651-70', navn: 'Arbeidsavklaringspenger', hvem: 'mottakere av AAP', dimensjoner: aap, kommuneAlder: aapKommuneAlder },
   ],
 }, null, 1) + '\n');
 console.log(`ytelse-dimensjoner.json: uføretrygd ${ufore.length} dimensjoner (${uT.antall} personer), AAP ${aap.length} (${aT.antall})`);
