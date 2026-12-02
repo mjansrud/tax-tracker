@@ -36,7 +36,14 @@ export const aktivSide = () => side;
 /** Kalles når en ny side vises, for eksempel for å tegne en graf som trenger bredden sin. */
 export const naarSideVises = (f: (side: string) => void) => { lyttere.push(f); };
 /** Tittelen for noden som vises i pengestrømmen, brukt når du går tilbake til budsjettsiden. */
-export const settNodeTittel = (t: string) => { nodeTittel = t; if (side === 'budsjett') document.title = t; };
+export const settNodeTittel = (t: string) => {
+  nodeTittel = t;
+  if (side !== 'budsjett') return;
+  document.title = t;
+  // Skjermlesere får en kort melding om hva som vises, i stedet for å lese opp hele panelet
+  const m = document.getElementById('melding');
+  if (m) m.textContent = 'Viser ' + t.replace(/ – Skatteflyt$/, '');
+};
 
 const forside = (h: string) => !h || h === '/' || h === 'n-statskassen' || h === '/budsjett';
 
