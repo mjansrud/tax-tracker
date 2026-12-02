@@ -1804,6 +1804,7 @@ async function main() {
   });
   document.addEventListener('click', (e) => {
     // «Skriv inn lønna eller skatten din» i panelet: til boksen under strømmen
+    if ((e.target as Element).closest('[data-tilflyt]')) { $('flyt').scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); return; }
     if ((e.target as Element).closest('[data-tilskatt]')) { $('dinskatt').scrollIntoView({ block: 'center' }); $('lonn').focus({ preventScroll: true }); return; }
     const b = (e.target as Element).closest('[data-go]') as HTMLElement | null;
     if (b && !b.closest('#hits')) go(b.dataset.go!);
