@@ -49,7 +49,7 @@ FELT = [  # de mest spesifikke først, fordi en etikett kan ha med overskriften 
     ("sumForbrukt", r"sum forbrukte midler"),
     ("sumAnskaffet", r"sum anskaffede midler"),
     ("sumTilskudd", r"sum tilskudd"),
-    ("medlemsinntekter", r"medlemsinntekter"),
+    ("medlemsinntekter", r"medlemsinntekter|medlemsinnbetalinger|medlemskontingent"),
     ("offentligeTilskudd", r"offentlige tilskudd"),
     ("andreTilskudd", r"andre tilskudd"),
     ("innsamlet", r"innsamlede midler"),
@@ -102,7 +102,7 @@ def tolk_side(linjer):
     note = next(o for o in hode if o["t"] == "Note")
     aar = int(aar_ord[0]["t"])
     hoyre1 = aar_ord[0]["x"] + aar_ord[0]["w"]
-    ut, etikett, start = {}, [], linjer.index(hode) + 1
+    ut, rader, etikett, start = {}, [], [], linjer.index(hode) + 1
     for l in linjer[start:]:
         tekst = [o for o in l if o["x"] < note["x"] - 20]
         tall = [o for o in l if o["x"] > note["x"] + note["w"] + 150]
@@ -117,17 +117,55 @@ def tolk_side(linjer):
         verdi = tilverdi(k1)
         if verdi is None:
             continue
+        rader.append((navn, verdi))
         for felt, rx in FELT:
             if re.search(rx, navn):
                 ut.setdefault(felt, verdi)
                 break
         if "sumForbrukt" in ut and "aarsresultat" in ut:
             break
-    return {"aar": aar, "felt": ut} if ut else None
+    return {"aar": aar, "felt": ut, "rader": rader} if ut else None
+
+
+# Organisasjonens egen oppstilling (resultatregnskap med inntekter og kostnader i stedet for Brønnøysunds skjema)
+SUM_KOST = r"^(sum )?(sum kostnader|sum driftskostnader|sum forbrukte midler|sum formålskostnader og administrasjon)$"
+SUM_INN = r"(sum inntekter|sum driftsinntekter|sum anskaffede midler)$"
+ANSKAFFELSE = r"innsamling|anskaffelse|skaffe midler|inntektsbringende|inntektsskapende"
+ADMINISTRASJON = r"administrasjon"
+
+
+def egen_oppstilling(rader):
+    """Leser kostnadslinjene mellom «Sum inntekter» og «Sum kostnader» når organisasjonen har sin egen oppstilling.
+    Hver linje lagres som en post. Linjene må gå opp i summen; ellers er noe lest feil, og oppstillingen forkastes.
+    Innsamling og anskaffelse regnes som kostnad til å skaffe midler, administrasjon som administrasjon, og resten
+    som formålet."""
+    navn = [re.sub(r"^(kostnader|forbrukte midler) ", "", n) for n, _ in rader]
+    i_kost = next((i for i, n in enumerate(navn) if re.search(SUM_KOST, n)), None)
+    if i_kost is None:
+        return None
+    i_inn = max((i for i in range(i_kost) if navn[i].startswith("sum ") or re.search(SUM_INN, navn[i])), default=None)
+    if i_inn is None:
+        return None
+    s = rader[i_kost][1]
+    poster = [(navn[i], rader[i][1]) for i in range(i_inn + 1, i_kost)]
+    if not poster or s <= 0 or abs(sum(v for _, v in poster) - s) > max(0.002 * s, 2000):
+        return None
+    if not any(re.search(ADMINISTRASJON, n) for n, _ in poster):
+        return None
+    f = {"sumForbrukt": s, "administrasjon": sum(v for n, v in poster if re.search(ADMINISTRASJON, n))}
+    ansk = sum(v for n, v in poster if re.search(ANSKAFFELSE, n) and not re.search(ADMINISTRASJON, n))
+    if ansk:
+        f["kostAnskaffelse"] = ansk
+    f["formaal"] = s - f["administrasjon"] - ansk
+    f["annet"] = 0
+    if re.search(SUM_INN, navn[i_inn]) and rader[i_inn][1] > 0:
+        f["sumAnskaffet"] = rader[i_inn][1]
+    return f, [[n[:1].upper() + n[1:], v] for n, v in poster]
 
 
 def tilverdi(toks):
     s = "".join(toks).replace(".", "").replace("—", "-").replace("—", "-")
+    s = re.sub(r"(?<=\d)[Oo]|[Oo](?=\d)", "0", s)
     if not re.fullmatch(r"-?\d+", s):
         return None
     return int(s)
@@ -136,14 +174,15 @@ def tilverdi(toks):
 def kontroll(f):
     """Delsummene av forbrukte midler må gå opp i summen. Noen oppstillinger har en linje til (for eksempel andre
     kostnader) som ikke er med i Brønnøysundregistrenes felt; den kan være opptil 5 % av summen og lagres som «annet».
-    Er delene større enn summen, er noe lest feil, og regnskapet forkastes."""
+    Er delene større enn summen, er noe lest feil, og regnskapet forkastes. Mange små organisasjoner har ingen egen linje
+    for kostnader til å skaffe midler; da regnes den som null i kontrollen, men feltet lagres ikke."""
     s = f.get("sumForbrukt")
-    if not s or f.get("kostAnskaffelse") is None or f.get("administrasjon") is None:
+    if not s or f.get("administrasjon") is None:
         return False
     for k in ("kostFormaal", "kostFormaalAktiviteter"):
         if f.get(k) is None:
             continue
-        annet = s - f["kostAnskaffelse"] - f[k] - f["administrasjon"]
+        annet = s - f.get("kostAnskaffelse", 0) - f[k] - f["administrasjon"]
         if -max(0.002 * s, 2000) <= annet <= 0.05 * s:
             f["formaal"] = f[k]
             f["annet"] = max(annet, 0)
@@ -175,6 +214,13 @@ def behandle(rad):
             if not kontroll(r["felt"]):
                 return {"orgnr": orgnr, "navn": navn, "aar": aar, "url": url, "side": nr, "grunn": "delsummene stemmer ikke med sum forbrukte midler", "lest": r["felt"]}
             return {"orgnr": orgnr, "navn": navn, "aar": r["aar"], "url": url, "side": nr, "felt": r["felt"]}
+        e = egen_oppstilling(r["rader"]) if r else None
+        if e:
+            felt, poster = e
+            for k in ("offentligeTilskudd", "andreTilskudd", "innsamlet", "medlemsinntekter", "finansinntekter", "aarsresultat"):
+                if k in r["felt"]:
+                    felt.setdefault(k, r["felt"][k])
+            return {"orgnr": orgnr, "navn": navn, "aar": r["aar"], "url": url, "side": nr, "felt": felt, "poster": poster, "oppstilling": "egen"}
     return {"orgnr": orgnr, "navn": navn, "aar": aar, "url": url, "grunn": "fant ikke aktivitetsregnskap (trolig ikke ideell oppstilling)"}
 
 

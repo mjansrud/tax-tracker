@@ -53,6 +53,27 @@ class Tolk(unittest.TestCase):
         self.assertTrue(R.kontroll(f))
         self.assertEqual(f["annet"], 3_000_000)
 
+    def test_kontroll_uten_linje_for_aa_skaffe_midler(self):
+        f = {"sumForbrukt": 185_269_000, "kostFormaal": 180_659_000, "administrasjon": 4_582_000}
+        self.assertTrue(R.kontroll(f))
+        self.assertNotIn("kostAnskaffelse", f)
+
+    def test_egen_oppstilling(self):
+        rader = [("medlemsinnbetalinger", 2_889_000), ("innsamlede midler og bidrag", 164_632_000), ("sum inntekter", 272_869_000),
+                 ("kostnader kostnader ved innsamling av midler", 49_593_000), ("bevilget til forskning", 53_768_000),
+                 ("informasjon og opplysningsarbeid", 71_063_000), ("diverse kostnader til formålet", 22_594_000),
+                 ("administrasjon", 5_548_000), ("sum kostnader", 202_566_000), ("driftsresultat", 70_303_000)]
+        f, poster = R.egen_oppstilling(rader)
+        self.assertEqual(f["kostAnskaffelse"], 49_593_000)
+        self.assertEqual(f["administrasjon"], 5_548_000)
+        self.assertEqual(f["formaal"], 147_425_000)
+        self.assertEqual(f["sumAnskaffet"], 272_869_000)
+        self.assertEqual(poster[0], ["Kostnader ved innsamling av midler", 49_593_000])
+
+    def test_egen_oppstilling_som_ikke_gaar_opp(self):
+        rader = [("sum inntekter", 100), ("bevilget", 50_000_000), ("administrasjon", 5_000_000), ("sum kostnader", 60_000_000)]
+        self.assertIsNone(R.egen_oppstilling(rader))
+
 
 if __name__ == "__main__":
     unittest.main()

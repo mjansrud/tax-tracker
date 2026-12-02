@@ -770,8 +770,10 @@ async function orgRoute(orgnr: string) {
   const [p, I] = await Promise.all([mott.lastProfil(orgnr).catch(() => null), mott.lastIndeks().catch(() => null)]);
   if (current !== 'org-' + orgnr) return;
   if (!p || !I) { orgRouteGammel(orgnr); return; }
-  const fra = mott.kilderTilMottaker(p);
-  const hoved = fra.find((f) => f.node && byId.has(f.node));
+  const q = new URLSearchParams(location.search), fds = mott.fraDims(p), vds = mott.videreDims(p, I);
+  const fdim = fds.find((d) => d.id === q.get('fordelt'))?.id ?? 'giver', vdim = vds.find((d) => d.id === q.get('videre'))?.id ?? vds[0]?.id;
+  const fra = mott.kilderTilMottaker(p, fdim);
+  const hoved = mott.kilderTilMottaker(p).find((f) => f.node && byId.has(f.node));
   const tr = hoved ? trail(hoved.node!) : [byId.get('statskassen')!];
   $('crumbs').innerHTML = tr.map((t) => `<button data-go="${esc(t.id)}">${esc(label(t))}</button>`).join('<i>›</i>') + `<i>›</i><button aria-current="page">${esc(p.navn)}</button>`;
   const vis = fra.slice(0, 12), rest = fra.slice(12).reduce((t, f) => t + f.value, 0);
@@ -781,9 +783,13 @@ async function orgRoute(orgnr: string) {
   const tot = fra.reduce((t, f) => t + f.value, 0);
   $('hint').textContent = 'Til venstre: hvor pengene kom fra. Årlige tilskudd og bevilgninger og tildelt kontraktsverdi over flere år vises sammen her, men holdes adskilt i tallene i panelet.';
   if (($('flow') as any).querySelector('rect:not(.n):not(.hit)')) ($('flow') as any).replaceChildren();
-  const ut = mott.pengeneUt(p, I, tot);
+  const ut = mott.pengeneUt(p, I, tot, vdim);
+  const chips = (l: { id: string; navn: string }[], v: string | undefined, a: string) => l.map((x) => `<button data-${a}="${esc(x.id)}"${x.id === v ? ' aria-pressed="true"' : ''}>${esc(x.navn)}</button>`).join('');
+  $('dims').innerHTML = (fds.length > 1 ? `<span>Inn, del opp etter</span>${chips(fds, fdim, 'ofra')}` : '') + (vds.length > 1 ? `<span>Videre, del opp etter</span>${chips(vds, vdim, 'out')}` : '');
   flow.render({ center: { id: 'org-' + orgnr, label: p.navn, value: Math.max(tot, 1), clickable: false }, left: left as any, right: (ut?.right ?? []) as any });
-  if (ut) $('hint').textContent = 'Til venstre: hvor pengene kom fra. ' + ut.hint;
+  const venstre = ({ type: 'Til venstre: pengene inn, slått sammen etter type. ', niva: 'Til venstre: pengene inn fra staten og fra kommuner og fylkeskommuner. ', aar: 'Til venstre: pengene inn per år. Kontrakter gjelder ofte flere år og står samlet. ' } as Record<string, string>)[fdim];
+  if (venstre) $('hint').textContent = venstre + 'Årlige beløp og kontraktsverdi vises sammen her, men holdes adskilt i tallene i panelet.';
+  if (ut) $('hint').textContent = (venstre ?? 'Til venstre: hvor pengene kom fra. ') + ut.hint;
   const sl = $('slutt'); sl.hidden = !!ut; sl.innerHTML = '<b>Her ender pengestrømmen</b>Dette er mottakeren. I panelet ser du hva den har fått fra hvem, regnskapet og hvordan den står seg mot like aktører.';
   $('panel').innerHTML = mott.profilHtml(p, I.meta, (k) => G.kilder[k]?.url ?? I.meta.kilder[k]?.url ?? '') + `<p class="src"><button class="share" data-share="o-${orgnr}">Del lenke hit</button></p>`;
   settNodeTittel(`${p.navn} – Skatteflyt`);
@@ -847,6 +853,14 @@ function setupAar() {
     const u = new URL(location.href); if (b.dataset.dim === dimsFor(n)[0]?.id) u.searchParams.delete('fordelt'); else u.searchParams.set('fordelt', b.dataset.dim!);
     window.history.replaceState(null, '', u);
     flow.render(view(n.id)); panelNode(n); dimChips(n);
+  });
+  // Mottakersiden: ?fordelt=<giver|type|niva|aar> til venstre og ?videre=<mottakere|leverandorer|regnskap> til høyre
+  document.addEventListener('click', (e) => {
+    const b = (e.target as Element).closest('[data-ofra],[data-out]') as HTMLElement | null;
+    if (!b || !current.startsWith('org-')) return;
+    const u = new URL(location.href), [k, v] = b.dataset.ofra != null ? ['fordelt', b.dataset.ofra] : ['videre', b.dataset.out!];
+    u.searchParams.set(k, v); window.history.replaceState(null, '', u);
+    orgRoute(current.slice(4));
   });
   document.addEventListener('click', (e) => { const b = (e.target as Element).closest('[data-kxf]') as HTMLElement | null; if (b) kxGaa('', b.dataset.kxf); });
   document.addEventListener('click', (e) => { const b = (e.target as Element).closest('[data-aar]') as HTMLElement | null; if (b) sett(Number(b.dataset.aar)); });

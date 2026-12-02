@@ -64,6 +64,8 @@ python3 -I innhenter/lederlonn_regnskap.py --antall 600   # krever poppler og te
 
 Ideelle organisasjoner (Røde Kors, Norsk Folkehjelp, Flyktninghjelpen osv.) fører et aktivitetsregnskap etter regnskapsstandarden for ideelle organisasjoner. Regnskapsregisterets API gir ikke ut disse tallene, men kopien av årsregnskapet har en standard oppstilling fra Brønnøysundregistrene på de første sidene. `innhenter/ideelt_regnskap.py` leser den med OCR og ordenes plassering (tesseract tsv), så tallene havner i riktig årskolonne, og lagrer anskaffede midler (offentlige tilskudd, innsamlede midler, medlemsinntekter osv.) og forbrukte midler (formålet, anskaffelse av midler, administrasjon) i `data/seed/ideelt-regnskap.json`. Et regnskap lagres bare når delene går opp i «Sum forbrukte midler»; en linje som ikke har eget felt i oppstillingen, kan være opptil 5 % og lagres som «annet». Profilen viser andelene, med plassering blant de andre ideelle organisasjonene, og lenke til PDF-en og siden tallene er lest fra. Organisasjonene fordeler selv kostnadene mellom formål og administrasjon, så tallene er ikke helt sammenlignbare.
 
+Har organisasjonen ingen egen linje for kostnader til å skaffe midler, regnes den som null i kontrollen og vises ikke. Noen organisasjoner (Nasjonalforeningen, Right To Play) har sin egen oppstilling med inntekter og kostnader i stedet for Brønnøysunds skjema. Da leses hver kostnadslinje mellom «Sum inntekter» og «Sum kostnader» som en post (`egen_oppstilling`). Linjene må gå opp i summen. Linjer om innsamling eller anskaffelse regnes som kostnad til å skaffe midler, linjer om administrasjon som administrasjon, og resten som formålet. Postene vises i profilen og til høyre i flytdiagrammet med navnet de har i årsregnskapet.
+
 ```
 python3 -I innhenter/ideelt_regnskap.py --antall 200   # krever poppler og tesseract-ocr-nor
 ```
@@ -71,6 +73,8 @@ python3 -I innhenter/ideelt_regnskap.py --antall 200   # krever poppler og tesse
 ### Flytdiagrammet på mottakersiden
 
 Til venstre står hvor pengene kom fra. Til høyre står hvor de går videre: mottakerne av tilskudd og støtte eller leverandørene når mottakeren selv gir eller kjøper (Enova, Nav), ellers aktivitetsregnskapet (ideelle organisasjoner) eller lønn, andre kostnader og driftsresultat fra selskapsregnskapet. Bredden til høyre er fordelingen av mottakerens egne penger lagt på det offentlige beløpet til venstre; beløpene som står, er de faktiske (`pengeneUt` i `src/mottakere.ts`).
+
+Begge sider kan deles opp på flere måter, valgt med knapper over diagrammet og lagret i adressen. Til venstre (`?fordelt=`): giver (standard), type (tilskudd, bevilgning, kontrakter med staten eller kommuner og så videre), stat eller kommune, og år, der kontrakter står samlet fordi de gjelder flere år. Til høyre (`?videre=`): mottakere videre, leverandører og regnskapsposter, når mottakeren har mer enn én av dem. En knapp vises bare når den gir en annen oppdeling enn de andre (`fraDims` og `videreDims`). Summen til venstre er den samme uansett oppdeling.
 
 ## Avviksregler
 
