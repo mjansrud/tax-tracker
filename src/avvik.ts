@@ -34,6 +34,36 @@ interface Type {
   data?: { tittel: string; url: string }[];
   /** Underfiltre, med egen adresse /effektivitet/<type>/<id> */
   under?: { id: string; chip: string; regel: string }[];
+  /** Utviklingen år for år (data/innsikt/tidsserier.json) */
+  serie?: Serie;
+}
+interface Serie { type: string; analyse: string; enhet: 'kr' | 'antall' | '%'; tittel: string; forklaring: string; punkter: { ar: number; verdi: number; av?: number }[] }
+
+/** Verdien med enhet, kort: «13,9 mrd kr», «18,8 %», «9 av 230». */
+const serieVerdi = (s: Serie, p: Serie['punkter'][number]) => s.enhet === 'kr' ? `${p.verdi < 0 ? '−' : ''}${kroner(Math.abs(p.verdi))}`
+  : s.enhet === '%' ? `${nf(p.verdi)} %` : p.av ? `${nf(p.verdi, 0)} av ${nf(p.av, 0)}` : nf(p.verdi, 0);
+
+/** Søylediagram for én serie: én farge, siste år markert, verdi på første og siste søyle, tallene i en tabell under. */
+function serieHtml(s: Serie): string {
+  const P = s.punkter, n = P.length;
+  if (n < 2) return '';
+  const W = 320, H = 96, top = 18, bunn = 18, gap = n <= 5 ? 10 : 6;
+  const maks = Math.max(...P.map((p) => p.verdi), 0), min = Math.min(...P.map((p) => p.verdi), 0);
+  const y = (v: number) => top + (H - top - bunn) * (maks - v) / ((maks - min) || 1);
+  const bw = (W - gap * (n - 1)) / n;
+  const forste = P[0], siste = P[n - 1];
+  const endring = siste.verdi === forste.verdi ? 'uendret' : siste.verdi > forste.verdi ? 'opp' : 'ned';
+  const bar = P.map((p, i) => {
+    const x = i * (bw + gap), y0 = y(0), y1 = y(p.verdi), h = Math.max(1, Math.abs(y0 - y1)), yy = Math.min(y0, y1);
+    const vis = i === 0 || i === n - 1;
+    return `<g class="tsb${i === n - 1 ? ' tsn' : ''}"><title>${p.ar}: ${esc(serieVerdi(s, p))}</title>
+      <path d="M${x},${yy + h}V${yy + 4}a4,4 0 0 1 4,-4H${x + bw - 4}a4,4 0 0 1 4,4V${yy + h}Z"/>
+      ${vis ? `<text x="${i === 0 ? x : x + bw}" y="${yy - 5}" text-anchor="${i === 0 ? 'start' : 'end'}" class="tsv">${esc(serieVerdi(s, p))}</text>` : ''}
+      <text x="${x + bw / 2}" y="${H - 4}" text-anchor="middle" class="tsa">${p.ar}</text></g>`;
+  }).join('');
+  return `<figure class="ts"><figcaption><b>Utviklingen:</b> ${esc(s.tittel)}. Fra ${esc(serieVerdi(s, forste))} i ${forste.ar} til ${esc(serieVerdi(s, siste))} i ${siste.ar} (${endring}).</figcaption>
+    <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(s.tittel)}, ${P.map((p) => `${p.ar}: ${serieVerdi(s, p)}`).join(', ')}">${bar}<line x1="0" x2="${W}" y1="${y(0)}" y2="${y(0)}" class="tsl"/></svg>
+    <details class="small"><summary>Tallene</summary><table class="tst"><tbody>${P.map((p) => `<tr><td>${p.ar}</td><td>${esc(serieVerdi(s, p))}</td></tr>`).join('')}</tbody></table><p>${esc(s.forklaring)} <a href="${fil('data/innsikt/tidsserier.json')}">Data</a></p></details></figure>`;
 }
 
 const REPO = 'https://github.com/mjansrud/tax-tracker/blob/main/';
@@ -474,6 +504,12 @@ async function lagTyper(c: AvvikCtx): Promise<{ typer: Type[]; innsikt: any }> {
     });
   }
 
+  // Utviklingen år for år, der vi har den
+  try {
+    const ts = await hentJson('data/innsikt/tidsserier.json');
+    for (const se of ts.serier as Serie[]) { const t = typer.find((x) => x.id === se.type); if (t) t.serie = se; }
+  } catch { /* uten tidsserier vises listene som før */ }
+
   return { typer: typer.filter((t) => t.rader.length), innsikt: idx };
 }
 
@@ -606,7 +642,7 @@ export async function setupAvvik(c: AvvikCtx) {
     // Lange lister får søk på navn, og vises 50 om gangen så mobilen ikke får en vegg på flere hundre rader
     const sok = rader.length > FORSTE ? `<label class="avsok"><span class="vh">Søk i listen</span><input id="avsok" type="search" placeholder="Søk etter navn i listen (${rader.length})" autocomplete="off"></label>` : '';
     liste.innerHTML = `<div class="avgr"><h3>${esc(t.tittel)}</h3><p class="avk">${esc(t.klart)}</p>${sub}<p class="avr"><b>Regel:</b> ${esc(u ? u.regel : t.regel)} Rangert etter ${esc(t.rang.charAt(0).toLowerCase() + t.rang.slice(1))}. <a href="#metode-${t.id}">Slik er det beregnet</a></p>
-      ${sok}<div id="avrader"></div><p class="small avdl"><button class="lnk" id="avcsv">Last ned listen (CSV)</button> med navn, tall, forklaring og kilde for hver rad.</p></div>`;
+      ${t.serie ? serieHtml(t.serie) : ''}${sok}<div id="avrader"></div><p class="small avdl"><button class="lnk" id="avcsv">Last ned listen (CSV)</button> med navn, tall, forklaring og kilde for hver rad.</p></div>`;
     aktive = rader; antall = FORSTE; tegnRader('');
     document.title = `${u ? `${t.tittel}: ${u.chip.toLowerCase()}` : t.tittel} – Skatteflyt`;
   };

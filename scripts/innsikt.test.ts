@@ -11,7 +11,7 @@ const DIR = join(ROOT, 'data/innsikt');
 const index = JSON.parse(readFileSync(join(DIR, 'index.json'), 'utf8'));
 
 test('index.json lister alle funn, og alle filer er i index', () => {
-  const filer = readdirSync(DIR).filter((f) => f.endsWith('.json') && f !== 'index.json').map((f) => f.replace(/\.json$/, '')).sort();
+  const filer = readdirSync(DIR).filter((f) => f.endsWith('.json') && f !== 'index.json' && f !== 'tidsserier.json').map((f) => f.replace(/\.json$/, '')).sort();
   assert.deepEqual(index.funn.map((f: any) => f.id).sort(), filer);
 });
 

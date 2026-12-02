@@ -43,6 +43,17 @@ test('mer enn bevilget: tallet i tittelen er postene i listen, og hver rad går 
   }
 });
 
+test('tidsserier: mer enn bevilget summerer CSV-en, og revisjonen teller beretningene', () => {
+  const ts = json('tidsserier');
+  const mb = ts.serier.find((s: any) => s.type === 'bevilget');
+  for (const p of mb.punkter) {
+    assert.equal(p.verdi, csv('brukt-mer-enn-bevilget').filter((r) => Number(r.aar) === p.ar).reduce((a, r) => a + Number(r.mer_enn_bevilget_kr), 0));
+  }
+  const rev = ts.serier.find((s: any) => s.type === 'revisjon');
+  const siste = rev.punkter.at(-1);
+  assert.equal(siste.verdi, csv('riksrevisjonen-forbehold').filter((r) => Number(r.regnskapsaar) === siste.ar).length);
+});
+
 test('uten konkurranse: tallet i tittelen er alle intensjonskunngjøringene', () => {
   const n = csv('uten-konkurranse').filter((r) => r.type === 'veat').length;
   assert.match(json('uten-konkurranse').tittel, new RegExp(`\\b${n}\\b`));

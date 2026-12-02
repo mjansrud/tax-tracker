@@ -487,3 +487,15 @@ svg text.forste{fill:var(--accink);font-size:12px;font-weight:500;animation:fors
 /* «Visste du at» på områdene */
 .visste{border-left:3px solid var(--acc);background:var(--soft);padding:10px 14px;border-radius:0 8px 8px 0;margin:12px 0}
 .visste p{margin:0}.visste .sub{margin-top:4px}
+/* Utviklingen per avvikstype: én serie, siste år markert */
+.ts{margin:14px 0 18px;max-width:420px}
+.ts figcaption{font-size:14px;color:var(--ink);margin-bottom:6px}
+.ts svg{width:320px;max-width:100%;height:auto;display:block;overflow:visible}
+.ts .tsb path{fill:var(--acc);opacity:.45}
+.ts .tsb.tsn path{opacity:1}
+.ts .tsb:hover path{opacity:.85}
+.ts .tsv{font-size:11px;fill:var(--ink);font-weight:600}
+.ts .tsa{font-size:10px;fill:var(--mut)}
+.ts .tsl{stroke:var(--line);stroke-width:1}
+.ts details{margin-top:4px}.ts summary{cursor:pointer;color:var(--mut)}
+.ts .tst{border-collapse:collapse;margin:6px 0}.ts .tst td{padding:2px 12px 2px 0}
