@@ -423,3 +423,6 @@ body.dyplenke .hero .lead,body.dyplenke .hero .prov,body.dyplenke .hero .hundred
 .beregnet>.intro{margin-top:12px}
 .avmet{scroll-margin-top:80px}.avmet summary{font-size:16px;padding:4px 0}.avmet ul{padding-left:18px}
 #innsikt .ins .sbig{font-size:26px}
+/* Ikoner på nodene (src/ikoner.ts): strek i dempet tekstfarge, så de følger lys og mørk modus */
+svg g.ico{color:var(--mut);fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}svg g.k:hover g.ico,svg g.k:focus g.ico{color:var(--acc)}
+.pico{width:16px;height:16px;vertical-align:-3px;margin-right:6px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
