@@ -38,3 +38,4 @@ Seks faste regler (`REGLER` i `build-mottakere.ts`), hver med terskel og mulige 
 - Antall ansatte i Enhetsregisteret er et øyeblikksbilde og kan avvike fra årsverk.
 - Mottakerlistene har topplister per ordning (60–300 mottakere), ikke alle små mottakere.
 - 19 mottakere i strømmen fant ikke ett sikkert treff i Enhetsregisteret (se `metode` i `mottaker-orgnr.csv`).
+- Lesbare adresser: hver mottaker har `slug` (navnet uten selskapsform, med org.nr. lagt til ved navnelikhet) i indeksen og i profilen.

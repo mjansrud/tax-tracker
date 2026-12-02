@@ -6,7 +6,7 @@
 // Stopper med feil hvis kontrollene ikke stemmer (se kontroller nederst).
 import { writeFileSync, existsSync, mkdirSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
-import { ROOT, readJson } from './lib.ts';
+import { ROOT, readJson, slug } from './lib.ts';
 import { samleStrommer, lesGraf, gyldig, type Strom } from './mottakere-strommer.ts';
 
 const G = lesGraf();
@@ -243,15 +243,21 @@ const r3 = (x: number) => Number(x.toPrecision(4));
 const nodeTilOrg: Record<string, string> = {};
 for (const p of profiler) for (const s of p.s) if (s.type === 'bevilgning') { const f = G.flyt.find((x: any) => x.fra === s.node && x.belop === s.belop); if (f) nodeTilOrg[f.til] = p.orgnr; }
 for (const v of G.virksomheter ?? []) if (v.node && profiler.some((p) => p.orgnr === v.orgnr)) nodeTilOrg[v.node] ??= v.orgnr;
-const FELT = ['orgnr', 'navn', 'nace', 'kommune', 'form', 'aarSum', 'aarAar', 'kontrakt', 'skatt', 'inntekter', 'regnAar', 'ansatte', 'margin', 'marginPct', 'lonnPerAnsatt', 'lonnPct', 'offAndel', 'kontraktAndel', 'lederMotSnitt', 'leder', 'avvik', 'status'];
+// Lesbare adresser (/mottaker/<slug>): navnet uten selskapsform. Er navnet tatt av en større mottaker, legges org.nr. til.
+const slugs = new Map<string, string>(), brukt = new Set<string>();
+for (const p of profiler) {
+  const s0 = slug(p.navn.replace(/\b(as|asa|sf|hf|rhf|sa|iks|ks|da|ans|nuf|kf|fkf)\b\.?$/i, '').trim()) || p.orgnr;
+  const s1 = brukt.has(s0) ? `${s0}-${p.orgnr}` : s0; brukt.add(s1); slugs.set(p.orgnr, s1);
+}
+const FELT = ['slug', 'orgnr', 'navn', 'nace', 'kommune', 'form', 'aarSum', 'aarAar', 'kontrakt', 'skatt', 'inntekter', 'regnAar', 'ansatte', 'margin', 'marginPct', 'lonnPerAnsatt', 'lonnPct', 'offAndel', 'kontraktAndel', 'lederMotSnitt', 'leder', 'avvik', 'status'];
 const rader = profiler.map((p) => {
   const siste = selskap(p)[0]; const år = Object.keys(p.sum.aar).map(Number).sort((a, b) => b - a)[0];
   const top = p.ledere.find((l) => l.topp);
-  return [p.orgnr, p.navn, p.nace, p.kommune, p.form, år ? Math.round(p.sum.aar[år]) : 0, år ?? null, Math.round(p.sum.kontrakt), Math.round(p.sum.skatt),
+  return [slugs.get(p.orgnr), p.orgnr, p.navn, p.nace, p.kommune, p.form, år ? Math.round(p.sum.aar[år]) : 0, år ?? null, Math.round(p.sum.kontrakt), Math.round(p.sum.skatt),
     siste?.inntekter ?? null, siste?.aar ?? null, p.ansatte, p.ind.margin ? r3(p.ind.margin.v) : null, p.ind.margin?.peer?.pct ?? null,
     p.ind.lonnPerAnsatt ? Math.round(p.ind.lonnPerAnsatt.v) : null, p.ind.lonnPerAnsatt?.peer?.pct ?? null, p.ind.offAndel ? r3(p.ind.offAndel.v) : null,
     p.ind.kontraktAndel ? r3(p.ind.kontraktAndel.v) : null, p.ind.lederMotSnitt ? r3(p.ind.lederMotSnitt.v) : null, top?.total ?? null, (p as any).avvik.join(','), p.status];
-}).filter((r) => (r[5] as number) + (r[7] as number) >= 1e5 || r[9] != null || (r[20] as string));
+}).filter((r) => (r[6] as number) + (r[8] as number) >= 1e5 || r[10] != null || (r[21] as string));
 // Mottakerne under hver node i strømmen (innkjøpers leverandører, giveres tilskudds- og støttemottakere), slik at treet kan
 // drilles videre fra en virksomhet eller post som ikke har flere ledd i budsjettstrømmen. Bevilgninger er allerede ledd i strømmen.
 // a = årlige beløp (tilskudd og støtte), k = tildelt kontraktsverdi. Hver liste: de 40 største, og [antall, sum] for resten.
@@ -280,7 +286,7 @@ writeFileSync(join(DIR, 'indeks.json'), JSON.stringify({ meta, felt: FELT, noder
 const deler = new Map<string, Record<string, any>>();
 for (const p of profiler) {
   const k = p.orgnr.slice(-2);
-  const kort = { ...p, s: p.s.map((s) => ({ ...s, merknad: s.merknad && s.merknad.length > 160 ? s.merknad.slice(0, 157) + '…' : s.merknad, belop: Math.round(s.belop) })),
+  const kort = { ...p, slug: slugs.get(p.orgnr), s: p.s.map((s) => ({ ...s, merknad: s.merknad && s.merknad.length > 160 ? s.merknad.slice(0, 157) + '…' : s.merknad, belop: Math.round(s.belop) })),
     ind: Object.fromEntries(Object.entries(p.ind).map(([k2, i]) => [k2, { ...i, v: r3(i.v), peer: i.peer ? { ...i.peer, median: r3(i.peer.median) } : undefined }])) };
   (deler.get(k) ?? deler.set(k, {}).get(k)!)[p.orgnr] = kort;
 }

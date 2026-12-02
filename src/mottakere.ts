@@ -12,13 +12,13 @@ export interface Meta {
 }
 export interface Under { a?: [string, string, number][]; ar?: [number, number]; aAar?: number | null; k?: [string, string, number][]; kr?: [number, number]; kFra?: string | null }
 interface Indeks { meta: Meta; felt: string[]; noder: Record<string, string>; under: Record<string, Under>; rader: any[][] }
-export interface Rad { orgnr: string; navn: string; nace: string | null; kommune: string | null; form: string | null; aarSum: number; aarAar: number | null;
+export interface Rad { slug: string; orgnr: string; navn: string; nace: string | null; kommune: string | null; form: string | null; aarSum: number; aarAar: number | null;
   kontrakt: number; skatt: number; inntekter: number | null; regnAar: number | null; ansatte: number | null; margin: number | null; marginPct: number | null;
   lonnPerAnsatt: number | null; lonnPct: number | null; offAndel: number | null; kontraktAndel: number | null; lederMotSnitt: number | null; leder: number | null; avvik: string; status: string | null }
 type Ind = { v: number; peer?: { n: number; median: number; pct: number; gruppe: string } };
 export interface Strom { type: string; art: 'aar' | 'kontrakt' | 'skatt'; fra: string; node?: string | null; aar: number | null; fraPeriode?: string; belop: number; antall?: number;
   beregnet?: boolean; delt?: number; ettTilbud?: number; utenKonk?: number; kilde: string; merknad?: string }
-export interface Profil { orgnr: string; navn: string; form: string | null; formNavn: string | null; nace: string | null; naceNavn: string | null; sektor: string | null;
+export interface Profil { slug?: string; orgnr: string; navn: string; form: string | null; formNavn: string | null; nace: string | null; naceNavn: string | null; sektor: string | null;
   kommune: string | null; ansatte: number | null; stiftet: string | null; status: string | null; s: Strom[];
   sum: { aar: Record<string, number>; kontrakt: number; kontraktDelt: number; kontraktFra: string | null; skatt: number };
   prosjekter: { id: string; navn: string; belop: number | null; kontrakt: string }[];
