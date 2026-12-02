@@ -563,9 +563,18 @@ export async function setupAvvik(c: AvvikCtx) {
   hf.innerHTML = funn.map((f) => {
     const t = typer.find((x) => x.id === f.type)!;
     return `<li class="hf" id="s-${esc(f.id)}"><p class="stag">${esc(t.chip)}</p><p class="hft">${uthev(f.tekst)}.</p>
-      <p class="hfl2"><a href="${typeLenke(t)}">${esc(f.lenke ?? `Se listen (${t.rader.length})`)}</a>${f.kilde ? ` · <a href="#innsikt/${esc(f.kilde)}">Slik er det beregnet</a>` : ` · <a href="#metode-${t.id}">Slik er det beregnet</a>`}</p></li>`;
+      <p class="hfl2"><a href="${typeLenke(t)}">${esc(f.lenke ?? `Se listen (${t.rader.length})`)}</a>${f.kilde ? ` · <a href="#innsikt/${esc(f.kilde)}">Slik er det beregnet</a>` : ` · <a href="#metode-${t.id}">Slik er det beregnet</a>`} · <button type="button" class="lnk" data-sitat="${esc(f.kilde ? 'innsikt/' + f.kilde : 's-' + f.id)}">Kopier sitat</button></p></li>`;
   }).join('');
 
+  // «Kopier sitat»: funnet som én setning med lenke til utregningen, klar til å lime inn i en sak
+  hf.addEventListener('click', (e) => {
+    const b = (e.target as Element).closest<HTMLButtonElement>('button[data-sitat]');
+    if (!b) return;
+    const tekst = b.closest('.hf')?.querySelector('.hft')?.textContent?.trim() ?? '';
+    const sitat = `${tekst} (Kilde: Skatteflyt, utregning og data: ${lenke(b.dataset.sitat!)})`;
+    navigator.clipboard?.writeText(sitat).then(() => { b.textContent = 'Kopiert'; setTimeout(() => { b.textContent = 'Kopier sitat'; }, 2000); },
+      () => { b.textContent = 'Kunne ikke kopiere'; });
+  });
   // Journalister spør først «hvor ferske er tallene?»: si det rett under funnene
   const dato = c.G.meta?.generert ? new Date(c.G.meta.generert).toLocaleDateString('nb-NO', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
   hf.insertAdjacentHTML('afterend', `<p class="small sub hfdato">${dato ? `Datagrunnlaget ble sist oppdatert ${esc(dato)}. ` : ''}Hvert tall lenker til den offentlige kilden det kommer fra.</p>`);
