@@ -943,7 +943,7 @@ function setupSearch() {
     'u-hjelp': 'utenriks og bistand', uhjelp: 'utenriks og bistand', utviklingshjelp: 'utenriks og bistand', matmoms: 'merverdiavgift', moms: 'merverdiavgift',
     lærer: 'rammetilskudd til kommuner', lærere: 'rammetilskudd til kommuner', lærerne: 'rammetilskudd til kommuner', grunnskolen: 'rammetilskudd til kommuner',
     strømstøtte: 'strøm', strømstøtten: 'strøm',
-    alderspensjon: 'alderdom', alderspensjonen: 'alderdom', minstepensjon: 'alderdom', pensjonen: 'alderdom', aap: 'arbeidsavklaringspenger',
+    alderspensjon: 'alderdom', alderspensjonen: 'alderdom', pensjonist: 'alderdom', pensjonister: 'alderdom', alderspensjonist: 'alderdom', alderspensjonister: 'alderdom', pensjonistene: 'alderdom', minstepensjon: 'alderdom', pensjonen: 'alderdom', aap: 'arbeidsavklaringspenger',
     eldreomsorg: 'rammetilskudd til kommuner', eldreomsorgen: 'rammetilskudd til kommuner', sykehjem: 'rammetilskudd til kommuner', hjemmetjenester: 'rammetilskudd til kommuner',
     forsvarsbudsjettet: 'forsvar', kampfly: 'forsvarsmateriell', fregatter: 'forsvarsmateriell', ubater: 'forsvarsmateriell', 'u-båter': 'forsvarsmateriell',
     pressestøtte: 'mediestøtte', produksjonstilskudd: 'mediestøtte', veibygging: 'riksveiinvesteringer', veiutbygging: 'riksveiinvesteringer', motorvei: 'riksveiinvesteringer',

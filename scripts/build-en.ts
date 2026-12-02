@@ -100,7 +100,7 @@ main{max-width:760px;margin:0 auto;padding:24px 16px 48px}a{color:var(--a)}h1{fo
 <li>NOK ${bn(inn.find((f) => f.fra === 'inn-spu')!.belop)} is withdrawn from the oil fund to cover the non-oil deficit.</li>
 </ul>
 ${neste}<h2>Where the money comes from</h2>
-<table><thead><tr><th>Income</th><th class="num">NOK</th><th></th></tr></thead><tbody>${inn.map((f) => rad(f.fra, f.belop)).join('')}</tbody></table>
+<table><thead><tr><th>Income</th><th class="num">NOK</th><td></td></tr></thead><tbody>${inn.map((f) => rad(f.fra, f.belop)).join('')}</tbody></table>
 <h2>Where the money goes</h2>
 <table><thead><tr><th>Area</th><th class="num">NOK</th><th class="num">Share of spending</th></tr></thead><tbody>${ut.map((f) => rad(f.til, f.belop, G.noder[f.til].ikkeForbruk ? 'saving / lending' : Math.round((f.belop / forbruk) * 1000) / 10 + ' %')).join('')}</tbody></table>
 <p class="small">Grouped by ministry, as in the budget. The Norwegian name is shown under each English one, so you can find it in the flow diagram.</p>
