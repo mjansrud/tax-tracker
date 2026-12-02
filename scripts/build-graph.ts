@@ -522,6 +522,37 @@ let landbruk: any = null;
   }
 }
 
+// 5m2. Private grunnskoler: kap. 228 post 70 fordelt på skoleeierne etter elevtall (Nasjonalt skoleregister, Udir).
+// Statstilskuddet per elev varierer med skolestørrelse og kommune, så beløpet per skoleeier er et anslag.
+if (existsSync(join(ROOT, 'data/seed/privatskoler.json')) && noder['post-228-70'] && !flyt.some((f) => f.fra === 'post-228-70')) {
+  const d = readJson<any>('data/seed/privatskoler.json');
+  kilder.privatskoler = { tittel: d.kilde.tittel, url: d.kilde.url, data: d.kilde.data, type: 'offentlig_primær', hentet: d.hentet, beregning: d.merknad };
+  kilder['privatskoler-fordeling'] = { tittel: `Beregnet: post 228.70 i ${AAR} fordelt på skoleeierne etter elevtall i grunnskolen`, url: d.kilde.url, type: 'beregning',
+    beregning: `Beløp = post 228.70 (private grunnskoler) i saldert budsjett ${AAR} × skoleeierens andel av elevene i private grunnskoler i Nasjonalt skoleregister. `
+      + 'Tilskuddet per elev er høyere for små skoler og varierer med kommunens utgifter, så beløpet er et anslag. Posten dekker også norske skoler i utlandet. De 80 største skoleeierne vises hver for seg.' };
+  const e = (d.eiere as any[]).filter((x) => x.gs > 0).sort((a, b) => b.gs - a.gs);
+  const topp = e.slice(0, 80), rest = e.slice(80);
+  fordel('post-228-70', [
+    ...topp.map((x) => [`privatskole-${x.orgnr}`, titleCaseNo(x.navn), x.gs, { orgType: 'skole', orgnr: x.orgnr,
+      merknad: `${x.gs.toLocaleString('nb-NO')} elever i grunnskolen (${x.skoler.length === 1 ? x.skoler[0] : `${x.skoler.length} skoler`}).` }] as [string, string, number, any]),
+    ['privatskole-andre', `Andre private grunnskoler (${rest.length})`, rest.reduce((t, x) => t + x.gs, 0), { orgType: 'skole' }],
+  ], 'skole', 'privatskoler-fordeling', 'privatskoler');
+}
+
+// 5m3. Private høyskoler: kap. 260 post 70 fordelt etter statstilskuddet hver fikk i siste årsregnskap (DBH tabell 703)
+{
+  const f = listJson('data/seed').filter((x) => /private-hoyskoler-\d{4}\.json$/.test(x)).sort().pop();
+  if (f && noder['post-260-70'] && !flyt.some((x) => x.fra === 'post-260-70')) {
+    const d = readJson<any>(f);
+    kilder['private-hoyskoler'] = { tittel: d.kilde.tittel, url: d.kilde.url, data: d.kilde.data, type: 'offentlig_primær', hentet: d.hentet };
+    kilder['private-hoyskoler-fordeling'] = { tittel: `Beregnet: post 260.70 i ${AAR} fordelt etter statstilskuddet hver høyskole fikk i ${d.aar}`, url: d.kilde.url, type: 'beregning',
+      beregning: `Beløp = post 260.70 i saldert budsjett ${AAR} × høyskolens andel av statstilskuddet fra KD til drift i årsregnskapet for ${d.aar} (DBH tabell 703, note 1). Høyskoler som ikke rapporterer til DBH, er ikke med.` };
+    fordel('post-260-70', (d.institusjoner as any[]).map((x) => [`hoyskole-${x.orgnr}`, x.navn, x.tilskudd,
+      { orgType: 'høyskole', orgnr: x.orgnr, merknad: `Statstilskudd fra KD til drift i ${d.aar}: ${(x.tilskudd / 1e6).toLocaleString('nb-NO', { maximumFractionDigits: 1 })} mill. kr.` }] as [string, string, number, any]),
+      'høyskole', 'private-hoyskoler-fordeling', 'private-hoyskoler');
+  }
+}
+
 // 5n. Byområdene: kap. 1332 post 66 fordelt på byvekst- og belønningsavtalene (Statens vegvesens årsrapport)
 {
   const f = listJson('data/seed').filter((x) => /byomrader-\d{4}\.json$/.test(x)).sort().pop();

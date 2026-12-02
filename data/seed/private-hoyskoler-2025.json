@@ -1,0 +1,87 @@
+{
+ "aar": 2025,
+ "hentet": "2026-12-02",
+ "total": 2318087899,
+ "kilde": {
+  "tittel": "DBH (HK-dir) tabell 703: Årsregnskap for private høyskoler, note 1 «Statstilskudd fra Kunnskapsdepartementet – drift», 2025",
+  "url": "https://dbh.hkdir.no/",
+  "data": "https://dbh-data.dataporten-api.no/Tabeller/hentJSONTabellData"
+ },
+ "institusjoner": [
+  {
+   "orgnr": "915635520",
+   "navn": "VID vitenskapelige høgskole",
+   "tilskudd": 533456000
+  },
+  {
+   "orgnr": "971228865",
+   "navn": "Handelshøyskolen BI",
+   "tilskudd": 448709000
+  },
+  {
+   "orgnr": "954831604",
+   "navn": "Høyskolen Kristiania",
+   "tilskudd": 405018000
+  },
+  {
+   "orgnr": "995189186",
+   "navn": "NLA Høgskolen",
+   "tilskudd": 342993000
+  },
+  {
+   "orgnr": "971574747",
+   "navn": "Dronning Mauds Minne Høgskole",
+   "tilskudd": 172712899
+  },
+  {
+   "orgnr": "994881078",
+   "navn": "Lovisenberg diakonale høgskole",
+   "tilskudd": 150969000
+  },
+  {
+   "orgnr": "917387079",
+   "navn": "MF vitenskapelig høyskole",
+   "tilskudd": 123827000
+  },
+  {
+   "orgnr": "989205544",
+   "navn": "Ansgar høyskole",
+   "tilskudd": 34589000
+  },
+  {
+   "orgnr": "960472675",
+   "navn": "Barratt Due Musikkinstitutt",
+   "tilskudd": 24104000
+  },
+  {
+   "orgnr": "977155061",
+   "navn": "Bergen Arkitekthøgskole",
+   "tilskudd": 22365000
+  },
+  {
+   "orgnr": "971513470",
+   "navn": "Steinerhøyskolen",
+   "tilskudd": 21619000
+  },
+  {
+   "orgnr": "993470708",
+   "navn": "Høyskolen for ledelse og teologi",
+   "tilskudd": 18126000
+  },
+  {
+   "orgnr": "973259415",
+   "navn": "Fjellhaug Internasjonale Høgskole",
+   "tilskudd": 14640000
+  },
+  {
+   "orgnr": "923717803",
+   "navn": "Høgskulen for grøn utvikling",
+   "tilskudd": 2597000
+  },
+  {
+   "orgnr": "812348442",
+   "navn": "Høyskolen for dansekunst",
+   "tilskudd": 2363000
+  }
+ ]
+}
