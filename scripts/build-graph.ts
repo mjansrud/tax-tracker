@@ -563,10 +563,65 @@ if (existsSync(join(ROOT, 'data/seed/ytelse-dimensjoner.json'))) {
     const storst = [...rader].sort((a, b) => Math.abs(b.prosent - b.uj) - Math.abs(a.prosent - a.uj)).slice(0, 3)
       .map((r) => `${r.navn} ${r.uj.toLocaleString('nb-NO')} % → ${r.prosent.toLocaleString('nb-NO')} %`).join(', ');
     const landet = Math.round(grupper.reduce((s, g) => s + (al.rader.filter((r: any) => lo(r.navn) >= lo(g) && hi(r.navn) <= hi(g)).reduce((t: number, r: any) => t + r.antall, 0)), 0) / tot * 1000) / 10;
-    y.dimensjoner.push({ id: 'fylke-aldersjustert', navn: 'Fylke (aldersjustert)', aar: kx.aar, kilde: kx.kilde, kildeBef: kx.kildeBef, uttrekk: `Beregnet fra «Fylke og alder», ${kx.aar}`,
+    const fi = y.dimensjoner.findIndex((d: any) => d.id === 'fylke');
+    y.dimensjoner.splice(fi < 0 ? y.dimensjoner.length : fi + 1, 0, { id: 'fylke-aldersjustert', navn: 'Fylke (aldersjustert)', aar: kx.aar, kilde: kx.kilde, kildeBef: kx.kildeBef, uttrekk: `Beregnet fra «Fylke og alder», ${kx.aar}`,
       rader: rader.map(({ uj, ...r }) => r), rekkefolge: 'fast', maal: 'Aldersjustert andel av befolkningen (beregnet)', total: { antall: kx.total?.antall ?? null, prosent: landet },
       merknad: `Andelen er justert for alder: fylkets andel i hver aldersgruppe (${grupper.join(', ')}) er vektet med hvor mange som er i aldersgruppen i hele landet. Da kan fylker med mange eldre sammenlignes med fylker med mange unge. Antallet er det faktiske antallet mottakere. Landet: ${landet.toLocaleString('nb-NO')} %. Størst forskjell fra andelen uten justering: ${storst}.` });
   }
+  // Samme justering per kommune der kilden har kommune × alder (AAP, SSB 13061: tre aldersgrupper). Krysset brukes bare
+  // til dette og sendes ikke til appen.
+  for (const y of ytelseDimensjoner.ytelser) {
+    const ka = y.kommuneAlder; delete y.kommuneAlder;
+    const al = y.dimensjoner.find((d: any) => d.id === 'alder'), km = y.dimensjoner.find((d: any) => d.id === 'kommune');
+    if (!ka || !al || !km) continue;
+    const grupper = [...new Set((ka.rader as any[]).map((r) => r.alder))] as string[];
+    const lo = (a: string) => Number(a.match(/\d+/)![0]), hi = (a: string) => Number(a.match(/(\d+)\D*$/)![1]);
+    const iGr = (g: string) => al.rader.filter((r: any) => r.prosent > 0 && lo(r.navn) >= lo(g) && hi(r.navn) <= hi(g));
+    if (al.rader.some((r: any) => !grupper.some((g) => lo(r.navn) >= lo(g) && hi(r.navn) <= hi(g)))) { feil.push(`${y.navn}: aldersgruppene i kommune × alder dekker ikke landet`); continue; }
+    const bef = new Map(grupper.map((g) => [g, iGr(g).reduce((s: number, r: any) => s + r.antall / (r.prosent / 100), 0)]));
+    const tot = [...bef.values()].reduce((a, b) => a + b, 0);
+    check(`${y.navn}: kommune × alder summerer til landet`, (ka.rader as any[]).reduce((s, r) => s + r.antall, 0), km.total?.antall ?? al.total.antall, (km.total?.antall ?? al.total.antall) * 0.01);
+    const uj = new Map((km.rader as any[]).map((r) => [r.navn, r.prosent]));
+    const rader = (km.rader as any[]).map((r) => {
+      const rs = (ka.rader as any[]).filter((x) => x.kommune === r.navn);
+      if (rs.length !== grupper.length || rs.some((x) => x.prosent == null)) return null;
+      return { navn: r.navn, antall: r.antall, prosent: Math.round(rs.reduce((s, x) => s + x.prosent * bef.get(x.alder)! / tot, 0) * 10) / 10 };
+    }).filter(Boolean) as { navn: string; antall: number; prosent: number }[];
+    if (rader.length < km.rader.length * 0.95) { feil.push(`${y.navn}: for få kommuner kunne aldersjusteres (${rader.length} av ${km.rader.length})`); continue; }
+    // Størst forskjell blant kommuner med minst 200 mottakere, så små kommuner med tilfeldige utslag ikke dominerer
+    const storst = rader.filter((r) => r.antall >= 200 && uj.get(r.navn) != null).sort((a, b) => Math.abs(b.prosent - uj.get(b.navn)) - Math.abs(a.prosent - uj.get(a.navn))).slice(0, 3)
+      .map((r) => `${r.navn} ${uj.get(r.navn).toLocaleString('nb-NO')} % → ${r.prosent.toLocaleString('nb-NO')} %`).join(', ');
+    const maks = Math.round(Math.max(...rader.filter((r) => r.antall >= 200 && uj.get(r.navn) != null).map((r) => Math.abs(r.prosent - uj.get(r.navn)))) * 10) / 10;
+    const i = y.dimensjoner.indexOf(km) + 1;
+    y.dimensjoner.splice(i, 0, { id: 'kommune-aldersjustert', navn: 'Kommune (aldersjustert)', aar: ka.aar, kilde: ka.kilde, uttrekk: `Beregnet fra kommune × alder (${grupper.join(', ')}), ${ka.aar}`,
+      rader, rekkefolge: 'antall', maal: 'Aldersjustert andel av befolkningen (beregnet)', total: km.total,
+      merknad: `Andelen er justert for alder: kommunens andel i hver aldersgruppe (${grupper.join(', ')}) er vektet med hvor mange som er i aldersgruppen i hele landet. Da kan kommuner med mange unge sammenlignes med kommuner med mange eldre. SSB oppgir andelene med én desimal, så i små kommuner er den justerte andelen usikker. Antallet er det faktiske antallet mottakere. Størst forskjell fra andelen uten justering (kommuner med minst 200 mottakere): ${storst}.${maks < 1 ? ` Justeringen endrer andelen med høyst ${maks.toLocaleString('nb-NO')} prosentpoeng i disse kommunene, så alder forklarer lite av forskjellene mellom kommunene.` : ''}` });
+  }
+
+  // Uføretrygd per kommune finnes bare samlet for 18–67 år. Her brukes indirekte standardisering: hvor mange mottakere
+  // kommunen ville hatt med landets andel i hver aldersgruppe og sitt eget folketall i gruppene (forventet), og så
+  // faktisk antall delt på forventet, ganget med landsandelen. Forventet skaleres så summen over kommunene er lik faktisk.
+  for (const y of ytelseDimensjoner.ytelser) {
+    const kb = y.kommuneBef; delete y.kommuneBef;
+    const al = y.dimensjoner.find((d: any) => d.id === 'alder'), km = y.dimensjoner.find((d: any) => d.id === 'kommune');
+    if (!kb || !al || !km?.total?.prosent) continue;
+    const rate = (kb.grupper as string[]).map((g) => { const r = al.rader.find((x: any) => x.navn === g); return r ? r.prosent / 100 : NaN; });
+    if (rate.some((x) => !(x >= 0))) { feil.push(`${y.navn}: aldersgruppene i folketallet finnes ikke i landstallene`); continue; }
+    const forv = (navn: string) => (kb.kommuner[navn] as number[]).reduce((s, p, i) => s + p * rate[i], 0);
+    const R = (km.rader as any[]).filter((r) => kb.kommuner[r.navn]);
+    if (R.length !== km.rader.length) { feil.push(`${y.navn}: folketall mangler for ${km.rader.length - R.length} kommuner`); continue; }
+    const c = R.reduce((s, r) => s + r.antall, 0) / R.reduce((s, r) => s + forv(r.navn), 0);
+    const rader = R.map((r) => ({ navn: r.navn, antall: r.antall, prosent: Math.round(r.antall / (c * forv(r.navn)) * km.total.prosent * 10) / 10 }));
+    const uj = new Map(R.map((r) => [r.navn, r.prosent]));
+    const forskjell = (r: any) => Math.abs(r.prosent - uj.get(r.navn));
+    const storst = rader.filter((r) => r.antall >= 200).sort((a, b) => forskjell(b) - forskjell(a)).slice(0, 3)
+      .map((r) => `${r.navn} ${uj.get(r.navn).toLocaleString('nb-NO')} % → ${r.prosent.toLocaleString('nb-NO')} %`).join(', ');
+    y.dimensjoner.splice(y.dimensjoner.indexOf(km) + 1, 0, { id: 'kommune-aldersjustert', navn: 'Kommune (aldersjustert)', aar: km.aar, kilde: km.kilde, kildeBef: kb.kilde,
+      uttrekk: `Beregnet fra kommunetallene, landets andel per aldersgruppe (${al.aar}) og folketallet 1. januar ${kb.aar}`,
+      rader, rekkefolge: 'antall', maal: 'Aldersjustert andel av befolkningen 18–67 år (beregnet)', total: km.total,
+      merknad: `Andelen er justert for alder. Nav oppgir ikke uføretrygd per kommune og alder, så justeringen er indirekte: forventet antall er landets andel i hver aldersgruppe (${(kb.grupper as string[]).join(', ')}) ganget med kommunens folketall i gruppen (SSB 07459, 1. januar ${kb.aar}). Den justerte andelen er faktisk antall delt på forventet, ganget med landsandelen (${km.total.prosent.toLocaleString('nb-NO')} %). Da kan kommuner med mange eldre sammenlignes med kommuner med mange unge. Antallet er det faktiske antallet mottakere. Størst forskjell fra andelen uten justering (kommuner med minst 200 mottakere): ${storst}.` });
+  }
+
 }
 
 // 5h. Statlige innkjøpere: største leverandører etter tildelt kontraktsverdi i TED (data/kjopere/, fra innhenteren)

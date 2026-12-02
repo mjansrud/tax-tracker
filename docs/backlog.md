@@ -6,7 +6,6 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 
 ## Neste
 - [ ] Flere stønader på valgbare dimensjoner (mønsteret fra uføretrygd og AAP): alderspensjon (SSB har bare 62–74 år, Nav har mer), dagpenger (Nav), sosialhjelp (kommunalt, SSB 08900/05082), barnetrygd og kontantstøtte. Diagnose for alle aldre hvis Nav publiserer det.
-- [ ] Aldersjusterte andeler per kommune (fylke er ferdig, beregnet fra fylke × alder).
 - [ ] Innsikt: kommuner som skiller seg ut når utgiftsbehovet (kostnadsnøkkelen) er tatt med.
 - [ ] Innsikt: kostnadsvekst i statlige investeringsprosjekter (styringsramme mot prognose i Prop. 1 S).
 - [ ] De største postene som ikke er fulgt til mottaker (vises under «Hvor langt kan pengene følges?»): integreringstilskudd per kommune (kap. 671.60, 17 mrd). IMDi viser utbetalinger per kommune på imdi.no, men har ikke et dokumentert, åpent datasett; spør IMDi om uttrekk.
@@ -19,10 +18,11 @@ Felles arbeidsliste for Skatteflyt. Prinsipp fra Morten: **alle områder skal ku
 - [ ] graph.json (kjernen) er 2,7 MB rå og 360 kB gzip. Forsiden venter ikke lenger på den (topp.json), men dype lenker gjør det (om lag 4,7 s på Moto G4-profil, der nettet er 3,2 s). En lenke til strømmen tegnes nå før resten av siden bygges. Å flytte merknader og artskonti til detaljene sparer bare om lag 33 kB gzip; neste reelle steg er å dele kjernen per område.
 - [ ] Mobil: alle tabellene er gjennomgått på 390 px og har ikke sidescroll. Gjenstår: kommunetabellen med mange tjenester er lang; vurder å folde ut underkategoriene.
 - [ ] Støttevelgeren: tilskudd.no-postene står ved siden av Støtteregisteret-giverne. Vurder egne faner for «statsstøtte» og «tilskudd til organisasjoner».
-- [ ] Tilgjengelighet: flyten har tastaturnavigasjon. Siden har ikke mørk modus; vurder om det trengs.
 
 ## Ferdig
 - [x] Uføretrygd og AAP: «Fylke (aldersjustert)», direkte standardisert mot landets alderssammensetning
+- [x] Uføretrygd og AAP: «Kommune (aldersjustert)». AAP direkte (SSB 13061), uføretrygd indirekte med folketallet per kommune og alder
+- [x] Mørk modus (følger systemvalget) og tastaturnavigasjon i flyten
 - [x] Lederlønn over år: tidligere år med beløp, navn og hva tallet består av; endring i prosent bare for samme leder, hele år og samme slags tall. Alle som hadde rollen siste år, vises (f.eks. klinikklederne ved OUS)
 - [x] Kommunens netto driftsutgifter og frie inntekter (skatt og rammetilskudd) per innbygger 2020–2025 mot landet, under «Hva bruker kommunen din pengene på?»
 - [x] Kontroll av regnskap mot bevilgning: «Under budsjett» og «Mer enn bevilget» under Effektivitet og avvik

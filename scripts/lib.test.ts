@@ -264,4 +264,10 @@ test('Ytelsesdimensjoner: uføretrygd og AAP kan deles opp, med kilde og uttrekk
     assert.equal(ung.length, 1, `${y.node}: unge i Nordland`);
     assert.ok(ung[0].antall > 0 && ung[0].prosent > 0);
   }
+  // «Kommune (aldersjustert)» for begge ytelsene, med alle kommunene; grunnlaget sendes ikke til appen
+  for (const y of Y.filter((y: any) => ['post-2655-70', 'post-2651-70'].includes(y.node))) {
+    const kj = y.dimensjoner.find((d: any) => d.id === 'kommune-aldersjustert'), km = y.dimensjoner.find((d: any) => d.id === 'kommune');
+    assert.ok(kj && kj.rader.length >= km.rader.length * 0.95, `${y.node} mangler kommune-aldersjustert`);
+    assert.ok(!y.kommuneBef && !y.kommuneAlder, `${y.node}: grunnlaget skal ikke med i appen`);
+  }
 });
