@@ -83,6 +83,7 @@ function fromHash() {
   const el = document.getElementById(h);
   if (!el) return;
   const d = el.querySelector('details')!; d.open = true; open(el);
+  const t = el.querySelector('h3')?.textContent; if (t) document.title = `${t} – Skatteflyt`;
   el.scrollIntoView({ block: 'start' });
 }
 
