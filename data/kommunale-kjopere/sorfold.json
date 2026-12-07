@@ -8,10 +8,10 @@
   "kommunenummer": "1845"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-07",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 450000000.0,
- "antall_kunngjoringer": 1,
+ "sum_kjent_kontraktsverdi_nok": 742015500.0,
+ "antall_kunngjoringer": 2,
  "leverandorer": [
   {
    "orgnr": "970896856",
@@ -22,6 +22,71 @@
    "antall_delte": 1,
    "sum_delt_nok": 450000000.0,
    "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "995754606",
+   "navn": "CONSTO AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 292015500.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "990749655",
+   "navn": "HENT AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 292015500.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "925502766",
+   "navn": "VOLT ENTREPRENØR AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 292015500.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "987597887",
+   "navn": "GUNVALD JOHANSEN BYGG AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 292015500.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "986798676",
+   "navn": "LAG ENTREPRENØR AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 292015500.0,
+   "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
    "andel_av_sum_alene": null
@@ -40,13 +105,78 @@
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "849377-2026",
+   "navn": "New health centre - Sørfold municipality",
+   "dato": "2026-09-17",
+   "leverandor": "995754606",
+   "belop_nok": null,
+   "delt_verdi_nok": 292015500.0,
+   "antall_vinnere": 5,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "849377-2026",
+   "navn": "New health centre - Sørfold municipality",
+   "dato": "2026-09-17",
+   "leverandor": "990749655",
+   "belop_nok": null,
+   "delt_verdi_nok": 292015500.0,
+   "antall_vinnere": 5,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "849377-2026",
+   "navn": "New health centre - Sørfold municipality",
+   "dato": "2026-09-17",
+   "leverandor": "925502766",
+   "belop_nok": null,
+   "delt_verdi_nok": 292015500.0,
+   "antall_vinnere": 5,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "849377-2026",
+   "navn": "New health centre - Sørfold municipality",
+   "dato": "2026-09-17",
+   "leverandor": "987597887",
+   "belop_nok": null,
+   "delt_verdi_nok": 292015500.0,
+   "antall_vinnere": 5,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "849377-2026",
+   "navn": "New health centre - Sørfold municipality",
+   "dato": "2026-09-17",
+   "leverandor": "986798676",
+   "belop_nok": null,
+   "delt_verdi_nok": 292015500.0,
+   "antall_vinnere": 5,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "open",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "1 av 1 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 1.0,
+   "tekst": "1 av 6 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.167,
    "kilder": [
     "ted-sok"
    ],
@@ -65,6 +195,61 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "995754606": {
+   "navn": "CONSTO AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2010-07-15",
+   "kommune": "TROMSØ",
+   "naering": "Oppføring av bygninger",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "990749655": {
+   "navn": "HENT AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2006-12-20",
+   "kommune": "TRONDHEIM",
+   "naering": "Oppføring av bygninger",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "925502766": {
+   "navn": "VOLT ENTREPRENØR AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2020-08-05",
+   "kommune": "HARSTAD",
+   "naering": "Oppføring av bygninger",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "987597887": {
+   "navn": "GUNVALD JOHANSEN BYGG AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2004-11-30",
+   "kommune": "BODØ",
+   "naering": "Oppføring av bygninger",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "986798676": {
+   "navn": "LAG ENTREPRENØR AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2004-03-31",
+   "kommune": "VERDAL",
+   "naering": "Oppføring av bygninger",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -72,13 +257,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Sørfold kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-07"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-07"
   }
  }
 }

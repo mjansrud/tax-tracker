@@ -7,7 +7,7 @@
   "kapittel": 457
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-07",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
  "sum_kjent_kontraktsverdi_nok": 0,
  "antall_kunngjoringer": 0,
@@ -20,13 +20,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Nasjonal sikkerhetsmyndighet\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-07"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-07"
   }
  }
 }

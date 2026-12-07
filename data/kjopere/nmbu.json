@@ -8,7 +8,7 @@
   "kapittel": 260
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-07",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
  "sum_kjent_kontraktsverdi_nok": 284225682.0,
  "antall_kunngjoringer": 33,
@@ -4864,11 +4864,11 @@
    "navn": "BLM TRANSPORT AS",
    "type": "AS",
    "overordnet": null,
-   "stiftet": "1997-09-01",
-   "kommune": "MOSS",
-   "naering": "Engroshandel med drivstoff, brensel og beslektede produkter",
-   "konkurs": false,
-   "under_avvikling": false,
+   "stiftet": null,
+   "kommune": null,
+   "naering": null,
+   "konkurs": null,
+   "under_avvikling": null,
    "kilde": "brreg"
   },
   "983498922": {
@@ -5053,13 +5053,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Norges miljø- og biovitenskapelige universitet\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101 | buyer-name ~ (\"NMBU\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-07"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-07"
   }
  }
 }

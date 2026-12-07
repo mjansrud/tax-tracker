@@ -196,7 +196,7 @@
     "url": "https://ted.europa.eu/en/notice/247803-2025/pdf"
    }
   ],
-  "sist_innhentet": "2026-12-01",
+  "sist_innhentet": "2026-12-07",
   "bevilgninger": [
    {
     "aar": 2026,
@@ -907,31 +907,31 @@
    "tittel": "TED 76191-2025: Framework agreement for consultancy and engineering design services for the Joint Project Arna-Stanghelle.",
    "url": "https://ted.europa.eu/en/notice/76191-2025/pdf",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "ted-716025-2025": {
    "tittel": "TED 716025-2025: Barracks for the joint project Arna - Stanghelle",
    "url": "https://ted.europa.eu/en/notice/716025-2025/pdf",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "ted-176327-2026": {
    "tittel": "TED 176327-2026: Framework agreement for consultancy and engineering design services for the Joint Project Arna - Stanghelle - second notice.",
    "url": "https://ted.europa.eu/en/notice/176327-2026/pdf",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "ted-sok": {
    "tittel": "TED søk: FT ~ (\"Stanghelle\") AND buyer-country IN (NOR) AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101 | FT ~ (\"Arna-Stanghelle\") AND buyer-country IN (NOR) AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "inns13-2026": {
    "tittel": "Innst. 13 S (2025–2026), forslag til vedtak: kap. 1320 post 32 Fellesprosjektet Vossebanen/E16 Arna–Stanghelle",

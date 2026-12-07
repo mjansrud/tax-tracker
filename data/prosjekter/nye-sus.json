@@ -178,7 +178,7 @@
     "url": "https://ted.europa.eu/en/notice/126514-2025/pdf"
    }
   ],
-  "sist_innhentet": "2026-12-01"
+  "sist_innhentet": "2026-12-07"
  },
  "aktorer": {
   "983974678": {
@@ -199,19 +199,19 @@
    "tittel": "TED søk: buyer-name ~ (\"Helse Stavanger\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101 | buyer-name ~ (\"Sykehusbygg\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "ted-406421-2025": {
    "tittel": "TED 406421-2025: New Stavanger University Hospital - IO-9854 Fully automatic PCR, Quick test, bacteriology.",
    "url": "https://ted.europa.eu/en/notice/406421-2025/pdf",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "hv-sak-120-2023": {
    "tittel": "Helse Vest RHF styresak (06.12.2023): Orientering om status for lånesøknad til investeringsprosjekt i Helse Stavanger og Helse Bergen",

@@ -8,10 +8,10 @@
   "fylkesnummer": "3400"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-07",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 7180211134.0,
- "antall_kunngjoringer": 24,
+ "sum_kjent_kontraktsverdi_nok": 7460211134.0,
+ "antall_kunngjoringer": 25,
  "leverandorer": [
   {
    "orgnr": "971654007",
@@ -24,7 +24,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.4582
+   "andel_av_sum_alene": 0.44
   },
   {
    "orgnr": "976948394",
@@ -37,7 +37,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.3553
+   "andel_av_sum_alene": 0.3412
   },
   {
    "orgnr": "970904735",
@@ -50,7 +50,20 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.089
+   "andel_av_sum_alene": 0.0855
+  },
+  {
+   "orgnr": "976098412",
+   "navn": "BMO ENTREPRENØR AS",
+   "land": "NOR",
+   "sum_alene_nok": 280000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0396
   },
   {
    "orgnr": "907904735",
@@ -62,7 +75,7 @@
    "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
-   "andel_av_sum_alene": 0.0252
+   "andel_av_sum_alene": 0.0242
   },
   {
    "orgnr": "976239997",
@@ -75,7 +88,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0177
+   "andel_av_sum_alene": 0.017
   },
   {
    "orgnr": "981420896",
@@ -88,7 +101,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0133
+   "andel_av_sum_alene": 0.0127
   },
   {
    "orgnr": "913536770",
@@ -101,7 +114,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0131
+   "andel_av_sum_alene": 0.0126
   },
   {
    "orgnr": "911866773",
@@ -114,7 +127,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0113
+   "andel_av_sum_alene": 0.0108
   },
   {
    "orgnr": "991124810",
@@ -127,7 +140,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0111
+   "andel_av_sum_alene": 0.0106
   },
   {
    "orgnr": "925880140",
@@ -140,7 +153,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0024
+   "andel_av_sum_alene": 0.0023
   },
   {
    "orgnr": "970228934",
@@ -153,7 +166,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "SA",
-   "andel_av_sum_alene": 0.0009
+   "andel_av_sum_alene": 0.0008
   },
   {
    "orgnr": "947054600",
@@ -166,7 +179,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0009
+   "andel_av_sum_alene": 0.0008
   },
   {
    "orgnr": "996306623",
@@ -648,13 +661,26 @@
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "842787-2026",
+   "navn": "Framework agreement Bruvedlikehold 2027-2028",
+   "dato": "2026-12-02",
+   "leverandor": "976098412",
+   "belop_nok": 280000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "open",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "3 av 19 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.158,
+   "tekst": "3 av 20 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.15,
    "kilder": [
     "ted-sok"
    ],
@@ -663,7 +689,7 @@
   },
   {
    "type": "konsentrasjon",
-   "tekst": "CONNECT BUS NORGE AS har 46% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "tekst": "CONNECT BUS NORGE AS har 44% av kontraktsverdien som ikke er delt mellom flere leverandører.",
    "kilder": [
     "ted-sok"
    ],
@@ -891,6 +917,17 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "976098412": {
+   "navn": "BMO ENTREPRENØR AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1996-02-05",
+   "kommune": "KONGSBERG",
+   "naering": "Bygging av broer og tunneler",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -898,13 +935,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Innlandet fylkeskommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-07"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-07"
   }
  }
 }

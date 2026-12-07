@@ -8,10 +8,10 @@
   "fylkesnummer": "1100"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-07",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 6902898612.0,
- "antall_kunngjoringer": 96,
+ "sum_kjent_kontraktsverdi_nok": 6905854307.0,
+ "antall_kunngjoringer": 97,
  "leverandorer": [
   {
    "orgnr": "990749655",
@@ -3266,6 +3266,97 @@
    "antall_kontrakter": 1,
    "antall_delte": 1,
    "sum_delt_nok": 250000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "834327082",
+   "navn": "INSIDER FACILITY SOLUTIONS AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 2955695.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "984684037",
+   "navn": "TOMA FACILITY NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 2955695.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "916712731",
+   "navn": "R & E RENHOLD AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 2955695.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "914791723",
+   "navn": "ISS FACILITY SERVICES AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 2955695.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "985727503",
+   "navn": "EFFEKTIVT RENHOLD AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 2955695.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "911463830",
+   "navn": "ABILITY FM AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 2955695.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "917719993",
+   "navn": "4SERVICE EIR RENHOLD AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 2955695.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -8688,13 +8779,104 @@
    "antall_tilbud": 8,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "841760-2026",
+   "navn": "Cleaning services for Haugesund specialist dental clinic, Haugesund- Kopervik and Åkrehamn dental clinic.",
+   "dato": "2026-05-04",
+   "leverandor": "834327082",
+   "belop_nok": null,
+   "delt_verdi_nok": 2955695.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 1,
+   "antall_tilbud": 7,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "841760-2026",
+   "navn": "Cleaning services for Haugesund specialist dental clinic, Haugesund- Kopervik and Åkrehamn dental clinic.",
+   "dato": "2026-05-04",
+   "leverandor": "984684037",
+   "belop_nok": null,
+   "delt_verdi_nok": 2955695.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 1,
+   "antall_tilbud": 7,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "841760-2026",
+   "navn": "Cleaning services for Haugesund specialist dental clinic, Haugesund- Kopervik and Åkrehamn dental clinic.",
+   "dato": "2026-05-04",
+   "leverandor": "916712731",
+   "belop_nok": null,
+   "delt_verdi_nok": 2955695.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 1,
+   "antall_tilbud": 7,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "841760-2026",
+   "navn": "Cleaning services for Haugesund specialist dental clinic, Haugesund- Kopervik and Åkrehamn dental clinic.",
+   "dato": "2026-05-04",
+   "leverandor": "914791723",
+   "belop_nok": null,
+   "delt_verdi_nok": 2955695.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 1,
+   "antall_tilbud": 7,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "841760-2026",
+   "navn": "Cleaning services for Haugesund specialist dental clinic, Haugesund- Kopervik and Åkrehamn dental clinic.",
+   "dato": "2026-05-04",
+   "leverandor": "985727503",
+   "belop_nok": null,
+   "delt_verdi_nok": 2955695.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 1,
+   "antall_tilbud": 7,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "841760-2026",
+   "navn": "Cleaning services for Haugesund specialist dental clinic, Haugesund- Kopervik and Åkrehamn dental clinic.",
+   "dato": "2026-05-04",
+   "leverandor": "911463830",
+   "belop_nok": null,
+   "delt_verdi_nok": 2955695.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 1,
+   "antall_tilbud": 7,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "841760-2026",
+   "navn": "Cleaning services for Haugesund specialist dental clinic, Haugesund- Kopervik and Åkrehamn dental clinic.",
+   "dato": "2026-05-04",
+   "leverandor": "917719993",
+   "belop_nok": null,
+   "delt_verdi_nok": 2955695.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 1,
+   "antall_tilbud": 7,
+   "prosedyre": "open",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "39 av 407 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.096,
+   "tekst": "39 av 414 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.094,
    "kilder": [
     "ted-sok"
    ],
@@ -11417,6 +11599,83 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "834327082": {
+   "navn": "INSIDER FACILITY SOLUTIONS AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1983-11-01",
+   "kommune": "BÆRUM",
+   "naering": "Rengjøring av bygninger",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "984684037": {
+   "navn": "TOMA FACILITY NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": null,
+   "naering": null,
+   "konkurs": null,
+   "under_avvikling": null,
+   "kilde": "brreg"
+  },
+  "916712731": {
+   "navn": "R & E RENHOLD AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2016-01-28",
+   "kommune": "HAUGESUND",
+   "naering": "Rengjøring av bygninger",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "914791723": {
+   "navn": "ISS FACILITY SERVICES AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1952-10-09",
+   "kommune": "OSLO",
+   "naering": "Rengjøring av bygninger",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "985727503": {
+   "navn": "EFFEKTIVT RENHOLD AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2003-05-09",
+   "kommune": "SAUDA",
+   "naering": "Rengjøring av bygninger",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "911463830": {
+   "navn": "ABILITY FM AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1976-09-01",
+   "kommune": "BERGEN",
+   "naering": "Rengjøring av bygninger",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "917719993": {
+   "navn": "4SERVICE EIR RENHOLD AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2016-06-24",
+   "kommune": "OSLO",
+   "naering": "Rengjøring av bygninger",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -11424,13 +11683,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Rogaland fylkeskommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-07"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-07"
   }
  }
 }

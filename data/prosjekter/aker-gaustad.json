@@ -219,7 +219,7 @@
    "991324968"
   ],
   "kunngjoringer_uten_detaljer": [],
-  "sist_innhentet": "2026-12-01"
+  "sist_innhentet": "2026-12-07"
  },
  "aktorer": {
   "993467049": {
@@ -794,7 +794,7 @@
    "tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "ted-435464-2024": {
    "tittel": "TED 435464-2024: 74842 OUS HF Aker hospital trolley washing decontaminator the emergency clinic sterile central.",
@@ -806,49 +806,49 @@
    "tittel": "TED 283874-2024: Contract 6501 Fabric and waste suction - New Aker",
    "url": "https://ted.europa.eu/en/notice/283874-2024/pdf",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "ted-138155-2026": {
    "tittel": "TED 138155-2026: Contract 2410 Casting, Masonry and Core Drilling - New Aker",
    "url": "https://ted.europa.eu/en/notice/138155-2026/pdf",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "ted-170849-2026": {
    "tittel": "TED 170849-2026: Contract 3301 Fire Extinguishing - New Aker",
    "url": "https://ted.europa.eu/en/notice/170849-2026/pdf",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "ted-221988-2026": {
    "tittel": "TED 221988-2026: Contract 2414 Locks and fittings - New Aker",
    "url": "https://ted.europa.eu/en/notice/221988-2026/pdf",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "ted-226582-2026": {
    "tittel": "TED 226582-2026: Contract 6301 Plumbing Post - New Aker",
    "url": "https://ted.europa.eu/en/notice/226582-2026/pdf",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "ted-438772-2026": {
    "tittel": "TED 438772-2026: Contract 2421 Joinery work 1 - New Aker",
    "url": "https://ted.europa.eu/en/notice/438772-2026/pdf",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "ted-701899-2026": {
    "tittel": "TED 701899-2026: Contract 2461 Painting work 1 - New Aker",
    "url": "https://ted.europa.eu/en/notice/701899-2026/pdf",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "ted-sok": {
    "tittel": "TED søk: buyer-name ~ (\"Oslo universitetssykehus\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101 | buyer-name ~ (\"Sykehusbygg\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   }
  }
 }

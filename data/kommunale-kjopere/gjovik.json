@@ -8,10 +8,10 @@
   "kommunenummer": "3407"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-07",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 1581805656.0,
- "antall_kunngjoringer": 23,
+ "sum_kjent_kontraktsverdi_nok": 1616921916.0,
+ "antall_kunngjoringer": 24,
  "leverandorer": [
   {
    "orgnr": "927384302",
@@ -620,6 +620,32 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "925994685",
+   "navn": "GJERDALEN ENTREPRENØR AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 35116260.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "979632290",
+   "navn": "RØR TEKNIKK 13 Bjørn Ødegård",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 35116260.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "ENK",
    "andel_av_sum_alene": 0.0
   }
  ],
@@ -1286,13 +1312,39 @@
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "846611-2026",
+   "navn": "BA-26-022-GK E3 Land pipeline",
+   "dato": "2026-12-03",
+   "leverandor": "925994685",
+   "belop_nok": null,
+   "delt_verdi_nok": 35116260.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 1,
+   "antall_tilbud": 10,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "846611-2026",
+   "navn": "BA-26-022-GK E3 Land pipeline",
+   "dato": "2026-12-03",
+   "leverandor": "979632290",
+   "belop_nok": null,
+   "delt_verdi_nok": 35116260.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 1,
+   "antall_tilbud": 10,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "9 av 51 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.176,
+   "tekst": "9 av 53 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.17,
    "kilder": [
     "ted-sok"
    ],
@@ -1804,6 +1856,28 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "925994685": {
+   "navn": "GJERDALEN ENTREPRENØR AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2020-10-22",
+   "kommune": "LILLEHAMMER",
+   "naering": "Grunnarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "979632290": {
+   "navn": "RØR TEKNIKK 13 Bjørn Ødegård",
+   "type": "ENK",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": "ØYER",
+   "naering": "Bearbeiding av metaller",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -1811,13 +1885,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Gjøvik kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-07"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-07"
   }
  }
 }

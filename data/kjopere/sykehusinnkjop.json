@@ -9,10 +9,10 @@
   "merknad": "Felles innkjøp for de regionale helseforetakene"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-07",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 14006417527.0,
- "antall_kunngjoringer": 444,
+ "sum_kjent_kontraktsverdi_nok": 14014417527.0,
+ "antall_kunngjoringer": 445,
  "leverandorer": [
   {
    "orgnr": "932310449",
@@ -25,7 +25,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 1,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.118
+   "andel_av_sum_alene": 0.1178
   },
   {
    "orgnr": "992037601",
@@ -38,7 +38,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.058
+   "andel_av_sum_alene": 0.0579
   },
   {
    "orgnr": "987852208",
@@ -51,7 +51,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0542
+   "andel_av_sum_alene": 0.0541
   },
   {
    "orgnr": "926293621",
@@ -77,7 +77,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0453
+   "andel_av_sum_alene": 0.0452
   },
   {
    "orgnr": "915213952",
@@ -103,7 +103,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0353
+   "andel_av_sum_alene": 0.0352
   },
   {
    "orgnr": null,
@@ -180,7 +180,7 @@
    "ett_tilbud": 3,
    "uten_konkurranse": 1,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0228
+   "andel_av_sum_alene": 0.0227
   },
   {
    "orgnr": "988156027",
@@ -245,7 +245,7 @@
    "ett_tilbud": 2,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0139
+   "andel_av_sum_alene": 0.0138
   },
   {
    "orgnr": null,
@@ -309,7 +309,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 1,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0095
+   "andel_av_sum_alene": 0.0094
   },
   {
    "orgnr": null,
@@ -334,7 +334,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0091
+   "andel_av_sum_alene": 0.009
   },
   {
    "orgnr": null,
@@ -397,7 +397,7 @@
    "sum_delt_nok": 0,
    "ett_tilbud": 1,
    "uten_konkurranse": 1,
-   "andel_av_sum_alene": 0.0068
+   "andel_av_sum_alene": 0.0067
   },
   {
    "orgnr": "955671678",
@@ -449,7 +449,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0062
+   "andel_av_sum_alene": 0.0061
   },
   {
    "orgnr": "951838756",
@@ -513,7 +513,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "NUF",
-   "andel_av_sum_alene": 0.0053
+   "andel_av_sum_alene": 0.0052
   },
   {
    "orgnr": "977296919",
@@ -1130,7 +1130,7 @@
    "sum_delt_nok": 0,
    "ett_tilbud": 1,
    "uten_konkurranse": 1,
-   "andel_av_sum_alene": 0.0017
+   "andel_av_sum_alene": 0.0016
   },
   {
    "orgnr": null,
@@ -1186,6 +1186,19 @@
   {
    "orgnr": "994311344",
    "navn": "RENT RENHOLDSTJENESTER AS",
+   "land": "NOR",
+   "sum_alene_nok": 8000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0014
+  },
+  {
+   "orgnr": "992917180",
+   "navn": "AVC AS",
    "land": "NOR",
    "sum_alene_nok": 8000000.0,
    "antall_kontrakter": 1,
@@ -22245,13 +22258,26 @@
    "antall_tilbud": 5,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "842926-2026",
+   "navn": "Contract award - Equipment for picture management system operations - AIO and St.Olav.",
+   "dato": "2026-09-17",
+   "leverandor": "992917180",
+   "belop_nok": 8000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "comp-dial",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "239 av 1035 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.231,
+   "tekst": "240 av 1036 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.232,
    "kilder": [
     "ted-sok"
    ],
@@ -26800,6 +26826,17 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "992917180": {
+   "navn": "AVC AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2008-05-12",
+   "kommune": "OSLO",
+   "naering": "Detaljhandel med informasjons- og kommunikasjonsteknologiutstyr",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -26807,13 +26844,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Sykehusinnkjøp\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-07"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-07"
   }
  }
 }

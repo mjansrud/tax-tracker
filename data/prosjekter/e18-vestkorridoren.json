@@ -79,7 +79,7 @@
    "kilde": "brreg"
   },
   "kunngjoringer_uten_detaljer": [],
-  "sist_innhentet": "2026-12-01"
+  "sist_innhentet": "2026-12-07"
  },
  "aktorer": {
   "971032081": {
@@ -100,19 +100,19 @@
    "tittel": "TED søk: FT ~ (\"E18 Vestkorridoren\") AND buyer-country IN (NOR) AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101 | FT ~ (\"Ramstadsletta\") AND buyer-country IN (NOR) AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "ted-304361-2024": {
    "tittel": "TED 304361-2024: E18 Vestkorridoren - E105 Gjønnes tunnel",
    "url": "https://ted.europa.eu/en/notice/304361-2024/pdf",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "innst-393s-2020": {
    "tittel": "Innst. 393 S (2019–2020) om utbygging og finansiering av E18 Lysaker–Ramstadsletta (Prop. 38 S)",

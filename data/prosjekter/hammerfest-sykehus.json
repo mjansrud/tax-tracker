@@ -32,7 +32,7 @@
   ],
   "status_innhenting": "sluttrapport lagt inn; kontrakter gikk via Sykehusbygg og er ikke funnet i TED under prosjektnavnet",
   "kunngjoringer_uten_detaljer": [],
-  "sist_innhentet": "2026-12-01",
+  "sist_innhentet": "2026-12-07",
   "byggherre": {
    "orgnr": "983974880",
    "kilde": "brreg"
@@ -61,13 +61,13 @@
    "tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "ted-sok": {
    "tittel": "TED søk: FT ~ (\"Finnmarkssykehuset\") AND buyer-country IN (NOR) AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101 | buyer-name ~ (\"Sykehusbygg\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "hf-sluttrapport-2025": {
    "tittel": "Finnmarkssykehuset HF styresak 75/25: Sluttrapport – Hammerfest sykehus 2020–2025 (15.09.2025)",

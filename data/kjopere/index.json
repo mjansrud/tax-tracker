@@ -1,5 +1,5 @@
 {
- "generert": "2026-12-02",
+ "generert": "2026-12-07",
  "merknad": "Tildelt kontraktsverdi fra TED, ikke utbetalinger.",
  "kjopere": [
   {
@@ -78,7 +78,7 @@
     "lav_konkurranse",
     "direkte_anskaffelse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "statens-vegvesen.json"
   },
   {
@@ -104,7 +104,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "statens-vegvesen-ferjer.json"
   },
   {
@@ -184,7 +184,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "nye-veier.json"
   },
   {
@@ -265,7 +265,7 @@
     "direkte_anskaffelse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "bane-nor.json"
   },
   {
@@ -344,7 +344,7 @@
     "lav_konkurranse",
     "direkte_anskaffelse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "statsbygg.json"
   },
   {
@@ -423,7 +423,7 @@
     "lav_konkurranse",
     "direkte_anskaffelse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "forsvarsmateriell.json"
   },
   {
@@ -502,7 +502,7 @@
     "lav_konkurranse",
     "direkte_anskaffelse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "forsvarsbygg.json"
   },
   {
@@ -581,7 +581,7 @@
     "lav_konkurranse",
     "direkte_anskaffelse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "forsvaret.json"
   },
   {
@@ -630,7 +630,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "nav.json"
   },
   {
@@ -709,7 +709,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "nav-ortopedi.json"
   },
   {
@@ -776,7 +776,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "nav-horsel.json"
   },
   {
@@ -856,7 +856,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "nav-hjelpemidler.json"
   },
   {
@@ -935,7 +935,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "nav-tiltak.json"
   },
   {
@@ -1014,7 +1014,7 @@
     "lav_konkurranse",
     "direkte_anskaffelse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "politiet.json"
   },
   {
@@ -1094,7 +1094,7 @@
     "direkte_anskaffelse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "skatteetaten.json"
   },
   {
@@ -1173,7 +1173,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "dfo.json"
   },
   {
@@ -1184,9 +1184,9 @@
     "kapittel": 732,
     "merknad": "Felles innkjøp for de regionale helseforetakene"
    },
-   "sum_kjent_kontraktsverdi_nok": 14006417527.0,
-   "antall_kunngjoringer": 444,
-   "antall_leverandorer": 577,
+   "sum_kjent_kontraktsverdi_nok": 14014417527.0,
+   "antall_kunngjoringer": 445,
+   "antall_leverandorer": 578,
    "storste_leverandorer": [
     {
      "orgnr": "932310449",
@@ -1253,7 +1253,7 @@
     "lav_konkurranse",
     "direkte_anskaffelse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "sykehusinnkjop.json"
   },
   {
@@ -1332,7 +1332,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "sykehusbygg.json"
   },
   {
@@ -1411,7 +1411,7 @@
     "lav_konkurranse",
     "direkte_anskaffelse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "oslo-universitetssykehus.json"
   },
   {
@@ -1442,7 +1442,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "st-olavs.json"
   },
   {
@@ -1520,7 +1520,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "uio.json"
   },
   {
@@ -1599,7 +1599,7 @@
     "lav_konkurranse",
     "direkte_anskaffelse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "ntnu.json"
   },
   {
@@ -1678,7 +1678,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "uib.json"
   },
   {
@@ -1757,7 +1757,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "uit.json"
   },
   {
@@ -1836,7 +1836,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "kriminalomsorgen.json"
   },
   {
@@ -1915,7 +1915,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "udi.json"
   },
   {
@@ -1994,7 +1994,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "domstolene.json"
   },
   {
@@ -2028,7 +2028,7 @@
     },
     {
      "orgnr": "931987291",
-     "navn": "SQUIRREL AS",
+     "navn": "FIKRA AS",
      "sum_alene_nok": 14500000.0,
      "antall_kontrakter": 1
     },
@@ -2073,7 +2073,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "helsedirektoratet.json"
   },
   {
@@ -2152,7 +2152,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "kystverket.json"
   },
   {
@@ -2219,7 +2219,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "lanekassen.json"
   },
   {
@@ -2298,7 +2298,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "digdir.json"
   },
   {
@@ -2377,7 +2377,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "jernbanedirektoratet.json"
   },
   {
@@ -2456,7 +2456,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "miljodirektoratet.json"
   },
   {
@@ -2523,7 +2523,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "mattilsynet.json"
   },
   {
@@ -2602,7 +2602,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "tolletaten.json"
   },
   {
@@ -2639,7 +2639,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "ssb.json"
   },
   {
@@ -2649,9 +2649,9 @@
     "departement": "Kommunal- og distriktsdepartementet",
     "kapittel": 595
    },
-   "sum_kjent_kontraktsverdi_nok": 419289674.0,
-   "antall_kunngjoringer": 17,
-   "antall_leverandorer": 14,
+   "sum_kjent_kontraktsverdi_nok": 421289674.0,
+   "antall_kunngjoringer": 18,
+   "antall_leverandorer": 15,
    "storste_leverandorer": [
     {
      "orgnr": "989958135",
@@ -2708,9 +2708,9 @@
      "antall_kontrakter": 1
     },
     {
-     "orgnr": null,
-     "navn": "Field Geospatial AS",
-     "sum_alene_nok": 0,
+     "orgnr": "920144950",
+     "navn": "SECURITAS AS",
+     "sum_alene_nok": 2000000.0,
      "antall_kontrakter": 1
     }
    ],
@@ -2718,7 +2718,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "kartverket.json"
   },
   {
@@ -2797,7 +2797,7 @@
     "lav_konkurranse",
     "direkte_anskaffelse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "havforskningsinstituttet.json"
   },
   {
@@ -2807,9 +2807,9 @@
     "departement": "Nærings- og fiskeridepartementet",
     "kapittel": 917
    },
-   "sum_kjent_kontraktsverdi_nok": 160494015.0,
-   "antall_kunngjoringer": 23,
-   "antall_leverandorer": 25,
+   "sum_kjent_kontraktsverdi_nok": 174494015.0,
+   "antall_kunngjoringer": 24,
+   "antall_leverandorer": 26,
    "storste_leverandorer": [
     {
      "orgnr": "923884661",
@@ -2826,6 +2826,12 @@
     {
      "orgnr": "985702071",
      "navn": "MIKSMASTER AS",
+     "sum_alene_nok": 14000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "914791723",
+     "navn": "ISS FACILITY SERVICES AS",
      "sum_alene_nok": 14000000.0,
      "antall_kontrakter": 1
     },
@@ -2864,19 +2870,13 @@
      "navn": "TERNHOLM AS",
      "sum_alene_nok": 2700000.0,
      "antall_kontrakter": 3
-    },
-    {
-     "orgnr": null,
-     "navn": "Innovative Auctions GmbH",
-     "sum_alene_nok": 2500000.0,
-     "antall_kontrakter": 1
     }
    ],
    "signaler": [
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "fiskeridirektoratet.json"
   },
   {
@@ -2919,7 +2919,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "arbeidstilsynet.json"
   },
   {
@@ -2998,7 +2998,7 @@
     "lav_konkurranse",
     "direkte_anskaffelse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "utenriksdepartementet.json"
   },
   {
@@ -3041,7 +3041,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "spk.json"
   },
   {
@@ -3051,9 +3051,9 @@
     "departement": "Helse- og omsorgsdepartementet",
     "kapittel": 732
    },
-   "sum_kjent_kontraktsverdi_nok": 12981183394.35,
-   "antall_kunngjoringer": 82,
-   "antall_leverandorer": 70,
+   "sum_kjent_kontraktsverdi_nok": 30581183394.35,
+   "antall_kunngjoringer": 83,
+   "antall_leverandorer": 87,
    "storste_leverandorer": [
     {
      "orgnr": "938333572",
@@ -3120,7 +3120,7 @@
     "lav_konkurranse",
     "direkte_anskaffelse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "helse-sor-ost.json"
   },
   {
@@ -3145,7 +3145,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "helse-vest.json"
   },
   {
@@ -3170,7 +3170,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "helse-nord.json"
   },
   {
@@ -3249,7 +3249,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "helse-midt-norge.json"
   },
   {
@@ -3328,7 +3328,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "oslomet.json"
   },
   {
@@ -3407,7 +3407,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "nmbu.json"
   },
   {
@@ -3485,7 +3485,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "nhh.json"
   },
   {
@@ -3564,7 +3564,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "uis.json"
   },
   {
@@ -3574,9 +3574,9 @@
     "departement": "Kunnskapsdepartementet",
     "kapittel": 260
    },
-   "sum_kjent_kontraktsverdi_nok": 42050150.0,
-   "antall_kunngjoringer": 8,
-   "antall_leverandorer": 27,
+   "sum_kjent_kontraktsverdi_nok": 49050150.0,
+   "antall_kunngjoringer": 9,
+   "antall_leverandorer": 29,
    "storste_leverandorer": [
     {
      "orgnr": "986251782",
@@ -3643,7 +3643,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "uia.json"
   },
   {
@@ -3721,7 +3721,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "usn.json"
   },
   {
@@ -3800,7 +3800,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "hvl.json"
   },
   {
@@ -3879,7 +3879,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "nord.json"
   },
   {
@@ -3957,7 +3957,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "inn.json"
   },
   {
@@ -4035,7 +4035,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "nve.json"
   },
   {
@@ -4044,9 +4044,9 @@
    "budsjett": {
     "kapittel": 858
    },
-   "sum_kjent_kontraktsverdi_nok": 926550000.0,
-   "antall_kunngjoringer": 19,
-   "antall_leverandorer": 31,
+   "sum_kjent_kontraktsverdi_nok": 929550000.0,
+   "antall_kunngjoringer": 20,
+   "antall_leverandorer": 32,
    "storste_leverandorer": [
     {
      "orgnr": "945098775",
@@ -4111,9 +4111,10 @@
    ],
    "signaler": [
     "lav_konkurranse",
+    "direkte_anskaffelse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "bufdir.json"
   },
   {
@@ -4190,7 +4191,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "imdi.json"
   },
   {
@@ -4267,7 +4268,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "udir.json"
   },
   {
@@ -4345,7 +4346,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "dsb.json"
   },
   {
@@ -4423,7 +4424,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "fhi.json"
   },
   {
@@ -4437,7 +4438,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "riksantikvaren.json"
   },
   {
@@ -4515,7 +4516,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "sjofartsdirektoratet.json"
   },
   {
@@ -4529,7 +4530,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "luftfartstilsynet.json"
   },
   {
@@ -4607,7 +4608,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "norad.json"
   },
   {
@@ -4685,7 +4686,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "hkdir.json"
   },
   {
@@ -4733,7 +4734,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "statsforvalterne.json"
   },
   {
@@ -4781,7 +4782,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "kulturdirektoratet.json"
   },
   {
@@ -4860,7 +4861,7 @@
     "direkte_anskaffelse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "husbanken.json"
   },
   {
@@ -4938,7 +4939,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "landbruksdirektoratet.json"
   },
   {
@@ -4952,7 +4953,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "nsm.json"
   },
   {
@@ -4966,7 +4967,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "brreg.json"
   },
   {
@@ -5045,7 +5046,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "avinor.json"
   },
   {
@@ -5123,7 +5124,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "nrk.json"
   },
   {
@@ -5201,7 +5202,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "enova.json"
   },
   {
@@ -5281,7 +5282,7 @@
     "direkte_anskaffelse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-07",
    "fil": "vy.json"
   }
  ]

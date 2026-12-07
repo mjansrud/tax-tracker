@@ -51,7 +51,7 @@
    "kilde": "brreg"
   },
   "kunngjoringer_uten_detaljer": [],
-  "sist_innhentet": "2026-12-01"
+  "sist_innhentet": "2026-12-07"
  },
  "aktorer": {
   "821311632": {
@@ -185,13 +185,13 @@
    "tittel": "TED søk: buyer-name ~ (\"Bybanen\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101 | buyer-name ~ (\"Vestland fylkeskommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "ted-167865-2025": {
    "tittel": "TED 167865-2025: Intention to enter into a service concession for canteen Åsane sixth form college and arts centre with Spekter Pluss AS",

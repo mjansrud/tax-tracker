@@ -120,7 +120,7 @@
    "kilde": "brreg"
   },
   "kunngjoringer_uten_detaljer": [],
-  "sist_innhentet": "2026-12-01"
+  "sist_innhentet": "2026-12-07"
  },
  "aktorer": {
   "971278374": {
@@ -353,25 +353,25 @@
    "tittel": "TED 76228-2024: Project 1004910 The New Government Quarter - H176 ITB- and test responsible",
    "url": "https://ted.europa.eu/en/notice/76228-2024/pdf",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "ted-348802-2024": {
    "tittel": "TED 348802-2024: Project New Government Block - BUT category 4 - K853 - Procurement of signs and foliation for the new Government Quarter.",
    "url": "https://ted.europa.eu/en/notice/348802-2024/pdf",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "ted-sok": {
    "tittel": "TED søk: buyer-name ~ (\"Statsbygg\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "inns16-2026": {
    "tittel": "Innst. 16 S (2025–2026), vedtak VII: kostnadsrammer for igangsatte byggeprosjekter under kap. 2445 Statsbygg",

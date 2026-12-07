@@ -8,10 +8,10 @@
   "kommunenummer": "5001"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-07",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
  "sum_kjent_kontraktsverdi_nok": 15633283221.2,
- "antall_kunngjoringer": 64,
+ "antall_kunngjoringer": 65,
  "leverandorer": [
   {
    "orgnr": "921231849",
@@ -1231,6 +1231,19 @@
    "antall_kontrakter": 1,
    "antall_delte": 1,
    "sum_delt_nok": 30000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "927901048",
+   "navn": "KREDINOR AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -2654,13 +2667,26 @@
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "840219-2026",
+   "navn": "Framework agreement for receivable services for Trondheim municipality",
+   "dato": "2026-11-19",
+   "leverandor": "927901048",
+   "belop_nok": null,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 24,
+   "antall_tilbud": 7,
+   "prosedyre": "open",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "21 av 94 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.223,
+   "tekst": "21 av 95 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.221,
    "kilder": [
     "ted-sok"
    ],
@@ -3590,6 +3616,17 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "927901048": {
+   "navn": "KREDINOR AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2021-09-22",
+   "kommune": "OSLO",
+   "naering": "Inkasso- og kredittopplysningsvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -3597,13 +3634,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Trondheim kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-07"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-07"
   }
  }
 }

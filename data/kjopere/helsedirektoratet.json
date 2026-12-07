@@ -8,7 +8,7 @@
   "kapittel": 740
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-07",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
  "sum_kjent_kontraktsverdi_nok": 730853000.0,
  "antall_kunngjoringer": 12,
@@ -54,7 +54,7 @@
   },
   {
    "orgnr": "931987291",
-   "navn": "SQUIRREL AS",
+   "navn": "FIKRA AS",
    "land": "NOR",
    "sum_alene_nok": 14500000.0,
    "antall_kontrakter": 1,
@@ -498,12 +498,12 @@
    "kilde": "brreg"
   },
   "931987291": {
-   "navn": "SQUIRREL AS",
+   "navn": "FIKRA AS",
    "type": "AS",
    "overordnet": null,
    "stiftet": "2023-08-09",
    "kommune": "OSLO",
-   "naering": "Detaljhandel med innredningsartikler ikke nevnt annet sted",
+   "naering": "Dataprogrammeringstjenester",
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
@@ -514,13 +514,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Helsedirektoratet\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-07"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-07"
   }
  }
 }

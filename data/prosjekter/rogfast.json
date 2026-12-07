@@ -197,7 +197,7 @@
    "kilde": "brreg"
   },
   "kunngjoringer_uten_detaljer": [],
-  "sist_innhentet": "2026-12-01"
+  "sist_innhentet": "2026-12-07"
  },
  "aktorer": {
   "971032081": {
@@ -660,43 +660,43 @@
    "tittel": "TED 124240-2024: Climate and sustainability consultant - Project E39 Rogfast",
    "url": "https://ted.europa.eu/en/notice/124240-2024/pdf",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "ted-264084-2024": {
    "tittel": "TED 264084-2024: E39 Rogfast - Procurement of consultancy services electro and automation.",
    "url": "https://ted.europa.eu/en/notice/264084-2024/pdf",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "ted-354073-2024": {
    "tittel": "TED 354073-2024: E39 Rogfast. Contract E02. The middle part of the Boknafjord tunnel, completing the Kvitsøy tunnel.",
    "url": "https://ted.europa.eu/en/notice/354073-2024/pdf",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "ted-195005-2025": {
    "tittel": "TED 195005-2025: Procurement of control engineer electro automation for E39 Rogfast",
    "url": "https://ted.europa.eu/en/notice/195005-2025/pdf",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "ted-186267-2026": {
    "tittel": "TED 186267-2026: E39 Rogfast - clearing plastic 2026-2029",
    "url": "https://ted.europa.eu/en/notice/186267-2026/pdf",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "ted-sok": {
    "tittel": "TED søk: FT ~ (\"Rogfast\") AND buyer-country IN (NOR) AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   }
  }
 }

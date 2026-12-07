@@ -8,10 +8,10 @@
   "kommunenummer": "0301"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-07",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 73506663943.52,
- "antall_kunngjoringer": 384,
+ "sum_kjent_kontraktsverdi_nok": 74783711943.52,
+ "antall_kunngjoringer": 388,
  "leverandorer": [
   {
    "orgnr": "990749655",
@@ -24,7 +24,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1514
+   "andel_av_sum_alene": 0.1506
   },
   {
    "orgnr": "943049467",
@@ -37,7 +37,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1113
+   "andel_av_sum_alene": 0.1107
   },
   {
    "orgnr": "983830196",
@@ -50,7 +50,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0694
+   "andel_av_sum_alene": 0.069
   },
   {
    "orgnr": "971272643",
@@ -63,7 +63,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "STI",
-   "andel_av_sum_alene": 0.0543
+   "andel_av_sum_alene": 0.054
   },
   {
    "orgnr": "991124810",
@@ -76,7 +76,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0419
+   "andel_av_sum_alene": 0.0417
   },
   {
    "orgnr": "976967631",
@@ -89,7 +89,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0392
+   "andel_av_sum_alene": 0.039
   },
   {
    "orgnr": "989639722",
@@ -102,7 +102,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0294
+   "andel_av_sum_alene": 0.0293
   },
   {
    "orgnr": "993961809",
@@ -115,7 +115,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0294
+   "andel_av_sum_alene": 0.0293
   },
   {
    "orgnr": "970983295",
@@ -128,7 +128,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0278
+   "andel_av_sum_alene": 0.0277
   },
   {
    "orgnr": "983797652",
@@ -141,7 +141,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0262
+   "andel_av_sum_alene": 0.026
   },
   {
    "orgnr": "923301631",
@@ -154,7 +154,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0247
+   "andel_av_sum_alene": 0.0246
   },
   {
    "orgnr": "881886472",
@@ -167,7 +167,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0235
+   "andel_av_sum_alene": 0.0234
   },
   {
    "orgnr": "945757280",
@@ -180,7 +180,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0229
+   "andel_av_sum_alene": 0.0228
   },
   {
    "orgnr": "996605833",
@@ -193,7 +193,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0218
+   "andel_av_sum_alene": 0.0217
   },
   {
    "orgnr": "929292065",
@@ -206,7 +206,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0209
+   "andel_av_sum_alene": 0.0208
   },
   {
    "orgnr": "969030357",
@@ -232,7 +232,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0164
+   "andel_av_sum_alene": 0.0163
   },
   {
    "orgnr": "915372201",
@@ -245,7 +245,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0162
+   "andel_av_sum_alene": 0.0161
   },
   {
    "orgnr": "981291751",
@@ -258,7 +258,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0109
+   "andel_av_sum_alene": 0.0108
   },
   {
    "orgnr": null,
@@ -270,7 +270,7 @@
    "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
-   "andel_av_sum_alene": 0.0105
+   "andel_av_sum_alene": 0.0104
   },
   {
    "orgnr": "981425391",
@@ -283,7 +283,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0095
+   "andel_av_sum_alene": 0.0094
   },
   {
    "orgnr": "913186885",
@@ -373,7 +373,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0065
+   "andel_av_sum_alene": 0.0064
   },
   {
    "orgnr": "943184097",
@@ -466,6 +466,19 @@
    "andel_av_sum_alene": 0.0039
   },
   {
+   "orgnr": "992738022",
+   "navn": "ENVIROPROCESS NORWAY AS",
+   "land": "NOR",
+   "sum_alene_nok": 60000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0039
+  },
+  {
    "orgnr": null,
    "navn": "Øwre-Johnsen as",
    "land": "NOR",
@@ -475,7 +488,7 @@
    "sum_delt_nok": 0,
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
-   "andel_av_sum_alene": 0.0039
+   "andel_av_sum_alene": 0.0038
   },
   {
    "orgnr": "925589837",
@@ -492,7 +505,7 @@
   },
   {
    "orgnr": "993185949",
-   "navn": "TOMA SECURITY AS",
+   "navn": "ISS SECURITY AS",
    "land": "NOR",
    "sum_alene_nok": 52109461.0,
    "antall_kontrakter": 1,
@@ -527,7 +540,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0033
+   "andel_av_sum_alene": 0.0032
   },
   {
    "orgnr": "950990449",
@@ -567,6 +580,19 @@
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
    "andel_av_sum_alene": 0.0028
+  },
+  {
+   "orgnr": "911935589",
+   "navn": "VAKTMESTERKOMPANIET AS",
+   "land": "NOR",
+   "sum_alene_nok": 41848000.0,
+   "antall_kontrakter": 3,
+   "antall_delte": 1,
+   "sum_delt_nok": 3044475.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0027
   },
   {
    "orgnr": "940484871",
@@ -631,7 +657,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "FLI",
-   "andel_av_sum_alene": 0.0024
+   "andel_av_sum_alene": 0.0023
   },
   {
    "orgnr": "976098412",
@@ -656,19 +682,6 @@
    "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 1,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0023
-  },
-  {
-   "orgnr": "911935589",
-   "navn": "VAKTMESTERKOMPANIET AS",
-   "land": "NOR",
-   "sum_alene_nok": 34800000.0,
-   "antall_kontrakter": 2,
-   "antall_delte": 1,
-   "sum_delt_nok": 3044475.0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
    "organisasjonsform": "AS",
    "andel_av_sum_alene": 0.0023
   },
@@ -812,7 +825,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0017
+   "andel_av_sum_alene": 0.0016
   },
   {
    "orgnr": null,
@@ -1461,6 +1474,19 @@
   {
    "orgnr": "945098775",
    "navn": "AYVENS NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 10000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0007
+  },
+  {
+   "orgnr": "987348747",
+   "navn": "ENGELSVIKEN SLIPP AS",
    "land": "NOR",
    "sum_alene_nok": 10000000.0,
    "antall_kontrakter": 1,
@@ -3242,9 +3268,9 @@
    "navn": "AKSJESELSKAPET ELEKTRO GRUPPEN",
    "land": "NOR",
    "sum_alene_nok": 0,
-   "antall_kontrakter": 1,
-   "antall_delte": 1,
-   "sum_delt_nok": 80000000.0,
+   "antall_kontrakter": 2,
+   "antall_delte": 2,
+   "sum_delt_nok": 1280000000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -3268,9 +3294,9 @@
    "navn": "CABESA ELEKTRO AS",
    "land": "NOR",
    "sum_alene_nok": 0,
-   "antall_kontrakter": 1,
-   "antall_delte": 1,
-   "sum_delt_nok": 80000000.0,
+   "antall_kontrakter": 2,
+   "antall_delte": 2,
+   "sum_delt_nok": 1280000000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -3513,9 +3539,9 @@
    "navn": "DATEK INSTALLASJON AS",
    "land": "NOR",
    "sum_alene_nok": 0,
-   "antall_kontrakter": 1,
-   "antall_delte": 1,
-   "sum_delt_nok": 150000000.0,
+   "antall_kontrakter": 2,
+   "antall_delte": 2,
+   "sum_delt_nok": 1350000000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -3539,9 +3565,9 @@
    "navn": "DATELCO AS",
    "land": "NOR",
    "sum_alene_nok": 0,
-   "antall_kontrakter": 1,
-   "antall_delte": 1,
-   "sum_delt_nok": 150000000.0,
+   "antall_kontrakter": 2,
+   "antall_delte": 2,
+   "sum_delt_nok": 1350000000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -6928,6 +6954,45 @@
    "antall_kontrakter": 1,
    "antall_delte": 1,
    "sum_delt_nok": 500000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "913278305",
+   "navn": "ELEKTRO FIBER AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 1200000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "897688182",
+   "navn": "GRANITOR ELECTRO AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 1200000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "898320812",
+   "navn": "TORSHOV ELEKTRO AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 1200000000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -16456,13 +16521,143 @@
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "839429-2026",
+   "navn": "Framework agreement - drop services and maintenance of boats.",
+   "dato": "2026-11-15",
+   "leverandor": "987348747",
+   "belop_nok": 10000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "841294-2026",
+   "navn": "Framework agreement for the purchase of chemicals, as well as service, maintenance and advice for swimming facilities.",
+   "dato": "2026-11-19",
+   "leverandor": "992738022",
+   "belop_nok": 60000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "842904-2026",
+   "navn": "Winter operational services - Snow clearing and gritting",
+   "dato": "2026-10-28",
+   "leverandor": "911935589",
+   "belop_nok": 7048000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 8,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "845686-2026",
+   "navn": "Electrician services",
+   "dato": "2026-12-02",
+   "leverandor": "968366076",
+   "belop_nok": null,
+   "delt_verdi_nok": 1200000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 1,
+   "antall_tilbud": 25,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "845686-2026",
+   "navn": "Electrician services",
+   "dato": "2026-12-02",
+   "leverandor": "989373560",
+   "belop_nok": null,
+   "delt_verdi_nok": 1200000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 1,
+   "antall_tilbud": 25,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "845686-2026",
+   "navn": "Electrician services",
+   "dato": "2026-12-02",
+   "leverandor": "913278305",
+   "belop_nok": null,
+   "delt_verdi_nok": 1200000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 1,
+   "antall_tilbud": 25,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "845686-2026",
+   "navn": "Electrician services",
+   "dato": "2026-12-02",
+   "leverandor": "897688182",
+   "belop_nok": null,
+   "delt_verdi_nok": 1200000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 1,
+   "antall_tilbud": 25,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "845686-2026",
+   "navn": "Electrician services",
+   "dato": "2026-12-02",
+   "leverandor": "920208347",
+   "belop_nok": null,
+   "delt_verdi_nok": 1200000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 1,
+   "antall_tilbud": 25,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "845686-2026",
+   "navn": "Electrician services",
+   "dato": "2026-12-02",
+   "leverandor": "898320812",
+   "belop_nok": null,
+   "delt_verdi_nok": 1200000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 1,
+   "antall_tilbud": 25,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "845686-2026",
+   "navn": "Electrician services",
+   "dato": "2026-12-02",
+   "leverandor": "916110529",
+   "belop_nok": null,
+   "delt_verdi_nok": 1200000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 1,
+   "antall_tilbud": 25,
+   "prosedyre": "open",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "75 av 690 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.109,
+   "tekst": "77 av 700 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.11,
    "kilder": [
     "ted-sok"
    ],
@@ -18351,7 +18546,7 @@
    "kilde": "brreg"
   },
   "993185949": {
-   "navn": "TOMA SECURITY AS",
+   "navn": "ISS SECURITY AS",
    "type": "AS",
    "overordnet": null,
    "stiftet": "2008-09-15",
@@ -19554,7 +19749,7 @@
    "type": "AS",
    "overordnet": null,
    "stiftet": "1985-11-12",
-   "kommune": "ULLENSAKER",
+   "kommune": "LILLESTRØM",
    "naering": "Engroshandel med maskiner og utstyr til jordbruk og skogbruk",
    "konkurs": false,
    "under_avvikling": false,
@@ -21583,6 +21778,61 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "987348747": {
+   "navn": "ENGELSVIKEN SLIPP AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2004-09-02",
+   "kommune": "FREDRIKSTAD",
+   "naering": "Reparasjon og vedlikehold av sivile skip og båter",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "992738022": {
+   "navn": "ENVIROPROCESS NORWAY AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2008-04-17",
+   "kommune": "ASKER",
+   "naering": "Engroshandel med jernvarer, rørleggerartikler og oppvarmingsutstyr",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "913278305": {
+   "navn": "ELEKTRO FIBER AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2014-02-17",
+   "kommune": "LØRENSKOG",
+   "naering": "Bygging av anlegg for elektrisitet og telekommunikasjon på land",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "897688182": {
+   "navn": "GRANITOR ELECTRO AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2011-11-18",
+   "kommune": "DRAMMEN",
+   "naering": "Elektrisk installasjonsarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "898320812": {
+   "navn": "TORSHOV ELEKTRO AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2012-04-17",
+   "kommune": "OSLO",
+   "naering": "Elektrisk installasjonsarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -21590,13 +21840,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Oslo kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-07"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-07"
   }
  }
 }

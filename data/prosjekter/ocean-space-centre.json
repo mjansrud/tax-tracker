@@ -69,7 +69,7 @@
    "kilde": "brreg"
   },
   "kunngjoringer_uten_detaljer": [],
-  "sist_innhentet": "2026-12-01"
+  "sist_innhentet": "2026-12-07"
  },
  "aktorer": {
   "971278374": {
@@ -173,19 +173,19 @@
    "tittel": "TED 48967-2024: Ocean Space Centre K663-01 Wave absorption system (OB)",
    "url": "https://ted.europa.eu/en/notice/48967-2024/pdf",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "ted-sok": {
    "tittel": "TED søk: buyer-name ~ (\"Statsbygg\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "nfd-osc-2022": {
    "tittel": "Brev fra næringsministeren til Stortinget 6. juni 2022: Ocean Space Centre – informasjon om nye kostnadsanslag (vedlegg til Innst. 450 S (2021–2022))",

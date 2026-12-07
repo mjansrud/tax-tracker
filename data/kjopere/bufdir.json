@@ -7,10 +7,10 @@
   "kapittel": 858
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-07",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 926550000.0,
- "antall_kunngjoringer": 19,
+ "sum_kjent_kontraktsverdi_nok": 929550000.0,
+ "antall_kunngjoringer": 20,
  "leverandorer": [
   {
    "orgnr": "945098775",
@@ -23,7 +23,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.6644
+   "andel_av_sum_alene": 0.66
   },
   {
    "orgnr": "922161003",
@@ -36,7 +36,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0957
+   "andel_av_sum_alene": 0.095
   },
   {
    "orgnr": null,
@@ -48,7 +48,7 @@
    "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
-   "andel_av_sum_alene": 0.0664
+   "andel_av_sum_alene": 0.066
   },
   {
    "orgnr": "977047838",
@@ -61,7 +61,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0399
+   "andel_av_sum_alene": 0.0396
   },
   {
    "orgnr": "913296117",
@@ -74,7 +74,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0354
+   "andel_av_sum_alene": 0.0352
   },
   {
    "orgnr": "915635520",
@@ -87,7 +87,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.026
+   "andel_av_sum_alene": 0.0258
   },
   {
    "orgnr": "933944522",
@@ -100,7 +100,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0177
+   "andel_av_sum_alene": 0.0176
   },
   {
    "orgnr": "987009713",
@@ -113,7 +113,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0155
+   "andel_av_sum_alene": 0.0154
   },
   {
    "orgnr": "928892166",
@@ -126,7 +126,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0133
+   "andel_av_sum_alene": 0.0132
   },
   {
    "orgnr": "920057659",
@@ -142,6 +142,19 @@
    "andel_av_sum_alene": 0.0066
   },
   {
+   "orgnr": "933908348",
+   "navn": "LINDBAK INTERIØR AS",
+   "land": "NOR",
+   "sum_alene_nok": 3000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 1,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0066
+  },
+  {
    "orgnr": "979956061",
    "navn": "SENTIO RESEARCH NORGE AS",
    "land": "NOR",
@@ -152,7 +165,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0058
+   "andel_av_sum_alene": 0.0057
   },
   {
    "orgnr": "997058925",
@@ -178,7 +191,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0049
+   "andel_av_sum_alene": 0.0048
   },
   {
    "orgnr": "930935611",
@@ -840,13 +853,35 @@
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "842080-2026",
+   "navn": "Framework agreement for flame retardant curtain textiles and curtain suspension",
+   "dato": "2026-12-01",
+   "leverandor": "933908348",
+   "belop_nok": 3000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "neg-wo-call",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "0 av 29 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "tekst": "0 av 30 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
    "andel": 0.0,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "direkte_anskaffelse",
+   "tekst": "1 tildelinger uten forutgående konkurranse, til sammen 3 mill. kr der verdien er oppgitt.",
    "kilder": [
     "ted-sok"
    ],
@@ -1149,6 +1184,17 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "933908348": {
+   "navn": "LINDBAK INTERIØR AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2024-07-10",
+   "kommune": "TRONDHEIM",
+   "naering": "Engroshandel med husholdnings-, kontor- og butikkmøbler, gulvtepper og belysningsutstyr",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -1156,13 +1202,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Barne-, ungdoms- og familiedirektoratet\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101 | buyer-name ~ (\"Barne-, ungdoms- og familieetaten\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-07"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-07"
   }
  }
 }

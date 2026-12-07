@@ -8,10 +8,10 @@
   "kapittel": 260
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-07",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 42050150.0,
- "antall_kunngjoringer": 8,
+ "sum_kjent_kontraktsverdi_nok": 49050150.0,
+ "antall_kunngjoringer": 9,
  "leverandorer": [
   {
    "orgnr": "986251782",
@@ -358,6 +358,32 @@
    "sum_delt_nok": 6700000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "919996013",
+   "navn": "AKSELL AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 7000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "987207523",
+   "navn": "KOPIANSTALTEN AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 7000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
    "andel_av_sum_alene": 0.0
   }
  ],
@@ -712,13 +738,39 @@
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "842166-2026",
+   "navn": "Printing services",
+   "dato": "2026-11-26",
+   "leverandor": "919996013",
+   "belop_nok": null,
+   "delt_verdi_nok": 7000000.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "842166-2026",
+   "navn": "Printing services",
+   "dato": "2026-11-26",
+   "leverandor": "987207523",
+   "belop_nok": null,
+   "delt_verdi_nok": 7000000.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "1 av 25 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.04,
+   "tekst": "1 av 27 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.037,
    "kilder": [
     "ted-sok"
    ],
@@ -988,6 +1040,28 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "919996013": {
+   "navn": "AKSELL AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1968-08-06",
+   "kommune": "OSLO",
+   "naering": "Trykking ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "987207523": {
+   "navn": "KOPIANSTALTEN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2004-08-30",
+   "kommune": "KRISTIANSAND",
+   "naering": "Ferdiggjøring før trykking og publisering",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -995,13 +1069,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Universitetet i Agder\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-07"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-07"
   }
  }
 }

@@ -57,7 +57,7 @@
    "kilde": "brreg"
   },
   "kunngjoringer_uten_detaljer": [],
-  "sist_innhentet": "2026-12-01"
+  "sist_innhentet": "2026-12-07"
  },
  "aktorer": {
   "985198292": {
@@ -167,13 +167,13 @@
    "tittel": "TED søk: buyer-name ~ (\"Avinor\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "dok15-1066-2022": {
    "tittel": "Stortinget, Dokument nr. 15:1066 (2021–2022): skriftlig spørsmål om ny lufthavn i Bodø, besvart av samferdselsministeren 02.02.2022",

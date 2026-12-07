@@ -8,10 +8,10 @@
   "kommunenummer": "1106"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-07",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 597038032.25,
- "antall_kunngjoringer": 30,
+ "sum_kjent_kontraktsverdi_nok": 599638032.25,
+ "antall_kunngjoringer": 31,
  "leverandorer": [
   {
    "orgnr": "923622845",
@@ -24,7 +24,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1986
+   "andel_av_sum_alene": 0.1964
   },
   {
    "orgnr": "947942638",
@@ -37,7 +37,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "SA",
-   "andel_av_sum_alene": 0.1589
+   "andel_av_sum_alene": 0.1571
   },
   {
    "orgnr": "884205662",
@@ -50,7 +50,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1545
+   "andel_av_sum_alene": 0.1527
   },
   {
    "orgnr": "926493353",
@@ -63,7 +63,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1479
+   "andel_av_sum_alene": 0.1462
   },
   {
    "orgnr": "976239997",
@@ -76,7 +76,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0486
+   "andel_av_sum_alene": 0.048
   },
   {
    "orgnr": "986389180",
@@ -89,7 +89,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0463
+   "andel_av_sum_alene": 0.0458
   },
   {
    "orgnr": "951838756",
@@ -102,7 +102,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0447
+   "andel_av_sum_alene": 0.0442
   },
   {
    "orgnr": "876688212",
@@ -115,7 +115,20 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0362
+   "andel_av_sum_alene": 0.0358
+  },
+  {
+   "orgnr": "929071573",
+   "navn": "UNI-K AS",
+   "land": "NOR",
+   "sum_alene_nok": 7100000.0,
+   "antall_kontrakter": 2,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.031
   },
   {
    "orgnr": "966861320",
@@ -128,20 +141,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0207
-  },
-  {
-   "orgnr": "929071573",
-   "navn": "UNI-K AS",
-   "land": "NOR",
-   "sum_alene_nok": 4500000.0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0199
+   "andel_av_sum_alene": 0.0205
   },
   {
    "orgnr": "984072325",
@@ -154,7 +154,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0177
+   "andel_av_sum_alene": 0.0175
   },
   {
    "orgnr": "967265780",
@@ -167,7 +167,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0173
+   "andel_av_sum_alene": 0.0171
   },
   {
    "orgnr": "956368189",
@@ -180,7 +180,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0159
+   "andel_av_sum_alene": 0.0157
   },
   {
    "orgnr": "945757280",
@@ -193,7 +193,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0154
+   "andel_av_sum_alene": 0.0153
   },
   {
    "orgnr": "983351417",
@@ -206,7 +206,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0132
+   "andel_av_sum_alene": 0.0131
   },
   {
    "orgnr": "996625842",
@@ -219,7 +219,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0132
+   "andel_av_sum_alene": 0.0131
   },
   {
    "orgnr": "996662292",
@@ -232,7 +232,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0131
+   "andel_av_sum_alene": 0.013
   },
   {
    "orgnr": "977023637",
@@ -245,7 +245,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.011
+   "andel_av_sum_alene": 0.0109
   },
   {
    "orgnr": "979848919",
@@ -1283,13 +1283,26 @@
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "850219-2026",
+   "navn": "Framework agreement for aid communication and hire of premises.",
+   "dato": "2026-10-08",
+   "leverandor": "929071573",
+   "belop_nok": 2600000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "7 av 42 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.167,
+   "tekst": "8 av 43 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.186,
    "kilder": [
     "ted-sok"
    ],
@@ -1766,13 +1779,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Haugesund kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-07"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-07"
   }
  }
 }

@@ -9,7 +9,7 @@
   "node": "post-634-76"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-07",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp. Delt ut fra Arbeids- og velferdsetaten etter kontraktstittel (mønster: \\bAMO\\b|follow-?up|clarification|labour market|arbeidsmarked|\\bjob|course|training|kurs|opplæring|norwegian|vocational|career|guidance|rehabilitation|\\bIPS\\b|driving licen|qualification|education|practice|avklaring|oppfølging).",
  "sum_kjent_kontraktsverdi_nok": 2650218000.0,
  "antall_kunngjoringer": 46,
@@ -2283,13 +2283,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Arbeids- og velferdsetaten\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101 | buyer-name ~ (\"NAV\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-07"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-07"
   }
  }
 }

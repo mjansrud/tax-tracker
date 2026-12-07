@@ -8,10 +8,10 @@
   "kommunenummer": "1108"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-07",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 4232097350.0,
- "antall_kunngjoringer": 69,
+ "sum_kjent_kontraktsverdi_nok": 4248887350.0,
+ "antall_kunngjoringer": 71,
  "leverandorer": [
   {
    "orgnr": "992352612",
@@ -24,7 +24,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.414
+   "andel_av_sum_alene": 0.4124
   },
   {
    "orgnr": "992604956",
@@ -37,7 +37,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1517
+   "andel_av_sum_alene": 0.1511
   },
   {
    "orgnr": "910478656",
@@ -50,7 +50,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0865
+   "andel_av_sum_alene": 0.0862
   },
   {
    "orgnr": "919525894",
@@ -63,7 +63,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0779
+   "andel_av_sum_alene": 0.0776
   },
   {
    "orgnr": "967056189",
@@ -76,7 +76,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0662
+   "andel_av_sum_alene": 0.066
   },
   {
    "orgnr": "991124810",
@@ -89,7 +89,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0397
+   "andel_av_sum_alene": 0.0395
   },
   {
    "orgnr": "982410339",
@@ -102,7 +102,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0368
+   "andel_av_sum_alene": 0.0366
   },
   {
    "orgnr": null,
@@ -140,7 +140,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0108
+   "andel_av_sum_alene": 0.0107
   },
   {
    "orgnr": "884039312",
@@ -192,7 +192,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0058
+   "andel_av_sum_alene": 0.0057
   },
   {
    "orgnr": "946204315",
@@ -205,7 +205,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0058
+   "andel_av_sum_alene": 0.0057
   },
   {
    "orgnr": "916573065",
@@ -232,6 +232,19 @@
    "uten_konkurranse": 0,
    "organisasjonsform": "SA",
    "andel_av_sum_alene": 0.0042
+  },
+  {
+   "orgnr": "843424252",
+   "navn": "FASETT AS",
+   "land": "NOR",
+   "sum_alene_nok": 5520000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.004
   },
   {
    "orgnr": "984522738",
@@ -270,7 +283,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.003
+   "andel_av_sum_alene": 0.0029
   },
   {
    "orgnr": "916866844",
@@ -1803,6 +1816,170 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": null,
+   "navn": "Thomas Lønning",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 2,
+   "antall_delte": 2,
+   "sum_delt_nok": 22540000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "918804307",
+   "navn": "LAPIN BLEU PRODUKSJON JEAN KHALIL MAROUN MAROUN",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 11270000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "ENK",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "989378678",
+   "navn": "FRANK ØSTEBØ",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 11270000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "ENK",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "992595884",
+   "navn": "MAGNAR GUNDERSEN GARDUM",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 11270000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "ENK",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "919492597",
+   "navn": "KARL OSKAR SØRDAL DESIGN",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 11270000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "ENK",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "917930120",
+   "navn": "INGRID ABRAHAMSEN",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 11270000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "ENK",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "923105549",
+   "navn": "THORDAL PRODUKSJON OG DESIGN AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 11270000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "988294632",
+   "navn": "IDARSEN MUSIC CORPORATION Idar Andersen",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 11270000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "ENK",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "928573346",
+   "navn": "ARNE APELAND",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 11270000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "ENK",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": null,
+   "navn": "Magnar Gundersen Gardum",
+   "land": null,
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 11270000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": null,
+   "navn": "Arne Apeland",
+   "land": null,
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 2,
+   "antall_delte": 2,
+   "sum_delt_nok": 22540000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": null,
+   "navn": "Karl Oskar Sørdal Design",
+   "land": null,
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 11270000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": null,
+   "navn": "Frank Østebø",
+   "land": null,
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 11270000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
    "andel_av_sum_alene": 0.0
   }
  ],
@@ -4055,13 +4232,221 @@
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "840031-2026",
+   "navn": "Parallel framework agreements for technician for sound, lighting and stage and multi-technician.",
+   "dato": "2026-11-15",
+   "leverandor": "THOMAS LØNNING",
+   "belop_nok": null,
+   "delt_verdi_nok": 11270000.0,
+   "antall_vinnere": 15,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "840031-2026",
+   "navn": "Parallel framework agreements for technician for sound, lighting and stage and multi-technician.",
+   "dato": "2026-11-15",
+   "leverandor": "918804307",
+   "belop_nok": null,
+   "delt_verdi_nok": 11270000.0,
+   "antall_vinnere": 15,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "840031-2026",
+   "navn": "Parallel framework agreements for technician for sound, lighting and stage and multi-technician.",
+   "dato": "2026-11-15",
+   "leverandor": "989378678",
+   "belop_nok": null,
+   "delt_verdi_nok": 11270000.0,
+   "antall_vinnere": 15,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "840031-2026",
+   "navn": "Parallel framework agreements for technician for sound, lighting and stage and multi-technician.",
+   "dato": "2026-11-15",
+   "leverandor": "992595884",
+   "belop_nok": null,
+   "delt_verdi_nok": 11270000.0,
+   "antall_vinnere": 15,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "840031-2026",
+   "navn": "Parallel framework agreements for technician for sound, lighting and stage and multi-technician.",
+   "dato": "2026-11-15",
+   "leverandor": "919492597",
+   "belop_nok": null,
+   "delt_verdi_nok": 11270000.0,
+   "antall_vinnere": 15,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "840031-2026",
+   "navn": "Parallel framework agreements for technician for sound, lighting and stage and multi-technician.",
+   "dato": "2026-11-15",
+   "leverandor": "917930120",
+   "belop_nok": null,
+   "delt_verdi_nok": 11270000.0,
+   "antall_vinnere": 15,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "840031-2026",
+   "navn": "Parallel framework agreements for technician for sound, lighting and stage and multi-technician.",
+   "dato": "2026-11-15",
+   "leverandor": "923105549",
+   "belop_nok": null,
+   "delt_verdi_nok": 11270000.0,
+   "antall_vinnere": 15,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "840031-2026",
+   "navn": "Parallel framework agreements for technician for sound, lighting and stage and multi-technician.",
+   "dato": "2026-11-15",
+   "leverandor": "988294632",
+   "belop_nok": null,
+   "delt_verdi_nok": 11270000.0,
+   "antall_vinnere": 15,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "840031-2026",
+   "navn": "Parallel framework agreements for technician for sound, lighting and stage and multi-technician.",
+   "dato": "2026-11-15",
+   "leverandor": "928573346",
+   "belop_nok": null,
+   "delt_verdi_nok": 11270000.0,
+   "antall_vinnere": 15,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "840031-2026",
+   "navn": "Parallel framework agreements for technician for sound, lighting and stage and multi-technician.",
+   "dato": "2026-11-15",
+   "leverandor": "MAGNAR GUNDERSEN GARDUM",
+   "belop_nok": null,
+   "delt_verdi_nok": 11270000.0,
+   "antall_vinnere": 15,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "840031-2026",
+   "navn": "Parallel framework agreements for technician for sound, lighting and stage and multi-technician.",
+   "dato": "2026-11-15",
+   "leverandor": "ARNE APELAND",
+   "belop_nok": null,
+   "delt_verdi_nok": 11270000.0,
+   "antall_vinnere": 15,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "840031-2026",
+   "navn": "Parallel framework agreements for technician for sound, lighting and stage and multi-technician.",
+   "dato": "2026-11-15",
+   "leverandor": "THOMAS LØNNING",
+   "belop_nok": null,
+   "delt_verdi_nok": 11270000.0,
+   "antall_vinnere": 15,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "840031-2026",
+   "navn": "Parallel framework agreements for technician for sound, lighting and stage and multi-technician.",
+   "dato": "2026-11-15",
+   "leverandor": "KARL OSKAR SØRDAL DESIGN",
+   "belop_nok": null,
+   "delt_verdi_nok": 11270000.0,
+   "antall_vinnere": 15,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "840031-2026",
+   "navn": "Parallel framework agreements for technician for sound, lighting and stage and multi-technician.",
+   "dato": "2026-11-15",
+   "leverandor": "FRANK ØSTEBØ",
+   "belop_nok": null,
+   "delt_verdi_nok": 11270000.0,
+   "antall_vinnere": 15,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "840031-2026",
+   "navn": "Parallel framework agreements for technician for sound, lighting and stage and multi-technician.",
+   "dato": "2026-11-15",
+   "leverandor": "ARNE APELAND",
+   "belop_nok": null,
+   "delt_verdi_nok": 11270000.0,
+   "antall_vinnere": 15,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "844365-2026",
+   "navn": "Framework agreement, Communication and Marketing Services.",
+   "dato": "2026-12-01",
+   "leverandor": "843424252",
+   "belop_nok": 5520000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 10,
+   "prosedyre": "open",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "21 av 160 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.131,
+   "tekst": "21 av 176 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.119,
    "kilder": [
     "ted-sok"
    ],
@@ -5319,6 +5704,105 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "918804307": {
+   "navn": "LAPIN BLEU PRODUKSJON JEAN KHALIL MAROUN MAROUN",
+   "type": "ENK",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": "STAVANGER",
+   "naering": "Drift av lokaler tilknyttet kunstnerisk virksomhet og underholdningsvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "989378678": {
+   "navn": "FRANK ØSTEBØ",
+   "type": "ENK",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": "STAVANGER",
+   "naering": "Andre tjenester tilknyttet kunstnerisk virksomhet og underholdningsvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "992595884": {
+   "navn": "MAGNAR GUNDERSEN GARDUM",
+   "type": "ENK",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": "SANDNES",
+   "naering": "Andre tjenester tilknyttet kunstnerisk virksomhet og underholdningsvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "919492597": {
+   "navn": "KARL OSKAR SØRDAL DESIGN",
+   "type": "ENK",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": "SANDNES",
+   "naering": "Andre tjenester tilknyttet kunstnerisk virksomhet og underholdningsvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "917930120": {
+   "navn": "INGRID ABRAHAMSEN",
+   "type": "ENK",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": "STAVANGER",
+   "naering": "Andre tjenester tilknyttet kunstnerisk virksomhet og underholdningsvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "923105549": {
+   "navn": "THORDAL PRODUKSJON OG DESIGN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2019-06-25",
+   "kommune": "SANDNES",
+   "naering": "Skapende kunstnerisk virksomhet innenfor visuell kunst",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "988294632": {
+   "navn": "IDARSEN MUSIC CORPORATION Idar Andersen",
+   "type": "ENK",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": "SANDNES",
+   "naering": "Skapende kunstnerisk virksomhet innenfor visuell kunst",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "928573346": {
+   "navn": "ARNE APELAND",
+   "type": "ENK",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": "SANDNES",
+   "naering": "Andre tjenester tilknyttet kunstnerisk virksomhet og underholdningsvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "843424252": {
+   "navn": "FASETT AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1987-04-01",
+   "kommune": "STAVANGER",
+   "naering": "Reklamebyråvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -5326,13 +5810,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Sandnes kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-07"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-07"
   }
  }
 }

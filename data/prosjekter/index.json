@@ -1,5 +1,5 @@
 {
- "generert": "2026-12-01",
+ "generert": "2026-12-07",
  "prosjekter": [
   {
    "id": "fornebubanen",
@@ -33,7 +33,7 @@
     "rammevekst",
     "revisjonsfunn"
    ],
-   "sist_innhentet": "2026-12-01",
+   "sist_innhentet": "2026-12-07",
    "fil": "fornebubanen.json"
   },
   {
@@ -61,7 +61,7 @@
     "rammevekst",
     "revisjonsfunn"
    ],
-   "sist_innhentet": "2026-12-01",
+   "sist_innhentet": "2026-12-07",
    "fil": "regjeringskvartalet.json"
   },
   {
@@ -88,7 +88,7 @@
     "lav_konkurranse",
     "prognose_over_styringsramme"
    ],
-   "sist_innhentet": "2026-12-01",
+   "sist_innhentet": "2026-12-07",
    "fil": "livsvitenskapsbygget.json"
   },
   {
@@ -108,7 +108,7 @@
    "signaler": [
     "rammevekst"
    ],
-   "sist_innhentet": "2026-12-01",
+   "sist_innhentet": "2026-12-07",
    "fil": "ocean-space-centre.json"
   },
   {
@@ -136,7 +136,7 @@
     "lav_konkurranse",
     "rammevekst"
    ],
-   "sist_innhentet": "2026-12-01",
+   "sist_innhentet": "2026-12-07",
    "fil": "vikingtidsmuseet.json"
   },
   {
@@ -165,7 +165,7 @@
     "forsinkelse",
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-01",
+   "sist_innhentet": "2026-12-07",
    "fil": "aker-gaustad.json"
   },
   {
@@ -192,7 +192,7 @@
    "signaler": [
     "direkte_anskaffelse"
    ],
-   "sist_innhentet": "2026-12-01",
+   "sist_innhentet": "2026-12-07",
    "fil": "nye-sus.json"
   },
   {
@@ -216,7 +216,7 @@
    "antall_kontrakter_med_belop": 0,
    "antall_leverandorer": 0,
    "signaler": [],
-   "sist_innhentet": "2026-12-01",
+   "sist_innhentet": "2026-12-07",
    "fil": "sykehuset-drammen.json"
   },
   {
@@ -243,7 +243,7 @@
    "signaler": [
     "revisjonsfunn"
    ],
-   "sist_innhentet": "2026-12-01",
+   "sist_innhentet": "2026-12-07",
    "fil": "hammerfest-sykehus.json"
   },
   {
@@ -273,7 +273,7 @@
     "lav_konkurranse",
     "rammevekst"
    ],
-   "sist_innhentet": "2026-12-01",
+   "sist_innhentet": "2026-12-07",
    "fil": "rogfast.json"
   },
   {
@@ -301,7 +301,7 @@
    "signaler": [
     "rammevekst"
    ],
-   "sist_innhentet": "2026-12-01",
+   "sist_innhentet": "2026-12-07",
    "fil": "e18-vestkorridoren.json"
   },
   {
@@ -319,7 +319,7 @@
    "antall_kontrakter_med_belop": 0,
    "antall_leverandorer": 0,
    "signaler": [],
-   "sist_innhentet": "2026-12-01",
+   "sist_innhentet": "2026-12-07",
    "fil": "intercity.json"
   },
   {
@@ -339,7 +339,7 @@
    "antall_kontrakter_med_belop": 2,
    "antall_leverandorer": 7,
    "signaler": [],
-   "sist_innhentet": "2026-12-01",
+   "sist_innhentet": "2026-12-07",
    "fil": "arna-stanghelle.json"
   },
   {
@@ -365,7 +365,7 @@
    "signaler": [
     "forsinkelse"
    ],
-   "sist_innhentet": "2026-12-01",
+   "sist_innhentet": "2026-12-07",
    "fil": "bybanen-asane.json"
   },
   {
@@ -391,7 +391,7 @@
    "antall_kontrakter_med_belop": 0,
    "antall_leverandorer": 0,
    "signaler": [],
-   "sist_innhentet": "2026-12-01",
+   "sist_innhentet": "2026-12-07",
    "fil": "nye-bodo-lufthavn.json"
   }
  ]

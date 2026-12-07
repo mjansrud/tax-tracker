@@ -28,7 +28,7 @@
    "kilde": "brreg"
   },
   "kunngjoringer_uten_detaljer": [],
-  "sist_innhentet": "2026-12-01"
+  "sist_innhentet": "2026-12-07"
  },
  "aktorer": {
   "917082308": {
@@ -566,13 +566,13 @@
    "tittel": "TED søk: buyer-name ~ (\"Bane NOR\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "inns13-2022": {
    "tittel": "Innst. 13 S (2021–2022) Innstilling fra finanskomiteen om nasjonalbudsjettet 2022 og forslaget til statsbudsjett, romertall V (fullmakter for investeringsprosjekter)",

@@ -8,10 +8,10 @@
   "kommunenummer": "3901"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-07",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 1443600000.0,
- "antall_kunngjoringer": 22,
+ "sum_kjent_kontraktsverdi_nok": 1446300000.0,
+ "antall_kunngjoringer": 23,
  "leverandorer": [
   {
    "orgnr": "910478656",
@@ -24,7 +24,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.3173
+   "andel_av_sum_alene": 0.3119
   },
   {
    "orgnr": "999317391",
@@ -37,7 +37,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1523
+   "andel_av_sum_alene": 0.1497
   },
   {
    "orgnr": "983156622",
@@ -50,7 +50,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1396
+   "andel_av_sum_alene": 0.1372
   },
   {
    "orgnr": "888299092",
@@ -63,7 +63,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1142
+   "andel_av_sum_alene": 0.1123
   },
   {
    "orgnr": "956338948",
@@ -76,7 +76,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1142
+   "andel_av_sum_alene": 0.1123
   },
   {
    "orgnr": "919151137",
@@ -89,7 +89,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0571
+   "andel_av_sum_alene": 0.0561
   },
   {
    "orgnr": "835302202",
@@ -102,7 +102,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0381
+   "andel_av_sum_alene": 0.0374
   },
   {
    "orgnr": "926570005",
@@ -115,7 +115,20 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0222
+   "andel_av_sum_alene": 0.0218
+  },
+  {
+   "orgnr": "927901048",
+   "navn": "KREDINOR AS",
+   "land": "NOR",
+   "sum_alene_nok": 2700000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0168
   },
   {
    "orgnr": "984674104",
@@ -128,7 +141,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0165
+   "andel_av_sum_alene": 0.0162
   },
   {
    "orgnr": "982410339",
@@ -141,7 +154,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0159
+   "andel_av_sum_alene": 0.0156
   },
   {
    "orgnr": "985928886",
@@ -154,7 +167,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "ENK",
-   "andel_av_sum_alene": 0.0127
+   "andel_av_sum_alene": 0.0125
   },
   {
    "orgnr": "922308055",
@@ -1836,13 +1849,26 @@
    "antall_tilbud": 5,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "845749-2026",
+   "navn": "Receivable services",
+   "dato": "2026-12-02",
+   "leverandor": "927901048",
+   "belop_nok": 2700000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "open",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "5 av 72 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.069,
+   "tekst": "5 av 73 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.068,
    "kilder": [
     "ted-sok"
    ],
@@ -1851,7 +1877,7 @@
   },
   {
    "type": "konsentrasjon",
-   "tekst": "AHLSELL NORGE AS har 32% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "tekst": "AHLSELL NORGE AS har 31% av kontraktsverdien som ikke er delt mellom flere leverandører.",
    "kilder": [
     "ted-sok"
    ],
@@ -2585,6 +2611,17 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "927901048": {
+   "navn": "KREDINOR AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2021-09-22",
+   "kommune": "OSLO",
+   "naering": "Inkasso- og kredittopplysningsvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -2592,13 +2629,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Horten kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-07"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-07"
   }
  }
 }

@@ -144,7 +144,7 @@
     "url": "https://ted.europa.eu/en/notice/286683-2025/pdf"
    }
   ],
-  "sist_innhentet": "2026-12-01"
+  "sist_innhentet": "2026-12-07"
  },
  "aktorer": {
   "971278374": {
@@ -437,25 +437,25 @@
    "tittel": "TED 595774-2025: 1011301 the Viking Age Museum (VTM) Contract K702 The Street Project",
    "url": "https://ted.europa.eu/en/notice/595774-2025/pdf",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "ted-558231-2026": {
    "tittel": "TED 558231-2026: 1185602 VTM-BUT K906 Exhibition and effect lighting, the Viking Age Museum Phase 1.",
    "url": "https://ted.europa.eu/en/notice/558231-2026/pdf",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "ted-sok": {
    "tittel": "TED søk: buyer-name ~ (\"Statsbygg\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-07"
   },
   "kud-2022-06-22": {
    "tittel": "Regjeringen.no: Gir klarsignal til å starte grunnarbeidet til det nye Vikingtidsmuseet (22.06.2022)",

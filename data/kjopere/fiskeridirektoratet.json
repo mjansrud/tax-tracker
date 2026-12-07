@@ -8,10 +8,10 @@
   "kapittel": 917
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-07",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 160494015.0,
- "antall_kunngjoringer": 23,
+ "sum_kjent_kontraktsverdi_nok": 174494015.0,
+ "antall_kunngjoringer": 24,
  "leverandorer": [
   {
    "orgnr": "923884661",
@@ -24,7 +24,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.3593
+   "andel_av_sum_alene": 0.3252
   },
   {
    "orgnr": "980712567",
@@ -37,7 +37,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1123
+   "andel_av_sum_alene": 0.1016
   },
   {
    "orgnr": "985702071",
@@ -50,7 +50,20 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1048
+   "andel_av_sum_alene": 0.0949
+  },
+  {
+   "orgnr": "914791723",
+   "navn": "ISS FACILITY SERVICES AS",
+   "land": "NOR",
+   "sum_alene_nok": 14000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0949
   },
   {
    "orgnr": "991124810",
@@ -63,7 +76,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0994
+   "andel_av_sum_alene": 0.09
   },
   {
    "orgnr": "922017433",
@@ -76,7 +89,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0966
+   "andel_av_sum_alene": 0.0874
   },
   {
    "orgnr": "976117492",
@@ -89,7 +102,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0487
+   "andel_av_sum_alene": 0.044
   },
   {
    "orgnr": "925808962",
@@ -102,7 +115,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0299
+   "andel_av_sum_alene": 0.0271
   },
   {
    "orgnr": "946438162",
@@ -115,7 +128,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0284
+   "andel_av_sum_alene": 0.0257
   },
   {
    "orgnr": "968495917",
@@ -128,7 +141,7 @@
    "ett_tilbud": 2,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0202
+   "andel_av_sum_alene": 0.0183
   },
   {
    "orgnr": null,
@@ -140,7 +153,7 @@
    "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
-   "andel_av_sum_alene": 0.0187
+   "andel_av_sum_alene": 0.0169
   },
   {
    "orgnr": "898783812",
@@ -153,7 +166,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0187
+   "andel_av_sum_alene": 0.0169
   },
   {
    "orgnr": "984993412",
@@ -166,7 +179,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.015
+   "andel_av_sum_alene": 0.0136
   },
   {
    "orgnr": "976239997",
@@ -179,7 +192,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.015
+   "andel_av_sum_alene": 0.0136
   },
   {
    "orgnr": "946239997",
@@ -191,7 +204,7 @@
    "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
-   "andel_av_sum_alene": 0.0131
+   "andel_av_sum_alene": 0.0119
   },
   {
    "orgnr": "981933311",
@@ -204,7 +217,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0083
+   "andel_av_sum_alene": 0.0075
   },
   {
    "orgnr": "996221423",
@@ -217,7 +230,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0067
+   "andel_av_sum_alene": 0.0061
   },
   {
    "orgnr": "920767443",
@@ -230,7 +243,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0049
+   "andel_av_sum_alene": 0.0044
   },
   {
    "orgnr": "979139268",
@@ -739,13 +752,26 @@
    "antall_tilbud": 6,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "845273-2026",
+   "navn": "Procurement: Cleaning services at the Directorate of Fisheries ́ office premises.",
+   "dato": "2026-11-30",
+   "leverandor": "914791723",
+   "belop_nok": 14000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "7 av 28 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.25,
+   "tekst": "7 av 29 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.241,
    "kilder": [
     "ted-sok"
    ],
@@ -754,7 +780,7 @@
   },
   {
    "type": "konsentrasjon",
-   "tekst": "JOBTIP AS har 36% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "tekst": "JOBTIP AS har 33% av kontraktsverdien som ikke er delt mellom flere leverandører.",
    "kilder": [
     "ted-sok"
    ],
@@ -1004,6 +1030,17 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "914791723": {
+   "navn": "ISS FACILITY SERVICES AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1952-10-09",
+   "kommune": "OSLO",
+   "naering": "Rengjøring av bygninger",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -1011,13 +1048,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Fiskeridirektoratet\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-07"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-07"
   }
  }
 }
