@@ -8,10 +8,10 @@
   "merknad": "Statlig selskap som får tilskudd eller kjøp over budsjettet og kjøper inn selv"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-14",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 23289629190.0,
- "antall_kunngjoringer": 39,
+ "sum_kjent_kontraktsverdi_nok": 23433629190.0,
+ "antall_kunngjoringer": 41,
  "leverandorer": [
   {
    "orgnr": "976239997",
@@ -24,7 +24,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.4955
+   "andel_av_sum_alene": 0.4872
   },
   {
    "orgnr": "937270062",
@@ -37,7 +37,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.2477
+   "andel_av_sum_alene": 0.2436
   },
   {
    "orgnr": "926283227",
@@ -50,7 +50,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1445
+   "andel_av_sum_alene": 0.1421
   },
   {
    "orgnr": "980129942",
@@ -63,7 +63,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0354
+   "andel_av_sum_alene": 0.0348
   },
   {
    "orgnr": "919656395",
@@ -76,7 +76,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0142
+   "andel_av_sum_alene": 0.0139
   },
   {
    "orgnr": "981106431",
@@ -89,7 +89,33 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0115
+   "andel_av_sum_alene": 0.0113
+  },
+  {
+   "orgnr": "984388659",
+   "navn": "PEPPES PIZZA AS",
+   "land": "NOR",
+   "sum_alene_nok": 72000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0084
+  },
+  {
+   "orgnr": "995518333",
+   "navn": "BAMA STORKJØKKEN AS",
+   "land": "NOR",
+   "sum_alene_nok": 72000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0084
   },
   {
    "orgnr": "936314783",
@@ -102,7 +128,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.008
+   "andel_av_sum_alene": 0.0079
   },
   {
    "orgnr": "912982785",
@@ -115,7 +141,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "SA",
-   "andel_av_sum_alene": 0.0071
+   "andel_av_sum_alene": 0.007
   },
   {
    "orgnr": "997060679",
@@ -128,7 +154,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0057
+   "andel_av_sum_alene": 0.0056
   },
   {
    "orgnr": "976491696",
@@ -141,7 +167,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0047
+   "andel_av_sum_alene": 0.0046
   },
   {
    "orgnr": "924496150",
@@ -167,7 +193,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0039
+   "andel_av_sum_alene": 0.0038
   },
   {
    "orgnr": "981929055",
@@ -180,7 +206,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0037
+   "andel_av_sum_alene": 0.0036
   },
   {
    "orgnr": "916293364",
@@ -231,7 +257,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0017
+   "andel_av_sum_alene": 0.0016
   },
   {
    "orgnr": "837657652",
@@ -1546,13 +1572,39 @@
    "antall_tilbud": 8,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "854353-2026",
+   "navn": "Overtime Food Pizza",
+   "dato": "2026-12-08",
+   "leverandor": "984388659",
+   "belop_nok": 72000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 14,
+   "antall_tilbud": 2,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "855446-2026",
+   "navn": "Fruit baskets",
+   "dato": "2026-12-08",
+   "leverandor": "995518333",
+   "belop_nok": 72000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 10,
+   "antall_tilbud": 2,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "10 av 57 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.175,
+   "tekst": "10 av 59 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.169,
    "kilder": [
     "ted-sok"
    ],
@@ -1570,7 +1622,7 @@
   },
   {
    "type": "konsentrasjon",
-   "tekst": "ATEA AS har 50% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "tekst": "ATEA AS har 49% av kontraktsverdien som ikke er delt mellom flere leverandører.",
    "kilder": [
     "ted-sok"
    ],
@@ -2183,6 +2235,28 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "984388659": {
+   "navn": "PEPPES PIZZA AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2002-03-20",
+   "kommune": "OSLO",
+   "naering": "Drift av restauranter",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "995518333": {
+   "navn": "BAMA STORKJØKKEN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2010-05-11",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med frukt og grønnsaker",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -2190,13 +2264,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Vygruppen\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101 | buyer-name ~ (\"Vy Tog\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-14"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-14"
   }
  }
 }

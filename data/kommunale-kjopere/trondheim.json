@@ -8,10 +8,10 @@
   "kommunenummer": "5001"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-14",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 15633283221.2,
- "antall_kunngjoringer": 64,
+ "sum_kjent_kontraktsverdi_nok": 15739283221.2,
+ "antall_kunngjoringer": 67,
  "leverandorer": [
   {
    "orgnr": "921231849",
@@ -24,7 +24,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.2586
+   "andel_av_sum_alene": 0.2557
   },
   {
    "orgnr": "990749655",
@@ -37,7 +37,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1982
+   "andel_av_sum_alene": 0.196
   },
   {
    "orgnr": "918093079",
@@ -50,7 +50,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1128
+   "andel_av_sum_alene": 0.1116
   },
   {
    "orgnr": "999327869",
@@ -63,7 +63,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0998
+   "andel_av_sum_alene": 0.0987
   },
   {
    "orgnr": "938498318",
@@ -76,7 +76,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "FLI",
-   "andel_av_sum_alene": 0.0846
+   "andel_av_sum_alene": 0.0837
   },
   {
    "orgnr": "984884176",
@@ -89,7 +89,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0649
+   "andel_av_sum_alene": 0.0641
   },
   {
    "orgnr": "943068593",
@@ -102,7 +102,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0415
+   "andel_av_sum_alene": 0.0411
   },
   {
    "orgnr": "912628752",
@@ -115,7 +115,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0388
+   "andel_av_sum_alene": 0.0384
   },
   {
    "orgnr": "959069743",
@@ -128,7 +128,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0261
+   "andel_av_sum_alene": 0.0258
   },
   {
    "orgnr": "932315041",
@@ -141,7 +141,20 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0116
+   "andel_av_sum_alene": 0.0115
+  },
+  {
+   "orgnr": "982153018",
+   "navn": "FRANZEFOSS PUKK AS",
+   "land": "NOR",
+   "sum_alene_nok": 16000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0112
   },
   {
    "orgnr": "918952349",
@@ -179,7 +192,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0071
+   "andel_av_sum_alene": 0.007
   },
   {
    "orgnr": "962392687",
@@ -192,7 +205,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0066
+   "andel_av_sum_alene": 0.0065
   },
   {
    "orgnr": "915251293",
@@ -205,7 +218,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0059
+   "andel_av_sum_alene": 0.0058
   },
   {
    "orgnr": "987582561",
@@ -218,7 +231,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0046
+   "andel_av_sum_alene": 0.0045
   },
   {
    "orgnr": "943184097",
@@ -257,7 +270,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0032
+   "andel_av_sum_alene": 0.0031
   },
   {
    "orgnr": "981124626",
@@ -270,7 +283,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0028
+   "andel_av_sum_alene": 0.0027
   },
   {
    "orgnr": "984661185",
@@ -283,7 +296,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0025
+   "andel_av_sum_alene": 0.0024
   },
   {
    "orgnr": null,
@@ -295,7 +308,7 @@
    "sum_delt_nok": 0,
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
-   "andel_av_sum_alene": 0.0023
+   "andel_av_sum_alene": 0.0022
   },
   {
    "orgnr": "921819013",
@@ -1234,6 +1247,32 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "927901048",
+   "navn": "KREDINOR AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "937901003",
+   "navn": "SPAREBANK 1 SMN",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 90000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "SPA",
    "andel_av_sum_alene": 0.0
   }
  ],
@@ -2654,13 +2693,52 @@
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "840219-2026",
+   "navn": "Framework agreement for receivable services for Trondheim municipality",
+   "dato": "2026-11-19",
+   "leverandor": "927901048",
+   "belop_nok": null,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 24,
+   "antall_tilbud": 7,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "854877-2026",
+   "navn": "2027 Framework agreement for rock and gravel masses",
+   "dato": "2026-12-01",
+   "leverandor": "982153018",
+   "belop_nok": 16000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "865270-2026",
+   "navn": "Main bank agreement",
+   "dato": "2026-11-30",
+   "leverandor": "937901003",
+   "belop_nok": null,
+   "delt_verdi_nok": 90000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 39,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "21 av 94 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.223,
+   "tekst": "21 av 97 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.216,
    "kilder": [
     "ted-sok"
    ],
@@ -3590,6 +3668,39 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "927901048": {
+   "navn": "KREDINOR AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2021-09-22",
+   "kommune": "OSLO",
+   "naering": "Inkasso- og kredittopplysningsvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "982153018": {
+   "navn": "FRANZEFOSS PUKK AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2000-06-04",
+   "kommune": "BÆRUM",
+   "naering": "Utvinning fra grus- og sandtak, og utvinning av leire og kaolin",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "937901003": {
+   "navn": "SPAREBANK 1 SMN",
+   "type": "SPA",
+   "overordnet": null,
+   "stiftet": "1823-05-26",
+   "kommune": "TRONDHEIM",
+   "naering": "Banker og kredittforetak",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -3597,13 +3708,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Trondheim kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-14"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-14"
   }
  }
 }

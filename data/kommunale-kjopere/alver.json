@@ -8,10 +8,10 @@
   "kommunenummer": "4631"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-14",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 3727001216.82,
- "antall_kunngjoringer": 32,
+ "sum_kjent_kontraktsverdi_nok": 3737001216.82,
+ "antall_kunngjoringer": 33,
  "leverandorer": [
   {
    "orgnr": "962116663",
@@ -475,6 +475,45 @@
    "antall_kontrakter": 1,
    "antall_delte": 1,
    "sum_delt_nok": 18800000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "992054301",
+   "navn": "BRENNABU AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 10000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "917438129",
+   "navn": "DYRKOLBOTN FJELLSTOVE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 10000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "993466344",
+   "navn": "TOPCAMP AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 10000000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -1014,13 +1053,52 @@
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "852670-2026",
+   "navn": "Copy of framework agreement camp school places for Alver municipality",
+   "dato": "2026-11-24",
+   "leverandor": "992054301",
+   "belop_nok": null,
+   "delt_verdi_nok": 10000000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": 6,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "852670-2026",
+   "navn": "Copy of framework agreement camp school places for Alver municipality",
+   "dato": "2026-11-24",
+   "leverandor": "917438129",
+   "belop_nok": null,
+   "delt_verdi_nok": 10000000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": 6,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "852670-2026",
+   "navn": "Copy of framework agreement camp school places for Alver municipality",
+   "dato": "2026-11-24",
+   "leverandor": "993466344",
+   "belop_nok": null,
+   "delt_verdi_nok": 10000000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": 6,
+   "prosedyre": "open",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "1 av 34 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.029,
+   "tekst": "1 av 37 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.027,
    "kilder": [
     "ted-sok"
    ],
@@ -1422,6 +1500,39 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "992054301": {
+   "navn": "BRENNABU AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2007-12-01",
+   "kommune": "VESTRE SLIDRE",
+   "naering": "Aktiviteter utført ved leirskoler",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "917438129": {
+   "navn": "DYRKOLBOTN FJELLSTOVE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2016-06-27",
+   "kommune": "ALVER",
+   "naering": "Aktiviteter utført ved leirskoler",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "993466344": {
+   "navn": "TOPCAMP AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2008-11-20",
+   "kommune": "OSLO",
+   "naering": "Drift av campingplasser",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -1429,13 +1540,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Alver kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-14"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-14"
   }
  }
 }

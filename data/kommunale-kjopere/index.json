@@ -1,5 +1,5 @@
 {
- "generert": "2026-12-02",
+ "generert": "2026-12-14",
  "merknad": "Tildelt kontraktsverdi fra TED, ikke utbetalinger.",
  "kjopere": [
   {
@@ -9,9 +9,9 @@
     "nivaa": "kommune",
     "kommunenummer": "0301"
    },
-   "sum_kjent_kontraktsverdi_nok": 73506663943.52,
-   "antall_kunngjoringer": 384,
-   "antall_leverandorer": 538,
+   "sum_kjent_kontraktsverdi_nok": 75573711943.52,
+   "antall_kunngjoringer": 390,
+   "antall_leverandorer": 547,
    "storste_leverandorer": [
     {
      "orgnr": "990749655",
@@ -78,7 +78,7 @@
     "lav_konkurranse",
     "direkte_anskaffelse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "oslo.json"
   },
   {
@@ -88,9 +88,9 @@
     "nivaa": "kommune",
     "kommunenummer": "4601"
    },
-   "sum_kjent_kontraktsverdi_nok": 9316197496.0,
-   "antall_kunngjoringer": 115,
-   "antall_leverandorer": 147,
+   "sum_kjent_kontraktsverdi_nok": 9603714479.0,
+   "antall_kunngjoringer": 120,
+   "antall_leverandorer": 149,
    "storste_leverandorer": [
     {
      "orgnr": "990749655",
@@ -144,7 +144,7 @@
      "orgnr": "965523057",
      "navn": "FANA BLIKK AS",
      "sum_alene_nok": 90000000.0,
-     "antall_kontrakter": 1
+     "antall_kontrakter": 2
     },
     {
      "orgnr": "962392687",
@@ -155,9 +155,10 @@
    ],
    "signaler": [
     "lav_konkurranse",
+    "direkte_anskaffelse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "bergen.json"
   },
   {
@@ -167,9 +168,9 @@
     "nivaa": "kommune",
     "kommunenummer": "5001"
    },
-   "sum_kjent_kontraktsverdi_nok": 15633283221.2,
-   "antall_kunngjoringer": 64,
-   "antall_leverandorer": 95,
+   "sum_kjent_kontraktsverdi_nok": 15739283221.2,
+   "antall_kunngjoringer": 67,
+   "antall_leverandorer": 98,
    "storste_leverandorer": [
     {
      "orgnr": "921231849",
@@ -236,7 +237,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "trondheim.json"
   },
   {
@@ -316,7 +317,7 @@
     "direkte_anskaffelse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "stavanger.json"
   },
   {
@@ -326,9 +327,9 @@
     "nivaa": "kommune",
     "kommunenummer": "3201"
    },
-   "sum_kjent_kontraktsverdi_nok": 6663155579.72,
-   "antall_kunngjoringer": 82,
-   "antall_leverandorer": 120,
+   "sum_kjent_kontraktsverdi_nok": 6713155579.72,
+   "antall_kunngjoringer": 83,
+   "antall_leverandorer": 121,
    "storste_leverandorer": [
     {
      "orgnr": "966907916",
@@ -367,6 +368,12 @@
      "antall_kontrakter": 1
     },
     {
+     "orgnr": "920465536",
+     "navn": "LAJE AS",
+     "sum_alene_nok": 50000000.0,
+     "antall_kontrakter": 1
+    },
+    {
      "orgnr": "922139024",
      "navn": "LOMMEDALEN VEI OG ANLEGG AS",
      "sum_alene_nok": 45000000.0,
@@ -383,19 +390,13 @@
      "navn": "NORRØNA STORKJØKKEN AS",
      "sum_alene_nok": 35000000.0,
      "antall_kontrakter": 1
-    },
-    {
-     "orgnr": "996644294",
-     "navn": "OSLOBUSS AS",
-     "sum_alene_nok": 33000000.0,
-     "antall_kontrakter": 1
     }
    ],
    "signaler": [
     "lav_konkurranse",
     "direkte_anskaffelse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "baerum.json"
   },
   {
@@ -473,7 +474,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "kristiansand.json"
   },
   {
@@ -552,7 +553,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "drammen.json"
   },
   {
@@ -631,7 +632,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "asker.json"
   },
   {
@@ -710,7 +711,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "lillestrom.json"
   },
   {
@@ -789,7 +790,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "fredrikstad.json"
   },
   {
@@ -799,9 +800,9 @@
     "nivaa": "kommune",
     "kommunenummer": "1108"
    },
-   "sum_kjent_kontraktsverdi_nok": 4232097350.0,
-   "antall_kunngjoringer": 69,
-   "antall_leverandorer": 140,
+   "sum_kjent_kontraktsverdi_nok": 4248887350.0,
+   "antall_kunngjoringer": 71,
+   "antall_leverandorer": 154,
    "storste_leverandorer": [
     {
      "orgnr": "992352612",
@@ -869,7 +870,7 @@
     "direkte_anskaffelse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "sandnes.json"
   },
   {
@@ -879,9 +880,9 @@
     "nivaa": "kommune",
     "kommunenummer": "5501"
    },
-   "sum_kjent_kontraktsverdi_nok": 2165173203.0,
-   "antall_kunngjoringer": 113,
-   "antall_leverandorer": 230,
+   "sum_kjent_kontraktsverdi_nok": 2170173203.0,
+   "antall_kunngjoringer": 114,
+   "antall_leverandorer": 231,
    "storste_leverandorer": [
     {
      "orgnr": "979759096",
@@ -929,7 +930,7 @@
      "orgnr": "958914083",
      "navn": "TRANSPORTSENTRALEN TROMSØ SA",
      "sum_alene_nok": 8000000.0,
-     "antall_kontrakter": 22
+     "antall_kontrakter": 23
     },
     {
      "orgnr": "918088067",
@@ -947,7 +948,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "tromso.json"
   },
   {
@@ -957,9 +958,9 @@
     "nivaa": "fylkeskommune",
     "fylkesnummer": "1100"
    },
-   "sum_kjent_kontraktsverdi_nok": 6902898612.0,
-   "antall_kunngjoringer": 96,
-   "antall_leverandorer": 251,
+   "sum_kjent_kontraktsverdi_nok": 6970454307.0,
+   "antall_kunngjoringer": 100,
+   "antall_leverandorer": 269,
    "storste_leverandorer": [
     {
      "orgnr": "990749655",
@@ -1026,7 +1027,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "rogaland-fk.json"
   },
   {
@@ -1036,9 +1037,9 @@
     "nivaa": "fylkeskommune",
     "fylkesnummer": "1500"
    },
-   "sum_kjent_kontraktsverdi_nok": 6598505310.0,
-   "antall_kunngjoringer": 28,
-   "antall_leverandorer": 28,
+   "sum_kjent_kontraktsverdi_nok": 6605505310.0,
+   "antall_kunngjoringer": 29,
+   "antall_leverandorer": 29,
    "storste_leverandorer": [
     {
      "orgnr": "976948394",
@@ -1071,6 +1072,12 @@
      "antall_kontrakter": 2
     },
     {
+     "orgnr": "935975131",
+     "navn": "TOLKENETT AS",
+     "sum_alene_nok": 7000000.0,
+     "antall_kontrakter": 1
+    },
+    {
      "orgnr": "815369122",
      "navn": "DATEC AS",
      "sum_alene_nok": 6416923.0,
@@ -1093,19 +1100,13 @@
      "navn": "ISS FACILITY SERVICES AS",
      "sum_alene_nok": 5000000.0,
      "antall_kontrakter": 1
-    },
-    {
-     "orgnr": "913716647",
-     "navn": "KLUBBEN AS",
-     "sum_alene_nok": 4000000.0,
-     "antall_kontrakter": 1
     }
    ],
    "signaler": [
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "more-og-romsdal-fk.json"
   },
   {
@@ -1148,7 +1149,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "nordland-fk.json"
   },
   {
@@ -1227,7 +1228,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "ostfold-fk.json"
   },
   {
@@ -1306,7 +1307,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "akershus-fk.json"
   },
   {
@@ -1384,7 +1385,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "buskerud-fk.json"
   },
   {
@@ -1394,9 +1395,9 @@
     "nivaa": "fylkeskommune",
     "fylkesnummer": "3400"
    },
-   "sum_kjent_kontraktsverdi_nok": 7180211134.0,
-   "antall_kunngjoringer": 24,
-   "antall_leverandorer": 23,
+   "sum_kjent_kontraktsverdi_nok": 7460211134.0,
+   "antall_kunngjoringer": 25,
+   "antall_leverandorer": 24,
    "storste_leverandorer": [
     {
      "orgnr": "971654007",
@@ -1415,6 +1416,12 @@
      "navn": "TAXI 03650 AS",
      "sum_alene_nok": 604000000.0,
      "antall_kontrakter": 2
+    },
+    {
+     "orgnr": "976098412",
+     "navn": "BMO ENTREPRENØR AS",
+     "sum_alene_nok": 280000000.0,
+     "antall_kontrakter": 1
     },
     {
      "orgnr": "907904735",
@@ -1451,19 +1458,13 @@
      "navn": "SOFTWAREONE AS",
      "sum_alene_nok": 75000000.0,
      "antall_kontrakter": 1
-    },
-    {
-     "orgnr": "925880140",
-     "navn": "DEFENDABLE AS",
-     "sum_alene_nok": 16000000.0,
-     "antall_kontrakter": 1
     }
    ],
    "signaler": [
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "innlandet-fk.json"
   },
   {
@@ -1542,7 +1543,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "vestfold-fk.json"
   },
   {
@@ -1621,7 +1622,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "telemark-fk.json"
   },
   {
@@ -1700,7 +1701,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "agder-fk.json"
   },
   {
@@ -1779,7 +1780,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "vestland-fk.json"
   },
   {
@@ -1789,9 +1790,9 @@
     "nivaa": "fylkeskommune",
     "fylkesnummer": "5000"
    },
-   "sum_kjent_kontraktsverdi_nok": 2848732770.0,
-   "antall_kunngjoringer": 34,
-   "antall_leverandorer": 84,
+   "sum_kjent_kontraktsverdi_nok": 2898732770.0,
+   "antall_kunngjoringer": 36,
+   "antall_leverandorer": 86,
    "storste_leverandorer": [
     {
      "orgnr": "992804440",
@@ -1848,16 +1849,16 @@
      "antall_kontrakter": 1
     },
     {
-     "orgnr": "984884176",
-     "navn": "NCC INDUSTRY AS",
-     "sum_alene_nok": 45900000.0,
+     "orgnr": "945098775",
+     "navn": "AYVENS NORGE AS",
+     "sum_alene_nok": 50000000.0,
      "antall_kontrakter": 1
     }
    ],
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "trondelag-fk.json"
   },
   {
@@ -1867,9 +1868,9 @@
     "nivaa": "fylkeskommune",
     "fylkesnummer": "5500"
    },
-   "sum_kjent_kontraktsverdi_nok": 2142245753.0,
-   "antall_kunngjoringer": 35,
-   "antall_leverandorer": 46,
+   "sum_kjent_kontraktsverdi_nok": 2145683104.0,
+   "antall_kunngjoringer": 36,
+   "antall_leverandorer": 47,
    "storste_leverandorer": [
     {
      "orgnr": "974208849",
@@ -1936,7 +1937,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "troms-fk.json"
   },
   {
@@ -1991,7 +1992,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "finnmark-fk.json"
   },
   {
@@ -2070,7 +2071,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "eigersund.json"
   },
   {
@@ -2080,8 +2081,8 @@
     "nivaa": "kommune",
     "kommunenummer": "1106"
    },
-   "sum_kjent_kontraktsverdi_nok": 597038032.25,
-   "antall_kunngjoringer": 30,
+   "sum_kjent_kontraktsverdi_nok": 599638032.25,
+   "antall_kunngjoringer": 31,
    "antall_leverandorer": 47,
    "storste_leverandorer": [
     {
@@ -2133,22 +2134,22 @@
      "antall_kontrakter": 1
     },
     {
+     "orgnr": "929071573",
+     "navn": "UNI-K AS",
+     "sum_alene_nok": 7100000.0,
+     "antall_kontrakter": 2
+    },
+    {
      "orgnr": "966861320",
      "navn": "EGENES BRANNTEKNIKK AS",
      "sum_alene_nok": 4688084.0,
-     "antall_kontrakter": 1
-    },
-    {
-     "orgnr": "929071573",
-     "navn": "UNI-K AS",
-     "sum_alene_nok": 4500000.0,
      "antall_kontrakter": 1
     }
    ],
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "haugesund.json"
   },
   {
@@ -2196,7 +2197,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "sokndal.json"
   },
   {
@@ -2244,7 +2245,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "lund.json"
   },
   {
@@ -2299,7 +2300,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "bjerkreim.json"
   },
   {
@@ -2378,7 +2379,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "ha.json"
   },
   {
@@ -2457,7 +2458,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "klepp.json"
   },
   {
@@ -2536,7 +2537,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "time.json"
   },
   {
@@ -2602,7 +2603,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "gjesdal.json"
   },
   {
@@ -2681,7 +2682,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "sola.json"
   },
   {
@@ -2760,7 +2761,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "randaberg.json"
   },
   {
@@ -2826,7 +2827,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "strand.json"
   },
   {
@@ -2886,7 +2887,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "hjelmeland.json"
   },
   {
@@ -2941,7 +2942,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "suldal.json"
   },
   {
@@ -3020,7 +3021,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "sauda.json"
   },
   {
@@ -3094,7 +3095,7 @@
     "direkte_anskaffelse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "kvitsoy.json"
   },
   {
@@ -3109,7 +3110,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "bokn.json"
   },
   {
@@ -3169,7 +3170,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "tysvaer.json"
   },
   {
@@ -3248,7 +3249,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "karmoy.json"
   },
   {
@@ -3263,7 +3264,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "utsira.json"
   },
   {
@@ -3323,7 +3324,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "vindafjord.json"
   },
   {
@@ -3391,7 +3392,7 @@
     "direkte_anskaffelse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "kristiansund.json"
   },
   {
@@ -3458,7 +3459,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "molde.json"
   },
   {
@@ -3537,7 +3538,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "alesund.json"
   },
   {
@@ -3615,7 +3616,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "vanylven.json"
   },
   {
@@ -3657,7 +3658,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "sande.json"
   },
   {
@@ -3730,7 +3731,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "ulstein.json"
   },
   {
@@ -3779,7 +3780,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "hareid.json"
   },
   {
@@ -3821,7 +3822,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "orsta.json"
   },
   {
@@ -3858,7 +3859,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "stranda.json"
   },
   {
@@ -3889,7 +3890,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "sykkylven.json"
   },
   {
@@ -3968,7 +3969,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "sula.json"
   },
   {
@@ -3998,7 +3999,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "giske.json"
   },
   {
@@ -4065,7 +4066,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "vestnes.json"
   },
   {
@@ -4089,7 +4090,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "rauma.json"
   },
   {
@@ -4113,7 +4114,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "aukra.json"
   },
   {
@@ -4150,7 +4151,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "averoy.json"
   },
   {
@@ -4205,7 +4206,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "gjemnes.json"
   },
   {
@@ -4229,7 +4230,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "tingvoll.json"
   },
   {
@@ -4260,7 +4261,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "sunndal.json"
   },
   {
@@ -4291,7 +4292,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "surnadal.json"
   },
   {
@@ -4315,7 +4316,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "smola.json"
   },
   {
@@ -4345,7 +4346,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "aure.json"
   },
   {
@@ -4424,7 +4425,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "volda.json"
   },
   {
@@ -4448,7 +4449,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "fjord.json"
   },
   {
@@ -4485,7 +4486,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "hustadvika.json"
   },
   {
@@ -4565,7 +4566,7 @@
     "direkte_anskaffelse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "haram.json"
   },
   {
@@ -4644,7 +4645,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "bodo.json"
   },
   {
@@ -4723,7 +4724,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "narvik.json"
   },
   {
@@ -4759,7 +4760,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "bindal.json"
   },
   {
@@ -4774,7 +4775,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "somna.json"
   },
   {
@@ -4817,7 +4818,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "bronnoy.json"
   },
   {
@@ -4832,7 +4833,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "vega.json"
   },
   {
@@ -4847,7 +4848,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "vevelstad.json"
   },
   {
@@ -4926,7 +4927,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "alstahaug.json"
   },
   {
@@ -4968,7 +4969,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "leirfjord.json"
   },
   {
@@ -5047,7 +5048,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "vefsn.json"
   },
   {
@@ -5123,7 +5124,7 @@
     }
    ],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "grane.json"
   },
   {
@@ -5199,7 +5200,7 @@
     }
    ],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "hattfjelldal.json"
   },
   {
@@ -5278,7 +5279,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "donna.json"
   },
   {
@@ -5293,7 +5294,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "nesna.json"
   },
   {
@@ -5335,7 +5336,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "hemnes.json"
   },
   {
@@ -5414,7 +5415,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "rana.json"
   },
   {
@@ -5429,7 +5430,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "luroy.json"
   },
   {
@@ -5444,7 +5445,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "traena.json"
   },
   {
@@ -5522,7 +5523,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "rodoy.json"
   },
   {
@@ -5600,7 +5601,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "meloy.json"
   },
   {
@@ -5642,7 +5643,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "gildeskal.json"
   },
   {
@@ -5666,7 +5667,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "beiarn.json"
   },
   {
@@ -5709,7 +5710,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "saltdal.json"
   },
   {
@@ -5787,7 +5788,7 @@
    "signaler": [
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "fauske.json"
   },
   {
@@ -5797,13 +5798,43 @@
     "nivaa": "kommune",
     "kommunenummer": "1845"
    },
-   "sum_kjent_kontraktsverdi_nok": 450000000.0,
-   "antall_kunngjoringer": 1,
-   "antall_leverandorer": 1,
+   "sum_kjent_kontraktsverdi_nok": 742015500.0,
+   "antall_kunngjoringer": 2,
+   "antall_leverandorer": 6,
    "storste_leverandorer": [
     {
      "orgnr": "970896856",
      "navn": "KLP SKADEFORSIKRING AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "995754606",
+     "navn": "CONSTO AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "990749655",
+     "navn": "HENT AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "925502766",
+     "navn": "VOLT ENTREPRENØR AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "987597887",
+     "navn": "GUNVALD JOHANSEN BYGG AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "986798676",
+     "navn": "LAG ENTREPRENØR AS",
      "sum_alene_nok": 0,
      "antall_kontrakter": 1
     }
@@ -5811,7 +5842,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "sorfold.json"
   },
   {
@@ -5853,7 +5884,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "steigen.json"
   },
   {
@@ -5931,7 +5962,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "lodingen.json"
   },
   {
@@ -5946,7 +5977,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "evenes-evenassi-suohkan.json"
   },
   {
@@ -6024,7 +6055,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "rost.json"
   },
   {
@@ -6066,7 +6097,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "vaeroy.json"
   },
   {
@@ -6081,7 +6112,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "flakstad.json"
   },
   {
@@ -6141,7 +6172,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "vestvagoy.json"
   },
   {
@@ -6166,7 +6197,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "vagan.json"
   },
   {
@@ -6227,7 +6258,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "hadsel.json"
   },
   {
@@ -6242,7 +6273,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "bo.json"
   },
   {
@@ -6320,7 +6351,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "oksnes.json"
   },
   {
@@ -6398,7 +6429,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "sortland-suortta-souhkan.json"
   },
   {
@@ -6477,7 +6508,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "andoy.json"
   },
   {
@@ -6492,7 +6523,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "moskenes.json"
   },
   {
@@ -6507,7 +6538,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "habmera-suohkan-hamaroy.json"
   },
   {
@@ -6586,7 +6617,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "halden.json"
   },
   {
@@ -6666,7 +6697,7 @@
     "direkte_anskaffelse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "moss.json"
   },
   {
@@ -6745,7 +6776,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "sarpsborg.json"
   },
   {
@@ -6824,7 +6855,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "hvaler.json"
   },
   {
@@ -6903,7 +6934,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "rade.json"
   },
   {
@@ -6945,7 +6976,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "skiptvet.json"
   },
   {
@@ -7024,7 +7055,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "indre-ostfold.json"
   },
   {
@@ -7034,9 +7065,9 @@
     "nivaa": "kommune",
     "kommunenummer": "3120"
    },
-   "sum_kjent_kontraktsverdi_nok": 518100000.0,
-   "antall_kunngjoringer": 12,
-   "antall_leverandorer": 67,
+   "sum_kjent_kontraktsverdi_nok": 547300000.0,
+   "antall_kunngjoringer": 17,
+   "antall_leverandorer": 78,
    "storste_leverandorer": [
     {
      "orgnr": "981891341",
@@ -7102,7 +7133,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "rakkestad.json"
   },
   {
@@ -7180,7 +7211,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "marker.json"
   },
   {
@@ -7222,7 +7253,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "aremark.json"
   },
   {
@@ -7232,9 +7263,9 @@
     "nivaa": "kommune",
     "kommunenummer": "3207"
    },
-   "sum_kjent_kontraktsverdi_nok": 4570002534.0,
-   "antall_kunngjoringer": 20,
-   "antall_leverandorer": 29,
+   "sum_kjent_kontraktsverdi_nok": 4578362534.0,
+   "antall_kunngjoringer": 21,
+   "antall_leverandorer": 30,
    "storste_leverandorer": [
     {
      "orgnr": "991124810",
@@ -7301,7 +7332,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "nordre-follo.json"
   },
   {
@@ -7361,7 +7392,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "ullensaker.json"
   },
   {
@@ -7440,7 +7471,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "nesodden.json"
   },
   {
@@ -7519,7 +7550,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "frogn.json"
   },
   {
@@ -7597,7 +7628,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "vestby.json"
   },
   {
@@ -7676,7 +7707,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "as.json"
   },
   {
@@ -7755,7 +7786,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "enebakk.json"
   },
   {
@@ -7834,7 +7865,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "lorenskog.json"
   },
   {
@@ -7913,7 +7944,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "raelingen.json"
   },
   {
@@ -7991,7 +8022,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "aurskog-holand.json"
   },
   {
@@ -8063,7 +8094,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "nes.json"
   },
   {
@@ -8099,7 +8130,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "gjerdrum.json"
   },
   {
@@ -8178,7 +8209,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "nittedal.json"
   },
   {
@@ -8257,7 +8288,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "lunner.json"
   },
   {
@@ -8336,7 +8367,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "jevnaker.json"
   },
   {
@@ -8372,7 +8403,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "nannestad.json"
   },
   {
@@ -8408,7 +8439,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "eidsvoll.json"
   },
   {
@@ -8444,7 +8475,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "hurdal.json"
   },
   {
@@ -8517,7 +8548,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "kongsberg.json"
   },
   {
@@ -8596,7 +8627,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "ringerike.json"
   },
   {
@@ -8648,7 +8679,7 @@
     }
    ],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "hole.json"
   },
   {
@@ -8727,7 +8758,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "lier.json"
   },
   {
@@ -8805,7 +8836,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "ovre-eiker.json"
   },
   {
@@ -8884,7 +8915,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "modum.json"
   },
   {
@@ -8962,7 +8993,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "krodsherad.json"
   },
   {
@@ -9041,7 +9072,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "fla.json"
   },
   {
@@ -9119,7 +9150,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "nesbyen.json"
   },
   {
@@ -9198,7 +9229,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "gol.json"
   },
   {
@@ -9258,7 +9289,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "hemsedal.json"
   },
   {
@@ -9301,7 +9332,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "al.json"
   },
   {
@@ -9380,7 +9411,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "hol.json"
   },
   {
@@ -9417,7 +9448,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "sigdal.json"
   },
   {
@@ -9465,7 +9496,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "flesberg.json"
   },
   {
@@ -9502,7 +9533,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "rollag.json"
   },
   {
@@ -9517,7 +9548,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "nore-og-uvdal.json"
   },
   {
@@ -9527,9 +9558,9 @@
     "nivaa": "kommune",
     "kommunenummer": "3401"
    },
-   "sum_kjent_kontraktsverdi_nok": 3071300000.0,
-   "antall_kunngjoringer": 30,
-   "antall_leverandorer": 103,
+   "sum_kjent_kontraktsverdi_nok": 3079300000.0,
+   "antall_kunngjoringer": 31,
+   "antall_leverandorer": 104,
    "storste_leverandorer": [
     {
      "orgnr": "965336796",
@@ -9595,7 +9626,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "kongsvinger.json"
   },
   {
@@ -9675,7 +9706,7 @@
     "direkte_anskaffelse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "hamar.json"
   },
   {
@@ -9753,7 +9784,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "lillehammer.json"
   },
   {
@@ -9763,9 +9794,9 @@
     "nivaa": "kommune",
     "kommunenummer": "3407"
    },
-   "sum_kjent_kontraktsverdi_nok": 1581805656.0,
-   "antall_kunngjoringer": 23,
-   "antall_leverandorer": 47,
+   "sum_kjent_kontraktsverdi_nok": 1748247548.0,
+   "antall_kunngjoringer": 27,
+   "antall_leverandorer": 52,
    "storste_leverandorer": [
     {
      "orgnr": "927384302",
@@ -9783,6 +9814,12 @@
      "orgnr": "945757280",
      "navn": "Brødrene Dahl A/S",
      "sum_alene_nok": 63727808.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "975872378",
+     "navn": "MASKE AS",
+     "sum_alene_nok": 12000000.0,
      "antall_kontrakter": 1
     },
     {
@@ -9820,19 +9857,13 @@
      "navn": "VOLVO NORGE AS",
      "sum_alene_nok": 3069800.0,
      "antall_kontrakter": 1
-    },
-    {
-     "orgnr": "911608103",
-     "navn": "FELLESKJØPET AGRI SA",
-     "sum_alene_nok": 2861700.0,
-     "antall_kontrakter": 1
     }
    ],
    "signaler": [
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "gjovik.json"
   },
   {
@@ -9911,7 +9942,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "ringsaker.json"
   },
   {
@@ -9990,7 +10021,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "loten.json"
   },
   {
@@ -10069,7 +10100,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "stange.json"
   },
   {
@@ -10079,9 +10110,9 @@
     "nivaa": "kommune",
     "kommunenummer": "3414"
    },
-   "sum_kjent_kontraktsverdi_nok": 1825800000.0,
-   "antall_kunngjoringer": 19,
-   "antall_leverandorer": 41,
+   "sum_kjent_kontraktsverdi_nok": 1833800000.0,
+   "antall_kunngjoringer": 20,
+   "antall_leverandorer": 42,
    "storste_leverandorer": [
     {
      "orgnr": "924358432",
@@ -10148,7 +10179,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "nord-odal.json"
   },
   {
@@ -10158,9 +10189,9 @@
     "nivaa": "kommune",
     "kommunenummer": "3415"
    },
-   "sum_kjent_kontraktsverdi_nok": 1609800000.0,
-   "antall_kunngjoringer": 21,
-   "antall_leverandorer": 49,
+   "sum_kjent_kontraktsverdi_nok": 1617800000.0,
+   "antall_kunngjoringer": 22,
+   "antall_leverandorer": 50,
    "storste_leverandorer": [
     {
      "orgnr": "965336796",
@@ -10226,7 +10257,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "sor-odal.json"
   },
   {
@@ -10236,9 +10267,9 @@
     "nivaa": "kommune",
     "kommunenummer": "3416"
    },
-   "sum_kjent_kontraktsverdi_nok": 860200000.0,
-   "antall_kunngjoringer": 17,
-   "antall_leverandorer": 47,
+   "sum_kjent_kontraktsverdi_nok": 868200000.0,
+   "antall_kunngjoringer": 18,
+   "antall_leverandorer": 48,
    "storste_leverandorer": [
     {
      "orgnr": "965336796",
@@ -10304,7 +10335,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "eidskog.json"
   },
   {
@@ -10314,9 +10345,9 @@
     "nivaa": "kommune",
     "kommunenummer": "3417"
    },
-   "sum_kjent_kontraktsverdi_nok": 1955400000.0,
-   "antall_kunngjoringer": 22,
-   "antall_leverandorer": 54,
+   "sum_kjent_kontraktsverdi_nok": 1963400000.0,
+   "antall_kunngjoringer": 23,
+   "antall_leverandorer": 55,
    "storste_leverandorer": [
     {
      "orgnr": "965336796",
@@ -10382,7 +10413,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "grue.json"
   },
   {
@@ -10392,9 +10423,9 @@
     "nivaa": "kommune",
     "kommunenummer": "3418"
    },
-   "sum_kjent_kontraktsverdi_nok": 1819800000.0,
-   "antall_kunngjoringer": 20,
-   "antall_leverandorer": 48,
+   "sum_kjent_kontraktsverdi_nok": 1827800000.0,
+   "antall_kunngjoringer": 21,
+   "antall_leverandorer": 49,
    "storste_leverandorer": [
     {
      "orgnr": "965336796",
@@ -10460,7 +10491,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "asnes.json"
   },
   {
@@ -10470,9 +10501,9 @@
     "nivaa": "kommune",
     "kommunenummer": "3420"
    },
-   "sum_kjent_kontraktsverdi_nok": 145000000.0,
-   "antall_kunngjoringer": 7,
-   "antall_leverandorer": 7,
+   "sum_kjent_kontraktsverdi_nok": 189000000.0,
+   "antall_kunngjoringer": 8,
+   "antall_leverandorer": 10,
    "storste_leverandorer": [
     {
      "orgnr": "914183332",
@@ -10515,12 +10546,30 @@
      "navn": "GJENSIDIGE FORSIKRING ASA",
      "sum_alene_nok": 0,
      "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "931109413",
+     "navn": "VIVA BEMANNING AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "998058643",
+     "navn": "KLETOR AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "932222140",
+     "navn": "KONSTALI HELSENOR AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
     }
    ],
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "elverum.json"
   },
   {
@@ -10548,7 +10597,7 @@
     }
    ],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "trysil.json"
   },
   {
@@ -10563,7 +10612,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "amot.json"
   },
   {
@@ -10578,7 +10627,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "stor-elvdal.json"
   },
   {
@@ -10593,7 +10642,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "rendalen.json"
   },
   {
@@ -10608,7 +10657,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "engerdal.json"
   },
   {
@@ -10632,7 +10681,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "tolga.json"
   },
   {
@@ -10647,7 +10696,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "tynset.json"
   },
   {
@@ -10662,7 +10711,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "alvdal.json"
   },
   {
@@ -10677,7 +10726,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "folldal.json"
   },
   {
@@ -10692,7 +10741,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "os.json"
   },
   {
@@ -10732,7 +10781,7 @@
     }
    ],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "dovre.json"
   },
   {
@@ -10781,7 +10830,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "lesja.json"
   },
   {
@@ -10833,7 +10882,7 @@
     }
    ],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "skjak.json"
   },
   {
@@ -10888,7 +10937,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "lom.json"
   },
   {
@@ -10955,7 +11004,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "vaga.json"
   },
   {
@@ -10998,7 +11047,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "nord-fron.json"
   },
   {
@@ -11065,7 +11114,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "sel.json"
   },
   {
@@ -11144,7 +11193,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "sor-fron.json"
   },
   {
@@ -11223,7 +11272,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "ringebu.json"
   },
   {
@@ -11247,7 +11296,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "oyer.json"
   },
   {
@@ -11271,7 +11320,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "gausdal.json"
   },
   {
@@ -11331,7 +11380,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "ostre-toten.json"
   },
   {
@@ -11385,7 +11434,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "vestre-toten.json"
   },
   {
@@ -11395,9 +11444,9 @@
     "nivaa": "kommune",
     "kommunenummer": "3446"
    },
-   "sum_kjent_kontraktsverdi_nok": 1253045000.0,
-   "antall_kunngjoringer": 15,
-   "antall_leverandorer": 48,
+   "sum_kjent_kontraktsverdi_nok": 1370045000.0,
+   "antall_kunngjoringer": 16,
+   "antall_leverandorer": 49,
    "storste_leverandorer": [
     {
      "orgnr": "983469094",
@@ -11464,7 +11513,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "gran.json"
   },
   {
@@ -11532,7 +11581,7 @@
     "direkte_anskaffelse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "sondre-land.json"
   },
   {
@@ -11592,7 +11641,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "nordre-land.json"
   },
   {
@@ -11602,9 +11651,9 @@
     "nivaa": "kommune",
     "kommunenummer": "3449"
    },
-   "sum_kjent_kontraktsverdi_nok": 4000000.0,
-   "antall_kunngjoringer": 3,
-   "antall_leverandorer": 3,
+   "sum_kjent_kontraktsverdi_nok": 121000000.0,
+   "antall_kunngjoringer": 4,
+   "antall_leverandorer": 4,
    "storste_leverandorer": [
     {
      "orgnr": "897747502",
@@ -11623,13 +11672,19 @@
      "navn": "GJENSIDIGE FORSIKRING ASA",
      "sum_alene_nok": 0,
      "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "937162103",
+     "navn": "HEPRO AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
     }
    ],
    "signaler": [
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "sor-aurdal.json"
   },
   {
@@ -11639,9 +11694,9 @@
     "nivaa": "kommune",
     "kommunenummer": "3450"
    },
-   "sum_kjent_kontraktsverdi_nok": 0,
-   "antall_kunngjoringer": 2,
-   "antall_leverandorer": 2,
+   "sum_kjent_kontraktsverdi_nok": 117000000.0,
+   "antall_kunngjoringer": 3,
+   "antall_leverandorer": 3,
    "storste_leverandorer": [
     {
      "orgnr": "985279721",
@@ -11654,12 +11709,18 @@
      "navn": "GJENSIDIGE FORSIKRING ASA",
      "sum_alene_nok": 0,
      "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "937162103",
+     "navn": "HEPRO AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
     }
    ],
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "etnedal.json"
   },
   {
@@ -11669,9 +11730,9 @@
     "nivaa": "kommune",
     "kommunenummer": "3451"
    },
-   "sum_kjent_kontraktsverdi_nok": 0,
-   "antall_kunngjoringer": 2,
-   "antall_leverandorer": 2,
+   "sum_kjent_kontraktsverdi_nok": 117000000.0,
+   "antall_kunngjoringer": 3,
+   "antall_leverandorer": 3,
    "storste_leverandorer": [
     {
      "orgnr": "985279721",
@@ -11684,12 +11745,18 @@
      "navn": "GJENSIDIGE FORSIKRING ASA",
      "sum_alene_nok": 0,
      "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "937162103",
+     "navn": "HEPRO AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
     }
    ],
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "nord-aurdal.json"
   },
   {
@@ -11699,9 +11766,9 @@
     "nivaa": "kommune",
     "kommunenummer": "3452"
    },
-   "sum_kjent_kontraktsverdi_nok": 0,
-   "antall_kunngjoringer": 2,
-   "antall_leverandorer": 2,
+   "sum_kjent_kontraktsverdi_nok": 117000000.0,
+   "antall_kunngjoringer": 3,
+   "antall_leverandorer": 3,
    "storste_leverandorer": [
     {
      "orgnr": "985279721",
@@ -11714,12 +11781,18 @@
      "navn": "GJENSIDIGE FORSIKRING ASA",
      "sum_alene_nok": 0,
      "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "937162103",
+     "navn": "HEPRO AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
     }
    ],
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "vestre-slidre.json"
   },
   {
@@ -11729,9 +11802,9 @@
     "nivaa": "kommune",
     "kommunenummer": "3453"
    },
-   "sum_kjent_kontraktsverdi_nok": 0,
-   "antall_kunngjoringer": 2,
-   "antall_leverandorer": 2,
+   "sum_kjent_kontraktsverdi_nok": 117000000.0,
+   "antall_kunngjoringer": 3,
+   "antall_leverandorer": 3,
    "storste_leverandorer": [
     {
      "orgnr": "985279721",
@@ -11744,12 +11817,18 @@
      "navn": "GJENSIDIGE FORSIKRING ASA",
      "sum_alene_nok": 0,
      "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "937162103",
+     "navn": "HEPRO AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
     }
    ],
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "oystre-slidre.json"
   },
   {
@@ -11759,9 +11838,9 @@
     "nivaa": "kommune",
     "kommunenummer": "3454"
    },
-   "sum_kjent_kontraktsverdi_nok": 0,
-   "antall_kunngjoringer": 2,
-   "antall_leverandorer": 2,
+   "sum_kjent_kontraktsverdi_nok": 117000000.0,
+   "antall_kunngjoringer": 3,
+   "antall_leverandorer": 3,
    "storste_leverandorer": [
     {
      "orgnr": "985279721",
@@ -11774,12 +11853,18 @@
      "navn": "GJENSIDIGE FORSIKRING ASA",
      "sum_alene_nok": 0,
      "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "937162103",
+     "navn": "HEPRO AS",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
     }
    ],
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "vang.json"
   },
   {
@@ -11789,9 +11874,9 @@
     "nivaa": "kommune",
     "kommunenummer": "3901"
    },
-   "sum_kjent_kontraktsverdi_nok": 1443600000.0,
-   "antall_kunngjoringer": 22,
-   "antall_leverandorer": 67,
+   "sum_kjent_kontraktsverdi_nok": 1446300000.0,
+   "antall_kunngjoringer": 23,
+   "antall_leverandorer": 68,
    "storste_leverandorer": [
     {
      "orgnr": "910478656",
@@ -11842,15 +11927,15 @@
      "antall_kontrakter": 1
     },
     {
-     "orgnr": "984674104",
-     "navn": "VOLMAX AS",
-     "sum_alene_nok": 2600000.0,
+     "orgnr": "927901048",
+     "navn": "KREDINOR AS",
+     "sum_alene_nok": 2700000.0,
      "antall_kontrakter": 1
     },
     {
-     "orgnr": "982410339",
-     "navn": "VISMA ENTERPRISE AS",
-     "sum_alene_nok": 2500000.0,
+     "orgnr": "984674104",
+     "navn": "VOLMAX AS",
+     "sum_alene_nok": 2600000.0,
      "antall_kontrakter": 1
     }
    ],
@@ -11858,7 +11943,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "horten.json"
   },
   {
@@ -11936,7 +12021,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "holmestrand.json"
   },
   {
@@ -12015,7 +12100,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "tonsberg.json"
   },
   {
@@ -12095,7 +12180,7 @@
     "direkte_anskaffelse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "sandefjord.json"
   },
   {
@@ -12156,7 +12241,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "larvik.json"
   },
   {
@@ -12235,7 +12320,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "faerder.json"
   },
   {
@@ -12250,7 +12335,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "porsgrunn.json"
   },
   {
@@ -12328,7 +12413,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "skien.json"
   },
   {
@@ -12388,7 +12473,7 @@
    "signaler": [
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "notodden.json"
   },
   {
@@ -12403,7 +12488,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "siljan.json"
   },
   {
@@ -12452,7 +12537,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "bamble.json"
   },
   {
@@ -12524,7 +12609,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "kragero.json"
   },
   {
@@ -12579,7 +12664,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "drangedal.json"
   },
   {
@@ -12658,7 +12743,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "nome.json"
   },
   {
@@ -12668,10 +12753,16 @@
     "nivaa": "kommune",
     "kommunenummer": "4020"
    },
-   "sum_kjent_kontraktsverdi_nok": 1158640000.0,
-   "antall_kunngjoringer": 8,
-   "antall_leverandorer": 13,
+   "sum_kjent_kontraktsverdi_nok": 1194860000.0,
+   "antall_kunngjoringer": 10,
+   "antall_leverandorer": 16,
    "storste_leverandorer": [
+    {
+     "orgnr": "819075832",
+     "navn": "ERIK TANCHE NILSSEN AS",
+     "sum_alene_nok": 28220000.0,
+     "antall_kontrakter": 1
+    },
     {
      "orgnr": "922308055",
      "navn": "SIKRI AS",
@@ -12725,12 +12816,6 @@
      "navn": "ONEMED AS",
      "sum_alene_nok": 0,
      "antall_kontrakter": 1
-    },
-    {
-     "orgnr": "983044778",
-     "navn": "APOTEK 1 GRUPPEN AS",
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 1
     }
    ],
    "signaler": [
@@ -12738,7 +12823,7 @@
     "direkte_anskaffelse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "midt-telemark.json"
   },
   {
@@ -12792,7 +12877,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "seljord.json"
   },
   {
@@ -12807,7 +12892,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "hjartdal.json"
   },
   {
@@ -12886,7 +12971,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "tinn.json"
   },
   {
@@ -12940,7 +13025,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "kviteseid.json"
   },
   {
@@ -12994,7 +13079,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "nissedal.json"
   },
   {
@@ -13009,7 +13094,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "fyresdal.json"
   },
   {
@@ -13087,7 +13172,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "tokke.json"
   },
   {
@@ -13167,7 +13252,7 @@
     "direkte_anskaffelse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "vinje.json"
   },
   {
@@ -13197,7 +13282,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "risor.json"
   },
   {
@@ -13276,7 +13361,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "grimstad.json"
   },
   {
@@ -13355,7 +13440,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "arendal.json"
   },
   {
@@ -13434,7 +13519,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "lindesnes.json"
   },
   {
@@ -13513,7 +13598,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "farsund.json"
   },
   {
@@ -13592,7 +13677,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "flekkefjord.json"
   },
   {
@@ -13659,7 +13744,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "gjerstad.json"
   },
   {
@@ -13689,7 +13774,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "vegarshei.json"
   },
   {
@@ -13768,7 +13853,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "tvedestrand.json"
   },
   {
@@ -13805,7 +13890,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "froland.json"
   },
   {
@@ -13884,7 +13969,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "lillesand.json"
   },
   {
@@ -13963,7 +14048,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "birkenes.json"
   },
   {
@@ -13993,7 +14078,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "amli.json"
   },
   {
@@ -14072,7 +14157,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "iveland.json"
   },
   {
@@ -14103,7 +14188,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "evje-og-hornnes.json"
   },
   {
@@ -14118,7 +14203,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "bygland.json"
   },
   {
@@ -14149,7 +14234,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "valle.json"
   },
   {
@@ -14198,7 +14283,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "bykle.json"
   },
   {
@@ -14277,7 +14362,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "vennesla.json"
   },
   {
@@ -14356,7 +14441,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "aseral.json"
   },
   {
@@ -14371,7 +14456,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "lyngdal.json"
   },
   {
@@ -14386,7 +14471,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "haegebostad.json"
   },
   {
@@ -14465,7 +14550,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "kvinesdal.json"
   },
   {
@@ -14532,7 +14617,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "sirdal.json"
   },
   {
@@ -14563,7 +14648,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "kinn.json"
   },
   {
@@ -14623,7 +14708,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "etne.json"
   },
   {
@@ -14701,7 +14786,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "sveio.json"
   },
   {
@@ -14779,7 +14864,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "bomlo.json"
   },
   {
@@ -14858,7 +14943,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "stord.json"
   },
   {
@@ -14936,7 +15021,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "fitjar.json"
   },
   {
@@ -15015,7 +15100,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "tysnes.json"
   },
   {
@@ -15094,7 +15179,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "kvinnherad.json"
   },
   {
@@ -15173,7 +15258,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "ullensvang.json"
   },
   {
@@ -15240,7 +15325,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "eidfjord.json"
   },
   {
@@ -15255,7 +15340,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "ulvik.json"
   },
   {
@@ -15334,7 +15419,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "voss.json"
   },
   {
@@ -15414,7 +15499,7 @@
     "direkte_anskaffelse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "kvam.json"
   },
   {
@@ -15492,7 +15577,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "samnanger.json"
   },
   {
@@ -15571,7 +15656,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "bjornafjorden.json"
   },
   {
@@ -15649,7 +15734,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "austevoll.json"
   },
   {
@@ -15728,7 +15813,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "oygarden.json"
   },
   {
@@ -15807,7 +15892,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "askoy.json"
   },
   {
@@ -15886,7 +15971,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "vaksdal.json"
   },
   {
@@ -15964,7 +16049,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "modalen.json"
   },
   {
@@ -16042,7 +16127,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "osteroy.json"
   },
   {
@@ -16052,9 +16137,9 @@
     "nivaa": "kommune",
     "kommunenummer": "4631"
    },
-   "sum_kjent_kontraktsverdi_nok": 3727001216.82,
-   "antall_kunngjoringer": 32,
-   "antall_leverandorer": 36,
+   "sum_kjent_kontraktsverdi_nok": 3737001216.82,
+   "antall_kunngjoringer": 33,
+   "antall_leverandorer": 39,
    "storste_leverandorer": [
     {
      "orgnr": "962116663",
@@ -16121,7 +16206,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "alver.json"
   },
   {
@@ -16199,7 +16284,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "austrheim.json"
   },
   {
@@ -16214,7 +16299,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "fedje.json"
   },
   {
@@ -16292,7 +16377,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "masfjorden.json"
   },
   {
@@ -16307,7 +16392,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "gulen.json"
   },
   {
@@ -16322,7 +16407,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "solund.json"
   },
   {
@@ -16347,7 +16432,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "hyllestad.json"
   },
   {
@@ -16372,7 +16457,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "hoyanger.json"
   },
   {
@@ -16387,7 +16472,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "vik.json"
   },
   {
@@ -16424,7 +16509,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "sogndal.json"
   },
   {
@@ -16439,7 +16524,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "aurland.json"
   },
   {
@@ -16454,7 +16539,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "laerdal.json"
   },
   {
@@ -16508,7 +16593,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "ardal.json"
   },
   {
@@ -16533,7 +16618,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "luster.json"
   },
   {
@@ -16548,7 +16633,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "askvoll.json"
   },
   {
@@ -16563,7 +16648,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "fjaler.json"
   },
   {
@@ -16642,7 +16727,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "sunnfjord.json"
   },
   {
@@ -16657,7 +16742,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "bremanger.json"
   },
   {
@@ -16736,7 +16821,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "stad.json"
   },
   {
@@ -16751,7 +16836,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "gloppen.json"
   },
   {
@@ -16830,7 +16915,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "stryn.json"
   },
   {
@@ -16908,7 +16993,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "steinkjer.json"
   },
   {
@@ -16987,7 +17072,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "namsos.json"
   },
   {
@@ -17030,7 +17115,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "froya.json"
   },
   {
@@ -17066,7 +17151,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "osen.json"
   },
   {
@@ -17145,7 +17230,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "oppdal.json"
   },
   {
@@ -17160,7 +17245,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "rennebu.json"
   },
   {
@@ -17175,7 +17260,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "roros.json"
   },
   {
@@ -17211,7 +17296,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "holtalen.json"
   },
   {
@@ -17247,7 +17332,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "midtre-gauldal.json"
   },
   {
@@ -17326,7 +17411,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "melhus.json"
   },
   {
@@ -17368,7 +17453,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "skaun.json"
   },
   {
@@ -17447,7 +17532,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "malvik.json"
   },
   {
@@ -17483,7 +17568,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "selbu.json"
   },
   {
@@ -17519,7 +17604,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "tydal.json"
   },
   {
@@ -17573,7 +17658,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "meraker.json"
   },
   {
@@ -17627,7 +17712,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "stjordal.json"
   },
   {
@@ -17681,7 +17766,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "frosta.json"
   },
   {
@@ -17760,7 +17845,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "levanger.json"
   },
   {
@@ -17838,7 +17923,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "verdal.json"
   },
   {
@@ -17916,7 +18001,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "snasa.json"
   },
   {
@@ -17994,7 +18079,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "lierne.json"
   },
   {
@@ -18072,7 +18157,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "royrvik.json"
   },
   {
@@ -18116,7 +18201,7 @@
     "direkte_anskaffelse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "namsskogan.json"
   },
   {
@@ -18194,7 +18279,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "grong.json"
   },
   {
@@ -18272,7 +18357,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "hoylandet.json"
   },
   {
@@ -18351,7 +18436,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "overhalla.json"
   },
   {
@@ -18429,7 +18514,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "flatanger.json"
   },
   {
@@ -18471,7 +18556,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "leka.json"
   },
   {
@@ -18549,7 +18634,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "inderoy.json"
   },
   {
@@ -18573,7 +18658,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "indre-fosen.json"
   },
   {
@@ -18652,7 +18737,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "heim.json"
   },
   {
@@ -18724,7 +18809,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "hitra.json"
   },
   {
@@ -18803,7 +18888,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "orland.json"
   },
   {
@@ -18818,7 +18903,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "afjord.json"
   },
   {
@@ -18896,7 +18981,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "orkland.json"
   },
   {
@@ -18974,7 +19059,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "naeroysund.json"
   },
   {
@@ -19004,7 +19089,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "rindal.json"
   },
   {
@@ -19083,7 +19168,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "harstad-harsttaid-suohkan.json"
   },
   {
@@ -19161,7 +19246,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "kvaefjord.json"
   },
   {
@@ -19185,7 +19270,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "dielddanuori-suohkan-tjeldsund.json"
   },
   {
@@ -19263,7 +19348,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "ibestad.json"
   },
   {
@@ -19287,7 +19372,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "gratangen.json"
   },
   {
@@ -19302,7 +19387,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "lavangen-loabaga-suohkan.json"
   },
   {
@@ -19381,7 +19466,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "bardu.json"
   },
   {
@@ -19403,7 +19488,7 @@
     }
    ],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "salangen.json"
   },
   {
@@ -19418,7 +19503,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "malselv.json"
   },
   {
@@ -19444,7 +19529,7 @@
     "direkte_anskaffelse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "sorreisa.json"
   },
   {
@@ -19510,7 +19595,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "dyroy.json"
   },
   {
@@ -19589,7 +19674,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "senja.json"
   },
   {
@@ -19619,7 +19704,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "balsfjord.json"
   },
   {
@@ -19629,10 +19714,16 @@
     "nivaa": "kommune",
     "kommunenummer": "5534"
    },
-   "sum_kjent_kontraktsverdi_nok": 8900000.0,
-   "antall_kunngjoringer": 1,
-   "antall_leverandorer": 1,
+   "sum_kjent_kontraktsverdi_nok": 33910000.0,
+   "antall_kunngjoringer": 2,
+   "antall_leverandorer": 2,
    "storste_leverandorer": [
+    {
+     "orgnr": "957076386",
+     "navn": "ENTREPRENØR HARALD NILSEN AS",
+     "sum_alene_nok": 25010000.0,
+     "antall_kontrakter": 1
+    },
     {
      "orgnr": "881894742",
      "navn": "WSP NORGE AS",
@@ -19644,7 +19735,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "karlsoy.json"
   },
   {
@@ -19669,7 +19760,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "lyngen-ivgu-suohkan-yykean-kunta.json"
   },
   {
@@ -19717,7 +19808,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "storfjord.json"
   },
   {
@@ -19732,7 +19823,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "gaivuona-suohkan-kafjord-kaivuonon-komuuni.json"
   },
   {
@@ -19754,7 +19845,7 @@
     }
    ],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "skjervoy.json"
   },
   {
@@ -19791,7 +19882,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "nordreisa.json"
   },
   {
@@ -19813,7 +19904,7 @@
     }
    ],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "kvaenangen.json"
   },
   {
@@ -19892,7 +19983,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "alta.json"
   },
   {
@@ -19934,7 +20025,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "hammerfest.json"
   },
   {
@@ -20012,7 +20103,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "sor-varanger.json"
   },
   {
@@ -20027,7 +20118,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "vadso.json"
   },
   {
@@ -20042,7 +20133,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "karasjoga-gielda-karasjok.json"
   },
   {
@@ -20057,7 +20148,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "guovdageainnu-suohkan-kautokeino.json"
   },
   {
@@ -20081,7 +20172,7 @@
    "signaler": [
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "loppa.json"
   },
   {
@@ -20096,7 +20187,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "hasvik.json"
   },
   {
@@ -20111,7 +20202,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "masoy.json"
   },
   {
@@ -20141,7 +20232,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "nordkapp.json"
   },
   {
@@ -20220,7 +20311,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "porsanger.json"
   },
   {
@@ -20235,7 +20326,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "lebesby.json"
   },
   {
@@ -20271,7 +20362,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "gamvik.json"
   },
   {
@@ -20286,7 +20377,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "deanu-gielda-tana.json"
   },
   {
@@ -20301,7 +20392,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "berlevag.json"
   },
   {
@@ -20316,7 +20407,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "batsfjord.json"
   },
   {
@@ -20344,7 +20435,7 @@
     }
    ],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "vardo.json"
   },
   {
@@ -20359,7 +20450,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "unjargga-gielda-nesseby.json"
   }
  ]

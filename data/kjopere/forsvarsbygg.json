@@ -8,10 +8,10 @@
   "kapittel": 1710
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-14",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
  "sum_kjent_kontraktsverdi_nok": 12261837197.65,
- "antall_kunngjoringer": 160,
+ "antall_kunngjoringer": 161,
  "leverandorer": [
   {
    "orgnr": "918836519",
@@ -69,10 +69,10 @@
    "navn": "ATEA AS",
    "land": "NOR",
    "sum_alene_nok": 500000000.0,
-   "antall_kontrakter": 1,
+   "antall_kontrakter": 2,
    "antall_delte": 0,
    "sum_delt_nok": 0,
-   "ett_tilbud": 0,
+   "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
    "andel_av_sum_alene": 0.0814
@@ -6153,13 +6153,27 @@
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "858240-2026",
+   "navn": "Competition - IT: Network and PC equipment",
+   "dato": "2026-11-25",
+   "leverandor": "976239997",
+   "belop_nok": null,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 13000.0
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "43 av 278 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.155,
+   "tekst": "44 av 279 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.158,
    "kilder": [
     "ted-sok"
    ],
@@ -7932,13 +7946,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Forsvarsbygg\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-14"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-14"
   }
  }
 }

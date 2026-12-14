@@ -8,10 +8,10 @@
   "kommunenummer": "3401"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-14",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 3071300000.0,
- "antall_kunngjoringer": 30,
+ "sum_kjent_kontraktsverdi_nok": 3079300000.0,
+ "antall_kunngjoringer": 31,
  "leverandorer": [
   {
    "orgnr": "965336796",
@@ -1338,6 +1338,19 @@
    "antall_kontrakter": 1,
    "antall_delte": 1,
    "sum_delt_nok": 240000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  },
+  {
+   "orgnr": "914806828",
+   "navn": "GC RIEBER MINERALS AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 8000000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -3125,13 +3138,26 @@
    "antall_tilbud": 9,
    "prosedyre": "restricted",
    "type": "can-social"
+  },
+  {
+   "kunngjoring": "858532-2026",
+   "navn": "Veisalt for municipalities and IKS in the Kongsvinger region 2026 - 2030.",
+   "dato": "2026-11-27",
+   "leverandor": "914806828",
+   "belop_nok": null,
+   "delt_verdi_nok": 8000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 8,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "11 av 134 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.082,
+   "tekst": "11 av 135 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.081,
    "kilder": [
     "ted-sok"
    ],
@@ -4173,6 +4199,17 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "914806828": {
+   "navn": "GC RIEBER MINERALS AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1910-06-30",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med kjemiske produkter",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -4180,13 +4217,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Kongsvinger kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-14"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-14"
   }
  }
 }

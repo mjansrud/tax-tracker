@@ -8,10 +8,10 @@
   "merknad": "Statlig selskap som får tilskudd eller kjøp over budsjettet og kjøper inn selv"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-14",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 59260103900.0,
- "antall_kunngjoringer": 75,
+ "sum_kjent_kontraktsverdi_nok": 59582103900.0,
+ "antall_kunngjoringer": 77,
  "leverandorer": [
   {
    "orgnr": "976239997",
@@ -24,7 +24,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.6482
+   "andel_av_sum_alene": 0.6411
   },
   {
    "orgnr": "926283227",
@@ -37,7 +37,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1891
+   "andel_av_sum_alene": 0.187
   },
   {
    "orgnr": "965336796",
@@ -50,7 +50,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0494
+   "andel_av_sum_alene": 0.0488
   },
   {
    "orgnr": "918719601",
@@ -63,7 +63,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0363
+   "andel_av_sum_alene": 0.0359
   },
   {
    "orgnr": "959069743",
@@ -76,7 +76,20 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.034
+   "andel_av_sum_alene": 0.0336
+  },
+  {
+   "orgnr": "984388659",
+   "navn": "PEPPES PIZZA AS",
+   "land": "NOR",
+   "sum_alene_nok": 72000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.011
   },
   {
    "orgnr": "936314783",
@@ -89,7 +102,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0105
+   "andel_av_sum_alene": 0.0104
   },
   {
    "orgnr": "986519807",
@@ -102,7 +115,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.01
+   "andel_av_sum_alene": 0.0099
   },
   {
    "orgnr": "912982785",
@@ -115,7 +128,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "SA",
-   "andel_av_sum_alene": 0.0093
+   "andel_av_sum_alene": 0.0092
   },
   {
    "orgnr": "951456306",
@@ -343,9 +356,9 @@
    "navn": "SOPRA STERIA AS",
    "land": "NOR",
    "sum_alene_nok": 0,
-   "antall_kontrakter": 2,
-   "antall_delte": 2,
-   "sum_delt_nok": 1214453900.0,
+   "antall_kontrakter": 3,
+   "antall_delte": 3,
+   "sum_delt_nok": 1464453900.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -2496,6 +2509,84 @@
    "antall_kontrakter": 1,
    "antall_delte": 1,
    "sum_delt_nok": 12000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "915888682",
+   "navn": "WINGMEN NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 250000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "933396576",
+   "navn": "TELENOR CYBERDEFENCE AS AVD FORNEBU",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 250000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "BEDR",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "917626952",
+   "navn": "SICRA AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 250000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "993062561",
+   "navn": "NETNORDIC NORWAY AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 250000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "993856886",
+   "navn": "NETSECURITY AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 250000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "982089549",
+   "navn": "MNEMONIC AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 250000000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -5427,13 +5518,117 @@
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "854353-2026",
+   "navn": "Overtime Food Pizza",
+   "dato": "2026-12-08",
+   "leverandor": "984388659",
+   "belop_nok": 72000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 14,
+   "antall_tilbud": 2,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "856592-2026",
+   "navn": "Avinor AS-T-193061-ITNS Security Contract",
+   "dato": "2026-11-26",
+   "leverandor": "910909088",
+   "belop_nok": null,
+   "delt_verdi_nok": 250000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 1,
+   "antall_tilbud": 7,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "856592-2026",
+   "navn": "Avinor AS-T-193061-ITNS Security Contract",
+   "dato": "2026-11-26",
+   "leverandor": "915888682",
+   "belop_nok": null,
+   "delt_verdi_nok": 250000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 1,
+   "antall_tilbud": 7,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "856592-2026",
+   "navn": "Avinor AS-T-193061-ITNS Security Contract",
+   "dato": "2026-11-26",
+   "leverandor": "933396576",
+   "belop_nok": null,
+   "delt_verdi_nok": 250000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 1,
+   "antall_tilbud": 7,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "856592-2026",
+   "navn": "Avinor AS-T-193061-ITNS Security Contract",
+   "dato": "2026-11-26",
+   "leverandor": "917626952",
+   "belop_nok": null,
+   "delt_verdi_nok": 250000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 1,
+   "antall_tilbud": 7,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "856592-2026",
+   "navn": "Avinor AS-T-193061-ITNS Security Contract",
+   "dato": "2026-11-26",
+   "leverandor": "993062561",
+   "belop_nok": null,
+   "delt_verdi_nok": 250000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 1,
+   "antall_tilbud": 7,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "856592-2026",
+   "navn": "Avinor AS-T-193061-ITNS Security Contract",
+   "dato": "2026-11-26",
+   "leverandor": "993856886",
+   "belop_nok": null,
+   "delt_verdi_nok": 250000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 1,
+   "antall_tilbud": 7,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "856592-2026",
+   "navn": "Avinor AS-T-193061-ITNS Security Contract",
+   "dato": "2026-11-26",
+   "leverandor": "982089549",
+   "belop_nok": null,
+   "delt_verdi_nok": 250000000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 1,
+   "antall_tilbud": 7,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "16 av 192 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.083,
+   "tekst": "16 av 200 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.08,
    "kilder": [
     "ted-sok"
    ],
@@ -5442,7 +5637,7 @@
   },
   {
    "type": "konsentrasjon",
-   "tekst": "ATEA AS har 65% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "tekst": "ATEA AS har 64% av kontraktsverdien som ikke er delt mellom flere leverandører.",
    "kilder": [
     "ted-sok"
    ],
@@ -7342,6 +7537,83 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "984388659": {
+   "navn": "PEPPES PIZZA AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2002-03-20",
+   "kommune": "OSLO",
+   "naering": "Drift av restauranter",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "915888682": {
+   "navn": "WINGMEN NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2015-09-01",
+   "kommune": "OSLO",
+   "naering": "Konsulentvirksomhet tilknyttet informasjonsteknologi og forvaltning og drift av it-systemer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "933396576": {
+   "navn": "TELENOR CYBERDEFENCE AS AVD FORNEBU",
+   "type": "BEDR",
+   "overordnet": "932975424",
+   "stiftet": null,
+   "kommune": null,
+   "naering": "Andre tjenester tilknyttet informasjonsteknologi",
+   "konkurs": null,
+   "under_avvikling": null,
+   "kilde": "brreg"
+  },
+  "917626952": {
+   "navn": "SICRA AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": null,
+   "naering": null,
+   "konkurs": null,
+   "under_avvikling": null,
+   "kilde": "brreg"
+  },
+  "993062561": {
+   "navn": "NETNORDIC NORWAY AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2008-09-02",
+   "kommune": "BÆRUM",
+   "naering": "Konsulentvirksomhet tilknyttet informasjonsteknologi og forvaltning og drift av it-systemer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "993856886": {
+   "navn": "NETSECURITY AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2009-02-24",
+   "kommune": "OSLO",
+   "naering": "Konsulentvirksomhet tilknyttet informasjonsteknologi og forvaltning og drift av it-systemer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "982089549": {
+   "navn": "MNEMONIC AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2000-05-05",
+   "kommune": "OSLO",
+   "naering": "Konsulentvirksomhet tilknyttet informasjonsteknologi og forvaltning og drift av it-systemer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -7349,13 +7621,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Avinor\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-14"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-14"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "generert": "2026-12-02",
+ "generert": "2026-12-14",
  "merknad": "Tildelt kontraktsverdi fra TED, ikke utbetalinger.",
  "kjopere": [
   {
@@ -9,9 +9,9 @@
     "departement": "Samferdselsdepartementet",
     "kapittel": 1320
    },
-   "sum_kjent_kontraktsverdi_nok": 58772809659.68,
-   "antall_kunngjoringer": 300,
-   "antall_leverandorer": 263,
+   "sum_kjent_kontraktsverdi_nok": 58773990459.68,
+   "antall_kunngjoringer": 301,
+   "antall_leverandorer": 264,
    "storste_leverandorer": [
     {
      "orgnr": "980332977",
@@ -78,7 +78,7 @@
     "lav_konkurranse",
     "direkte_anskaffelse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "statens-vegvesen.json"
   },
   {
@@ -104,7 +104,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "statens-vegvesen-ferjer.json"
   },
   {
@@ -184,7 +184,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "nye-veier.json"
   },
   {
@@ -195,9 +195,9 @@
     "kapittel": 1352,
     "merknad": "Jernbanedirektoratet kjøper infrastrukturtjenester av Bane NOR SF"
    },
-   "sum_kjent_kontraktsverdi_nok": 31158699979.0,
-   "antall_kunngjoringer": 95,
-   "antall_leverandorer": 252,
+   "sum_kjent_kontraktsverdi_nok": 31314699979.0,
+   "antall_kunngjoringer": 98,
+   "antall_leverandorer": 257,
    "storste_leverandorer": [
     {
      "orgnr": "962392687",
@@ -265,7 +265,7 @@
     "direkte_anskaffelse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "bane-nor.json"
   },
   {
@@ -344,7 +344,7 @@
     "lav_konkurranse",
     "direkte_anskaffelse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "statsbygg.json"
   },
   {
@@ -354,9 +354,9 @@
     "departement": "Forsvarsdepartementet",
     "kapittel": 1760
    },
-   "sum_kjent_kontraktsverdi_nok": 15286075200.0,
-   "antall_kunngjoringer": 67,
-   "antall_leverandorer": 94,
+   "sum_kjent_kontraktsverdi_nok": 15295075200.0,
+   "antall_kunngjoringer": 68,
+   "antall_leverandorer": 95,
    "storste_leverandorer": [
     {
      "orgnr": "976967631",
@@ -423,7 +423,7 @@
     "lav_konkurranse",
     "direkte_anskaffelse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "forsvarsmateriell.json"
   },
   {
@@ -434,7 +434,7 @@
     "kapittel": 1710
    },
    "sum_kjent_kontraktsverdi_nok": 12261837197.65,
-   "antall_kunngjoringer": 160,
+   "antall_kunngjoringer": 161,
    "antall_leverandorer": 184,
    "storste_leverandorer": [
     {
@@ -465,7 +465,7 @@
      "orgnr": "976239997",
      "navn": "ATEA AS",
      "sum_alene_nok": 500000000.0,
-     "antall_kontrakter": 1
+     "antall_kontrakter": 2
     },
     {
      "orgnr": "915372201",
@@ -502,7 +502,7 @@
     "lav_konkurranse",
     "direkte_anskaffelse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "forsvarsbygg.json"
   },
   {
@@ -581,7 +581,7 @@
     "lav_konkurranse",
     "direkte_anskaffelse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "forsvaret.json"
   },
   {
@@ -630,7 +630,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "nav.json"
   },
   {
@@ -709,7 +709,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "nav-ortopedi.json"
   },
   {
@@ -776,7 +776,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "nav-horsel.json"
   },
   {
@@ -856,7 +856,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "nav-hjelpemidler.json"
   },
   {
@@ -935,7 +935,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "nav-tiltak.json"
   },
   {
@@ -945,9 +945,9 @@
     "departement": "Justis- og beredskapsdepartementet",
     "kapittel": 440
    },
-   "sum_kjent_kontraktsverdi_nok": 7605807399.0,
-   "antall_kunngjoringer": 160,
-   "antall_leverandorer": 231,
+   "sum_kjent_kontraktsverdi_nok": 7752807331.0,
+   "antall_kunngjoringer": 163,
+   "antall_leverandorer": 233,
    "storste_leverandorer": [
     {
      "orgnr": "992009241",
@@ -992,6 +992,12 @@
      "antall_kontrakter": 6
     },
     {
+     "orgnr": null,
+     "navn": "SISQUAL WFM",
+     "sum_alene_nok": 144000000.0,
+     "antall_kontrakter": 1
+    },
+    {
      "orgnr": "935429447",
      "navn": "VIANOR AS",
      "sum_alene_nok": 140000000.0,
@@ -1002,19 +1008,13 @@
      "navn": "AVONOVA HELSE AS",
      "sum_alene_nok": 140000000.0,
      "antall_kontrakter": 1
-    },
-    {
-     "orgnr": "913470680",
-     "navn": "ACLIMA AS AVD DRAMMEN",
-     "sum_alene_nok": 125000000.0,
-     "antall_kontrakter": 1
     }
    ],
    "signaler": [
     "lav_konkurranse",
     "direkte_anskaffelse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "politiet.json"
   },
   {
@@ -1094,7 +1094,7 @@
     "direkte_anskaffelse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "skatteetaten.json"
   },
   {
@@ -1104,10 +1104,16 @@
     "departement": "Finansdepartementet",
     "kapittel": 1605
    },
-   "sum_kjent_kontraktsverdi_nok": 23530333486.0,
-   "antall_kunngjoringer": 27,
-   "antall_leverandorer": 152,
+   "sum_kjent_kontraktsverdi_nok": 25687333486.0,
+   "antall_kunngjoringer": 29,
+   "antall_leverandorer": 168,
    "storste_leverandorer": [
+    {
+     "orgnr": "988669695",
+     "navn": "AGENS AS",
+     "sum_alene_nok": 157000000.0,
+     "antall_kontrakter": 1
+    },
     {
      "orgnr": "984851006",
      "navn": "DNB BANK ASA",
@@ -1161,19 +1167,13 @@
      "navn": "VISMA AMILI AS",
      "sum_alene_nok": 4000000.0,
      "antall_kontrakter": 1
-    },
-    {
-     "orgnr": "977213193",
-     "navn": "MENON ECONOMICS AS",
-     "sum_alene_nok": 3000000.0,
-     "antall_kontrakter": 1
     }
    ],
    "signaler": [
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "dfo.json"
   },
   {
@@ -1184,9 +1184,9 @@
     "kapittel": 732,
     "merknad": "Felles innkjøp for de regionale helseforetakene"
    },
-   "sum_kjent_kontraktsverdi_nok": 14006417527.0,
-   "antall_kunngjoringer": 444,
-   "antall_leverandorer": 577,
+   "sum_kjent_kontraktsverdi_nok": 14019917527.0,
+   "antall_kunngjoringer": 446,
+   "antall_leverandorer": 582,
    "storste_leverandorer": [
     {
      "orgnr": "932310449",
@@ -1253,7 +1253,7 @@
     "lav_konkurranse",
     "direkte_anskaffelse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "sykehusinnkjop.json"
   },
   {
@@ -1332,7 +1332,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "sykehusbygg.json"
   },
   {
@@ -1411,7 +1411,7 @@
     "lav_konkurranse",
     "direkte_anskaffelse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "oslo-universitetssykehus.json"
   },
   {
@@ -1442,7 +1442,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "st-olavs.json"
   },
   {
@@ -1520,7 +1520,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "uio.json"
   },
   {
@@ -1599,7 +1599,7 @@
     "lav_konkurranse",
     "direkte_anskaffelse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "ntnu.json"
   },
   {
@@ -1678,7 +1678,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "uib.json"
   },
   {
@@ -1757,7 +1757,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "uit.json"
   },
   {
@@ -1836,7 +1836,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "kriminalomsorgen.json"
   },
   {
@@ -1915,7 +1915,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "udi.json"
   },
   {
@@ -1925,9 +1925,9 @@
     "departement": "Justis- og beredskapsdepartementet",
     "kapittel": 410
    },
-   "sum_kjent_kontraktsverdi_nok": 1771159674.75,
-   "antall_kunngjoringer": 42,
-   "antall_leverandorer": 32,
+   "sum_kjent_kontraktsverdi_nok": 1773214342.35,
+   "antall_kunngjoringer": 43,
+   "antall_leverandorer": 33,
    "storste_leverandorer": [
     {
      "orgnr": "976239997",
@@ -1994,7 +1994,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "domstolene.json"
   },
   {
@@ -2028,7 +2028,7 @@
     },
     {
      "orgnr": "931987291",
-     "navn": "SQUIRREL AS",
+     "navn": "FIKRA AS",
      "sum_alene_nok": 14500000.0,
      "antall_kontrakter": 1
     },
@@ -2073,7 +2073,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "helsedirektoratet.json"
   },
   {
@@ -2152,7 +2152,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "kystverket.json"
   },
   {
@@ -2219,7 +2219,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "lanekassen.json"
   },
   {
@@ -2298,7 +2298,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "digdir.json"
   },
   {
@@ -2377,7 +2377,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "jernbanedirektoratet.json"
   },
   {
@@ -2456,7 +2456,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "miljodirektoratet.json"
   },
   {
@@ -2523,7 +2523,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "mattilsynet.json"
   },
   {
@@ -2602,7 +2602,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "tolletaten.json"
   },
   {
@@ -2639,7 +2639,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "ssb.json"
   },
   {
@@ -2649,9 +2649,9 @@
     "departement": "Kommunal- og distriktsdepartementet",
     "kapittel": 595
    },
-   "sum_kjent_kontraktsverdi_nok": 419289674.0,
-   "antall_kunngjoringer": 17,
-   "antall_leverandorer": 14,
+   "sum_kjent_kontraktsverdi_nok": 421289674.0,
+   "antall_kunngjoringer": 18,
+   "antall_leverandorer": 15,
    "storste_leverandorer": [
     {
      "orgnr": "989958135",
@@ -2708,9 +2708,9 @@
      "antall_kontrakter": 1
     },
     {
-     "orgnr": null,
-     "navn": "Field Geospatial AS",
-     "sum_alene_nok": 0,
+     "orgnr": "920144950",
+     "navn": "SECURITAS AS",
+     "sum_alene_nok": 2000000.0,
      "antall_kontrakter": 1
     }
    ],
@@ -2718,7 +2718,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "kartverket.json"
   },
   {
@@ -2797,7 +2797,7 @@
     "lav_konkurranse",
     "direkte_anskaffelse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "havforskningsinstituttet.json"
   },
   {
@@ -2807,9 +2807,9 @@
     "departement": "Nærings- og fiskeridepartementet",
     "kapittel": 917
    },
-   "sum_kjent_kontraktsverdi_nok": 160494015.0,
-   "antall_kunngjoringer": 23,
-   "antall_leverandorer": 25,
+   "sum_kjent_kontraktsverdi_nok": 174494015.0,
+   "antall_kunngjoringer": 24,
+   "antall_leverandorer": 26,
    "storste_leverandorer": [
     {
      "orgnr": "923884661",
@@ -2826,6 +2826,12 @@
     {
      "orgnr": "985702071",
      "navn": "MIKSMASTER AS",
+     "sum_alene_nok": 14000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "914791723",
+     "navn": "ISS FACILITY SERVICES AS",
      "sum_alene_nok": 14000000.0,
      "antall_kontrakter": 1
     },
@@ -2864,19 +2870,13 @@
      "navn": "TERNHOLM AS",
      "sum_alene_nok": 2700000.0,
      "antall_kontrakter": 3
-    },
-    {
-     "orgnr": null,
-     "navn": "Innovative Auctions GmbH",
-     "sum_alene_nok": 2500000.0,
-     "antall_kontrakter": 1
     }
    ],
    "signaler": [
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "fiskeridirektoratet.json"
   },
   {
@@ -2919,7 +2919,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "arbeidstilsynet.json"
   },
   {
@@ -2998,7 +2998,7 @@
     "lav_konkurranse",
     "direkte_anskaffelse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "utenriksdepartementet.json"
   },
   {
@@ -3041,7 +3041,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "spk.json"
   },
   {
@@ -3051,9 +3051,9 @@
     "departement": "Helse- og omsorgsdepartementet",
     "kapittel": 732
    },
-   "sum_kjent_kontraktsverdi_nok": 12981183394.35,
-   "antall_kunngjoringer": 82,
-   "antall_leverandorer": 70,
+   "sum_kjent_kontraktsverdi_nok": 30697583394.35,
+   "antall_kunngjoringer": 85,
+   "antall_leverandorer": 87,
    "storste_leverandorer": [
     {
      "orgnr": "938333572",
@@ -3120,7 +3120,7 @@
     "lav_konkurranse",
     "direkte_anskaffelse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "helse-sor-ost.json"
   },
   {
@@ -3145,7 +3145,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "helse-vest.json"
   },
   {
@@ -3170,7 +3170,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "helse-nord.json"
   },
   {
@@ -3249,7 +3249,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "helse-midt-norge.json"
   },
   {
@@ -3328,7 +3328,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "oslomet.json"
   },
   {
@@ -3407,7 +3407,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "nmbu.json"
   },
   {
@@ -3485,7 +3485,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "nhh.json"
   },
   {
@@ -3564,7 +3564,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "uis.json"
   },
   {
@@ -3574,9 +3574,9 @@
     "departement": "Kunnskapsdepartementet",
     "kapittel": 260
    },
-   "sum_kjent_kontraktsverdi_nok": 42050150.0,
-   "antall_kunngjoringer": 8,
-   "antall_leverandorer": 27,
+   "sum_kjent_kontraktsverdi_nok": 49050150.0,
+   "antall_kunngjoringer": 9,
+   "antall_leverandorer": 29,
    "storste_leverandorer": [
     {
      "orgnr": "986251782",
@@ -3643,7 +3643,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "uia.json"
   },
   {
@@ -3721,7 +3721,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "usn.json"
   },
   {
@@ -3800,7 +3800,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "hvl.json"
   },
   {
@@ -3879,7 +3879,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "nord.json"
   },
   {
@@ -3957,7 +3957,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "inn.json"
   },
   {
@@ -4035,7 +4035,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "nve.json"
   },
   {
@@ -4044,9 +4044,9 @@
    "budsjett": {
     "kapittel": 858
    },
-   "sum_kjent_kontraktsverdi_nok": 926550000.0,
-   "antall_kunngjoringer": 19,
-   "antall_leverandorer": 31,
+   "sum_kjent_kontraktsverdi_nok": 929550000.0,
+   "antall_kunngjoringer": 20,
+   "antall_leverandorer": 32,
    "storste_leverandorer": [
     {
      "orgnr": "945098775",
@@ -4111,9 +4111,10 @@
    ],
    "signaler": [
     "lav_konkurranse",
+    "direkte_anskaffelse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "bufdir.json"
   },
   {
@@ -4190,7 +4191,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "imdi.json"
   },
   {
@@ -4199,9 +4200,9 @@
    "budsjett": {
     "kapittel": 220
    },
-   "sum_kjent_kontraktsverdi_nok": 929050000.0,
-   "antall_kunngjoringer": 9,
-   "antall_leverandorer": 32,
+   "sum_kjent_kontraktsverdi_nok": 945050000.0,
+   "antall_kunngjoringer": 10,
+   "antall_leverandorer": 34,
    "storste_leverandorer": [
     {
      "orgnr": "948639238",
@@ -4267,7 +4268,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "udir.json"
   },
   {
@@ -4345,7 +4346,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "dsb.json"
   },
   {
@@ -4423,7 +4424,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "fhi.json"
   },
   {
@@ -4437,7 +4438,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "riksantikvaren.json"
   },
   {
@@ -4515,7 +4516,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "sjofartsdirektoratet.json"
   },
   {
@@ -4529,7 +4530,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "luftfartstilsynet.json"
   },
   {
@@ -4607,7 +4608,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "norad.json"
   },
   {
@@ -4685,7 +4686,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "hkdir.json"
   },
   {
@@ -4733,7 +4734,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "statsforvalterne.json"
   },
   {
@@ -4781,7 +4782,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "kulturdirektoratet.json"
   },
   {
@@ -4860,7 +4861,7 @@
     "direkte_anskaffelse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "husbanken.json"
   },
   {
@@ -4938,7 +4939,7 @@
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "landbruksdirektoratet.json"
   },
   {
@@ -4952,7 +4953,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "nsm.json"
   },
   {
@@ -4966,7 +4967,7 @@
    "antall_leverandorer": 0,
    "storste_leverandorer": [],
    "signaler": [],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "brreg.json"
   },
   {
@@ -4976,9 +4977,9 @@
     "node": "mottaker-avinor",
     "merknad": "Statlig selskap som får tilskudd eller kjøp over budsjettet og kjøper inn selv"
    },
-   "sum_kjent_kontraktsverdi_nok": 59260103900.0,
-   "antall_kunngjoringer": 75,
-   "antall_leverandorer": 193,
+   "sum_kjent_kontraktsverdi_nok": 59582103900.0,
+   "antall_kunngjoringer": 77,
+   "antall_leverandorer": 200,
    "storste_leverandorer": [
     {
      "orgnr": "976239997",
@@ -5011,6 +5012,12 @@
      "antall_kontrakter": 2
     },
     {
+     "orgnr": "984388659",
+     "navn": "PEPPES PIZZA AS",
+     "sum_alene_nok": 72000000.0,
+     "antall_kontrakter": 1
+    },
+    {
      "orgnr": "936314783",
      "navn": "SYNOPTIK NORGE AS",
      "sum_alene_nok": 68000000.0,
@@ -5033,19 +5040,13 @@
      "navn": "GARTNER NORGE AS",
      "sum_alene_nok": 32000000.0,
      "antall_kontrakter": 1
-    },
-    {
-     "orgnr": "965919171",
-     "navn": "FORAAS OMRÅDESIKRING AS",
-     "sum_alene_nok": 30000000.0,
-     "antall_kontrakter": 1
     }
    ],
    "signaler": [
     "lav_konkurranse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "avinor.json"
   },
   {
@@ -5123,7 +5124,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "nrk.json"
   },
   {
@@ -5201,7 +5202,7 @@
    "signaler": [
     "lav_konkurranse"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "enova.json"
   },
   {
@@ -5211,9 +5212,9 @@
     "node": "tog-984661177",
     "merknad": "Statlig selskap som får tilskudd eller kjøp over budsjettet og kjøper inn selv"
    },
-   "sum_kjent_kontraktsverdi_nok": 23289629190.0,
-   "antall_kunngjoringer": 39,
-   "antall_leverandorer": 58,
+   "sum_kjent_kontraktsverdi_nok": 23433629190.0,
+   "antall_kunngjoringer": 41,
+   "antall_leverandorer": 60,
    "storste_leverandorer": [
     {
      "orgnr": "976239997",
@@ -5252,6 +5253,18 @@
      "antall_kontrakter": 1
     },
     {
+     "orgnr": "984388659",
+     "navn": "PEPPES PIZZA AS",
+     "sum_alene_nok": 72000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "orgnr": "995518333",
+     "navn": "BAMA STORKJØKKEN AS",
+     "sum_alene_nok": 72000000.0,
+     "antall_kontrakter": 1
+    },
+    {
      "orgnr": "936314783",
      "navn": "SYNOPTIK NORGE AS",
      "sum_alene_nok": 68000000.0,
@@ -5262,18 +5275,6 @@
      "navn": "INTERFLORA NORGE SA",
      "sum_alene_nok": 60000000.0,
      "antall_kontrakter": 1
-    },
-    {
-     "orgnr": "997060679",
-     "navn": "SNÅSAVANN AS",
-     "sum_alene_nok": 48000000.0,
-     "antall_kontrakter": 1
-    },
-    {
-     "orgnr": "976491696",
-     "navn": "KIWA AS",
-     "sum_alene_nok": 40000000.0,
-     "antall_kontrakter": 1
     }
    ],
    "signaler": [
@@ -5281,7 +5282,7 @@
     "direkte_anskaffelse",
     "konsentrasjon"
    ],
-   "sist_innhentet": "2026-12-02",
+   "sist_innhentet": "2026-12-14",
    "fil": "vy.json"
   }
  ]

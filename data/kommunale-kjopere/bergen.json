@@ -8,10 +8,10 @@
   "kommunenummer": "4601"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-14",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 9316197496.0,
- "antall_kunngjoringer": 115,
+ "sum_kjent_kontraktsverdi_nok": 9603714479.0,
+ "antall_kunngjoringer": 120,
  "leverandorer": [
   {
    "orgnr": "990749655",
@@ -24,7 +24,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.2652
+   "andel_av_sum_alene": 0.256
   },
   {
    "orgnr": "990269068",
@@ -37,7 +37,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0869
+   "andel_av_sum_alene": 0.0838
   },
   {
    "orgnr": "931190628",
@@ -50,7 +50,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0788
+   "andel_av_sum_alene": 0.0761
   },
   {
    "orgnr": "962116663",
@@ -63,7 +63,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0657
+   "andel_av_sum_alene": 0.0634
   },
   {
    "orgnr": "980478076",
@@ -76,7 +76,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0592
+   "andel_av_sum_alene": 0.0572
   },
   {
    "orgnr": "976239997",
@@ -89,7 +89,7 @@
    "ett_tilbud": 2,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0514
+   "andel_av_sum_alene": 0.0496
   },
   {
    "orgnr": "938309183",
@@ -102,7 +102,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0471
+   "andel_av_sum_alene": 0.0454
   },
   {
    "orgnr": "948617919",
@@ -115,20 +115,20 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0442
+   "andel_av_sum_alene": 0.0427
   },
   {
    "orgnr": "965523057",
    "navn": "FANA BLIKK AS",
    "land": "NOR",
    "sum_alene_nok": 90000000.0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
+   "antall_kontrakter": 2,
+   "antall_delte": 1,
+   "sum_delt_nok": 198000000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0362
+   "andel_av_sum_alene": 0.0349
   },
   {
    "orgnr": "962392687",
@@ -141,7 +141,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0322
+   "andel_av_sum_alene": 0.0311
   },
   {
    "orgnr": "987769580",
@@ -154,7 +154,20 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0221
+   "andel_av_sum_alene": 0.0214
+  },
+  {
+   "orgnr": "976098412",
+   "navn": "BMO ENTREPRENØR AS",
+   "land": "NOR",
+   "sum_alene_nok": 54721383.0,
+   "antall_kontrakter": 2,
+   "antall_delte": 1,
+   "sum_delt_nok": 6700000.0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0212
   },
   {
    "orgnr": "981929055",
@@ -167,7 +180,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0194
+   "andel_av_sum_alene": 0.0187
   },
   {
    "orgnr": "959505160",
@@ -180,7 +193,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0141
+   "andel_av_sum_alene": 0.0136
   },
   {
    "orgnr": "985200815",
@@ -193,7 +206,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0134
+   "andel_av_sum_alene": 0.0129
   },
   {
    "orgnr": "946145645",
@@ -206,7 +219,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0133
+   "andel_av_sum_alene": 0.0128
   },
   {
    "orgnr": "957213219",
@@ -219,7 +232,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0128
+   "andel_av_sum_alene": 0.0124
   },
   {
    "orgnr": "945757280",
@@ -232,7 +245,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0121
+   "andel_av_sum_alene": 0.0116
   },
   {
    "orgnr": "982903580",
@@ -245,7 +258,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0105
+   "andel_av_sum_alene": 0.0101
   },
   {
    "orgnr": "918664696",
@@ -258,7 +271,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0097
+   "andel_av_sum_alene": 0.0093
   },
   {
    "orgnr": "916303122",
@@ -271,7 +284,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0097
+   "andel_av_sum_alene": 0.0093
   },
   {
    "orgnr": "966261218",
@@ -284,7 +297,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "STI",
-   "andel_av_sum_alene": 0.0084
+   "andel_av_sum_alene": 0.0082
   },
   {
    "orgnr": "923477276",
@@ -297,7 +310,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.008
+   "andel_av_sum_alene": 0.0078
   },
   {
    "orgnr": "920144950",
@@ -310,7 +323,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.008
+   "andel_av_sum_alene": 0.0078
   },
   {
    "orgnr": "979462883",
@@ -323,7 +336,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0071
+   "andel_av_sum_alene": 0.0069
   },
   {
    "orgnr": "918719601",
@@ -336,7 +349,20 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.006
+   "andel_av_sum_alene": 0.0058
+  },
+  {
+   "orgnr": "893136932",
+   "navn": "GEODATA AS",
+   "land": "NOR",
+   "sum_alene_nok": 15000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 1,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0058
   },
   {
    "orgnr": "820918312",
@@ -349,7 +375,20 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0056
+   "andel_av_sum_alene": 0.0054
+  },
+  {
+   "orgnr": "991913823",
+   "navn": "VIERI AS",
+   "land": "NOR",
+   "sum_alene_nok": 13795600.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0054
   },
   {
    "orgnr": "830615202",
@@ -362,7 +401,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.005
+   "andel_av_sum_alene": 0.0049
   },
   {
    "orgnr": "942425945",
@@ -375,7 +414,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0048
+   "andel_av_sum_alene": 0.0047
   },
   {
    "orgnr": "986998519",
@@ -388,7 +427,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.004
+   "andel_av_sum_alene": 0.0039
   },
   {
    "orgnr": "920232663",
@@ -401,7 +440,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.004
+   "andel_av_sum_alene": 0.0039
   },
   {
    "orgnr": "937268092",
@@ -414,7 +453,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0035
+   "andel_av_sum_alene": 0.0034
   },
   {
    "orgnr": "985395993",
@@ -427,7 +466,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0032
+   "andel_av_sum_alene": 0.0031
   },
   {
    "orgnr": "918836519",
@@ -440,7 +479,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0029
+   "andel_av_sum_alene": 0.0028
   },
   {
    "orgnr": "919967870",
@@ -453,7 +492,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0028
+   "andel_av_sum_alene": 0.0027
   },
   {
    "orgnr": "981218949",
@@ -466,7 +505,20 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0027
+   "andel_av_sum_alene": 0.0026
+  },
+  {
+   "orgnr": "910209205",
+   "navn": "ASPLAN VIAK AS",
+   "land": "NOR",
+   "sum_alene_nok": 6000000.0,
+   "antall_kontrakter": 2,
+   "antall_delte": 1,
+   "sum_delt_nok": 230000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0023
   },
   {
    "orgnr": "963310439",
@@ -479,7 +531,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0024
+   "andel_av_sum_alene": 0.0023
   },
   {
    "orgnr": "828447742",
@@ -492,7 +544,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0021
+   "andel_av_sum_alene": 0.002
   },
   {
    "orgnr": "919157089",
@@ -505,7 +557,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.002
+   "andel_av_sum_alene": 0.0019
   },
   {
    "orgnr": "942962568",
@@ -518,7 +570,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.002
+   "andel_av_sum_alene": 0.0019
   },
   {
    "orgnr": "988387029",
@@ -583,7 +635,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0012
+   "andel_av_sum_alene": 0.0011
   },
   {
    "orgnr": "947642081",
@@ -850,19 +902,6 @@
    "antall_kontrakter": 3,
    "antall_delte": 3,
    "sum_delt_nok": 236000000.0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0
-  },
-  {
-   "orgnr": "910209205",
-   "navn": "ASPLAN VIAK AS",
-   "land": "NOR",
-   "sum_alene_nok": 0,
-   "antall_kontrakter": 1,
-   "antall_delte": 1,
-   "sum_delt_nok": 230000000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -1179,9 +1218,9 @@
    "navn": "GK NORGE AS",
    "land": "NOR",
    "sum_alene_nok": 0,
-   "antall_kontrakter": 2,
-   "antall_delte": 2,
-   "sum_delt_nok": 88000000.0,
+   "antall_kontrakter": 3,
+   "antall_delte": 3,
+   "sum_delt_nok": 286000000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -1701,19 +1740,6 @@
    "antall_delte": 1,
    "sum_delt_nok": 55000000.0,
    "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0
-  },
-  {
-   "orgnr": "976098412",
-   "navn": "BMO ENTREPRENØR AS",
-   "land": "NOR",
-   "sum_alene_nok": 0,
-   "antall_kontrakter": 1,
-   "antall_delte": 1,
-   "sum_delt_nok": 6700000.0,
-   "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
    "andel_av_sum_alene": 0.0
@@ -4337,13 +4363,100 @@
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "845720-2026",
+   "navn": "Intention notice - ESRI licences",
+   "dato": "2026-12-02",
+   "leverandor": "893136932",
+   "belop_nok": 15000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": null,
+   "prosedyre": "neg-wo-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "865257-2026",
+   "navn": "R0010EBE - Framework agreement for workplace consultancy services.",
+   "dato": "2026-09-10",
+   "leverandor": "910209205",
+   "belop_nok": 6000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 11,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "866096-2026",
+   "navn": "Contract award - IK-EØS 2026-010 Procurement of a new Procurement System",
+   "dato": "2026-12-10",
+   "leverandor": "991913823",
+   "belop_nok": 13795600.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "866117-2026",
+   "navn": "E0015EBE - Klostergarasjen - renovation columns",
+   "dato": "2026-12-10",
+   "leverandor": "976098412",
+   "belop_nok": 54721383.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 6,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "866484-2026",
+   "navn": "R0007EBE - Framework agreement for ventilation and filters.",
+   "dato": "2026-06-10",
+   "leverandor": "965523057",
+   "belop_nok": null,
+   "delt_verdi_nok": 198000000.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "866484-2026",
+   "navn": "R0007EBE - Framework agreement for ventilation and filters.",
+   "dato": "2026-06-10",
+   "leverandor": "915892981",
+   "belop_nok": null,
+   "delt_verdi_nok": 198000000.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "open",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "14 av 166 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.084,
+   "tekst": "14 av 171 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.082,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  },
+  {
+   "type": "direkte_anskaffelse",
+   "tekst": "1 tildelinger uten forutgående konkurranse, til sammen 15 mill. kr der verdien er oppgitt.",
    "kilder": [
     "ted-sok"
    ],
@@ -4352,7 +4465,7 @@
   },
   {
    "type": "konsentrasjon",
-   "tekst": "HENT AS har 27% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "tekst": "HENT AS har 26% av kontraktsverdien som ikke er delt mellom flere leverandører.",
    "kilder": [
     "ted-sok"
    ],
@@ -5856,6 +5969,28 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "893136932": {
+   "navn": "GEODATA AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2008-09-19",
+   "kommune": "OSLO",
+   "naering": "Dataprogrammeringstjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "991913823": {
+   "navn": "VIERI AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2007-09-01",
+   "kommune": "OSLO",
+   "naering": "Konsulentvirksomhet tilknyttet informasjonsteknologi og forvaltning og drift av it-systemer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -5863,13 +5998,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Bergen kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-14"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-14"
   }
  }
 }

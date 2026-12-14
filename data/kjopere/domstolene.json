@@ -8,10 +8,10 @@
   "kapittel": 410
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-14",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 1771159674.75,
- "antall_kunngjoringer": 42,
+ "sum_kjent_kontraktsverdi_nok": 1773214342.35,
+ "antall_kunngjoringer": 43,
  "leverandorer": [
   {
    "orgnr": "976239997",
@@ -24,7 +24,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.8118
+   "andel_av_sum_alene": 0.8103
   },
   {
    "orgnr": "914791723",
@@ -37,7 +37,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0387
+   "andel_av_sum_alene": 0.0386
   },
   {
    "orgnr": "984851006",
@@ -50,7 +50,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "ASA",
-   "andel_av_sum_alene": 0.0271
+   "andel_av_sum_alene": 0.027
   },
   {
    "orgnr": "917719993",
@@ -167,7 +167,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0059
+   "andel_av_sum_alene": 0.0058
   },
   {
    "orgnr": "914912350",
@@ -246,6 +246,19 @@
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
    "andel_av_sum_alene": 0.0027
+  },
+  {
+   "orgnr": "834327082",
+   "navn": "INSIDER FACILITY SOLUTIONS AS",
+   "land": "NOR",
+   "sum_alene_nok": 2054667.6,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0018
   },
   {
    "orgnr": "963828098",
@@ -1092,13 +1105,26 @@
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "855576-2026",
+   "navn": "Cleaning services for the legal place Elverum.",
+   "dato": "2026-12-02",
+   "leverandor": "834327082",
+   "belop_nok": 2054667.6,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "3 av 41 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.073,
+   "tekst": "3 av 42 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.071,
    "kilder": [
     "ted-sok"
    ],
@@ -1456,6 +1482,17 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "834327082": {
+   "navn": "INSIDER FACILITY SOLUTIONS AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1983-11-01",
+   "kommune": "BÆRUM",
+   "naering": "Rengjøring av bygninger",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -1463,13 +1500,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Domstoladministrasjonen\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101 | buyer-name ~ (\"Domstolene\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-14"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-14"
   }
  }
 }

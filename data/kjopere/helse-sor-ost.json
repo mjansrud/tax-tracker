@@ -8,10 +8,10 @@
   "kapittel": 732
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-14",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 12981183394.35,
- "antall_kunngjoringer": 82,
+ "sum_kjent_kontraktsverdi_nok": 30697583394.35,
+ "antall_kunngjoringer": 85,
  "leverandorer": [
   {
    "orgnr": "938333572",
@@ -24,7 +24,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1628
+   "andel_av_sum_alene": 0.1612
   },
   {
    "orgnr": "996099881",
@@ -37,7 +37,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0826
+   "andel_av_sum_alene": 0.0818
   },
   {
    "orgnr": "990749655",
@@ -50,7 +50,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0665
+   "andel_av_sum_alene": 0.0659
   },
   {
    "orgnr": "983480535",
@@ -63,7 +63,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0657
+   "andel_av_sum_alene": 0.065
   },
   {
    "orgnr": "914601290",
@@ -76,7 +76,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.048
+   "andel_av_sum_alene": 0.0475
   },
   {
    "orgnr": "995971135",
@@ -89,7 +89,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0476
+   "andel_av_sum_alene": 0.0471
   },
   {
    "orgnr": "985214034",
@@ -102,7 +102,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0447
+   "andel_av_sum_alene": 0.0442
   },
   {
    "orgnr": "916505000",
@@ -115,7 +115,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0435
+   "andel_av_sum_alene": 0.0431
   },
   {
    "orgnr": "897688182",
@@ -128,7 +128,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0381
+   "andel_av_sum_alene": 0.0377
   },
   {
    "orgnr": "915892981",
@@ -141,7 +141,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0364
+   "andel_av_sum_alene": 0.0361
   },
   {
    "orgnr": "989653245",
@@ -154,7 +154,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0332
+   "andel_av_sum_alene": 0.0329
   },
   {
    "orgnr": "984024290",
@@ -167,7 +167,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0265
+   "andel_av_sum_alene": 0.0262
   },
   {
    "orgnr": "992097442",
@@ -180,7 +180,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0261
+   "andel_av_sum_alene": 0.0258
   },
   {
    "orgnr": "968545337",
@@ -193,7 +193,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0203
+   "andel_av_sum_alene": 0.0201
   },
   {
    "orgnr": "912695573",
@@ -206,7 +206,20 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0202
+   "andel_av_sum_alene": 0.02
+  },
+  {
+   "orgnr": "983797652",
+   "navn": "VEDAL ENTREPRENØR AS",
+   "land": "NOR",
+   "sum_alene_nok": 221712500.0,
+   "antall_kontrakter": 2,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0187
   },
   {
    "orgnr": "821116422",
@@ -219,7 +232,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0177
+   "andel_av_sum_alene": 0.0175
   },
   {
    "orgnr": "976115295",
@@ -232,7 +245,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0149
+   "andel_av_sum_alene": 0.0147
   },
   {
    "orgnr": "982085160",
@@ -245,7 +258,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0149
+   "andel_av_sum_alene": 0.0147
   },
   {
    "orgnr": "916247389",
@@ -258,7 +271,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0146
+   "andel_av_sum_alene": 0.0144
   },
   {
    "orgnr": "975821994",
@@ -271,7 +284,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0133
+   "andel_av_sum_alene": 0.0132
   },
   {
    "orgnr": "914238765",
@@ -284,7 +297,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0125
+   "andel_av_sum_alene": 0.0124
   },
   {
    "orgnr": "918201548",
@@ -297,7 +310,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0124
+   "andel_av_sum_alene": 0.0123
   },
   {
    "orgnr": "936992234",
@@ -310,7 +323,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0124
+   "andel_av_sum_alene": 0.0123
   },
   {
    "orgnr": "922693471",
@@ -323,7 +336,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.01
+   "andel_av_sum_alene": 0.0099
   },
   {
    "orgnr": "929633504",
@@ -336,7 +349,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0096
+   "andel_av_sum_alene": 0.0095
   },
   {
    "orgnr": "980416976",
@@ -349,7 +362,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0095
+   "andel_av_sum_alene": 0.0094
   },
   {
    "orgnr": "919876522",
@@ -362,20 +375,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0092
-  },
-  {
-   "orgnr": "983797652",
-   "navn": "VEDAL ENTREPRENØR AS",
-   "land": "NOR",
-   "sum_alene_nok": 105312500.0,
-   "antall_kontrakter": 1,
-   "antall_delte": 0,
-   "sum_delt_nok": 0,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.009
+   "andel_av_sum_alene": 0.0091
   },
   {
    "orgnr": "988417319",
@@ -388,7 +388,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0076
+   "andel_av_sum_alene": 0.0075
   },
   {
    "orgnr": "925218839",
@@ -427,7 +427,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0054
+   "andel_av_sum_alene": 0.0053
   },
   {
    "orgnr": "919679573",
@@ -440,7 +440,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0051
+   "andel_av_sum_alene": 0.005
   },
   {
    "orgnr": "910945831",
@@ -505,7 +505,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0041
+   "andel_av_sum_alene": 0.004
   },
   {
    "orgnr": "982368634",
@@ -531,7 +531,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0036
+   "andel_av_sum_alene": 0.0035
   },
   {
    "orgnr": "933611442",
@@ -557,17 +557,17 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0027
+   "andel_av_sum_alene": 0.0026
   },
   {
    "orgnr": null,
    "navn": "Gibotech A/S",
    "land": "DNK",
    "sum_alene_nok": 28592896.0,
-   "antall_kontrakter": 1,
+   "antall_kontrakter": 2,
    "antall_delte": 0,
    "sum_delt_nok": 0,
-   "ett_tilbud": 0,
+   "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "andel_av_sum_alene": 0.0024
   },
@@ -917,6 +917,227 @@
    "sum_delt_nok": 1244481.25,
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "991441654",
+   "navn": "FALCK NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 17600000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "979757751",
+   "navn": "STIFTELSEN CATOSENTERET",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 17600000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "STI",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "994675273",
+   "navn": "IDRETTENS HELSESENTER AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 17600000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "934452011",
+   "navn": "REHABILITERINGSSENTERET AIR AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 17600000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "964249075",
+   "navn": "VIKERSUND BAD REHABILITERINGSSENTER AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 17600000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "974116774",
+   "navn": "SIGNO CONRAD SVENDSEN SENTER",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 17600000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "BEDR",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "983213421",
+   "navn": "STIFTELSEN HERNES INSTITUTT",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 17600000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "STI",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "998725186",
+   "navn": "HØRSELSREHABILITERING AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 17600000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "971436875",
+   "navn": "STIFTELSEN BEITOSTØLEN HELSESPORTSENTER",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 17600000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "STI",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "980973549",
+   "navn": "SKOGLI HELSE OG REHABILITERINGSSENTER AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 17600000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "976724895",
+   "navn": "PTØ NORGE",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 17600000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "FLI",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "999087345",
+   "navn": "SØRLANDETS REHABILITERINGSSENTER EIKEN AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 17600000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "951496502",
+   "navn": "RINGEN REHABILITERINGSSENTER AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 17600000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "974917459",
+   "navn": "NORSK DIABETESSENTER FOR BEHANDLING OG OPPLÆRING STI",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 17600000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "STI",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "912041379",
+   "navn": "HØYENHALL HELSE OG REHABILITERING AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 17600000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "995986973",
+   "navn": "UNICARE HELSEPARTNER AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 17600000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "929283406",
+   "navn": "VIKER HELSE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 17600000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
    "andel_av_sum_alene": 0.0
   }
  ],
@@ -2104,13 +2325,260 @@
    "antall_tilbud": 3,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "849639-2026",
+   "navn": "Contract signing - treatment offer within specialised rehabilitation.",
+   "dato": "2026-07-28",
+   "leverandor": "991441654",
+   "belop_nok": null,
+   "delt_verdi_nok": 17600000000.0,
+   "antall_vinnere": 17,
+   "antall_kjopere": 1,
+   "antall_tilbud": 139,
+   "prosedyre": "neg-w-call",
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "849639-2026",
+   "navn": "Contract signing - treatment offer within specialised rehabilitation.",
+   "dato": "2026-07-28",
+   "leverandor": "979757751",
+   "belop_nok": null,
+   "delt_verdi_nok": 17600000000.0,
+   "antall_vinnere": 17,
+   "antall_kjopere": 1,
+   "antall_tilbud": 139,
+   "prosedyre": "neg-w-call",
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "849639-2026",
+   "navn": "Contract signing - treatment offer within specialised rehabilitation.",
+   "dato": "2026-07-28",
+   "leverandor": "994675273",
+   "belop_nok": null,
+   "delt_verdi_nok": 17600000000.0,
+   "antall_vinnere": 17,
+   "antall_kjopere": 1,
+   "antall_tilbud": 139,
+   "prosedyre": "neg-w-call",
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "849639-2026",
+   "navn": "Contract signing - treatment offer within specialised rehabilitation.",
+   "dato": "2026-07-28",
+   "leverandor": "934452011",
+   "belop_nok": null,
+   "delt_verdi_nok": 17600000000.0,
+   "antall_vinnere": 17,
+   "antall_kjopere": 1,
+   "antall_tilbud": 139,
+   "prosedyre": "neg-w-call",
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "849639-2026",
+   "navn": "Contract signing - treatment offer within specialised rehabilitation.",
+   "dato": "2026-07-28",
+   "leverandor": "964249075",
+   "belop_nok": null,
+   "delt_verdi_nok": 17600000000.0,
+   "antall_vinnere": 17,
+   "antall_kjopere": 1,
+   "antall_tilbud": 139,
+   "prosedyre": "neg-w-call",
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "849639-2026",
+   "navn": "Contract signing - treatment offer within specialised rehabilitation.",
+   "dato": "2026-07-28",
+   "leverandor": "974116774",
+   "belop_nok": null,
+   "delt_verdi_nok": 17600000000.0,
+   "antall_vinnere": 17,
+   "antall_kjopere": 1,
+   "antall_tilbud": 139,
+   "prosedyre": "neg-w-call",
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "849639-2026",
+   "navn": "Contract signing - treatment offer within specialised rehabilitation.",
+   "dato": "2026-07-28",
+   "leverandor": "983213421",
+   "belop_nok": null,
+   "delt_verdi_nok": 17600000000.0,
+   "antall_vinnere": 17,
+   "antall_kjopere": 1,
+   "antall_tilbud": 139,
+   "prosedyre": "neg-w-call",
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "849639-2026",
+   "navn": "Contract signing - treatment offer within specialised rehabilitation.",
+   "dato": "2026-07-28",
+   "leverandor": "998725186",
+   "belop_nok": null,
+   "delt_verdi_nok": 17600000000.0,
+   "antall_vinnere": 17,
+   "antall_kjopere": 1,
+   "antall_tilbud": 139,
+   "prosedyre": "neg-w-call",
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "849639-2026",
+   "navn": "Contract signing - treatment offer within specialised rehabilitation.",
+   "dato": "2026-07-28",
+   "leverandor": "971436875",
+   "belop_nok": null,
+   "delt_verdi_nok": 17600000000.0,
+   "antall_vinnere": 17,
+   "antall_kjopere": 1,
+   "antall_tilbud": 139,
+   "prosedyre": "neg-w-call",
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "849639-2026",
+   "navn": "Contract signing - treatment offer within specialised rehabilitation.",
+   "dato": "2026-07-28",
+   "leverandor": "980973549",
+   "belop_nok": null,
+   "delt_verdi_nok": 17600000000.0,
+   "antall_vinnere": 17,
+   "antall_kjopere": 1,
+   "antall_tilbud": 139,
+   "prosedyre": "neg-w-call",
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "849639-2026",
+   "navn": "Contract signing - treatment offer within specialised rehabilitation.",
+   "dato": "2026-07-28",
+   "leverandor": "976724895",
+   "belop_nok": null,
+   "delt_verdi_nok": 17600000000.0,
+   "antall_vinnere": 17,
+   "antall_kjopere": 1,
+   "antall_tilbud": 139,
+   "prosedyre": "neg-w-call",
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "849639-2026",
+   "navn": "Contract signing - treatment offer within specialised rehabilitation.",
+   "dato": "2026-07-28",
+   "leverandor": "999087345",
+   "belop_nok": null,
+   "delt_verdi_nok": 17600000000.0,
+   "antall_vinnere": 17,
+   "antall_kjopere": 1,
+   "antall_tilbud": 139,
+   "prosedyre": "neg-w-call",
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "849639-2026",
+   "navn": "Contract signing - treatment offer within specialised rehabilitation.",
+   "dato": "2026-07-28",
+   "leverandor": "951496502",
+   "belop_nok": null,
+   "delt_verdi_nok": 17600000000.0,
+   "antall_vinnere": 17,
+   "antall_kjopere": 1,
+   "antall_tilbud": 139,
+   "prosedyre": "neg-w-call",
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "849639-2026",
+   "navn": "Contract signing - treatment offer within specialised rehabilitation.",
+   "dato": "2026-07-28",
+   "leverandor": "974917459",
+   "belop_nok": null,
+   "delt_verdi_nok": 17600000000.0,
+   "antall_vinnere": 17,
+   "antall_kjopere": 1,
+   "antall_tilbud": 139,
+   "prosedyre": "neg-w-call",
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "849639-2026",
+   "navn": "Contract signing - treatment offer within specialised rehabilitation.",
+   "dato": "2026-07-28",
+   "leverandor": "912041379",
+   "belop_nok": null,
+   "delt_verdi_nok": 17600000000.0,
+   "antall_vinnere": 17,
+   "antall_kjopere": 1,
+   "antall_tilbud": 139,
+   "prosedyre": "neg-w-call",
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "849639-2026",
+   "navn": "Contract signing - treatment offer within specialised rehabilitation.",
+   "dato": "2026-07-28",
+   "leverandor": "995986973",
+   "belop_nok": null,
+   "delt_verdi_nok": 17600000000.0,
+   "antall_vinnere": 17,
+   "antall_kjopere": 1,
+   "antall_tilbud": 139,
+   "prosedyre": "neg-w-call",
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "849639-2026",
+   "navn": "Contract signing - treatment offer within specialised rehabilitation.",
+   "dato": "2026-07-28",
+   "leverandor": "929283406",
+   "belop_nok": null,
+   "delt_verdi_nok": 17600000000.0,
+   "antall_vinnere": 17,
+   "antall_kjopere": 1,
+   "antall_tilbud": 139,
+   "prosedyre": "neg-w-call",
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "855230-2026",
+   "navn": "Contract 2022 Internal works and outdoor buildings MNO - Nye Rikshospitalet",
+   "dato": "2026-11-24",
+   "leverandor": "983797652",
+   "belop_nok": 116400000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "856641-2026",
+   "navn": "Contract 6202 Bed and storage dispenser - New Rikshospitalet.",
+   "dato": "2026-12-02",
+   "leverandor": "GIBOTECH A/S",
+   "belop_nok": null,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "5 av 88 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.057,
+   "tekst": "6 av 107 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.056,
    "kilder": [
     "ted-sok"
    ],
@@ -2853,6 +3321,193 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "991441654": {
+   "navn": "FALCK NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2007-06-18",
+   "kommune": "OSLO",
+   "naering": "Forebyggende helsearbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "979757751": {
+   "navn": "STIFTELSEN CATOSENTERET",
+   "type": "STI",
+   "overordnet": null,
+   "stiftet": "1997-12-31",
+   "kommune": "VESTBY",
+   "naering": "Tjenester i spesialinstitusjon innenfor helse- og omsorg",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "994675273": {
+   "navn": "IDRETTENS HELSESENTER AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2009-09-28",
+   "kommune": "OSLO",
+   "naering": "Andre helsetjenester ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "934452011": {
+   "navn": "REHABILITERINGSSENTERET AIR AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1987-05-04",
+   "kommune": "VINJE",
+   "naering": "Tjenester i spesialinstitusjon innenfor helse- og omsorg",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "964249075": {
+   "navn": "VIKERSUND BAD REHABILITERINGSSENTER AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1992-05-23",
+   "kommune": "MODUM",
+   "naering": "Tjenester i spesialinstitusjon innenfor helse- og omsorg",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "974116774": {
+   "navn": "SIGNO CONRAD SVENDSEN SENTER",
+   "type": "BEDR",
+   "overordnet": "970533427",
+   "stiftet": null,
+   "kommune": null,
+   "naering": "Helse- og omsorgstjenester i bofelleskap, samlokaliserte omsorgsboliger og lignende",
+   "konkurs": null,
+   "under_avvikling": null,
+   "kilde": "brreg"
+  },
+  "983213421": {
+   "navn": "STIFTELSEN HERNES INSTITUTT",
+   "type": "STI",
+   "overordnet": null,
+   "stiftet": "2001-03-23",
+   "kommune": "ELVERUM",
+   "naering": "Tjenester i spesialinstitusjon innenfor helse- og omsorg",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "998725186": {
+   "navn": "HØRSELSREHABILITERING AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2012-06-12",
+   "kommune": "OSLO",
+   "naering": "Spesialiserte legetjenester, unntatt psykiatriske legetjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "971436875": {
+   "navn": "STIFTELSEN BEITOSTØLEN HELSESPORTSENTER",
+   "type": "STI",
+   "overordnet": null,
+   "stiftet": "1966-04-15",
+   "kommune": "ØYSTRE SLIDRE",
+   "naering": "Tjenester i spesialinstitusjon innenfor helse- og omsorg",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "980973549": {
+   "navn": "SKOGLI HELSE OG REHABILITERINGSSENTER AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1999-06-25",
+   "kommune": "LILLEHAMMER",
+   "naering": "Tjenester i spesialinstitusjon innenfor helse- og omsorg",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "976724895": {
+   "navn": "PTØ NORGE",
+   "type": "FLI",
+   "overordnet": null,
+   "stiftet": "1990-04-18",
+   "kommune": "ULLENSAKER",
+   "naering": "Fysioterapi- og ergoterapitjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "999087345": {
+   "navn": "SØRLANDETS REHABILITERINGSSENTER EIKEN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2012-10-25",
+   "kommune": "HÆGEBOSTAD",
+   "naering": "Tjenester i spesialinstitusjon innenfor helse- og omsorg",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "951496502": {
+   "navn": "RINGEN REHABILITERINGSSENTER AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1989-03-25",
+   "kommune": "RINGSAKER",
+   "naering": "Tjenester i spesialinstitusjon innenfor helse- og omsorg",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "974917459": {
+   "navn": "NORSK DIABETESSENTER FOR BEHANDLING OG OPPLÆRING STI",
+   "type": "STI",
+   "overordnet": null,
+   "stiftet": "1990-12-31",
+   "kommune": "OSLO",
+   "naering": "Tjenester i spesialinstitusjon innenfor helse- og omsorg",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "912041379": {
+   "navn": "HØYENHALL HELSE OG REHABILITERING AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2013-05-01",
+   "kommune": "HOLE",
+   "naering": "Tjenester i spesialinstitusjon innenfor helse- og omsorg",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "995986973": {
+   "navn": "UNICARE HELSEPARTNER AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2010-09-08",
+   "kommune": "OSLO",
+   "naering": "Tjenester i spesialinstitusjon innenfor helse- og omsorg",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "929283406": {
+   "navn": "VIKER HELSE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2022-06-23",
+   "kommune": "HOLE",
+   "naering": "Tjenester i spesialinstitusjon innenfor helse- og omsorg",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -2860,13 +3515,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Helse Sør-Øst\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-14"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-14"
   }
  }
 }

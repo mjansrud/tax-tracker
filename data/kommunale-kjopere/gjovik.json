@@ -8,10 +8,10 @@
   "kommunenummer": "3407"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-14",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 1581805656.0,
- "antall_kunngjoringer": 23,
+ "sum_kjent_kontraktsverdi_nok": 1748247548.0,
+ "antall_kunngjoringer": 27,
  "leverandorer": [
   {
    "orgnr": "927384302",
@@ -24,7 +24,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.7693
+   "andel_av_sum_alene": 0.7566
   },
   {
    "orgnr": "989639722",
@@ -37,7 +37,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1177
+   "andel_av_sum_alene": 0.1158
   },
   {
    "orgnr": "945757280",
@@ -50,7 +50,20 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.075
+   "andel_av_sum_alene": 0.0738
+  },
+  {
+   "orgnr": "975872378",
+   "navn": "MASKE AS",
+   "land": "NOR",
+   "sum_alene_nok": 12000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0139
   },
   {
    "orgnr": "985811830",
@@ -63,7 +76,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0094
+   "andel_av_sum_alene": 0.0093
   },
   {
    "orgnr": "979216785",
@@ -76,7 +89,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0063
+   "andel_av_sum_alene": 0.0062
   },
   {
    "orgnr": "821203902",
@@ -102,7 +115,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0044
+   "andel_av_sum_alene": 0.0043
   },
   {
    "orgnr": "915251293",
@@ -115,7 +128,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0038
+   "andel_av_sum_alene": 0.0037
   },
   {
    "orgnr": "910712799",
@@ -141,7 +154,20 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "SA",
-   "andel_av_sum_alene": 0.0034
+   "andel_av_sum_alene": 0.0033
+  },
+  {
+   "orgnr": "880258222",
+   "navn": "EIDSIVA DIGITAL AS",
+   "land": "NOR",
+   "sum_alene_nok": 2325632.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0027
   },
   {
    "orgnr": null,
@@ -617,6 +643,45 @@
    "antall_kontrakter": 1,
    "antall_delte": 1,
    "sum_delt_nok": 9346600.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "925994685",
+   "navn": "GJERDALEN ENTREPRENØR AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 35116260.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "979632290",
+   "navn": "RØR TEKNIKK 13 Bjørn Ødegård",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 35116260.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "ENK",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "937162103",
+   "navn": "HEPRO AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 117000000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -1286,13 +1351,78 @@
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "846611-2026",
+   "navn": "BA-26-022-GK E3 Land pipeline",
+   "dato": "2026-12-03",
+   "leverandor": "925994685",
+   "belop_nok": null,
+   "delt_verdi_nok": 35116260.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 1,
+   "antall_tilbud": 10,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "846611-2026",
+   "navn": "BA-26-022-GK E3 Land pipeline",
+   "dato": "2026-12-03",
+   "leverandor": "979632290",
+   "belop_nok": null,
+   "delt_verdi_nok": 35116260.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 1,
+   "antall_tilbud": 10,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "852545-2026",
+   "navn": "RA-26-024-ALL office supplies for the municipalities in the Gjøvik region.",
+   "dato": "2026-12-04",
+   "leverandor": "975872378",
+   "belop_nok": 12000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "856435-2026",
+   "navn": "RA-26-003-GR-Velferdsteknologi - Gjøvik region and Hadeland",
+   "dato": "2026-12-07",
+   "leverandor": "937162103",
+   "belop_nok": null,
+   "delt_verdi_nok": 117000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 9,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "864093-2026",
+   "navn": "Broadband delivery - network design",
+   "dato": "2026-12-08",
+   "leverandor": "880258222",
+   "belop_nok": 2325632.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "9 av 51 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.176,
+   "tekst": "10 av 56 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.179,
    "kilder": [
     "ted-sok"
    ],
@@ -1301,7 +1431,7 @@
   },
   {
    "type": "konsentrasjon",
-   "tekst": "AIDN AS har 77% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "tekst": "AIDN AS har 76% av kontraktsverdien som ikke er delt mellom flere leverandører.",
    "kilder": [
     "ted-sok"
    ],
@@ -1804,6 +1934,61 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "925994685": {
+   "navn": "GJERDALEN ENTREPRENØR AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2020-10-22",
+   "kommune": "LILLEHAMMER",
+   "naering": "Grunnarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "979632290": {
+   "navn": "RØR TEKNIKK 13 Bjørn Ødegård",
+   "type": "ENK",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": "ØYER",
+   "naering": "Bearbeiding av metaller",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "975872378": {
+   "navn": "MASKE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1995-06-28",
+   "kommune": "TRONDHEIM",
+   "naering": "Engroshandel med andre husholdningsvarer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "937162103": {
+   "navn": "HEPRO AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1987-06-02",
+   "kommune": "SALTDAL",
+   "naering": "Produksjon av medisinske og tanntekniske instrumenter og utstyr",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "880258222": {
+   "navn": "EIDSIVA DIGITAL AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1998-10-29",
+   "kommune": "LILLEHAMMER",
+   "naering": "Kabelbasert, satellittbasert og trådløs telekommunikasjon",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -1811,13 +1996,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Gjøvik kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-14"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-14"
   }
  }
 }

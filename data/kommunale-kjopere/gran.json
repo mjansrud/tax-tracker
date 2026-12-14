@@ -8,10 +8,10 @@
   "kommunenummer": "3446"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-14",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 1253045000.0,
- "antall_kunngjoringer": 15,
+ "sum_kjent_kontraktsverdi_nok": 1370045000.0,
+ "antall_kunngjoringer": 16,
  "leverandorer": [
   {
    "orgnr": "983469094",
@@ -631,6 +631,19 @@
    "antall_kontrakter": 1,
    "antall_delte": 1,
    "sum_delt_nok": 22500000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "937162103",
+   "navn": "HEPRO AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 117000000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -1274,13 +1287,26 @@
    "antall_tilbud": 5,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "856435-2026",
+   "navn": "RA-26-003-GR-Velferdsteknologi - Gjøvik region and Hadeland",
+   "dato": "2026-12-07",
+   "leverandor": "937162103",
+   "belop_nok": null,
+   "delt_verdi_nok": 117000000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 9,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "4 av 49 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.082,
+   "tekst": "4 av 50 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.08,
    "kilder": [
     "ted-sok"
    ],
@@ -1814,6 +1840,17 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "937162103": {
+   "navn": "HEPRO AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1987-06-02",
+   "kommune": "SALTDAL",
+   "naering": "Produksjon av medisinske og tanntekniske instrumenter og utstyr",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -1821,13 +1858,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Gran kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-14"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-14"
   }
  }
 }

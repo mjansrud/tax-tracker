@@ -8,10 +8,10 @@
   "fylkesnummer": "5000"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-14",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 2848732770.0,
- "antall_kunngjoringer": 34,
+ "sum_kjent_kontraktsverdi_nok": 2898732770.0,
+ "antall_kunngjoringer": 36,
  "leverandorer": [
   {
    "orgnr": "992804440",
@@ -24,7 +24,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1671
+   "andel_av_sum_alene": 0.1637
   },
   {
    "orgnr": "996630749",
@@ -37,7 +37,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1671
+   "andel_av_sum_alene": 0.1637
   },
   {
    "orgnr": "992421541",
@@ -50,7 +50,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1191
+   "andel_av_sum_alene": 0.1166
   },
   {
    "orgnr": "922043973",
@@ -63,7 +63,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1029
+   "andel_av_sum_alene": 0.1008
   },
   {
    "orgnr": "819449392",
@@ -76,7 +76,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0932
+   "andel_av_sum_alene": 0.0913
   },
   {
    "orgnr": "950420103",
@@ -89,7 +89,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0857
+   "andel_av_sum_alene": 0.0839
   },
   {
    "orgnr": "913536770",
@@ -102,7 +102,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0778
+   "andel_av_sum_alene": 0.0762
   },
   {
    "orgnr": "939696636",
@@ -115,7 +115,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0585
+   "andel_av_sum_alene": 0.0573
   },
   {
    "orgnr": "939483969",
@@ -128,7 +128,20 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0313
+   "andel_av_sum_alene": 0.0307
+  },
+  {
+   "orgnr": "945098775",
+   "navn": "AYVENS NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 50000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0205
   },
   {
    "orgnr": "984884176",
@@ -141,7 +154,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0192
+   "andel_av_sum_alene": 0.0188
   },
   {
    "orgnr": "926516019",
@@ -154,7 +167,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.018
+   "andel_av_sum_alene": 0.0176
   },
   {
    "orgnr": "962392687",
@@ -167,7 +180,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0167
+   "andel_av_sum_alene": 0.0164
   },
   {
    "orgnr": "980656616",
@@ -180,7 +193,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0167
+   "andel_av_sum_alene": 0.0164
   },
   {
    "orgnr": "932808013",
@@ -193,7 +206,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0125
+   "andel_av_sum_alene": 0.0123
   },
   {
    "orgnr": "936159419",
@@ -258,7 +271,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0013
+   "andel_av_sum_alene": 0.0012
   },
   {
    "orgnr": "991500936",
@@ -1075,6 +1088,19 @@
   {
    "orgnr": "990648085",
    "navn": "NETPOWER BUSINESS SOLUTIONS AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "915888682",
+   "navn": "WINGMEN NORGE AS",
    "land": "NOR",
    "sum_alene_nok": 0,
    "antall_kontrakter": 1,
@@ -3180,13 +3206,39 @@
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "851452-2026",
+   "navn": "Leasing and administration of vehicles",
+   "dato": "2026-10-16",
+   "leverandor": "945098775",
+   "belop_nok": 50000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "853554-2026",
+   "navn": "Mini competition DPS - procurement of network equipment",
+   "dato": "2026-11-30",
+   "leverandor": "915888682",
+   "belop_nok": null,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "restricted",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "7 av 157 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.045,
+   "tekst": "8 av 159 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.05,
    "kilder": [
     "ted-sok"
    ],
@@ -3898,6 +3950,28 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "945098775": {
+   "navn": "AYVENS NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1987-11-11",
+   "kommune": "OSLO",
+   "naering": "Utleie og leasing av biler og andre lette motorvogner",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "915888682": {
+   "navn": "WINGMEN NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2015-09-01",
+   "kommune": "OSLO",
+   "naering": "Konsulentvirksomhet tilknyttet informasjonsteknologi og forvaltning og drift av it-systemer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -3905,13 +3979,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Trøndelag fylkeskommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-14"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-14"
   }
  }
 }

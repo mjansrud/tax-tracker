@@ -8,11 +8,24 @@
   "kommunenummer": "4020"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-14",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 1158640000.0,
- "antall_kunngjoringer": 8,
+ "sum_kjent_kontraktsverdi_nok": 1194860000.0,
+ "antall_kunngjoringer": 10,
  "leverandorer": [
+  {
+   "orgnr": "819075832",
+   "navn": "ERIK TANCHE NILSSEN AS",
+   "land": "NOR",
+   "sum_alene_nok": 28220000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.4436
+  },
   {
    "orgnr": "922308055",
    "navn": "SIKRI AS",
@@ -24,7 +37,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 1,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.4237
+   "andel_av_sum_alene": 0.2358
   },
   {
    "orgnr": "977189888",
@@ -37,7 +50,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.4237
+   "andel_av_sum_alene": 0.2358
   },
   {
    "orgnr": "918201548",
@@ -50,7 +63,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1497
+   "andel_av_sum_alene": 0.0833
   },
   {
    "orgnr": "983706150",
@@ -63,7 +76,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0028
+   "andel_av_sum_alene": 0.0016
   },
   {
    "orgnr": "876597152",
@@ -176,6 +189,32 @@
    "antall_kontrakter": 1,
    "antall_delte": 1,
    "sum_delt_nok": 53840000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "980993035",
+   "navn": "HAUGESTØL VVS AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 8000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "996995550",
+   "navn": "RØRLEGGERMESTERN AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 8000000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -377,13 +416,52 @@
    "antall_tilbud": 2,
    "prosedyre": "restricted",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "850560-2026",
+   "navn": "Framework agreement for cleaning equipment, paper, plastic and institutional household products.",
+   "dato": "2026-12-01",
+   "leverandor": "819075832",
+   "belop_nok": 28220000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "857947-2026",
+   "navn": "Tradesman services - Plumbing for Midt-Telemark and Nome municipalities.",
+   "dato": "2026-09-29",
+   "leverandor": "980993035",
+   "belop_nok": null,
+   "delt_verdi_nok": 8000000.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "857947-2026",
+   "navn": "Tradesman services - Plumbing for Midt-Telemark and Nome municipalities.",
+   "dato": "2026-09-29",
+   "leverandor": "996995550",
+   "belop_nok": null,
+   "delt_verdi_nok": 8000000.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "1 av 13 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.077,
+   "tekst": "1 av 16 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.062,
    "kilder": [
     "ted-sok"
    ],
@@ -401,7 +479,7 @@
   },
   {
    "type": "konsentrasjon",
-   "tekst": "SIKRI AS har 42% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "tekst": "ERIK TANCHE NILSSEN AS har 44% av kontraktsverdien som ikke er delt mellom flere leverandører.",
    "kilder": [
     "ted-sok"
    ],
@@ -541,6 +619,39 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "819075832": {
+   "navn": "ERIK TANCHE NILSSEN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1968-11-04",
+   "kommune": "SKIEN",
+   "naering": "Engroshandel med andre husholdningsvarer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "980993035": {
+   "navn": "HAUGESTØL VVS AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1999-08-10",
+   "kommune": "MIDT-TELEMARK",
+   "naering": "Rørleggerarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "996995550": {
+   "navn": "RØRLEGGERMESTERN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2011-03-22",
+   "kommune": "MIDT-TELEMARK",
+   "naering": "Rørleggerarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -548,13 +659,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Midt-Telemark kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-14"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-14"
   }
  }
 }
