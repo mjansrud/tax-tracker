@@ -14,15 +14,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/817066542"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "817209882": {
   "organisasjon": "AS Vinmonopolet",
   "orgnr": "817209882",
   "navn_brreg": "Aktieselskapet Vinmonopolet",
   "organisasjonsform": "AS",
-  "antall_ansatte": 2976,
-  "ansatte_registrert": "2026-11-10",
+  "antall_ansatte": 2991,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/817209882",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -31,15 +31,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/817209882"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "879554802": {
   "organisasjon": "Norfund",
   "orgnr": "879554802",
   "navn_brreg": "NORFUND",
   "organisasjonsform": "SÆR",
-  "antall_ansatte": 136,
-  "ansatte_registrert": "2026-11-10",
+  "antall_ansatte": 137,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/879554802",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -48,15 +48,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/879554802"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "883658752": {
   "organisasjon": "Helse Nord RHF",
   "orgnr": "883658752",
   "navn_brreg": "HELSE NORD RHF",
   "organisasjonsform": "SÆR",
-  "antall_ansatte": 150,
-  "ansatte_registrert": "2026-11-10",
+  "antall_ansatte": 149,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/883658752",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -65,15 +65,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/883658752"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "914637651": {
   "organisasjon": "Sykehuspartner HF",
   "orgnr": "914637651",
   "navn_brreg": "SYKEHUSPARTNER HF",
   "organisasjonsform": "SÆR",
-  "antall_ansatte": 2056,
-  "ansatte_registrert": "2026-11-10",
+  "antall_ansatte": 2055,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/914637651",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -82,15 +82,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/914637651"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "915065805": {
   "organisasjon": "Oslo Nye Teater AS",
   "orgnr": "915065805",
   "navn_brreg": "OSLO NYE TEATER AS",
   "organisasjonsform": "AS",
-  "antall_ansatte": 127,
-  "ansatte_registrert": "2026-11-10",
+  "antall_ansatte": 133,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/915065805",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -99,15 +99,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/915065805"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "915070434": {
   "organisasjon": "Sporveien AS",
   "orgnr": "915070434",
   "navn_brreg": "SPORVEIEN AS",
   "organisasjonsform": "AS",
-  "antall_ansatte": 1072,
-  "ansatte_registrert": "2026-11-10",
+  "antall_ansatte": 1070,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/915070434",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -116,7 +116,7 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/915070434"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "915488099": {
   "organisasjon": "Nye Veier AS",
@@ -133,15 +133,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/915488099"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "916300395": {
   "organisasjon": "Store Norske Spitsbergen Kulkompani AS",
   "orgnr": "916300395",
   "navn_brreg": "Store Norske Spitsbergen Kulkompani AS",
   "organisasjonsform": "AS",
-  "antall_ansatte": 7,
-  "ansatte_registrert": "2026-10-10",
+  "antall_ansatte": 8,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/916300395",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -150,15 +150,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/916300395"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "917082308": {
   "organisasjon": "Bane NOR SF",
   "orgnr": "917082308",
   "navn_brreg": "BANE NOR SF",
   "organisasjonsform": "SF",
-  "antall_ansatte": 5640,
-  "ansatte_registrert": "2026-11-10",
+  "antall_ansatte": 5639,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/917082308",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -167,15 +167,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/917082308"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "917422575": {
   "organisasjon": "Entur AS",
   "orgnr": "917422575",
   "navn_brreg": "ENTUR AS",
   "organisasjonsform": "AS",
-  "antall_ansatte": 449,
-  "ansatte_registrert": "2026-11-10",
+  "antall_ansatte": 452,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/917422575",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -184,15 +184,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/917422575"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "920312039": {
   "organisasjon": "Nysnø Klimainvesteringer AS",
   "orgnr": "920312039",
   "navn_brreg": "NYSNØ KLIMAINVESTERINGER AS",
   "organisasjonsform": "AS",
-  "antall_ansatte": 21,
-  "ansatte_registrert": "2026-11-10",
+  "antall_ansatte": 22,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/920312039",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -201,15 +201,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/920312039"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "920596509": {
   "organisasjon": "Hafslund AS",
   "orgnr": "920596509",
   "navn_brreg": "HAFSLUND AS",
   "organisasjonsform": "AS",
-  "antall_ansatte": 120,
-  "ansatte_registrert": "2026-11-10",
+  "antall_ansatte": 123,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/920596509",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -218,7 +218,7 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/920596509"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "921995121": {
   "organisasjon": "Fiskeri- og havbruksnæringens forskningsfinansiering AS",
@@ -235,15 +235,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/921995121"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "925836613": {
   "organisasjon": "Norsk Tipping AS",
   "orgnr": "925836613",
   "navn_brreg": "NORSK TIPPING AS",
   "organisasjonsform": "AS",
-  "antall_ansatte": 463,
-  "ansatte_registrert": "2026-10-10",
+  "antall_ansatte": 466,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/925836613",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -252,7 +252,7 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/925836613"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "927272679": {
   "organisasjon": "Oslo Filmfond AS",
@@ -269,15 +269,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/927272679"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "934006127": {
   "organisasjon": "Allstad AS",
   "orgnr": "934006127",
   "navn_brreg": "ALLSTAD AS",
   "organisasjonsform": "AS",
-  "antall_ansatte": 100,
-  "ansatte_registrert": "2026-08-10",
+  "antall_ansatte": 101,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/934006127",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -286,15 +286,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/934006127"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "941856543": {
   "organisasjon": "Fjellinjen AS",
   "orgnr": "941856543",
   "navn_brreg": "FJELLINJEN AS",
   "organisasjonsform": "AS",
-  "antall_ansatte": 30,
-  "ansatte_registrert": "2026-09-10",
+  "antall_ansatte": 32,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/941856543",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -303,15 +303,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/941856543"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "961528135": {
   "organisasjon": "Oslo Produksjon & Tjenester AS",
   "orgnr": "961528135",
   "navn_brreg": "OSLO PRODUKSJON & TJENESTER AS",
   "organisasjonsform": "AS",
-  "antall_ansatte": 105,
-  "ansatte_registrert": "2026-11-10",
+  "antall_ansatte": 104,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/961528135",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -320,7 +320,7 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/961528135"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "962986277": {
   "organisasjon": "Statkraft SF",
@@ -337,15 +337,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/962986277"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "962986633": {
   "organisasjon": "Statnett SF",
   "orgnr": "962986633",
   "navn_brreg": "STATNETT SF",
   "organisasjonsform": "SF",
-  "antall_ansatte": 2471,
-  "ansatte_registrert": "2026-11-10",
+  "antall_ansatte": 2477,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/962986633",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -354,15 +354,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/962986633"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "966056258": {
   "organisasjon": "Statskog SF",
   "orgnr": "966056258",
   "navn_brreg": "STATSKOG SF",
   "organisasjonsform": "SF",
-  "antall_ansatte": 133,
-  "ansatte_registrert": "2026-10-10",
+  "antall_ansatte": 130,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/966056258",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -371,15 +371,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/966056258"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "966703032": {
   "organisasjon": "Siva – Selskapet for Industrivekst SF",
   "orgnr": "966703032",
   "navn_brreg": "SIVA - SELSKAPET FOR INDUSTRIVEKST SF",
   "organisasjonsform": "SF",
-  "antall_ansatte": 41,
-  "ansatte_registrert": "2026-11-10",
+  "antall_ansatte": 40,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/966703032",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -388,15 +388,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/966703032"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "975963233": {
   "organisasjon": "Space Norway AS",
   "orgnr": "975963233",
   "navn_brreg": "SPACE NORWAY AS",
   "organisasjonsform": "AS",
-  "antall_ansatte": 61,
-  "ansatte_registrert": "2026-10-10",
+  "antall_ansatte": 62,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/975963233",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -405,15 +405,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/975963233"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "980001482": {
   "organisasjon": "Lyse AS",
   "orgnr": "980001482",
   "navn_brreg": "LYSE AS",
   "organisasjonsform": "AS",
-  "antall_ansatte": 202,
-  "ansatte_registrert": "2026-11-10",
+  "antall_ansatte": 199,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/980001482",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -422,15 +422,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/980001482"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "981175328": {
   "organisasjon": "Oslo Konserthus AS",
   "orgnr": "981175328",
   "navn_brreg": "OSLO KONSERTHUS AS",
   "organisasjonsform": "AS",
-  "antall_ansatte": 45,
-  "ansatte_registrert": "2026-09-10",
+  "antall_ansatte": 47,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/981175328",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -439,7 +439,7 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/981175328"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "982759412": {
   "organisasjon": "Oslo Pensjonsforsikring AS",
@@ -456,7 +456,7 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/982759412"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "983382355": {
   "organisasjon": "Petoro AS",
@@ -473,15 +473,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/983382355"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "983424082": {
   "organisasjon": "Eidsiva Energi AS",
   "orgnr": "983424082",
   "navn_brreg": "EIDSIVA ENERGI AS",
   "organisasjonsform": "AS",
-  "antall_ansatte": 101,
-  "ansatte_registrert": "2026-10-10",
+  "antall_ansatte": 102,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/983424082",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -490,7 +490,7 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/983424082"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "983452841": {
   "organisasjon": "Gassco AS",
@@ -507,15 +507,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/983452841"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "983495400": {
   "organisasjon": "BIR AS",
   "orgnr": "983495400",
   "navn_brreg": "BIR AS",
   "organisasjonsform": "AS",
-  "antall_ansatte": 53,
-  "ansatte_registrert": "2026-11-10",
+  "antall_ansatte": 51,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/983495400",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -524,15 +524,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/983495400"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "983609155": {
   "organisasjon": "Enova SF",
   "orgnr": "983609155",
   "navn_brreg": "ENOVA SF",
   "organisasjonsform": "SF",
-  "antall_ansatte": 142,
-  "ansatte_registrert": "2026-11-10",
+  "antall_ansatte": 143,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/983609155",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -541,7 +541,7 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/983609155"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "983658776": {
   "organisasjon": "Helse Midt-Norge RHF",
@@ -558,7 +558,7 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/983658776"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "983790739": {
   "organisasjon": "Argentum Fondsinvesteringer AS",
@@ -575,15 +575,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/983790739"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "983974724": {
   "organisasjon": "Helse Bergen HF",
   "orgnr": "983974724",
   "navn_brreg": "HELSE BERGEN HF",
   "organisasjonsform": "SÆR",
-  "antall_ansatte": 14709,
-  "ansatte_registrert": "2026-11-10",
+  "antall_ansatte": 14684,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/983974724",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -592,15 +592,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/983974724"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "983974880": {
   "organisasjon": "Finnmarkssykehuset HF",
   "orgnr": "983974880",
   "navn_brreg": "FINNMARKSSYKEHUSET HF",
   "organisasjonsform": "SÆR",
-  "antall_ansatte": 2790,
-  "ansatte_registrert": "2026-11-10",
+  "antall_ansatte": 2822,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/983974880",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -609,15 +609,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/983974880"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "983975240": {
   "organisasjon": "Sørlandet sykehus HF",
   "orgnr": "983975240",
   "navn_brreg": "SØRLANDET SYKEHUS HF",
   "organisasjonsform": "SÆR",
-  "antall_ansatte": 8941,
-  "ansatte_registrert": "2026-11-10",
+  "antall_ansatte": 8720,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/983975240",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -626,15 +626,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/983975240"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "983975267": {
   "organisasjon": "Sykehuset Telemark HF",
   "orgnr": "983975267",
   "navn_brreg": "SYKEHUSET TELEMARK HF",
   "organisasjonsform": "SÆR",
-  "antall_ansatte": 4767,
-  "ansatte_registrert": "2026-11-10",
+  "antall_ansatte": 4682,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/983975267",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -643,15 +643,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/983975267"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "984040849": {
   "organisasjon": "Mantena AS",
   "orgnr": "984040849",
   "navn_brreg": "MANTENA AS",
   "organisasjonsform": "AS",
-  "antall_ansatte": 533,
-  "ansatte_registrert": "2026-11-10",
+  "antall_ansatte": 530,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/984040849",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -660,15 +660,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/984040849"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "984661177": {
   "organisasjon": "Vygruppen AS",
   "orgnr": "984661177",
   "navn_brreg": "VYGRUPPEN AS",
   "organisasjonsform": "AS",
-  "antall_ansatte": 2491,
-  "ansatte_registrert": "2026-11-10",
+  "antall_ansatte": 2494,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/984661177",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -677,15 +677,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/984661177"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "984661185": {
   "organisasjon": "Posten Bring AS",
   "orgnr": "984661185",
   "navn_brreg": "POSTEN BRING AS",
   "organisasjonsform": "AS",
-  "antall_ansatte": 10103,
-  "ansatte_registrert": "2026-11-10",
+  "antall_ansatte": 10217,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/984661185",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -694,7 +694,7 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/984661185"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "985198292": {
   "organisasjon": "Avinor AS",
@@ -711,15 +711,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/985198292"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "985627134": {
   "organisasjon": "Hav Eiendom AS",
   "orgnr": "985627134",
   "navn_brreg": "HAV EIENDOM AS",
   "organisasjonsform": "AS",
-  "antall_ansatte": 14,
-  "ansatte_registrert": "2026-11-10",
+  "antall_ansatte": 15,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/985627134",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -728,15 +728,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/985627134"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "986392912": {
   "organisasjon": "Baneservice AS",
   "orgnr": "986392912",
   "navn_brreg": "BANESERVICE AS",
   "organisasjonsform": "AS",
-  "antall_ansatte": 666,
-  "ansatte_registrert": "2026-11-10",
+  "antall_ansatte": 638,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/986392912",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -745,26 +745,26 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/986392912"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "986399445": {
   "organisasjon": "Innovasjon Norge",
   "orgnr": "986399445",
   "navn_brreg": "INNOVASJON NORGE",
   "organisasjonsform": "SÆR",
-  "antall_ansatte": 563,
-  "ansatte_registrert": "2026-11-10",
+  "antall_ansatte": 565,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/986399445",
   "regnskap": null,
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "988597627": {
   "organisasjon": "Norges sjømatråd AS",
   "orgnr": "988597627",
   "navn_brreg": "NORGES SJØMATRÅD AS",
   "organisasjonsform": "AS",
-  "antall_ansatte": 72,
-  "ansatte_registrert": "2026-11-10",
+  "antall_ansatte": 73,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/988597627",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -773,15 +773,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/988597627"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "991324968": {
   "organisasjon": "Helse Sør-Øst RHF",
   "orgnr": "991324968",
   "navn_brreg": "HELSE SØR-ØST RHF",
   "organisasjonsform": "SÆR",
-  "antall_ansatte": 190,
-  "ansatte_registrert": "2026-11-10",
+  "antall_ansatte": 188,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/991324968",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -790,15 +790,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/991324968"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "991609407": {
   "organisasjon": "Ruter AS",
   "orgnr": "991609407",
   "navn_brreg": "RUTER AS",
   "organisasjonsform": "AS",
-  "antall_ansatte": 426,
-  "ansatte_registrert": "2026-11-10",
+  "antall_ansatte": 424,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/991609407",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -807,15 +807,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/991609407"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "992447141": {
   "organisasjon": "Investinor AS",
   "orgnr": "992447141",
   "navn_brreg": "INVESTINOR AS",
   "organisasjonsform": "AS",
-  "antall_ansatte": 31,
-  "ansatte_registrert": "2026-11-10",
+  "antall_ansatte": 32,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/992447141",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -824,15 +824,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/992447141"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "992804440": {
   "organisasjon": "Mesta AS",
   "orgnr": "992804440",
   "navn_brreg": "MESTA AS",
   "organisasjonsform": "AS",
-  "antall_ansatte": 1514,
-  "ansatte_registrert": "2026-11-10",
+  "antall_ansatte": 1508,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/992804440",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -841,15 +841,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/992804440"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "993467049": {
   "organisasjon": "Oslo universitetssykehus HF",
   "orgnr": "993467049",
   "navn_brreg": "OSLO UNIVERSITETSSYKEHUS HF",
   "organisasjonsform": "SÆR",
-  "antall_ansatte": 26474,
-  "ansatte_registrert": "2026-11-10",
+  "antall_ansatte": 26494,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/993467049",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -858,15 +858,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/993467049"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "994598759": {
   "organisasjon": "Norsk helsenett SF",
   "orgnr": "994598759",
   "navn_brreg": "NORSK HELSENETT SF",
   "organisasjonsform": "SF",
-  "antall_ansatte": 1014,
-  "ansatte_registrert": "2026-11-10",
+  "antall_ansatte": 1015,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/994598759",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -875,15 +875,15 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/994598759"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  },
  "997005562": {
   "organisasjon": "Helse Møre og Romsdal HF",
   "orgnr": "997005562",
   "navn_brreg": "HELSE MØRE OG ROMSDAL HF",
   "organisasjonsform": "SÆR",
-  "antall_ansatte": 7421,
-  "ansatte_registrert": "2026-11-10",
+  "antall_ansatte": 7515,
+  "ansatte_registrert": "2026-12-10",
   "ansatte_kilde": "https://data.brreg.no/enhetsregisteret/api/enheter/997005562",
   "regnskap": {
    "periode_til": "2025-12-31",
@@ -892,6 +892,6 @@
    "valuta": "NOK",
    "kilde": "https://data.brreg.no/regnskapsregisteret/regnskap/997005562"
   },
-  "hentet": "2026-12-14"
+  "hentet": "2026-12-21"
  }
 }

@@ -1,6 +1,6 @@
 {
  "skjema": "skatteflyt/lederlonn v0.1 (se docs/lederlonn.md)",
- "generert": "2026-12-14",
+ "generert": "2026-12-21",
  "valuta": "NOK (hele kroner; kilder i 1000 kr er multiplisert opp)",
  "antall": {
   "registreringer": 125,
@@ -379,7 +379,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kilde i 1000 kr. Variabel = kontantgodtgjørelse (9 % av fastlønn). 2024: fastlønn 5 282 / variabel 390 / total 6 080 (1000 kr)."
   },
@@ -416,7 +416,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kilde i 1000 kr. Ingen incentivordninger."
   },
@@ -442,7 +442,7 @@
     "fast_pluss_variabel": 4209000
    },
    "org_storrelse": {
-    "antall_ansatte": 2471,
+    "antall_ansatte": 2477,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 20205000000,
     "regnskapsaar": "2025"
@@ -453,7 +453,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kilde i 1000 kr. 100 % fast godtgjørelse. Konsernsjef fra 1.6.2024."
   },
@@ -479,7 +479,7 @@
     "fast_pluss_variabel": 6663000
    },
    "org_storrelse": {
-    "antall_ansatte": 10103,
+    "antall_ansatte": 10217,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 25289000000,
     "regnskapsaar": "2025"
@@ -490,7 +490,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kilde i 1000 kr. Fast_lonn er utbetalt grunnlønn inkl. feriepenger; avtalt grunnlønn er 6 865. Ingen bonusordning."
   },
@@ -527,7 +527,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kilde i 1000 kr (sammenligningstall i årsrapport 2025). Samme fastlønn og bonus som Prop. 1 S via Dagsavisen. Kildens totale godtgjørelser uten pensjon: 6 690."
   },
@@ -564,7 +564,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14",
+    "kjort": "2026-12-21",
     "primaerkilde": "avvik",
     "primaerkilde_mangler": [
      "fast_lonn",
@@ -595,7 +595,7 @@
     "fast_pluss_variabel": 3590000
    },
    "org_storrelse": {
-    "antall_ansatte": 666,
+    "antall_ansatte": 638,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 2422196000,
     "regnskapsaar": "2025"
@@ -607,7 +607,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14",
+    "kjort": "2026-12-21",
     "primaerkilde": "funnet_i_kilde"
    },
    "merknad": null
@@ -634,7 +634,7 @@
     "fast_pluss_variabel": 3603000
    },
    "org_storrelse": {
-    "antall_ansatte": 666,
+    "antall_ansatte": 638,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 2422196000,
     "regnskapsaar": "2025"
@@ -645,7 +645,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14",
+    "kjort": "2026-12-21",
     "primaerkilde": "avvik",
     "primaerkilde_mangler": [
      "fast_lonn"
@@ -687,7 +687,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14",
+    "kjort": "2026-12-21",
     "primaerkilde": "funnet_i_kilde"
    },
    "merknad": null
@@ -725,7 +725,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14",
+    "kjort": "2026-12-21",
     "primaerkilde": "avvik",
     "primaerkilde_mangler": [
      "fast_lonn"
@@ -755,7 +755,7 @@
     "fast_pluss_variabel": 3208000
    },
    "org_storrelse": {
-    "antall_ansatte": 31,
+    "antall_ansatte": 32,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 398159000,
     "regnskapsaar": "2025"
@@ -766,7 +766,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14",
+    "kjort": "2026-12-21",
     "primaerkilde": "funnet_men_spredt"
    },
    "merknad": "Avvik: Investinors egen rapport (2025) viser for adm.dir. Sten-Roger Karlsen (fra 29.4.2024) fastlønn 1 872 og variabel 57 (1000 kr) i 2024; fastlønn her kan omfatte konstituert leder før april. Ikke avklart."
@@ -793,7 +793,7 @@
     "fast_pluss_variabel": 3110000
    },
    "org_storrelse": {
-    "antall_ansatte": 31,
+    "antall_ansatte": 32,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 398159000,
     "regnskapsaar": "2025"
@@ -804,7 +804,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14",
+    "kjort": "2026-12-21",
     "primaerkilde": "avvik",
     "primaerkilde_mangler": [
      "fast_lonn"
@@ -834,7 +834,7 @@
     "fast_pluss_variabel": 2660000
    },
    "org_storrelse": {
-    "antall_ansatte": 563,
+    "antall_ansatte": 565,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": null,
     "regnskapsaar": null
@@ -846,7 +846,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14",
+    "kjort": "2026-12-21",
     "primaerkilde": "funnet_i_kilde"
    },
    "merknad": null
@@ -873,7 +873,7 @@
     "fast_pluss_variabel": 2527000
    },
    "org_storrelse": {
-    "antall_ansatte": 563,
+    "antall_ansatte": 565,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": null,
     "regnskapsaar": null
@@ -884,7 +884,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14",
+    "kjort": "2026-12-21",
     "primaerkilde": "avvik",
     "primaerkilde_mangler": [
      "fast_lonn"
@@ -914,7 +914,7 @@
     "fast_pluss_variabel": 2065000
    },
    "org_storrelse": {
-    "antall_ansatte": 533,
+    "antall_ansatte": 530,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 1786806000,
     "regnskapsaar": "2025"
@@ -926,7 +926,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14",
+    "kjort": "2026-12-21",
     "primaerkilde": "funnet_i_kilde"
    },
    "merknad": "Nedgang fra 2023 kan skyldes lederbytte; ikke kontrollert."
@@ -953,7 +953,7 @@
     "fast_pluss_variabel": 3034000
    },
    "org_storrelse": {
-    "antall_ansatte": 533,
+    "antall_ansatte": 530,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 1786806000,
     "regnskapsaar": "2025"
@@ -964,7 +964,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14",
+    "kjort": "2026-12-21",
     "primaerkilde": "funnet_men_spredt"
    },
    "merknad": null
@@ -991,7 +991,7 @@
     "fast_pluss_variabel": 4813000
    },
    "org_storrelse": {
-    "antall_ansatte": 1514,
+    "antall_ansatte": 1508,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 6253000000,
     "regnskapsaar": "2025"
@@ -1003,7 +1003,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14",
+    "kjort": "2026-12-21",
     "primaerkilde": "funnet_i_kilde"
    },
    "merknad": null
@@ -1030,7 +1030,7 @@
     "fast_pluss_variabel": 4203000
    },
    "org_storrelse": {
-    "antall_ansatte": 1514,
+    "antall_ansatte": 1508,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 6253000000,
     "regnskapsaar": "2025"
@@ -1041,7 +1041,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14",
+    "kjort": "2026-12-21",
     "primaerkilde": "avvik",
     "primaerkilde_mangler": [
      "fast_lonn"
@@ -1071,7 +1071,7 @@
     "fast_pluss_variabel": 2525000
    },
    "org_storrelse": {
-    "antall_ansatte": 72,
+    "antall_ansatte": 73,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 686133000,
     "regnskapsaar": "2025"
@@ -1083,7 +1083,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14",
+    "kjort": "2026-12-21",
     "primaerkilde": "funnet_i_kilde"
    },
    "merknad": null
@@ -1110,7 +1110,7 @@
     "fast_pluss_variabel": 2400000
    },
    "org_storrelse": {
-    "antall_ansatte": 72,
+    "antall_ansatte": 73,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 686133000,
     "regnskapsaar": "2025"
@@ -1122,7 +1122,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14",
+    "kjort": "2026-12-21",
     "primaerkilde": "funnet_i_kilde"
    },
    "merknad": null
@@ -1149,7 +1149,7 @@
     "fast_pluss_variabel": 3015000
    },
    "org_storrelse": {
-    "antall_ansatte": 21,
+    "antall_ansatte": 22,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 155227225,
     "regnskapsaar": "2025"
@@ -1161,7 +1161,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14",
+    "kjort": "2026-12-21",
     "primaerkilde": "funnet_i_kilde"
    },
    "merknad": null
@@ -1188,7 +1188,7 @@
     "fast_pluss_variabel": 3010000
    },
    "org_storrelse": {
-    "antall_ansatte": 21,
+    "antall_ansatte": 22,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 155227225,
     "regnskapsaar": "2025"
@@ -1199,7 +1199,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14",
+    "kjort": "2026-12-21",
     "primaerkilde": "avvik",
     "primaerkilde_mangler": [
      "fast_lonn"
@@ -1229,7 +1229,7 @@
     "fast_pluss_variabel": 2688000
    },
    "org_storrelse": {
-    "antall_ansatte": 10103,
+    "antall_ansatte": 10217,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 25289000000,
     "regnskapsaar": "2025"
@@ -1241,7 +1241,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14",
+    "kjort": "2026-12-21",
     "primaerkilde": "funnet_i_kilde"
    },
    "merknad": null
@@ -1268,7 +1268,7 @@
     "fast_pluss_variabel": 6223000
    },
    "org_storrelse": {
-    "antall_ansatte": 10103,
+    "antall_ansatte": 10217,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 25289000000,
     "regnskapsaar": "2025"
@@ -1279,7 +1279,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14",
+    "kjort": "2026-12-21",
     "primaerkilde": "avvik",
     "primaerkilde_mangler": [
      "fast_lonn"
@@ -1309,7 +1309,7 @@
     "fast_pluss_variabel": 2043000
    },
    "org_storrelse": {
-    "antall_ansatte": 41,
+    "antall_ansatte": 40,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 561279000,
     "regnskapsaar": "2025"
@@ -1320,7 +1320,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Fastlønn stemmer med Dagsavisen/Prop. 1 S. Sivas rapport har ingen kolonne for variabel lønn; 0 er hentet fra Prop. 1 S via Dagsavisen."
   },
@@ -1346,7 +1346,7 @@
     "fast_pluss_variabel": 1667000
    },
    "org_storrelse": {
-    "antall_ansatte": 41,
+    "antall_ansatte": 40,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 561279000,
     "regnskapsaar": "2025"
@@ -1357,7 +1357,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14",
+    "kjort": "2026-12-21",
     "primaerkilde": "avvik",
     "primaerkilde_mangler": [
      "fast_lonn"
@@ -1387,7 +1387,7 @@
     "fast_pluss_variabel": 2262000
    },
    "org_storrelse": {
-    "antall_ansatte": 61,
+    "antall_ansatte": 62,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 1356584004,
     "regnskapsaar": "2025"
@@ -1399,7 +1399,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14",
+    "kjort": "2026-12-21",
     "primaerkilde": "funnet_i_kilde"
    },
    "merknad": null
@@ -1426,7 +1426,7 @@
     "fast_pluss_variabel": 1633000
    },
    "org_storrelse": {
-    "antall_ansatte": 61,
+    "antall_ansatte": 62,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 1356584004,
     "regnskapsaar": "2025"
@@ -1437,7 +1437,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14",
+    "kjort": "2026-12-21",
     "primaerkilde": "funnet_men_spredt"
    },
    "merknad": null
@@ -1476,7 +1476,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14",
+    "kjort": "2026-12-21",
     "primaerkilde": "funnet_i_kilde"
    },
    "merknad": null
@@ -1514,7 +1514,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14",
+    "kjort": "2026-12-21",
     "primaerkilde": "avvik",
     "primaerkilde_mangler": [
      "fast_lonn"
@@ -1544,7 +1544,7 @@
     "fast_pluss_variabel": 2078000
    },
    "org_storrelse": {
-    "antall_ansatte": 7,
+    "antall_ansatte": 8,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 322052000,
     "regnskapsaar": "2025"
@@ -1556,7 +1556,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14",
+    "kjort": "2026-12-21",
     "primaerkilde": "funnet_i_kilde"
    },
    "merknad": null
@@ -1583,7 +1583,7 @@
     "fast_pluss_variabel": 2202000
    },
    "org_storrelse": {
-    "antall_ansatte": 7,
+    "antall_ansatte": 8,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 322052000,
     "regnskapsaar": "2025"
@@ -1595,7 +1595,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14",
+    "kjort": "2026-12-21",
     "primaerkilde": "funnet_i_kilde"
    },
    "merknad": null
@@ -1622,7 +1622,7 @@
     "fast_pluss_variabel": 2475000
    },
    "org_storrelse": {
-    "antall_ansatte": 100,
+    "antall_ansatte": 101,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 448992000,
     "regnskapsaar": "2025"
@@ -1633,7 +1633,7 @@
    "kontroll": "sekundærkilde",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14",
+    "kjort": "2026-12-21",
     "primaerkilde": "avvik",
     "primaerkilde_mangler": [
      "fast_lonn"
@@ -1663,7 +1663,7 @@
     "fast_pluss_variabel": 3250352
    },
    "org_storrelse": {
-    "antall_ansatte": 1072,
+    "antall_ansatte": 1070,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 5974670000,
     "regnskapsaar": "2025"
@@ -1674,7 +1674,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Fast_lonn er utbetalt bruttolønn og inkluderer kompensasjon for pensjonsendring 133 292; årslønn ved årsslutt er 3 090 575. Pensjon = innbetaling inkl. AFP. Ingen bonusordninger."
   },
@@ -1700,7 +1700,7 @@
     "fast_pluss_variabel": 2625048
    },
    "org_storrelse": {
-    "antall_ansatte": 26474,
+    "antall_ansatte": 26494,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
@@ -1711,7 +1711,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": null
   },
@@ -1737,7 +1737,7 @@
     "fast_pluss_variabel": 2399422
    },
    "org_storrelse": {
-    "antall_ansatte": 26474,
+    "antall_ansatte": 26494,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
@@ -1748,7 +1748,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": null
   },
@@ -1774,7 +1774,7 @@
     "fast_pluss_variabel": 2265143
    },
    "org_storrelse": {
-    "antall_ansatte": 26474,
+    "antall_ansatte": 26494,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
@@ -1785,7 +1785,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": null
   },
@@ -1811,7 +1811,7 @@
     "fast_pluss_variabel": 2373738
    },
    "org_storrelse": {
-    "antall_ansatte": 26474,
+    "antall_ansatte": 26494,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
@@ -1822,7 +1822,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": null
   },
@@ -1848,7 +1848,7 @@
     "fast_pluss_variabel": 2153462
    },
    "org_storrelse": {
-    "antall_ansatte": 26474,
+    "antall_ansatte": 26494,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
@@ -1859,7 +1859,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": null
   },
@@ -1885,7 +1885,7 @@
     "fast_pluss_variabel": 2083861
    },
    "org_storrelse": {
-    "antall_ansatte": 26474,
+    "antall_ansatte": 26494,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
@@ -1896,7 +1896,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": null
   },
@@ -1922,7 +1922,7 @@
     "fast_pluss_variabel": 3158994
    },
    "org_storrelse": {
-    "antall_ansatte": 26474,
+    "antall_ansatte": 26494,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
@@ -1933,7 +1933,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Variabel lønn kan omfatte klinisk merarbeid; ikke spesifisert i uttrekket."
   },
@@ -1959,7 +1959,7 @@
     "fast_pluss_variabel": 2253563
    },
    "org_storrelse": {
-    "antall_ansatte": 26474,
+    "antall_ansatte": 26494,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
@@ -1970,7 +1970,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": null
   },
@@ -1996,7 +1996,7 @@
     "fast_pluss_variabel": 2287389
    },
    "org_storrelse": {
-    "antall_ansatte": 26474,
+    "antall_ansatte": 26494,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
@@ -2007,7 +2007,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": null
   },
@@ -2033,7 +2033,7 @@
     "fast_pluss_variabel": 2340970
    },
    "org_storrelse": {
-    "antall_ansatte": 26474,
+    "antall_ansatte": 26494,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
@@ -2044,7 +2044,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": null
   },
@@ -2070,7 +2070,7 @@
     "fast_pluss_variabel": 2671556
    },
    "org_storrelse": {
-    "antall_ansatte": 26474,
+    "antall_ansatte": 26494,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
@@ -2081,7 +2081,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": null
   },
@@ -2107,7 +2107,7 @@
     "fast_pluss_variabel": 2187122
    },
    "org_storrelse": {
-    "antall_ansatte": 26474,
+    "antall_ansatte": 26494,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
@@ -2118,7 +2118,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": null
   },
@@ -2144,7 +2144,7 @@
     "fast_pluss_variabel": 2674222
    },
    "org_storrelse": {
-    "antall_ansatte": 26474,
+    "antall_ansatte": 26494,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
@@ -2155,7 +2155,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": null
   },
@@ -2181,7 +2181,7 @@
     "fast_pluss_variabel": 2251902
    },
    "org_storrelse": {
-    "antall_ansatte": 26474,
+    "antall_ansatte": 26494,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
@@ -2192,7 +2192,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": null
   },
@@ -2218,7 +2218,7 @@
     "fast_pluss_variabel": 2112875
    },
    "org_storrelse": {
-    "antall_ansatte": 26474,
+    "antall_ansatte": 26494,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
@@ -2229,7 +2229,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": null
   },
@@ -2255,7 +2255,7 @@
     "fast_pluss_variabel": 2043116
    },
    "org_storrelse": {
-    "antall_ansatte": 26474,
+    "antall_ansatte": 26494,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
@@ -2266,7 +2266,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": null
   },
@@ -2292,7 +2292,7 @@
     "fast_pluss_variabel": 2329478
    },
    "org_storrelse": {
-    "antall_ansatte": 26474,
+    "antall_ansatte": 26494,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
@@ -2303,7 +2303,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": null
   },
@@ -2329,7 +2329,7 @@
     "fast_pluss_variabel": 2399422
    },
    "org_storrelse": {
-    "antall_ansatte": 26474,
+    "antall_ansatte": 26494,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
@@ -2340,7 +2340,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": null
   },
@@ -2366,7 +2366,7 @@
     "fast_pluss_variabel": 2098309
    },
    "org_storrelse": {
-    "antall_ansatte": 26474,
+    "antall_ansatte": 26494,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
@@ -2377,7 +2377,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": null
   },
@@ -2403,7 +2403,7 @@
     "fast_pluss_variabel": 2060777
    },
    "org_storrelse": {
-    "antall_ansatte": 26474,
+    "antall_ansatte": 26494,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
@@ -2414,7 +2414,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": null
   },
@@ -2440,7 +2440,7 @@
     "fast_pluss_variabel": 1852371
    },
    "org_storrelse": {
-    "antall_ansatte": 26474,
+    "antall_ansatte": 26494,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
@@ -2451,7 +2451,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": null
   },
@@ -2477,7 +2477,7 @@
     "fast_pluss_variabel": 2286929
    },
    "org_storrelse": {
-    "antall_ansatte": 26474,
+    "antall_ansatte": 26494,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 35471086000,
     "regnskapsaar": "2025"
@@ -2488,7 +2488,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": null
   },
@@ -2514,7 +2514,7 @@
     "fast_pluss_variabel": 2266557
    },
    "org_storrelse": {
-    "antall_ansatte": 8941,
+    "antall_ansatte": 8720,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 10757716000,
     "regnskapsaar": "2025"
@@ -2525,7 +2525,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": null
   },
@@ -2551,7 +2551,7 @@
     "fast_pluss_variabel": 2190054
    },
    "org_storrelse": {
-    "antall_ansatte": 4767,
+    "antall_ansatte": 4682,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 6212063000,
     "regnskapsaar": "2025"
@@ -2562,7 +2562,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": null
   },
@@ -2599,7 +2599,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kilde i 1000 kr."
   },
@@ -2636,7 +2636,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kilde i 1000 kr."
   },
@@ -2673,7 +2673,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kilde i 1000 kr."
   },
@@ -2710,7 +2710,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kilde i 1000 kr."
   },
@@ -2747,7 +2747,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kilde i 1000 kr."
   },
@@ -2784,7 +2784,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kilde i 1000 kr."
   },
@@ -2821,7 +2821,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kilde i 1000 kr."
   },
@@ -2847,7 +2847,7 @@
     "fast_pluss_variabel": 2365763
    },
    "org_storrelse": {
-    "antall_ansatte": 8941,
+    "antall_ansatte": 8720,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 10757716000,
     "regnskapsaar": "2025"
@@ -2858,7 +2858,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": null
   },
@@ -2884,7 +2884,7 @@
     "fast_pluss_variabel": 2556000
    },
    "org_storrelse": {
-    "antall_ansatte": 150,
+    "antall_ansatte": 149,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 27442339000,
     "regnskapsaar": "2025"
@@ -2895,7 +2895,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kilde i 1000 kr. Avtalt årslønn 2024: 2 450 000 (styresak 130-2024); fast lønn i tabellen er utbetalt."
   },
@@ -2921,7 +2921,7 @@
     "fast_pluss_variabel": 1857000
    },
    "org_storrelse": {
-    "antall_ansatte": 150,
+    "antall_ansatte": 149,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 27442339000,
     "regnskapsaar": "2025"
@@ -2932,7 +2932,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kilde i 1000 kr."
   },
@@ -2958,7 +2958,7 @@
     "fast_pluss_variabel": 2027000
    },
    "org_storrelse": {
-    "antall_ansatte": 150,
+    "antall_ansatte": 149,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 27442339000,
     "regnskapsaar": "2025"
@@ -2969,7 +2969,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kilde i 1000 kr."
   },
@@ -2995,7 +2995,7 @@
     "fast_pluss_variabel": 2345340
    },
    "org_storrelse": {
-    "antall_ansatte": 2056,
+    "antall_ansatte": 2055,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 7054135000,
     "regnskapsaar": "2025"
@@ -3006,7 +3006,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": null
   },
@@ -3032,7 +3032,7 @@
     "fast_pluss_variabel": 2879807
    },
    "org_storrelse": {
-    "antall_ansatte": 1014,
+    "antall_ansatte": 1015,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 2195934829,
     "regnskapsaar": "2025"
@@ -3043,7 +3043,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Variabel godtgjørelse inkluderer leie av leilighet i Trondheim (20 000 kr/mnd) dekket av virksomheten; ikke bonus."
   },
@@ -3069,7 +3069,7 @@
     "fast_pluss_variabel": 3219000
    },
    "org_storrelse": {
-    "antall_ansatte": 2976,
+    "antall_ansatte": 2991,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 18707000000,
     "regnskapsaar": "2025"
@@ -3080,7 +3080,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kilde i 1000 kr. 2024: lønn 3 070 / pensjon 419 / andre 249 / total 3 738."
   },
@@ -3117,7 +3117,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kilde i 1000 kr. Variabel = bonus. Grunnlønn per 31.12.2025: 4 391."
   },
@@ -3143,7 +3143,7 @@
     "fast_pluss_variabel": 2546000
    },
    "org_storrelse": {
-    "antall_ansatte": 533,
+    "antall_ansatte": 530,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 1786806000,
     "regnskapsaar": "2025"
@@ -3154,7 +3154,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kilde i 1000 kr. Interimleder som faktureres med månedsrate; selskapet dekker også husleie. Fast årslønn ved årsslutt 2 552."
   },
@@ -3180,7 +3180,7 @@
     "fast_pluss_variabel": 1931000
    },
    "org_storrelse": {
-    "antall_ansatte": 2790,
+    "antall_ansatte": 2822,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 3470483000,
     "regnskapsaar": "2025"
@@ -3191,7 +3191,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kilde i 1000 kr. Tiltrådte 1.11.2023."
   },
@@ -3217,7 +3217,7 @@
     "fast_pluss_variabel": 2142000
    },
    "org_storrelse": {
-    "antall_ansatte": 41,
+    "antall_ansatte": 40,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 561279000,
     "regnskapsaar": "2025"
@@ -3228,7 +3228,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Rapporten har ingen kolonne for variabel lønn."
   },
@@ -3254,7 +3254,7 @@
     "fast_pluss_variabel": 3519000
    },
    "org_storrelse": {
-    "antall_ansatte": 31,
+    "antall_ansatte": 32,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 398159000,
     "regnskapsaar": "2025"
@@ -3265,7 +3265,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kilde i 1000 kr. Variabel = ettårig variabel godtgjørelse. Avtalt årslønn per 31.12.2025: 3 347."
   },
@@ -3302,7 +3302,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_men_spredt",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Note 38. Pensjon er kostnadsført pensjon (egen tabell). Kildens sum uten pensjon: 8 921 863."
   },
@@ -3328,7 +3328,7 @@
     "fast_pluss_variabel": 3473706
    },
    "org_storrelse": {
-    "antall_ansatte": 136,
+    "antall_ansatte": 137,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 2252603000,
     "regnskapsaar": "2025"
@@ -3339,7 +3339,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Andre ytelser = forsikring og naturalytelser. 2024: lønn 3 299 051 / total 3 561 425."
   },
@@ -3365,7 +3365,7 @@
     "fast_pluss_variabel": 3125872
    },
    "org_storrelse": {
-    "antall_ansatte": 449,
+    "antall_ansatte": 452,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 840055398,
     "regnskapsaar": "2025"
@@ -3376,7 +3376,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Andre ytelser = naturalytelser. Pensjon ikke oppgitt i tabellen."
   },
@@ -3413,7 +3413,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Note Ytelser til ledende ansatte og styret 2025. Andre ytelser = annen godtgjørelse. Ingen bonusordning."
   },
@@ -3439,7 +3439,7 @@
     "fast_pluss_variabel": 2187000
    },
    "org_storrelse": {
-    "antall_ansatte": 133,
+    "antall_ansatte": 130,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 618755000,
     "regnskapsaar": "2025"
@@ -3450,7 +3450,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kilde i 1000 kr. Andre ytelser = naturalytelser."
   },
@@ -3476,7 +3476,7 @@
     "fast_pluss_variabel": 2100000
    },
    "org_storrelse": {
-    "antall_ansatte": 133,
+    "antall_ansatte": 130,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 618755000,
     "regnskapsaar": "2025"
@@ -3487,7 +3487,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kilde i 1000 kr. Sammenligningstall i årsrapport 2025."
   },
@@ -3513,7 +3513,7 @@
     "fast_pluss_variabel": 2413333
    },
    "org_storrelse": {
-    "antall_ansatte": 5640,
+    "antall_ansatte": 5639,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 20692000000,
     "regnskapsaar": "2025"
@@ -3524,7 +3524,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Lønnsrapport tabell 1. Andre ytelser = naturalytelser. Ingen variabel godtgjørelse i Bane NOR."
   },
@@ -3550,7 +3550,7 @@
     "fast_pluss_variabel": 1400000
    },
    "org_storrelse": {
-    "antall_ansatte": 5640,
+    "antall_ansatte": 5639,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 20692000000,
     "regnskapsaar": "2025"
@@ -3561,7 +3561,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Lønnsrapport tabell 1. Tiltrådte 1.9.2025."
   },
@@ -3587,7 +3587,7 @@
     "fast_pluss_variabel": 3577500
    },
    "org_storrelse": {
-    "antall_ansatte": 5640,
+    "antall_ansatte": 5639,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 20692000000,
     "regnskapsaar": "2025"
@@ -3598,7 +3598,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Lønnsrapport tabell 2 (2024) i årsrapport 2025."
   },
@@ -3624,7 +3624,7 @@
     "fast_pluss_variabel": 2371249
    },
    "org_storrelse": {
-    "antall_ansatte": 5640,
+    "antall_ansatte": 5639,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 20692000000,
     "regnskapsaar": "2025"
@@ -3635,7 +3635,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Lønnsrapport tabell 1."
   },
@@ -3661,7 +3661,7 @@
     "fast_pluss_variabel": 2866786
    },
    "org_storrelse": {
-    "antall_ansatte": 5640,
+    "antall_ansatte": 5639,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 20692000000,
     "regnskapsaar": "2025"
@@ -3672,7 +3672,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Lønnsrapport tabell 1."
   },
@@ -3698,7 +3698,7 @@
     "fast_pluss_variabel": 2371249
    },
    "org_storrelse": {
-    "antall_ansatte": 5640,
+    "antall_ansatte": 5639,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 20692000000,
     "regnskapsaar": "2025"
@@ -3709,7 +3709,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Lønnsrapport tabell 1."
   },
@@ -3735,7 +3735,7 @@
     "fast_pluss_variabel": 2268174
    },
    "org_storrelse": {
-    "antall_ansatte": 5640,
+    "antall_ansatte": 5639,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 20692000000,
     "regnskapsaar": "2025"
@@ -3746,7 +3746,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Lønnsrapport tabell 1."
   },
@@ -3772,7 +3772,7 @@
     "fast_pluss_variabel": 2577475
    },
    "org_storrelse": {
-    "antall_ansatte": 5640,
+    "antall_ansatte": 5639,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 20692000000,
     "regnskapsaar": "2025"
@@ -3783,7 +3783,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Lønnsrapport tabell 1."
   },
@@ -3809,7 +3809,7 @@
     "fast_pluss_variabel": 3029060
    },
    "org_storrelse": {
-    "antall_ansatte": 5640,
+    "antall_ansatte": 5639,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 20692000000,
     "regnskapsaar": "2025"
@@ -3820,7 +3820,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Lønnsrapport tabell 1."
   },
@@ -3846,7 +3846,7 @@
     "fast_pluss_variabel": 3396000
    },
    "org_storrelse": {
-    "antall_ansatte": 463,
+    "antall_ansatte": 466,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 57581000000,
     "regnskapsaar": "2025"
@@ -3857,7 +3857,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kilde i 1000 kr. Andre ytelser = andre godtgjørelser. Ingen bonusordninger."
   },
@@ -3883,7 +3883,7 @@
     "fast_pluss_variabel": 2286000
    },
    "org_storrelse": {
-    "antall_ansatte": 463,
+    "antall_ansatte": 466,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 57581000000,
     "regnskapsaar": "2025"
@@ -3894,7 +3894,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kilde i 1000 kr. Helårsbeløp for begge roller samlet."
   },
@@ -3920,7 +3920,7 @@
     "fast_pluss_variabel": 2518000
    },
    "org_storrelse": {
-    "antall_ansatte": 463,
+    "antall_ansatte": 466,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 57581000000,
     "regnskapsaar": "2025"
@@ -3931,7 +3931,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kilde i 1000 kr."
   },
@@ -3957,7 +3957,7 @@
     "fast_pluss_variabel": 2588591
    },
    "org_storrelse": {
-    "antall_ansatte": 142,
+    "antall_ansatte": 143,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 243607628,
     "regnskapsaar": "2025"
@@ -3968,7 +3968,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Andre ytelser = annen godtgjørelse."
   },
@@ -3994,7 +3994,7 @@
     "fast_pluss_variabel": 4216000
    },
    "org_storrelse": {
-    "antall_ansatte": 2491,
+    "antall_ansatte": 2494,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 20827000000,
     "regnskapsaar": "2025"
@@ -4005,7 +4005,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kilde i 1000 kr (note 31). Fast lønn = utbetalt lønn (fastlønn 4 141). Kildens sum betalte ytelser uten pensjon: 4 834."
   },
@@ -4031,7 +4031,7 @@
     "fast_pluss_variabel": 3014000
    },
    "org_storrelse": {
-    "antall_ansatte": 61,
+    "antall_ansatte": 62,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 1356584004,
     "regnskapsaar": "2025"
@@ -4042,7 +4042,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Note 6 oppgir kun stilling; navnet er fra styrets signatur i samme rapport. Pensjon = innbetalt pensjonsordning."
   },
@@ -4079,7 +4079,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kilde i 1000 kr (konserntall). Kildens totale godtgjørelser uten pensjon: 6 902. Halvparten dekkes av datterselskapet Argentum Asset Management."
   },
@@ -4105,7 +4105,7 @@
     "fast_pluss_variabel": 2256000
    },
    "org_storrelse": {
-    "antall_ansatte": 7,
+    "antall_ansatte": 8,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 322052000,
     "regnskapsaar": "2025"
@@ -4116,7 +4116,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Pensjon inkl. risikodekning. Andre ytelser = naturalytelser inkl. forsikring."
   },
@@ -4142,7 +4142,7 @@
     "fast_pluss_variabel": 5590886
    },
    "org_storrelse": {
-    "antall_ansatte": 120,
+    "antall_ansatte": 123,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 16706000000,
     "regnskapsaar": "2025"
@@ -4153,7 +4153,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Note 7.1. Andre ytelser = naturalytelser. Ingen bonus. Kommunerevisjonen (rapport 6/2025 tabell 13) oppgir brutto årslønn 5 445 006 og sum 6 643 528 for samme år."
   },
@@ -4179,7 +4179,7 @@
     "fast_pluss_variabel": 5364283
    },
    "org_storrelse": {
-    "antall_ansatte": 120,
+    "antall_ansatte": 123,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 16706000000,
     "regnskapsaar": "2025"
@@ -4190,7 +4190,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kommunerevisjonen tabell 13. Navn og samme tall i Hafslunds årsrapport 2024 note 7.1."
   },
@@ -4227,7 +4227,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kommunerevisjonen tabell 17. Andre godtgjørelser = bonus opptjent i tidligere stilling i selskapet og EK-tjenester. Navn ikke oppgitt i rapporten."
   },
@@ -4264,7 +4264,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kommunerevisjonen tabell 17. Andre godtgjørelser = bonus opptjent i tidligere stilling og EK-tjenester. Navn ikke oppgitt i rapporten."
   },
@@ -4290,7 +4290,7 @@
     "fast_pluss_variabel": 1800000
    },
    "org_storrelse": {
-    "antall_ansatte": 30,
+    "antall_ansatte": 32,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 5014371000,
     "regnskapsaar": "2025"
@@ -4301,7 +4301,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kommunerevisjonen tabell 10: bare fastlønn til daglig leder. Navn ikke oppgitt i rapporten."
   },
@@ -4327,7 +4327,7 @@
     "fast_pluss_variabel": 3241044
    },
    "org_storrelse": {
-    "antall_ansatte": 14,
+    "antall_ansatte": 15,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 161101668,
     "regnskapsaar": "2025"
@@ -4338,7 +4338,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kommunerevisjonen tabell 10: bare fastlønn til daglig leder. Navn ikke oppgitt i rapporten."
   },
@@ -4370,7 +4370,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kommunerevisjonen tabell 10: bare fastlønn til daglig leder. Navn ikke oppgitt i rapporten."
   },
@@ -4407,7 +4407,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kommunerevisjonen tabell 10: bare fastlønn til daglig leder. Navn ikke oppgitt i rapporten."
   },
@@ -4433,7 +4433,7 @@
     "fast_pluss_variabel": 1500684
    },
    "org_storrelse": {
-    "antall_ansatte": 45,
+    "antall_ansatte": 47,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 85887226,
     "regnskapsaar": "2025"
@@ -4444,7 +4444,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kommunerevisjonen tabell 10: bare fastlønn til daglig leder. Navn ikke oppgitt i rapporten."
   },
@@ -4470,7 +4470,7 @@
     "fast_pluss_variabel": 1331350
    },
    "org_storrelse": {
-    "antall_ansatte": 127,
+    "antall_ansatte": 133,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 91932160,
     "regnskapsaar": "2025"
@@ -4481,7 +4481,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kommunerevisjonen tabell 10: bare fastlønn til daglig leder. Navn ikke oppgitt i rapporten."
   },
@@ -4507,7 +4507,7 @@
     "fast_pluss_variabel": 1179167
    },
    "org_storrelse": {
-    "antall_ansatte": 105,
+    "antall_ansatte": 104,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 111636971,
     "regnskapsaar": "2025"
@@ -4518,7 +4518,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kommunerevisjonen tabell 10: bare fastlønn til daglig leder. Navn ikke oppgitt i rapporten."
   },
@@ -4555,7 +4555,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kommunerevisjonen tabell 10: bare fastlønn til daglig leder. Navn ikke oppgitt i rapporten."
   },
@@ -4581,7 +4581,7 @@
     "fast_pluss_variabel": 2828700
    },
    "org_storrelse": {
-    "antall_ansatte": 426,
+    "antall_ansatte": 424,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 13787510000,
     "regnskapsaar": "2025"
@@ -4592,7 +4592,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kommunerevisjonen tabell 10: bare fastlønn til daglig leder. Navn ikke oppgitt i rapporten. Rettet tall i oppdatert rapport 27.6.2025."
   },
@@ -4618,7 +4618,7 @@
     "fast_pluss_variabel": 2285000
    },
    "org_storrelse": {
-    "antall_ansatte": 202,
+    "antall_ansatte": 199,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 26658522000,
     "regnskapsaar": "2025"
@@ -4629,7 +4629,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kilde i 1000 kr. Andre ytelser inkluderer kostnadsført sluttpakke/etterlønn/førtidspensjon som utbetales etter 31.12.2025."
   },
@@ -4655,7 +4655,7 @@
     "fast_pluss_variabel": 1256000
    },
    "org_storrelse": {
-    "antall_ansatte": 202,
+    "antall_ansatte": 199,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 26658522000,
     "regnskapsaar": "2025"
@@ -4666,7 +4666,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kilde i 1000 kr. Var konserndirektør økonomi og finans fram til 5.8 (egen rad i kilden: 2 115)."
   },
@@ -4692,7 +4692,7 @@
     "fast_pluss_variabel": 4910000
    },
    "org_storrelse": {
-    "antall_ansatte": 101,
+    "antall_ansatte": 102,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 10213000000,
     "regnskapsaar": "2025"
@@ -4703,7 +4703,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_men_spredt",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kilde i 1000 kr. Andre ytelser = skattegrunnlag bil 246 + annet 15. Ingen resultatlønn."
   },
@@ -4729,7 +4729,7 @@
     "fast_pluss_variabel": 4372000
    },
    "org_storrelse": {
-    "antall_ansatte": 101,
+    "antall_ansatte": 102,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 10213000000,
     "regnskapsaar": "2025"
@@ -4740,7 +4740,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_men_spredt",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kilde i 1000 kr (sammenligningstabell 2024). Andre ytelser = bil 246 + annet 13. Ikke full feriepengeutbetaling i 2024 (ansatt sept. 2023)."
   },
@@ -4766,7 +4766,7 @@
     "fast_pluss_variabel": 2690461
    },
    "org_storrelse": {
-    "antall_ansatte": 190,
+    "antall_ansatte": 188,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 129434612000,
     "regnskapsaar": "2025"
@@ -4777,7 +4777,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Tabell 2. Fast lønn er opptjent lønn; kilden opplyser at mindre ferieuttak enn normert gir høyere tall enn reell årslønn."
   },
@@ -4803,7 +4803,7 @@
     "fast_pluss_variabel": 2711491
    },
    "org_storrelse": {
-    "antall_ansatte": 190,
+    "antall_ansatte": 188,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 129434612000,
     "regnskapsaar": "2025"
@@ -4814,7 +4814,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Tabell 2. Fastsatt årslønn 2022: 2 562 000; høyere utbetalt pga. mindre ferieuttak (fotnote 1)."
   },
@@ -4840,7 +4840,7 @@
     "fast_pluss_variabel": 2159000
    },
    "org_storrelse": {
-    "antall_ansatte": 14709,
+    "antall_ansatte": 14684,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 19055531000,
     "regnskapsaar": "2025"
@@ -4851,7 +4851,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kilde i 1000 kr. Pensjon = pensjonsopptening."
   },
@@ -4877,7 +4877,7 @@
     "fast_pluss_variabel": 2094000
    },
    "org_storrelse": {
-    "antall_ansatte": 14709,
+    "antall_ansatte": 14684,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 19055531000,
     "regnskapsaar": "2025"
@@ -4888,7 +4888,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kilde i 1000 kr."
   },
@@ -4914,7 +4914,7 @@
     "fast_pluss_variabel": 1968000
    },
    "org_storrelse": {
-    "antall_ansatte": 7421,
+    "antall_ansatte": 7515,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 9705852055,
     "regnskapsaar": "2025"
@@ -4925,7 +4925,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kilde i 1000 kr. Nyeste rapport som var tilgjengelig herfra."
   },
@@ -4951,7 +4951,7 @@
     "fast_pluss_variabel": 4280012
    },
    "org_storrelse": {
-    "antall_ansatte": 120,
+    "antall_ansatte": 123,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 16706000000,
     "regnskapsaar": "2025"
@@ -4962,7 +4962,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Note 7.1."
   },
@@ -4988,7 +4988,7 @@
     "fast_pluss_variabel": 2699198
    },
    "org_storrelse": {
-    "antall_ansatte": 120,
+    "antall_ansatte": 123,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 16706000000,
     "regnskapsaar": "2025"
@@ -4999,7 +4999,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_i_kilde",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Note 7.1."
   },
@@ -5025,7 +5025,7 @@
     "fast_pluss_variabel": 2213000
    },
    "org_storrelse": {
-    "antall_ansatte": 53,
+    "antall_ansatte": 51,
     "gjelder": "juridisk enhet i Enhetsregisteret (for konsern: morselskapet, ikke hele konsernet)",
     "driftsinntekter": 1464060000,
     "regnskapsaar": "2025"
@@ -5036,7 +5036,7 @@
    "kontroll": "primærkilde lest",
    "verifisering": {
     "status": "funnet_uten_navn",
-    "kjort": "2026-12-14"
+    "kjort": "2026-12-21"
    },
    "merknad": "Kilde i 1000 kr (note 5). Navnet er fra styrets beretning 2025 (signatur). Pensjon inkl. arbeidsgiveravgift på pensjonskostnaden. Ingen bonus."
   }
