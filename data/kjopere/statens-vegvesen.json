@@ -8,10 +8,10 @@
   "kapittel": 1320
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-28",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp. Kontrakter som gjelder Statens vegvesen: riksvegferjer er skilt ut som egne innkjøpere.",
- "sum_kjent_kontraktsverdi_nok": 58772809659.68,
- "antall_kunngjoringer": 300,
+ "sum_kjent_kontraktsverdi_nok": 60168224167.68,
+ "antall_kunngjoringer": 303,
  "leverandorer": [
   {
    "orgnr": "980332977",
@@ -24,7 +24,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1176
+   "andel_av_sum_alene": 0.1148
   },
   {
    "orgnr": "943049467",
@@ -37,7 +37,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1124
+   "andel_av_sum_alene": 0.1097
   },
   {
    "orgnr": "984024290",
@@ -50,7 +50,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1031
+   "andel_av_sum_alene": 0.1006
   },
   {
    "orgnr": "914888794",
@@ -63,7 +63,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0965
+   "andel_av_sum_alene": 0.0942
   },
   {
    "orgnr": "939015159",
@@ -76,7 +76,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0632
+   "andel_av_sum_alene": 0.0617
   },
   {
    "orgnr": "992804440",
@@ -89,7 +89,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0538
+   "andel_av_sum_alene": 0.0525
   },
   {
    "orgnr": "962392687",
@@ -102,7 +102,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0415
+   "andel_av_sum_alene": 0.0405
   },
   {
    "orgnr": "913536770",
@@ -115,7 +115,7 @@
    "ett_tilbud": 5,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0356
+   "andel_av_sum_alene": 0.0347
   },
   {
    "orgnr": null,
@@ -127,7 +127,7 @@
    "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
-   "andel_av_sum_alene": 0.0329
+   "andel_av_sum_alene": 0.0321
   },
   {
    "orgnr": "911274426",
@@ -140,7 +140,20 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0276
+   "andel_av_sum_alene": 0.027
+  },
+  {
+   "orgnr": "986420010",
+   "navn": "HÆHRE ENTREPRENØR AS",
+   "land": "NOR",
+   "sum_alene_nok": 1294233708.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0238
   },
   {
    "orgnr": "943574537",
@@ -153,7 +166,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0226
+   "andel_av_sum_alene": 0.0221
   },
   {
    "orgnr": "984884176",
@@ -166,7 +179,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0215
+   "andel_av_sum_alene": 0.0209
   },
   {
    "orgnr": "980404129",
@@ -179,7 +192,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0199
+   "andel_av_sum_alene": 0.0194
   },
   {
    "orgnr": "937843771",
@@ -192,7 +205,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0173
+   "andel_av_sum_alene": 0.0169
   },
   {
    "orgnr": "816510872",
@@ -205,7 +218,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.012
+   "andel_av_sum_alene": 0.0117
   },
   {
    "orgnr": "976239997",
@@ -218,7 +231,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0109
+   "andel_av_sum_alene": 0.0107
   },
   {
    "orgnr": "987818549",
@@ -231,7 +244,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0105
+   "andel_av_sum_alene": 0.0103
   },
   {
    "orgnr": null,
@@ -243,7 +256,7 @@
    "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
-   "andel_av_sum_alene": 0.0103
+   "andel_av_sum_alene": 0.0101
   },
   {
    "orgnr": "923755918",
@@ -256,7 +269,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0102
+   "andel_av_sum_alene": 0.0099
   },
   {
    "orgnr": "970999507",
@@ -269,7 +282,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0091
+   "andel_av_sum_alene": 0.0088
   },
   {
    "orgnr": "997768337",
@@ -282,7 +295,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0088
+   "andel_av_sum_alene": 0.0086
   },
   {
    "orgnr": "997935551",
@@ -295,7 +308,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0085
+   "andel_av_sum_alene": 0.0083
   },
   {
    "orgnr": "950420103",
@@ -308,7 +321,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0075
+   "andel_av_sum_alene": 0.0074
   },
   {
    "orgnr": "914366240",
@@ -321,7 +334,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0073
+   "andel_av_sum_alene": 0.0071
   },
   {
    "orgnr": "994628577",
@@ -334,7 +347,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0068
+   "andel_av_sum_alene": 0.0067
   },
   {
    "orgnr": "974536935",
@@ -347,7 +360,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0067
+   "andel_av_sum_alene": 0.0066
   },
   {
    "orgnr": "935861330",
@@ -360,7 +373,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 1,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0058
+   "andel_av_sum_alene": 0.0057
   },
   {
    "orgnr": "895711942",
@@ -373,7 +386,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.005
+   "andel_av_sum_alene": 0.0049
   },
   {
    "orgnr": "932233061",
@@ -386,7 +399,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0046
+   "andel_av_sum_alene": 0.0045
   },
   {
    "orgnr": "974353547",
@@ -399,7 +412,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0042
+   "andel_av_sum_alene": 0.0041
   },
   {
    "orgnr": "958848641",
@@ -412,7 +425,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0041
+   "andel_av_sum_alene": 0.004
   },
   {
    "orgnr": null,
@@ -424,7 +437,7 @@
    "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
-   "andel_av_sum_alene": 0.004
+   "andel_av_sum_alene": 0.0039
   },
   {
    "orgnr": "922043973",
@@ -437,7 +450,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0039
+   "andel_av_sum_alene": 0.0038
   },
   {
    "orgnr": "950501480",
@@ -450,7 +463,7 @@
    "ett_tilbud": 4,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0038
+   "andel_av_sum_alene": 0.0037
   },
   {
    "orgnr": "995312069",
@@ -463,7 +476,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0037
+   "andel_av_sum_alene": 0.0036
   },
   {
    "orgnr": "911866773",
@@ -476,7 +489,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0037
+   "andel_av_sum_alene": 0.0036
   },
   {
    "orgnr": "897603632",
@@ -489,7 +502,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0036
+   "andel_av_sum_alene": 0.0035
   },
   {
    "orgnr": "821678102",
@@ -502,7 +515,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0036
+   "andel_av_sum_alene": 0.0035
   },
   {
    "orgnr": "918529551",
@@ -515,7 +528,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0034
+   "andel_av_sum_alene": 0.0033
   },
   {
    "orgnr": "930798290",
@@ -528,7 +541,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.003
+   "andel_av_sum_alene": 0.0029
   },
   {
    "orgnr": "898484262",
@@ -554,7 +567,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0027
+   "andel_av_sum_alene": 0.0026
   },
   {
    "orgnr": "920771793",
@@ -593,7 +606,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0023
+   "andel_av_sum_alene": 0.0022
   },
   {
    "orgnr": "925808962",
@@ -606,7 +619,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0022
+   "andel_av_sum_alene": 0.0021
   },
   {
    "orgnr": "986652469",
@@ -619,7 +632,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0022
+   "andel_av_sum_alene": 0.0021
   },
   {
    "orgnr": "933569969",
@@ -632,7 +645,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0021
+   "andel_av_sum_alene": 0.002
   },
   {
    "orgnr": "976962699",
@@ -658,7 +671,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.002
+   "andel_av_sum_alene": 0.0019
   },
   {
    "orgnr": "991124810",
@@ -671,7 +684,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0019
+   "andel_av_sum_alene": 0.0018
   },
   {
    "orgnr": "980363198",
@@ -684,7 +697,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0019
+   "andel_av_sum_alene": 0.0018
   },
   {
    "orgnr": "979975902",
@@ -697,7 +710,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0018
+   "andel_av_sum_alene": 0.0017
   },
   {
    "orgnr": "921725566",
@@ -762,7 +775,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0015
+   "andel_av_sum_alene": 0.0014
   },
   {
    "orgnr": "988328731",
@@ -788,7 +801,7 @@
    "ett_tilbud": 2,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0013
+   "andel_av_sum_alene": 0.0012
   },
   {
    "orgnr": "919605960",
@@ -801,7 +814,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0013
+   "andel_av_sum_alene": 0.0012
   },
   {
    "orgnr": "914004330",
@@ -814,7 +827,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0012
+   "andel_av_sum_alene": 0.0011
   },
   {
    "orgnr": "988371084",
@@ -840,7 +853,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0011
+   "andel_av_sum_alene": 0.001
   },
   {
    "orgnr": "992860847",
@@ -968,7 +981,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0008
+   "andel_av_sum_alene": 0.0007
   },
   {
    "orgnr": "998613353",
@@ -981,7 +994,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0008
+   "andel_av_sum_alene": 0.0007
   },
   {
    "orgnr": "988328737",
@@ -1314,7 +1327,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0003
+   "andel_av_sum_alene": 0.0002
   },
   {
    "orgnr": "993062561",
@@ -1469,7 +1482,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0002
+   "andel_av_sum_alene": 0.0001
   },
   {
    "orgnr": "920232078",
@@ -1482,7 +1495,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0002
+   "andel_av_sum_alene": 0.0001
   },
   {
    "orgnr": "996756246",
@@ -1986,6 +1999,19 @@
    "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "976515501",
+   "navn": "IKM SAFE CONTROL AS",
+   "land": "NOR",
+   "sum_alene_nok": 1180800.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
    "andel_av_sum_alene": 0.0
   },
   {
@@ -2704,7 +2730,7 @@
   },
   {
    "orgnr": "916004702",
-   "navn": "BROS INTERACTIVE AS",
+   "navn": "FRAKT24 TECHNOLOGIES AS",
    "land": "NOR",
    "sum_alene_nok": 0,
    "antall_kontrakter": 1,
@@ -3078,9 +3104,9 @@
    "navn": "ADVOKATFIRMAET HAAVIND AS",
    "land": "NOR",
    "sum_alene_nok": 0,
-   "antall_kontrakter": 1,
-   "antall_delte": 1,
-   "sum_delt_nok": 20000000.0,
+   "antall_kontrakter": 2,
+   "antall_delte": 2,
+   "sum_delt_nok": 120000000.0,
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -3388,6 +3414,19 @@
    "sum_delt_nok": 75000000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "957423248",
+   "navn": "ADVOKATFIRMAET THOMMESSEN AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 100000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
    "andel_av_sum_alene": 0.0
   }
  ],
@@ -9112,13 +9151,65 @@
    "antall_tilbud": 12,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "857800-2026",
+   "navn": "National road 555 New Sotra bridge - Procurement of inspection services for steel work.",
+   "dato": "2026-11-18",
+   "leverandor": "976515501",
+   "belop_nok": 1180800.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 6,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "892591-2026",
+   "navn": "Joint project Arna - Stanghelle E01 Preparatory works road and tunnel.",
+   "dato": "2026-12-18",
+   "leverandor": "986420010",
+   "belop_nok": 1294233708.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 2,
+   "antall_tilbud": 4,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "903501-2026",
+   "navn": "Framework agreement for legal services (process assignments) within contracts etc. in the Norwegian Public Roads Administration.",
+   "dato": "2026-11-05",
+   "leverandor": "986420177",
+   "belop_nok": null,
+   "delt_verdi_nok": 100000000.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "oth-single",
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "903501-2026",
+   "navn": "Framework agreement for legal services (process assignments) within contracts etc. in the Norwegian Public Roads Administration.",
+   "dato": "2026-11-05",
+   "leverandor": "957423248",
+   "belop_nok": null,
+   "delt_verdi_nok": 100000000.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "oth-single",
+   "type": "can-social"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "39 av 407 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.096,
+   "tekst": "39 av 411 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.095,
    "kilder": [
     "ted-sok"
    ],
@@ -10285,7 +10376,7 @@
    "type": "AS",
    "overordnet": null,
    "stiftet": "1994-06-15",
-   "kommune": "BÆRUM",
+   "kommune": "ASKER",
    "naering": "Engroshandel med maskiner og utstyr til bergverksdrift, olje- og gassutvinning og bygge- og anleggsvirksomhet",
    "konkurs": false,
    "under_avvikling": false,
@@ -10303,7 +10394,7 @@
    "kilde": "brreg"
   },
   "916004702": {
-   "navn": "BROS INTERACTIVE AS",
+   "navn": "FRAKT24 TECHNOLOGIES AS",
    "type": "AS",
    "overordnet": null,
    "stiftet": "2015-09-22",
@@ -10405,11 +10496,11 @@
    "navn": "MABH GRUPPEN AS",
    "type": "AS",
    "overordnet": null,
-   "stiftet": "2018-04-04",
-   "kommune": "BÆRUM",
-   "naering": "Beplantning av hager og parkanlegg",
-   "konkurs": false,
-   "under_avvikling": false,
+   "stiftet": null,
+   "kommune": null,
+   "naering": null,
+   "konkurs": null,
+   "under_avvikling": null,
    "kilde": "brreg"
   },
   "976098412": {
@@ -11566,6 +11657,39 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "976515501": {
+   "navn": "IKM SAFE CONTROL AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1996-06-05",
+   "kommune": "TVEDESTRAND",
+   "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "986420010": {
+   "navn": "HÆHRE ENTREPRENØR AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2004-01-02",
+   "kommune": "MODUM",
+   "naering": "Bygging av veier og motorveier",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "957423248": {
+   "navn": "ADVOKATFIRMAET THOMMESSEN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1990-04-26",
+   "kommune": "OSLO",
+   "naering": "Juridisk tjenesteyting",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -11573,13 +11697,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Statens vegvesen\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   }
  }
 }

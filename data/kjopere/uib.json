@@ -8,10 +8,10 @@
   "kapittel": 260
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-28",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
  "sum_kjent_kontraktsverdi_nok": 1199288000.0,
- "antall_kunngjoringer": 70,
+ "antall_kunngjoringer": 71,
  "leverandorer": [
   {
    "orgnr": "915892981",
@@ -2404,6 +2404,18 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": null,
+   "navn": "Cytek Biosciences B.V.",
+   "land": "NLD",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
    "andel_av_sum_alene": 0.0
   }
  ],
@@ -5302,12 +5314,26 @@
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "894832-2026",
+   "navn": "ANSK-26-0063 Flow cytometers for research purposes",
+   "dato": "2026-12-17",
+   "leverandor": "CYTEK BIOSCIENCES B.V.",
+   "belop_nok": null,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard",
+   "oppgitt_verdi_ikke_total_nok": 1.0
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "9 av 169 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "tekst": "9 av 170 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
    "andel": 0.053,
    "kilder": [
     "ted-sok"
@@ -7235,13 +7261,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Universitetet i Bergen\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   }
  }
 }

@@ -8,10 +8,10 @@
   "kommunenummer": "1120"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-28",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 1500680600.0,
- "antall_kunngjoringer": 18,
+ "sum_kjent_kontraktsverdi_nok": 1507680600.0,
+ "antall_kunngjoringer": 19,
  "leverandorer": [
   {
    "orgnr": "866255342",
@@ -24,7 +24,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.3394
+   "andel_av_sum_alene": 0.3145
   },
   {
    "orgnr": "977232430",
@@ -37,7 +37,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.2828
+   "andel_av_sum_alene": 0.2621
   },
   {
    "orgnr": "918945296",
@@ -50,7 +50,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1357
+   "andel_av_sum_alene": 0.1258
   },
   {
    "orgnr": "976700376",
@@ -63,7 +63,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1131
+   "andel_av_sum_alene": 0.1048
   },
   {
    "orgnr": "910209205",
@@ -76,7 +76,20 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0905
+   "andel_av_sum_alene": 0.0839
+  },
+  {
+   "orgnr": "928201139",
+   "navn": "LOFTHEIM RENOVASJON AS",
+   "land": "NOR",
+   "sum_alene_nok": 7000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0734
   },
   {
    "orgnr": "988889245",
@@ -89,7 +102,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0385
+   "andel_av_sum_alene": 0.0356
   },
   {
    "orgnr": "945757280",
@@ -611,13 +624,26 @@
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "903601-2026",
+   "navn": "Framework agreement for emptying sludge installations 2nd time publication.",
+   "dato": "2026-12-15",
+   "leverandor": "928201139",
+   "belop_nok": 7000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "2 av 22 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.091,
+   "tekst": "3 av 23 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.13,
    "kilder": [
     "ted-sok"
    ],
@@ -626,7 +652,7 @@
   },
   {
    "type": "konsentrasjon",
-   "tekst": "BYGGELAGET TIME AS har 34% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "tekst": "BYGGELAGET TIME AS har 31% av kontraktsverdien som ikke er delt mellom flere leverandører.",
    "kilder": [
     "ted-sok"
    ],
@@ -727,11 +753,11 @@
    "navn": "SENAB EIKELAND STAVANGER AS",
    "type": "AS",
    "overordnet": null,
-   "stiftet": "1951-06-04",
-   "kommune": "SOLA",
-   "naering": "Engroshandel med husholdnings-, kontor- og butikkmøbler, gulvtepper og belysningsutstyr",
-   "konkurs": false,
-   "under_avvikling": false,
+   "stiftet": null,
+   "kommune": null,
+   "naering": null,
+   "konkurs": null,
+   "under_avvikling": null,
    "kilde": "brreg"
   },
   "941920020": {
@@ -876,6 +902,17 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "928201139": {
+   "navn": "LOFTHEIM RENOVASJON AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2021-11-04",
+   "kommune": "TIME",
+   "naering": "Oppsamling og behandling av avløpsvann",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -883,13 +920,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Klepp kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   }
  }
 }

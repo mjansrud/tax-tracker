@@ -8,7 +8,7 @@
   "kommunenummer": "3203"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-28",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
  "sum_kjent_kontraktsverdi_nok": 8345597900.0,
  "antall_kunngjoringer": 80,
@@ -2704,7 +2704,7 @@
   },
   {
    "orgnr": "818465572",
-   "navn": "TELEMARK SEAWORX AS",
+   "navn": "SUBMARA SEAWORX AS",
    "land": "NOR",
    "sum_alene_nok": 0,
    "antall_kontrakter": 1,
@@ -8800,11 +8800,11 @@
    "navn": "MABH GRUPPEN AS",
    "type": "AS",
    "overordnet": null,
-   "stiftet": "2018-04-04",
-   "kommune": "BÆRUM",
-   "naering": "Beplantning av hager og parkanlegg",
-   "konkurs": false,
-   "under_avvikling": false,
+   "stiftet": null,
+   "kommune": null,
+   "naering": null,
+   "konkurs": null,
+   "under_avvikling": null,
    "kilde": "brreg"
   },
   "971050993": {
@@ -10491,7 +10491,7 @@
    "kilde": "brreg"
   },
   "818465572": {
-   "navn": "TELEMARK SEAWORX AS",
+   "navn": "SUBMARA SEAWORX AS",
    "type": "AS",
    "overordnet": null,
    "stiftet": "2017-01-18",
@@ -10516,11 +10516,11 @@
    "navn": "Arne Rød & CO AS",
    "type": "AS",
    "overordnet": null,
-   "stiftet": "1979-01-02",
-   "kommune": "SANDEFJORD",
-   "naering": "Grunnarbeid",
-   "konkurs": false,
-   "under_avvikling": false,
+   "stiftet": null,
+   "kommune": null,
+   "naering": null,
+   "konkurs": null,
+   "under_avvikling": null,
    "kilde": "brreg"
   },
   "943049467": {
@@ -11202,7 +11202,7 @@
    "kommune": "LUNNER",
    "naering": "Bedriftsrådgivning og annen administrativ rådgivning",
    "konkurs": false,
-   "under_avvikling": false,
+   "under_avvikling": true,
    "kilde": "brreg"
   },
   "983351417": {
@@ -11354,13 +11354,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Asker kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   }
  }
 }

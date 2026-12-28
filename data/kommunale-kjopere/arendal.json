@@ -8,10 +8,10 @@
   "kommunenummer": "4203"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-28",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 116473000.0,
- "antall_kunngjoringer": 9,
+ "sum_kjent_kontraktsverdi_nok": 149116400.0,
+ "antall_kunngjoringer": 11,
  "leverandorer": [
   {
    "orgnr": "915684092",
@@ -24,7 +24,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.3761
+   "andel_av_sum_alene": 0.3617
   },
   {
    "orgnr": "965336796",
@@ -37,7 +37,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1805
+   "andel_av_sum_alene": 0.1736
   },
   {
    "orgnr": "922572283",
@@ -50,7 +50,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1726
+   "andel_av_sum_alene": 0.166
   },
   {
    "orgnr": "919996013",
@@ -63,7 +63,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1203
+   "andel_av_sum_alene": 0.1157
   },
   {
    "orgnr": "929345223",
@@ -76,7 +76,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0752
+   "andel_av_sum_alene": 0.0723
   },
   {
    "orgnr": "995156954",
@@ -89,7 +89,20 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0752
+   "andel_av_sum_alene": 0.0723
+  },
+  {
+   "orgnr": "919750359",
+   "navn": "SKOLON AS",
+   "land": "NOR",
+   "sum_alene_nok": 2643400.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0382
   },
   {
    "orgnr": "910909088",
@@ -164,6 +177,58 @@
    "antall_kontrakter": 1,
    "antall_delte": 1,
    "sum_delt_nok": 40000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "993505560",
+   "navn": "KÅRE CHRISTENSEN AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 30000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "936967353",
+   "navn": "MALERMESTER SANNÆS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 30000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "ENK",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "993075337",
+   "navn": "BRØDRENE JAKOBSEN AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 30000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "988950475",
+   "navn": "MALORAMA AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 30000000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -339,13 +404,78 @@
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "872871-2026",
+   "navn": "Platform for the administration and distribution of digital teaching aids and learning tools.",
+   "dato": "2026-12-08",
+   "leverandor": "919750359",
+   "belop_nok": 2643400.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "881498-2026",
+   "navn": "Framework agreement for painting and painting products.",
+   "dato": "2026-12-14",
+   "leverandor": "993505560",
+   "belop_nok": null,
+   "delt_verdi_nok": 30000000.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "881498-2026",
+   "navn": "Framework agreement for painting and painting products.",
+   "dato": "2026-12-14",
+   "leverandor": "936967353",
+   "belop_nok": null,
+   "delt_verdi_nok": 30000000.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "881498-2026",
+   "navn": "Framework agreement for painting and painting products.",
+   "dato": "2026-12-14",
+   "leverandor": "993075337",
+   "belop_nok": null,
+   "delt_verdi_nok": 30000000.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "881498-2026",
+   "navn": "Framework agreement for painting and painting products.",
+   "dato": "2026-12-14",
+   "leverandor": "988950475",
+   "belop_nok": null,
+   "delt_verdi_nok": 30000000.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "1 av 13 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.077,
+   "tekst": "2 av 18 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.111,
    "kilder": [
     "ted-sok"
    ],
@@ -354,7 +484,7 @@
   },
   {
    "type": "konsentrasjon",
-   "tekst": "NORVA24 SØRMILJØ AS har 38% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "tekst": "NORVA24 SØRMILJØ AS har 36% av kontraktsverdien som ikke er delt mellom flere leverandører.",
    "kilder": [
     "ted-sok"
    ],
@@ -494,6 +624,61 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "919750359": {
+   "navn": "SKOLON AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2017-10-04",
+   "kommune": "OSLO",
+   "naering": "Annen virksomhet for distribuering av innhold",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "993505560": {
+   "navn": "KÅRE CHRISTENSEN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2009-01-02",
+   "kommune": "ARENDAL",
+   "naering": "Maler- og glassarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "936967353": {
+   "navn": "MALERMESTER SANNÆS",
+   "type": "ENK",
+   "overordnet": null,
+   "stiftet": null,
+   "kommune": "GRIMSTAD",
+   "naering": "Maler- og glassarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "993075337": {
+   "navn": "BRØDRENE JAKOBSEN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2008-09-09",
+   "kommune": "GRIMSTAD",
+   "naering": "Maler- og glassarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "988950475": {
+   "navn": "MALORAMA AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2005-11-15",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med tømmer, trelast, byggevarer og sanitærutstyr",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -501,13 +686,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Arendal kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   }
  }
 }

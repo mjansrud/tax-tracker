@@ -8,10 +8,10 @@
   "fylkesnummer": "5500"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-28",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 2142245753.0,
- "antall_kunngjoringer": 35,
+ "sum_kjent_kontraktsverdi_nok": 2223188104.0,
+ "antall_kunngjoringer": 40,
  "leverandorer": [
   {
    "orgnr": "974208849",
@@ -24,7 +24,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.6745
+   "andel_av_sum_alene": 0.671
   },
   {
    "orgnr": "916819927",
@@ -37,7 +37,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1038
+   "andel_av_sum_alene": 0.1032
   },
   {
    "orgnr": "933908348",
@@ -50,7 +50,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0389
+   "andel_av_sum_alene": 0.0387
   },
   {
    "orgnr": "914329671",
@@ -63,7 +63,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0381
+   "andel_av_sum_alene": 0.0379
   },
   {
    "orgnr": "919642564",
@@ -76,7 +76,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0375
+   "andel_av_sum_alene": 0.0373
   },
   {
    "orgnr": "960799410",
@@ -89,7 +89,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0259
+   "andel_av_sum_alene": 0.0258
   },
   {
    "orgnr": "947942638",
@@ -102,7 +102,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "SA",
-   "andel_av_sum_alene": 0.0106
+   "andel_av_sum_alene": 0.0105
   },
   {
    "orgnr": "975872378",
@@ -115,7 +115,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0099
+   "andel_av_sum_alene": 0.0098
   },
   {
    "orgnr": "983060072",
@@ -128,7 +128,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0078
+   "andel_av_sum_alene": 0.0077
   },
   {
    "orgnr": "983707874",
@@ -180,7 +180,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0053
+   "andel_av_sum_alene": 0.0052
   },
   {
    "orgnr": "962392687",
@@ -206,7 +206,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0046
+   "andel_av_sum_alene": 0.0045
   },
   {
    "orgnr": "934583191",
@@ -226,13 +226,26 @@
    "navn": "HANESETH TROMSØ AS",
    "land": "NOR",
    "sum_alene_nok": 7000000.0,
+   "antall_kontrakter": 2,
+   "antall_delte": 1,
+   "sum_delt_nok": 33280000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0036
+  },
+  {
+   "orgnr": "913064445",
+   "navn": "PEDERSEN BAKERI AS",
+   "land": "NOR",
+   "sum_alene_nok": 6545000.0,
    "antall_kontrakter": 1,
    "antall_delte": 0,
    "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0036
+   "andel_av_sum_alene": 0.0034
   },
   {
    "orgnr": "815369122",
@@ -259,6 +272,18 @@
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
    "andel_av_sum_alene": 0.003
+  },
+  {
+   "orgnr": null,
+   "navn": "Gravimon",
+   "land": "CHE",
+   "sum_alene_nok": 3437351.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0018
   },
   {
    "orgnr": "947782959",
@@ -608,6 +633,186 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "988622559",
+   "navn": "EIENDOM & NORSKE HUS AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 6000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "818932812",
+   "navn": "HABIL FORVALTNING AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 6000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "930695246",
+   "navn": "TEKNISK FORVALTNING OG DRIFT AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 6000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "928873668",
+   "navn": "VOLT RØR AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 31680000.0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "933059251",
+   "navn": "BONOVO BYGG AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 31680000.0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "931527150",
+   "navn": "T. OLSEN RØR AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 31680000.0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "987582561",
+   "navn": "BRAVIDA NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 2,
+   "antall_delte": 2,
+   "sum_delt_nok": 64960000.0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "880407562",
+   "navn": "REIDAR SKAGSETH AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 31680000.0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "929412133",
+   "navn": "HALTI RØR AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 31680000.0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "986554343",
+   "navn": "VOLT ELEKTRO HARSTAD AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 33280000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "992522526",
+   "navn": "LAVANGEN ELEKTRO AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 33280000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "999027903",
+   "navn": "JB ELEKTRO AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 33280000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": null,
+   "navn": "HANESETH TROMSØ AS",
+   "land": null,
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 33280000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": null,
+   "navn": "JB ELEKTRO AS",
+   "land": null,
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 33280000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
    "andel_av_sum_alene": 0.0
   }
  ],
@@ -1290,13 +1495,247 @@
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "858195-2026",
+   "navn": "Hire of radar - Blåbærtinden's avalanche management facility - county road 87 Tamokdalen-Troms County.",
+   "dato": "2026-09-25",
+   "leverandor": "GRAVIMON",
+   "belop_nok": 3437351.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-social"
+  },
+  {
+   "kunngjoring": "879370-2026",
+   "navn": "Fresh bread and bakery products to Troms County",
+   "dato": "2026-06-03",
+   "leverandor": "913064445",
+   "belop_nok": 6545000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "880792-2026",
+   "navn": "Janitor services framework agreement",
+   "dato": "2026-07-06",
+   "leverandor": "988622559",
+   "belop_nok": null,
+   "delt_verdi_nok": 6000000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "880792-2026",
+   "navn": "Janitor services framework agreement",
+   "dato": "2026-07-06",
+   "leverandor": "818932812",
+   "belop_nok": null,
+   "delt_verdi_nok": 6000000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "880792-2026",
+   "navn": "Janitor services framework agreement",
+   "dato": "2026-07-06",
+   "leverandor": "930695246",
+   "belop_nok": null,
+   "delt_verdi_nok": 6000000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "896194-2026",
+   "navn": "Framework agreement - Plumbing services Troms County.",
+   "dato": "2026-08-31",
+   "leverandor": "928873668",
+   "belop_nok": null,
+   "delt_verdi_nok": 31680000.0,
+   "antall_vinnere": 6,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "896194-2026",
+   "navn": "Framework agreement - Plumbing services Troms County.",
+   "dato": "2026-08-31",
+   "leverandor": "933059251",
+   "belop_nok": null,
+   "delt_verdi_nok": 31680000.0,
+   "antall_vinnere": 6,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "896194-2026",
+   "navn": "Framework agreement - Plumbing services Troms County.",
+   "dato": "2026-08-31",
+   "leverandor": "931527150",
+   "belop_nok": null,
+   "delt_verdi_nok": 31680000.0,
+   "antall_vinnere": 6,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "896194-2026",
+   "navn": "Framework agreement - Plumbing services Troms County.",
+   "dato": "2026-08-31",
+   "leverandor": "987582561",
+   "belop_nok": null,
+   "delt_verdi_nok": 31680000.0,
+   "antall_vinnere": 6,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "896194-2026",
+   "navn": "Framework agreement - Plumbing services Troms County.",
+   "dato": "2026-08-31",
+   "leverandor": "880407562",
+   "belop_nok": null,
+   "delt_verdi_nok": 31680000.0,
+   "antall_vinnere": 6,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "896194-2026",
+   "navn": "Framework agreement - Plumbing services Troms County.",
+   "dato": "2026-08-31",
+   "leverandor": "929412133",
+   "belop_nok": null,
+   "delt_verdi_nok": 31680000.0,
+   "antall_vinnere": 6,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "903936-2026",
+   "navn": "Framework agreement - Electrician services Troms County.",
+   "dato": "2026-06-26",
+   "leverandor": "944914846",
+   "belop_nok": null,
+   "delt_verdi_nok": 33280000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "903936-2026",
+   "navn": "Framework agreement - Electrician services Troms County.",
+   "dato": "2026-06-26",
+   "leverandor": "986554343",
+   "belop_nok": null,
+   "delt_verdi_nok": 33280000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "903936-2026",
+   "navn": "Framework agreement - Electrician services Troms County.",
+   "dato": "2026-06-26",
+   "leverandor": "992522526",
+   "belop_nok": null,
+   "delt_verdi_nok": 33280000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "903936-2026",
+   "navn": "Framework agreement - Electrician services Troms County.",
+   "dato": "2026-06-26",
+   "leverandor": "987582561",
+   "belop_nok": null,
+   "delt_verdi_nok": 33280000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "903936-2026",
+   "navn": "Framework agreement - Electrician services Troms County.",
+   "dato": "2026-06-26",
+   "leverandor": "999027903",
+   "belop_nok": null,
+   "delt_verdi_nok": 33280000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "903936-2026",
+   "navn": "Framework agreement - Electrician services Troms County.",
+   "dato": "2026-06-26",
+   "leverandor": "HANESETH TROMSØ AS",
+   "belop_nok": null,
+   "delt_verdi_nok": 33280000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "903936-2026",
+   "navn": "Framework agreement - Electrician services Troms County.",
+   "dato": "2026-06-26",
+   "leverandor": "JB ELEKTRO AS",
+   "belop_nok": null,
+   "delt_verdi_nok": 33280000.0,
+   "antall_vinnere": 7,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "7 av 49 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.143,
+   "tekst": "13 av 67 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.194,
    "kilder": [
     "ted-sok"
    ],
@@ -1808,6 +2247,149 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "913064445": {
+   "navn": "PEDERSEN BAKERI AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2013-11-28",
+   "kommune": "TROMSØ",
+   "naering": "Produksjon av brød og ferske konditorvarer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "988622559": {
+   "navn": "EIENDOM & NORSKE HUS AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2005-08-20",
+   "kommune": "TROMSØ",
+   "naering": "Oppføring av bygninger",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "818932812": {
+   "navn": "HABIL FORVALTNING AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2017-04-08",
+   "kommune": "TROMSØ",
+   "naering": "Utleie av egen eller leid fast eiendom",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "930695246": {
+   "navn": "TEKNISK FORVALTNING OG DRIFT AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2023-01-04",
+   "kommune": "TROMSØ",
+   "naering": "Eiendomsforvaltning på oppdrag",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "928873668": {
+   "navn": "VOLT RØR AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2022-02-22",
+   "kommune": "HARSTAD",
+   "naering": "Rørleggerarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "933059251": {
+   "navn": "BONOVO BYGG AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2024-01-31",
+   "kommune": "HARSTAD",
+   "naering": "Oppføring av bygninger",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "931527150": {
+   "navn": "T. OLSEN RØR AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2023-05-08",
+   "kommune": "MÅLSELV",
+   "naering": "Rørleggerarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "987582561": {
+   "navn": "BRAVIDA NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2004-09-23",
+   "kommune": "OSLO",
+   "naering": "Elektrisk installasjonsarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "880407562": {
+   "navn": "REIDAR SKAGSETH AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1998-12-14",
+   "kommune": "TROMSØ",
+   "naering": "Rørleggerarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "929412133": {
+   "navn": "HALTI RØR AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2022-05-30",
+   "kommune": "NORDREISA",
+   "naering": "Rørleggerarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "986554343": {
+   "navn": "VOLT ELEKTRO HARSTAD AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2004-01-16",
+   "kommune": "HARSTAD",
+   "naering": "Elektrisk installasjonsarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "992522526": {
+   "navn": "LAVANGEN ELEKTRO AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2008-04-01",
+   "kommune": "LAVANGEN",
+   "naering": "Elektrisk installasjonsarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "999027903": {
+   "navn": "JB ELEKTRO AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2012-10-15",
+   "kommune": "NORDREISA",
+   "naering": "Elektrisk installasjonsarbeid",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -1815,13 +2397,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Troms fylkeskommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   }
  }
 }

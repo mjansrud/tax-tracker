@@ -8,26 +8,77 @@
   "kommunenummer": "5058"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-28",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 0,
- "antall_kunngjoringer": 0,
- "leverandorer": [],
- "kontrakter": [],
- "signaler": [],
- "aktorer": {},
+ "sum_kjent_kontraktsverdi_nok": 637500000.0,
+ "antall_kunngjoringer": 1,
+ "leverandorer": [
+  {
+   "orgnr": "917519919",
+   "navn": "TELLU AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 637500000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": null
+  }
+ ],
+ "kontrakter": [
+  {
+   "kunngjoring": "882111-2026",
+   "navn": "Qualification - Response centre system and welfare technologies.",
+   "dato": "2026-12-03",
+   "leverandor": "917519919",
+   "belop_nok": null,
+   "delt_verdi_nok": 637500000.0,
+   "antall_vinnere": 1,
+   "antall_kjopere": 22,
+   "antall_tilbud": 3,
+   "prosedyre": "comp-dial",
+   "type": "can-standard"
+  }
+ ],
+ "signaler": [
+  {
+   "type": "lav_konkurranse",
+   "tekst": "0 av 1 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.0,
+   "kilder": [
+    "ted-sok"
+   ],
+   "opprinnelse": "auto",
+   "sikkerhet": "verifisert"
+  }
+ ],
+ "aktorer": {
+  "917519919": {
+   "navn": "TELLU AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2016-07-04",
+   "kommune": "BÆRUM",
+   "naering": "Dataprogrammeringstjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  }
+ },
  "kilder": {
   "ted-sok": {
    "tittel": "TED Search API: buyer-name ~ (\"Åfjord kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   }
  }
 }

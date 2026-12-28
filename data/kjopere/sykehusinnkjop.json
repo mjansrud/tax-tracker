@@ -9,10 +9,10 @@
   "merknad": "Felles innkjøp for de regionale helseforetakene"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-28",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 14006417527.0,
- "antall_kunngjoringer": 444,
+ "sum_kjent_kontraktsverdi_nok": 14140226252.0,
+ "antall_kunngjoringer": 453,
  "leverandorer": [
   {
    "orgnr": "932310449",
@@ -25,7 +25,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 1,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.118
+   "andel_av_sum_alene": 0.1165
   },
   {
    "orgnr": "992037601",
@@ -38,7 +38,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.058
+   "andel_av_sum_alene": 0.0572
   },
   {
    "orgnr": "987852208",
@@ -51,7 +51,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0542
+   "andel_av_sum_alene": 0.0535
   },
   {
    "orgnr": "926293621",
@@ -64,7 +64,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0469
+   "andel_av_sum_alene": 0.0463
   },
   {
    "orgnr": "884205662",
@@ -77,7 +77,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0453
+   "andel_av_sum_alene": 0.0447
   },
   {
    "orgnr": "915213952",
@@ -90,7 +90,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.038
+   "andel_av_sum_alene": 0.0376
   },
   {
    "orgnr": "951822493",
@@ -103,7 +103,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0353
+   "andel_av_sum_alene": 0.0348
   },
   {
    "orgnr": null,
@@ -115,7 +115,7 @@
    "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
-   "andel_av_sum_alene": 0.0346
+   "andel_av_sum_alene": 0.0342
   },
   {
    "orgnr": "953424894",
@@ -128,7 +128,7 @@
    "ett_tilbud": 3,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0317
+   "andel_av_sum_alene": 0.0313
   },
   {
    "orgnr": "938937583",
@@ -141,7 +141,7 @@
    "ett_tilbud": 7,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0301
+   "andel_av_sum_alene": 0.0298
   },
   {
    "orgnr": "994171127",
@@ -154,7 +154,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0257
+   "andel_av_sum_alene": 0.0254
   },
   {
    "orgnr": "928479757",
@@ -167,7 +167,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0251
+   "andel_av_sum_alene": 0.0248
   },
   {
    "orgnr": "986400990",
@@ -180,7 +180,7 @@
    "ett_tilbud": 3,
    "uten_konkurranse": 1,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0228
+   "andel_av_sum_alene": 0.0225
   },
   {
    "orgnr": "988156027",
@@ -193,7 +193,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "NUF",
-   "andel_av_sum_alene": 0.018
+   "andel_av_sum_alene": 0.0178
   },
   {
    "orgnr": "993110906",
@@ -206,7 +206,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0164
+   "andel_av_sum_alene": 0.0162
   },
   {
    "orgnr": "919085061",
@@ -219,7 +219,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0163
+   "andel_av_sum_alene": 0.0161
   },
   {
    "orgnr": "963538952",
@@ -232,7 +232,7 @@
    "ett_tilbud": 3,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.016
+   "andel_av_sum_alene": 0.0158
   },
   {
    "orgnr": "864643442",
@@ -245,7 +245,7 @@
    "ett_tilbud": 2,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0139
+   "andel_av_sum_alene": 0.0137
   },
   {
    "orgnr": null,
@@ -257,7 +257,7 @@
    "sum_delt_nok": 23000000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
-   "andel_av_sum_alene": 0.0127
+   "andel_av_sum_alene": 0.0125
   },
   {
    "orgnr": "931469851",
@@ -270,7 +270,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0109
+   "andel_av_sum_alene": 0.0107
   },
   {
    "orgnr": "981566378",
@@ -283,7 +283,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0109
+   "andel_av_sum_alene": 0.0107
   },
   {
    "orgnr": "914553695",
@@ -296,7 +296,7 @@
    "ett_tilbud": 2,
    "uten_konkurranse": 1,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0106
+   "andel_av_sum_alene": 0.0105
   },
   {
    "orgnr": "933611442",
@@ -309,7 +309,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 1,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0095
+   "andel_av_sum_alene": 0.0093
   },
   {
    "orgnr": null,
@@ -321,7 +321,7 @@
    "sum_delt_nok": 600000000.0,
    "ett_tilbud": 2,
    "uten_konkurranse": 0,
-   "andel_av_sum_alene": 0.0094
+   "andel_av_sum_alene": 0.0093
   },
   {
    "orgnr": "993346292",
@@ -334,7 +334,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0091
+   "andel_av_sum_alene": 0.0089
   },
   {
    "orgnr": null,
@@ -346,7 +346,7 @@
    "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
-   "andel_av_sum_alene": 0.0085
+   "andel_av_sum_alene": 0.0084
   },
   {
    "orgnr": "994057383",
@@ -359,7 +359,20 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.008
+   "andel_av_sum_alene": 0.0079
+  },
+  {
+   "orgnr": "958625820",
+   "navn": "GETINGE NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 42798190.0,
+   "antall_kontrakter": 11,
+   "antall_delte": 7,
+   "sum_delt_nok": 488959700.0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0077
   },
   {
    "orgnr": "994290177",
@@ -372,7 +385,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0074
+   "andel_av_sum_alene": 0.0073
   },
   {
    "orgnr": "998138833",
@@ -385,7 +398,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0074
+   "andel_av_sum_alene": 0.0073
   },
   {
    "orgnr": null,
@@ -397,7 +410,7 @@
    "sum_delt_nok": 0,
    "ett_tilbud": 1,
    "uten_konkurranse": 1,
-   "andel_av_sum_alene": 0.0068
+   "andel_av_sum_alene": 0.0067
   },
   {
    "orgnr": "955671678",
@@ -423,20 +436,20 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0066
+   "andel_av_sum_alene": 0.0065
   },
   {
-   "orgnr": "958625820",
-   "navn": "GETINGE NORGE AS",
+   "orgnr": "965612246",
+   "navn": "REVVITY NORGE AS",
    "land": "NOR",
-   "sum_alene_nok": 34951000.0,
-   "antall_kontrakter": 10,
-   "antall_delte": 7,
-   "sum_delt_nok": 488959700.0,
-   "ett_tilbud": 0,
+   "sum_alene_nok": 35724509.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0063
+   "andel_av_sum_alene": 0.0064
   },
   {
    "orgnr": "998196310",
@@ -449,7 +462,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0062
+   "andel_av_sum_alene": 0.0061
   },
   {
    "orgnr": "951838756",
@@ -462,7 +475,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0059
+   "andel_av_sum_alene": 0.0058
   },
   {
    "orgnr": null,
@@ -474,7 +487,7 @@
    "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
-   "andel_av_sum_alene": 0.0057
+   "andel_av_sum_alene": 0.0056
   },
   {
    "orgnr": "951178357",
@@ -500,7 +513,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "NUF",
-   "andel_av_sum_alene": 0.0053
+   "andel_av_sum_alene": 0.0052
   },
   {
    "orgnr": "916779658",
@@ -513,7 +526,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "NUF",
-   "andel_av_sum_alene": 0.0053
+   "andel_av_sum_alene": 0.0052
   },
   {
    "orgnr": "977296919",
@@ -526,7 +539,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0048
+   "andel_av_sum_alene": 0.0047
   },
   {
    "orgnr": "950637323",
@@ -539,7 +552,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0048
+   "andel_av_sum_alene": 0.0047
   },
   {
    "orgnr": "917367655",
@@ -552,7 +565,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.004
+   "andel_av_sum_alene": 0.0039
   },
   {
    "orgnr": "918679618",
@@ -565,7 +578,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "NUF",
-   "andel_av_sum_alene": 0.0039
+   "andel_av_sum_alene": 0.0038
   },
   {
    "orgnr": "941668844",
@@ -591,7 +604,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0037
+   "andel_av_sum_alene": 0.0036
   },
   {
    "orgnr": "975806529",
@@ -630,7 +643,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0035
+   "andel_av_sum_alene": 0.0034
   },
   {
    "orgnr": "938373590",
@@ -669,7 +682,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 1,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0033
+   "andel_av_sum_alene": 0.0032
   },
   {
    "orgnr": "911363992",
@@ -682,7 +695,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0033
+   "andel_av_sum_alene": 0.0032
   },
   {
    "orgnr": "938998582",
@@ -708,7 +721,7 @@
    "ett_tilbud": 2,
    "uten_konkurranse": 1,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0031
+   "andel_av_sum_alene": 0.003
   },
   {
    "orgnr": "979543883",
@@ -734,7 +747,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 1,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.003
+   "andel_av_sum_alene": 0.0029
   },
   {
    "orgnr": "984005288",
@@ -803,6 +816,18 @@
   },
   {
    "orgnr": null,
+   "navn": "CNS nordix AB",
+   "land": "SWE",
+   "sum_alene_nok": 14000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0025
+  },
+  {
+   "orgnr": null,
    "navn": "HAMILTON Nordic AB",
    "land": "SWE",
    "sum_alene_nok": 13731874.0,
@@ -862,7 +887,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0024
+   "andel_av_sum_alene": 0.0023
   },
   {
    "orgnr": "933183947",
@@ -900,7 +925,7 @@
    "sum_delt_nok": 219000000.0,
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
-   "andel_av_sum_alene": 0.0022
+   "andel_av_sum_alene": 0.0021
   },
   {
    "orgnr": "921339526",
@@ -913,7 +938,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0022
+   "andel_av_sum_alene": 0.0021
   },
   {
    "orgnr": "917440123",
@@ -926,7 +951,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0022
+   "andel_av_sum_alene": 0.0021
   },
   {
    "orgnr": "982038936",
@@ -1029,7 +1054,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0019
+   "andel_av_sum_alene": 0.0018
   },
   {
    "orgnr": null,
@@ -1130,7 +1155,7 @@
    "sum_delt_nok": 0,
    "ett_tilbud": 1,
    "uten_konkurranse": 1,
-   "andel_av_sum_alene": 0.0017
+   "andel_av_sum_alene": 0.0016
   },
   {
    "orgnr": null,
@@ -1197,6 +1222,19 @@
    "andel_av_sum_alene": 0.0014
   },
   {
+   "orgnr": "992917180",
+   "navn": "AVC AS",
+   "land": "NOR",
+   "sum_alene_nok": 8000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0014
+  },
+  {
    "orgnr": "981925858",
    "navn": "METESA NORWAY AS",
    "land": "NOR",
@@ -1233,7 +1271,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0014
+   "andel_av_sum_alene": 0.0013
   },
   {
    "orgnr": "995514753",
@@ -1308,7 +1346,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0013
+   "andel_av_sum_alene": 0.0012
   },
   {
    "orgnr": "922629390",
@@ -1346,7 +1384,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0012
+   "andel_av_sum_alene": 0.0011
   },
   {
    "orgnr": "922244626",
@@ -1412,6 +1450,19 @@
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
    "andel_av_sum_alene": 0.001
+  },
+  {
+   "orgnr": "970974423",
+   "navn": "ACRYLICON MIDT- OG VEST- NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 5200000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0009
   },
   {
    "orgnr": "938454213",
@@ -1631,7 +1682,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "NUF",
-   "andel_av_sum_alene": 0.0007
+   "andel_av_sum_alene": 0.0006
   },
   {
    "orgnr": null,
@@ -1746,7 +1797,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0006
+   "andel_av_sum_alene": 0.0005
   },
   {
    "orgnr": "963667337",
@@ -1914,7 +1965,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0005
+   "andel_av_sum_alene": 0.0004
   },
   {
    "orgnr": "965395830",
@@ -1927,7 +1978,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0005
+   "andel_av_sum_alene": 0.0004
   },
   {
    "orgnr": null,
@@ -1939,7 +1990,7 @@
    "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
-   "andel_av_sum_alene": 0.0005
+   "andel_av_sum_alene": 0.0004
   },
   {
    "orgnr": "971342013",
@@ -3065,9 +3116,9 @@
    "navn": "ECOMED HELSEPRODUKTER AS",
    "land": "NOR",
    "sum_alene_nok": 0,
-   "antall_kontrakter": 3,
-   "antall_delte": 3,
-   "sum_delt_nok": 70690000.0,
+   "antall_kontrakter": 4,
+   "antall_delte": 4,
+   "sum_delt_nok": 74177026.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -3078,9 +3129,9 @@
    "navn": "MED KJEMI AS",
    "land": "NOR",
    "sum_alene_nok": 0,
-   "antall_kontrakter": 3,
-   "antall_delte": 3,
-   "sum_delt_nok": 116730652.0,
+   "antall_kontrakter": 4,
+   "antall_delte": 4,
+   "sum_delt_nok": 120217678.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -3091,9 +3142,9 @@
    "navn": "SARSTEDT AS",
    "land": "NOR",
    "sum_alene_nok": 0,
-   "antall_kontrakter": 4,
-   "antall_delte": 4,
-   "sum_delt_nok": 68530652.0,
+   "antall_kontrakter": 5,
+   "antall_delte": 5,
+   "sum_delt_nok": 72017678.0,
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -5363,9 +5414,9 @@
    "navn": "ANA2MI AS",
    "land": "NOR",
    "sum_alene_nok": 0,
-   "antall_kontrakter": 1,
-   "antall_delte": 1,
-   "sum_delt_nok": 33900000.0,
+   "antall_kontrakter": 2,
+   "antall_delte": 2,
+   "sum_delt_nok": 37387026.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -7348,6 +7399,122 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "953018144",
+   "navn": "NEMKO NORLAB AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 5500000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "980800873",
+   "navn": "SGS NORWAY AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 5500000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "982571146",
+   "navn": "EUROFINS FOOD & FEED TESTING NORWAY AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 5500000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "991974482",
+   "navn": "ALS LABORATORY GROUP NORWAY AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 5500000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "939194428",
+   "navn": "COCHS PENSJONAT AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 52000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "913760603",
+   "navn": "FORENOM AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 52000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "819363552",
+   "navn": "MAYA APARTMENTS AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 52000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "984163479",
+   "navn": "AMO NORWAY AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 2050000.0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": null,
+   "navn": "Alcon Nordic A/S",
+   "land": "SWE",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 2050000.0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
    "andel_av_sum_alene": 0.0
   }
  ],
@@ -22245,13 +22412,247 @@
    "antall_tilbud": 5,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "842926-2026",
+   "navn": "Contract award - Equipment for picture management system operations - AIO and St.Olav.",
+   "dato": "2026-09-17",
+   "leverandor": "992917180",
+   "belop_nok": 8000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "comp-dial",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "856243-2026",
+   "navn": "Analysing services for food articles to the health authorities in Helse Sør-Øst",
+   "dato": "2026-12-04",
+   "leverandor": "953018144",
+   "belop_nok": null,
+   "delt_verdi_nok": 5500000.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "856243-2026",
+   "navn": "Analysing services for food articles to the health authorities in Helse Sør-Øst",
+   "dato": "2026-12-04",
+   "leverandor": "980800873",
+   "belop_nok": null,
+   "delt_verdi_nok": 5500000.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "856243-2026",
+   "navn": "Analysing services for food articles to the health authorities in Helse Sør-Øst",
+   "dato": "2026-12-04",
+   "leverandor": "982571146",
+   "belop_nok": null,
+   "delt_verdi_nok": 5500000.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "856243-2026",
+   "navn": "Analysing services for food articles to the health authorities in Helse Sør-Øst",
+   "dato": "2026-12-04",
+   "leverandor": "991974482",
+   "belop_nok": null,
+   "delt_verdi_nok": 5500000.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "869844-2026",
+   "navn": "Accommodation for temporary staff at Oslo University Hospital.",
+   "dato": "2026-12-11",
+   "leverandor": "939194428",
+   "belop_nok": null,
+   "delt_verdi_nok": 52000000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "869844-2026",
+   "navn": "Accommodation for temporary staff at Oslo University Hospital.",
+   "dato": "2026-12-11",
+   "leverandor": "913760603",
+   "belop_nok": null,
+   "delt_verdi_nok": 52000000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "869844-2026",
+   "navn": "Accommodation for temporary staff at Oslo University Hospital.",
+   "dato": "2026-12-11",
+   "leverandor": "819363552",
+   "belop_nok": null,
+   "delt_verdi_nok": 52000000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "870934-2026",
+   "navn": "ECMO machine for Helse Bergen HF",
+   "dato": "2026-12-07",
+   "leverandor": "958625820",
+   "belop_nok": 7847190.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "oth-single",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "873937-2026",
+   "navn": "Instruments for automation of nucleic acid extraction and pipetting for PCR set-up for Helse Bergen HF.",
+   "dato": "2026-11-26",
+   "leverandor": "965612246",
+   "belop_nok": 35724509.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "oth-single",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "876685-2026",
+   "navn": "Staseband for Helse Vest",
+   "dato": "2026-12-14",
+   "leverandor": "943568758",
+   "belop_nok": null,
+   "delt_verdi_nok": 3487026.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "876685-2026",
+   "navn": "Staseband for Helse Vest",
+   "dato": "2026-12-14",
+   "leverandor": "961534003",
+   "belop_nok": null,
+   "delt_verdi_nok": 3487026.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "876685-2026",
+   "navn": "Staseband for Helse Vest",
+   "dato": "2026-12-14",
+   "leverandor": "947818678",
+   "belop_nok": null,
+   "delt_verdi_nok": 3487026.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "876685-2026",
+   "navn": "Staseband for Helse Vest",
+   "dato": "2026-12-14",
+   "leverandor": "916518676",
+   "belop_nok": null,
+   "delt_verdi_nok": 3487026.0,
+   "antall_vinnere": 4,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "880485-2026",
+   "navn": "Eye implants for Helse Bergen: Toric lenses and BIL (bag- in- the-lens)",
+   "dato": "2026-12-17",
+   "leverandor": "984163479",
+   "belop_nok": null,
+   "delt_verdi_nok": 2050000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "880485-2026",
+   "navn": "Eye implants for Helse Bergen: Toric lenses and BIL (bag- in- the-lens)",
+   "dato": "2026-12-17",
+   "leverandor": "ALCON NORDIC A/S",
+   "belop_nok": null,
+   "delt_verdi_nok": 2050000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "882968-2026",
+   "navn": "Nerve monitoring apparatus for Ahus HF",
+   "dato": "2026-12-16",
+   "leverandor": "CNS NORDIX AB",
+   "belop_nok": 14000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "890442-2026",
+   "navn": "Industrial flooring work St. Olavs hospital HF",
+   "dato": "2026-12-21",
+   "leverandor": "970974423",
+   "belop_nok": 5200000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "239 av 1035 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.231,
+   "tekst": "245 av 1053 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.233,
    "kilder": [
     "ted-sok"
    ],
@@ -22308,7 +22709,7 @@
    "overordnet": null,
    "stiftet": "1986-12-31",
    "kommune": "EVJE OG HORNNES",
-   "naering": "Drift av vandrerhjem og ferieleiligheter",
+   "naering": "Utleie av egen eller leid fast eiendom",
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
@@ -26800,6 +27201,127 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "992917180": {
+   "navn": "AVC AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2008-05-12",
+   "kommune": "OSLO",
+   "naering": "Detaljhandel med informasjons- og kommunikasjonsteknologiutstyr",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "953018144": {
+   "navn": "NEMKO NORLAB AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1989-09-07",
+   "kommune": "RANA",
+   "naering": "Teknisk prøving og analyse",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "980800873": {
+   "navn": "SGS NORWAY AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1999-05-12",
+   "kommune": "HAMAR",
+   "naering": "Teknisk prøving og analyse",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "982571146": {
+   "navn": "EUROFINS FOOD & FEED TESTING NORWAY AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2000-10-20",
+   "kommune": "MOSS",
+   "naering": "Teknisk prøving og analyse",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "991974482": {
+   "navn": "ALS LABORATORY GROUP NORWAY AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2007-11-12",
+   "kommune": "OSLO",
+   "naering": "Teknisk prøving og analyse",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "939194428": {
+   "navn": "COCHS PENSJONAT AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1985-09-10",
+   "kommune": "OSLO",
+   "naering": "Drift av hoteller",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "913760603": {
+   "navn": "FORENOM AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2014-05-30",
+   "kommune": "OSLO",
+   "naering": "Drift av vandrerhjem og ferieleiligheter",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "819363552": {
+   "navn": "MAYA APARTMENTS AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2017-06-19",
+   "kommune": "OSLO",
+   "naering": "Drift av vandrerhjem og ferieleiligheter",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "965612246": {
+   "navn": "REVVITY NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1992-10-30",
+   "kommune": "OSLO",
+   "naering": "Agenturhandel med maskiner, produksjonsutstyr, båter og luftfartøy",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "984163479": {
+   "navn": "AMO NORWAY AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2002-01-22",
+   "kommune": "OSLO",
+   "naering": "Agenturhandel med spesialisert vareutvalg ellers",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "970974423": {
+   "navn": "ACRYLICON MIDT- OG VEST- NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1994-01-02",
+   "kommune": "TRONDHEIM",
+   "naering": "Gulvlegging og tapetsering",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -26807,13 +27329,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Sykehusinnkjøp\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   }
  }
 }

@@ -8,10 +8,10 @@
   "kapittel": 595
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-28",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 419289674.0,
- "antall_kunngjoringer": 17,
+ "sum_kjent_kontraktsverdi_nok": 491289674.0,
+ "antall_kunngjoringer": 19,
  "leverandorer": [
   {
    "orgnr": "989958135",
@@ -24,7 +24,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.5111
+   "andel_av_sum_alene": 0.4317
   },
   {
    "orgnr": "976239997",
@@ -37,7 +37,20 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.3833
+   "andel_av_sum_alene": 0.3238
+  },
+  {
+   "orgnr": "993856886",
+   "navn": "NETSECURITY AS",
+   "land": "NOR",
+   "sum_alene_nok": 70000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.1511
   },
   {
    "orgnr": "980211282",
@@ -50,7 +63,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0383
+   "andel_av_sum_alene": 0.0324
   },
   {
    "orgnr": "832436542",
@@ -63,7 +76,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0233
+   "andel_av_sum_alene": 0.0197
   },
   {
    "orgnr": "985702071",
@@ -76,7 +89,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0102
+   "andel_av_sum_alene": 0.0086
   },
   {
    "orgnr": "942216076",
@@ -89,7 +102,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0102
+   "andel_av_sum_alene": 0.0086
   },
   {
    "orgnr": "816761352",
@@ -102,7 +115,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0102
+   "andel_av_sum_alene": 0.0086
   },
   {
    "orgnr": "924440406",
@@ -115,7 +128,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0068
+   "andel_av_sum_alene": 0.0057
   },
   {
    "orgnr": "971511710",
@@ -128,7 +141,20 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0064
+   "andel_av_sum_alene": 0.0054
+  },
+  {
+   "orgnr": "920144950",
+   "navn": "SECURITAS AS",
+   "land": "NOR",
+   "sum_alene_nok": 2000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0043
   },
   {
    "orgnr": null,
@@ -467,13 +493,39 @@
    "antall_tilbud": 1,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "840478-2026",
+   "navn": "Procurement of security guard services Stavanger",
+   "dato": "2026-11-01",
+   "leverandor": "920144950",
+   "belop_nok": 2000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "871560-2026",
+   "navn": "Procurement of security services with SOC/IRT/MDR/MSS",
+   "dato": "2026-12-01",
+   "leverandor": "993856886",
+   "belop_nok": 70000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "open",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "1 av 10 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.1,
+   "tekst": "1 av 12 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.083,
    "kilder": [
     "ted-sok"
    ],
@@ -482,7 +534,7 @@
   },
   {
    "type": "konsentrasjon",
-   "tekst": "EWORK GROUP NORWAY AS har 51% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "tekst": "EWORK GROUP NORWAY AS har 43% av kontraktsverdien som ikke er delt mellom flere leverandører.",
    "kilder": [
     "ted-sok"
    ],
@@ -622,6 +674,28 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "920144950": {
+   "navn": "SECURITAS AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1972-06-23",
+   "kommune": "OSLO",
+   "naering": "Etterforskningstjenester og private vakttjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "993856886": {
+   "navn": "NETSECURITY AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2009-02-24",
+   "kommune": "OSLO",
+   "naering": "Konsulentvirksomhet tilknyttet informasjonsteknologi og forvaltning og drift av it-systemer",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -629,13 +703,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Statens kartverk\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   }
  }
 }

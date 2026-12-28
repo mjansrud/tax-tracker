@@ -1,11 +1,11 @@
 {
  "skjema": "skatteflyt/leverandorer v0.1",
- "generert": "2026-12-02",
+ "generert": "2026-12-28",
  "merknad": "Tildelt kontraktsverdi fra TED-kunngjøringer (over EØS-terskelverdi) siden november 2023, samlet på tvers av innkjøperne i samme mappe. Felles anskaffelser er telt én gang. sum_delt_nok er verdien av rammeavtaler leverandøren deler med andre, og kan ikke fordeles. Ikke utbetalte beløp.",
  "antall_innkjopere": 76,
- "antall_leverandorer": 3215,
- "sum_alene_nok": 149630688657.49,
- "andel_topp10": 0.4116,
+ "antall_leverandorer": 3278,
+ "sum_alene_nok": 153343361571.26,
+ "andel_topp10": 0.4166,
  "leverandorer": [
   {
    "orgnr": "938333572",
@@ -67,9 +67,9 @@
    "orgnr": "943049467",
    "navn": "SKANSKA NORGE AS",
    "land": "NOR",
-   "sum_alene_nok": 8884457463.0,
+   "sum_alene_nok": 9879457463.0,
    "sum_delt_nok": 4120000000.0,
-   "antall_kontrakter": 9,
+   "antall_kontrakter": 10,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "kjopere": [
@@ -91,8 +91,8 @@
      "id": "statsbygg",
      "navn": "Statsbygg",
      "kapittel": 2445,
-     "sum_alene_nok": 500000000.0,
-     "antall_kontrakter": 2
+     "sum_alene_nok": 1495000000.0,
+     "antall_kontrakter": 3
     },
     {
      "id": "helse-sor-ost",
@@ -126,8 +126,8 @@
    "land": "NOR",
    "sum_alene_nok": 7442738780.0,
    "sum_delt_nok": 6692500000.0,
-   "antall_kontrakter": 31,
-   "ett_tilbud": 7,
+   "antall_kontrakter": 32,
+   "ett_tilbud": 8,
    "uten_konkurranse": 0,
    "kjopere": [
     {
@@ -168,7 +168,7 @@
      "navn": "Forsvarsbygg",
      "kapittel": 1710,
      "sum_alene_nok": 500000000.0,
-     "antall_kontrakter": 1
+     "antall_kontrakter": 2
     },
     {
      "id": "kartverket",
@@ -380,6 +380,42 @@
    "kommune": "OSLO"
   },
   {
+   "orgnr": "986420010",
+   "navn": "HÆHRE ENTREPRENØR AS",
+   "land": "NOR",
+   "sum_alene_nok": 5682341058.0,
+   "sum_delt_nok": 0,
+   "antall_kontrakter": 3,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "kjopere": [
+    {
+     "id": "nye-veier",
+     "navn": "Nye Veier",
+     "kapittel": 1321,
+     "sum_alene_nok": 4388107350.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "id": "bane-nor",
+     "navn": "Bane NOR",
+     "kapittel": 1352,
+     "sum_alene_nok": 1294233708.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "statens-vegvesen",
+     "navn": "Statens vegvesen",
+     "kapittel": 1320,
+     "sum_alene_nok": 1294233708.0,
+     "antall_kontrakter": 1
+    }
+   ],
+   "antall_kjopere": 3,
+   "organisasjonsform": "AS",
+   "kommune": "MODUM"
+  },
+  {
    "orgnr": "914888794",
    "navn": "PRESIS VEGDRIFT AS",
    "land": "NOR",
@@ -409,34 +445,12 @@
    "kommune": "BERGEN"
   },
   {
-   "orgnr": "986420010",
-   "navn": "HÆHRE ENTREPRENØR AS",
-   "land": "NOR",
-   "sum_alene_nok": 4388107350.0,
-   "sum_delt_nok": 0,
-   "antall_kontrakter": 2,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "kjopere": [
-    {
-     "id": "nye-veier",
-     "navn": "Nye Veier",
-     "kapittel": 1321,
-     "sum_alene_nok": 4388107350.0,
-     "antall_kontrakter": 2
-    }
-   ],
-   "antall_kjopere": 1,
-   "organisasjonsform": "AS",
-   "kommune": "MODUM"
-  },
-  {
    "orgnr": "992804440",
    "navn": "MESTA AS",
    "land": "NOR",
    "sum_alene_nok": 4252200560.0,
-   "sum_delt_nok": 3141626740.0,
-   "antall_kontrakter": 30,
+   "sum_delt_nok": 3301626740.0,
+   "antall_kontrakter": 31,
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "kjopere": [
@@ -465,7 +479,7 @@
      "navn": "Bane NOR",
      "kapittel": 1352,
      "sum_alene_nok": 0,
-     "antall_kontrakter": 12
+     "antall_kontrakter": 13
     },
     {
      "id": "forsvarsbygg",
@@ -592,8 +606,8 @@
    "navn": "NORCONSULT NORGE AS",
    "land": "NOR",
    "sum_alene_nok": 2595675000.0,
-   "sum_delt_nok": 11477221308.0,
-   "antall_kontrakter": 61,
+   "sum_delt_nok": 11632221308.0,
+   "antall_kontrakter": 63,
    "ett_tilbud": 2,
    "uten_konkurranse": 1,
    "kjopere": [
@@ -630,7 +644,7 @@
      "navn": "Statsbygg",
      "kapittel": 2445,
      "sum_alene_nok": 58000000.0,
-     "antall_kontrakter": 9
+     "antall_kontrakter": 10
     },
     {
      "id": "miljodirektoratet",
@@ -699,7 +713,7 @@
      "navn": "Norges vassdrags- og energidirektorat",
      "kapittel": 1820,
      "sum_alene_nok": 0,
-     "antall_kontrakter": 5
+     "antall_kontrakter": 6
     },
     {
      "id": "politiet",
@@ -735,12 +749,41 @@
    "kommune": "BÆRUM"
   },
   {
+   "orgnr": "983797652",
+   "navn": "VEDAL ENTREPRENØR AS",
+   "land": "NOR",
+   "sum_alene_nok": 2221712500.0,
+   "sum_delt_nok": 2400000000.0,
+   "antall_kontrakter": 4,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "kjopere": [
+    {
+     "id": "statsbygg",
+     "navn": "Statsbygg",
+     "kapittel": 2445,
+     "sum_alene_nok": 2000000000.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "id": "helse-sor-ost",
+     "navn": "Helse Sør-Øst RHF",
+     "kapittel": 732,
+     "sum_alene_nok": 221712500.0,
+     "antall_kontrakter": 2
+    }
+   ],
+   "antall_kjopere": 2,
+   "organisasjonsform": "AS",
+   "kommune": "OSLO"
+  },
+  {
    "orgnr": "937270062",
    "navn": "NORSK GJENVINNING AS",
    "land": "NOR",
-   "sum_alene_nok": 2117884096.0,
+   "sum_alene_nok": 2137684096.0,
    "sum_delt_nok": 178169896.0,
-   "antall_kontrakter": 13,
+   "antall_kontrakter": 14,
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "kjopere": [
@@ -756,6 +799,13 @@
      "navn": "Vygruppen",
      "sum_alene_nok": 2100000000.0,
      "antall_kontrakter": 1
+    },
+    {
+     "id": "politiet",
+     "navn": "Politiets fellestjenester",
+     "kapittel": 440,
+     "sum_alene_nok": 19800000.0,
+     "antall_kontrakter": 2
     },
     {
      "id": "statsbygg",
@@ -786,13 +836,6 @@
      "antall_kontrakter": 1
     },
     {
-     "id": "politiet",
-     "navn": "Politiets fellestjenester",
-     "kapittel": 440,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 1
-    },
-    {
      "id": "sykehusinnkjop",
      "navn": "Sykehusinnkjøp",
      "kapittel": 732,
@@ -810,35 +853,6 @@
    "antall_kjopere": 9,
    "organisasjonsform": "AS",
    "kommune": "BÆRUM"
-  },
-  {
-   "orgnr": "983797652",
-   "navn": "VEDAL ENTREPRENØR AS",
-   "land": "NOR",
-   "sum_alene_nok": 2105312500.0,
-   "sum_delt_nok": 2400000000.0,
-   "antall_kontrakter": 3,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "kjopere": [
-    {
-     "id": "statsbygg",
-     "navn": "Statsbygg",
-     "kapittel": 2445,
-     "sum_alene_nok": 2000000000.0,
-     "antall_kontrakter": 2
-    },
-    {
-     "id": "helse-sor-ost",
-     "navn": "Helse Sør-Øst RHF",
-     "kapittel": 732,
-     "sum_alene_nok": 105312500.0,
-     "antall_kontrakter": 1
-    }
-   ],
-   "antall_kjopere": 2,
-   "organisasjonsform": "AS",
-   "kommune": "OSLO"
   },
   {
    "orgnr": "913536770",
@@ -1369,35 +1383,13 @@
    "kommune": "TRONDHEIM"
   },
   {
-   "orgnr": "996099881",
-   "navn": "NORSK TEKNISK INSTALLASJON AS",
-   "land": "NOR",
-   "sum_alene_nok": 968361018.0,
-   "sum_delt_nok": 0,
-   "antall_kontrakter": 4,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "kjopere": [
-    {
-     "id": "helse-sor-ost",
-     "navn": "Helse Sør-Øst RHF",
-     "kapittel": 732,
-     "sum_alene_nok": 968361018.0,
-     "antall_kontrakter": 4
-    }
-   ],
-   "antall_kjopere": 1,
-   "organisasjonsform": "AS",
-   "kommune": "LIER"
-  },
-  {
    "orgnr": "976967631",
    "navn": "TELENOR NORGE AS",
    "land": "NOR",
-   "sum_alene_nok": 961950000.0,
+   "sum_alene_nok": 1026950000.0,
    "sum_delt_nok": 344683486.0,
-   "antall_kontrakter": 7,
-   "ett_tilbud": 1,
+   "antall_kontrakter": 8,
+   "ett_tilbud": 2,
    "uten_konkurranse": 0,
    "kjopere": [
     {
@@ -1406,6 +1398,12 @@
      "kapittel": 1760,
      "sum_alene_nok": 950000000.0,
      "antall_kontrakter": 1
+    },
+    {
+     "id": "avinor",
+     "navn": "Avinor",
+     "sum_alene_nok": 65000000.0,
+     "antall_kontrakter": 2
     },
     {
      "id": "politiet",
@@ -1419,12 +1417,6 @@
      "navn": "Statsbygg",
      "kapittel": 2445,
      "sum_alene_nok": 4000000.0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "avinor",
-     "navn": "Avinor",
-     "sum_alene_nok": 0,
      "antall_kontrakter": 1
     },
     {
@@ -1452,6 +1444,28 @@
    "antall_kjopere": 7,
    "organisasjonsform": "AS",
    "kommune": "BÆRUM"
+  },
+  {
+   "orgnr": "996099881",
+   "navn": "NORSK TEKNISK INSTALLASJON AS",
+   "land": "NOR",
+   "sum_alene_nok": 968361018.0,
+   "sum_delt_nok": 0,
+   "antall_kontrakter": 4,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "kjopere": [
+    {
+     "id": "helse-sor-ost",
+     "navn": "Helse Sør-Øst RHF",
+     "kapittel": 732,
+     "sum_alene_nok": 968361018.0,
+     "antall_kontrakter": 4
+    }
+   ],
+   "antall_kjopere": 1,
+   "organisasjonsform": "AS",
+   "kommune": "LIER"
   },
   {
    "orgnr": "958249799",
@@ -1522,8 +1536,8 @@
    "navn": "MULTICONSULT NORGE AS",
    "land": "NOR",
    "sum_alene_nok": 925809000.0,
-   "sum_delt_nok": 10586199199.0,
-   "antall_kontrakter": 41,
+   "sum_delt_nok": 11541199199.0,
+   "antall_kontrakter": 44,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "kjopere": [
@@ -1539,7 +1553,7 @@
      "navn": "Statsbygg",
      "kapittel": 2445,
      "sum_alene_nok": 47200000.0,
-     "antall_kontrakter": 5
+     "antall_kontrakter": 6
     },
     {
      "id": "statens-vegvesen",
@@ -1573,7 +1587,7 @@
      "navn": "Bane NOR",
      "kapittel": 1352,
      "sum_alene_nok": 0,
-     "antall_kontrakter": 7
+     "antall_kontrakter": 8
     },
     {
      "id": "dsb",
@@ -1608,7 +1622,7 @@
      "navn": "Norges vassdrags- og energidirektorat",
      "kapittel": 1820,
      "sum_alene_nok": 0,
-     "antall_kontrakter": 4
+     "antall_kontrakter": 5
     },
     {
      "id": "nye-veier",
@@ -2306,8 +2320,8 @@
    "navn": "SWECO NORGE AS",
    "land": "NOR",
    "sum_alene_nok": 542800000.0,
-   "sum_delt_nok": 9608499199.0,
-   "antall_kontrakter": 37,
+   "sum_delt_nok": 10578499199.0,
+   "antall_kontrakter": 40,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "kjopere": [
@@ -2316,7 +2330,7 @@
      "navn": "Statsbygg",
      "kapittel": 2445,
      "sum_alene_nok": 479800000.0,
-     "antall_kontrakter": 8
+     "antall_kontrakter": 9
     },
     {
      "id": "sykehusbygg",
@@ -2350,7 +2364,7 @@
      "navn": "Bane NOR",
      "kapittel": 1352,
      "sum_alene_nok": 0,
-     "antall_kontrakter": 8
+     "antall_kontrakter": 9
     },
     {
      "id": "jernbanedirektoratet",
@@ -2371,7 +2385,7 @@
      "navn": "Norges vassdrags- og energidirektorat",
      "kapittel": 1820,
      "sum_alene_nok": 0,
-     "antall_kontrakter": 3
+     "antall_kontrakter": 4
     },
     {
      "id": "politiet",
@@ -2485,6 +2499,76 @@
    "antall_kjopere": 2,
    "organisasjonsform": "AS",
    "kommune": "NITTEDAL"
+  },
+  {
+   "orgnr": "989958135",
+   "navn": "EWORK GROUP NORWAY AS",
+   "land": "NOR",
+   "sum_alene_nok": 520000000.0,
+   "sum_delt_nok": 2966000000.0,
+   "antall_kontrakter": 8,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "kjopere": [
+    {
+     "id": "tolletaten",
+     "navn": "Tolletaten",
+     "kapittel": 1610,
+     "sum_alene_nok": 320000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "kartverket",
+     "navn": "Statens kartverk",
+     "kapittel": 595,
+     "sum_alene_nok": 200000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "avinor",
+     "navn": "Avinor",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "oslomet",
+     "navn": "OsloMet – storbyuniversitetet",
+     "kapittel": 260,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "skatteetaten",
+     "navn": "Skatteetaten",
+     "kapittel": 1618,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "statens-vegvesen",
+     "navn": "Statens vegvesen",
+     "kapittel": 1320,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "sykehusinnkjop",
+     "navn": "Sykehusinnkjøp",
+     "kapittel": 732,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "udir",
+     "navn": "Utdanningsdirektoratet",
+     "kapittel": 220,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    }
+   ],
+   "antall_kjopere": 8,
+   "organisasjonsform": "AS",
+   "kommune": "OSLO"
   },
   {
    "orgnr": "916505000",
@@ -2716,8 +2800,8 @@
    "navn": "AFRY NORWAY ADVISORY AS",
    "land": "NOR",
    "sum_alene_nok": 401750000.0,
-   "sum_delt_nok": 3849649199.0,
-   "antall_kontrakter": 37,
+   "sum_delt_nok": 4649649199.0,
+   "antall_kontrakter": 38,
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "kjopere": [
@@ -2759,7 +2843,7 @@
      "navn": "Bane NOR",
      "kapittel": 1352,
      "sum_alene_nok": 0,
-     "antall_kontrakter": 2
+     "antall_kontrakter": 3
     },
     {
      "id": "dsb",
@@ -2984,6 +3068,28 @@
    "kommune": "OSLO"
   },
   {
+   "orgnr": "983469094",
+   "navn": "SYLJUÅSEN AS",
+   "land": "NOR",
+   "sum_alene_nok": 357000000.0,
+   "sum_delt_nok": 320000000.0,
+   "antall_kontrakter": 4,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "kjopere": [
+    {
+     "id": "forsvarsbygg",
+     "navn": "Forsvarsbygg",
+     "kapittel": 1710,
+     "sum_alene_nok": 357000000.0,
+     "antall_kontrakter": 4
+    }
+   ],
+   "antall_kjopere": 1,
+   "organisasjonsform": "AS",
+   "kommune": "GJØVIK"
+  },
+  {
    "orgnr": "974536935",
    "navn": "MAGNE HAFSTAD AS",
    "land": "NOR",
@@ -3146,8 +3252,8 @@
    "navn": "MNEMONIC AS",
    "land": "NOR",
    "sum_alene_nok": 329908000.0,
-   "sum_delt_nok": 5790000000.0,
-   "antall_kontrakter": 9,
+   "sum_delt_nok": 6040000000.0,
+   "antall_kontrakter": 10,
    "ett_tilbud": 3,
    "uten_konkurranse": 1,
    "kjopere": [
@@ -3166,6 +3272,12 @@
      "antall_kontrakter": 2
     },
     {
+     "id": "avinor",
+     "navn": "Avinor",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
      "id": "digdir",
      "navn": "Digitaliseringsdirektoratet",
      "kapittel": 1540,
@@ -3180,7 +3292,7 @@
      "antall_kontrakter": 1
     }
    ],
-   "antall_kjopere": 4,
+   "antall_kjopere": 5,
    "organisasjonsform": "AS",
    "kommune": "OSLO"
   },
@@ -3238,6 +3350,48 @@
     }
    ],
    "antall_kjopere": 2,
+   "organisasjonsform": "AS",
+   "kommune": "OSLO"
+  },
+  {
+   "orgnr": "995518333",
+   "navn": "BAMA STORKJØKKEN AS",
+   "land": "NOR",
+   "sum_alene_nok": 322000000.0,
+   "sum_delt_nok": 12200000.0,
+   "antall_kontrakter": 3,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "kjopere": [
+    {
+     "id": "forsvarsmateriell",
+     "navn": "Forsvarsmateriell",
+     "kapittel": 1760,
+     "sum_alene_nok": 250000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "bane-nor",
+     "navn": "Bane NOR",
+     "kapittel": 1352,
+     "sum_alene_nok": 72000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "vy",
+     "navn": "Vygruppen",
+     "sum_alene_nok": 72000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "sykehusinnkjop",
+     "navn": "Sykehusinnkjøp",
+     "kapittel": 732,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    }
+   ],
+   "antall_kjopere": 4,
    "organisasjonsform": "AS",
    "kommune": "OSLO"
   },
@@ -3316,9 +3470,9 @@
    "orgnr": "992097442",
    "navn": "AF DECOM AS",
    "land": "NOR",
-   "sum_alene_nok": 312771826.0,
+   "sum_alene_nok": 316571826.0,
    "sum_delt_nok": 0,
-   "antall_kontrakter": 3,
+   "antall_kontrakter": 4,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "kjopere": [
@@ -3335,9 +3489,16 @@
      "kapittel": 732,
      "sum_alene_nok": 7000000.0,
      "antall_kontrakter": 1
+    },
+    {
+     "id": "forsvarsbygg",
+     "navn": "Forsvarsbygg",
+     "kapittel": 1710,
+     "sum_alene_nok": 3800000.0,
+     "antall_kontrakter": 1
     }
    ],
-   "antall_kjopere": 2,
+   "antall_kjopere": 3,
    "organisasjonsform": "AS",
    "kommune": "OSLO"
   },
@@ -3458,6 +3619,207 @@
     }
    ],
    "antall_kjopere": 12,
+   "organisasjonsform": "AS",
+   "kommune": "OSLO"
+  },
+  {
+   "orgnr": "935174627",
+   "navn": "KPMG AS",
+   "land": "NOR",
+   "sum_alene_nok": 283814110.0,
+   "sum_delt_nok": 9316275000.0,
+   "antall_kontrakter": 47,
+   "ett_tilbud": 4,
+   "uten_konkurranse": 2,
+   "kjopere": [
+    {
+     "id": "politiet",
+     "navn": "Politiets fellestjenester",
+     "kapittel": 440,
+     "sum_alene_nok": 88000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "statsbygg",
+     "navn": "Statsbygg",
+     "kapittel": 2445,
+     "sum_alene_nok": 72900000.0,
+     "antall_kontrakter": 5
+    },
+    {
+     "id": "dfo",
+     "navn": "Direktoratet for forvaltning og økonomistyring",
+     "kapittel": 1605,
+     "sum_alene_nok": 50000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "nye-veier",
+     "navn": "Nye Veier",
+     "kapittel": 1321,
+     "sum_alene_nok": 32000000.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "id": "norad",
+     "navn": "Norad",
+     "kapittel": 141,
+     "sum_alene_nok": 19914110.0,
+     "antall_kontrakter": 5
+    },
+    {
+     "id": "utenriksdepartementet",
+     "navn": "Utenriksdepartementet",
+     "kapittel": 100,
+     "sum_alene_nok": 15000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "jernbanedirektoratet",
+     "navn": "Jernbanedirektoratet",
+     "kapittel": 1352,
+     "sum_alene_nok": 3500000.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "id": "digdir",
+     "navn": "Digitaliseringsdirektoratet",
+     "kapittel": 1540,
+     "sum_alene_nok": 2000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "nrk",
+     "navn": "NRK",
+     "sum_alene_nok": 500000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "avinor",
+     "navn": "Avinor",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 4
+    },
+    {
+     "id": "bane-nor",
+     "navn": "Bane NOR",
+     "kapittel": 1352,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 3
+    },
+    {
+     "id": "bufdir",
+     "navn": "Barne-, ungdoms- og familiedirektoratet",
+     "kapittel": 858,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "dsb",
+     "navn": "Direktoratet for samfunnssikkerhet og beredskap",
+     "kapittel": 451,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 2
+    },
+    {
+     "id": "forsvarsmateriell",
+     "navn": "Forsvarsmateriell",
+     "kapittel": 1760,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "havforskningsinstituttet",
+     "navn": "Havforskningsinstituttet",
+     "kapittel": 923,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "nhh",
+     "navn": "Norges Handelshøyskole",
+     "kapittel": 260,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "nmbu",
+     "navn": "Norges miljø- og biovitenskapelige universitet",
+     "kapittel": 260,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "ntnu",
+     "navn": "Norges teknisk-naturvitenskapelige universitet",
+     "kapittel": 260,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "skatteetaten",
+     "navn": "Skatteetaten",
+     "kapittel": 1618,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 2
+    },
+    {
+     "id": "statens-vegvesen",
+     "navn": "Statens vegvesen",
+     "kapittel": 1320,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 2
+    },
+    {
+     "id": "sykehusinnkjop",
+     "navn": "Sykehusinnkjøp",
+     "kapittel": 732,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "udir",
+     "navn": "Utdanningsdirektoratet",
+     "kapittel": 220,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 2
+    },
+    {
+     "id": "uib",
+     "navn": "Universitetet i Bergen",
+     "kapittel": 260,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "uis",
+     "navn": "Universitetet i Stavanger",
+     "kapittel": 260,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 2
+    },
+    {
+     "id": "uit",
+     "navn": "UiT Norges arktiske universitet",
+     "kapittel": 260,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "usn",
+     "navn": "Universitetet i Sørøst-Norge",
+     "kapittel": 260,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "vy",
+     "navn": "Vygruppen",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 2
+    }
+   ],
+   "antall_kjopere": 27,
    "organisasjonsform": "AS",
    "kommune": "OSLO"
   },
@@ -3639,207 +4001,6 @@
    "kommune": "OSLO"
   },
   {
-   "orgnr": "935174627",
-   "navn": "KPMG AS",
-   "land": "NOR",
-   "sum_alene_nok": 253814110.0,
-   "sum_delt_nok": 9316275000.0,
-   "antall_kontrakter": 46,
-   "ett_tilbud": 4,
-   "uten_konkurranse": 2,
-   "kjopere": [
-    {
-     "id": "politiet",
-     "navn": "Politiets fellestjenester",
-     "kapittel": 440,
-     "sum_alene_nok": 88000000.0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "dfo",
-     "navn": "Direktoratet for forvaltning og økonomistyring",
-     "kapittel": 1605,
-     "sum_alene_nok": 50000000.0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "statsbygg",
-     "navn": "Statsbygg",
-     "kapittel": 2445,
-     "sum_alene_nok": 42900000.0,
-     "antall_kontrakter": 4
-    },
-    {
-     "id": "nye-veier",
-     "navn": "Nye Veier",
-     "kapittel": 1321,
-     "sum_alene_nok": 32000000.0,
-     "antall_kontrakter": 2
-    },
-    {
-     "id": "norad",
-     "navn": "Norad",
-     "kapittel": 141,
-     "sum_alene_nok": 19914110.0,
-     "antall_kontrakter": 5
-    },
-    {
-     "id": "utenriksdepartementet",
-     "navn": "Utenriksdepartementet",
-     "kapittel": 100,
-     "sum_alene_nok": 15000000.0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "jernbanedirektoratet",
-     "navn": "Jernbanedirektoratet",
-     "kapittel": 1352,
-     "sum_alene_nok": 3500000.0,
-     "antall_kontrakter": 2
-    },
-    {
-     "id": "digdir",
-     "navn": "Digitaliseringsdirektoratet",
-     "kapittel": 1540,
-     "sum_alene_nok": 2000000.0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "nrk",
-     "navn": "NRK",
-     "sum_alene_nok": 500000.0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "avinor",
-     "navn": "Avinor",
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 4
-    },
-    {
-     "id": "bane-nor",
-     "navn": "Bane NOR",
-     "kapittel": 1352,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 3
-    },
-    {
-     "id": "bufdir",
-     "navn": "Barne-, ungdoms- og familiedirektoratet",
-     "kapittel": 858,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "dsb",
-     "navn": "Direktoratet for samfunnssikkerhet og beredskap",
-     "kapittel": 451,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 2
-    },
-    {
-     "id": "forsvarsmateriell",
-     "navn": "Forsvarsmateriell",
-     "kapittel": 1760,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "havforskningsinstituttet",
-     "navn": "Havforskningsinstituttet",
-     "kapittel": 923,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "nhh",
-     "navn": "Norges Handelshøyskole",
-     "kapittel": 260,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "nmbu",
-     "navn": "Norges miljø- og biovitenskapelige universitet",
-     "kapittel": 260,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "ntnu",
-     "navn": "Norges teknisk-naturvitenskapelige universitet",
-     "kapittel": 260,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "skatteetaten",
-     "navn": "Skatteetaten",
-     "kapittel": 1618,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 2
-    },
-    {
-     "id": "statens-vegvesen",
-     "navn": "Statens vegvesen",
-     "kapittel": 1320,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 2
-    },
-    {
-     "id": "sykehusinnkjop",
-     "navn": "Sykehusinnkjøp",
-     "kapittel": 732,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "udir",
-     "navn": "Utdanningsdirektoratet",
-     "kapittel": 220,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 2
-    },
-    {
-     "id": "uib",
-     "navn": "Universitetet i Bergen",
-     "kapittel": 260,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "uis",
-     "navn": "Universitetet i Stavanger",
-     "kapittel": 260,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 2
-    },
-    {
-     "id": "uit",
-     "navn": "UiT Norges arktiske universitet",
-     "kapittel": 260,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "usn",
-     "navn": "Universitetet i Sørøst-Norge",
-     "kapittel": 260,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "vy",
-     "navn": "Vygruppen",
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 2
-    }
-   ],
-   "antall_kjopere": 27,
-   "organisasjonsform": "AS",
-   "kommune": "OSLO"
-  },
-  {
    "orgnr": "981931114",
    "navn": "TIETO CARD SERVICES AS",
    "land": "NOR",
@@ -3919,35 +4080,6 @@
      "navn": "Politiets fellestjenester",
      "kapittel": 440,
      "sum_alene_nok": 52000000.0,
-     "antall_kontrakter": 1
-    }
-   ],
-   "antall_kjopere": 2,
-   "organisasjonsform": "AS",
-   "kommune": "OSLO"
-  },
-  {
-   "orgnr": "995518333",
-   "navn": "BAMA STORKJØKKEN AS",
-   "land": "NOR",
-   "sum_alene_nok": 250000000.0,
-   "sum_delt_nok": 12200000.0,
-   "antall_kontrakter": 2,
-   "ett_tilbud": 1,
-   "uten_konkurranse": 0,
-   "kjopere": [
-    {
-     "id": "forsvarsmateriell",
-     "navn": "Forsvarsmateriell",
-     "kapittel": 1760,
-     "sum_alene_nok": 250000000.0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "sykehusinnkjop",
-     "navn": "Sykehusinnkjøp",
-     "kapittel": 732,
-     "sum_alene_nok": 0,
      "antall_kontrakter": 1
     }
    ],
@@ -4507,8 +4639,8 @@
    "navn": "NETNORDIC NORWAY AS",
    "land": "NOR",
    "sum_alene_nok": 206523078.0,
-   "sum_delt_nok": 0,
-   "antall_kontrakter": 3,
+   "sum_delt_nok": 250000000.0,
+   "antall_kontrakter": 4,
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "kjopere": [
@@ -4532,9 +4664,15 @@
      "kapittel": 1320,
      "sum_alene_nok": 13100000.0,
      "antall_kontrakter": 1
+    },
+    {
+     "id": "avinor",
+     "navn": "Avinor",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
     }
    ],
-   "antall_kjopere": 3,
+   "antall_kjopere": 4,
    "organisasjonsform": "AS",
    "kommune": "BÆRUM"
   },
@@ -4595,6 +4733,167 @@
    "antall_kjopere": 1,
    "organisasjonsform": "AS",
    "kommune": "MIDTRE GAULDAL"
+  },
+  {
+   "orgnr": "914791723",
+   "navn": "ISS FACILITY SERVICES AS",
+   "land": "NOR",
+   "sum_alene_nok": 204585513.17000002,
+   "sum_delt_nok": 1301340000.0,
+   "antall_kontrakter": 31,
+   "ett_tilbud": 5,
+   "uten_konkurranse": 0,
+   "kjopere": [
+    {
+     "id": "statens-vegvesen",
+     "navn": "Statens vegvesen",
+     "kapittel": 1320,
+     "sum_alene_nok": 67000000.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "id": "domstolene",
+     "navn": "Domstoladministrasjonen",
+     "kapittel": 410,
+     "sum_alene_nok": 47785513.17,
+     "antall_kontrakter": 7
+    },
+    {
+     "id": "statsbygg",
+     "navn": "Statsbygg",
+     "kapittel": 2445,
+     "sum_alene_nok": 40000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "fiskeridirektoratet",
+     "navn": "Fiskeridirektoratet",
+     "kapittel": 917,
+     "sum_alene_nok": 14000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "nye-veier",
+     "navn": "Nye Veier",
+     "kapittel": 1321,
+     "sum_alene_nok": 12000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "imdi",
+     "navn": "Integrerings- og mangfoldsdirektoratet",
+     "kapittel": 670,
+     "sum_alene_nok": 11800000.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "id": "miljodirektoratet",
+     "navn": "Miljødirektoratet",
+     "kapittel": 1420,
+     "sum_alene_nok": 7000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "sykehusinnkjop",
+     "navn": "Sykehusinnkjøp",
+     "kapittel": 732,
+     "sum_alene_nok": 4000000.0,
+     "antall_kontrakter": 2
+    },
+    {
+     "id": "udir",
+     "navn": "Utdanningsdirektoratet",
+     "kapittel": 220,
+     "sum_alene_nok": 1000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "avinor",
+     "navn": "Avinor",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 2
+    },
+    {
+     "id": "dsb",
+     "navn": "Direktoratet for samfunnssikkerhet og beredskap",
+     "kapittel": 451,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "hkdir",
+     "navn": "Direktoratet for høyere utdanning og kompetanse",
+     "kapittel": 256,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "hvl",
+     "navn": "Høgskulen på Vestlandet",
+     "kapittel": 260,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "inn",
+     "navn": "Universitetet i Innlandet",
+     "kapittel": 260,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "nhh",
+     "navn": "Norges Handelshøyskole",
+     "kapittel": 260,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "nmbu",
+     "navn": "Norges miljø- og biovitenskapelige universitet",
+     "kapittel": 260,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "oslomet",
+     "navn": "OsloMet – storbyuniversitetet",
+     "kapittel": 260,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "politiet",
+     "navn": "Politiets fellestjenester",
+     "kapittel": 440,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "skatteetaten",
+     "navn": "Skatteetaten",
+     "kapittel": 1618,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "uio",
+     "navn": "Universitetet i Oslo",
+     "kapittel": 260,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "uit",
+     "navn": "UiT Norges arktiske universitet",
+     "kapittel": 260,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    }
+   ],
+   "antall_kjopere": 21,
+   "organisasjonsform": "AS",
+   "kommune": "OSLO"
   },
   {
    "orgnr": "951456306",
@@ -4702,69 +5001,6 @@
    "antall_kjopere": 2,
    "organisasjonsform": "AS",
    "kommune": "BODØ"
-  },
-  {
-   "orgnr": "989958135",
-   "navn": "EWORK GROUP NORWAY AS",
-   "land": "NOR",
-   "sum_alene_nok": 200000000.0,
-   "sum_delt_nok": 2966000000.0,
-   "antall_kontrakter": 7,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "kjopere": [
-    {
-     "id": "kartverket",
-     "navn": "Statens kartverk",
-     "kapittel": 595,
-     "sum_alene_nok": 200000000.0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "avinor",
-     "navn": "Avinor",
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "oslomet",
-     "navn": "OsloMet – storbyuniversitetet",
-     "kapittel": 260,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "skatteetaten",
-     "navn": "Skatteetaten",
-     "kapittel": 1618,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "statens-vegvesen",
-     "navn": "Statens vegvesen",
-     "kapittel": 1320,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "sykehusinnkjop",
-     "navn": "Sykehusinnkjøp",
-     "kapittel": 732,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "udir",
-     "navn": "Utdanningsdirektoratet",
-     "kapittel": 220,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 1
-    }
-   ],
-   "antall_kjopere": 7,
-   "organisasjonsform": "AS",
-   "kommune": "OSLO"
   },
   {
    "orgnr": "919062223",
@@ -5134,8 +5370,8 @@
    "navn": "SOPRA STERIA AS",
    "land": "NOR",
    "sum_alene_nok": 190700000.0,
-   "sum_delt_nok": 12624153900.0,
-   "antall_kontrakter": 30,
+   "sum_delt_nok": 12874153900.0,
+   "antall_kontrakter": 31,
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "kjopere": [
@@ -5192,7 +5428,7 @@
      "id": "avinor",
      "navn": "Avinor",
      "sum_alene_nok": 0,
-     "antall_kontrakter": 2
+     "antall_kontrakter": 3
     },
     {
      "id": "bane-nor",
@@ -5314,160 +5550,6 @@
     }
    ],
    "antall_kjopere": 1,
-   "organisasjonsform": "AS",
-   "kommune": "OSLO"
-  },
-  {
-   "orgnr": "914791723",
-   "navn": "ISS FACILITY SERVICES AS",
-   "land": "NOR",
-   "sum_alene_nok": 185702676.0,
-   "sum_delt_nok": 1301340000.0,
-   "antall_kontrakter": 29,
-   "ett_tilbud": 4,
-   "uten_konkurranse": 0,
-   "kjopere": [
-    {
-     "id": "statens-vegvesen",
-     "navn": "Statens vegvesen",
-     "kapittel": 1320,
-     "sum_alene_nok": 67000000.0,
-     "antall_kontrakter": 2
-    },
-    {
-     "id": "domstolene",
-     "navn": "Domstoladministrasjonen",
-     "kapittel": 410,
-     "sum_alene_nok": 42902676.0,
-     "antall_kontrakter": 6
-    },
-    {
-     "id": "statsbygg",
-     "navn": "Statsbygg",
-     "kapittel": 2445,
-     "sum_alene_nok": 40000000.0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "nye-veier",
-     "navn": "Nye Veier",
-     "kapittel": 1321,
-     "sum_alene_nok": 12000000.0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "imdi",
-     "navn": "Integrerings- og mangfoldsdirektoratet",
-     "kapittel": 670,
-     "sum_alene_nok": 11800000.0,
-     "antall_kontrakter": 2
-    },
-    {
-     "id": "miljodirektoratet",
-     "navn": "Miljødirektoratet",
-     "kapittel": 1420,
-     "sum_alene_nok": 7000000.0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "sykehusinnkjop",
-     "navn": "Sykehusinnkjøp",
-     "kapittel": 732,
-     "sum_alene_nok": 4000000.0,
-     "antall_kontrakter": 2
-    },
-    {
-     "id": "udir",
-     "navn": "Utdanningsdirektoratet",
-     "kapittel": 220,
-     "sum_alene_nok": 1000000.0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "avinor",
-     "navn": "Avinor",
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 2
-    },
-    {
-     "id": "dsb",
-     "navn": "Direktoratet for samfunnssikkerhet og beredskap",
-     "kapittel": 451,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "hkdir",
-     "navn": "Direktoratet for høyere utdanning og kompetanse",
-     "kapittel": 256,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "hvl",
-     "navn": "Høgskulen på Vestlandet",
-     "kapittel": 260,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "inn",
-     "navn": "Universitetet i Innlandet",
-     "kapittel": 260,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "nhh",
-     "navn": "Norges Handelshøyskole",
-     "kapittel": 260,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "nmbu",
-     "navn": "Norges miljø- og biovitenskapelige universitet",
-     "kapittel": 260,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "oslomet",
-     "navn": "OsloMet – storbyuniversitetet",
-     "kapittel": 260,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "politiet",
-     "navn": "Politiets fellestjenester",
-     "kapittel": 440,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "skatteetaten",
-     "navn": "Skatteetaten",
-     "kapittel": 1618,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "uio",
-     "navn": "Universitetet i Oslo",
-     "kapittel": 260,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "uit",
-     "navn": "UiT Norges arktiske universitet",
-     "kapittel": 260,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 1
-    }
-   ],
-   "antall_kjopere": 20,
    "organisasjonsform": "AS",
    "kommune": "OSLO"
   },
@@ -5903,6 +5985,28 @@
    "kommune": "BÆRUM"
   },
   {
+   "orgnr": "941705561",
+   "navn": "STIFTELSEN NILU",
+   "land": "NOR",
+   "sum_alene_nok": 160111840.0,
+   "sum_delt_nok": 0,
+   "antall_kontrakter": 4,
+   "ett_tilbud": 4,
+   "uten_konkurranse": 0,
+   "kjopere": [
+    {
+     "id": "miljodirektoratet",
+     "navn": "Miljødirektoratet",
+     "kapittel": 1420,
+     "sum_alene_nok": 160111840.0,
+     "antall_kontrakter": 4
+    }
+   ],
+   "antall_kjopere": 1,
+   "organisasjonsform": "STI",
+   "kommune": "LILLESTRØM"
+  },
+  {
    "orgnr": "866867542",
    "navn": "HEINZMANN AUTOMATION AS",
    "land": "NOR",
@@ -5954,26 +6058,26 @@
    "kommune": "VENNESLA"
   },
   {
-   "orgnr": "983469094",
-   "navn": "SYLJUÅSEN AS",
+   "orgnr": "988669695",
+   "navn": "AGENS AS",
    "land": "NOR",
    "sum_alene_nok": 157000000.0,
-   "sum_delt_nok": 320000000.0,
-   "antall_kontrakter": 3,
+   "sum_delt_nok": 0,
+   "antall_kontrakter": 1,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "kjopere": [
     {
-     "id": "forsvarsbygg",
-     "navn": "Forsvarsbygg",
-     "kapittel": 1710,
+     "id": "dfo",
+     "navn": "Direktoratet for forvaltning og økonomistyring",
+     "kapittel": 1605,
      "sum_alene_nok": 157000000.0,
-     "antall_kontrakter": 3
+     "antall_kontrakter": 1
     }
    ],
    "antall_kjopere": 1,
    "organisasjonsform": "AS",
-   "kommune": "GJØVIK"
+   "kommune": "OSLO"
   },
   {
    "orgnr": "975821994",
@@ -6045,6 +6149,35 @@
    "antall_kjopere": 1,
    "organisasjonsform": "AS",
    "kommune": "VESTBY"
+  },
+  {
+   "orgnr": "919876522",
+   "navn": "SCHINDLER AS",
+   "land": "NOR",
+   "sum_alene_nok": 152862500.0,
+   "sum_delt_nok": 0,
+   "antall_kontrakter": 5,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "kjopere": [
+    {
+     "id": "helse-sor-ost",
+     "navn": "Helse Sør-Øst RHF",
+     "kapittel": 732,
+     "sum_alene_nok": 107362500.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "statsbygg",
+     "navn": "Statsbygg",
+     "kapittel": 2445,
+     "sum_alene_nok": 45500000.0,
+     "antall_kontrakter": 4
+    }
+   ],
+   "antall_kjopere": 2,
+   "organisasjonsform": "AS",
+   "kommune": "VENNESLA"
   },
   {
    "orgnr": "921231849",
@@ -6149,35 +6282,6 @@
    "kommune": "AVERØY"
   },
   {
-   "orgnr": "919876522",
-   "navn": "SCHINDLER AS",
-   "land": "NOR",
-   "sum_alene_nok": 148862500.0,
-   "sum_delt_nok": 0,
-   "antall_kontrakter": 4,
-   "ett_tilbud": 1,
-   "uten_konkurranse": 0,
-   "kjopere": [
-    {
-     "id": "helse-sor-ost",
-     "navn": "Helse Sør-Øst RHF",
-     "kapittel": 732,
-     "sum_alene_nok": 107362500.0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "statsbygg",
-     "navn": "Statsbygg",
-     "kapittel": 2445,
-     "sum_alene_nok": 41500000.0,
-     "antall_kontrakter": 3
-    }
-   ],
-   "antall_kjopere": 2,
-   "organisasjonsform": "AS",
-   "kommune": "VENNESLA"
-  },
-  {
    "orgnr": "914238765",
    "navn": "GRANITOR SYSTEMS AS",
    "land": "NOR",
@@ -6204,8 +6308,8 @@
    "navn": "MAGIC HOTELS BG AS",
    "land": "NOR",
    "sum_alene_nok": 146022844.0,
-   "sum_delt_nok": 0,
-   "antall_kontrakter": 1,
+   "sum_delt_nok": 2000000000.0,
+   "antall_kontrakter": 2,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "kjopere": [
@@ -6215,9 +6319,16 @@
      "kapittel": 1710,
      "sum_alene_nok": 146022844.0,
      "antall_kontrakter": 1
+    },
+    {
+     "id": "dfo",
+     "navn": "Direktoratet for forvaltning og økonomistyring",
+     "kapittel": 1605,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
     }
    ],
-   "antall_kjopere": 1,
+   "antall_kjopere": 2,
    "organisasjonsform": "AS",
    "kommune": "BERGEN"
   },
@@ -6377,6 +6488,28 @@
    "antall_kjopere": 7,
    "organisasjonsform": "AS",
    "kommune": "NORDRE FOLLO"
+  },
+  {
+   "orgnr": null,
+   "navn": "SISQUAL WFM",
+   "land": "PRT",
+   "sum_alene_nok": 144000000.0,
+   "sum_delt_nok": 0,
+   "antall_kontrakter": 1,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "kjopere": [
+    {
+     "id": "politiet",
+     "navn": "Politiets fellestjenester",
+     "kapittel": 440,
+     "sum_alene_nok": 144000000.0,
+     "antall_kontrakter": 1
+    }
+   ],
+   "antall_kjopere": 1,
+   "organisasjonsform": null,
+   "kommune": null
   },
   {
    "orgnr": "927048841",
@@ -6658,28 +6791,6 @@
    "kommune": "LIER"
   },
   {
-   "orgnr": "941705561",
-   "navn": "STIFTELSEN NILU",
-   "land": "NOR",
-   "sum_alene_nok": 136111840.0,
-   "sum_delt_nok": 0,
-   "antall_kontrakter": 3,
-   "ett_tilbud": 3,
-   "uten_konkurranse": 0,
-   "kjopere": [
-    {
-     "id": "miljodirektoratet",
-     "navn": "Miljødirektoratet",
-     "kapittel": 1420,
-     "sum_alene_nok": 136111840.0,
-     "antall_kontrakter": 3
-    }
-   ],
-   "antall_kjopere": 1,
-   "organisasjonsform": "STI",
-   "kommune": "LILLESTRØM"
-  },
-  {
    "orgnr": "996364186",
    "navn": "WAAGNER-BIRO AUSTRIA STAGE SYSTEMS GMBH",
    "land": "NOR",
@@ -6706,8 +6817,8 @@
    "navn": "FALCK NORGE AS",
    "land": "NOR",
    "sum_alene_nok": 130000000.0,
-   "sum_delt_nok": 708571500.0,
-   "antall_kontrakter": 6,
+   "sum_delt_nok": 18308571500.0,
+   "antall_kontrakter": 7,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "kjopere": [
@@ -6726,6 +6837,13 @@
      "antall_kontrakter": 1
     },
     {
+     "id": "helse-sor-ost",
+     "navn": "Helse Sør-Øst RHF",
+     "kapittel": 732,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
      "id": "oslomet",
      "navn": "OsloMet – storbyuniversitetet",
      "kapittel": 260,
@@ -6740,7 +6858,7 @@
      "antall_kontrakter": 1
     }
    ],
-   "antall_kjopere": 4,
+   "antall_kjopere": 5,
    "organisasjonsform": "AS",
    "kommune": "OSLO"
   },
@@ -7639,8 +7757,8 @@
    "navn": "COWI AS",
    "land": "NOR",
    "sum_alene_nok": 105000000.0,
-   "sum_delt_nok": 7934499199.0,
-   "antall_kontrakter": 21,
+   "sum_delt_nok": 7974499199.0,
+   "antall_kontrakter": 22,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "kjopere": [
@@ -7649,7 +7767,7 @@
      "navn": "Statsbygg",
      "kapittel": 2445,
      "sum_alene_nok": 100000000.0,
-     "antall_kontrakter": 1
+     "antall_kontrakter": 2
     },
     {
      "id": "bane-nor",
@@ -8343,6 +8461,62 @@
    "kommune": "VESTNES"
   },
   {
+   "orgnr": "993856886",
+   "navn": "NETSECURITY AS",
+   "land": "NOR",
+   "sum_alene_nok": 84000000.0,
+   "sum_delt_nok": 300000000.0,
+   "antall_kontrakter": 6,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "kjopere": [
+    {
+     "id": "kartverket",
+     "navn": "Statens kartverk",
+     "kapittel": 595,
+     "sum_alene_nok": 70000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "nye-veier",
+     "navn": "Nye Veier",
+     "kapittel": 1321,
+     "sum_alene_nok": 12000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "dfo",
+     "navn": "Direktoratet for forvaltning og økonomistyring",
+     "kapittel": 1605,
+     "sum_alene_nok": 2000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "avinor",
+     "navn": "Avinor",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "ssb",
+     "navn": "Statistisk sentralbyrå",
+     "kapittel": 1620,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "statsbygg",
+     "navn": "Statsbygg",
+     "kapittel": 2445,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    }
+   ],
+   "antall_kjopere": 6,
+   "organisasjonsform": "AS",
+   "kommune": "OSLO"
+  },
+  {
    "orgnr": "912187233",
    "navn": "PEYMA ENTREPRENØR AS",
    "land": "NOR",
@@ -8760,6 +8934,40 @@
    "antall_kjopere": 4,
    "organisasjonsform": "AS",
    "kommune": "BÆRUM"
+  },
+  {
+   "orgnr": "984388659",
+   "navn": "PEPPES PIZZA AS",
+   "land": "NOR",
+   "sum_alene_nok": 72000000.0,
+   "sum_delt_nok": 0,
+   "antall_kontrakter": 1,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "kjopere": [
+    {
+     "id": "avinor",
+     "navn": "Avinor",
+     "sum_alene_nok": 72000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "bane-nor",
+     "navn": "Bane NOR",
+     "kapittel": 1352,
+     "sum_alene_nok": 72000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "vy",
+     "navn": "Vygruppen",
+     "sum_alene_nok": 72000000.0,
+     "antall_kontrakter": 1
+    }
+   ],
+   "antall_kjopere": 3,
+   "organisasjonsform": "AS",
+   "kommune": "OSLO"
   },
   {
    "orgnr": "921479255",
@@ -9647,8 +9855,8 @@
    "navn": "HRP AS",
    "land": "NOR",
    "sum_alene_nok": 60335000.0,
-   "sum_delt_nok": 1596799199.0,
-   "antall_kontrakter": 31,
+   "sum_delt_nok": 2396799199.0,
+   "antall_kontrakter": 32,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "kjopere": [
@@ -9684,7 +9892,7 @@
      "navn": "Bane NOR",
      "kapittel": 1352,
      "sum_alene_nok": 0,
-     "antall_kontrakter": 1
+     "antall_kontrakter": 2
     },
     {
      "id": "dsb",
@@ -10175,8 +10383,8 @@
    "navn": "AKSELL AS",
    "land": "NOR",
    "sum_alene_nok": 57600000.0,
-   "sum_delt_nok": 19300000.0,
-   "antall_kontrakter": 9,
+   "sum_delt_nok": 26300000.0,
+   "antall_kontrakter": 10,
    "ett_tilbud": 2,
    "uten_konkurranse": 0,
    "kjopere": [
@@ -10234,9 +10442,16 @@
      "kapittel": 260,
      "sum_alene_nok": 0,
      "antall_kontrakter": 1
+    },
+    {
+     "id": "uia",
+     "navn": "Universitetet i Agder",
+     "kapittel": 260,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
     }
    ],
-   "antall_kjopere": 8,
+   "antall_kjopere": 9,
    "organisasjonsform": "AS",
    "kommune": "OSLO"
   },
@@ -10563,6 +10778,62 @@
    "kommune": null
   },
   {
+   "orgnr": "834327082",
+   "navn": "INSIDER FACILITY SOLUTIONS AS",
+   "land": "NOR",
+   "sum_alene_nok": 52054667.6,
+   "sum_delt_nok": 891600000.0,
+   "antall_kontrakter": 7,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "kjopere": [
+    {
+     "id": "udi",
+     "navn": "Utlendingsdirektoratet",
+     "kapittel": 490,
+     "sum_alene_nok": 50000000.0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "domstolene",
+     "navn": "Domstoladministrasjonen",
+     "kapittel": 410,
+     "sum_alene_nok": 2054667.6,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "avinor",
+     "navn": "Avinor",
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 2
+    },
+    {
+     "id": "hvl",
+     "navn": "Høgskulen på Vestlandet",
+     "kapittel": 260,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "nmbu",
+     "navn": "Norges miljø- og biovitenskapelige universitet",
+     "kapittel": 260,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    },
+    {
+     "id": "skatteetaten",
+     "navn": "Skatteetaten",
+     "kapittel": 1618,
+     "sum_alene_nok": 0,
+     "antall_kontrakter": 1
+    }
+   ],
+   "antall_kjopere": 6,
+   "organisasjonsform": "AS",
+   "kommune": "BÆRUM"
+  },
+  {
    "orgnr": "967836524",
    "navn": "NORDLAND TAXI AS",
    "land": "NOR",
@@ -10877,55 +11148,6 @@
     }
    ],
    "antall_kjopere": 1,
-   "organisasjonsform": "AS",
-   "kommune": "BÆRUM"
-  },
-  {
-   "orgnr": "834327082",
-   "navn": "INSIDER FACILITY SOLUTIONS AS",
-   "land": "NOR",
-   "sum_alene_nok": 50000000.0,
-   "sum_delt_nok": 891600000.0,
-   "antall_kontrakter": 6,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "kjopere": [
-    {
-     "id": "udi",
-     "navn": "Utlendingsdirektoratet",
-     "kapittel": 490,
-     "sum_alene_nok": 50000000.0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "avinor",
-     "navn": "Avinor",
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 2
-    },
-    {
-     "id": "hvl",
-     "navn": "Høgskulen på Vestlandet",
-     "kapittel": 260,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "nmbu",
-     "navn": "Norges miljø- og biovitenskapelige universitet",
-     "kapittel": 260,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 1
-    },
-    {
-     "id": "skatteetaten",
-     "navn": "Skatteetaten",
-     "kapittel": 1618,
-     "sum_alene_nok": 0,
-     "antall_kontrakter": 1
-    }
-   ],
-   "antall_kjopere": 5,
    "organisasjonsform": "AS",
    "kommune": "BÆRUM"
   },
@@ -11417,94 +11639,6 @@
    "antall_kjopere": 2,
    "organisasjonsform": "NUF",
    "kommune": "OSLO"
-  },
-  {
-   "orgnr": "980535053",
-   "navn": "WK ENTREPRENØR AS",
-   "land": "NOR",
-   "sum_alene_nok": 47613001.0,
-   "sum_delt_nok": 0,
-   "antall_kontrakter": 1,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "kjopere": [
-    {
-     "id": "helse-sor-ost",
-     "navn": "Helse Sør-Øst RHF",
-     "kapittel": 732,
-     "sum_alene_nok": 47613001.0,
-     "antall_kontrakter": 1
-    }
-   ],
-   "antall_kjopere": 1,
-   "organisasjonsform": "AS",
-   "kommune": "TØNSBERG"
-  },
-  {
-   "orgnr": null,
-   "navn": "SYSTRA S.P.A",
-   "land": null,
-   "sum_alene_nok": 47079100.0,
-   "sum_delt_nok": 0,
-   "antall_kontrakter": 1,
-   "ett_tilbud": 1,
-   "uten_konkurranse": 0,
-   "kjopere": [
-    {
-     "id": "bane-nor",
-     "navn": "Bane NOR",
-     "kapittel": 1352,
-     "sum_alene_nok": 47079100.0,
-     "antall_kontrakter": 1
-    }
-   ],
-   "antall_kjopere": 1,
-   "organisasjonsform": null,
-   "kommune": null
-  },
-  {
-   "orgnr": "991977392",
-   "navn": "A2G KOMPETANSE AS",
-   "land": "NOR",
-   "sum_alene_nok": 47000000.0,
-   "sum_delt_nok": 357938000.0,
-   "antall_kontrakter": 3,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "kjopere": [
-    {
-     "id": "nav-tiltak",
-     "navn": "Nav: arbeidsmarkedstiltak",
-     "kapittel": 634,
-     "sum_alene_nok": 47000000.0,
-     "antall_kontrakter": 3
-    }
-   ],
-   "antall_kjopere": 1,
-   "organisasjonsform": "AS",
-   "kommune": "BERGEN"
-  },
-  {
-   "orgnr": "984897839",
-   "navn": "NORSK BIOBRENSEL AS",
-   "land": "NOR",
-   "sum_alene_nok": 47000000.0,
-   "sum_delt_nok": 0,
-   "antall_kontrakter": 1,
-   "ett_tilbud": 0,
-   "uten_konkurranse": 0,
-   "kjopere": [
-    {
-     "id": "forsvarsbygg",
-     "navn": "Forsvarsbygg",
-     "kapittel": 1710,
-     "sum_alene_nok": 47000000.0,
-     "antall_kontrakter": 1
-    }
-   ],
-   "antall_kjopere": 1,
-   "organisasjonsform": "AS",
-   "kommune": "KRISTIANSAND"
   }
  ],
  "kilder": {
@@ -11512,13 +11646,13 @@
    "tittel": "TED Search API, via <mappe>/<id>.json fra kjopere.py",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   }
  }
 }

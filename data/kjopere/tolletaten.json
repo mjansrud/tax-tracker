@@ -8,11 +8,24 @@
   "kapittel": 1610
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-28",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 411250000.0,
- "antall_kunngjoringer": 15,
+ "sum_kjent_kontraktsverdi_nok": 731250000.0,
+ "antall_kunngjoringer": 16,
  "leverandorer": [
+  {
+   "orgnr": "989958135",
+   "navn": "EWORK GROUP NORWAY AS",
+   "land": "NOR",
+   "sum_alene_nok": 320000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.4865
+  },
   {
    "orgnr": "913470680",
    "navn": "ACLIMA AS AVD DRAMMEN",
@@ -24,7 +37,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "BEDR",
-   "andel_av_sum_alene": 0.3701
+   "andel_av_sum_alene": 0.19
   },
   {
    "orgnr": "940411696",
@@ -37,7 +50,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1332
+   "andel_av_sum_alene": 0.0684
   },
   {
    "orgnr": "975995453",
@@ -50,7 +63,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1273
+   "andel_av_sum_alene": 0.0654
   },
   {
    "orgnr": "936079679",
@@ -63,7 +76,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0888
+   "andel_av_sum_alene": 0.0456
   },
   {
    "orgnr": "976944682",
@@ -76,7 +89,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0711
+   "andel_av_sum_alene": 0.0365
   },
   {
    "orgnr": "965395830",
@@ -89,7 +102,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0592
+   "andel_av_sum_alene": 0.0304
   },
   {
    "orgnr": "955247973",
@@ -102,7 +115,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0533
+   "andel_av_sum_alene": 0.0274
   },
   {
    "orgnr": "980748669",
@@ -115,7 +128,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0533
+   "andel_av_sum_alene": 0.0274
   },
   {
    "orgnr": "915666450",
@@ -128,7 +141,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0178
+   "andel_av_sum_alene": 0.0091
   },
   {
    "orgnr": "919017627",
@@ -141,7 +154,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0133
+   "andel_av_sum_alene": 0.0068
   },
   {
    "orgnr": "999530370",
@@ -154,7 +167,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0081
+   "andel_av_sum_alene": 0.0042
   },
   {
    "orgnr": null,
@@ -166,7 +179,7 @@
    "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
-   "andel_av_sum_alene": 0.0044
+   "andel_av_sum_alene": 0.0023
   },
   {
    "orgnr": "985699135",
@@ -531,12 +544,25 @@
    "antall_tilbud": 5,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "873641-2026",
+   "navn": "Framework agreement for communication and purchase of consultancy services.",
+   "dato": "2026-12-01",
+   "leverandor": "989958135",
+   "belop_nok": 320000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "open",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "0 av 19 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "tekst": "0 av 20 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
    "andel": 0.0,
    "kilder": [
     "ted-sok"
@@ -546,7 +572,7 @@
   },
   {
    "type": "konsentrasjon",
-   "tekst": "ACLIMA AS AVD DRAMMEN har 37% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "tekst": "EWORK GROUP NORWAY AS har 49% av kontraktsverdien som ikke er delt mellom flere leverandører.",
    "kilder": [
     "ted-sok"
    ],
@@ -741,6 +767,17 @@
    "konkurs": null,
    "under_avvikling": null,
    "kilde": "brreg"
+  },
+  "989958135": {
+   "navn": "EWORK GROUP NORWAY AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2006-05-25",
+   "kommune": "OSLO",
+   "naering": "Rekruttering og formidling av arbeidskraft",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -748,13 +785,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Tolletaten\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   }
  }
 }

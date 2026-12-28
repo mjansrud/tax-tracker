@@ -9,10 +9,10 @@
   "merknad": "Jernbanedirektoratet kjøper infrastrukturtjenester av Bane NOR SF"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-28",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 31158699979.0,
- "antall_kunngjoringer": 95,
+ "sum_kjent_kontraktsverdi_nok": 33568933687.0,
+ "antall_kunngjoringer": 101,
  "leverandorer": [
   {
    "orgnr": "962392687",
@@ -25,7 +25,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 1,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.2742
+   "andel_av_sum_alene": 0.234
   },
   {
    "orgnr": "937270062",
@@ -38,7 +38,20 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.2509
+   "andel_av_sum_alene": 0.2141
+  },
+  {
+   "orgnr": "986420010",
+   "navn": "HÆHRE ENTREPRENØR AS",
+   "land": "NOR",
+   "sum_alene_nok": 1294233708.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.1319
   },
   {
    "orgnr": "926283227",
@@ -51,7 +64,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1463
+   "andel_av_sum_alene": 0.1249
   },
   {
    "orgnr": "958249799",
@@ -64,7 +77,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1075
+   "andel_av_sum_alene": 0.0917
   },
   {
    "orgnr": "983614159",
@@ -77,7 +90,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.038
+   "andel_av_sum_alene": 0.0324
   },
   {
    "orgnr": "895711942",
@@ -90,7 +103,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0323
+   "andel_av_sum_alene": 0.0276
   },
   {
    "orgnr": null,
@@ -102,7 +115,7 @@
    "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
-   "andel_av_sum_alene": 0.0297
+   "andel_av_sum_alene": 0.0254
   },
   {
    "orgnr": "980672891",
@@ -115,7 +128,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0269
+   "andel_av_sum_alene": 0.0229
   },
   {
    "orgnr": "912396010",
@@ -128,7 +141,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0147
+   "andel_av_sum_alene": 0.0126
   },
   {
    "orgnr": "911601290",
@@ -140,7 +153,7 @@
    "sum_delt_nok": 0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
-   "andel_av_sum_alene": 0.0138
+   "andel_av_sum_alene": 0.0118
   },
   {
    "orgnr": null,
@@ -152,7 +165,33 @@
    "sum_delt_nok": 0,
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
-   "andel_av_sum_alene": 0.0119
+   "andel_av_sum_alene": 0.0102
+  },
+  {
+   "orgnr": "984388659",
+   "navn": "PEPPES PIZZA AS",
+   "land": "NOR",
+   "sum_alene_nok": 72000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0073
+  },
+  {
+   "orgnr": "995518333",
+   "navn": "BAMA STORKJØKKEN AS",
+   "land": "NOR",
+   "sum_alene_nok": 72000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0073
   },
   {
    "orgnr": null,
@@ -164,7 +203,7 @@
    "sum_delt_nok": 0,
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
-   "andel_av_sum_alene": 0.0084
+   "andel_av_sum_alene": 0.0071
   },
   {
    "orgnr": "936314783",
@@ -177,7 +216,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0081
+   "andel_av_sum_alene": 0.0069
   },
   {
    "orgnr": null,
@@ -189,7 +228,7 @@
    "sum_delt_nok": 0,
    "ett_tilbud": 2,
    "uten_konkurranse": 0,
-   "andel_av_sum_alene": 0.0072
+   "andel_av_sum_alene": 0.0061
   },
   {
    "orgnr": "912982785",
@@ -202,7 +241,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "SA",
-   "andel_av_sum_alene": 0.0072
+   "andel_av_sum_alene": 0.0061
   },
   {
    "orgnr": null,
@@ -214,7 +253,7 @@
    "sum_delt_nok": 0,
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
-   "andel_av_sum_alene": 0.0056
+   "andel_av_sum_alene": 0.0048
   },
   {
    "orgnr": null,
@@ -226,7 +265,7 @@
    "sum_delt_nok": 0,
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
-   "andel_av_sum_alene": 0.0048
+   "andel_av_sum_alene": 0.0041
   },
   {
    "orgnr": "934863909",
@@ -239,7 +278,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0033
+   "andel_av_sum_alene": 0.0029
   },
   {
    "orgnr": "912605302",
@@ -252,7 +291,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0032
+   "andel_av_sum_alene": 0.0028
   },
   {
    "orgnr": null,
@@ -264,7 +303,7 @@
    "sum_delt_nok": 0,
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
-   "andel_av_sum_alene": 0.0024
+   "andel_av_sum_alene": 0.002
   },
   {
    "orgnr": "961138329",
@@ -277,7 +316,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0017
+   "andel_av_sum_alene": 0.0015
   },
   {
    "orgnr": "985586632",
@@ -290,7 +329,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0009
+   "andel_av_sum_alene": 0.0008
   },
   {
    "orgnr": "979364857",
@@ -303,7 +342,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0006
+   "andel_av_sum_alene": 0.0005
   },
   {
    "orgnr": "924916028",
@@ -557,9 +596,9 @@
    "navn": "AFRY NORWAY ADVISORY AS",
    "land": "NOR",
    "sum_alene_nok": 0,
-   "antall_kontrakter": 2,
-   "antall_delte": 2,
-   "sum_delt_nok": 240000000.0,
+   "antall_kontrakter": 3,
+   "antall_delte": 3,
+   "sum_delt_nok": 1040000000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -570,9 +609,9 @@
    "navn": "IKM ACONA AS",
    "land": "NOR",
    "sum_alene_nok": 0,
-   "antall_kontrakter": 1,
-   "antall_delte": 1,
-   "sum_delt_nok": 200000000.0,
+   "antall_kontrakter": 2,
+   "antall_delte": 2,
+   "sum_delt_nok": 1000000000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -583,9 +622,9 @@
    "navn": "CENTERPOINT AS",
    "land": "NOR",
    "sum_alene_nok": 0,
-   "antall_kontrakter": 1,
-   "antall_delte": 1,
-   "sum_delt_nok": 200000000.0,
+   "antall_kontrakter": 2,
+   "antall_delte": 2,
+   "sum_delt_nok": 1000000000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -622,9 +661,9 @@
    "navn": "MESTA AS",
    "land": "NOR",
    "sum_alene_nok": 0,
-   "antall_kontrakter": 12,
-   "antall_delte": 12,
-   "sum_delt_nok": 1656626740.0,
+   "antall_kontrakter": 13,
+   "antall_delte": 13,
+   "sum_delt_nok": 1816626740.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -635,9 +674,9 @@
    "navn": "LIERNE TRE AS",
    "land": "NOR",
    "sum_alene_nok": 0,
-   "antall_kontrakter": 3,
-   "antall_delte": 3,
-   "sum_delt_nok": 432626740.0,
+   "antall_kontrakter": 4,
+   "antall_delte": 4,
+   "sum_delt_nok": 592626740.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -648,9 +687,9 @@
    "navn": "BANESERVICE AS",
    "land": "NOR",
    "sum_alene_nok": 0,
-   "antall_kontrakter": 12,
-   "antall_delte": 12,
-   "sum_delt_nok": 5054000000.0,
+   "antall_kontrakter": 13,
+   "antall_delte": 13,
+   "sum_delt_nok": 5854000000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -1060,9 +1099,9 @@
    "navn": "TOTALPROSJEKT NAMSSKOGAN AS",
    "land": "NOR",
    "sum_alene_nok": 0,
-   "antall_kontrakter": 3,
-   "antall_delte": 3,
-   "sum_delt_nok": 192626740.0,
+   "antall_kontrakter": 4,
+   "antall_delte": 4,
+   "sum_delt_nok": 352626740.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -1267,9 +1306,9 @@
    "navn": "SWECO NORGE AS",
    "land": "NOR",
    "sum_alene_nok": 0,
-   "antall_kontrakter": 8,
-   "antall_delte": 8,
-   "sum_delt_nok": 6756000000.0,
+   "antall_kontrakter": 9,
+   "antall_delte": 9,
+   "sum_delt_nok": 7556000000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -1280,9 +1319,9 @@
    "navn": "MULTICONSULT NORGE AS",
    "land": "NOR",
    "sum_alene_nok": 0,
-   "antall_kontrakter": 7,
-   "antall_delte": 7,
-   "sum_delt_nok": 6743000000.0,
+   "antall_kontrakter": 8,
+   "antall_delte": 8,
+   "sum_delt_nok": 7543000000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -1640,9 +1679,9 @@
    "navn": "WSP NORGE AS",
    "land": "NOR",
    "sum_alene_nok": 0,
-   "antall_kontrakter": 1,
-   "antall_delte": 1,
-   "sum_delt_nok": 40000000.0,
+   "antall_kontrakter": 2,
+   "antall_delte": 2,
+   "sum_delt_nok": 840000000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -1666,9 +1705,9 @@
    "navn": "HRP AS",
    "land": "NOR",
    "sum_alene_nok": 0,
-   "antall_kontrakter": 1,
-   "antall_delte": 1,
-   "sum_delt_nok": 40000000.0,
+   "antall_kontrakter": 2,
+   "antall_delte": 2,
+   "sum_delt_nok": 840000000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -3119,9 +3158,9 @@
    "navn": "SITE SERVICE BANE AS",
    "land": "NOR",
    "sum_alene_nok": 0,
-   "antall_kontrakter": 1,
-   "antall_delte": 1,
-   "sum_delt_nok": 10000000.0,
+   "antall_kontrakter": 2,
+   "antall_delte": 2,
+   "sum_delt_nok": 810000000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -3254,6 +3293,123 @@
    "sum_delt_nok": 100000000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "994000489",
+   "navn": "SEMAC AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 12000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "929910206",
+   "navn": "LUMBAR AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 12000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "923004114",
+   "navn": "RIGHT PERSON AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 12000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "915944191",
+   "navn": "INSENTI SAMFERDSEL AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 800000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "995146126",
+   "navn": "HEAD ENERGY AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 800000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "966140933",
+   "navn": "APPLUS NORWAY AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 800000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "986076905",
+   "navn": "TECHNOGARDEN AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 800000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "888736042",
+   "navn": "AASEN LINJERYDDING AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 160000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "931047639",
+   "navn": "TEAM 1435 AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 160000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
    "andel_av_sum_alene": 0.0
   }
  ],
@@ -8314,13 +8470,325 @@
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "854353-2026",
+   "navn": "Overtime Food Pizza",
+   "dato": "2026-12-08",
+   "leverandor": "984388659",
+   "belop_nok": 72000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 14,
+   "antall_tilbud": 2,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "855446-2026",
+   "navn": "Fruit baskets",
+   "dato": "2026-12-08",
+   "leverandor": "995518333",
+   "belop_nok": 72000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 10,
+   "antall_tilbud": 2,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "861676-2026",
+   "navn": "Background check employment",
+   "dato": "2026-11-12",
+   "leverandor": "994000489",
+   "belop_nok": null,
+   "delt_verdi_nok": 12000000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "861676-2026",
+   "navn": "Background check employment",
+   "dato": "2026-11-12",
+   "leverandor": "929910206",
+   "belop_nok": null,
+   "delt_verdi_nok": 12000000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "861676-2026",
+   "navn": "Background check employment",
+   "dato": "2026-11-12",
+   "leverandor": "923004114",
+   "belop_nok": null,
+   "delt_verdi_nok": 12000000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "880035-2026",
+   "navn": "Framework agreement for the hire of project resources in construction management and control engineer disciplines, as well as project engineers.",
+   "dato": "2026-11-16",
+   "leverandor": "925622516",
+   "belop_nok": null,
+   "delt_verdi_nok": 800000000.0,
+   "antall_vinnere": 13,
+   "antall_kjopere": 1,
+   "antall_tilbud": 13,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "880035-2026",
+   "navn": "Framework agreement for the hire of project resources in construction management and control engineer disciplines, as well as project engineers.",
+   "dato": "2026-11-16",
+   "leverandor": "915944191",
+   "belop_nok": null,
+   "delt_verdi_nok": 800000000.0,
+   "antall_vinnere": 13,
+   "antall_kjopere": 1,
+   "antall_tilbud": 13,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "880035-2026",
+   "navn": "Framework agreement for the hire of project resources in construction management and control engineer disciplines, as well as project engineers.",
+   "dato": "2026-11-16",
+   "leverandor": "967032271",
+   "belop_nok": null,
+   "delt_verdi_nok": 800000000.0,
+   "antall_vinnere": 13,
+   "antall_kjopere": 1,
+   "antall_tilbud": 13,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "880035-2026",
+   "navn": "Framework agreement for the hire of project resources in construction management and control engineer disciplines, as well as project engineers.",
+   "dato": "2026-11-16",
+   "leverandor": "881894742",
+   "belop_nok": null,
+   "delt_verdi_nok": 800000000.0,
+   "antall_vinnere": 13,
+   "antall_kjopere": 1,
+   "antall_tilbud": 13,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "880035-2026",
+   "navn": "Framework agreement for the hire of project resources in construction management and control engineer disciplines, as well as project engineers.",
+   "dato": "2026-11-16",
+   "leverandor": "988889245",
+   "belop_nok": null,
+   "delt_verdi_nok": 800000000.0,
+   "antall_vinnere": 13,
+   "antall_kjopere": 1,
+   "antall_tilbud": 13,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "880035-2026",
+   "navn": "Framework agreement for the hire of project resources in construction management and control engineer disciplines, as well as project engineers.",
+   "dato": "2026-11-16",
+   "leverandor": "995146126",
+   "belop_nok": null,
+   "delt_verdi_nok": 800000000.0,
+   "antall_vinnere": 13,
+   "antall_kjopere": 1,
+   "antall_tilbud": 13,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "880035-2026",
+   "navn": "Framework agreement for the hire of project resources in construction management and control engineer disciplines, as well as project engineers.",
+   "dato": "2026-11-16",
+   "leverandor": "986392912",
+   "belop_nok": null,
+   "delt_verdi_nok": 800000000.0,
+   "antall_vinnere": 13,
+   "antall_kjopere": 1,
+   "antall_tilbud": 13,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "880035-2026",
+   "navn": "Framework agreement for the hire of project resources in construction management and control engineer disciplines, as well as project engineers.",
+   "dato": "2026-11-16",
+   "leverandor": "966140933",
+   "belop_nok": null,
+   "delt_verdi_nok": 800000000.0,
+   "antall_vinnere": 13,
+   "antall_kjopere": 1,
+   "antall_tilbud": 13,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "880035-2026",
+   "navn": "Framework agreement for the hire of project resources in construction management and control engineer disciplines, as well as project engineers.",
+   "dato": "2026-11-16",
+   "leverandor": "984113005",
+   "belop_nok": null,
+   "delt_verdi_nok": 800000000.0,
+   "antall_vinnere": 13,
+   "antall_kjopere": 1,
+   "antall_tilbud": 13,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "880035-2026",
+   "navn": "Framework agreement for the hire of project resources in construction management and control engineer disciplines, as well as project engineers.",
+   "dato": "2026-11-16",
+   "leverandor": "918836519",
+   "belop_nok": null,
+   "delt_verdi_nok": 800000000.0,
+   "antall_vinnere": 13,
+   "antall_kjopere": 1,
+   "antall_tilbud": 13,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "880035-2026",
+   "navn": "Framework agreement for the hire of project resources in construction management and control engineer disciplines, as well as project engineers.",
+   "dato": "2026-11-16",
+   "leverandor": "984570015",
+   "belop_nok": null,
+   "delt_verdi_nok": 800000000.0,
+   "antall_vinnere": 13,
+   "antall_kjopere": 1,
+   "antall_tilbud": 13,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "880035-2026",
+   "navn": "Framework agreement for the hire of project resources in construction management and control engineer disciplines, as well as project engineers.",
+   "dato": "2026-11-16",
+   "leverandor": "883889762",
+   "belop_nok": null,
+   "delt_verdi_nok": 800000000.0,
+   "antall_vinnere": 13,
+   "antall_kjopere": 1,
+   "antall_tilbud": 13,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "880035-2026",
+   "navn": "Framework agreement for the hire of project resources in construction management and control engineer disciplines, as well as project engineers.",
+   "dato": "2026-11-16",
+   "leverandor": "986076905",
+   "belop_nok": null,
+   "delt_verdi_nok": 800000000.0,
+   "antall_vinnere": 13,
+   "antall_kjopere": 1,
+   "antall_tilbud": 13,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "889496-2026",
+   "navn": "Framework agreement logging and post-growth clearing - South West Region (PE1)",
+   "dato": "2026-12-17",
+   "leverandor": "888736042",
+   "belop_nok": null,
+   "delt_verdi_nok": 160000000.0,
+   "antall_vinnere": 5,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "889496-2026",
+   "navn": "Framework agreement logging and post-growth clearing - South West Region (PE1)",
+   "dato": "2026-12-17",
+   "leverandor": "976220420",
+   "belop_nok": null,
+   "delt_verdi_nok": 160000000.0,
+   "antall_vinnere": 5,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "889496-2026",
+   "navn": "Framework agreement logging and post-growth clearing - South West Region (PE1)",
+   "dato": "2026-12-17",
+   "leverandor": "931047639",
+   "belop_nok": null,
+   "delt_verdi_nok": 160000000.0,
+   "antall_vinnere": 5,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "889496-2026",
+   "navn": "Framework agreement logging and post-growth clearing - South West Region (PE1)",
+   "dato": "2026-12-17",
+   "leverandor": "993756938",
+   "belop_nok": null,
+   "delt_verdi_nok": 160000000.0,
+   "antall_vinnere": 5,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "889496-2026",
+   "navn": "Framework agreement logging and post-growth clearing - South West Region (PE1)",
+   "dato": "2026-12-17",
+   "leverandor": "992804440",
+   "belop_nok": null,
+   "delt_verdi_nok": 160000000.0,
+   "antall_vinnere": 5,
+   "antall_kjopere": 1,
+   "antall_tilbud": 5,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "892591-2026",
+   "navn": "Joint project Arna - Stanghelle E01 Preparatory works road and tunnel.",
+   "dato": "2026-12-18",
+   "leverandor": "986420010",
+   "belop_nok": 1294233708.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 2,
+   "antall_tilbud": 4,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "19 av 328 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.058,
+   "tekst": "19 av 352 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.054,
    "kilder": [
     "ted-sok"
    ],
@@ -8330,15 +8798,6 @@
   {
    "type": "direkte_anskaffelse",
    "tekst": "1 tildelinger uten forutgående konkurranse, til sammen 95 mill. kr der verdien er oppgitt.",
-   "kilder": [
-    "ted-sok"
-   ],
-   "opprinnelse": "auto",
-   "sikkerhet": "verifisert"
-  },
-  {
-   "type": "konsentrasjon",
-   "tekst": "NORCONSULT NORGE AS har 27% av kontraktsverdien som ikke er delt mellom flere leverandører.",
    "kilder": [
     "ted-sok"
    ],
@@ -8384,11 +8843,11 @@
    "navn": "THE APARTMENTS COMPANY AS",
    "type": "AS",
    "overordnet": null,
-   "stiftet": "2014-03-18",
-   "kommune": "OSLO",
-   "naering": "Utleie av egen eller leid fast eiendom",
-   "konkurs": false,
-   "under_avvikling": false,
+   "stiftet": null,
+   "kommune": null,
+   "naering": null,
+   "konkurs": null,
+   "under_avvikling": null,
    "kilde": "brreg"
   },
   "953149117": {
@@ -10744,6 +11203,138 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "984388659": {
+   "navn": "PEPPES PIZZA AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2002-03-20",
+   "kommune": "OSLO",
+   "naering": "Drift av restauranter",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "995518333": {
+   "navn": "BAMA STORKJØKKEN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2010-05-11",
+   "kommune": "OSLO",
+   "naering": "Engroshandel med frukt og grønnsaker",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "994000489": {
+   "navn": "SEMAC AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2009-03-19",
+   "kommune": "OSLO",
+   "naering": "All annen faglig, vitenskapelig og teknisk virksomhet ikke nevnt annet sted",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "929910206": {
+   "navn": "LUMBAR AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2022-08-29",
+   "kommune": "VÅLER",
+   "naering": "Bedriftsrådgivning og annen administrativ rådgivning",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "923004114": {
+   "navn": "RIGHT PERSON AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2019-06-08",
+   "kommune": "OSLO",
+   "naering": "Andre informasjonstjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "915944191": {
+   "navn": "INSENTI SAMFERDSEL AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2015-09-03",
+   "kommune": "OSLO",
+   "naering": "Annen teknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "995146126": {
+   "navn": "HEAD ENERGY AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2010-02-03",
+   "kommune": "BERGEN",
+   "naering": "Annen teknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "966140933": {
+   "navn": "APPLUS NORWAY AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1993-01-04",
+   "kommune": "KONGSBERG",
+   "naering": "Annen teknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "986076905": {
+   "navn": "TECHNOGARDEN AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2003-09-15",
+   "kommune": "BÆRUM",
+   "naering": "Utleie av arbeidskraft og andre personaladministrative tjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "888736042": {
+   "navn": "AASEN LINJERYDDING AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2005-09-09",
+   "kommune": "RINGERIKE",
+   "naering": "Annen teknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "931047639": {
+   "navn": "TEAM 1435 AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2023-02-14",
+   "kommune": "RINGSAKER",
+   "naering": "Annen teknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "986420010": {
+   "navn": "HÆHRE ENTREPRENØR AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2004-01-02",
+   "kommune": "MODUM",
+   "naering": "Bygging av veier og motorveier",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -10751,13 +11342,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Bane NOR\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   }
  }
 }

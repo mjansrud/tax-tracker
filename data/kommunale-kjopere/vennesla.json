@@ -8,10 +8,10 @@
   "kommunenummer": "4223"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-28",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 132483500.0,
- "antall_kunngjoringer": 15,
+ "sum_kjent_kontraktsverdi_nok": 143974775.0,
+ "antall_kunngjoringer": 18,
  "leverandorer": [
   {
    "orgnr": "962392687",
@@ -24,7 +24,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.3168
+   "andel_av_sum_alene": 0.2595
   },
   {
    "orgnr": "947579754",
@@ -37,7 +37,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.288
+   "andel_av_sum_alene": 0.2359
   },
   {
    "orgnr": "984959524",
@@ -50,7 +50,33 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.288
+   "andel_av_sum_alene": 0.2359
+  },
+  {
+   "orgnr": "920640958",
+   "navn": "PST SPORTSANLEGG AS",
+   "land": "NOR",
+   "sum_alene_nok": 5815420.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0915
+  },
+  {
+   "orgnr": "939225455",
+   "navn": "LANDSKAPSENTREPRENØRENE AS",
+   "land": "NOR",
+   "sum_alene_nok": 5550405.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0873
   },
   {
    "orgnr": "879263662",
@@ -63,7 +89,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0554
+   "andel_av_sum_alene": 0.0454
   },
   {
    "orgnr": "927310619",
@@ -76,7 +102,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "NUF",
-   "andel_av_sum_alene": 0.023
+   "andel_av_sum_alene": 0.0189
   },
   {
    "orgnr": "986760830",
@@ -89,7 +115,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0192
+   "andel_av_sum_alene": 0.0157
   },
   {
    "orgnr": "993278467",
@@ -102,7 +128,20 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0096
+   "andel_av_sum_alene": 0.0079
+  },
+  {
+   "orgnr": "999541380",
+   "navn": "VÅGEN & HANSEN UTEMILJØ AS",
+   "land": "NOR",
+   "sum_alene_nok": 125450.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.002
   },
   {
    "orgnr": "925570877",
@@ -1045,13 +1084,52 @@
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "880857-2026",
+   "navn": "Kantstein along the new pavement in Hunsfosvegen",
+   "dato": "2026-09-22",
+   "leverandor": "999541380",
+   "belop_nok": 125450.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 4,
+   "prosedyre": "restricted",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "883248-2026",
+   "navn": "Ground work football pitch artificial turf",
+   "dato": "2026-08-05",
+   "leverandor": "939225455",
+   "belop_nok": 5550405.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "restricted",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "884026-2026",
+   "navn": "New non-fill artificial grass cover at Moseidmoen training ground",
+   "dato": "2026-08-11",
+   "leverandor": "920640958",
+   "belop_nok": 5815420.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "0 av 43 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.0,
+   "tekst": "1 av 46 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.022,
    "kilder": [
     "ted-sok"
    ],
@@ -1060,7 +1138,7 @@
   },
   {
    "type": "konsentrasjon",
-   "tekst": "NORCONSULT NORGE AS har 32% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "tekst": "NORCONSULT NORGE AS har 26% av kontraktsverdien som ikke er delt mellom flere leverandører.",
    "kilder": [
     "ted-sok"
    ],
@@ -1354,6 +1432,39 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "999541380": {
+   "navn": "VÅGEN & HANSEN UTEMILJØ AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2013-01-04",
+   "kommune": "KRISTIANSAND",
+   "naering": "Beplantning av hager og parkanlegg",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "939225455": {
+   "navn": "LANDSKAPSENTREPRENØRENE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1986-03-10",
+   "kommune": "KRISTIANSAND",
+   "naering": "Beplantning av hager og parkanlegg",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "920640958": {
+   "navn": "PST SPORTSANLEGG AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2018-03-12",
+   "kommune": "KRISTIANSAND",
+   "naering": "Bygging av andre anlegg ikke nevnt annet sted",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -1361,13 +1472,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Vennesla kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   }
  }
 }

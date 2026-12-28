@@ -7,10 +7,10 @@
   "kapittel": 1820
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-28",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 1097361055.0,
- "antall_kunngjoringer": 29,
+ "sum_kjent_kontraktsverdi_nok": 1227361055.0,
+ "antall_kunngjoringer": 30,
  "leverandorer": [
   {
    "orgnr": "893517952",
@@ -120,9 +120,9 @@
    "navn": "NORGES GEOTEKNISKE INSTITUTT AS",
    "land": "NOR",
    "sum_alene_nok": 12000000.0,
-   "antall_kontrakter": 2,
-   "antall_delte": 1,
-   "sum_delt_nok": 15000000.0,
+   "antall_kontrakter": 3,
+   "antall_delte": 2,
+   "sum_delt_nok": 145000000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -211,9 +211,9 @@
    "navn": "NORCONSULT NORGE AS",
    "land": "NOR",
    "sum_alene_nok": 0,
-   "antall_kontrakter": 5,
-   "antall_delte": 4,
-   "sum_delt_nok": 375000000.0,
+   "antall_kontrakter": 6,
+   "antall_delte": 5,
+   "sum_delt_nok": 505000000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -313,9 +313,9 @@
    "navn": "SKRED AS",
    "land": "NOR",
    "sum_alene_nok": 0,
-   "antall_kontrakter": 3,
-   "antall_delte": 3,
-   "sum_delt_nok": 58400000.0,
+   "antall_kontrakter": 4,
+   "antall_delte": 4,
+   "sum_delt_nok": 188400000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -339,9 +339,9 @@
    "navn": "SWECO NORGE AS",
    "land": "NOR",
    "sum_alene_nok": 0,
-   "antall_kontrakter": 3,
-   "antall_delte": 3,
-   "sum_delt_nok": 360000000.0,
+   "antall_kontrakter": 4,
+   "antall_delte": 4,
+   "sum_delt_nok": 490000000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -365,9 +365,9 @@
    "navn": "MULTICONSULT NORGE AS",
    "land": "NOR",
    "sum_alene_nok": 0,
-   "antall_kontrakter": 4,
-   "antall_delte": 4,
-   "sum_delt_nok": 375000000.0,
+   "antall_kontrakter": 5,
+   "antall_delte": 5,
+   "sum_delt_nok": 505000000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -1244,13 +1244,78 @@
    "antall_tilbud": 4,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "871569-2026",
+   "navn": "A review of the avalanche hazard in steep terrain",
+   "dato": "2026-12-15",
+   "leverandor": "967032271",
+   "belop_nok": null,
+   "delt_verdi_nok": 130000000.0,
+   "antall_vinnere": 5,
+   "antall_kjopere": 1,
+   "antall_tilbud": 6,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "871569-2026",
+   "navn": "A review of the avalanche hazard in steep terrain",
+   "dato": "2026-12-15",
+   "leverandor": "962392687",
+   "belop_nok": null,
+   "delt_verdi_nok": 130000000.0,
+   "antall_vinnere": 5,
+   "antall_kjopere": 1,
+   "antall_tilbud": 6,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "871569-2026",
+   "navn": "A review of the avalanche hazard in steep terrain",
+   "dato": "2026-12-15",
+   "leverandor": "914596890",
+   "belop_nok": null,
+   "delt_verdi_nok": 130000000.0,
+   "antall_vinnere": 5,
+   "antall_kjopere": 1,
+   "antall_tilbud": 6,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "871569-2026",
+   "navn": "A review of the avalanche hazard in steep terrain",
+   "dato": "2026-12-15",
+   "leverandor": "918836519",
+   "belop_nok": null,
+   "delt_verdi_nok": 130000000.0,
+   "antall_vinnere": 5,
+   "antall_kjopere": 1,
+   "antall_tilbud": 6,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "871569-2026",
+   "navn": "A review of the avalanche hazard in steep terrain",
+   "dato": "2026-12-15",
+   "leverandor": "932089114",
+   "belop_nok": null,
+   "delt_verdi_nok": 130000000.0,
+   "antall_vinnere": 5,
+   "antall_kjopere": 1,
+   "antall_tilbud": 6,
+   "prosedyre": "open",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "5 av 55 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.091,
+   "tekst": "5 av 60 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.083,
    "kilder": [
     "ted-sok"
    ],
@@ -1637,13 +1702,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Norges vassdrags- og energidirektorat\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   }
  }
 }

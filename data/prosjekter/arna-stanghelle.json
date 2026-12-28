@@ -175,6 +175,25 @@
     "kilde": "ted-176327-2026",
     "sikkerhet": "verifisert",
     "opprinnelse": "ted"
+   },
+   {
+    "id": "ted-892591-2026",
+    "navn": "Joint project Arna - Stanghelle E01 Preparatory works road and tunnel.",
+    "leverandor": {
+     "orgnr": "986420010"
+    },
+    "belop_nok": 1294233708.0,
+    "belop_type": "kontraktsverdi i kunngjøring (TED)",
+    "dato": "2026-12-18Z",
+    "antall_tilbud": 4,
+    "prosedyre": "neg-w-call",
+    "kunngjoringstype": "can-standard",
+    "endring": false,
+    "endring_for": null,
+    "endring_etter": null,
+    "kilde": "ted-892591-2026",
+    "sikkerhet": "verifisert",
+    "opprinnelse": "ted"
    }
   ],
   "signaler": [],
@@ -196,7 +215,7 @@
     "url": "https://ted.europa.eu/en/notice/247803-2025/pdf"
    }
   ],
-  "sist_innhentet": "2026-12-01",
+  "sist_innhentet": "2026-12-28",
   "bevilgninger": [
    {
     "aar": 2026,
@@ -304,6 +323,17 @@
    "stiftet": "1991-11-13",
    "kommune": "BÆRUM",
    "naering": "Byggeteknisk konsulentvirksomhet",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "986420010": {
+   "navn": "HÆHRE ENTREPRENØR AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2004-01-02",
+   "kommune": "MODUM",
+   "naering": "Bygging av veier og motorveier",
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
@@ -900,6 +930,97 @@
     "orgnr": "976389387",
     "navn": "ERNST & YOUNG AS"
    }
+  },
+  {
+   "enhet": "986420010",
+   "rolle": "Daglig leder",
+   "rollekode": "DAGL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Dan Robert Granerud"
+   }
+  },
+  {
+   "enhet": "986420010",
+   "rolle": "Styrets leder",
+   "rollekode": "LEDE",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Lars Hæhre"
+   }
+  },
+  {
+   "enhet": "986420010",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Audhild Storbråten"
+   }
+  },
+  {
+   "enhet": "986420010",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Bengt Magnussen"
+   }
+  },
+  {
+   "enhet": "986420010",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Elisabeth Holsbrekken"
+   }
+  },
+  {
+   "enhet": "986420010",
+   "rolle": "Styremedlem",
+   "rollekode": "MEDL",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Jonas Gunstad"
+   }
+  },
+  {
+   "enhet": "986420010",
+   "rolle": "Revisor",
+   "rollekode": "REVI",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "orgnr": "976389387",
+    "navn": "ERNST & YOUNG AS"
+   }
+  },
+  {
+   "enhet": "986420010",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Halvard Peter Kvisgaard"
+   }
+  },
+  {
+   "enhet": "986420010",
+   "rolle": "Varamedlem",
+   "rollekode": "VARA",
+   "kilde": "brreg",
+   "sikkerhet": "verifisert",
+   "innehaver": {
+    "person": "Lisa Cathrine Amundsen"
+   }
   }
  ],
  "kilder": {
@@ -907,37 +1028,43 @@
    "tittel": "TED 76191-2025: Framework agreement for consultancy and engineering design services for the Joint Project Arna-Stanghelle.",
    "url": "https://ted.europa.eu/en/notice/76191-2025/pdf",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-28"
   },
   "ted-716025-2025": {
    "tittel": "TED 716025-2025: Barracks for the joint project Arna - Stanghelle",
    "url": "https://ted.europa.eu/en/notice/716025-2025/pdf",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-28"
   },
   "ted-176327-2026": {
    "tittel": "TED 176327-2026: Framework agreement for consultancy and engineering design services for the Joint Project Arna - Stanghelle - second notice.",
    "url": "https://ted.europa.eu/en/notice/176327-2026/pdf",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-28"
   },
   "ted-sok": {
    "tittel": "TED søk: FT ~ (\"Stanghelle\") AND buyer-country IN (NOR) AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101 | FT ~ (\"Arna-Stanghelle\") AND buyer-country IN (NOR) AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20150101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-28"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API (Brønnøysundregistrene)",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-01"
+   "hentet": "2026-12-28"
   },
   "inns13-2026": {
    "tittel": "Innst. 13 S (2025–2026), forslag til vedtak: kap. 1320 post 32 Fellesprosjektet Vossebanen/E16 Arna–Stanghelle",
    "url": "https://www.stortinget.no/globalassets/pdf/innstillinger/stortinget/2025-2026/inns-202526-013s.pdf",
    "type": "offentlig_primær",
    "hentet": "2026-12-01"
+  },
+  "ted-892591-2026": {
+   "tittel": "TED 892591-2026: Joint project Arna - Stanghelle E01 Preparatory works road and tunnel.",
+   "url": "https://ted.europa.eu/en/notice/892591-2026/pdf",
+   "type": "offentlig_primær",
+   "hentet": "2026-12-28"
   }
  }
 }

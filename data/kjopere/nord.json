@@ -8,10 +8,10 @@
   "kapittel": 260
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-28",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 134345562.0,
- "antall_kunngjoringer": 14,
+ "sum_kjent_kontraktsverdi_nok": 134807562.0,
+ "antall_kunngjoringer": 15,
  "leverandorer": [
   {
    "orgnr": "978685188",
@@ -540,6 +540,45 @@
    "antall_kontrakter": 1,
    "antall_delte": 1,
    "sum_delt_nok": 2000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "981076605",
+   "navn": "RETRIEVER NORGE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 462000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "937452586",
+   "navn": "PRESI AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 462000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "921186622",
+   "navn": "UPPERCASE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 462000.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -1105,13 +1144,52 @@
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "888428-2026",
+   "navn": "Media Monitoring",
+   "dato": "2026-12-18",
+   "leverandor": "981076605",
+   "belop_nok": null,
+   "delt_verdi_nok": 462000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "888428-2026",
+   "navn": "Media Monitoring",
+   "dato": "2026-12-18",
+   "leverandor": "937452586",
+   "belop_nok": null,
+   "delt_verdi_nok": 462000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "888428-2026",
+   "navn": "Media Monitoring",
+   "dato": "2026-12-18",
+   "leverandor": "921186622",
+   "belop_nok": null,
+   "delt_verdi_nok": 462000.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "open",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "3 av 43 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.07,
+   "tekst": "3 av 46 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.065,
    "kilder": [
     "ted-sok"
    ],
@@ -1155,11 +1233,11 @@
    "navn": "SENAB EIKELAND MIDT-NORD AS",
    "type": "AS",
    "overordnet": null,
-   "stiftet": "2017-04-20",
-   "kommune": "TRONDHEIM",
-   "naering": "Engroshandel med husholdnings-, kontor- og butikkmøbler, gulvtepper og belysningsutstyr",
-   "konkurs": false,
-   "under_avvikling": false,
+   "stiftet": null,
+   "kommune": null,
+   "naering": null,
+   "konkurs": null,
+   "under_avvikling": null,
    "kilde": "brreg"
   },
   "982313821": {
@@ -1568,6 +1646,39 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "981076605": {
+   "navn": "RETRIEVER NORGE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1999-09-01",
+   "kommune": "OSLO",
+   "naering": "Andre informasjonstjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "937452586": {
+   "navn": "PRESI AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2026-03-18",
+   "kommune": "BÆRUM",
+   "naering": "Dataprogrammeringstjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "921186622": {
+   "navn": "UPPERCASE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2018-06-27",
+   "kommune": "OSLO",
+   "naering": "Dataprogrammeringstjenester",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -1575,13 +1686,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Nord universitet\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   }
  }
 }

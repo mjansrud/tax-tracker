@@ -8,10 +8,10 @@
   "kapittel": 1420
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-28",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 2801884140.0,
- "antall_kunngjoringer": 81,
+ "sum_kjent_kontraktsverdi_nok": 2825884140.0,
+ "antall_kunngjoringer": 82,
  "leverandorer": [
   {
    "orgnr": "855869942",
@@ -24,7 +24,7 @@
    "ett_tilbud": 6,
    "uten_konkurranse": 0,
    "organisasjonsform": "STI",
-   "andel_av_sum_alene": 0.3857
+   "andel_av_sum_alene": 0.3795
   },
   {
    "orgnr": "950037687",
@@ -37,20 +37,20 @@
    "ett_tilbud": 17,
    "uten_konkurranse": 0,
    "organisasjonsform": "STI",
-   "andel_av_sum_alene": 0.275
+   "andel_av_sum_alene": 0.2706
   },
   {
    "orgnr": "941705561",
    "navn": "STIFTELSEN NILU",
    "land": "NOR",
-   "sum_alene_nok": 136111840.0,
-   "antall_kontrakter": 3,
+   "sum_alene_nok": 160111840.0,
+   "antall_kontrakter": 4,
    "antall_delte": 0,
    "sum_delt_nok": 0,
-   "ett_tilbud": 3,
+   "ett_tilbud": 4,
    "uten_konkurranse": 0,
    "organisasjonsform": "STI",
-   "andel_av_sum_alene": 0.0929
+   "andel_av_sum_alene": 0.1075
   },
   {
    "orgnr": "991124810",
@@ -63,7 +63,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0375
+   "andel_av_sum_alene": 0.0369
   },
   {
    "orgnr": "937375158",
@@ -76,7 +76,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0358
+   "andel_av_sum_alene": 0.0352
   },
   {
    "orgnr": "962392687",
@@ -89,7 +89,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0334
+   "andel_av_sum_alene": 0.0329
   },
   {
    "orgnr": "988983837",
@@ -102,7 +102,7 @@
    "ett_tilbud": 2,
    "uten_konkurranse": 0,
    "organisasjonsform": "ORGL",
-   "andel_av_sum_alene": 0.0268
+   "andel_av_sum_alene": 0.0264
   },
   {
    "orgnr": "832436542",
@@ -115,7 +115,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0233
+   "andel_av_sum_alene": 0.023
   },
   {
    "orgnr": "924582022",
@@ -128,7 +128,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0184
+   "andel_av_sum_alene": 0.0181
   },
   {
    "orgnr": "825985212",
@@ -141,7 +141,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0102
+   "andel_av_sum_alene": 0.0101
   },
   {
    "orgnr": "929669789",
@@ -154,7 +154,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0085
+   "andel_av_sum_alene": 0.0084
   },
   {
    "orgnr": "965141618",
@@ -167,7 +167,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0061
+   "andel_av_sum_alene": 0.006
   },
   {
    "orgnr": "952507729",
@@ -180,7 +180,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0048
+   "andel_av_sum_alene": 0.0047
   },
   {
    "orgnr": "914791723",
@@ -193,7 +193,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0048
+   "andel_av_sum_alene": 0.0047
   },
   {
    "orgnr": "819401802",
@@ -206,7 +206,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0048
+   "andel_av_sum_alene": 0.0047
   },
   {
    "orgnr": "985702071",
@@ -219,7 +219,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0041
+   "andel_av_sum_alene": 0.004
   },
   {
    "orgnr": "967372668",
@@ -232,7 +232,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0038
+   "andel_av_sum_alene": 0.0037
   },
   {
    "orgnr": "917554501",
@@ -258,7 +258,7 @@
    "ett_tilbud": 2,
    "uten_konkurranse": 0,
    "organisasjonsform": "ORGL",
-   "andel_av_sum_alene": 0.0033
+   "andel_av_sum_alene": 0.0032
   },
   {
    "orgnr": "988457930",
@@ -335,7 +335,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0014
+   "andel_av_sum_alene": 0.0013
   },
   {
    "orgnr": "971146761",
@@ -361,7 +361,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0012
+   "andel_av_sum_alene": 0.0011
   },
   {
    "orgnr": "918836519",
@@ -387,7 +387,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0007
+   "andel_av_sum_alene": 0.0006
   },
   {
    "orgnr": null,
@@ -1802,13 +1802,26 @@
    "antall_tilbud": 2,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "880768-2026",
+   "navn": "National reference laboratory for air quality measurements (NRL)",
+   "dato": "2026-12-16",
+   "leverandor": "941705561",
+   "belop_nok": 24000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "37 av 94 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.394,
+   "tekst": "38 av 95 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.4,
    "kilder": [
     "ted-sok"
    ],
@@ -1817,7 +1830,7 @@
   },
   {
    "type": "konsentrasjon",
-   "tekst": "NORSK INSTITUTT FOR VANNFORSKNING STI har 39% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "tekst": "NORSK INSTITUTT FOR VANNFORSKNING STI har 38% av kontraktsverdien som ikke er delt mellom flere leverandører.",
    "kilder": [
     "ted-sok"
    ],
@@ -2239,13 +2252,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Miljødirektoratet\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   }
  }
 }

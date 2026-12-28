@@ -8,10 +8,10 @@
   "kommunenummer": "3222"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-28",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 5499179311.2,
- "antall_kunngjoringer": 53,
+ "sum_kjent_kontraktsverdi_nok": 5500948471.2,
+ "antall_kunngjoringer": 54,
  "leverandorer": [
   {
    "orgnr": "976239997",
@@ -2918,6 +2918,45 @@
    "antall_kontrakter": 1,
    "antall_delte": 1,
    "sum_delt_nok": 20000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "915518389",
+   "navn": "RUTEBILEIERNES STANDARDISERINGSAKSJESELSKAP",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 1769160.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "922754136",
+   "navn": "TOYOTA ROMERIKE AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 1769160.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "928148491",
+   "navn": "VOLVO CAR STOR-OSLO AS",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 1769160.0,
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
@@ -6291,13 +6330,52 @@
    "antall_tilbud": 1,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "894335-2026",
+   "navn": "Procurement of 4 vehicles for the home care service.",
+   "dato": "2026-12-18",
+   "leverandor": "915518389",
+   "belop_nok": null,
+   "delt_verdi_nok": 1769160.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "restricted",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "894335-2026",
+   "navn": "Procurement of 4 vehicles for the home care service.",
+   "dato": "2026-12-18",
+   "leverandor": "922754136",
+   "belop_nok": null,
+   "delt_verdi_nok": 1769160.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "restricted",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "894335-2026",
+   "navn": "Procurement of 4 vehicles for the home care service.",
+   "dato": "2026-12-18",
+   "leverandor": "928148491",
+   "belop_nok": null,
+   "delt_verdi_nok": 1769160.0,
+   "antall_vinnere": 3,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "restricted",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "8 av 202 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.04,
+   "tekst": "8 av 205 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.039,
    "kilder": [
     "ted-sok"
    ],
@@ -6891,11 +6969,11 @@
    "navn": "NORD EIENDOMSTJENESTER AS",
    "type": "AS",
    "overordnet": null,
-   "stiftet": "2021-06-07",
-   "kommune": "ÅS",
-   "naering": "Oppføring av bygninger",
-   "konkurs": false,
-   "under_avvikling": false,
+   "stiftet": null,
+   "kommune": null,
+   "naering": null,
+   "konkurs": null,
+   "under_avvikling": null,
    "kilde": "brreg"
   },
   "992620382": {
@@ -7057,7 +7135,7 @@
    "type": "AS",
    "overordnet": null,
    "stiftet": "2021-11-03",
-   "kommune": "HAMMERFEST",
+   "kommune": "OSLO",
    "naering": "Rekruttering og formidling av arbeidskraft",
    "konkurs": false,
    "under_avvikling": false,
@@ -8624,6 +8702,39 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "915518389": {
+   "navn": "RUTEBILEIERNES STANDARDISERINGSAKSJESELSKAP",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1936-03-02",
+   "kommune": "DRAMMEN",
+   "naering": "Detaljhandel med motorvogner",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "922754136": {
+   "navn": "TOYOTA ROMERIKE AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1979-04-28",
+   "kommune": "LILLESTRØM",
+   "naering": "Detaljhandel med motorvogner",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "928148491": {
+   "navn": "VOLVO CAR STOR-OSLO AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2021-10-25",
+   "kommune": "OSLO",
+   "naering": "Detaljhandel med motorvogner",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -8631,13 +8742,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Lørenskog kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   }
  }
 }

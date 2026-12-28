@@ -7,10 +7,10 @@
   "kapittel": 220
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-28",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 929050000.0,
- "antall_kunngjoringer": 9,
+ "sum_kjent_kontraktsverdi_nok": 949050000.0,
+ "antall_kunngjoringer": 11,
  "leverandorer": [
   {
    "orgnr": "948639238",
@@ -23,7 +23,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "STI",
-   "andel_av_sum_alene": 0.2395
+   "andel_av_sum_alene": 0.2065
   },
   {
    "orgnr": "971564679",
@@ -36,7 +36,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "ORGL",
-   "andel_av_sum_alene": 0.2395
+   "andel_av_sum_alene": 0.2065
   },
   {
    "orgnr": "911770709",
@@ -49,7 +49,20 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "ORGL",
-   "andel_av_sum_alene": 0.1657
+   "andel_av_sum_alene": 0.1429
+  },
+  {
+   "orgnr": "986243836",
+   "navn": "NTNU SAMFUNNSFORSKNING AS",
+   "land": "NOR",
+   "sum_alene_nok": 4000000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.1377
   },
   {
    "orgnr": "919303808",
@@ -62,7 +75,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1397
+   "andel_av_sum_alene": 0.1205
   },
   {
    "orgnr": "962392687",
@@ -75,7 +88,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0958
+   "andel_av_sum_alene": 0.0826
   },
   {
    "orgnr": "918108467",
@@ -88,7 +101,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "ORGL",
-   "andel_av_sum_alene": 0.0798
+   "andel_av_sum_alene": 0.0688
   },
   {
    "orgnr": "914791723",
@@ -101,7 +114,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.0399
+   "andel_av_sum_alene": 0.0344
   },
   {
    "orgnr": "986352325",
@@ -426,6 +439,32 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "976073169",
+   "navn": "FORSKNINGSSTIFTELSEN NIFU",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 16000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "STI",
+   "andel_av_sum_alene": 0.0
+  },
+  {
+   "orgnr": "969990695",
+   "navn": "FORSKNINGSSTIFTELSEN FAFO",
+   "land": "NOR",
+   "sum_alene_nok": 0,
+   "antall_kontrakter": 1,
+   "antall_delte": 1,
+   "sum_delt_nok": 16000000.0,
+   "ett_tilbud": 0,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "STI",
    "andel_av_sum_alene": 0.0
   }
  ],
@@ -858,13 +897,52 @@
    "antall_tilbud": 3,
    "prosedyre": "neg-w-call",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "852126-2026",
+   "navn": "Contract award - Parallel framework agreements for research and further development of quality and execution of the specialised and craft test.",
+   "dato": "2026-12-03",
+   "leverandor": "976073169",
+   "belop_nok": null,
+   "delt_verdi_nok": 16000000.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "852126-2026",
+   "navn": "Contract award - Parallel framework agreements for research and further development of quality and execution of the specialised and craft test.",
+   "dato": "2026-12-03",
+   "leverandor": "969990695",
+   "belop_nok": null,
+   "delt_verdi_nok": 16000000.0,
+   "antall_vinnere": 2,
+   "antall_kjopere": 1,
+   "antall_tilbud": 2,
+   "prosedyre": "open",
+   "type": "can-standard"
+  },
+  {
+   "kunngjoring": "881812-2026",
+   "navn": "Contract award - Zero point measurement for the overall system for competence and career development in nurseries and schools.",
+   "dato": "2026-12-16",
+   "leverandor": "986243836",
+   "belop_nok": 4000000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 3,
+   "prosedyre": "neg-w-call",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "3 av 33 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.091,
+   "tekst": "3 av 36 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.083,
    "kilder": [
     "ted-sok"
    ],
@@ -1224,6 +1302,39 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "976073169": {
+   "navn": "FORSKNINGSSTIFTELSEN NIFU",
+   "type": "STI",
+   "overordnet": null,
+   "stiftet": "1995-12-28",
+   "kommune": "OSLO",
+   "naering": "Forskning og eksperimentell utvikling innenfor samfunnsvitenskap og humanistiske fag",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "969990695": {
+   "navn": "FORSKNINGSSTIFTELSEN FAFO",
+   "type": "STI",
+   "overordnet": null,
+   "stiftet": "1992-08-17",
+   "kommune": "OSLO",
+   "naering": "Forskning og eksperimentell utvikling innenfor samfunnsvitenskap og humanistiske fag",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
+  },
+  "986243836": {
+   "navn": "NTNU SAMFUNNSFORSKNING AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "2003-11-13",
+   "kommune": "TRONDHEIM",
+   "naering": "Forskning og eksperimentell utvikling innenfor samfunnsvitenskap og humanistiske fag",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -1231,13 +1342,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Utdanningsdirektoratet\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   }
  }
 }

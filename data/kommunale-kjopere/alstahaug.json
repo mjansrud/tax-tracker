@@ -8,10 +8,10 @@
   "kommunenummer": "1820"
  },
  "periode_fra": "2023-11",
- "sist_innhentet": "2026-12-02",
+ "sist_innhentet": "2026-12-28",
  "merknad": "Tildelt kontraktsverdi fra kunngjøringer i TED (over EØS-terskelverdi). Rammeavtaler oppgis ofte med maksimal verdi. Ikke utbetalte beløp.",
- "sum_kjent_kontraktsverdi_nok": 789102280.0,
- "antall_kunngjoringer": 10,
+ "sum_kjent_kontraktsverdi_nok": 797502280.0,
+ "antall_kunngjoringer": 11,
  "leverandorer": [
   {
    "orgnr": "915229719",
@@ -24,7 +24,20 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.7017
+   "andel_av_sum_alene": 0.5128
+  },
+  {
+   "orgnr": "916288824",
+   "navn": "STOKLANDS AS",
+   "land": "NOR",
+   "sum_alene_nok": 8400000.0,
+   "antall_kontrakter": 1,
+   "antall_delte": 0,
+   "sum_delt_nok": 0,
+   "ett_tilbud": 1,
+   "uten_konkurranse": 0,
+   "organisasjonsform": "AS",
+   "andel_av_sum_alene": 0.2692
   },
   {
    "orgnr": "977177146",
@@ -37,7 +50,7 @@
    "ett_tilbud": 0,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1887
+   "andel_av_sum_alene": 0.1379
   },
   {
    "orgnr": "914664292",
@@ -50,7 +63,7 @@
    "ett_tilbud": 1,
    "uten_konkurranse": 0,
    "organisasjonsform": "AS",
-   "andel_av_sum_alene": 0.1096
+   "andel_av_sum_alene": 0.0801
   },
   {
    "orgnr": "983044778",
@@ -416,13 +429,26 @@
    "antall_tilbud": 3,
    "prosedyre": "open",
    "type": "can-standard"
+  },
+  {
+   "kunngjoring": "904621-2026",
+   "navn": "Emptying sludge 2026-2030",
+   "dato": "2026-11-10",
+   "leverandor": "916288824",
+   "belop_nok": 8400000.0,
+   "delt_verdi_nok": null,
+   "antall_vinnere": 1,
+   "antall_kjopere": 1,
+   "antall_tilbud": 1,
+   "prosedyre": "open",
+   "type": "can-standard"
   }
  ],
  "signaler": [
   {
    "type": "lav_konkurranse",
-   "tekst": "2 av 15 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
-   "andel": 0.133,
+   "tekst": "3 av 16 tildelinger med kjent antall tilbud fikk bare ett tilbud.",
+   "andel": 0.188,
    "kilder": [
     "ted-sok"
    ],
@@ -431,7 +457,7 @@
   },
   {
    "type": "konsentrasjon",
-   "tekst": "AFRY NORWAY AS har 70% av kontraktsverdien som ikke er delt mellom flere leverandører.",
+   "tekst": "AFRY NORWAY AS har 51% av kontraktsverdien som ikke er delt mellom flere leverandører.",
    "kilder": [
     "ted-sok"
    ],
@@ -593,6 +619,17 @@
    "konkurs": false,
    "under_avvikling": false,
    "kilde": "brreg"
+  },
+  "916288824": {
+   "navn": "STOKLANDS AS",
+   "type": "AS",
+   "overordnet": null,
+   "stiftet": "1959-05-08",
+   "kommune": "HAMARØY",
+   "naering": "Oppsamling og behandling av avløpsvann",
+   "konkurs": false,
+   "under_avvikling": false,
+   "kilde": "brreg"
   }
  },
  "kilder": {
@@ -600,13 +637,13 @@
    "tittel": "TED Search API: buyer-name ~ (\"Alstahaug kommune\") AND notice-type IN (can-standard can-social can-desg can-tran can-modif veat) AND publication-date>=20231101",
    "url": "https://api.ted.europa.eu/v3/notices/search",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   },
   "brreg": {
    "tittel": "Enhetsregisteret åpent API",
    "url": "https://data.brreg.no/enhetsregisteret/api",
    "type": "offentlig_primær",
-   "hentet": "2026-12-02"
+   "hentet": "2026-12-28"
   }
  }
 }
